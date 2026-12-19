@@ -1,6 +1,6 @@
 # Morelos
 
-145 ordenamientos, revisados el 19-12-2026.
+143 ordenamientos, revisados el 19-12-2026.
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
@@ -66,7 +66,6 @@
 | [Ley de Prestación de Servicios de Atención, Cuidado y Desarrollo Integral Infantil del Estado de Morelos](morelos_ley_de_prestacion_de_servicios_de_atencion_cuidado_y_desarrollo_integral_infanti_05271e24.md) | 2024-10-30 | 92 | Publicada por el congreso |
 | [Ley de Prestación de Servicios Inmobiliarios para el Estado de Morelos](morelos_ley_de_prestacion_de_servicios_inmobiliarios_para_el_estado_de_morelos.md) | 2026-09-04 | 40 | Publicada por el congreso |
 | [Ley de Presupuesto Participativo del Estado de Morelos](morelos_ley_de_presupuesto_participativo_del_estado_de_morelos.md) | 2024-10-30 | 28 | Publicada por el congreso |
-| [Ley de Presupuesto, Contabilidad y Gasto Público del Estado de Morelos](morelos_ley_de_presupuesto_contabilidad_y_gasto_publico_del_estado_de_morelos.md) | 2026-11-11 | 5 | Publicada por el congreso |
 | [Ley de Procedimiento Administrativo para el Estado de Morelos](morelos_ley_de_procedimiento_administrativo_para_el_estado_de_morelos.md) | 2023-02-08 | 120 | **Atrasado** (2024-10-30) |
 | [Ley de Protección a Periodistas y Defensores de Derechos Humanos del Estado de Morelos](morelos_ley_de_proteccion_a_periodistas_y_defensores_de_derechos_humanos_del_estado_de_morelos.md) | 2024-10-30 | 54 | Publicada por el congreso |
 | [Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Morelos](morelos_ley_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligados_del_estad_c855984e.md) | 2024-10-30 | 168 | Publicada por el congreso |
@@ -136,7 +135,6 @@
 | [Ley para la Protección Frente al Consumo de Tabaco en el Estado de Morelos](morelos_ley_para_la_proteccion_frente_al_consumo_de_tabaco_en_el_estado_de_morelos.md) | 2026-10-07 | 45 | Publicada por el congreso |
 | [Ley para Prevenir y Eliminar la Discriminación en el Estado de Morelos](morelos_ley_para_prevenir_y_eliminar_la_discriminacion_en_el_estado_de_morelos.md) | 2025-10-17 | 65 | Publicada por el congreso |
 | [Ley para Prevenir y Sancionar la Tortura en el Estado de Morelos](morelos_ley_para_prevenir_y_sancionar_la_tortura_en_el_estado_de_morelos.md) | 2024-10-29 | 13 | Publicada por el congreso |
-| [Ley para Prevenir, Atender, Sancionar y Erradicar la Violencia Familiar en el Estado de Morelos](morelos_ley_para_prevenir_atender_sancionar_y_erradicar_la_violencia_familiar_en_el_esta_7851061d.md) | 2024-10-29 | 54 | Publicada por el congreso |
 | [Ley para Prevenir, Investigar y Sancionar el Delito de Extorsión en el Estado Libre y Soberano de Morelos](morelos_ley_para_prevenir_investigar_y_sancionar_el_delito_de_extorsion_en_el_estado_lib_a74540c6.md) | 2026-06-02 | 22 | Publicada por el congreso |
 | [Ley que Crea el Centro Morelense de las Artes del Estado de Morelos](morelos_ley_que_crea_el_centro_morelense_de_las_artes_del_estado_de_morelos.md) | 2024-10-29 | 35 | Publicada por el congreso |
 | [Ley que Crea el Organismo Descentralizado Denominado “Hospital del Niño Morelense”](morelos_ley_que_crea_el_organismo_descentralizado_denominado_hospital_del_nino_morelense.md) | 2024-10-29 | 25 | Publicada por el congreso |
@@ -153,4 +151,6 @@
 ## Faltan
 
 - Ley de Jóvenes Emprendedores del Estado de Morelos: conversión por revisar.
+- Ley de Presupuesto, Contabilidad y Gasto Público del Estado de Morelos: el archivo oficial contiene otra ley.
+- Ley para Prevenir, Atender, Sancionar y Erradicar la Violencia Familiar en el Estado de Morelos: el archivo oficial contiene otra ley.
 - Ley para Regular el Uso de la Fuerza por Parte de los Elementos de las Instituciones Policiales del Sistema de Seguridad Pública del Estado de Morelos: conversión por revisar.

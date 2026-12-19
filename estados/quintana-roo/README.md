@@ -1,6 +1,6 @@
 # Quintana Roo
 
-163 ordenamientos y 24 leyes de ingresos, revisados el 19-12-2026.
+163 ordenamientos y 23 leyes de ingresos, revisados el 19-12-2026.
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
@@ -179,7 +179,6 @@
 | [Ley de Ingresos del Municipio de Felipe Carrillo Puerto, del Estado de Quintana Roo, para el Ejercicio Fiscal 2027](ingresos/quintana_roo_ley_de_ingresos_del_municipio_de_felipe_carrillo_puerto_del_estado_de_quintana_r_b38e05f9.md) | 2026-12-09 | 8 | Ejercicio 2026 o 2027 |
 | [Ley de Ingresos del Municipio de Isla Mujeres, del Estado de Quintana Roo, para el Ejercicio Fiscal 2026](ingresos/quintana_roo_ley_de_ingresos_del_municipio_de_isla_mujeres_del_estado_de_quintana_roo_para_el_b5b9b435.md) | 2025-12-10 | 9 | Ejercicio 2026 o 2027 |
 | [Ley de Ingresos del Municipio de Isla Mujeres, del Estado de Quintana Roo, para el Ejercicio Fiscal 2027](ingresos/quintana_roo_ley_de_ingresos_del_municipio_de_isla_mujeres_del_estado_de_quintana_roo_para_el_b4b9b2a2.md) | 2026-12-09 | 9 | Ejercicio 2026 o 2027 |
-| [Ley de Ingresos del Municipio de José María Morelos, del Estado de Quintana Roo, para el Ejercicio Fiscal 2027](ingresos/quintana_roo_ley_de_ingresos_del_municipio_de_jose_maria_morelos_del_estado_de_quintana_roo_p_b0fb1c0f.md) | 2026-12-09 | 148 | Ejercicio 2026 o 2027 |
 | [Ley de Ingresos del Municipio de José María Morelos, Quintana Roo, para el Ejercicio Fiscal 2026](ingresos/quintana_roo_ley_de_ingresos_del_municipio_de_jose_maria_morelos_quintana_roo_para_el_ejercic_ec338777.md) | 2025-12-11 | 7 | Ejercicio 2026 o 2027 |
 | [Ley de Ingresos del Municipio de Lázaro Cárdenas, del Estado de Quintana Roo, para el Ejercicio Fiscal 2026](ingresos/quintana_roo_ley_de_ingresos_del_municipio_de_lazaro_cardenas_del_estado_de_quintana_roo_para_5349d7b7.md) | 2025-12-10 | 7 | Ejercicio 2026 o 2027 |
 | [Ley de Ingresos del Municipio de Lázaro Cárdenas, del Estado de Quintana Roo, para el Ejercicio Fiscal 2027](ingresos/quintana_roo_ley_de_ingresos_del_municipio_de_lazaro_cardenas_del_estado_de_quintana_roo_para_5249d624.md) | 2026-12-09 | 7 | Ejercicio 2026 o 2027 |
@@ -198,5 +197,6 @@
 - Ley de Cultura y las Artes del Estado de Quintana Roo: conversión por revisar.
 - Ley de Derechos del Estado de Quintana Roo: conversión por revisar.
 - Ley de Educación del Estado de Quintana Roo: conversión por revisar.
+- Ley de Ingresos del Municipio de José María Morelos, del Estado de Quintana Roo, para el Ejercicio Fiscal 2027: el archivo oficial contiene otra ley.
 - Ley de Vida Silvestre para el Estado de Quintana Roo: sin archivo en el congreso.
 - Ley sobre las Características, Difusión y Ejecución del Himno a Quintana Roo: conversión por revisar.

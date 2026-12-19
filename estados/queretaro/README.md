@@ -1,6 +1,6 @@
 # Querétaro
 
-118 ordenamientos, revisados el 19-12-2026.
+117 ordenamientos, revisados el 19-12-2026.
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
@@ -23,7 +23,6 @@
 | [Ley de Desarrollo Pecuario del Estado de Querétaro](queretaro_ley_de_desarrollo_pecuario_del_estado_de_queretaro.md) | 2021-10-08 | 93 | Publicada por el congreso |
 | [Ley de Desarrollo Social del Estado de Querétaro](queretaro_ley_de_desarrollo_social_del_estado_de_queretaro.md) | 2025-01-01 | 73 | Publicada por el congreso |
 | [Ley de Deuda Pública del Estado de Querétaro](queretaro_ley_de_deuda_publica_del_estado_de_queretaro.md) | 2023-06-30 | 20 | Publicada por el congreso |
-| [Ley de Donación y Trasplante de Órganos, Tejidos y Células Humanas del Estado de Querétaro](queretaro_ley_de_donacion_y_trasplante_de_organos_tejidos_y_celulas_humanas_del_estado_de_queretaro.md) | 2016-12-06 | 21 | Publicada por el congreso |
 | [Ley de Educación del Estado de Querétaro](queretaro_ley_de_educacion_del_estado_de_queretaro.md) | 2026-08-07 | 98 | Publicada por el congreso |
 | [Ley de Entrega Recepción del Estado de Querétaro](queretaro_ley_de_entrega_recepcion_del_estado_de_queretaro.md) | 2009-03-20 | 24 | Publicada por el congreso |
 | [Ley de Estacionamientos Públicos y Servicios de Recepción y Depósito de Vehículos para el Estado de Querétaro](queretaro_ley_de_estacionamientos_publicos_y_servicios_de_recepcion_y_deposito_de_vehiculo_9ad3fbd5.md) | 2026-08-28 | 15 | Publicada por el congreso |
@@ -125,4 +124,5 @@
 
 ## Faltan
 
+- Ley de Donación y Trasplante de Órganos, Tejidos y Células Humanas del Estado de Querétaro: el archivo oficial contiene otra ley.
 - Ley que fija el Arancel para el Cobro de Honorarios de Abogados en el Estado de Querétaro: conversión por revisar.

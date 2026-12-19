@@ -1,6 +1,6 @@
 # Guerrero
 
-151 ordenamientos, revisados el 19-12-2026.
+150 ordenamientos, revisados el 19-12-2026.
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
@@ -151,7 +151,6 @@
 | [Ley que Crea el Organismo Publico Descentralizado del Ayuntamiento de Taxco de Alarcon "Servicios Municipales de Limpia de Taxco](guerrero_ley_que_crea_el_organismo_publico_descentralizado_del_ayuntamiento_de_taxco_de_a_73152985.md) | 1991-03-08 | 16 | Publicada por el congreso |
 | [Ley que Crea la Administracion del Patrimonio de la Beneficencia Publica del Estado de Guerrero Numero 435](guerrero_ley_que_crea_la_administracion_del_patrimonio_de_la_beneficencia_publica_del_est_e1504aef.md) | 1999-10-12 | 14 | Publicada por el congreso |
 | [Ley que Establece las Bases para el Procedimiento al que Debera Ajustarse la Inscripcion de los Predios Sub-urbanos y Rusticos en el Registro Publico de la Propiedad](guerrero_ley_que_establece_las_bases_para_el_procedimiento_al_que_debera_ajustarse_la_ins_cf291586.md) |  | 12 | Publicada por el congreso |
-| [Ley que Establece las Bases para el Regimen de Permisos, Licencias y Concesiones para la Prestacion de Servicios Publicos y la Explotacion y Aprovechamiento de Bienes de Dominio del Estado y los Ayuntamientos](guerrero_ley_que_establece_las_bases_para_el_regimen_de_permisos_licencias_y_concesiones__60c02c6e.md) | 2017-01-02 | 12 | Publicada por el congreso |
 | [Ley que Instituye los Organismos Publicos de Participacion Social y Fija las Bases para su Regulacion](guerrero_ley_que_instituye_los_organismos_publicos_de_participacion_social_y_fija_las_bas_357b00f0.md) | 1987-10-19 | 20 | Publicada por el congreso |
 | [Ley sobre el Sistema Estatal de Asistencia Social Numero 332](guerrero_ley_sobre_el_sistema_estatal_de_asistencia_social_numero_332.md) | 2015-02-20 | 46 | Publicada por el congreso |
 | [Lley Número 699 que Establece el Derecho al Acceso de Útiles Escolares, Zapatos y Uniformes Gratuitos, para las Niñas y los Niños de los Niveles de Preescolar, Primaria y Secundaria del Estado de Guerrero](guerrero_lley_numero_699_que_establece_el_derecho_al_acceso_de_utiles_escolares_zapatos_y_aed4dc57.md) | 2015-03-06 | 26 | Publicada por el congreso |
@@ -162,3 +161,4 @@
 - Ley Número 417 para Prevenir y Erradicar la Trata de Personas y para la Protección, Atención y Asistencia de las Víctimas, Ofendidos y Testigos de Estos Delitos en el Estado de Guerrero: conversión por revisar.
 - Ley Número 831 de Consulta a las Personas con Discapacidad del Estado de Guerrero: conversión por revisar.
 - Ley Organica del Poder Legislativo del Estado de Guerrero Num. 286. (Abrogada): conversión por revisar.
+- Ley que Establece las Bases para el Regimen de Permisos, Licencias y Concesiones para la Prestacion de Servicios Publicos y la Explotacion y Aprovechamiento de Bienes de Dominio del Estado y los Ayuntamientos: el archivo oficial contiene otra ley.

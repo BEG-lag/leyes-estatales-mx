@@ -1,6 +1,6 @@
 # Estado de México
 
-212 ordenamientos y 2 leyes de ingresos, revisados el 19-12-2026.
+211 ordenamientos y 2 leyes de ingresos, revisados el 19-12-2026.
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
@@ -215,7 +215,6 @@
 | [Ley que transforma al Organo Desconcentrado denominado Instituto de Capacitación y Adiestramiento para el Trabajo Industrial (ICATI), en Organismo Descentralizado](estado_de_mexico_ley_que_transforma_al_organo_desconcentrado_denominado_instituto_de_capacitacion_y_adiestr.md) | 2024-04-05 | 15 | Coincide |
 | [Ley Registral para el Estado de México](estado_de_mexico_ley_registral_para_el_estado_de_mexico.md) | 2025-04-03 | 123 | Coincide |
 | [Ley Reglamentaria del Artículo 88 Bis de la Constitución Política del Estado Libre y Soberano de México](estado_de_mexico_ley_reglamentaria_del_articulo_88_bis_de_la_constitucion_politica_del_estado_libre_y_sober.md) | 2024-04-05 | 64 | Coincide |
-| [Ley sobre el Escudo y el Himno del Estado de México](estado_de_mexico_ley_sobre_el_escudo_y_el_himno_del_estado_de_mexico.md) | 2024-04-05 | 84 | Publicada por el congreso |
 | [Ley de Ingresos de los Municipios del Estado de México para el ejercicio fiscal 2026](ingresos/estado_de_mexico_ley_de_ingresos_de_los_municipios_del_estado_de_mexico_para_el_ejercicio_fiscal_2026.md) | 2025-12-17 | 27 | Ejercicio 2026 o 2027 |
 | [Ley de Ingresos del Estado de México para el ejercicio fiscal 2026](ingresos/estado_de_mexico_ley_de_ingresos_del_estado_de_mexico_para_el_ejercicio_fiscal_2026.md) | 2025-12-17 | 22 | Ejercicio 2026 o 2027 |
 
@@ -224,3 +223,4 @@
 - Ley de Vigilancia de Medidas Cautelares y de la Suspensión Condicional del Proceso en el Estado de México: conversión por revisar.
 - Ley que crea el Organismo Público Descentralizado de carácter Estatal denominado Universidad Tecnológica "Fidel Velázquez: sin archivo en el congreso.
 - Ley que crea el Organismo Público Descentralizado denominado Instituto Municipal de Cultura Física y Deporte de Ixtapaluca: conversión por revisar.
+- Ley sobre el Escudo y el Himno del Estado de México: el archivo oficial contiene otra ley.

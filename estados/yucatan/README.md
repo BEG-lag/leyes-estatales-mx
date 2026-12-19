@@ -1,6 +1,6 @@
 # Yucatán
 
-264 ordenamientos y 105 leyes de ingresos, revisados el 19-12-2026.
+263 ordenamientos y 105 leyes de ingresos, revisados el 19-12-2026.
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
@@ -44,7 +44,6 @@
 | [Ley de Educación del Estado de Yucatán](yucatan_ley_de_educacion_del_estado_de_yucatan.md) | 2026-10-19 | 167 | Coincide |
 | [LEY DE EDUCACIÓN DEL ESTADO DE YUCATÁN. ABROGADA. Con excepción de la Sección décimo primera del capítulo IV del título cuarto, que continuará vigente hasta en tanto se expide la Ley General de Educación Superior y se armoniza el marco jurídico estatal en la materia](yucatan_ley_de_educacion_del_estado_de_yucatan_abrogada_con_excepcion_de_la_seccion_deci_1d2d735c.md) | 2020-05-22 | 183 | Publicada por el congreso |
 | [Ley de Emprendedores del Estado de Yucatán](yucatan_ley_de_emprendedores_del_estado_de_yucatan.md) | 2024-06-27 | 33 | Coincide |
-| [Ley de Expropiación](yucatan_ley_de_expropiacion.md) | 1944-08-02 | 35 | Publicada por el congreso |
 | [Ley de Fomento a las Actividades de las Organizaciones de la Sociedad Civil en el Estado de Yucatàn](yucatan_ley_de_fomento_a_las_actividades_de_las_organizaciones_de_la_sociedad_civil_en_e_54247bfd.md) | 2019-07-31 | 34 | Coincide |
 | [Ley de Fomento al Desarrollo Científico, Tecnológico y a la Innovación del Estado de Yucatán](yucatan_ley_de_fomento_al_desarrollo_cientifico_tecnologico_y_a_la_innovacion_del_estado_f4d6bc1b.md) | 2015-10-14 | 77 | Coincide |
 | [Ley de Gobierno de los Municipios del Estado de Yucatán](yucatan_ley_municipal.md) | 2026-07-28 | 316 | Coincide |
@@ -376,6 +375,7 @@
 
 ## Faltan
 
+- Ley de Expropiación: el archivo oficial contiene otra ley.
 - Ley de Fiscalización de la Cuenta Pública del Estado de Yucatán: conversión por revisar.
 - Ley de Hacienda del Municipio de Chichimila, Yucatan: conversión por revisar.
 - Ley de Hacienda del Municipio de Maní, Yucatán: conversión por revisar.

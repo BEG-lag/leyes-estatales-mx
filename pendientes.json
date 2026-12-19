@@ -797,6 +797,12 @@
 }
 },
 {
+"estado": "Guerrero",
+"titulo": "Ley que Establece las Bases para el Regimen de Permisos, Licencias y Concesiones para la Prestacion de Servicios Publicos y la Explotacion y Aprovechamiento de Bienes de Dominio del Estado y los Ayuntamientos",
+"motivo": "el archivo oficial contiene otra ley",
+"detalle": "El archivo del congreso contiene la ley de regularización de predios suburbanos y rústicos."
+},
+{
 "estado": "Hidalgo",
 "titulo": "LEY DE LA AUDITORÍA SUPERIOR DEL ESTADO DE HIDALGO. *Vigencia, leer artículos transitorios de la Ley de Fiscalización Superior y Rendición de Cuentas del Estado de Hidalgo",
 "motivo": "sin archivo en el congreso",
@@ -1221,6 +1227,13 @@
 }
 },
 {
+"estado": "Estado de México",
+"titulo": "Ley sobre el Escudo y el Himno del Estado de México",
+"motivo": "el archivo oficial contiene otra ley",
+"ultima_reforma": "2024-04-05",
+"detalle": "El archivo del congreso contiene el Presupuesto de Egresos 2026."
+},
+{
 "estado": "Michoacán",
 "titulo": "Ley de Desarrollo Social del Estado de Michoacán",
 "motivo": "conversión por revisar",
@@ -1318,6 +1331,20 @@
 ],
 "sin_numero": 0
 }
+},
+{
+"estado": "Morelos",
+"titulo": "Ley de Presupuesto, Contabilidad y Gasto Público del Estado de Morelos",
+"motivo": "el archivo oficial contiene otra ley",
+"ultima_reforma": "2026-11-11",
+"detalle": "El archivo oficial contiene un decreto de aval a una asociación de arroceros."
+},
+{
+"estado": "Morelos",
+"titulo": "Ley para Prevenir, Atender, Sancionar y Erradicar la Violencia Familiar en el Estado de Morelos",
+"motivo": "el archivo oficial contiene otra ley",
+"ultima_reforma": "2024-10-29",
+"detalle": "El archivo oficial contiene la Ley de Vivienda."
 },
 {
 "estado": "Morelos",
@@ -1479,6 +1506,12 @@
 },
 {
 "estado": "Querétaro",
+"titulo": "Ley de Donación y Trasplante de Órganos, Tejidos y Células Humanas del Estado de Querétaro",
+"motivo": "el archivo oficial contiene otra ley",
+"detalle": "El archivo de la legislatura contiene la ley de agentes inmobiliarios."
+},
+{
+"estado": "Querétaro",
 "titulo": "Ley que fija el Arancel para el Cobro de Honorarios de Abogados en el Estado de Querétaro",
 "motivo": "conversión por revisar",
 "detalle": {
@@ -1556,6 +1589,13 @@
 ],
 "sin_numero": 5
 }
+},
+{
+"estado": "Quintana Roo",
+"titulo": "Ley de Ingresos del Municipio de José María Morelos, del Estado de Quintana Roo, para el Ejercicio Fiscal 2027",
+"motivo": "el archivo oficial contiene otra ley",
+"ultima_reforma": "2026-12-09",
+"detalle": "El archivo del congreso contiene la Ley de Hacienda del mismo municipio."
 },
 {
 "estado": "Quintana Roo",
@@ -2570,6 +2610,13 @@
 ],
 "sin_numero": 0
 }
+},
+{
+"estado": "Yucatán",
+"titulo": "Ley de Expropiación",
+"motivo": "el archivo oficial contiene otra ley",
+"ultima_reforma": "1944-08-02",
+"detalle": "El archivo del congreso contiene la Ley de Deuda Pública."
 },
 {
 "estado": "Yucatán",

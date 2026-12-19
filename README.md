@@ -1,6 +1,6 @@
 # leyes-estatales-mx
 
-**5,787 ordenamientos de las 32 entidades de México, en Markdown:** constituciones, códigos, leyes, algunos reglamentos y las leyes de ingresos vigentes. Son 659,322 artículos, uno por encabezado.
+**5,780 ordenamientos de las 32 entidades de México, en Markdown:** constituciones, códigos, leyes, algunos reglamentos y las leyes de ingresos vigentes. Son 658,963 artículos, uno por encabezado.
 
 > [!IMPORTANT]
 > No oficial. No constituye opinión legal. Sólo el periódico oficial de cada entidad es fuente auténtica: antes de citar un artículo, confirma ahí que no haya reformas posteriores.
@@ -17,19 +17,19 @@
 | [Coahuila](estados/coahuila/README.md) | 201 | 0 | 10 | 190 | 0 | 8 |
 | [Colima](estados/colima/README.md) | 157 | 1 | 149 | 8 | 0 | 10 |
 | [Durango](estados/durango/README.md) | 153 | 0 | 104 | 49 | 0 | 1 |
-| [Estado de México](estados/estado-de-mexico/README.md) | 212 | 2 | 210 | 2 | 0 | 3 |
+| [Estado de México](estados/estado-de-mexico/README.md) | 211 | 2 | 210 | 1 | 0 | 4 |
 | [Guanajuato](estados/guanajuato/README.md) | 113 | 1 | 112 | 1 | 0 | 0 |
-| [Guerrero](estados/guerrero/README.md) | 151 | 0 | 12 | 139 | 0 | 4 |
+| [Guerrero](estados/guerrero/README.md) | 150 | 0 | 12 | 138 | 0 | 5 |
 | [Hidalgo](estados/hidalgo/README.md) | 162 | 1 | 160 | 0 | 2 | 3 |
 | [Jalisco](estados/jalisco/README.md) | 289 | 113 | 153 | 136 | 0 | 27 |
 | [Michoacán](estados/michoacan/README.md) | 147 | 0 | 103 | 9 | 35 | 4 |
-| [Morelos](estados/morelos/README.md) | 145 | 0 | 17 | 122 | 4 | 2 |
+| [Morelos](estados/morelos/README.md) | 143 | 0 | 17 | 120 | 4 | 4 |
 | [Nayarit](estados/nayarit/README.md) | 138 | 0 | 11 | 127 | 0 | 1 |
 | [Nuevo León](estados/nuevo-leon/README.md) | 180 | 0 | 142 | 38 | 0 | 2 |
 | [Oaxaca](estados/oaxaca/README.md) | 191 | 1 | 187 | 3 | 1 | 5 |
 | [Puebla](estados/puebla/README.md) | 147 | 1 | 143 | 4 | 0 | 1 |
-| [Querétaro](estados/queretaro/README.md) | 118 | 0 | 8 | 109 | 0 | 1 |
-| [Quintana Roo](estados/quintana-roo/README.md) | 163 | 24 | 160 | 2 | 0 | 6 |
+| [Querétaro](estados/queretaro/README.md) | 117 | 0 | 8 | 108 | 0 | 2 |
+| [Quintana Roo](estados/quintana-roo/README.md) | 163 | 23 | 160 | 2 | 0 | 7 |
 | [San Luis Potosí](estados/san-luis-potosi/README.md) | 133 | 0 | 133 | 0 | 0 | 9 |
 | [Sinaloa](estados/sinaloa/README.md) | 147 | 6 | 143 | 4 | 0 | 17 |
 | [Sonora](estados/sonora/README.md) | 219 | 1 | 162 | 57 | 0 | 20 |
@@ -37,9 +37,9 @@
 | [Tamaulipas](estados/tamaulipas/README.md) | 288 | 0 | 287 | 1 | 0 | 10 |
 | [Tlaxcala](estados/tlaxcala/README.md) | 137 | 57 | 133 | 4 | 0 | 4 |
 | [Veracruz](estados/veracruz/README.md) | 195 | 0 | 171 | 24 | 0 | 8 |
-| [Yucatán](estados/yucatan/README.md) | 264 | 105 | 246 | 18 | 0 | 10 |
+| [Yucatán](estados/yucatan/README.md) | 263 | 105 | 246 | 17 | 0 | 11 |
 | [Zacatecas](estados/zacatecas/README.md) | 144 | 1 | 11 | 133 | 0 | 1 |
-| **Total** | **5,448** | **339** | **3,873** | **1,527** | **43** | **200** |
+| **Total** | **5,442** | **338** | **3,873** | **1,521** | **43** | **207** |
 
 ## De dónde salen
 
@@ -57,8 +57,8 @@ Todos los textos se revisaron el 19-12-2026. El resultado va en `audit`, en el e
 |:--|--:|:--|
 | `coincide` | 3,841 | La fecha de última reforma del texto corresponde con la que publica el congreso |
 | `mas_reciente` | 32 | El texto ya incluye una reforma posterior a la que muestra el congreso |
-| `publicado` | 1,527 | Está en la lista del congreso, pero no hay dos fechas que comparar |
-| `anual` | 339 | Ley de ingresos del ejercicio 2026 o 2027 |
+| `publicado` | 1,521 | Está en la lista del congreso, pero no hay dos fechas que comparar |
+| `anual` | 338 | Ley de ingresos del ejercicio 2026 o 2027 |
 | `atrasado` | 43 | El archivo no incluye una reforma que el propio congreso anuncia |
 | `sin_confirmar` | 4 | No se encontró en la lista del congreso |
 | `abrogado` | 63 | Ya no rige. Se conserva en [`historial/abrogadas`](historial/abrogadas) porque puede aplicar a asuntos anteriores |
@@ -71,7 +71,7 @@ Que esté en la lista de un congreso no prueba que siga vigente: 62 leyes listad
 
 ## Qué no es
 
-- **No está todo.** Faltan 200 ordenamientos cuya conversión no dio un texto confiable o cuyo archivo no está disponible: están en [`pendientes.json`](pendientes.json). Tampoco están los presupuestos de egresos, las tablas de valores catastrales ni las leyes de ingresos de años anteriores.
+- **No está todo.** Faltan 207 ordenamientos cuya conversión no dio un texto confiable, cuyo archivo no está disponible o cuyo archivo oficial contiene otra ley: están en [`pendientes.json`](pendientes.json). Tampoco están los presupuestos de egresos, las tablas de valores catastrales ni las leyes de ingresos de años anteriores.
 - **Los textos de los congresos se convirtieron de forma automática.** Se revisó que la numeración de artículos estuviera completa; cuando falta o se repite algún número, el encabezado lo dice (`numbering_gaps`). Las tablas pueden perder su forma.
 - **Nadie cotejó los textos uno por uno** contra el periódico oficial.
 
