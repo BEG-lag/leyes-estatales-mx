@@ -5,14 +5,20 @@ slug: tlaxcala_codigo_financiero
 kind: codigo
 jurisdiction: Tlaxcala
 published: '2002-12-31'
-last_reform: '2025-11-28'
+last_reform: '2026-12-07'
 articles: 622
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=27666&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-10-15'
-audit: atrasado
+publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
+captured: '2026-12-19'
+audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-12-07'
+congress_source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/pdf/3_codigo_financier.pdf
+updated_articles:
+- Artículo 2
+- Artículo 59
+- Artículo 162-B
+- Artículo 276
+audit_note: El tope al presupuesto del Poder Legislativo del artículo 276 rige a partir del 29-08-2027.
 ---
 
 # Código Financiero para el Estado de Tlaxcala y Sus Municipios
@@ -25,233 +31,247 @@ congress_last_reform: '2026-12-07'
 
 Las disposiciones de este código son de orden público e interés general, y tienen por objeto regular:
 
-La obtención, administración y aplicación de los ingresos públicos del Estado y sus municipios, en el ámbito de sus respectivas competencias;
+I. La obtención, administración y aplicación de los ingresos públicos del Estado y sus municipios, en el ámbito de sus respectivas competencias;
 
-La coordinación hacendaria entre el Estado y sus municipios;
+II. La coordinación hacendaria entre el Estado y sus municipios;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-La planeación, programación y presupuestación con perspectiva de género;
+III. La planeación, programación y presupuestación con perspectiva de género;
 
-El registro, contabilidad y cuenta pública;
-
-*REFORMADA, P.O. 16 DE NOVIEMBRE DE 2016*
-
-Las infracciones y delitos contra las haciendas, estatal y municipal;
+IV. El registro, contabilidad y cuenta pública;
 
 *REFORMADA, P.O. 16 DE NOVIEMBRE DE 2016*
 
-Las sanciones, los procedimientos para imponerlas y los medios de impugnación, y
+V. Las infracciones y delitos contra las haciendas, estatal y municipal;
+
+*REFORMADA, P.O. 16 DE NOVIEMBRE DE 2016*
+
+VI. Las sanciones, los procedimientos para imponerlas y los medios de impugnación, y
 
 *ADICIONADA, P.O. 16 DE NOVIEMBRE DE 2016*
 
-Los criterios generales de responsabilidad hacendaria y financiera, para un manejo sostenible de las finanzas públicas.
+VII. Los criterios generales de responsabilidad hacendaria y financiera, para un manejo sostenible de las finanzas públicas.
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-Los lineamientos para la transversalidad de la perspectiva de género en las políticas públicas en los planes y programas vinculados al presente Código.
+VIII. Los lineamientos para la transversalidad de la perspectiva de género en las políticas públicas en los planes y programas vinculados al presente Código.
 
 ###### Artículo 2.
 
-*REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
+*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
 Para efectos de este código se entenderá por:
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Acciones Afirmativas: Son las medidas especiales, específicas y de carácter temporal, a favor de personas o grupos en situación de discriminación, cuyo objetivo es corregir situaciones patentes de desigualdad en el disfrute o ejercicio de derechos y libertades, aplicables mientras subsistan dichas situaciones. Se adecuarán a la situación que quiera remediarse, deberán ser legítimas y respetar los principios de justicia y proporcionalidad;
+I. Acciones Afirmativas: Son las medidas especiales, específicas y de carácter temporal, a favor de personas o grupos en situación de discriminación, cuyo objetivo es corregir situaciones patentes de desigualdad en el disfrute o ejercicio de derechos y libertades, aplicables mientras subsistan dichas situaciones. Se adecuarán a la situación que quiera remediarse, deberán ser legítimas y respetar los principios de justicia y proporcionalidad;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Ayuntamientos: Los ayuntamientos de cada uno de los municipios del Estado de Tlaxcala;
+II. Ayuntamientos: Los ayuntamientos de cada uno de los municipios del Estado de Tlaxcala;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Balance Presupuestario: La diferencia entre los Ingresos totales incluidos en la Ley de Ingresos, y los Gastos totales considerados en el Presupuesto de Egresos, con excepción de la amortización de la deuda;
+III. Balance Presupuestario: La diferencia entre los Ingresos totales incluidos en la Ley de Ingresos, y los Gastos totales considerados en el Presupuesto de Egresos, con excepción de la amortización de la deuda;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Balance presupuestario de recursos disponibles: La diferencia entre los ingresos de libre disposición, incluidos en la Ley de Ingresos, más el Financiamiento Neto y los Gastos no etiquetados considerados en el Presupuesto de Egresos, con excepción de la amortización de la deuda;
+IV. Balance presupuestario de recursos disponibles: La diferencia entre los ingresos de libre disposición, incluidos en la Ley de Ingresos, más el Financiamiento Neto y los Gastos no etiquetados considerados en el Presupuesto de Egresos, con excepción de la amortización de la deuda;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Balance Presupuestario Sostenible: Cuando al final del ejercicio fiscal y bajo el momento contable devengado, la diferencia entre los Ingresos totales incluidos en la Ley de Ingresos, y los Gastos totales considerados en el Presupuesto de Egresos, con excepción de la amortización de la deuda sea mayor o igual a cero;
+V. Balance Presupuestario Sostenible: Cuando al final del ejercicio fiscal y bajo el momento contable devengado, la diferencia entre los Ingresos totales incluidos en la Ley de Ingresos, y los Gastos totales considerados en el Presupuesto de Egresos, con excepción de la amortización de la deuda sea mayor o igual a cero;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Código: El Código Financiero para el Estado de Tlaxcala y sus Municipios;
+VI. Código: El Código Financiero para el Estado de Tlaxcala y sus Municipios;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Congreso: El Congreso del Estado de Tlaxcala;
+VII. Congreso: El Congreso del Estado de Tlaxcala;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Contraloría: La Contraloría de cada uno de los poderes del Estado, y de los municipios, en su respectivo ámbito de competencia;
+VIII. Contraloría: La Contraloría de cada uno de los poderes del Estado, y de los municipios, en su respectivo ámbito de competencia;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Coordinación: Coordinación General de Planeación e Inversión;
+IX. Coordinación: Coordinación General de Planeación e Inversión;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Criterios Generales de Política Económica: Documento enviado por el Ejecutivo Federal al Congreso de la Unión, en los términos del artículo 42, fracción III, inciso a) de la Ley Federal de Presupuesto y Responsabilidad Hacendaria;
+X. Criterios Generales de Política Económica: Documento enviado por el Ejecutivo Federal al Congreso de la Unión, en los términos del artículo 42, fracción III, inciso a) de la Ley Federal de Presupuesto y Responsabilidad Hacendaria;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Dependencias: Las del sector central de la administración pública del Estado y los municipios;
+XI. Dependencias: Las del sector central de la administración pública del Estado y los municipios;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Deuda Contingente: Cualquier financiamiento sin fuente o garantía de pago definida, que sea asumida de manera solidaria o subsidiaria por el Estado con sus Municipios, organismos descentralizados y empresas de participación estatal mayoritaria y fideicomisos, locales o municipales y por los propios Municipios con sus respectivos organismos descentralizados y empresas de participación municipal mayoritaria;
+XII. Deuda Contingente: Cualquier financiamiento sin fuente o garantía de pago definida, que sea asumida de manera solidaria o subsidiaria por el Estado con sus Municipios, organismos descentralizados y empresas de participación estatal mayoritaria y fideicomisos, locales o municipales y por los propios Municipios con sus respectivos organismos descentralizados y empresas de participación municipal mayoritaria;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Discriminación: Toda distinción, exclusión, restricción o preferencia que, por acción u omisión, con intención o sin ella, no sea objetiva, racional ni proporcional y tenga por objeto o resultado obstaculizar, restringir, impedir, menoscabar o anular el reconocimiento, goce o ejercicio de los derechos humanos y libertades, cuando se base en uno o más de los siguientes motivos: el origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud física o mental, jurídica, la religión, la apariencia física, las características genéticas, la situación migratoria, el embarazo, la lengua, las opiniones, las preferencias sexuales, la identidad o filiación política, el estado civil, la situación familiar, las responsabilidades familiares, el idioma, los antecedentes penales o cualquier otro motivo;
+XIII. Discriminación: Toda distinción, exclusión, restricción o preferencia que, por acción u omisión, con intención o sin ella, no sea objetiva, racional ni proporcional y tenga por objeto o resultado obstaculizar, restringir, impedir, menoscabar o anular el reconocimiento, goce o ejercicio de los derechos humanos y libertades, cuando se base en uno o más de los siguientes motivos: el origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud física o mental, jurídica, la religión, la apariencia física, las características genéticas, la situación migratoria, el embarazo, la lengua, las opiniones, las preferencias sexuales, la identidad o filiación política, el estado civil, la situación familiar, las responsabilidades familiares, el idioma, los antecedentes penales o cualquier otro motivo;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Discriminación contra la Mujer: Toda distinción, exclusión o restricción basada en el sexo que tenga por objeto o por resultado menoscabar o anular el reconocimiento, goce o ejercicio por la mujer, independientemente de su estado civil, sobre la base de la igualdad del hombre y la mujer, de los derechos humanos y las libertades fundamentales en las esferas política, económica, social, cultural y civil o en cualquier otra esfera;
+XIV. Discriminación contra la Mujer: Toda distinción, exclusión o restricción basada en el sexo que tenga por objeto o por resultado menoscabar o anular el reconocimiento, goce o ejercicio por la mujer, independientemente de su estado civil, sobre la base de la igualdad del hombre y la mujer, de los derechos humanos y las libertades fundamentales en las esferas política, económica, social, cultural y civil o en cualquier otra esfera;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Entes Públicos: Los poderes Ejecutivo, Legislativo y Judicial; los organismos autónomos; los municipios; los organismos descentralizados, empresas de participación estatal mayoritaria y fideicomisos públicos, así como cualquier otra entidad paraestatal;
+XV. Entes Públicos: Los poderes Ejecutivo, Legislativo y Judicial; los organismos autónomos; los municipios; los organismos descentralizados, empresas de participación estatal mayoritaria y fideicomisos públicos, así como cualquier otra entidad paraestatal;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Entidades: Las del sector descentralizado o paraestatal de la administración pública del Estado y los municipios;
+XVI. Entidades: Las del sector descentralizado o paraestatal de la administración pública del Estado y los municipios;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Estado: El Estado Libre y Soberano de Tlaxcala;
+XVII. Estado: El Estado Libre y Soberano de Tlaxcala;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Gasto corriente: Las erogaciones que no tienen como contrapartida la creación de un activo, incluyendo, de manera enunciativa, el gasto en servicios personales, materiales y suministros y los servicios generales, así como las transferencias, asignaciones, subsidios, donativos y apoyos;
+XVIII. Gasto corriente: Las erogaciones que no tienen como contrapartida la creación de un activo, incluyendo, de manera enunciativa, el gasto en servicios personales, materiales y suministros y los servicios generales, así como las transferencias, asignaciones, subsidios, donativos y apoyos;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Gasto etiquetado: Erogaciones realizadas con cargo a recursos recibidos de la Federación, destinados a un fin específico, entre los cuales se encuentran las aportaciones federales a que se refiere el Capítulo V de la Ley de Coordinación Fiscal, la cuota social y la aportación solidaria federal previstas en el Título Tercero Bis de la Ley General de Salud, los subsidios, convenios de reasignación y demás recursos con destino específico que se otorguen en términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y el Presupuesto de Egresos de la Federación. En el caso de los Municipios, adicionalmente se incluyen las erogaciones que realizan con recursos del Estado con un destino específico;
+XIX. Gasto etiquetado: Erogaciones realizadas con cargo a recursos recibidos de la Federación, destinados a un fin específico, entre los cuales se encuentran las aportaciones federales a que se refiere el Capítulo V de la Ley de Coordinación Fiscal, la cuota social y la aportación solidaria federal previstas en el Título Tercero Bis de la Ley General de Salud, los subsidios, convenios de reasignación y demás recursos con destino específico que se otorguen en términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y el Presupuesto de Egresos de la Federación. En el caso de los Municipios, adicionalmente se incluyen las erogaciones que realizan con recursos del Estado con un destino específico;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Gasto no etiquetado: Erogaciones realizadas con cargo a los ingresos propios, participaciones federales, los recursos que, en su caso, se reciban del Fondo de Estabilización de los Ingresos de las Entidades Federativas en los términos del artículo 19 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, los derivados de financiamientos, y cualquier otro recurso que no esté destinado a un fin específico. En el caso de los Municipios, se excluye el gasto que realicen con recursos del Estado con un destino específico;
+XX. Gasto no etiquetado: Erogaciones realizadas con cargo a los ingresos propios, participaciones federales, los recursos que, en su caso, se reciban del Fondo de Estabilización de los Ingresos de las Entidades Federativas en los términos del artículo 19 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, los derivados de financiamientos, y cualquier otro recurso que no esté destinado a un fin específico. En el caso de los Municipios, se excluye el gasto que realicen con recursos del Estado con un destino específico;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Gobernador: El Gobernador del Estado de Tlaxcala;
+XXI. Gobernador: El Gobernador del Estado de Tlaxcala;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Igualdad de Género: Situación en la cual mujeres y hombres acceden con las mismas posibilidades y oportunidades al uso, control y beneficio de bienes, servicios y recursos de la sociedad, así como a la toma de decisiones en todos los ámbitos de la vida social, económica, política, cultural y familiar;
+XXII. Igualdad de Género: Situación en la cual mujeres y hombres acceden con las mismas posibilidades y oportunidades al uso, control y beneficio de bienes, servicios y recursos de la sociedad, así como a la toma de decisiones en todos los ámbitos de la vida social, económica, política, cultural y familiar;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Igualdad Sustantiva: Es el acceso al mismo trato y oportunidades para el reconocimiento, goce o ejercicio de los derechos humanos y las libertades fundamentales;
+XXIII. Igualdad Sustantiva: Es el acceso al mismo trato y oportunidades para el reconocimiento, goce o ejercicio de los derechos humanos y las libertades fundamentales;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-INEGI: El Instituto Nacional de Estadística y Geografía;
+XXIV. INEGI: El Instituto Nacional de Estadística y Geografía;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Ingresos de libre disposición: Los Ingresos locales y las participaciones federales, así como los recursos que, en su caso, se reciban del Fondo de Estabilización de los Ingresos de las Entidades Federativas en los términos del artículo 19 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y cualquier otro recurso que no esté destinado a un fin específico;
+XXV. Ingresos de libre disposición: Los Ingresos locales y las participaciones federales, así como los recursos que, en su caso, se reciban del Fondo de Estabilización de los Ingresos de las Entidades Federativas en los términos del artículo 19 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y cualquier otro recurso que no esté destinado a un fin específico;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Ingresos excedentes: Los recursos que durante el ejercicio fiscal se obtienen en exceso de los aprobados en la Ley de Ingresos;
+XXVI. Ingresos excedentes: Los recursos que durante el ejercicio fiscal se obtienen en exceso de los aprobados en la Ley de Ingresos;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Ingresos locales: Aquéllos percibidos por la Entidad Federativa y los Municipios por impuestos, contribuciones de mejoras, derechos, productos y aprovechamientos, incluidos los recibidos por venta de bienes y prestación de servicios y los demás previstos en términos de las disposiciones aplicables;
+XXVII. Ingresos locales: Aquéllos percibidos por la Entidad Federativa y los Municipios por impuestos, contribuciones de mejoras, derechos, productos y aprovechamientos, incluidos los recibidos por venta de bienes y prestación de servicios y los demás previstos en términos de las disposiciones aplicables;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Ingresos totales: La totalidad de los Ingresos de libre disposición, las Transferencias federales etiquetadas y el Financiamiento Neto;
+XXVIII. Ingresos totales: La totalidad de los Ingresos de libre disposición, las Transferencias federales etiquetadas y el Financiamiento Neto;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Instituciones Financieras: Instituciones de crédito, sociedades financieras de objeto múltiple, casas de bolsa, almacenes generales de depósito, uniones de crédito, instituciones de seguros, sociedades mutualistas de seguros, sociedades cooperativas de ahorro y préstamo, sociedades financieras populares y sociedades financieras comunitarias y cualquiera otra sociedad autorizada por la Secretaría de Hacienda y Crédito Público o por cualesquiera de las Comisiones Nacionales para organizarse y operar como tales, siempre y cuando la normatividad que les resulte aplicable no les prohíba el otorgamiento de créditos;
+XXIX. Instituciones Financieras: Instituciones de crédito, sociedades financieras de objeto múltiple, casas de bolsa, almacenes generales de depósito, uniones de crédito, instituciones de seguros, sociedades mutualistas de seguros, sociedades cooperativas de ahorro y préstamo, sociedades financieras populares y sociedades financieras comunitarias y cualquiera otra sociedad autorizada por la Secretaría de Hacienda y Crédito Público o por cualesquiera de las Comisiones Nacionales para organizarse y operar como tales, siempre y cuando la normatividad que les resulte aplicable no les prohíba el otorgamiento de créditos;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Instituto de Catastro: El Instituto de Catastro del Estado;
+XXX. Instituto de Catastro: El Instituto de Catastro del Estado;
+
+XXXI. Inversión pública productiva: Toda erogación por la cual se genere, directa o indirectamente, un beneficio social, y adicionalmente, cuya finalidad específica sea:
+
+(i) la construcción, mejoramiento, rehabilitación y/o reposición de bienes de dominio público;
+
+(ii) la adquisición de bienes asociados al equipamiento de dichos bienes de dominio público, comprendidos de manera limitativa en los conceptos de mobiliario y equipo de administración, mobiliario y equipo educacional, equipo médico e instrumental médico y de laboratorio, equipo de defensa y seguridad, y maquinaria, de acuerdo al clasificador por objeto de gasto emitido por el Consejo Nacional de Armonización Contable, o
+
+(iii) la adquisición de bienes para la prestación de un servicio público específico, comprendidos de manera limitativa en los conceptos de vehículos de transporte público, terrenos y edificios no residenciales, de acuerdo al clasificador por objeto de gasto emitido por el Consejo Nacional de Armonización Contable;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Inversión pública productiva: Toda erogación por la cual se genere, directa o indirectamente, un beneficio social, y adicionalmente, cuya finalidad específica sea: (i) la construcción, mejoramiento, rehabilitación y/o reposición de bienes de dominio público; (ii) la adquisición de bienes asociados al equipamiento de dichos bienes de dominio público, comprendidos de manera limitativa en los conceptos de mobiliario y equipo de administración, mobiliario y equipo educacional, equipo médico e instrumental médico y de laboratorio, equipo de defensa y seguridad, y maquinaria, de acuerdo al clasificador por objeto de gasto emitido por el Consejo Nacional de Armonización Contable, o (iii) la adquisición de bienes para la prestación de un servicio público específico, comprendidos de manera limitativa en los conceptos de vehículos de transporte público, terrenos y edificios no residenciales, de acuerdo al clasificador por objeto de gasto emitido por el Consejo Nacional de Armonización Contable;
+XXXII. Magistrado: Magistrado Presidente de la Sala competente del Tribunal Superior del Poder Judicial;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Magistrado: Magistrado Presidente de la Sala competente del Tribunal Superior del Poder Judicial;
+XXXIII. Municipios: Los municipios del Estado de Tlaxcala;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Municipios: Los municipios del Estado de Tlaxcala;
+XXXIV. Notificador-Ejecutor: La persona facultada para notificar los actos y resoluciones de las autoridades fiscales, así como de practicar las diligencias inherentes al procedimiento administrativo de ejecución;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Notificador-Ejecutor: La persona facultada para notificar los actos y resoluciones de las autoridades fiscales, así como de practicar las diligencias inherentes al procedimiento administrativo de ejecución;
+XXXV. Órgano de Fiscalización: El Órgano de Fiscalización Superior del Estado de Tlaxcala;
+
+*ADICIONADA, P.O. 07 DE DICIEMBRE DE 2026*
+
+XXXV Bis. Órgano Interno de Control: Instancia de la SAyBG o de los Entes Públicos, encargada de prevenir, investigar y sancionar faltas administrativas en el ejercicio del gasto público;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Órgano de Fiscalización: El Órgano de Fiscalización Superior del Estado de Tlaxcala;
+XXXVI. Percepciones extraordinarias: Los estímulos, reconocimientos, recompensas, incentivos, y pagos equivalentes a los mismos, que se otorgan de manera excepcional a los servidores públicos, condicionados al cumplimiento de compromisos de resultados sujetos a evaluación; así como el pago de horas de trabajo extraordinarias y demás asignaciones de carácter excepcional autorizadas en los términos de las disposiciones aplicables. Las percepciones extraordinarias no constituyen un ingreso fijo, regular ni permanente, ya que su otorgamiento se encuentra sujeto a requisitos y condiciones variables. Dichos conceptos de pago en ningún caso podrán formar parte integrante de la base de cálculo para efectos de indemnización o liquidación o de prestaciones de seguridad social;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Percepciones extraordinarias: Los estímulos, reconocimientos, recompensas, incentivos, y pagos equivalentes a los mismos, que se otorgan de manera excepcional a los servidores públicos, condicionados al cumplimiento de compromisos de resultados sujetos a evaluación; así como el pago de horas de trabajo extraordinarias y demás asignaciones de carácter excepcional autorizadas en los términos de las disposiciones aplicables. Las percepciones extraordinarias no constituyen un ingreso fijo, regular ni permanente, ya que su otorgamiento se encuentra sujeto a requisitos y condiciones variables. Dichos conceptos de pago en ningún caso podrán formar parte integrante de la base de cálculo para efectos de indemnización o liquidación o de prestaciones de seguridad social;
+XXXVII. Percepciones ordinarias: Los pagos por sueldos y salarios, conforme a los tabuladores autorizados y las respectivas prestaciones, que se cubren a los servidores públicos de manera regular como contraprestación por el desempeño de sus labores cotidianas en los Entes Públicos, así como los montos correspondientes a los incrementos a las remuneraciones que, en su caso, se hayan aprobado para el ejercicio fiscal;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Percepciones ordinarias: Los pagos por sueldos y salarios, conforme a los tabuladores autorizados y las respectivas prestaciones, que se cubren a los servidores públicos de manera regular como contraprestación por el desempeño de sus labores cotidianas en los Entes Públicos, así como los montos correspondientes a los incrementos a las remuneraciones que, en su caso, se hayan aprobado para el ejercicio fiscal;
+XXXVIII. Perspectiva de Género: Es una visión científica, analítica y política sobre las mujeres y los hombres. Se propone eliminar las causas de la opresión de género como la desigualdad, la injusticia y la jerarquización de las personas basada en el género. Promueve la igualdad entre los géneros a través de la equidad, el adelanto y el bienestar de las mujeres; contribuye a construir una sociedad en donde las mujeres y los hombres tengan el mismo valor, la igualdad de derechos y oportunidades para acceder a los recursos económicos y a la representación política y social en los ámbitos de toma de decisiones;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Perspectiva de Género: Es una visión científica, analítica y política sobre las mujeres y los hombres. Se propone eliminar las causas de la opresión de género como la desigualdad, la injusticia y la jerarquización de las personas basada en el género. Promueve la igualdad entre los géneros a través de la equidad, el adelanto y el bienestar de las mujeres; contribuye a construir una sociedad en donde las mujeres y los hombres tengan el mismo valor, la igualdad de derechos y oportunidades para acceder a los recursos económicos y a la representación política y social en los ámbitos de toma de decisiones;
+XXXIX. Presupuestos Públicos con Perspectiva de Género: Son aquellos presupuestos que son planteados a partir de valorar el impacto diferenciado que tiene en el ejercicio del gasto sobre mujeres y hombres, sus necesidades y demandas;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Presupuestos Públicos con Perspectiva de Género: Son aquellos presupuestos que son planteados a partir de valorar el impacto diferenciado que tiene en el ejercicio del gasto sobre mujeres y hombres, sus necesidades y demandas;
+XL. Políticas Públicas con Perspectiva de Género: Conjunto de Políticas orientadas y dirigidas a asegurar los principios y derechos consagrados en la Ley, para abatir las desigualdades de género y garantizar el ejercicio pleno de los derechos humanos de las mujeres y las niñas;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Políticas Públicas con Perspectiva de Género: Conjunto de Políticas orientadas y dirigidas a asegurar los principios y derechos consagrados en la Ley, para abatir las desigualdades de género y garantizar el ejercicio pleno de los derechos humanos de las mujeres y las niñas;
+XLI. Sala: Sala competente del Poder Judicial;
+
+*ADICIONADA, P.O. 07 DE DICIEMBRE DE 2026*
+
+XLI Bis. SAyBG: La Secretaría Anticorrupción y Buen Gobierno;
+
+*REFORMADA, P.O. 07 DE DICIEMBRE DE 2026*
+
+XLII. Secretaría: La Secretaría de Finanzas del Estado de Tlaxcala;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Sala: Sala competente del Poder Judicial;
+XLIII. Sistema de Alertas: La publicación hecha por la Secretaría de Hacienda y Crédito Público, sobre los indicadores de endeudamiento de los Entes Públicos;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Secretaría: La Secretaría (sic) Finanzas del Estado de Tlaxcala;
+XLIV. Tesorerías: Las tesorerías municipales;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Sistema de Alertas: La publicación hecha por la Secretaría de Hacienda y Crédito Público, sobre los indicadores de endeudamiento de los Entes Públicos;
+XLV. Transferencias federales etiquetadas: Los recursos que se reciben de la Federación, destinados a un fin específico, entre los cuales se encuentran las aportaciones federales a que se refiere el Capítulo V de la Ley de Coordinación Fiscal, la cuota social y la aportación solidaria federal previstas en el Título Tercero Bis de la Ley General de Salud, los subsidios, convenios de reasignación y demás recursos con destino específico que se otorguen en términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y el Presupuesto de Egresos de la Federación;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Tesorerías: Las tesorerías municipales;
+XLVI. Transversalidad: Es el proceso que permite garantizar la incorporación de la perspectiva de género con el objetivo de valorar las implicaciones que tiene para las mujeres y los hombres cualquier acción que se programe, tratándose de legislación, políticas públicas, actividades administrativas, económicas y culturales en las instituciones públicas y privadas;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Transferencias federales etiquetadas: Los recursos que se reciben de la Federación, destinados a un fin específico, entre los cuales se encuentran las aportaciones federales a que se refiere el Capítulo V de la Ley de Coordinación Fiscal, la cuota social y la aportación solidaria federal previstas en el Título Tercero Bis de la Ley General de Salud, los subsidios, convenios de reasignación y demás recursos con destino específico que se otorguen en términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y el Presupuesto de Egresos de la Federación;
+XLVII. Tribunal: Tribunal Superior de Justicia;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Transversalidad: Es el proceso que permite garantizar la incorporación de la perspectiva de género con el objetivo de valorar las implicaciones que tiene para las mujeres y los hombres cualquier acción que se programe, tratándose de legislación, políticas públicas, actividades administrativas, económicas y culturales en las instituciones públicas y privadas;
-
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
-
-Tribunal: Tribunal Superior de Justicia;
-
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
-
-UMA: La Unidad de Medida y Actualización, que se utiliza como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales y en la Legislación del Estado de Tlaxcala, así como en las disposiciones jurídicas que emanen de dichas leyes, y
+XLVIII. UMA: La Unidad de Medida y Actualización, que se utiliza como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales y en la Legislación del Estado de Tlaxcala, así como en las disposiciones jurídicas que emanen de dichas leyes, y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 18 DE DICIEMBRE DE 2024*
 
-Visitador: La persona designada por las autoridades fiscales para la práctica de diligencias relacionadas con las facultades de comprobación.
+XLIX. Visitador: La persona designada por las autoridades fiscales para la práctica de diligencias relacionadas con las facultades de comprobación.
+
+*REPUBLICADO PRIMER PÁRRAFO, P.O. 16 DE NOVIEMBRE DE 2016*
 
 ###### Artículo 3.
 
@@ -275,13 +295,13 @@ Son autoridades fiscales para los efectos de este código:
 
 *REFORMADA, P.O. 29 DE NOVIEMBRE DE 2023*
 
-En el ámbito estatal: El Gobernador, el Secretario de Finanzas, el titular y los Coordinadores de la Dirección de Ingresos y Fiscalización, el Director Jurídico y los jefes de las oficinas recaudadoras, adscritos a la Secretaría de Finanzas;
+I. En el ámbito estatal: El Gobernador, el Secretario de Finanzas, el titular y los Coordinadores de la Dirección de Ingresos y Fiscalización, el Director Jurídico y los jefes de las oficinas recaudadoras, adscritos a la Secretaría de Finanzas;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-En el ámbito municipal: El Presidente y Tesorero, y
+II. En el ámbito municipal: El Presidente y Tesorero, y
 
-Los titulares principales de los organismos públicos descentralizados, cuando por disposición de este código o de otras disposiciones legales, tengan encomendada la recaudación de alguna contribución específica.
+III. Los titulares principales de los organismos públicos descentralizados, cuando por disposición de este código o de otras disposiciones legales, tengan encomendada la recaudación de alguna contribución específica.
 
 Las autoridades fiscales del ámbito municipal podrán convenir con las autoridades a las que se refiere la fracción I de este artículo, la facultad económico coactiva que establece este código respecto de las contribuciones municipales.
 
@@ -307,15 +327,15 @@ Las personas físicas y morales están obligadas a contribuir, de manera proporc
 
 Las personas morales a que se refiere este código son:
 
-La Federación, el Estado y los municipios;
+I. La Federación, el Estado y los municipios;
 
-Los organismos públicos descentralizados, las empresas de participación estatal o municipal y los fideicomisos públicos;
+II. Los organismos públicos descentralizados, las empresas de participación estatal o municipal y los fideicomisos públicos;
 
-Las sociedades, asociaciones mercantiles y los fideicomisos privados;
+III. Las sociedades, asociaciones mercantiles y los fideicomisos privados;
 
-Las sociedades y asociaciones civiles, y
+IV. Las sociedades y asociaciones civiles, y
 
-Las demás corporaciones de carácter público o privado que se constituyan conforme a la ley, que no se encuentren comprendidas en las anteriores.
+V. Las demás corporaciones de carácter público o privado que se constituyan conforme a la ley, que no se encuentren comprendidas en las anteriores.
 
 ###### Artículo 9.
 
@@ -339,9 +359,9 @@ El pago de los derechos que establece este Código deberá hacerse por el contri
 
 Son contribuciones especiales, las prestaciones y contraprestaciones legalmente obligatorias que se establecen a cargo de:
 
-Quienes independientemente de la utilidad general o colectiva, obtengan beneficios económicos diferenciales o particulares derivados de la planificación o la realización de obras públicas o por el establecimiento o ampliación de servicios públicos, y
+I. Quienes independientemente de la utilidad general o colectiva, obtengan beneficios económicos diferenciales o particulares derivados de la planificación o la realización de obras públicas o por el establecimiento o ampliación de servicios públicos, y
 
-Quienes dañen o deterioren bienes de dominio público y privado del Estado o los municipios, que se determinarán de acuerdo a la cuantificación de los daños causados y con independencia de las demás responsabilidades en que se incurra.
+II. Quienes dañen o deterioren bienes de dominio público y privado del Estado o los municipios, que se determinarán de acuerdo a la cuantificación de los daños causados y con independencia de las demás responsabilidades en que se incurra.
 
 ###### Artículo 13.
 
@@ -437,13 +457,13 @@ Las oficinas e instituciones de crédito autorizadas por la Secretaría o las te
 
 Las promociones de los contribuyentes para las que no exista formato específico, deberán presentarse mediante escrito, por duplicado, el cual deberá cumplir cuando menos con los requisitos siguientes:
 
-La autoridad a la que va dirigida;
+I. La autoridad a la que va dirigida;
 
-El nombre, denominación o razón social de quien formula la promoción correspondiente, y en su caso, su Registro Federal de Contribuyentes;
+II. El nombre, denominación o razón social de quien formula la promoción correspondiente, y en su caso, su Registro Federal de Contribuyentes;
 
-El domicilio para oír y recibir notificaciones;
+III. El domicilio para oír y recibir notificaciones;
 
-Los hechos, razones y fundamentos, en que se sustente la misma, acompañando los documentos que resulten necesarios para acreditar las circunstancias señaladas en la promoción.
+IV. Los hechos, razones y fundamentos, en que se sustente la misma, acompañando los documentos que resulten necesarios para acreditar las circunstancias señaladas en la promoción.
 
 La autoridad que conozca de la promoción podrá requerir de manera fundada y motivada al promovente la presentación de determinado documento o el cumplimiento de algún otro requisito que resulte indispensable para su resolución.
 
@@ -451,11 +471,11 @@ La autoridad que conozca de la promoción podrá requerir de manera fundada y mo
 
 Los plazos para efectos fiscales se sujetarán a lo dispuesto en este artículo:
 
-Se computarán sólo los días hábiles;
+I. Se computarán sólo los días hábiles;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2024*
 
-No se considerarán días hábiles los sábados, domingos y las fechas siguientes: uno de enero; treinta y uno de agosto de cada seis años, cuando corresponda a la transmisión del Poder Ejecutivo Estatal o de cada tres años cuando corresponda a la transmisión del poder de los ayuntamientos; el primer lunes de febrero en conmemoración del cinco de febrero; el tercer lunes de marzo en conmemoración del veintiuno de marzo; uno y cinco de mayo; dieciséis de septiembre; el tercer lunes de noviembre en conmemoración del veinte de noviembre; uno de octubre de cada seis años, cuando corresponda a la transmisión del Poder Ejecutivo Federal y veinticinco de diciembre;
+II. No se considerarán días hábiles los sábados, domingos y las fechas siguientes: uno de enero; treinta y uno de agosto de cada seis años, cuando corresponda a la transmisión del Poder Ejecutivo Estatal o de cada tres años cuando corresponda a la transmisión del poder de los ayuntamientos; el primer lunes de febrero en conmemoración del cinco de febrero; el tercer lunes de marzo en conmemoración del veintiuno de marzo; uno y cinco de mayo; dieciséis de septiembre; el tercer lunes de noviembre en conmemoración del veinte de noviembre; uno de octubre de cada seis años, cuando corresponda a la transmisión del Poder Ejecutivo Federal y veinticinco de diciembre;
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2021*
 
@@ -463,11 +483,11 @@ Tampoco se consideran días hábiles, las vacaciones generales de las autoridade
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Las autoridades fiscales podrán habilitar, por acuerdo escrito, horas o días inhábiles para la práctica de visitas domiciliarias, verificaciones a establecimientos, intervenciones, actos del procedimiento administrativo de ejecución, de notificaciones y de embargos precautorios, cuando la persona con quien se va a practicar la diligencia realice las actividades por las que deba pagar contribuciones en días u horas inhábiles, o existan elementos de convicción que presuman que el contribuyente pueda encontrarse en esos días y horas, y
+III. Las autoridades fiscales podrán habilitar, por acuerdo escrito, horas o días inhábiles para la práctica de visitas domiciliarias, verificaciones a establecimientos, intervenciones, actos del procedimiento administrativo de ejecución, de notificaciones y de embargos precautorios, cuando la persona con quien se va a practicar la diligencia realice las actividades por las que deba pagar contribuciones en días u horas inhábiles, o existan elementos de convicción que presuman que el contribuyente pueda encontrarse en esos días y horas, y
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-La práctica de diligencias y actuaciones deberán efectuarse en días y horas hábiles. Son horas hábiles las comprendidas entre las siete y las dieciocho horas. No obstante lo anterior, una diligencia iniciada en horas hábiles podrá concluir en hora inhábil, sin afectar su validez.
+IV. La práctica de diligencias y actuaciones deberán efectuarse en días y horas hábiles. Son horas hábiles las comprendidas entre las siete y las dieciocho horas. No obstante lo anterior, una diligencia iniciada en horas hábiles podrá concluir en hora inhábil, sin afectar su validez.
 
 Cuando los plazos se fijen por mes o por año, sin especificar que sean de calendario, se entenderá que en el primer caso, concluye el mismo día del mes de calendario posterior a aquél en que se inició y, en el segundo, el término vencerá el mismo día del año de calendario siguiente, a aquél en que se inició.
 
@@ -493,23 +513,23 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE T
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 7 DE DICIEMBRE DE 2009*
 
-Constar por escrito en documento impreso o digital; Tratándose de actos administrativos que consten en documentos digitales y deban ser notificados personalmente, deberán transmitirse codificados a los destinatarios;
+I. Constar por escrito en documento impreso o digital; Tratándose de actos administrativos que consten en documentos digitales y deban ser notificados personalmente, deberán transmitirse codificados a los destinatarios;
 
-Señalar la autoridad que lo emite;
+II. Señalar la autoridad que lo emite;
 
-Estar fundado y motivado y expresar la resolución, objeto o propósito de que se trate;
+III. Estar fundado y motivado y expresar la resolución, objeto o propósito de que se trate;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Ostentar la firma del funcionario competente;
+IV. Ostentar la firma del funcionario competente;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 18 DE DICIEMBRE DE 2024*
 
-Señalar lugar y fecha de emisión, y
+V. Señalar lugar y fecha de emisión, y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 18 DE DICIEMBRE DE 2024*
 
-El nombre o nombres de las personas a las que vaya dirigido. Cuando se ignore el nombre de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación.
+VI. El nombre o nombres de las personas a las que vaya dirigido. Cuando se ignore el nombre de la persona a la que va dirigido, se señalarán los datos suficientes que permitan su identificación.
 
 Si se trata de resoluciones administrativas que determinen la responsabilidad solidaria se señalará, además, la causa legal de la responsabilidad.
 
@@ -541,9 +561,9 @@ De acuerdo a lo establecido en el artículo anterior, el contribuyente contará 
 
 Cuando las personas obligadas a presentar declaraciones, solicitudes o avisos, así como refrendar licencias y demás documentos en general, no lo hagan dentro de los plazos señalados o de conformidad con las disposiciones fiscales, las autoridades exigirán la presentación del documento o la información respectiva, procediendo de la forma siguiente:
 
-Imponer la multa que corresponda en los términos de este Código y requerir hasta en tres ocasiones la presentación de la información omitida, otorgando al contribuyente un plazo de quince días para el cumplimiento de cada requerimiento. Si no se atienden los requerimientos, se impondrán las multas correspondientes que, tratándose de declaraciones, será una multa por cada obligación omitida. La autoridad, después del tercer requerimiento respecto de la misma obligación, podrá aplicar lo dispuesto en la siguiente fracción, y
+I. Imponer la multa que corresponda en los términos de este Código y requerir hasta en tres ocasiones la presentación de la información omitida, otorgando al contribuyente un plazo de quince días para el cumplimiento de cada requerimiento. Si no se atienden los requerimientos, se impondrán las multas correspondientes que, tratándose de declaraciones, será una multa por cada obligación omitida. La autoridad, después del tercer requerimiento respecto de la misma obligación, podrá aplicar lo dispuesto en la siguiente fracción, y
 
-Tratándose de la omisión en la presentación de una declaración periódica para el pago de contribuciones, una vez realizadas las acciones previstas en la fracción anterior, podrán hacer efectiva al contribuyente o al responsable solidario que haya incurrido en la omisión, una cantidad igual al monto mayor que hubiera determinado a su cargo en cualquiera de las seis últimas declaraciones de la contribución de que se trate. Esta cantidad a pagar no libera a los obligados de presentar la declaración omitida.
+II. Tratándose de la omisión en la presentación de una declaración periódica para el pago de contribuciones, una vez realizadas las acciones previstas en la fracción anterior, podrán hacer efectiva al contribuyente o al responsable solidario que haya incurrido en la omisión, una cantidad igual al monto mayor que hubiera determinado a su cargo en cualquiera de las seis últimas declaraciones de la contribución de que se trate. Esta cantidad a pagar no libera a los obligados de presentar la declaración omitida.
 
 Cuando la omisión sea de una declaración de las que se conozca de manera fehaciente la cantidad a la que le es aplicable la tasa o cuota respectiva, la autoridad fiscal podrá hacer efectiva al contribuyente, una cantidad igual a la contribución que a éste corresponda determinar, sin que el pago lo libere de presentar la declaración omitida.
 
@@ -597,23 +617,23 @@ Para efectos fiscales se considerará domicilio de las personas físicas o moral
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-El lugar o lugares en que realicen actividades que generen obligaciones fiscales. Tratándose de servidores públicos, se considera como domicilio el lugar donde desempeñen sus funciones;
+I. El lugar o lugares en que realicen actividades que generen obligaciones fiscales. Tratándose de servidores públicos, se considera como domicilio el lugar donde desempeñen sus funciones;
 
-El lugar en que se realice el hecho generador de la obligación fiscal, cuando las actividades no se realicen en forma habitual;
+II. El lugar en que se realice el hecho generador de la obligación fiscal, cuando las actividades no se realicen en forma habitual;
 
-Si se trata de sucursales, agencias o depósitos cuya matriz no se encuentre en el Estado o Municipio de que se trate, el lugar donde se establezcan, pero si varias dependen de una misma negociación, deberán señalar a una de ellas para que haga las veces de casa matriz y de no hacerlo en un plazo de quince días a partir de la fecha en que presenten su aviso de iniciación de operaciones, la Secretaría o la Tesorería lo determinará, en su caso;
-
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
-
-Tratándose de personas físicas o morales residentes fuera del Estado, que realicen actividades gravadas dentro del territorio del mismo, a través de representantes, se considerará como su domicilio el del representante;
+III. Si se trata de sucursales, agencias o depósitos cuya matriz no se encuentre en el Estado o Municipio de que se trate, el lugar donde se establezcan, pero si varias dependen de una misma negociación, deberán señalar a una de ellas para que haga las veces de casa matriz y de no hacerlo en un plazo de quince días a partir de la fecha en que presenten su aviso de iniciación de operaciones, la Secretaría o la Tesorería lo determinará, en su caso;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Independientemente de lo previsto en las fracciones anteriores, la autoridad fiscal podrá considerar como domicilio fiscal, el que señalen las personas físicas o morales ante la propia autoridad fiscal. En el caso de las personas físicas, que no cuenten con un local se considerará que su casa habitación es su domicilio fiscal. En ningún caso se podrá señalar domicilio fuera del territorio del estado o del municipio de que se trate, para efectos de cumplir obligaciones fiscales, y
+IV. Tratándose de personas físicas o morales residentes fuera del Estado, que realicen actividades gravadas dentro del territorio del mismo, a través de representantes, se considerará como su domicilio el del representante;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Cuando los contribuyentes no hayan designado o manifestado un domicilio fiscal estando obligados a ello, o hubieran designado como domicilio fiscal un lugar distinto al que les corresponda o cuando hayan manifestado un domicilio ficticio, las autoridades fiscales podrán practicar diligencias en cualquier lugar en que los contribuyentes realicen su actividad preponderante o en el lugar que manifieste el contribuyente ante las autoridades fiscales federales, siempre que este último se encuentre dentro de la circunscripción territorial del Estado.
+V. Independientemente de lo previsto en las fracciones anteriores, la autoridad fiscal podrá considerar como domicilio fiscal, el que señalen las personas físicas o morales ante la propia autoridad fiscal. En el caso de las personas físicas, que no cuenten con un local se considerará que su casa habitación es su domicilio fiscal. En ningún caso se podrá señalar domicilio fuera del territorio del estado o del municipio de que se trate, para efectos de cumplir obligaciones fiscales, y
+
+*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
+
+VI. Cuando los contribuyentes no hayan designado o manifestado un domicilio fiscal estando obligados a ello, o hubieran designado como domicilio fiscal un lugar distinto al que les corresponda o cuando hayan manifestado un domicilio ficticio, las autoridades fiscales podrán practicar diligencias en cualquier lugar en que los contribuyentes realicen su actividad preponderante o en el lugar que manifieste el contribuyente ante las autoridades fiscales federales, siempre que este último se encuentre dentro de la circunscripción territorial del Estado.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2007*
 
@@ -627,37 +647,37 @@ El aviso de cambio de domicilio fiscal deberá presentarse dentro del mes siguie
 
 Son responsables solidarios del pago de créditos fiscales:
 
-Las personas que manifiesten expresamente su voluntad de asumir responsabilidad solidaria;
+I. Las personas que manifiesten expresamente su voluntad de asumir responsabilidad solidaria;
 
-Los retenedores y las personas a quienes la ley imponga la obligación de recaudar contribuciones, hasta por el importe de las mismas;
+II. Los retenedores y las personas a quienes la ley imponga la obligación de recaudar contribuciones, hasta por el importe de las mismas;
 
-Los adquirentes de bienes muebles, negociaciones o inmuebles respecto de las contribuciones que hayan omitido los enajenantes de los mismos o que se hubieren causado en la negociación, cuando pertenecía a otra persona, hasta por el valor de la propia negociación o del bien;
+III. Los adquirentes de bienes muebles, negociaciones o inmuebles respecto de las contribuciones que hayan omitido los enajenantes de los mismos o que se hubieren causado en la negociación, cuando pertenecía a otra persona, hasta por el valor de la propia negociación o del bien;
 
-Los tutores y quienes ejerzan la patria potestad, respecto de las contribuciones a cargo de su representado;
+IV. Los tutores y quienes ejerzan la patria potestad, respecto de las contribuciones a cargo de su representado;
 
-Los mandatarios, albaceas y demás representantes legales, por los créditos fiscales cuyo pago haya sido omitido por sus mandantes o representados;
+V. Los mandatarios, albaceas y demás representantes legales, por los créditos fiscales cuyo pago haya sido omitido por sus mandantes o representados;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-Los servidores públicos, notarios y corredores que autoricen algún acto jurídico, expidan testimonios o den trámite a algún documento en que se consignen actos, convenios, contratos u operaciones, si no se cercioran de que se han cubierto los impuestos o derechos respectivos, o no den cumplimiento a las disposiciones correspondientes que regulen el pago de gravámenes;
+VI. Los servidores públicos, notarios y corredores que autoricen algún acto jurídico, expidan testimonios o den trámite a algún documento en que se consignen actos, convenios, contratos u operaciones, si no se cercioran de que se han cubierto los impuestos o derechos respectivos, o no den cumplimiento a las disposiciones correspondientes que regulen el pago de gravámenes;
 
-Los herederos, legatarios o donatarios, respecto de los créditos fiscales causados con relación a los bienes que les hubieren sido heredados, legados o donados, hasta por el monto del valor de los mismos;
+VII. Los herederos, legatarios o donatarios, respecto de los créditos fiscales causados con relación a los bienes que les hubieren sido heredados, legados o donados, hasta por el monto del valor de los mismos;
 
-Los socios, accionistas, liquidadores, síndicos, administradores, directores, gerentes o quienes ejerzan esas funciones, independientemente del nombre que reciban, en las sociedades civiles y mercantiles, en la parte del crédito fiscal que no se garantice con los bienes de la sociedad, durante el período de su gestión o participación en la sociedad, de acuerdo a lo que establezcan las leyes civiles y mercantiles, y
+VIII. Los socios, accionistas, liquidadores, síndicos, administradores, directores, gerentes o quienes ejerzan esas funciones, independientemente del nombre que reciban, en las sociedades civiles y mercantiles, en la parte del crédito fiscal que no se garantice con los bienes de la sociedad, durante el período de su gestión o participación en la sociedad, de acuerdo a lo que establezcan las leyes civiles y mercantiles, y
 
-Los terceros que para garantizar el interés fiscal constituyan depósito, prenda o hipoteca o permitan el secuestro de bienes, hasta por el valor de los dados en garantía, sin que en ningún caso su responsabilidad exceda del monto del interés garantizado;
+IX. Los terceros que para garantizar el interés fiscal constituyan depósito, prenda o hipoteca o permitan el secuestro de bienes, hasta por el valor de los dados en garantía, sin que en ningún caso su responsabilidad exceda del monto del interés garantizado;
 
 *ADICIONADA, P.O. 24 DE DICIEMBRE DE 2003*
 
-Los encargados o quienes se beneficien directamente con la organización de un espectáculo público.
+X. Los encargados o quienes se beneficien directamente con la organización de un espectáculo público.
 
 ###### Artículo 30.
 
 El Gobernador o los ayuntamientos, según corresponda, mediante resoluciones de carácter general podrán:
 
-Condonar, subsidiar o eximir total o parcialmente, del pago de contribuciones, aprovechamientos o sus accesorios, por causas de fuerza mayor o cuando se afecte la situación económica de algún municipio o región del Estado, y
+I. Condonar, subsidiar o eximir total o parcialmente, del pago de contribuciones, aprovechamientos o sus accesorios, por causas de fuerza mayor o cuando se afecte la situación económica de algún municipio o región del Estado, y
 
-Dictar las medidas necesarias para facilitar el cumplimiento de las obligaciones fiscales y para propiciar el fortalecimiento de alguna rama productiva.
+II. Dictar las medidas necesarias para facilitar el cumplimiento de las obligaciones fiscales y para propiciar el fortalecimiento de alguna rama productiva.
 
 ###### Artículo 31.
 
@@ -669,9 +689,9 @@ La Secretaría y los presidentes municipales en sus respectivas competencias pod
 
 El crédito fiscal podrá ser exigible de manera inmediata y, en consecuencia, cesará la autorización de pago diferido o en parcialidades, cuando el contribuyente no cumpla con cualesquiera de los pagos que se le hubieren autorizado en la fecha establecida en la autorización o dentro del plazo concedido o cuando el contribuyente incurra en alguna de las causas siguientes:
 
-Cambie su domicilio fiscal sin dar aviso a la autoridad fiscal que otorgó la autorización, y
+I. Cambie su domicilio fiscal sin dar aviso a la autoridad fiscal que otorgó la autorización, y
 
-No garantice o resulte insuficiente la garantía del interés fiscal.
+II. No garantice o resulte insuficiente la garantía del interés fiscal.
 
 ##### Sección Segunda · Pago de Contribuciones y Créditos Fiscales
 
@@ -731,17 +751,17 @@ La falta de pago de los créditos fiscales y sus accesorios hará que sean exigi
 
 Las autoridades fiscales, a petición de los contribuyentes, podrán autorizar el pago a plazos, ya sea en parcialidades o diferido, de las contribuciones omitidas y de sus accesorios sin que dicho plazo exceda de doce meses para pago diferido y de hasta treinta y seis meses para pago en parcialidades, siempre y cuando los contribuyentes:
 
-Presenten la solicitud por escrito.
+I. Presenten la solicitud por escrito.
 
-Realice el pago inicial correspondiente al 20% del monto total del crédito fiscal al momento de la solicitud de autorización del pago a plazos.
+II. Realice el pago inicial correspondiente al 20% del monto total del crédito fiscal al momento de la solicitud de autorización del pago a plazos.
 
 El monto total del crédito fiscal se integrará por la suma de los conceptos siguientes:
 
-El monto de las contribuciones omitidas actualizado desde el mes en que se debieron pagar y hasta aquél en que se solicite la autorización;
+a) El monto de las contribuciones omitidas actualizado desde el mes en que se debieron pagar y hasta aquél en que se solicite la autorización;
 
-Las multas que correspondan actualizadas desde el mes en que se debieron pagar y hasta aquél en que se solicite la autorización, e
+b) Las multas que correspondan actualizadas desde el mes en que se debieron pagar y hasta aquél en que se solicite la autorización, e
 
-Los accesorios distintos de las multas que tenga a su cargo el contribuyente a la fecha en que solicite la autorización.
+c) Los accesorios distintos de las multas que tenga a su cargo el contribuyente a la fecha en que solicite la autorización.
 
 ###### Artículo 39 Bis.
 
@@ -749,11 +769,11 @@ Los accesorios distintos de las multas que tenga a su cargo el contribuyente a l
 
 Las autoridades fiscales, a petición de los contribuyentes que corrijan su situación fiscal durante cualquier etapa dentro del ejercicio de facultades de comprobación y hasta antes de que se emita la resolución que determine el crédito fiscal, podrán autorizar el pago a plazos de las contribuciones omitidas y de sus accesorios, ya sea en forma diferida o en parcialidades, en condiciones distintas a las previstas en el artículo que antecede, cuando el 40% del monto del adeudo a corregir informado por la autoridad durante el ejercicio de las facultades de comprobación represente más de la utilidad fiscal del último ejercicio fiscal en que haya tenido utilidad fiscal, para lo cual se deberá seguir el siguiente procedimiento:
 
-El contribuyente presentará la solicitud, así como un proyecto de pagos estableciendo fechas y montos concretos;
+I. El contribuyente presentará la solicitud, así como un proyecto de pagos estableciendo fechas y montos concretos;
 
-La autoridad, una vez recibida la solicitud y el proyecto de pagos procederá a efectuar la valoración y emitirá una resolución de aceptación o negación de la propuesta de pagos, según corresponda, dentro del plazo de quince días contados a partir del día siguiente a aquel en que se recibió la solicitud;
+II. La autoridad, una vez recibida la solicitud y el proyecto de pagos procederá a efectuar la valoración y emitirá una resolución de aceptación o negación de la propuesta de pagos, según corresponda, dentro del plazo de quince días contados a partir del día siguiente a aquel en que se recibió la solicitud;
 
-Una vez que surta efectos la notificación de la resolución, en caso de que se haya autorizado la propuesta, el contribuyente tendrá la obligación de efectuar los pagos en los montos y las fechas en que se le haya autorizado. En caso de incumplimiento con alguno de dichos pagos, la autoridad procederá a requerir el pago del remanente a través del procedimiento administrativo de ejecución.
+III. Una vez que surta efectos la notificación de la resolución, en caso de que se haya autorizado la propuesta, el contribuyente tendrá la obligación de efectuar los pagos en los montos y las fechas en que se le haya autorizado. En caso de incumplimiento con alguno de dichos pagos, la autoridad procederá a requerir el pago del remanente a través del procedimiento administrativo de ejecución.
 
 En el caso de que en la resolución a que se refiere la fracción anterior se haya negado la autorización del proyecto de pago presentado por el contribuyente, la autoridad fiscal procederá a concluir el ejercicio de facultades de comprobación y emitirá la resolución determinativa de crédito fiscal que corresponda.
 
@@ -763,39 +783,39 @@ En el caso de que en la resolución a que se refiere la fracción anterior se ha
 
 Para los efectos de la autorización a que se refiere el artículo anterior se estará a lo siguiente:
 
-Tratándose de la autorización del pago a plazos en parcialidades, el saldo que se utilizará para el cálculo de las parcialidades será el resultado de disminuir el pago correspondiente al 20% señalado en la fracción II del artículo anterior, del monto total del adeudo a que hace referencia dicha fracción;
+I. Tratándose de la autorización del pago a plazos en parcialidades, el saldo que se utilizará para el cálculo de las parcialidades será el resultado de disminuir el pago correspondiente al 20% señalado en la fracción II del artículo anterior, del monto total del adeudo a que hace referencia dicha fracción;
 
-La primera parcialidad será el resultado de dividir el saldo del adeudo inicial menos el pago señalado en la fracción I.
+II. La primera parcialidad será el resultado de dividir el saldo del adeudo inicial menos el pago señalado en la fracción I.
 
 El monto de cada una de las parcialidades deberá ser igual más el pago correspondiente a los recargos sobre saldos insolutos establecido en la Ley de Ingresos del Estado de Tlaxcala y sus Municipios, y pagadas en forma mensual y sucesiva.
 
 Cuando no se paguen oportunamente los montos de los pagos en las parcialidades autorizadas, el contribuyente estará obligado a pagar recargos y actualizaciones por los pagos extemporáneos sobre el monto total de las parcialidades no cubiertas actualizadas. Para efectos de esta fracción, el saldo del adeudo inicial a la fecha de autorización, se integrará por la suma de los siguientes conceptos:
 
-El monto de las contribuciones omitidas actualizadas;
+a) El monto de las contribuciones omitidas actualizadas;
 
-Las multas actualizadas que correspondan, e
+b) Las multas actualizadas que correspondan, e
 
-Los accesorios distintos de las multas o sanciones que tenga a su cargo el contribuyente.
+c) Los accesorios distintos de las multas o sanciones que tenga a su cargo el contribuyente.
 
-Las autoridades fiscales al autorizar el pago a plazos ya sea en forma diferida o en parcialidades exigirán que se garantice el crédito fiscal, hasta por tres veces su importe total;
+III. Las autoridades fiscales al autorizar el pago a plazos ya sea en forma diferida o en parcialidades exigirán que se garantice el crédito fiscal, hasta por tres veces su importe total;
 
-Quedará revocada la autorización para pagar a plazos en forma diferida o en parcialidades, cuando:
+IV. Quedará revocada la autorización para pagar a plazos en forma diferida o en parcialidades, cuando:
 
-No se otorgue o resulte insuficiente la garantía del crédito fiscal o desaparezca el contribuyente o su representante legal, e
+a) No se otorgue o resulte insuficiente la garantía del crédito fiscal o desaparezca el contribuyente o su representante legal, e
 
-El contribuyente deje de pagar dos o más parcialidades.
+b) El contribuyente deje de pagar dos o más parcialidades.
 
-Los pagos que se hagan en parcialidades se aplicarán en el orden siguiente:
+V. Los pagos que se hagan en parcialidades se aplicarán en el orden siguiente:
 
-Los gastos de ejecución;
+a) Los gastos de ejecución;
 
-Las multas;
+b) Las multas;
 
-Los recargos;
+c) Los recargos;
 
-Los créditos fiscales debidamente actualizados, e
+d) Los créditos fiscales debidamente actualizados, e
 
-La indemnización por cheques devueltos.
+e) La indemnización por cheques devueltos.
 
 Los pagos se aplicarán a cuenta de los adeudos más antiguos.
 
@@ -879,29 +899,29 @@ Procede garantizar el interés fiscal, cuando:
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-El contribuyente interponga algún medio de defensa y solicite la suspensión del procedimiento administrativo de ejecución;
+I. El contribuyente interponga algún medio de defensa y solicite la suspensión del procedimiento administrativo de ejecución;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-Solicite plazo para pagar en forma diferida sus contribuciones o créditos fiscales o para que los mismos sean cubiertos en parcialidades, y
+II. Solicite plazo para pagar en forma diferida sus contribuciones o créditos fiscales o para que los mismos sean cubiertos en parcialidades, y
 
-En los demás casos que este código disponga.
+III. En los demás casos que este código disponga.
 
 ###### Artículo 44.
 
 Los créditos fiscales podrán garantizarse mediante:
 
-Depósito en dinero;
+I. Depósito en dinero;
 
-Prenda o hipoteca;
+II. Prenda o hipoteca;
 
-Póliza de fianza, siempre y cuando se establezca en la misma la renuncia de los beneficios de orden y excusión de la compañía que la expida;
+III. Póliza de fianza, siempre y cuando se establezca en la misma la renuncia de los beneficios de orden y excusión de la compañía que la expida;
 
-Obligación solidaria voluntaria, asumida por un tercero que acredite su solvencia;
+IV. Obligación solidaria voluntaria, asumida por un tercero que acredite su solvencia;
 
-Embargo en la vía administrativa;
+V. Embargo en la vía administrativa;
 
-Los demás medios similares que resulten adecuados, conforme a los criterios que expida la Secretaría o los ayuntamientos, según corresponda, y
+VI. Los demás medios similares que resulten adecuados, conforme a los criterios que expida la Secretaría o los ayuntamientos, según corresponda, y
 
 *REFORMADO [N. DE E. ADICIONADO, ANTES FRACCIÓN VII], P.O. 31 DE DICIEMBRE DE 2007*
 
@@ -925,13 +945,13 @@ Las garantías del interés fiscal se harán efectivas mediante el procedimiento
 
 Será procedente la extinción del crédito fiscal en los casos siguientes:
 
-Por pago;
+I. Por pago;
 
-Por prescripción en los términos de este código;
+II. Por prescripción en los términos de este código;
 
-Cuando quede sin efecto, de manera definitiva, la resolución que haya dado origen al crédito, y
+III. Cuando quede sin efecto, de manera definitiva, la resolución que haya dado origen al crédito, y
 
-En cualquier otro caso en que proceda, en los términos de este código.
+IV. En cualquier otro caso en que proceda, en los términos de este código.
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2013*
 
@@ -945,9 +965,9 @@ La autoridad fiscal podrá cancelar créditos fiscales, por incosteabilidad en e
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Se consideran créditos de cobro incosteable cuando su importe sea menor o equivalente a cinco UMA y cuyo costo de recuperación rebase el 75% del importe del crédito, así como aquellos que estando en el supuesto anterior, no sean liquidados espontáneamente dentro de los sesenta días siguientes a la fecha en que las autoridades fiscales hayan exigido el pago.
+I. Se consideran créditos de cobro incosteable cuando su importe sea menor o equivalente a cinco UMA y cuyo costo de recuperación rebase el 75% del importe del crédito, así como aquellos que estando en el supuesto anterior, no sean liquidados espontáneamente dentro de los sesenta días siguientes a la fecha en que las autoridades fiscales hayan exigido el pago.
 
-Se consideran insolventes los deudores o los responsables solidarios, cuando no tengan bienes embargables para cubrir el crédito o éstos ya se hubieran realizado, o cuando hubieran fallecido sin dejar bienes que puedan ser objeto del procedimiento administrativo de ejecución, previa comprobación de esta circunstancia por las autoridades fiscales.
+II. Se consideran insolventes los deudores o los responsables solidarios, cuando no tengan bienes embargables para cubrir el crédito o éstos ya se hubieran realizado, o cuando hubieran fallecido sin dejar bienes que puedan ser objeto del procedimiento administrativo de ejecución, previa comprobación de esta circunstancia por las autoridades fiscales.
 
 La cancelación de los créditos fiscales se sujetará a las reglas generales que dicte la Secretaría.
 
@@ -963,11 +983,11 @@ El término para la prescripción se interrumpe con cada gestión de cobro que l
 
 Se suspenderá el plazo a que se refiere el primer párrafo de este artículo, cuando el contribuyente:
 
-Hubiera desocupado su domicilio sin presentar el aviso a que se refiere la fracción I del artículo 60 de este Código;
+a) Hubiera desocupado su domicilio sin presentar el aviso a que se refiere la fracción I del artículo 60 de este Código;
 
-Cuando se encuentre como no localizado en su domicilio; e,
+b) Cuando se encuentre como no localizado en su domicilio; e,
 
-Cuando el contribuyente impugne el crédito fiscal a través de cualquiera de los medios de defensa existentes.
+c) Cuando el contribuyente impugne el crédito fiscal a través de cualquiera de los medios de defensa existentes.
 
 El plazo para que se configure la prescripción, en ningún caso, incluyendo cuando este se haya interrumpido, podrá exceder de diez años contados a partir de que el crédito fiscal pudo ser legalmente exigido. En dicho plazo no se computarán los periodos en los que se encontraba suspendido por las causas previstas en este artículo.
 
@@ -977,15 +997,15 @@ Tratándose de créditos fiscales extintos por prescripción, las autoridades fi
 
 El crédito fiscal prescribirá según corresponda:
 
-En el término de diez años en el caso siguiente:
+I. En el término de diez años en el caso siguiente:
 
-Que el interesado no se haya empadronado o registrado;
+a) Que el interesado no se haya empadronado o registrado;
 
-En el término de cinco años en los casos siguientes:
+II. En el término de cinco años en los casos siguientes:
 
-Que el interesado no haya presentado declaraciones de pago, y
+a) Que el interesado no haya presentado declaraciones de pago, y
 
-Que existan hechos constitutivos de delito en materia fiscal.
+b) Que existan hechos constitutivos de delito en materia fiscal.
 
 ###### Artículo 51.
 
@@ -1015,31 +1035,31 @@ No se causarán recargos cuando el contribuyente compense el saldo a su favor ha
 
 Para los efectos fiscales, los avalúos vinculados con las contribuciones establecidas en este código sólo podrán ser practicados, además de la autoridad fiscal, por:
 
-Instituciones de crédito;
+I. Instituciones de crédito;
 
-Sociedades civiles o mercantiles cuyo objeto específico sea la realización de avalúos;
-
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
-
-Corredores públicos;
+II. Sociedades civiles o mercantiles cuyo objeto específico sea la realización de avalúos;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Peritos valuadores debidamente autorizados, y
+III. Corredores públicos;
+
+*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
+
+IV. Peritos valuadores debidamente autorizados, y
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-El Instituto de Catastro.
+V. El Instituto de Catastro.
 
 ###### Artículo 55.
 
 Las instituciones de crédito, así como las sociedades civiles o mercantiles a que se hace mención en el artículo anterior, deberán auxiliarse para la realización de los avalúos, de personas físicas registradas ante la autoridad fiscal, debiendo acreditar ante ella lo siguiente:
 
-Que tengan registro como perito valuador ante la Comisión Nacional Bancaria y de Valores, o que figuren en la lista anual de peritos valuadores de bienes, elaborada por el colegio profesional respectivo, en concordancia con la ley de la materia;
+I. Que tengan registro como perito valuador ante la Comisión Nacional Bancaria y de Valores, o que figuren en la lista anual de peritos valuadores de bienes, elaborada por el colegio profesional respectivo, en concordancia con la ley de la materia;
 
-Que tengan como mínimo una experiencia de dos años en valuación, y
+II. Que tengan como mínimo una experiencia de dos años en valuación, y
 
-Que tengan título profesional en algún ramo relacionado con la materia valuatoria registrado ante la autoridad competente, o que legalmente se encuentren habilitados para ejercer como corredores, y que figuren en la lista anual de peritos autorizados del colegio profesional respectivo.
+III. Que tengan título profesional en algún ramo relacionado con la materia valuatoria registrado ante la autoridad competente, o que legalmente se encuentren habilitados para ejercer como corredores, y que figuren en la lista anual de peritos autorizados del colegio profesional respectivo.
 
 Los corredores públicos deberán acreditar ante la autoridad fiscal, que cumplen con los requisitos de las fracciones II y III de este artículo.
 
@@ -1059,77 +1079,119 @@ Los contribuyentes que celebren ante notarios, jueces, corredores públicos y de
 
 Son derechos de los contribuyentes:
 
-Solicitar por escrito a la autoridad fiscal, la orientación que requieran para el cumplimiento de sus obligaciones fiscales;
+I. Solicitar por escrito a la autoridad fiscal, la orientación que requieran para el cumplimiento de sus obligaciones fiscales;
 
-Obtener la devolución o compensación de las cantidades indebidamente pagadas;
+II. Obtener la devolución o compensación de las cantidades indebidamente pagadas;
 
-Recibir de la autoridad fiscal el comprobante de pago de sus obligaciones fiscales;
+III. Recibir de la autoridad fiscal el comprobante de pago de sus obligaciones fiscales;
 
-Presentar declaraciones complementarias en los términos previstos por este código;
+IV. Presentar declaraciones complementarias en los términos previstos por este código;
 
-Obtener la contestación de las consultas o solicitudes que sobre situaciones reales y concretas, formule ante la autoridad fiscal, la que contará con un plazo de treinta días hábiles para resolver y en caso de no hacerlo, el interesado podrá considerar que la autoridad resolvió negativamente, y
+V. Obtener la contestación de las consultas o solicitudes que sobre situaciones reales y concretas, formule ante la autoridad fiscal, la que contará con un plazo de treinta días hábiles para resolver y en caso de no hacerlo, el interesado podrá considerar que la autoridad resolvió negativamente, y
 
 *ADICIONADA, P.O. 24 DE DICIEMBRE DE 2003*
 
-Designar síndicos que los representen ante las autoridades fiscales, los cuales podrán solicitar opiniones o recomendaciones a las autoridades fiscales, respecto de los asuntos que les sean planteados por los contribuyentes conforme al reglamento de este código; y
+VI. Designar síndicos que los representen ante las autoridades fiscales, los cuales podrán solicitar opiniones o recomendaciones a las autoridades fiscales, respecto de los asuntos que les sean planteados por los contribuyentes conforme al reglamento de este código; y
 
-Las demás que establezcan otras leyes.
+VII. Las demás que establezcan otras leyes.
 
 ###### Artículo 59.
 
 Son obligaciones de los contribuyentes:
 
-Inscribirse en los registros y padrones fiscales, dentro del término de treinta días, contados a partir de que se dé la situación jurídica o del hecho generador de la obligación fiscal;
+*REFORMADA, P.O. 07 DE DICIEMBRE DE 2026*
 
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2021*
+I. Inscribirse en los registros y padrones fiscales, dentro del término de treinta días naturales, contados a partir de que se dé la situación jurídica o del hecho generador de la obligación fiscal, presentando los siguientes requisitos:
 
-Expedir los comprobantes fiscales digitales por internet por los actos o actividades, por los ingresos que se perciban o por las retenciones de contribuciones que efectúen, los contribuyentes deberán emitirlos mediante documentos digitales. Dichos documentos deberán contener los requisitos siguientes:
+a) Impuesto Sobre Nóminas:
 
-Nombre o razón social del contribuyente;
+1\. Formato SF- 1 por duplicado;
 
-Registro Federal de Contribuyentes de quien lo expida;
+2\. Acreditación de la personalidad mediante identificación oficial vigente (credencial para votar con fotografía, pasaporte o cartilla militar);
 
-Domicilio fiscal.
+3\. Constancia de Situación Fiscal del Contribuyente, para el caso de las personas morales deberá exhibir la Constancia de Situación Fiscal del Representante Legal vigente, y
+
+4\. Comprobante de domicilio vigente;
+
+b) Impuesto Sobre Ejercicio de Profesiones:
+
+1\. Formato SF- 1 por duplicado;
+
+2\. Acreditación de la personalidad mediante identificación oficial vigente (credencial para votar con fotografía, pasaporte o cartilla militar);
+
+3\. Constancia de Situación Fiscal del Contribuyente vigente, y
+
+4\. Comprobante de domicilio vigente;
+
+c) Impuesto Sobre Funciones Notariales y Correduría Pública:
+
+1\. Formato SF- 1 por duplicado;
+
+2\. Acreditación de la personalidad mediante identificación oficial vigente (credencial para votar con fotografía, pasaporte o cartilla militar);
+
+3\. Constancia de Situación Fiscal del Contribuyente vigente, y
+
+4\. Comprobante de domicilio vigente, e
+
+d) Impuesto Sobre la Prestación del Servicio de Hospedaje:
+
+1\. Formato SF- 1 por duplicado;
+
+2\. Acreditación de la personalidad mediante identificación oficial vigente (credencial para votar con fotografía, pasaporte o cartilla militar);
+
+3\. Constancia de Situación Fiscal del Contribuyente vigente, y
+
+4\. Comprobante de domicilio vigente, y
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
+
+II. Expedir los comprobantes fiscales digitales por internet por los actos o actividades, por los ingresos que se perciban o por las retenciones de contribuciones que efectúen, los contribuyentes deberán emitirlos mediante documentos digitales. Dichos documentos deberán contener los requisitos siguientes:
+
+a) Nombre o razón social del contribuyente;
+
+b) Registro Federal de Contribuyentes de quien lo expida;
+
+c) Domicilio fiscal.
 
 Tratándose de contribuyentes que tengan más de un local o establecimiento, se deberá señalar el domicilio del local o establecimiento en el que se expidan los comprobantes fiscales;
 
-Lugar y fecha de expedición;
+d) Lugar y fecha de expedición;
 
-Número progresivo numerado;
+e) Número progresivo numerado;
 
-La clave del registro federal de contribuyentes de la persona a favor de quien se expide.
+f) La clave del registro federal de contribuyentes de la persona a favor de quien se expide.
 
 Cuando no se cuente con la clave del registro federal de contribuyentes a que se refiere esta fracción, se señalará la clave genérica que establezca el Servicio de Administración Tributaria mediante reglas de carácter general, considerándose la operación como celebrada con el público en general;
 
-La cantidad, unidad de medida y clase del servicio que amparen;
+g) La cantidad, unidad de medida y clase del servicio que amparen;
 
-Valor umtario (sic) consignado en número, y
+h) Valor unitario consignado en número, y
 
-El importe total de la operación consignado en número o letra.
+i) El importe total de la operación consignado en número o letra.
 
-Señalar el domicilio fiscal en el que deban ser requeridos del cumplimiento de sus obligaciones fiscales;
+III. Señalar el domicilio fiscal en el que deban ser requeridos del cumplimiento de sus obligaciones fiscales;
 
-Consignar en las declaraciones, manifestaciones y avisos, los datos que se soliciten en cada caso;
+IV. Consignar en las declaraciones, manifestaciones y avisos, los datos que se soliciten en cada caso;
 
-Declarar y en su caso, pagar los créditos fiscales a su cargo, en los términos que dispone este código;
+V. Declarar y en su caso, pagar los créditos fiscales a su cargo, en los términos que dispone este código;
 
-Presentar y firmar, bajo protesta de decir verdad, las declaraciones manifestaciones y avisos previstos por este código;
+VI. Presentar y firmar, bajo protesta de decir verdad, las declaraciones manifestaciones y avisos previstos por este código;
 
-Proporcionar, cuando les sean exigidos por la autoridad, los libros, registros y documentos relacionados con el cumplimiento de sus obligaciones fiscales y en general todo lo que integre su contabilidad como son, sistemas electrónicos de registro fiscal, así como la documentación comprobatoria;
+VII. Proporcionar, cuando les sean exigidos por la autoridad, los libros, registros y documentos relacionados con el cumplimiento de sus obligaciones fiscales y en general todo lo que integre su contabilidad como son, sistemas electrónicos de registro fiscal, así como la documentación comprobatoria;
 
-Llevar en su domicilio fiscal los sistemas y registros contables que determinen las leyes de la materia, en los que se consignen claramente los datos que resulten necesarios para comprobar el cumplimiento de sus obligaciones fiscales;
+VIII. Llevar en su domicilio fiscal los sistemas y registros contables que determinen las leyes de la materia, en los que se consignen claramente los datos que resulten necesarios para comprobar el cumplimiento de sus obligaciones fiscales;
 
-Proporcionar a las autoridades fiscales, dentro de los plazos fijados para tal efecto, los datos, sistemas e informaciones que se le soliciten, con relación al cumplimiento de sus obligaciones fiscales;
+IX. Proporcionar a las autoridades fiscales, dentro de los plazos fijados para tal efecto, los datos, sistemas e informaciones que se le soliciten, con relación al cumplimiento de sus obligaciones fiscales;
 
-Obtener y mantener vigentes, las licencias, permisos, concesiones y autorizaciones que el contribuyente requiera para llevar a cabo su actividad, en los plazos que para cada caso se establezca conforme a este código, y
+X. Obtener y mantener vigentes, las licencias, permisos, concesiones y autorizaciones que el contribuyente requiera para llevar a cabo su actividad, en los plazos que para cada caso se establezca conforme a este código, y
 
-Las demás que establezca este código u otras disposiciones legales aplicables.
+XI. Las demás que establezca este código u otras disposiciones legales aplicables.
 
 ###### Artículo 60.
 
 Para los efectos del artículo anterior, se observarán las reglas siguientes:
 
-La solicitud de Inscripción, así como el cambio de situación fiscal, deberán hacerse en las formas aprobadas por la autoridad fiscal competente, proporcionando los datos e informes que las mismas requieran.
+I. La solicitud de Inscripción, así como el cambio de situación fiscal, deberán hacerse en las formas aprobadas por la autoridad fiscal competente, proporcionando los datos e informes que las mismas requieran.
 
 *ADICIONADO, P.O. 22 DE DICIEMBRE DE 2021*
 
@@ -1137,15 +1199,15 @@ En el supuesto de que el contribuyente cambie su domicilio a otra Entidad Federa
 
 Cuando las disposiciones tributarias respectivas no señalen plazo para el cumplimiento de estas obligaciones, se tendrá por establecido el de quince días siguientes a la fecha de realización del hecho o acto de que se trate;
 
-Cuando en las disposiciones tributarias se establezca que los contribuyentes expidan o recaben documentación comprobatoria de las operaciones realizadas, ésta deberá contener los datos que señalen esas disposiciones y que serán los suficientes para identificar la operación de que se trate y la persona que la realice, y
+II. Cuando en las disposiciones tributarias se establezca que los contribuyentes expidan o recaben documentación comprobatoria de las operaciones realizadas, ésta deberá contener los datos que señalen esas disposiciones y que serán los suficientes para identificar la operación de que se trate y la persona que la realice, y
 
-Respecto de los libros, registros o sistemas electrónicos de contabilidad que están obligados a llevar los contribuyentes, se observará lo siguiente:
+III. Respecto de los libros, registros o sistemas electrónicos de contabilidad que están obligados a llevar los contribuyentes, se observará lo siguiente:
 
-Los asientos de contabilidad hechos en los libros, deberán correrse dentro de los sesenta días siguientes a la fecha en que se realicen las operaciones que los originen y sin incurrir en alteraciones, borraduras o enmendaduras.
+a) Los asientos de contabilidad hechos en los libros, deberán correrse dentro de los sesenta días siguientes a la fecha en que se realicen las operaciones que los originen y sin incurrir en alteraciones, borraduras o enmendaduras.
 
 Cuando al inicio de una visita domiciliaria el contribuyente hubiera omitido asentar registros en su contabilidad dentro del plazo citado en este inciso, dichos registros sólo podrán efectuarse después de que la omisión correspondiente haya sido asentada en acta parcial. El contribuyente deberá seguir llevando su contabilidad independientemente de lo dispuesto en este párrafo, y
 
-Los libros, registros, sistemas de contabilidad, la documentación comprobatoria de los asientos respectivos y los comprobantes de haber cumplido con las obligaciones fiscales, deberán conservarse en el domicilio del contribuyente por un plazo mínimo de cinco años. En casos de suspensión o liquidación, el plazo se contará a partir de la fecha en que hayan ocurrido las mismas.
+b) Los libros, registros, sistemas de contabilidad, la documentación comprobatoria de los asientos respectivos y los comprobantes de haber cumplido con las obligaciones fiscales, deberán conservarse en el domicilio del contribuyente por un plazo mínimo de cinco años. En casos de suspensión o liquidación, el plazo se contará a partir de la fecha en que hayan ocurrido las mismas.
 
 Tratándose de registros electrónicos a que se refiere esta fracción, los contribuyentes deberán proporcionar a las autoridades fiscales cuando así lo soliciten éstas, los medios procesables que utilicen, así como la información relacionada con su contabilidad que tengan en dichos medios.
 
@@ -1155,41 +1217,41 @@ Tratándose de registros electrónicos a que se refiere esta fracción, los cont
 
 Para determinar las contribuciones omitidas o la existencia de créditos fiscales y dar las bases de su liquidación o fijarlo en cantidad líquida, comprobar el cumplimiento de las obligaciones fiscales y la comisión de infracciones a dichas disposiciones, las autoridades fiscales tendrán, en el ámbito de sus respectivas competencias, las facultades siguientes:
 
-Ordenar y practicar visitas en el domicilio fiscal de los contribuyentes, los responsables solidarios y los terceros relacionados con ellos, para revisar su contabilidad, documentación, bienes y mercancías, productos, materias primas u otros objetos, libros, documentos y correspondencia que tenga relación con las obligaciones fiscales y, en su caso, asegurarlos, dejando en calidad de depositario al contribuyente, previo inventario que al efecto se formule;
+I. Ordenar y practicar visitas en el domicilio fiscal de los contribuyentes, los responsables solidarios y los terceros relacionados con ellos, para revisar su contabilidad, documentación, bienes y mercancías, productos, materias primas u otros objetos, libros, documentos y correspondencia que tenga relación con las obligaciones fiscales y, en su caso, asegurarlos, dejando en calidad de depositario al contribuyente, previo inventario que al efecto se formule;
 
-Proceder a la verificación física, clasificación, valuación y comprobación de toda clase de bienes, relacionados con las obligaciones fiscales;
+II. Proceder a la verificación física, clasificación, valuación y comprobación de toda clase de bienes, relacionados con las obligaciones fiscales;
 
-Requerir a los contribuyentes, responsables solidarios o terceros relacionados con ellos, en cualquier aspecto de carácter fiscal, para que exhiban en su domicilio fiscal, establecimiento o en las oficinas de las propias autoridades, a efecto de llevar a cabo su revisión, la contabilidad, así como que proporcionen los datos, otros documentos o informes que se les requieran;
+III. Requerir a los contribuyentes, responsables solidarios o terceros relacionados con ellos, en cualquier aspecto de carácter fiscal, para que exhiban en su domicilio fiscal, establecimiento o en las oficinas de las propias autoridades, a efecto de llevar a cabo su revisión, la contabilidad, así como que proporcionen los datos, otros documentos o informes que se les requieran;
 
-Recabar de los servidores públicos y de los fedatarios, los informes y datos que posean con motivo de sus funciones;
+IV. Recabar de los servidores públicos y de los fedatarios, los informes y datos que posean con motivo de sus funciones;
 
-Emplear las medidas de apremio establecidas por este código para hacer cumplir sus determinaciones;
+V. Emplear las medidas de apremio establecidas por este código para hacer cumplir sus determinaciones;
 
-Formular denuncias respecto de la posible comisión de delitos fiscales;
+VI. Formular denuncias respecto de la posible comisión de delitos fiscales;
 
 *ADICIONADO, P.O. 24 DE DICIEMBRE DE 2003*
 
 Las actuaciones que practiquen las autoridades fiscales tendrán el mismo valor probatorio que la ley relativa concede a las actas de la autoridad judicial.
 
-Imponer las sanciones que procedan en términos de este código;
+VII. Imponer las sanciones que procedan en términos de este código;
 
-Verificar el consumo de agua potable y los volúmenes de descarga de aguas residuales, instalar medidores y practicar la lectura de los mismos;
+VIII. Verificar el consumo de agua potable y los volúmenes de descarga de aguas residuales, instalar medidores y practicar la lectura de los mismos;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Practicar visitas a los eventos de diversiones y espectáculos públicos en el momento de su celebración, para cuantificar los ingresos obtenidos del mismo, y en su caso, efectuar el cobro; o proceder a la clausura por falta de pago del impuesto sobre Diversiones y Espectáculos Públicos;
+IX. Practicar visitas a los eventos de diversiones y espectáculos públicos en el momento de su celebración, para cuantificar los ingresos obtenidos del mismo, y en su caso, efectuar el cobro; o proceder a la clausura por falta de pago del impuesto sobre Diversiones y Espectáculos Públicos;
 
-Intervenir la celebración de loterías, rifas, sorteos, concursos, juegos con cruce de apuestas legalmente permitidos y verificar los ingresos que se perciban por la celebración de dichos eventos;
+X. Intervenir la celebración de loterías, rifas, sorteos, concursos, juegos con cruce de apuestas legalmente permitidos y verificar los ingresos que se perciban por la celebración de dichos eventos;
 
-Revisar las declaraciones que presenten los contribuyentes, a fin de verificar la correcta aplicación de las disposiciones de este código y la oportunidad de su presentación y pago, en su caso. Para tal efecto, podrá rectificar los errores aritméticos, omisiones u otros que aparezcan en las declaraciones o avisos y, en su caso, requerir al contribuyente la documentación que proceda para la corrección;
+XI. Revisar las declaraciones que presenten los contribuyentes, a fin de verificar la correcta aplicación de las disposiciones de este código y la oportunidad de su presentación y pago, en su caso. Para tal efecto, podrá rectificar los errores aritméticos, omisiones u otros que aparezcan en las declaraciones o avisos y, en su caso, requerir al contribuyente la documentación que proceda para la corrección;
 
-Determinar, en forma presuntiva las contribuciones omitidas o la existencia de créditos fiscales en los casos que este código establece;
+XII. Determinar, en forma presuntiva las contribuciones omitidas o la existencia de créditos fiscales en los casos que este código establece;
 
-Revisar los dictámenes formulados por los contadores públicos sobre los estados financieros de los contribuyentes y los demás relacionados con el cumplimiento de disposiciones fiscales;
+XIII. Revisar los dictámenes formulados por los contadores públicos sobre los estados financieros de los contribuyentes y los demás relacionados con el cumplimiento de disposiciones fiscales;
 
-Verificar que las mercancías en tránsito, así como los vehículos que las transporten, estén amparados con la documentación prevista en las leyes fiscales; lo cual podrá efectuarse tanto en el trayecto de la ruta, como en los lugares de almacenamiento. En estos casos, el inspector deberá estar facultado, expresamente y por escrito, para la vigilancia del cumplimiento de los ordenamientos relativos dentro de la zona en que se haga la verificación, y
+XIV. Verificar que las mercancías en tránsito, así como los vehículos que las transporten, estén amparados con la documentación prevista en las leyes fiscales; lo cual podrá efectuarse tanto en el trayecto de la ruta, como en los lugares de almacenamiento. En estos casos, el inspector deberá estar facultado, expresamente y por escrito, para la vigilancia del cumplimiento de los ordenamientos relativos dentro de la zona en que se haga la verificación, y
 
-En general, las autoridades fiscales deberán cuidar el exacto cumplimiento de las disposiciones fiscales y, en su caso, investigar las causas de incumplimiento y determinar las infracciones cometidas.
+XV. En general, las autoridades fiscales deberán cuidar el exacto cumplimiento de las disposiciones fiscales y, en su caso, investigar las causas de incumplimiento y determinar las infracciones cometidas.
 
 Las autoridades fiscales podrán ejercer estas facultades conjunta, indistinta o sucesivamente, entendiéndose que se inician con el primer acto que se notifique al contribuyente.
 
@@ -1203,17 +1265,17 @@ Las autoridades fiscales que estén ejerciendo alguna de las facultades prevista
 
 En las visitas domiciliarias que tengan como objeto verificar la presentación de solicitudes o avisos en materia de registro estatal o municipal de contribuyentes, se ajustarán a las bases siguientes:
 
-Se llevarán a cabo en el domicilio fiscal, establecimientos, puestos fijos y semifijos en la vía pública, o sucursales de los contribuyentes, siempre que se encuentren abiertos al público en general, donde se realicen enajenaciones, presten servicios o contraten el uso o goce temporal de bienes;
+I. Se llevarán a cabo en el domicilio fiscal, establecimientos, puestos fijos y semifijos en la vía pública, o sucursales de los contribuyentes, siempre que se encuentren abiertos al público en general, donde se realicen enajenaciones, presten servicios o contraten el uso o goce temporal de bienes;
 
-Al presentarse los visitadores al lugar en donde deba practicarse la diligencia, entregarán la orden de verificación al visitado, a su representante legal, al encargado o a quien se encuentre al frente del establecimiento, indistintamente, y con dicha persona se entenderá la visita de inspección;
+II. Al presentarse los visitadores al lugar en donde deba practicarse la diligencia, entregarán la orden de verificación al visitado, a su representante legal, al encargado o a quien se encuentre al frente del establecimiento, indistintamente, y con dicha persona se entenderá la visita de inspección;
 
-Los visitadores se identificarán ante la persona con quien se entienda la diligencia, requiriéndola para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores los designarán, haciendo constar esta situación en el acta que levanten, sin que por ello se invaliden los resultados de la inspección;
+III. Los visitadores se identificarán ante la persona con quien se entienda la diligencia, requiriéndola para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores los designarán, haciendo constar esta situación en el acta que levanten, sin que por ello se invaliden los resultados de la inspección;
 
-En toda visita, se levantará acta circunstanciada en la que se harán constar los hechos u omisiones conocidos por los visitadores;
+IV. En toda visita, se levantará acta circunstanciada en la que se harán constar los hechos u omisiones conocidos por los visitadores;
 
-Si al cierre del acta de visita domiciliaria el visitado o la persona con quien se entendió la diligencia o los testigos se niegan a firmarla, o el visitado o la persona con quien se entendió la diligencia se niega a aceptar copia de la misma, dicha circunstancia se asentará en la propia acta, sin que esto afecte la validez y valor probatorio; dándose por concluida la visita domiciliaria, y
+V. Si al cierre del acta de visita domiciliaria el visitado o la persona con quien se entendió la diligencia o los testigos se niegan a firmarla, o el visitado o la persona con quien se entendió la diligencia se niega a aceptar copia de la misma, dicha circunstancia se asentará en la propia acta, sin que esto afecte la validez y valor probatorio; dándose por concluida la visita domiciliaria, y
 
-Si con motivo de la visita domiciliaria a que se refiere este artículo, las autoridades conocieron incumplimientos a las disposiciones fiscales en materia de presentación de solicitudes o avisos en materia del Registro Estatal o Municipal de Contribuyentes, se procederá a la formulación de la resolución correspondiente. Si se observa que el visitado no se encuentra inscrito en dicho Registro, la autoridad requerirá los datos necesarios para su inscripción, sin perjuicio de las sanciones y demás consecuencias legales derivadas de dicha omisión.
+VI. Si con motivo de la visita domiciliaria a que se refiere este artículo, las autoridades conocieron incumplimientos a las disposiciones fiscales en materia de presentación de solicitudes o avisos en materia del Registro Estatal o Municipal de Contribuyentes, se procederá a la formulación de la resolución correspondiente. Si se observa que el visitado no se encuentra inscrito en dicho Registro, la autoridad requerirá los datos necesarios para su inscripción, sin perjuicio de las sanciones y demás consecuencias legales derivadas de dicha omisión.
 
 ###### Artículo 62 A.
 
@@ -1221,11 +1283,11 @@ Si con motivo de la visita domiciliaria a que se refiere este artículo, las aut
 
 Para efectos de lo dispuesto por el Artículo 61 Fracción IX de este código las visitas se realizarán conforme a lo siguiente:
 
-Se realizará en el lugar señalado en la orden de visita;
+I. Se realizará en el lugar señalado en la orden de visita;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-Al presentarse los visitadores al lugar en donde se deba practicar la diligencia, entregarán la orden de visita al organizador, administrador, patrocinador o representante legal de alguno de los antes mencionados, o a quien se encuentre al frente de la diversión o espectáculo público, indistintamente, y con dicha persona se entenderá la diligencia. En este caso se procederá a la determinación del impuesto correspondiente de conformidad con lo establecido en el artículo 109 de este Código y en dicho acto se realizará el requerimiento de pago del impuesto.
+II. Al presentarse los visitadores al lugar en donde se deba practicar la diligencia, entregarán la orden de visita al organizador, administrador, patrocinador o representante legal de alguno de los antes mencionados, o a quien se encuentre al frente de la diversión o espectáculo público, indistintamente, y con dicha persona se entenderá la diligencia. En este caso se procederá a la determinación del impuesto correspondiente de conformidad con lo establecido en el artículo 109 de este Código y en dicho acto se realizará el requerimiento de pago del impuesto.
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2021*
 
@@ -1235,25 +1297,25 @@ Se entiende por estimativa de impuesto, el resultado que determinen los visitado
 
 Para tales efectos, la autoridad indistintamente:
 
-Solicitará el auxilio de la fuerza pública estatal o municipal;
+a) Solicitará el auxilio de la fuerza pública estatal o municipal;
 
-Impondrá la multa que corresponda en los términos de este Código, e
+b) Impondrá la multa que corresponda en los términos de este Código, e
 
-Solicitará a la autoridad competente se proceda por desobediencia a un mandato legítimo de autoridad competente.
+c) Solicitará a la autoridad competente se proceda por desobediencia a un mandato legítimo de autoridad competente.
 
 Para efectos de este artículo, las autoridades judiciales estatales y los cuerpos de seguridad o policiales deberán prestar en forma expedita el apoyo que solicite la autoridad fiscal.
 
 En los casos de cuerpos de seguridad pública de las entidades municipales o estatales, el apoyo se solicitará en los términos de los ordenamientos que regulan la Seguridad Pública y a petición de parte;
 
-Al iniciarse la visita en el lugar en donde se esté llevando a cabo la diversión o el espectáculo público, los visitadores deberán identificarse ante la persona con quien se entienda la diligencia, requiriéndola para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores los designarán, haciendo constar esta situación en el acta que levanten, sin que esta circunstancia invalide los resultados de la diligencia;
+III. Al iniciarse la visita en el lugar en donde se esté llevando a cabo la diversión o el espectáculo público, los visitadores deberán identificarse ante la persona con quien se entienda la diligencia, requiriéndola para que designe dos testigos; si éstos no son designados o los designados no aceptan servir como tales, los visitadores los designarán, haciendo constar esta situación en el acta que levanten, sin que esta circunstancia invalide los resultados de la diligencia;
 
 Los testigos pueden ser sustituidos, en cualquier tiempo, por ausentarse de la diversión o espectáculo público antes de que concluya la visita, por manifestar su voluntad de dejar de ser testigo, o por cualquier otro motivo. En cualesquiera de los casos la persona con quien se entienda la diligencia deberá designar de inmediato otros testigos y ante su negativa o impedimento de los designados, los visitadores podrán designar a quienes deban sustituirlos. La sustitución de los testigos no invalida los resultados de la diligencia;
 
-Los visitadores levantarán acta de visita en la que se harán constar en forma circunstanciada los hechos u omisiones conocidos por los visitadores, o en su caso las irregularidades detectadas durante la diligencia; Los hechos u omisiones consignados por los visitadores en el acta de visita hacen prueba de la existencia de tales hechos, para efectos del Impuesto sobre Diversiones y Espectáculos Públicos correspondiente a la diversión o espectáculo público visitado en ese momento;
+IV. Los visitadores levantarán acta de visita en la que se harán constar en forma circunstanciada los hechos u omisiones conocidos por los visitadores, o en su caso las irregularidades detectadas durante la diligencia; Los hechos u omisiones consignados por los visitadores en el acta de visita hacen prueba de la existencia de tales hechos, para efectos del Impuesto sobre Diversiones y Espectáculos Públicos correspondiente a la diversión o espectáculo público visitado en ese momento;
 
-Si al cierre del acta de visita, el visitado o la persona con quien se entendió la diligencia o los testigos se niegan a firmar el acta, o el visitado o la persona con quien se entendió la diligencia se niega a aceptar copia del acta, se asentará dicha circunstancia en la propia acta, sin que esto afecte la validez y valor probatorio de la misma, dándose por concluida la citada diligencia, y
+V. Si al cierre del acta de visita, el visitado o la persona con quien se entendió la diligencia o los testigos se niegan a firmar el acta, o el visitado o la persona con quien se entendió la diligencia se niega a aceptar copia del acta, se asentará dicha circunstancia en la propia acta, sin que esto afecte la validez y valor probatorio de la misma, dándose por concluida la citada diligencia, y
 
-Si con motivo de la visita a que se refiere este Artículo, las autoridades fiscales conocen incumplimiento a las disposiciones fiscales, en el acta que al efecto se levante determinarán el impuesto sobre diversiones y espectáculos públicos, a cargo del organizador, administrador o patrocinador de la diversión o espectáculo público, quienes en ese momento deberán hacer el pago de la contribución de referencia, extendiéndose el recibo de pago correspondiente.
+VI. Si con motivo de la visita a que se refiere este Artículo, las autoridades fiscales conocen incumplimiento a las disposiciones fiscales, en el acta que al efecto se levante determinarán el impuesto sobre diversiones y espectáculos públicos, a cargo del organizador, administrador o patrocinador de la diversión o espectáculo público, quienes en ese momento deberán hacer el pago de la contribución de referencia, extendiéndose el recibo de pago correspondiente.
 
 Cuando el organizador, administrador o patrocinador de la diversión o espectáculo público no pague la contribución determinada a su cargo, conforme al acta de visita, se emitirá la resolución que determine las contribuciones omitidas así como sus accesorios, misma que se notificará de conformidad con este código.
 
@@ -1267,23 +1329,23 @@ El organizador, patrocinador, administrador, representante, o quien se encuentre
 
 Las visitas domiciliarias que tengan como objeto verificar el correcto cumplimiento de las disposiciones fiscales, deberán sujetarse, en cualquier caso, a las reglas siguientes:
 
-Sólo se podrán practicar por mandamiento escrito fundado y motivado por la autoridad fiscal competente, en el que se expresará:
+I. Sólo se podrán practicar por mandamiento escrito fundado y motivado por la autoridad fiscal competente, en el que se expresará:
 
-El nombre, denominación o razón social de la persona, a quien deba practicársele y el lugar o lugares donde deba llevarse a cabo la visita. Cuando se ignore el nombre, denominación o razón social, se señalarán datos suficientes que permitan su identificación;
+a) El nombre, denominación o razón social de la persona, a quien deba practicársele y el lugar o lugares donde deba llevarse a cabo la visita. Cuando se ignore el nombre, denominación o razón social, se señalarán datos suficientes que permitan su identificación;
 
-El nombre de la persona o personas que deban efectuar la visita o practicar la diligencia, las cuales podrán ser substituidas, aumentadas o reducidas en su número en cualquier tiempo, y en este caso se comunicará por escrito al visitado.
+b) El nombre de la persona o personas que deban efectuar la visita o practicar la diligencia, las cuales podrán ser substituidas, aumentadas o reducidas en su número en cualquier tiempo, y en este caso se comunicará por escrito al visitado.
 
 Las personas designadas para efectuar la visita la podrán realizar conjunta o separadamente;
 
-Las obligaciones fiscales objeto de la verificación, la que podrá ser de carácter general o concretarse únicamente a determinados aspectos;
+c) Las obligaciones fiscales objeto de la verificación, la que podrá ser de carácter general o concretarse únicamente a determinados aspectos;
 
-El periodo sujeto a revisión, el cual en ningún caso excederá de los cinco años anteriores a la fecha de notificación de la orden;
+d) El periodo sujeto a revisión, el cual en ningún caso excederá de los cinco años anteriores a la fecha de notificación de la orden;
 
-La autoridad que la emite;
+e) La autoridad que la emite;
 
-Nombre y firma del funcionario que la emite.
+f) Nombre y firma del funcionario que la emite.
 
-Al iniciarse la visita en el domicilio fiscal se identificarán los visitadores ante la persona con quien se entienda la diligencia, se entregará la orden al contribuyente o a su representante, si no estuvieren presentes, se dejará citatorio con la persona que se encuentre, para que el visitado o su representante lo esperen a una hora determinada del día hábil siguiente, con el apercibimiento de que si no lo hiciere, la visita se iniciará con el responsable, encargado, empleado o, en su ausencia de cualquiera de ellos, con la persona que se encuentre en el lugar.
+II. Al iniciarse la visita en el domicilio fiscal se identificarán los visitadores ante la persona con quien se entienda la diligencia, se entregará la orden al contribuyente o a su representante, si no estuvieren presentes, se dejará citatorio con la persona que se encuentre, para que el visitado o su representante lo esperen a una hora determinada del día hábil siguiente, con el apercibimiento de que si no lo hiciere, la visita se iniciará con el responsable, encargado, empleado o, en su ausencia de cualquiera de ellos, con la persona que se encuentre en el lugar.
 
 Cuando se presuma que el contribuyente se ausente o pueda realizar maniobras para impedir el inicio o desarrollo de la visita domiciliaria, los visitadores procederán al aseguramiento de la documentación relativa al cumplimiento de las obligaciones fiscales objeto de la visita, haciendo una relación de la documentación asegurada.
 
@@ -1291,31 +1353,31 @@ Si el contribuyente presenta aviso de cambio de domicilio después de recibido e
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-El coutribuyente (sic) será requerido para que proponga dos testigos, mismos que pueden ser sustituidos en cualquier tiempo por no comparecer al lugar donde se esté llevando a cabo la visita, por ausentarse de él antes de que concluya la diligencia o por manifestar su voluntad de dejar de ser testigo, en tales circunstancias la persona con la que se entienda la visita deberá designar de inmediato a otros testigos, en caso de ausencia, impedimento o negativa, éstos serán designados por el personal que practique la visita, haciendo constar esta situación en el acta que levanten. La sustitución de los testigos no invalida los resultados de la visita.
+III. El coutribuyente (sic) será requerido para que proponga dos testigos, mismos que pueden ser sustituidos en cualquier tiempo por no comparecer al lugar donde se esté llevando a cabo la visita, por ausentarse de él antes de que concluya la diligencia o por manifestar su voluntad de dejar de ser testigo, en tales circunstancias la persona con la que se entienda la visita deberá designar de inmediato a otros testigos, en caso de ausencia, impedimento o negativa, éstos serán designados por el personal que practique la visita, haciendo constar esta situación en el acta que levanten. La sustitución de los testigos no invalida los resultados de la visita.
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-El visitado, sus representantes, o la persona con quien se entienda la visita en el domicilio fiscal deberá proporcionar y mantener a disposición de los visitadores, desde el momento del inicio de la visita y hasta la terminación de ésta, sus libros principales, sociales, auxiliares, registros, documentos, correspondencia, los estados de cuentas bancarios y demás documentación contable, los que serán examinados en el domicilio, establecimiento o dependencia en que se practique la visita. Los visitadores podrán sacar copia de la documentación que estimen necesaria para que, previo cotejo con sus originales, se certifiquen por éstos que son totalmente coincidentes y sea anexada a las actas finales o parciales que se levanten durante y con motivo de la visita, asimismo deberán poner a disposición de los visitadores el equipo de cómputo, discos, cintas y sus operadores o cualquier otro medio procesable de almacenamiento de datos que tenga el contribuyente en los lugares visitados.
+IV. El visitado, sus representantes, o la persona con quien se entienda la visita en el domicilio fiscal deberá proporcionar y mantener a disposición de los visitadores, desde el momento del inicio de la visita y hasta la terminación de ésta, sus libros principales, sociales, auxiliares, registros, documentos, correspondencia, los estados de cuentas bancarios y demás documentación contable, los que serán examinados en el domicilio, establecimiento o dependencia en que se practique la visita. Los visitadores podrán sacar copia de la documentación que estimen necesaria para que, previo cotejo con sus originales, se certifiquen por éstos que son totalmente coincidentes y sea anexada a las actas finales o parciales que se levanten durante y con motivo de la visita, asimismo deberán poner a disposición de los visitadores el equipo de cómputo, discos, cintas y sus operadores o cualquier otro medio procesable de almacenamiento de datos que tenga el contribuyente en los lugares visitados.
 
-De toda visita se levantará acta en la que se harán constar en forma circunstanciada los hechos u omisiones que se hubieren conocido por los visitadores, y de aquellos que hayan consignado en las actas y que prueben la existencia de hechos u omisiones encontradas, para efectos de cualquiera de las contribuciones a cargo del visitado en el periodo revisado.
+V. De toda visita se levantará acta en la que se harán constar en forma circunstanciada los hechos u omisiones que se hubieren conocido por los visitadores, y de aquellos que hayan consignado en las actas y que prueben la existencia de hechos u omisiones encontradas, para efectos de cualquiera de las contribuciones a cargo del visitado en el periodo revisado.
 
 Las opiniones de los visitadores sobre el cumplimiento o incumplimiento de las disposiciones fiscales o sobre la situación financiera del contribuyente, no producirán efecto de resolución fiscal;
 
-Si la visita se realiza simultáneamente en dos o más lugares, en cada uno de ellos deberán levantar actas parciales, mismas que se agregarán al acta final que de la visita se haga, la cual puede ser levantada en cualquiera de dichos lugares. En los casos a que se refiere esta fracción, se requerirá la presencia de dos testigos en cada establecimiento visitado en donde se levante acta parcial; cumpliendo al respecto con lo previsto en la fracción II de este artículo;
+VI. Si la visita se realiza simultáneamente en dos o más lugares, en cada uno de ellos deberán levantar actas parciales, mismas que se agregarán al acta final que de la visita se haga, la cual puede ser levantada en cualquiera de dichos lugares. En los casos a que se refiere esta fracción, se requerirá la presencia de dos testigos en cada establecimiento visitado en donde se levante acta parcial; cumpliendo al respecto con lo previsto en la fracción II de este artículo;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2021*
 
-Al concluirse la visita se levantará un acta final, en la que se harán constar los resultados en forma circunstanciada, si en el levantamiento del acta final de la visita, no estuviere presente el visitado o su representante, se dejará citatorio para que esté presente a una hora determinada del día siguiente, si no se presentare, el acta final se levantará ante quien estuviere presente en el lugar visitado; en ese momento cualquiera de los visitadores que haya intervenido en la visita, el visitado o la persona con quien se entienda la diligencia y los testigos firmarán el acta de la que se dejará copia al visitado. Si el visitado, la persona con quien se entendió la diligencia o los testigos no comparecen a firmar el acta, se niegan a firmarla, o el visitado o la persona con quien se entendió la diligencia se niegan a aceptar copia del acta, dicha circunstancia se asentará en la propia acta sin que esto afecte la validez y valor probatorio de la misma.
+VII. Al concluirse la visita se levantará un acta final, en la que se harán constar los resultados en forma circunstanciada, si en el levantamiento del acta final de la visita, no estuviere presente el visitado o su representante, se dejará citatorio para que esté presente a una hora determinada del día siguiente, si no se presentare, el acta final se levantará ante quien estuviere presente en el lugar visitado; en ese momento cualquiera de los visitadores que haya intervenido en la visita, el visitado o la persona con quien se entienda la diligencia y los testigos firmarán el acta de la que se dejará copia al visitado. Si el visitado, la persona con quien se entendió la diligencia o los testigos no comparecen a firmar el acta, se niegan a firmarla, o el visitado o la persona con quien se entendió la diligencia se niegan a aceptar copia del acta, dicha circunstancia se asentará en la propia acta sin que esto afecte la validez y valor probatorio de la misma.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2021*
 
 Si el contribuyente se niega a firmar, así lo harán constar los visitadores, sin que esta circunstancia invalide el valor probatorio del documento. Un ejemplar del acta se entregará en todo caso al contribuyente o a la persona con la que se entienda la diligencia;
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
+VIII. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-Cuando en el desarrollo de una visita, las autoridades fiscales conozcan hechos u omisiones que puedan entrañar incumplimiento de las disposiciones fiscales, las consignarán en forma circunstanciada en dichas actas. También consignarán en dichas actas los hechos u omisiones que se conozcan de terceros. En la última acta parcial que al efecto se levante, se hará mención expresa de tal circunstancia y entre ésta y el acta final de visita, deberán transcurrir veinte días hábiles, durante los cuales el contribuyente podrá presentar los documentos, libros o registros que desvirtúen los hechos u omisiones consignados, así como optar por corregir su situación fiscal.
+IX. Cuando en el desarrollo de una visita, las autoridades fiscales conozcan hechos u omisiones que puedan entrañar incumplimiento de las disposiciones fiscales, las consignarán en forma circunstanciada en dichas actas. También consignarán en dichas actas los hechos u omisiones que se conozcan de terceros. En la última acta parcial que al efecto se levante, se hará mención expresa de tal circunstancia y entre ésta y el acta final de visita, deberán transcurrir veinte días hábiles, durante los cuales el contribuyente podrá presentar los documentos, libros o registros que desvirtúen los hechos u omisiones consignados, así como optar por corregir su situación fiscal.
 
 Se tendrán por consentidos los hechos u omisiones consignados en el párrafo anterior a que se refiere este artículo, si antes del cierre del acta final el contribuyente no presenta los documentos, libros o registros de referencia o no señala el lugar en que se encuentren, siempre que éste sea el domicilio fiscal o el lugar autorizado para llevar su contabilidad o no prueba que éstos se encuentran en poder de una autoridad.
 
@@ -1387,23 +1449,23 @@ En dicha resolución deberán señalarse los plazos en que la misma puede ser im
 
 Las autoridades fiscales que en ejercicio de sus facultades de comprobación, fuera de una visita domiciliaria, soliciten de los contribuyentes, responsables solidarios o terceros relacionados con ellos, informes, datos o documentos o pidan la presentación de la contabilidad o parte de ella, se sujetarán a las reglas siguientes:
 
-La solicitud se notificará en el domicilio fiscal de la persona a quien va dirigida. Si al presentarse el notificador en el lugar donde deba de practicarse la diligencia no estuviere la persona a quien va dirigida la solicitud o su representante legal, se dejará citatorio con la persona que se encuentre en dicho lugar, para que el contribuyente, responsable solidario, tercero o representante legal lo espere a hora determinada del día hábil siguiente para recibir la solicitud, si no lo hiciere, ésta se notificará con quien se encuentre en el domicilio señalado en la misma;
+I. La solicitud se notificará en el domicilio fiscal de la persona a quien va dirigida. Si al presentarse el notificador en el lugar donde deba de practicarse la diligencia no estuviere la persona a quien va dirigida la solicitud o su representante legal, se dejará citatorio con la persona que se encuentre en dicho lugar, para que el contribuyente, responsable solidario, tercero o representante legal lo espere a hora determinada del día hábil siguiente para recibir la solicitud, si no lo hiciere, ésta se notificará con quien se encuentre en el domicilio señalado en la misma;
 
-En la solicitud se indicará el lugar y el plazo en el cual se deberán proporcionar los informes y documentos;
+II. En la solicitud se indicará el lugar y el plazo en el cual se deberán proporcionar los informes y documentos;
 
-Los informes, libros o documentos requeridos deberán ser proporcionados por la persona a quien se dirigió la solicitud o por su representante;
+III. Los informes, libros o documentos requeridos deberán ser proporcionados por la persona a quien se dirigió la solicitud o por su representante;
 
-Como consecuencia de la revisión de informes, datos, documentos o contabilidad requeridos a los contribuyentes, responsables solidarios o terceros, las autoridades fiscales formularán oficio de observaciones, en el cual harán constar en forma circunstanciada los hechos u omisiones que se hubieren conocido y entrañen incumplimiento de las disposiciones fiscales del contribuyente o responsable solidario;
+IV. Como consecuencia de la revisión de informes, datos, documentos o contabilidad requeridos a los contribuyentes, responsables solidarios o terceros, las autoridades fiscales formularán oficio de observaciones, en el cual harán constar en forma circunstanciada los hechos u omisiones que se hubieren conocido y entrañen incumplimiento de las disposiciones fiscales del contribuyente o responsable solidario;
 
-En el caso de que no existan observaciones, las autoridades fiscales, dentro del plazo a que se refiere el artículo 65, formularán oficio de la conclusión de la revisión en el que se dé a conocer al contribuyente el resultado de la misma;
+V. En el caso de que no existan observaciones, las autoridades fiscales, dentro del plazo a que se refiere el artículo 65, formularán oficio de la conclusión de la revisión en el que se dé a conocer al contribuyente el resultado de la misma;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-El oficio de observaciones a que se refiere la fracción IV, se notificará de conformidad con este Código. El contribuyente o responsable solidario contará con un plazo de veinte días hábiles contados a partir del día siguiente al en que se notificó el oficio de observaciones, para presentar los documentos, libros o registros que desvirtúen los hechos u omisiones asentados en el mismo, así como para optar por corregir su situación fiscal;
+VI. El oficio de observaciones a que se refiere la fracción IV, se notificará de conformidad con este Código. El contribuyente o responsable solidario contará con un plazo de veinte días hábiles contados a partir del día siguiente al en que se notificó el oficio de observaciones, para presentar los documentos, libros o registros que desvirtúen los hechos u omisiones asentados en el mismo, así como para optar por corregir su situación fiscal;
 
-Se tendrán por consentidos los hechos u omisiones consignados en el oficio de observaciones, si en el plazo referido en la fracción anterior, el contribuyente no presenta documentación comprobatoria que los desvirtúe, y
+VII. Se tendrán por consentidos los hechos u omisiones consignados en el oficio de observaciones, si en el plazo referido en la fracción anterior, el contribuyente no presenta documentación comprobatoria que los desvirtúe, y
 
-Dentro del plazo para desvirtuar los hechos u omisiones asentados en el oficio de observaciones a que se refiere la fracción VI, el contribuyente podrá optar por corregir su situación fiscal en la contribución objeto de la revisión, mediante la presentación de la forma de corrección de su situación fiscal, de la que proporcionará copia a la autoridad revisora. Cuando el contribuyente no corrija totalmente su situación fiscal conforme al oficio de observaciones o no desvirtúe los hechos u omisiones consignados en dicho documento, se emitirá resolución que determine las contribuciones omitidas, la cual se notificará al contribuyente cumpliendo con lo señalado en la fracción I de este artículo.
+VIII. Dentro del plazo para desvirtuar los hechos u omisiones asentados en el oficio de observaciones a que se refiere la fracción VI, el contribuyente podrá optar por corregir su situación fiscal en la contribución objeto de la revisión, mediante la presentación de la forma de corrección de su situación fiscal, de la que proporcionará copia a la autoridad revisora. Cuando el contribuyente no corrija totalmente su situación fiscal conforme al oficio de observaciones o no desvirtúe los hechos u omisiones consignados en dicho documento, se emitirá resolución que determine las contribuciones omitidas, la cual se notificará al contribuyente cumpliendo con lo señalado en la fracción I de este artículo.
 
 ###### Artículo 66 A.
 
@@ -1413,27 +1475,27 @@ El plazo para concluir las visitas domiciliarias o las revisiones de gabinete se
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2008*
 
-Huelga, a partir de que se suspenda temporalmente el trabajo y hasta que ésta termine;
+I. Huelga, a partir de que se suspenda temporalmente el trabajo y hasta que ésta termine;
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2008*
 
-Fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión;
+II. Fallecimiento del contribuyente, hasta en tanto se designe al representante legal de la sucesión;
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2008*
 
-Cuando el contribuyente desocupe su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando no se le localice en el que haya señalado, hasta que se le localice;
+III. Cuando el contribuyente desocupe su domicilio fiscal sin haber presentado el aviso de cambio correspondiente o cuando no se le localice en el que haya señalado, hasta que se le localice;
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2008*
 
-Cuando el contribuyente no atienda el requerimiento de datos, informes o documentos solicitados por las autoridades fiscales para verificar el cumplimiento de sus obligaciones fiscales, durante el periodo que transcurra entre el día del vencimiento del plazo otorgado en el requerimiento y hasta el día en que conteste o atienda el requerimiento, sin que la suspensión pueda exceder de seis meses. En el caso de dos o más solicitudes de información, se sumarán los distintos periodos de suspensión y en ningún caso el periodo de suspensión podrá exceder de un año, y
+IV. Cuando el contribuyente no atienda el requerimiento de datos, informes o documentos solicitados por las autoridades fiscales para verificar el cumplimiento de sus obligaciones fiscales, durante el periodo que transcurra entre el día del vencimiento del plazo otorgado en el requerimiento y hasta el día en que conteste o atienda el requerimiento, sin que la suspensión pueda exceder de seis meses. En el caso de dos o más solicitudes de información, se sumarán los distintos periodos de suspensión y en ningún caso el periodo de suspensión podrá exceder de un año, y
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2008*
 
-Cuando la revisión de las actas de visita y demás documentación vinculada a éstas, se observe que el procedimiento no se ajustó a las normas aplicables que pudieran afectar la legalidad de la determinación del crédito fiscal, el plazo se suspenderá a partir de que la autoridad notifique al contribuyente que va a reponer el procedimiento, dicha suspensión no podrá exceder de un plazo de dos meses.
+V. Cuando la revisión de las actas de visita y demás documentación vinculada a éstas, se observe que el procedimiento no se ajustó a las normas aplicables que pudieran afectar la legalidad de la determinación del crédito fiscal, el plazo se suspenderá a partir de que la autoridad notifique al contribuyente que va a reponer el procedimiento, dicha suspensión no podrá exceder de un plazo de dos meses.
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-Impedimento de la autoridad fiscal para continuar el ejercicio de sus facultades de comprobación por causas de fuerza mayor, hasta que dicho acontecimiento o circunstancia desaparezca, y así sea declarado por la autoridad competente y publicado en el Periódico Oficial del Gobierno del Estado.
+VI. Impedimento de la autoridad fiscal para continuar el ejercicio de sus facultades de comprobación por causas de fuerza mayor, hasta que dicho acontecimiento o circunstancia desaparezca, y así sea declarado por la autoridad competente y publicado en el Periódico Oficial del Gobierno del Estado.
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2008*
 
@@ -1443,15 +1505,15 @@ Si durante el plazo para concluir la visita domiciliaria o la revisión de la co
 
 Los informes, datos, documentos o la presentación de la contabilidad o parte de ella, requeridos por la autoridad, con motivo de sus facultades de comprobación en visita domiciliaria o fuera de ella, deberán presentarse dentro de los plazos siguientes:
 
-Los libros o registros que formen parte de la contabilidad, solicitados al inicio de una visita domiciliaria deberán presentarse de inmediato, así como los diagramas y el diseño del sistema de registro electrónico en su caso;
+I. Los libros o registros que formen parte de la contabilidad, solicitados al inicio de una visita domiciliaria deberán presentarse de inmediato, así como los diagramas y el diseño del sistema de registro electrónico en su caso;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-Seis días hábiles contados a partir del siguiente a aquél en que se notificó la solicitud respectiva, cuando se trate de documentos que deba tener en su poder el contribuyente o responsable solidario y se soliciten en el desarrollo de una visita domiciliaria, conforme a este Código, y
+II. Seis días hábiles contados a partir del siguiente a aquél en que se notificó la solicitud respectiva, cuando se trate de documentos que deba tener en su poder el contribuyente o responsable solidario y se soliciten en el desarrollo de una visita domiciliaria, conforme a este Código, y
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-En los demás casos, diez días hábiles contados a partir del siguiente al en que se notificó la solicitud.
+III. En los demás casos, diez días hábiles contados a partir del siguiente al en que se notificó la solicitud.
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2005*
 
@@ -1493,15 +1555,15 @@ Cuando al realizarse actos de inspección se descubran bienes sin ninguna docume
 
 Las autoridades fiscales podrán calcular en forma presuntiva, la base de las contribuciones a cargo de los contribuyentes, en los casos siguientes:
 
-Cuando los contribuyentes resistan u obstaculicen por cualquier medio la práctica de visitas domiciliarias;
+I. Cuando los contribuyentes resistan u obstaculicen por cualquier medio la práctica de visitas domiciliarias;
 
-Omitan presentar las declaraciones a que están obligados o proporcionar los libros, documentos, informes o datos que se les soliciten o los proporcionen en forma alterada o falsa;
+II. Omitan presentar las declaraciones a que están obligados o proporcionar los libros, documentos, informes o datos que se les soliciten o los proporcionen en forma alterada o falsa;
 
-Omitan llevar los libros o los registros, a que están obligados o no los conserven en la forma y términos que ordene este código;
+III. Omitan llevar los libros o los registros, a que están obligados o no los conserven en la forma y términos que ordene este código;
 
-Omitan registrar en su contabilidad, ingresos o cualquier otro rubro que excedan del 3% de los declarados, y
+IV. Omitan registrar en su contabilidad, ingresos o cualquier otro rubro que excedan del 3% de los declarados, y
 
-Presenten otras irregularidades en la contabilidad, que imposibilite el conocimiento de las operaciones del contribuyente.
+V. Presenten otras irregularidades en la contabilidad, que imposibilite el conocimiento de las operaciones del contribuyente.
 
 ###### Artículo 74.
 
@@ -1513,15 +1575,15 @@ Las autoridades al determinar presuntivamente la base de las contribuciones, con
 
 En caso de que los contribuyentes se coloquen en alguna de las causales de presuntiva o en su caso se conozcan ingresos presuntos y además su base gravable sea el ingreso, la autoridad fiscal podrá aplicar indistintamente cualquiera de los procedimientos siguientes:
 
-Si con base en la contabilidad y documentación del contribuyente, información de terceros y cualquier otro medio probatorio, pudieran reconstruirse las operaciones correspondientes cuando menos a treinta días de cualquiera de los meses revisados, el ingreso diario promedio que resulte de dividir el ingreso obtenido con motivo de la reconstrucción entre el número de días reconstruidos, se multiplicará por el número de días que comprenda cada mes correspondiente al período objeto de la revisión, el resultado de esta operación será la base gravable, para cada uno de los meses.
+I. Si con base en la contabilidad y documentación del contribuyente, información de terceros y cualquier otro medio probatorio, pudieran reconstruirse las operaciones correspondientes cuando menos a treinta días de cualquiera de los meses revisados, el ingreso diario promedio que resulte de dividir el ingreso obtenido con motivo de la reconstrucción entre el número de días reconstruidos, se multiplicará por el número de días que comprenda cada mes correspondiente al período objeto de la revisión, el resultado de esta operación será la base gravable, para cada uno de los meses.
 
-Si la contabilidad y documentación del contribuyente no permite reconstruir las operaciones de treinta días, la autoridad fiscal tomará como base los ingresos que observe durante cinco días, incluyendo los inhábiles cuando menos de operaciones normales y el promedio diario resultante se multiplicará por el número de días que comprenda cada mes correspondiente al periodo objeto de revisión, el resultado de esta operación será la base gravable para cada uno de los meses.
+II. Si la contabilidad y documentación del contribuyente no permite reconstruir las operaciones de treinta días, la autoridad fiscal tomará como base los ingresos que observe durante cinco días, incluyendo los inhábiles cuando menos de operaciones normales y el promedio diario resultante se multiplicará por el número de días que comprenda cada mes correspondiente al periodo objeto de revisión, el resultado de esta operación será la base gravable para cada uno de los meses.
 
 A la base gravable estimada por algunos de los procedimientos anteriores, se le aplicará la tasa impositiva que corresponda.
 
-Tratándose de hoteles, moteles, casas de huéspedes, u otros que tengan por objeto la prestación de alojamiento o albergue temporal, se multiplicará el número de habitaciones o cuartos que se encuentren destinados a la prestación de alojamiento o albergue temporal de personas a cambio de un pago, por el costo promedio diario de la tarifa establecida o precio pactado, según sea el caso, por concepto de servicio de hospedaje de los meses objeto de la revisión.
+III. Tratándose de hoteles, moteles, casas de huéspedes, u otros que tengan por objeto la prestación de alojamiento o albergue temporal, se multiplicará el número de habitaciones o cuartos que se encuentren destinados a la prestación de alojamiento o albergue temporal de personas a cambio de un pago, por el costo promedio diario de la tarifa establecida o precio pactado, según sea el caso, por concepto de servicio de hospedaje de los meses objeto de la revisión.
 
-Si con base en la contabilidad y documentación del contribuyente o información de terceros, no se pudiera determinar la base gravable de contribución, la autoridad fiscal podrá determinarla en forma presuntiva tomando los datos o información de terceros, así como la información contenida en los expedientes o documentos que lleven o tengan en su poder cualquier autoridad u organismo desconcentrado o público.
+IV. Si con base en la contabilidad y documentación del contribuyente o información de terceros, no se pudiera determinar la base gravable de contribución, la autoridad fiscal podrá determinarla en forma presuntiva tomando los datos o información de terceros, así como la información contenida en los expedientes o documentos que lleven o tengan en su poder cualquier autoridad u organismo desconcentrado o público.
 
 Si de dicho expediente o documentos no se lograra identificar a qué meses corresponde la base gravable o el impuesto causado, la autoridad procederá a dividir la base o el impuesto según el caso, entre el número de meses al que corresponde la información y el resultado será la base y el impuesto que corresponda a cada mes.
 
@@ -1539,7 +1601,7 @@ A la base gravable presunta conforme alguno de los procedimientos citados en las
 
 En caso de que los contribuyentes se coloquen en alguna de las causales de presuntiva o en su caso se conozcan ingresos presuntos y además la base gravable sea el total de las erogaciones por remuneraciones al trabajo personal, la autoridad fiscal podrá aplicar indistintamente cualquiera de los procedimientos siguientes:
 
-Tratándose del Impuesto Sobre Nóminas previsto en el presente Código, se considerará que las erogaciones efectuadas a favor de los trabajadores son las que resulten de multiplicar seis veces el salario mínimo general diario vigente en el Estado en los meses que se revisen, multiplicado por el número de días que comprende cada uno de los meses revisados; el resultado obtenido se multiplicará por el número mayor de trabajadores que hubiera tenido en cualquiera de los meses revisados.
+I. Tratándose del Impuesto Sobre Nóminas previsto en el presente Código, se considerará que las erogaciones efectuadas a favor de los trabajadores son las que resulten de multiplicar seis veces el salario mínimo general diario vigente en el Estado en los meses que se revisen, multiplicado por el número de días que comprende cada uno de los meses revisados; el resultado obtenido se multiplicará por el número mayor de trabajadores que hubiera tenido en cualquiera de los meses revisados.
 
 El número de trabajadores podrá obtenerse de la información que conste en el expediente de las autoridades fiscales abierto a nombre del contribuyente, o de la información proporcionada por otras autoridades, organismos públicos o terceros.
 
@@ -1549,7 +1611,7 @@ Cuando el periodo sujeto a revisión sea de más de dos meses y el contribuyente
 
 Cuando la autoridad no pueda determinar la duración de la relación laboral, considerará que todos los trabajadores que resulten de la información de terceros estuvieron a su servicio en todos los meses del periodo revisado; y
 
-Si con base en la contabilidad y documentación del contribuyente o información de terceros, no se pudiera determinar la base gravable de la contribución, la autoridad fiscal podrá determinarla en forma estimativa tomando los datos o información de terceros, así como la información contenida en los expedientes o documentos que lleven o tengan en su poder cualquier autoridad u organismo desconcentrado o público.
+II. Si con base en la contabilidad y documentación del contribuyente o información de terceros, no se pudiera determinar la base gravable de la contribución, la autoridad fiscal podrá determinarla en forma estimativa tomando los datos o información de terceros, así como la información contenida en los expedientes o documentos que lleven o tengan en su poder cualquier autoridad u organismo desconcentrado o público.
 
 Si de dicho expediente o documentos no se lograra identificar a qué meses corresponde la base gravable o el impuesto causado, la autoridad procederá a dividir la base o el impuesto según el caso, entre el número de meses al que corresponde la información y el resultado será la base y el impuesto que corresponda a cada mes del periodo revisado.
 
@@ -1573,19 +1635,19 @@ Las autoridades fiscales podrán solicitar para guardar el debido orden de las d
 
 Las facultades de las autoridades fiscales para comprobar el cumplimiento de las disposiciones fiscales, determinar las contribuciones omitidas y sus accesorios, así como para imponer sanciones por infracciones a las disposiciones fiscales, se extinguen en el plazo de cinco años contados a partir:
 
-Del día siguiente a aquel en que se presentó la declaración o aviso, cuando se tenga la obligación de hacerlo. Cuando se presenten declaraciones complementarias, el plazo empezará a computarse a partir del día siguiente a aquel en que se presenten;
+I. Del día siguiente a aquel en que se presentó la declaración o aviso, cuando se tenga la obligación de hacerlo. Cuando se presenten declaraciones complementarias, el plazo empezará a computarse a partir del día siguiente a aquel en que se presenten;
 
-Del día siguiente a aquel en que el crédito fiscal debió pagarse, si no existiera obligación de presentar declaraciones, manifestaciones o avisos;
+II. Del día siguiente a aquel en que el crédito fiscal debió pagarse, si no existiera obligación de presentar declaraciones, manifestaciones o avisos;
 
-Del día siguiente a aquel en que se hubiera cometido la infracción a las disposiciones fiscales, pero si la infracción fuese de carácter continuo, el término correrá a partir del día siguiente a aquel en que se hubiere cesado la consumación o se hubiese realizado la última conducta o hecho, respectivamente, y
+III. Del día siguiente a aquel en que se hubiera cometido la infracción a las disposiciones fiscales, pero si la infracción fuese de carácter continuo, el término correrá a partir del día siguiente a aquel en que se hubiere cesado la consumación o se hubiese realizado la última conducta o hecho, respectivamente, y
 
-Del día siguiente a aquel en que se levante el acta de incumplimiento de la obligación garantizada, tratándose de la exigibilidad de fianza a favor del Estado para garantizar el interés fiscal, la cual será notificada a la afianzadora;
+IV. Del día siguiente a aquel en que se levante el acta de incumplimiento de la obligación garantizada, tratándose de la exigibilidad de fianza a favor del Estado para garantizar el interés fiscal, la cual será notificada a la afianzadora;
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA EL CÓDIGO.
 
 *ADICIONADA, P.O. 7 DE DICIEMBRE DE 2009*
 
-Del día siguiente a aquel en que los contribuyentes presenten suspensión de actividades.
+V. Del día siguiente a aquel en que los contribuyentes presenten suspensión de actividades.
 
 ###### Artículo 79.
 
@@ -1595,15 +1657,15 @@ Se extinguen las facultades de las autoridades fiscales en un plazo de siete añ
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-Cuando no se encuentre inscrito en el Registro Estatal de Contribuyentes;
+I. Cuando no se encuentre inscrito en el Registro Estatal de Contribuyentes;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-Cuando dentro de las facultades de las autoridades fiscales se investiguen hechos constitutivos de delito en materia fiscal, y
+II. Cuando dentro de las facultades de las autoridades fiscales se investiguen hechos constitutivos de delito en materia fiscal, y
 
 *ADICIONADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-Cuando no haya presentado declaraciones según corresponda, estando obligado a presentarlas.
+III. Cuando no haya presentado declaraciones según corresponda, estando obligado a presentarlas.
 
 Los plazos señalados en este artículo no están sujetos a interrupción y sólo se suspenderán cuando se ejerzan las facultades de comprobación de las autoridades fiscales previstas en este código.
 
@@ -1629,17 +1691,17 @@ Todos los ingresos que tenga derecho a percibir el Estado o los municipios, ser�
 
 La Secretaría y las tesorerías serán las encargadas de formular la estimación de sus ingresos, con base en las políticas y criterios generales que se establezcan. Para tal efecto atenderán a:
 
-La estimación de los ingresos correspondientes al cierre del ejercicio en curso;
+I. La estimación de los ingresos correspondientes al cierre del ejercicio en curso;
 
-Los ingresos provenientes de la Coordinación Fiscal y Hacendaria;
+II. Los ingresos provenientes de la Coordinación Fiscal y Hacendaria;
 
-Los ingresos propios;
+III. Los ingresos propios;
 
-Los ingresos relativos a adeudos anteriores al ejercicio;
+IV. Los ingresos relativos a adeudos anteriores al ejercicio;
 
-Las transferencias de la Federación o del Estado, y
+V. Las transferencias de la Federación o del Estado, y
 
-Las expectativas de los ingresos derivados del financiamiento o deuda pública y otros.
+VI. Las expectativas de los ingresos derivados del financiamiento o deuda pública y otros.
 
 Las estimaciones de los ingresos deberán ser calendarizadas por mes.
 
@@ -1727,53 +1789,53 @@ Están obligados al pago del Impuesto Estatal Sobre Tenencia o Uso de Vehículos
 
 Para efectos de este Capítulo, se considerará como:
 
-Vehículos de Motor. A los automóviles, motocicletas, minibuses, microbuses, autobuses, omnibuses, camiones, vehículos eléctricos y tractores no agrícolas tipo quinta rueda y demás a que se refiere este Código;
+I. Vehículos de Motor. A los automóviles, motocicletas, minibuses, microbuses, autobuses, omnibuses, camiones, vehículos eléctricos y tractores no agrícolas tipo quinta rueda y demás a que se refiere este Código;
 
-Marca. Las denominaciones y distintivos que los fabricantes dan a sus vehículos para diferenciarlos de los demás;
+II. Marca. Las denominaciones y distintivos que los fabricantes dan a sus vehículos para diferenciarlos de los demás;
 
-Año Modelo. El año de fabricación o ejercicio automotriz comprendido por el periodo entre los días primero de octubre del año anterior y el treinta de septiembre del año que transcurra;
+III. Año Modelo. El año de fabricación o ejercicio automotriz comprendido por el periodo entre los días primero de octubre del año anterior y el treinta de septiembre del año que transcurra;
 
-Modelo. Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea;
+IV. Modelo. Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea;
 
-Carrocería Básica. El conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de la que derivan los diversos modelos;
+V. Carrocería Básica. El conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de la que derivan los diversos modelos;
 
-Versión. Cada una de las distintas presentaciones comerciales que tiene un modelo;
+VI. Versión. Cada una de las distintas presentaciones comerciales que tiene un modelo;
 
-Línea:
+VII. Línea:
 
-Automóviles con motor de gasolina o gas hasta de cuatro cilindros;
+a) Automóviles con motor de gasolina o gas hasta de cuatro cilindros;
 
-Automóviles con motor de gasolina o gas de seis u ocho cilindros;
+b) Automóviles con motor de gasolina o gas de seis u ocho cilindros;
 
-Automóviles con motor diesel;
+c) Automóviles con motor diesel;
 
-Camiones con motor de gasolina, gas o diesel;
+d) Camiones con motor de gasolina, gas o diesel;
 
-Tractores no agrícolas, tipo quinta rueda;
+e) Tractores no agrícolas, tipo quinta rueda;
 
-Autobuses integrales;
+f) Autobuses integrales;
 
-Automóviles eléctricos; y
+g) Automóviles eléctricos; y
 
-Automóviles cuyo motor combine energía proveniente de gas, gasolina o eléctrico.
-
-N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
-
-*REFORMADA, P.O. 23 DE DICIEMBRE DE 2011*
-
-Comerciantes en el Ramo de Vehículos. A las personas físicas y morales cuya actividad sea la venta de vehículos nuevos o usados; nacionales o importados.
-
-Vehículo nuevo:
-
-El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos;
-
-El importado definitivamente al país que corresponda al año modelo posterior al de aplicación de las disposiciones a que se refiere este Capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva; y
+h) Automóviles cuyo motor combine energía proveniente de gas, gasolina o eléctrico.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2011*
 
-Valor Total del Vehículo. El precio de enajenación al consumidor, fijado por el fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía Federal como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, incluyendo el equipo que provenga de fábrica o en su caso el que se adicione por el enajenante a solicitud del consumidor, así como las contribuciones que se deban pagar con motivo de la importación, a excepción del impuesto al valor agregado y en su caso, del valor de blindaje del vehículo.
+VIII. Comerciantes en el Ramo de Vehículos. A las personas físicas y morales cuya actividad sea la venta de vehículos nuevos o usados; nacionales o importados.
+
+IX. Vehículo nuevo:
+
+a) El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos;
+
+b) El importado definitivamente al país que corresponda al año modelo posterior al de aplicación de las disposiciones a que se refiere este Capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva; y
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+*REFORMADA, P.O. 23 DE DICIEMBRE DE 2011*
+
+X. Valor Total del Vehículo. El precio de enajenación al consumidor, fijado por el fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía Federal como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, incluyendo el equipo que provenga de fábrica o en su caso el que se adicione por el enajenante a solicitud del consumidor, así como las contribuciones que se deban pagar con motivo de la importación, a excepción del impuesto al valor agregado y en su caso, del valor de blindaje del vehículo.
 
 En el valor total del vehículo a que hace referencia el párrafo anterior, no se incluirán los intereses derivados de créditos otorgados para la adquisición del mismo.
 
@@ -1795,7 +1857,7 @@ Este impuesto se pagará y recaudará de acuerdo con las características del ve
 
 Tratándose de automóviles, minibuses, microbuses, autobuses, omnibuses, camiones y tractores no agrícolas tipo quinta rueda, nuevos, el impuesto a que se refiere este Capítulo, se calculará de la forma siguiente:
 
-En el caso de automóviles nuevos, destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la siguiente:
+a) En el caso de automóviles nuevos, destinados al transporte hasta de quince pasajeros, el impuesto será la cantidad que resulte de aplicar al valor total del vehículo, la siguiente:
 
 TARIFA
 
@@ -1815,7 +1877,7 @@ Límite inferior Límite superior Cuota fija Tasa para aplicarse
 
 1,711,052.63 En adelante 163,135.16 19.1
 
-Para automóviles nuevos destinados al transporte de más de quince pasajeros o para el transporte de efectos cuyo peso bruto vehicular sea menor a 15 toneladas y para automóviles nuevos que cuenten con placas de servicio público de transporte de pasajeros y los automóviles de alquiler en su modalidad de taxis, el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del vehículo.
+b) Para automóviles nuevos destinados al transporte de más de quince pasajeros o para el transporte de efectos cuyo peso bruto vehicular sea menor a 15 toneladas y para automóviles nuevos que cuenten con placas de servicio público de transporte de pasajeros y los automóviles de alquiler en su modalidad de taxis, el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del vehículo.
 
 Cuando el peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando la cantidad que resulte de aplicar el 0.50% al valor total del automóvil, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que el peso sea mayor de 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad.
 
@@ -1891,9 +1953,9 @@ El resultado obtenido conforme al párrafo anterior, se actualizará de acuerdo 
 
 Tratándose de automóviles de servicio particular que pasen a ser de servicio público de transporte de alquiler en su modalidad de taxis, el impuesto a que se refiere este Capítulo, se calculará para el ejercicio fiscal siguiente a aquél en el que se dé este supuesto, conforme al siguiente procedimiento:
 
-El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en el artículo 93 D de este Código, y
+I. El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la tabla establecida en el artículo 93 D de este Código, y
 
-La cantidad obtenida conforme a la fracción anterior se actualizará de conformidad con lo dispuesto en el artículo 93 H de este Código; el resultado obtenido se multiplicará por 0.245%.
+II. La cantidad obtenida conforme a la fracción anterior se actualizará de conformidad con lo dispuesto en el artículo 93 H de este Código; el resultado obtenido se multiplicará por 0.245%.
 
 Para los efectos de este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo.
 
@@ -1907,7 +1969,7 @@ Tratándose de automóviles de fabricación nacional o importados, destinados al
 
 *ADICIONADO, P.O. 16 DE MARZO DE 2011*
 
-El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
+a) El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo al año modelo del vehículo, de conformidad con la siguiente:
 
 TABLA
 
@@ -1935,7 +1997,7 @@ Antigüedad depreciación
 
 *ADICIONADO, P.O. 16 DE MARZO DE 2011*
 
-La cantidad obtenida conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en el artículo 93 H de este Código; al resultado se le aplicará la tarifa establecida en el artículo 93 A de este Código.
+b) La cantidad obtenida conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en el artículo 93 H de este Código; al resultado se le aplicará la tarifa establecida en el artículo 93 A de este Código.
 
 *ADICIONADO, P.O. 16 DE MARZO DE 2011*
 
@@ -1947,7 +2009,7 @@ Para efectos de la depreciación y actualización a que se refiere este artícul
 
 Tratándose de motocicletas de fabricación nacional o importada, de hasta nueve años modelo anteriores al de aplicación de este Código, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total de la motocicleta se multiplicará por el factor de depreciación, de acuerdo al año modelo de la motocicleta, de conformidad con la siguiente:
+a) El valor total de la motocicleta se multiplicará por el factor de depreciación, de acuerdo al año modelo de la motocicleta, de conformidad con la siguiente:
 
 TABLA
 
@@ -1973,7 +2035,7 @@ Antigüedad depreciación
 
 9 0.1
 
-La cantidad obtenida conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en el artículo 93 H de este Código; al resultado se le aplicará la tarifa establecida en el artículo 93 B de este Código.
+b) La cantidad obtenida conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en el artículo 93 H de este Código; al resultado se le aplicará la tarifa establecida en el artículo 93 B de este Código.
 
 Para efectos de la depreciación y actualización a que se refiere este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo.
 
@@ -2073,7 +2135,7 @@ HELICOPTEROS 2,600.99
 
 Tratándose de embarcaciones, veleros, esquís acuáticos motorizados, motocicletas acuáticas y tablas de oleaje con motor, usados, el impuesto será el que resulte de aplicar el procedimiento siguiente:
 
-El valor total del vehículo de que se trate se multiplicará por el factor de depreciación de acuerdo al año modelo, de conformidad con la siguiente:
+a) El valor total del vehículo de que se trate se multiplicará por el factor de depreciación de acuerdo al año modelo, de conformidad con la siguiente:
 
 TABLA
 
@@ -2117,7 +2179,7 @@ Años de Antigüedad Factor de depreciación
 
 19 y siguientes 0.0375
 
-La cantidad obtenida conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en el artículo 93 H de este Código; al resultado se le aplicará la tarifa establecida en el artículo 93 L de este Código.
+b) La cantidad obtenida conforme al inciso anterior, se actualizará de conformidad con lo dispuesto en el artículo 93 H de este Código; al resultado se le aplicará la tarifa establecida en el artículo 93 L de este Código.
 
 Para los efectos de la depreciación y actualización a que se refiere este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo.
 
@@ -2133,113 +2195,113 @@ Las autoridades competentes para expedir los certificados de aeronavegabilidad o
 
 A requerimiento de las autoridades fiscales, los sujetos obligados al pago del impuesto a que se refiere este Capítulo, deberán presentar:
 
-Original del documento que ampare la propiedad del vehículo, a través de alguno de los documentos y en los supuestos siguientes:
+I. Original del documento que ampare la propiedad del vehículo, a través de alguno de los documentos y en los supuestos siguientes:
 
-Factura impresa, en el supuesto en el que se hayan cedido los derechos de propiedad del vehículo, deberá acreditar el endoso;
+a) Factura impresa, en el supuesto en el que se hayan cedido los derechos de propiedad del vehículo, deberá acreditar el endoso;
 
-En caso de que haya sido enajenado el vehículo deberá exhibir factura emitida a nombre del propietario actual;
-
-*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
-
-Tratándose de Comprobante Fiscal Digital CFD emitido a partir del año dos mil cinco deberá anexar contrato de compraventa y copia de la credencial para votar vigente expedida por el Instituto Nacional Electoral del vendedor, a la fecha del contrato;
+b) En caso de que haya sido enajenado el vehículo deberá exhibir factura emitida a nombre del propietario actual;
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Tratándose de Comprobante Fiscal Digital por Internet CFDI emitido a partir del año dos mil once, de conformidad con el artículo 29 del Código Fiscal de la Federación, en caso de que la factura se emita por una persona física deberá presentar el seguimiento de facturas. Si la factura no fue emitida a su nombre deberá anexar contrato de compraventa y copia de la identificación oficial con fotografía del vendedor vigente a la fecha del contrato, e
+c) Tratándose de Comprobante Fiscal Digital CFD emitido a partir del año dos mil cinco deberá anexar contrato de compraventa y copia de la credencial para votar vigente expedida por el Instituto Nacional Electoral del vendedor, a la fecha del contrato;
 
-Copia de la factura de origen para modelos con antigüedad de hasta diez años.
+*REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
+
+d) Tratándose de Comprobante Fiscal Digital por Internet CFDI emitido a partir del año dos mil once, de conformidad con el artículo 29 del Código Fiscal de la Federación, en caso de que la factura se emita por una persona física deberá presentar el seguimiento de facturas. Si la factura no fue emitida a su nombre deberá anexar contrato de compraventa y copia de la identificación oficial con fotografía del vendedor vigente a la fecha del contrato, e
+
+e) Copia de la factura de origen para modelos con antigüedad de hasta diez años.
 
 De los documentos señalados en esta fracción, no se aceptarán copias certificadas.
 
-Comprobante de domicilio no mayor a tres meses de su expedición consistente en:
+II. Comprobante de domicilio no mayor a tres meses de su expedición consistente en:
 
-Recibo telefónico;
+a) Recibo telefónico;
 
-Servicio de internet o telefonía móvil;
+b) Servicio de internet o telefonía móvil;
 
-Recibo de energía eléctrica; e
+c) Recibo de energía eléctrica; e
 
-Constancia de Situación Fiscal.
+d) Constancia de Situación Fiscal.
 
-Comprobantes del pago de este impuesto y de los derechos de control vehicular, en los que conste el sello del lugar autorizado en que se haya realizado dicho pago o bien, el comprobante de pago computarizado, cuya expedición no sea mayor al plazo de cinco años o en su caso certificación vehicular de pagos, debiendo cumplir con lo dispuesto en la fracción I de este artículo;
+III. Comprobantes del pago de este impuesto y de los derechos de control vehicular, en los que conste el sello del lugar autorizado en que se haya realizado dicho pago o bien, el comprobante de pago computarizado, cuya expedición no sea mayor al plazo de cinco años o en su caso certificación vehicular de pagos, debiendo cumplir con lo dispuesto en la fracción I de este artículo;
 
-(DEROGADA, P.O. 28 DE NOVIEMBRE DE 2025)
+IV. (DEROGADA, P.O. 28 DE NOVIEMBRE DE 2025)
 
-Identificación oficial con fotografía original vigente:
+V. Identificación oficial con fotografía original vigente:
 
-Credencial para votar expedida por el Instituto Nacional Electoral;
+a) Credencial para votar expedida por el Instituto Nacional Electoral;
 
-Pasaporte;
+b) Pasaporte;
 
-Cartilla militar; e
+c) Cartilla militar; e
 
-Cédula profesional.
+d) Cédula profesional.
 
-Tratándose de vehículos de procedencia extranjera, acreditar con la documentación original respectiva su legal y definitiva estancia en el país, mediante:
+VI. Tratándose de vehículos de procedencia extranjera, acreditar con la documentación original respectiva su legal y definitiva estancia en el país, mediante:
 
-Título de propiedad de la unidad o sentencia del juicio de usucapión y acuerdo que declare la sentencia ejecutoriada;
+a) Título de propiedad de la unidad o sentencia del juicio de usucapión y acuerdo que declare la sentencia ejecutoriada;
 
-Constancia de inscripción;
+b) Constancia de inscripción;
 
 REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025)
 
-Pedimento por la importación definitiva con las características descritas del vehículo, en caso de que el pedimento venga expedido a nombre de persona física o moral con actividad empresarial o comercial, deberá presentar la factura correspondiente;
+c) Pedimento por la importación definitiva con las características descritas del vehículo, en caso de que el pedimento venga expedido a nombre de persona física o moral con actividad empresarial o comercial, deberá presentar la factura correspondiente;
 
-Contrato de compraventa con identificación oficial con fotografía vigente del vendedor siempre y cuando el título de propiedad no se encuentre endosado;
+d) Contrato de compraventa con identificación oficial con fotografía vigente del vendedor siempre y cuando el título de propiedad no se encuentre endosado;
 
-Cédula de vehículo extranjero y en su caso validación de tenencias; e
+e) Cédula de vehículo extranjero y en su caso validación de tenencias; e
 
-Presentar la unidad vehicular para su revisión.
+f) Presentar la unidad vehicular para su revisión.
 
 La cédula de vehículo extranjero para vehículos con placas del Estado, se deberá presentar cuando haya programa de reemplacamiento o bien, cuando se realicen movimientos al Padrón Estatal Vehicular.
 
-Tratándose de vehículos clásicos deberán presentar dictamen que certifique al noventa por ciento la originalidad y antigüedad de treinta años expedido por la agencia automotriz autorizada por la Secretaría y la Secretaría de Movilidad y Transporte;
+VII. Tratándose de vehículos clásicos deberán presentar dictamen que certifique al noventa por ciento la originalidad y antigüedad de treinta años expedido por la agencia automotriz autorizada por la Secretaría y la Secretaría de Movilidad y Transporte;
 
-Tratándose del servicio público, además, el acuerdo de otorgamiento de concesión y tarjeta de circulación o de permiso, según sea el caso;
+VIII. Tratándose del servicio público, además, el acuerdo de otorgamiento de concesión y tarjeta de circulación o de permiso, según sea el caso;
 
-Tratándose del servicio público foráneo presentar baja correspondiente;
+IX. Tratándose del servicio público foráneo presentar baja correspondiente;
 
-Tratándose de transporte federal foráneo presentar baja correspondiente;
-
-*REFORMADA, P.O. 28 DE NOVIEMBRE DE 2025*
-
-Copia autentificada del acta levantada ante el Ministerio Público o del documento en el que conste el robo, siniestro y/o extravío del vehículo, en los casos que proceda; en caso de pérdida total por siniestro se deberá presentar oficio emitido por la aseguradora, en el que se determine que el vehículo es apto para circular; tratándose de robo deberá adjuntar el acuse de la denuncia presentada, así como la liberación del corralón correspondiente;
+X. Tratándose de transporte federal foráneo presentar baja correspondiente;
 
 *REFORMADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Tarjeta de circulación o en su caso, constancia de baja de placas; en caso de extravío o robo de la tarjeta de circulación, deberá presentar copia autentificada del acta de hechos tramitada ante el Ministerio Público, así como el certificado de no infracción;
+XI. Copia autentificada del acta levantada ante el Ministerio Público o del documento en el que conste el robo, siniestro y/o extravío del vehículo, en los casos que proceda; en caso de pérdida total por siniestro se deberá presentar oficio emitido por la aseguradora, en el que se determine que el vehículo es apto para circular; tratándose de robo deberá adjuntar el acuse de la denuncia presentada, así como la liberación del corralón correspondiente;
 
-Para el caso de las personas morales se presentará lo siguiente:
+*REFORMADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Acta constitutiva y sus modificaciones, debidamente inscritas ante la Dirección de Notarías y Registros Públicos del Estado;
+XII. Tarjeta de circulación o en su caso, constancia de baja de placas; en caso de extravío o robo de la tarjeta de circulación, deberá presentar copia autentificada del acta de hechos tramitada ante el Ministerio Público, así como el certificado de no infracción;
 
-Poder notarial debidamente inscrito ante la Dirección de Notarías y Registros Públicos del Estado;
+XIII. Para el caso de las personas morales se presentará lo siguiente:
 
-Constancia de situación fiscal actualizada, no mayor a tres meses de su expedición y apertura de establecimiento en el Estado;
+a) Acta constitutiva y sus modificaciones, debidamente inscritas ante la Dirección de Notarías y Registros Públicos del Estado;
+
+b) Poder notarial debidamente inscrito ante la Dirección de Notarías y Registros Públicos del Estado;
+
+c) Constancia de situación fiscal actualizada, no mayor a tres meses de su expedición y apertura de establecimiento en el Estado;
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Recibo de luz o teléfono fijo con una antigüedad no mayor a dos meses como comprobante de domicilio a nombre de la persona moral;
+d) Recibo de luz o teléfono fijo con una antigüedad no mayor a dos meses como comprobante de domicilio a nombre de la persona moral;
 
-Identificación oficial con fotografía del representante legal;
+e) Identificación oficial con fotografía del representante legal;
 
-(DEROGADO, P.O. 28 DE NOVIEMBRE DE 2025)
+f) (DEROGADO, P.O. 28 DE NOVIEMBRE DE 2025)
 
-Carta de presentación firmada por el representante legal y notificado a la Secretaría y la Secretaría de Movilidad y Transporte, e
+g) Carta de presentación firmada por el representante legal y notificado a la Secretaría y la Secretaría de Movilidad y Transporte, e
 
-Así como los documentos señalados en las fracciones I, III, VI, VII, IX, X y XI.
+h) Así como los documentos señalados en las fracciones I, III, VI, VII, IX, X y XI.
 
-En caso de los entes públicos deberán acreditar su personalidad a través de:
+XIV. En caso de los entes públicos deberán acreditar su personalidad a través de:
 
-Documento por el que se creó el ente público;
+a) Documento por el que se creó el ente público;
 
-Documento que acredite la personalidad del titular de dicho ente público; e
+b) Documento que acredite la personalidad del titular de dicho ente público; e
 
-Oficio de designación del que se desprenda la facultad para realizar el trámite correspondiente.
+c) Oficio de designación del que se desprenda la facultad para realizar el trámite correspondiente.
 
 *ADICIONADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Las personas de nacionalidad extranjera únicamente podrán realizar trámites cuando cuenten con residencia permanente en el país, debidamente acreditada conforme a la legislación migratoria aplicable.
+XV. Las personas de nacionalidad extranjera únicamente podrán realizar trámites cuando cuenten con residencia permanente en el país, debidamente acreditada conforme a la legislación migratoria aplicable.
 
 En ningún caso se aceptarán documentos que presenten alteraciones, tachaduras, enmendaduras, enmicados o estén vencidos.
 
@@ -2321,11 +2383,11 @@ En los casos de vehículos procedentes de otras entidades federativas, y de los 
 
 Son responsables solidarios del pago de este impuesto:
 
-Quienes por cualquier título adquieran la propiedad, tenencia o uso de los vehículos a que se refiere este Capítulo, incluso en consignación o comisión, hasta por el monto del impuesto que, en su caso se hubiese dejado de pagar, y
+I. Quienes por cualquier título adquieran la propiedad, tenencia o uso de los vehículos a que se refiere este Capítulo, incluso en consignación o comisión, hasta por el monto del impuesto que, en su caso se hubiese dejado de pagar, y
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-Las personas que en ejercicio de sus funciones autoricen altas en el padrón vehicular estatal o cambios de placas sin cerciorarse del pago de este Impuesto.
+II. Las personas que en ejercicio de sus funciones autoricen altas en el padrón vehicular estatal o cambios de placas sin cerciorarse del pago de este Impuesto.
 
 *ADICIONADO, P.O. 16 DE MARZO DE 2011*
 
@@ -2337,21 +2399,21 @@ Los servidores o empleados públicos que realicen los actos administrativos a qu
 
 No están obligados al pago del gravamen a que se refiere este capítulo, los propietarios de los vehículos que a continuación se mencionan:
 
-Los destinados al servicio de misiones diplomáticas y consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
+I. Los destinados al servicio de misiones diplomáticas y consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
 
-Los que la Federación, Estado y Municipios utilicen para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios, y las ambulancias dependientes de cualquiera de esas entidades o de instituciones de beneficencia autorizadas por la Ley de la materia y los destinados a los cuerpos de bomberos;
+II. Los que la Federación, Estado y Municipios utilicen para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios, y las ambulancias dependientes de cualquiera de esas entidades o de instituciones de beneficencia autorizadas por la Ley de la materia y los destinados a los cuerpos de bomberos;
 
-Los eléctricos o aquéllos que utilicen cualquier otra fuente de energía alternativa no contaminante, utilizados para el transporte público de personas;
+III. Los eléctricos o aquéllos que utilicen cualquier otra fuente de energía alternativa no contaminante, utilizados para el transporte público de personas;
 
-Los importados temporalmente en los términos de la legislación aduanera;
+IV. Los importados temporalmente en los términos de la legislación aduanera;
 
-Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación;
+V. Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación;
 
-Las embarcaciones dedicadas al transporte mercante o a la pesca comercial;
+VI. Las embarcaciones dedicadas al transporte mercante o a la pesca comercial;
 
-Las aeronaves monomotores de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga; y
+VII. Las aeronaves monomotores de una plaza, fabricadas o adaptadas para fumigar, rociar o esparcir líquidos o sólidos, con tolva de carga; y
 
-Las aeronaves con más de veinte pasajeros, destinadas al aerotransporte de público en general.
+VIII. Las aeronaves con más de veinte pasajeros, destinadas al aerotransporte de público en general.
 
 Los propietarios, tenedores o usuarios de los vehículos a que se refiere este artículo, para gozar del beneficio que el mismo establece, al momento de solicitarlo deberán de comprobar ante las Oficinas Recaudadoras y/o la Secretaría que se encuentran comprendidos en dichos supuestos.
 
@@ -2393,27 +2455,27 @@ Están obligados al pago de este impuesto las personas físicas y morales que en
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-Organicen, administren, exploten o patrocinen loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos, asimismo las que obtengan o cobren premios en efectivo, en especie o en el valor de los servicios;
+I. Organicen, administren, exploten o patrocinen loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos, asimismo las que obtengan o cobren premios en efectivo, en especie o en el valor de los servicios;
 
-Distribuyan o vendan billetes, boletos o cualesquier otro instrumento que dé el derecho a participar en las actividades enunciadas en este capítulo;
+II. Distribuyan o vendan billetes, boletos o cualesquier otro instrumento que dé el derecho a participar en las actividades enunciadas en este capítulo;
 
-Reciban o registren apuestas dentro del Estado, independientemente de que el organizador del evento y el desarrollo de éste sean fuera del mismo;
+III. Reciban o registren apuestas dentro del Estado, independientemente de que el organizador del evento y el desarrollo de éste sean fuera del mismo;
 
-Cobren los premios, derivados de las actividades enunciadas en la fracción primera de este artículo, cuando los billetes, boletos o contraseñas sean cobrados en el Estado, independientemente del lugar en que se realice el evento, y
+IV. Cobren los premios, derivados de las actividades enunciadas en la fracción primera de este artículo, cuando los billetes, boletos o contraseñas sean cobrados en el Estado, independientemente del lugar en que se realice el evento, y
 
-Reciban o cobren premios en el territorio del Estado, sin importar que el evento se hubiere celebrado fuera de éste.
+V. Reciban o cobren premios en el territorio del Estado, sin importar que el evento se hubiere celebrado fuera de éste.
 
 ###### Artículo 100.
 
 Los contribuyentes que organicen, administren, exploten o patrocinen, loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos, tendrán, independientemente de las obligaciones de carácter general previstas en este código, las siguientes:
 
-Expedir boletos o comprobantes impresos por imprenta autorizada, que den derecho a participar en la lotería, rifa, sorteo, concurso o juego con cruce de apuesta legalmente permitidos numerados progresivamente, en los que se exprese el nombre de la empresa, el tipo de actividad, costo del mismo, los datos de la imprenta autorizada, número de folios de boletos emitidos, la fecha de emisión, y presentarlos junto con la factura respectiva ante la Secretaría, para su autorización, cuando menos cinco días hábiles antes de que se lleve a cabo la actividad gravada, así como señalar en los boletos, billetes, contraseñas o instrumentos que permitan participar en las actividades mencionadas el valor de los premios, aún cuando estos sean en especie. Dicha autoridad deberá proceder a sellar el boletaje;
+I. Expedir boletos o comprobantes impresos por imprenta autorizada, que den derecho a participar en la lotería, rifa, sorteo, concurso o juego con cruce de apuesta legalmente permitidos numerados progresivamente, en los que se exprese el nombre de la empresa, el tipo de actividad, costo del mismo, los datos de la imprenta autorizada, número de folios de boletos emitidos, la fecha de emisión, y presentarlos junto con la factura respectiva ante la Secretaría, para su autorización, cuando menos cinco días hábiles antes de que se lleve a cabo la actividad gravada, así como señalar en los boletos, billetes, contraseñas o instrumentos que permitan participar en las actividades mencionadas el valor de los premios, aún cuando estos sean en especie. Dicha autoridad deberá proceder a sellar el boletaje;
 
-Vender únicamente boletos con autorización oficial;
+II. Vender únicamente boletos con autorización oficial;
 
-Retener el monto del impuesto que les corresponda cubrir, a cargo de quien reciba los premios, y
+III. Retener el monto del impuesto que les corresponda cubrir, a cargo de quien reciba los premios, y
 
-Proporcionar al ganador del premio, cuando éste lo solicite, constancia de retención del impuesto a su cargo.
+IV. Proporcionar al ganador del premio, cuando éste lo solicite, constancia de retención del impuesto a su cargo.
 
 ###### Artículo 101.
 
@@ -2435,17 +2497,17 @@ Cuando no exista una contraprestación para participar en una lotería, rifa, so
 
 Este impuesto se determinará y recaudará aplicando a la base gravable la tasa que para cada evento se establece a continuación:
 
-Para los organizadores de loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos, la tasa será del ocho por ciento, y
+I. Para los organizadores de loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos, la tasa será del ocho por ciento, y
 
-Por premios obtenidos, se pagará el seis por ciento.
+II. Por premios obtenidos, se pagará el seis por ciento.
 
 ###### Artículo 103.
 
 El pago de este impuesto deberá efectuarse en las instituciones de crédito autorizadas, dentro de los plazos siguientes:
 
-Cuando las loterías, las rifas, los sorteos, los concursos y juegos con cruce de apuestas legalmente permitidos se realicen por contribuyentes habituales, se pagará el impuesto dentro de los cinco días hábiles siguientes a la fecha de su celebración, conjuntamente con el importe del impuesto retenido, a cargo de quien obtuvo el premio;
+I. Cuando las loterías, las rifas, los sorteos, los concursos y juegos con cruce de apuestas legalmente permitidos se realicen por contribuyentes habituales, se pagará el impuesto dentro de los cinco días hábiles siguientes a la fecha de su celebración, conjuntamente con el importe del impuesto retenido, a cargo de quien obtuvo el premio;
 
-Cuando se trate de contribuyentes eventuales, deberán otorgar un depósito equivalente al cincuenta por ciento del impuesto correspondiente al total del boletaje emitido, en efectivo o mediante fianza expedida por institución legalmente autorizada y presentarse ante la citada Secretaría al día hábil siguiente de la realización del evento o actividad, con el boletaje sobrante en su caso, a fin de determinar los boletos vendidos y como consecuencia, la diferencia a cargo o a favor del contribuyente, con base en los porcentajes establecidos en este capítulo, debiendo enterar en ese mismo día el impuesto a cargo que resulte.
+II. Cuando se trate de contribuyentes eventuales, deberán otorgar un depósito equivalente al cincuenta por ciento del impuesto correspondiente al total del boletaje emitido, en efectivo o mediante fianza expedida por institución legalmente autorizada y presentarse ante la citada Secretaría al día hábil siguiente de la realización del evento o actividad, con el boletaje sobrante en su caso, a fin de determinar los boletos vendidos y como consecuencia, la diferencia a cargo o a favor del contribuyente, con base en los porcentajes establecidos en este capítulo, debiendo enterar en ese mismo día el impuesto a cargo que resulte.
 
 Lo anterior, sin perjuicio de que la autoridad fiscalizadora intervenga directamente el día en que se celebre la actividad.
 
@@ -2481,29 +2543,29 @@ Es objeto de este impuesto, el ingreso que perciban las personas físicas y mora
 
 Están obligados al pago de este impuesto, las personas físicas y morales que en el Estado, habitual u ocasionalmente:
 
-Organicen, administren, exploten o patrocinen diversiones o espectáculos públicos, y
+I. Organicen, administren, exploten o patrocinen diversiones o espectáculos públicos, y
 
-Enajenen o vendan boletos o cualquier instrumento que dé el derecho de asistir a diversiones o espectáculos públicos.
+II. Enajenen o vendan boletos o cualquier instrumento que dé el derecho de asistir a diversiones o espectáculos públicos.
 
 ###### Artículo 107.
 
 Los contribuyentes que organicen funciones de circo, obras de teatro, eventos deportivos, culturales, juegos mecánicos y otros que fomenten la sana diversión y esparcimiento, eventos taurinos, ecuestres, bailes, audiciones musicales, así como espectáculos públicos de similar naturaleza y cualquier otro espectáculo con cuota de admisión, tendrán, independientemente de las obligaciones de carácter general previstas en este código, las siguientes:
 
-Dar aviso a la oficina recaudadora que corresponda, a más tardar cinco días antes al que se inicien las actividades gravadas;
+I. Dar aviso a la oficina recaudadora que corresponda, a más tardar cinco días antes al que se inicien las actividades gravadas;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-Expedir boletos o comprobantes impresos, que den derecho de admisión a funciones de circo, obras de teatro, eventos deportivos, culturales, juegos mecánicos y otros que fomenten la sana diversión y esparcimiento, eventos taurinos, ecuestres, bailes, audiciones musicales, así como espectáculos públicos de similar naturaleza y cualquier otro espectáculo con cuota de admisión, en los que se exprese el nombre de la empresa, el tipo de actividad, costo del mismo, los datos de la imprenta autorizada, número de folios de boletos emitidos, la fecha de emisión, y presentarlos junto con la factura respectiva ante la Secretaría, para su autorización, cuando menos cinco días hábiles antes de que se lleve a cabo la actividad gravada. Dicha autoridad deberá proceder a sellar el boletaje.
+II. Expedir boletos o comprobantes impresos, que den derecho de admisión a funciones de circo, obras de teatro, eventos deportivos, culturales, juegos mecánicos y otros que fomenten la sana diversión y esparcimiento, eventos taurinos, ecuestres, bailes, audiciones musicales, así como espectáculos públicos de similar naturaleza y cualquier otro espectáculo con cuota de admisión, en los que se exprese el nombre de la empresa, el tipo de actividad, costo del mismo, los datos de la imprenta autorizada, número de folios de boletos emitidos, la fecha de emisión, y presentarlos junto con la factura respectiva ante la Secretaría, para su autorización, cuando menos cinco días hábiles antes de que se lleve a cabo la actividad gravada. Dicha autoridad deberá proceder a sellar el boletaje.
 
 *ADICIONADO [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2021*
 
 Será optativo para el contribuyente la venta de boletos o las entradas que den derecho de admisión del espectáculo de forma impresa o a través de medios electrónicos, en este último caso, además de los requisitos señalados para la emisión de boletos en el párrafo anterior, se deberán cumplir los requisitos siguientes:
 
-Señalar la plataforma o medio digital encargada de realizar la venta;
+a) Señalar la plataforma o medio digital encargada de realizar la venta;
 
-Indicar el periodo de venta;
+b) Indicar el periodo de venta;
 
-Acompauar (sic) el comprobante fiscal digital por internet que le sea emitido por la plataforma tecnológica, aplicación informática o similar en la que se especifique el número de boletaje vendido, así como sus diferentes costos y el monto total de los ingresos percibidos por la enajenación, de acuerdo al Código de Comercio y las disposiciones fiscales del orden federal.
+c) Acompauar (sic) el comprobante fiscal digital por internet que le sea emitido por la plataforma tecnológica, aplicación informática o similar en la que se especifique el número de boletaje vendido, así como sus diferentes costos y el monto total de los ingresos percibidos por la enajenación, de acuerdo al Código de Comercio y las disposiciones fiscales del orden federal.
 
 *ADICIONADO, P.O. 22 DE DICIEMBRE DE 2021*
 
@@ -2513,7 +2575,7 @@ Los contribuyentes que opten por la modalidad de venta de boletos a través de m
 
 Sobre un mismo espectáculo, podrán combinarse ambas formas de venta, satisfaciendo los requisitos antes señalados;
 
-Vender boletos únicamente con autorización oficial.
+III. Vender boletos únicamente con autorización oficial.
 
 ###### Artículo 108.
 
@@ -2531,19 +2593,19 @@ Cuando los organizadores expidan pases de cortesía o cualquier otro documento q
 
 Este impuesto se determinará y recaudará de conformidad con la base gravable a que se refiere el artículo 108 de este Código, aplicando la tasa que corresponda, según la tarifa siguiente:
 
-Funciones de circo, obras de teatro, eventos deportivos, culturales, juegos mecánicos y otros que fomenten la sana diversión y esparcimiento, el cinco por ciento, y
+I. Funciones de circo, obras de teatro, eventos deportivos, culturales, juegos mecánicos y otros que fomenten la sana diversión y esparcimiento, el cinco por ciento, y
 
-Eventos taurinos, ecuestres, bailes, audiciones musicales, así como espectáculos públicos de similar naturaleza, el ocho por ciento.
+II. Eventos taurinos, ecuestres, bailes, audiciones musicales, así como espectáculos públicos de similar naturaleza, el ocho por ciento.
 
 ###### Artículo 110.
 
 El pago de este impuesto deberá efectuarse en las instituciones de crédito autorizadas, dentro de los siguientes plazos:
 
-Cuando la explotación de espectáculos públicos se realice permanentemente en establecimientos fijos, dentro de los primeros diecisiete días del mes siguiente al en que se hubiesen percibido los ingresos objeto del gravamen, presentando al efecto una declaración de los ingresos obtenidos, en las formas aprobadas, y
+I. Cuando la explotación de espectáculos públicos se realice permanentemente en establecimientos fijos, dentro de los primeros diecisiete días del mes siguiente al en que se hubiesen percibido los ingresos objeto del gravamen, presentando al efecto una declaración de los ingresos obtenidos, en las formas aprobadas, y
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Cuando se trate de contribuyentes eventuales, deberán presentar ante la Secretaría, el boletaje correspondiente al evento o actividad a realizarse, para que se lleve a cabo su autorización previamente su venta, para lo cual habrá de otorgar un depósito equivalente al 50 por ciento del impuesto correspondiente al total del boletaje emitido, en efectivo o mediante fianza expedida por la institución legalmente autorizada, y presentarse ante la Secretaría al día hábil siguiente de la realización del evento o la actividad, con el boletaje sobrante en su caso, a fin de determinar los boletos vendidos y como consecuencia, la diferencia a cargo o a favor del contribuyente, con base al porcentaje establecido en este capítulo, debiendo enterar en ese mismo día el impuesto a cargo del que resulte.
+II. Cuando se trate de contribuyentes eventuales, deberán presentar ante la Secretaría, el boletaje correspondiente al evento o actividad a realizarse, para que se lleve a cabo su autorización previamente su venta, para lo cual habrá de otorgar un depósito equivalente al 50 por ciento del impuesto correspondiente al total del boletaje emitido, en efectivo o mediante fianza expedida por la institución legalmente autorizada, y presentarse ante la Secretaría al día hábil siguiente de la realización del evento o la actividad, con el boletaje sobrante en su caso, a fin de determinar los boletos vendidos y como consecuencia, la diferencia a cargo o a favor del contribuyente, con base al porcentaje establecido en este capítulo, debiendo enterar en ese mismo día el impuesto a cargo del que resulte.
 
 *ADICIONADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -2561,11 +2623,11 @@ Los contribuyentes eventuales no deberán iniciar el espectáculo, si no han pag
 
 Son responsables solidarios del pago de este impuesto, en ese orden:
 
-Los servidores públicos municipales que, en uso de sus facultades legales, autoricen o permitan el espectáculo público sin cerciorarse que el contribuyente haya dado aviso al que se refiere el artículo 107 de este Código, tratándose de contribuyentes eventuales que no hayan otorgado el depósito del 50% sobre el boletaje emitido;
+I. Los servidores públicos municipales que, en uso de sus facultades legales, autoricen o permitan el espectáculo público sin cerciorarse que el contribuyente haya dado aviso al que se refiere el artículo 107 de este Código, tratándose de contribuyentes eventuales que no hayan otorgado el depósito del 50% sobre el boletaje emitido;
 
-Los encargados o quienes se beneficien directamente con la organización de un espectáculo público, y
+II. Los encargados o quienes se beneficien directamente con la organización de un espectáculo público, y
 
-Las personas que mediante cualquier acto o contrato presten o arrienden los inmuebles expresamente para que se lleven a cabo actividades gravadas en este Capítulo.
+III. Las personas que mediante cualquier acto o contrato presten o arrienden los inmuebles expresamente para que se lleven a cabo actividades gravadas en este Capítulo.
 
 ###### Artículo 113.
 
@@ -2613,11 +2675,11 @@ En el caso de que los sujetos no hayan separado el impuesto, para determinar su 
 
 Este impuesto se causará en el momento en que ocurra el primero de cualquiera de los supuestos siguientes:
 
-Se expida el comprobante que ampare la contraprestación pactada;
+I. Se expida el comprobante que ampare la contraprestación pactada;
 
-Se preste el servicio de hospedaje, y
+II. Se preste el servicio de hospedaje, y
 
-Se cobre o sea exigible total o parcialmente la contraprestación pactada, aun cuando provenga de anticipos.
+III. Se cobre o sea exigible total o parcialmente la contraprestación pactada, aun cuando provenga de anticipos.
 
 ###### Artículo 119.
 
@@ -2673,9 +2735,9 @@ Los contribuyentes efectuarán el pago del impuesto en las instituciones de cré
 
 La autoridad fiscal podrá determinar presuntivamente el monto de este impuesto, en los casos siguientes:
 
-Cuando del resultado del inicio de facultades de la autoridad fiscalizadora, se ponga de manifiesto que su ingreso es superior en más de un veinte por ciento al declarado, y
+I. Cuando del resultado del inicio de facultades de la autoridad fiscalizadora, se ponga de manifiesto que su ingreso es superior en más de un veinte por ciento al declarado, y
 
-Para determinar presuntivamente, se tendrán en cuenta las actividades realizadas por el contribuyente, los documentos, expedientes y sistemas en los que consten éstas o utilice para su registro, los honorarios usuales por servicios similares, la renta del local que ocupe, luz, teléfono, sueldos y honorarios pagados, gastos fijos y otros datos que puedan utilizarse.
+II. Para determinar presuntivamente, se tendrán en cuenta las actividades realizadas por el contribuyente, los documentos, expedientes y sistemas en los que consten éstas o utilice para su registro, los honorarios usuales por servicios similares, la renta del local que ocupe, luz, teléfono, sueldos y honorarios pagados, gastos fijos y otros datos que puedan utilizarse.
 
 A la base gravable determinada conforme a las fracciones anteriores se aplicará la tasa del tres por ciento.
 
@@ -2703,11 +2765,11 @@ Los sujetos deberán pagar este impuesto, mediante declaraciones por mes vencido
 
 La autoridad fiscal podrá determinar presuntivamente el monto de este impuesto, en los casos siguientes:
 
-Cuando del resultado del inicio de facultades de la autoridad fiscalizadora, se ponga de manifiesto que su ingreso es superior en más de un veinte por ciento al declarado, y
+I. Cuando del resultado del inicio de facultades de la autoridad fiscalizadora, se ponga de manifiesto que su ingreso es superior en más de un veinte por ciento al declarado, y
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-Para determinar presuntivamente, se tendrán en cuenta las actividades realizadas por el contribuyente, los documentos, los protocolos y apéndices relativos, y sistemas en los que consten éstas o utilice para su registro, los honorarios usuales por servicios similares, la renta del local que ocupe, luz, teléfono, sueldos y honorarios pagados, gastos fijos, depósitos en cuentas bancarias y otros datos que puedan utilizarse.
+II. Para determinar presuntivamente, se tendrán en cuenta las actividades realizadas por el contribuyente, los documentos, los protocolos y apéndices relativos, y sistemas en los que consten éstas o utilice para su registro, los honorarios usuales por servicios similares, la renta del local que ocupe, luz, teléfono, sueldos y honorarios pagados, gastos fijos, depósitos en cuentas bancarias y otros datos que puedan utilizarse.
 
 A la base gravable determinada conforme a las fracciones anteriores se aplicará la tasa del tres por ciento.
 
@@ -2753,35 +2815,35 @@ Será base de este impuesto, el monto total de las remuneraciones al trabajo per
 
 No formarán parte de la base de este impuesto las erogaciones realizadas por las prestaciones siguientes:
 
-Participaciones de los trabajadores en las utilidades de las empresas;
+I. Participaciones de los trabajadores en las utilidades de las empresas;
 
-Indemnizaciones por riesgos o enfermedades profesionales que se concedan de acuerdo con las leyes laborales y contratos respectivos;
+II. Indemnizaciones por riesgos o enfermedades profesionales que se concedan de acuerdo con las leyes laborales y contratos respectivos;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-Pensiones y jubilaciones, en los casos de invalidez, vejez, cesantía o muerte, siempre y cuando sean otorgados por Instituciones de Seguridad Social y Pensiones Civiles del Gobierno del Estado;
+III. Pensiones y jubilaciones, en los casos de invalidez, vejez, cesantía o muerte, siempre y cuando sean otorgados por Instituciones de Seguridad Social y Pensiones Civiles del Gobierno del Estado;
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA EL CÓDIGO.
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2008*
 
-Indemnizaciones por rescisión o terminación de relaciones laborales, que hubieren tenido su origen en la prestación de servicios personales subordinados, excepto el aguinaldo, las vacaciones y la prima vacacional;
+IV. Indemnizaciones por rescisión o terminación de relaciones laborales, que hubieren tenido su origen en la prestación de servicios personales subordinados, excepto el aguinaldo, las vacaciones y la prima vacacional;
 
-Gastos funerarios;
+V. Gastos funerarios;
 
-Cuotas al IMSS;
-
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
-
-Aportaciones al INFONAVIT;
+VI. Cuotas al IMSS;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Aportaciones al sistema de ahorro para el retiro, y
+VII. Aportaciones al INFONAVIT;
+
+*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
+
+VIII. Aportaciones al sistema de ahorro para el retiro, y
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Contraprestaciones cubiertas a trabajadores domésticos.
+IX. Contraprestaciones cubiertas a trabajadores domésticos.
 
 ###### Artículo 134.
 
@@ -2805,15 +2867,15 @@ Es objeto de este impuesto la adquisición de vehículos automotores usados que 
 
 Para los efectos de este impuesto se considerará adquisición de vehículos:
 
-Toda transmisión onerosa de la propiedad de vehículos automotores usados, aún en la que exista reserva de dominio;
+I. Toda transmisión onerosa de la propiedad de vehículos automotores usados, aún en la que exista reserva de dominio;
 
-Las adquisiciones que se realicen por donación, legado, cesión de derechos, la aportación a una sociedad o asociación y con motivo de un sorteo o rifa;
+II. Las adquisiciones que se realicen por donación, legado, cesión de derechos, la aportación a una sociedad o asociación y con motivo de un sorteo o rifa;
 
-Las adjudicaciones aún cuando se realicen por el acreedor y la dación en pago;
+III. Las adjudicaciones aún cuando se realicen por el acreedor y la dación en pago;
 
-La permuta, en la que se considera que se realizan dos adquisiciones, y
+IV. La permuta, en la que se considera que se realizan dos adquisiciones, y
 
-Todo acto por el cual se transmita la propiedad de vehículos automotores usados, cualquiera que sea su nombre o denominación conforme a las diversas leyes.
+V. Todo acto por el cual se transmita la propiedad de vehículos automotores usados, cualquiera que sea su nombre o denominación conforme a las diversas leyes.
 
 Se entiende por vehículo automotor usado cuya propiedad sea transferida por segunda o ulteriores manos.
 
@@ -2825,13 +2887,13 @@ Son sujetos de este impuesto, las personas físicas o morales que adquieran veh�
 
 Se considerará, salvo prueba en contrario, que la adquisición se efectuó en el Estado de Tlaxcala, en el caso de que al realizarse trámites ante las autoridades competentes, se observe alguno de los siguientes supuestos:
 
-Que así conste en el endoso o cesión que aparece en el documento que ampare la propiedad del vehículo en cuestión;
+I. Que así conste en el endoso o cesión que aparece en el documento que ampare la propiedad del vehículo en cuestión;
 
-El endoso o cesión a que se refiere la fracción anterior, no contenga lugar de realización o indique que se llevo a cabo en otra entidad, siempre y cuando:
+II. El endoso o cesión a que se refiere la fracción anterior, no contenga lugar de realización o indique que se llevo a cabo en otra entidad, siempre y cuando:
 
-El vehículo en cuestión circule con placas del Estado de Tlaxcala.
+a) El vehículo en cuestión circule con placas del Estado de Tlaxcala.
 
-La documentación de pago de otros impuestos y derechos a que esté afecto el vehículo de que se trate, haya sido tramitada ante autoridades estatales.
+b) La documentación de pago de otros impuestos y derechos a que esté afecto el vehículo de que se trate, haya sido tramitada ante autoridades estatales.
 
 ###### Artículo 139.
 
@@ -2841,31 +2903,31 @@ El impuesto a pagar se determinará con base al año al que corresponda el model
 
 CONCEPTO DERECHOS CAUSADO (SIC)
 
-Año modelo correspondiente al de la Ley de Ingresos vigente; 11 UMA
+I. Año modelo correspondiente al de la Ley de Ingresos vigente; 11 UMA
 
-Año modelo correspondiente al segundo y tercer ejercicios anteriores al de la Ley de
+II. Año modelo correspondiente al segundo y tercer ejercicios anteriores al de la Ley de
 
 Ingresos vigente; 10 UMA
 
-Año modelo correspondiente al cuarto y quinto ejercicios anteriores al de la Ley de Ingresos vigente; 9 UMA
+III. Año modelo correspondiente al cuarto y quinto ejercicios anteriores al de la Ley de Ingresos vigente; 9 UMA
 
-Año modelo correspondiente al sexto y séptimo ejercicios anteriores al de la Ley de Ingresos vigente; 8 UMA
+IV. Año modelo correspondiente al sexto y séptimo ejercicios anteriores al de la Ley de Ingresos vigente; 8 UMA
 
-Año modelo correspondiente al octavo y noveno ejercicios anteriores al de la Ley de Ingresos Vigente; 7 UMA
+V. Año modelo correspondiente al octavo y noveno ejercicios anteriores al de la Ley de Ingresos Vigente; 7 UMA
 
-Año modelo correspondiente décimo y onceavo ejercicios anteriores al de la Ley de Ingresos vigente; 6 UMA
+VI. Año modelo correspondiente décimo y onceavo ejercicios anteriores al de la Ley de Ingresos vigente; 6 UMA
 
-Año modelo correspondiente al doceavo ejercicio y anteriores al de la Ley de Ingresos vigente. 5 UMA
+VII. Año modelo correspondiente al doceavo ejercicio y anteriores al de la Ley de Ingresos vigente. 5 UMA
 
 ###### Artículo 140.
 
 Este impuesto, se causará cuando se dé cualquiera de los siguientes supuestos:
 
-Se entregue total o parcialmente el importe de la adquisición;
+I. Se entregue total o parcialmente el importe de la adquisición;
 
-Se entregue el vehículo al adquirente; o
+II. Se entregue el vehículo al adquirente; o
 
-Se endose la factura o documento que ampare la adquisición.
+III. Se endose la factura o documento que ampare la adquisición.
 
 ###### Artículo 141.
 
@@ -2891,23 +2953,23 @@ Las empresas dedicadas a la compraventa de vehículos automotores usados, deber�
 
 Son responsables solidarios del pago de este impuesto:
 
-Quienes adquieran el vehículo automotor, desde la fecha de la operación hasta el momento en que notifique a la autoridad competente el cambio de propietario;
+I. Quienes adquieran el vehículo automotor, desde la fecha de la operación hasta el momento en que notifique a la autoridad competente el cambio de propietario;
 
-Quienes transmitan la propiedad, cuando los adquirentes no cumplan con las obligaciones señaladas en el artículo anterior;
+II. Quienes transmitan la propiedad, cuando los adquirentes no cumplan con las obligaciones señaladas en el artículo anterior;
 
-Los servidores públicos que en ejercicio de sus funciones autoricen el cambio de propietario de un vehículo, sin cerciorarse del pago del impuesto, y
+III. Los servidores públicos que en ejercicio de sus funciones autoricen el cambio de propietario de un vehículo, sin cerciorarse del pago del impuesto, y
 
-Los consignatarios o comisionistas en cualquier operación de adquisición de vehículos automotores usados.
+IV. Los consignatarios o comisionistas en cualquier operación de adquisición de vehículos automotores usados.
 
 ###### Artículo 144.
 
 Queda eximido del pago del impuesto sobre adquisición de vehículos automotores usados:
 
-Las adquisiciones que realice la Federación, el Estado y los municipios, salvo sus organismos descentralizados;
+I. Las adquisiciones que realice la Federación, el Estado y los municipios, salvo sus organismos descentralizados;
 
-Las adquisiciones que efectúen los distribuidores de automóviles autorizados en el Estado y los comerciantes en el ramo de vehículos, y
+II. Las adquisiciones que efectúen los distribuidores de automóviles autorizados en el Estado y los comerciantes en el ramo de vehículos, y
 
-Las adquisiciones entre cónyuges o entre ascendientes en línea recta en primer grado.
+III. Las adquisiciones entre cónyuges o entre ascendientes en línea recta en primer grado.
 
 ###### Artículo 145.
 
@@ -2935,7 +2997,7 @@ CONCEPTO DERECHOS CAUSADOS
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Inscripción de escrituras y Cuando en el acto a inscribir documentos que contengan no se determine un valor, actos que implique traslación de se pagará el equivalente dominio de bienes inmuebles, a 5 UMA; en los supuestos tales como compra venta, dación siguientes, considerando el en pago, adjudicación por herencia, valor señalado en el usucapión, permuta, donación, cesión dictamen vigente emitido de derechos y demás similares. por el Instituto de Catastro:
+I. Inscripción de escrituras y Cuando en el acto a inscribir documentos que contengan no se determine un valor, actos que implique traslación de se pagará el equivalente dominio de bienes inmuebles, a 5 UMA; en los supuestos tales como compra venta, dación siguientes, considerando el en pago, adjudicación por herencia, valor señalado en el usucapión, permuta, donación, cesión dictamen vigente emitido de derechos y demás similares. por el Instituto de Catastro:
 
 Cuando el acto a inscribir tenga un valor de hasta
 
@@ -2947,37 +3009,37 @@ Cuando el acto a inscribir tenga un valor de hasta
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de hijuelas, derivadas de adjudicación por herencia, división de copropiedad, aplicación de bienes por disolución de sociedad conyugal, que no implique traslación de dominio. 2 UMA, por cada uno.
+II. Registro de hijuelas, derivadas de adjudicación por herencia, división de copropiedad, aplicación de bienes por disolución de sociedad conyugal, que no implique traslación de dominio. 2 UMA, por cada uno.
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de capitulaciones matrimoniales, cuando se aporten bienes inmuebles. 5 UMA
+III. Registro de capitulaciones matrimoniales, cuando se aporten bienes inmuebles. 5 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de títulos o documentos, anotaciones marginales que modifiquen, aclaren o sean simples consecuencias de actos por los que se pagaron con anterioridad derechos de registro y que se otorguen por los mismos interesados de la escritura y que no se transfieran derechos. 1.5 UMA
+IV. Registro de títulos o documentos, anotaciones marginales que modifiquen, aclaren o sean simples consecuencias de actos por los que se pagaron con anterioridad derechos de registro y que se otorguen por los mismos interesados de la escritura y que no se transfieran derechos. 1.5 UMA
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Registro de escrituras de erección de casa, fusión de predios y constitución de usufructo o servidumbre, por acto jurídico unilateral o plurilateral, por usucapión y por ley. 11 UMA
+V. Registro de escrituras de erección de casa, fusión de predios y constitución de usufructo o servidumbre, por acto jurídico unilateral o plurilateral, por usucapión y por ley. 11 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Asentamiento de inscripciones que fueren necesarias sobre actos, contratos, convenios o autorizaciones por los que se fraccione, lotifique, relotifique o subdivida un predio, incluyendo los casos de conjuntos urbanos, se constituyan o no en régimen de condominio, de acuerdo con lo siguiente:
+VI. Asentamiento de inscripciones que fueren necesarias sobre actos, contratos, convenios o autorizaciones por los que se fraccione, lotifique, relotifique o subdivida un predio, incluyendo los casos de conjuntos urbanos, se constituyan o no en régimen de condominio, de acuerdo con lo siguiente:
 
-Lote o fracción que no exceda los cien metros cuadrados, por cada uno. 2 UMA
+a) Lote o fracción que no exceda los cien metros cuadrados, por cada uno. 2 UMA
 
-Lote o fracción que exceda los cien metros cuadrados, por cada uno. 4 UMA
+b) Lote o fracción que exceda los cien metros cuadrados, por cada uno. 4 UMA
 
-En caso de que exista régimen en condominio, corresponderá el pago de los derechos señalados en los incisos a) y b), por cada departamento, casa, despacho o local.
+c) En caso de que exista régimen en condominio, corresponderá el pago de los derechos señalados en los incisos a) y b), por cada departamento, casa, despacho o local.
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de anotación marginal por libertad caucional, solicitada por autoridad competente, en la que se garantice el otorgamiento de fianza con bien inmueble; 2 UMA
+VII. Registro de anotación marginal por libertad caucional, solicitada por autoridad competente, en la que se garantice el otorgamiento de fianza con bien inmueble; 2 UMA
 
 *REFORMADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Expedición de certificados de libertad de gravámenes, de propiedad o de no propiedad, de inscripción o no inscripción de los diversos títulos que conforme al Código Civil puedan ser sujetos a registro. 2 UMA por certificado
+VIII. Expedición de certificados de libertad de gravámenes, de propiedad o de no propiedad, de inscripción o no inscripción de los diversos títulos que conforme al Código Civil puedan ser sujetos a registro. 2 UMA por certificado
 
 Cuando el certificado de inscripción de los diversos títulos que conforme al
 
@@ -2985,33 +3047,33 @@ Código Civil puedan ser sujetos a registro se soliciten con historial, se cobra
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de donación de inmuebles o cesión de derechos que se hagan en favor de los descendientes del donante o cedente, cuyo valor no exceda del importe de 1500 UMA. 2 UMA
+IX. Registro de donación de inmuebles o cesión de derechos que se hagan en favor de los descendientes del donante o cedente, cuyo valor no exceda del importe de 1500 UMA. 2 UMA
 
 Por cada 1500 UMA o fracción excedente. 2 UMA
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Registro conjunto de terreno y erección de casa habitación. 11 UMA
+X. Registro conjunto de terreno y erección de casa habitación. 11 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Inscripción de testimonios que contengan únicamente disolución de copropiedad. 2 UMA
+XI. Inscripción de testimonios que contengan únicamente disolución de copropiedad. 2 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Inscripción de instrumentos que contengan presentación de inventarios. 5 UMA
+XII. Inscripción de instrumentos que contengan presentación de inventarios. 5 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de escrituras de créditos y constitución de hipotecas entre particulares. 10 UMA
+XIII. Registro de escrituras de créditos y constitución de hipotecas entre particulares. 10 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Reconocimiento de adeudo entre particulares. 5 UMA
+XIV. Reconocimiento de adeudo entre particulares. 5 UMA
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Inscripción de créditos hipotecarios, refaccionarios y de habilitación o avío, prendario o cualquier otro tipo de crédito, otorgados por instituciones de crédito o sus auxiliares, de seguros o de fianzas u otros organismos e instituciones y contratos de reconocimiento de adeudo, así como ampliación, adición de garantías y/o sustitución de deudor.
+XV. Inscripción de créditos hipotecarios, refaccionarios y de habilitación o avío, prendario o cualquier otro tipo de crédito, otorgados por instituciones de crédito o sus auxiliares, de seguros o de fianzas u otros organismos e instituciones y contratos de reconocimiento de adeudo, así como ampliación, adición de garantías y/o sustitución de deudor.
 
 Sólo se pagarán la mitad de estos derechos, tratándose de créditos hipotecarios destinados a la adquisición, construcción, reparación o ampliación de bienes inmuebles destinados a casa habitación; y, tratándose de testimonios que contengan actos jurídicos y en cuya garantía se den bienes inmuebles. 11 UMA
 
@@ -3023,31 +3085,31 @@ Estado Libre y Soberano de Tlaxcala, estará exenta de pago de derechos.
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Registro de embargos, secuestros administrativos, contratos de fianzas y cédulas hipotecarias, 11 UMA por el primer bien inmueble gravado, más 5 UMA por cada bien adicional;
+XVI. Registro de embargos, secuestros administrativos, contratos de fianzas y cédulas hipotecarias, 11 UMA por el primer bien inmueble gravado, más 5 UMA por cada bien adicional;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Cancelación de cualesquiera de los gravámenes señalados en las tres fracciones anteriores respecto de la totalidad o parte de 2 UMA por los bienes afectados o por la cada bien cancelación de prenda. inmueble desgravado
+XVII. Cancelación de cualesquiera de los gravámenes señalados en las tres fracciones anteriores respecto de la totalidad o parte de 2 UMA por los bienes afectados o por la cada bien cancelación de prenda. inmueble desgravado
 
 *ADICIONADA, P.O. 29 DE NOVIEMBRE DE 2023*
 
-Cuando se trate de la Cancelación Administrativa de un embargo 10 UMA
+XVII Bis. Cuando se trate de la Cancelación Administrativa de un embargo 10 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de contratos de arrendamiento financiero. 10 UMA
+XVIII. Registro de contratos de arrendamiento financiero. 10 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de contratos de arrendamiento de bienes inmuebles. 5 UMA
+XIX. Registro de contratos de arrendamiento de bienes inmuebles. 5 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de testamentos públicos o privados, ya sean abiertos o cerrados. 2 UMA
+XX. Registro de testamentos públicos o privados, ya sean abiertos o cerrados. 2 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de resoluciones judiciales y anotaciones marginales solicitadas por el juez, así como avisos preventivos solicitados por los notarios públicos. 2 UMA
+XXI. Registro de resoluciones judiciales y anotaciones marginales solicitadas por el juez, así como avisos preventivos solicitados por los notarios públicos. 2 UMA
 
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2024*
 
@@ -3055,105 +3117,105 @@ Tratándose de fe de erratas o aclaraciones solicitadas por parte de fedatarios 
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Inscripción de escrituras de constitución de fideicomisos;
+XXII. Inscripción de escrituras de constitución de fideicomisos;
 
 constitución de sociedades mercantiles, cesión, donación, venta de derechos o acciones. 5 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-La inscripción por ampliación de capitales sociales o fideicomitidos. 5 UMA
+XXIII. La inscripción por ampliación de capitales sociales o fideicomitidos. 5 UMA
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Inscripción de testimonios que contengan disminución de capital, prórroga, cambios de razón social, cambio de domicilio, disolución o liquidación de sociedades mercantiles o civiles; aumento de capital derivado de la fusión de sociedades, por el cual fueron pagados con anterioridad derechos de registro en otra entidad Federativa. 4 UMA
+XXIV. Inscripción de testimonios que contengan disminución de capital, prórroga, cambios de razón social, cambio de domicilio, disolución o liquidación de sociedades mercantiles o civiles; aumento de capital derivado de la fusión de sociedades, por el cual fueron pagados con anterioridad derechos de registro en otra entidad Federativa. 4 UMA
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Inscripción de actas de asambleas de socios, asociados o junta de administradores, así como en las que se otorguen poderes o revocación de éstos. 4 UMA
+XXV. Inscripción de actas de asambleas de socios, asociados o junta de administradores, así como en las que se otorguen poderes o revocación de éstos. 4 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de actas constitutivas de asociaciones civiles y de sociedades civiles. 5 UMA
+XXVI. Registro de actas constitutivas de asociaciones civiles y de sociedades civiles. 5 UMA
 
 Cuando las asociaciones o sociedades civiles tengan como finalidad el beneficio social sin lucro alguno. 2 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de documentos que se relacionen con bienes muebles entre particulares. 5 UMA
+XXVII. Registro de documentos que se relacionen con bienes muebles entre particulares. 5 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de cancelación de fideicomisos, cualquiera que sea su naturaleza: 2 UMA
+XXVIII. Registro de cancelación de fideicomisos, cualquiera que sea su naturaleza: 2 UMA
 
 En caso de que haya bienes 2 UMA por inmuebles fideicomitidos: cada inmueble.
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de actas de emisión de bonos u obligaciones de sociedades mercantiles. 10 UMA
+XXIX. Registro de actas de emisión de bonos u obligaciones de sociedades mercantiles. 10 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro de acuerdos y resoluciones de concursos mercantiles. 2 UMA
+XXX. Registro de acuerdos y resoluciones de concursos mercantiles. 2 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Registro sobre el reconocimiento y certificación de firmas y demás actos de fe pública, en los que sea necesaria la intervención del Registro Público de la Propiedad y del Comercio. 4 UMA
+XXXI. Registro sobre el reconocimiento y certificación de firmas y demás actos de fe pública, en los que sea necesaria la intervención del Registro Público de la Propiedad y del Comercio. 4 UMA
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 18 DE DICIEMBRE DE 2024*
 
-Por los trámites realizados en el
+XXXII. Por los trámites realizados en el
 
 Departamento de Archivo General de Notarías:
 
 *REFORMADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Por la búsqueda, de segundos testimonios; 1 UMA
+a) Por la búsqueda, de segundos testimonios; 1 UMA
 
 *REFORMADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Por la expedición de segundos testimonios; 9 UMA
+b) Por la expedición de segundos testimonios; 9 UMA
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 28 DE NOVIEMBRE DE 2025*
 
-Por la autorización pendiente de un acto u hecho en instrumento de un libro o protocolo, a través de la firma en definitivo de la persona titular de la Dirección de Notarías y
+c) Por la autorización pendiente de un acto u hecho en instrumento de un libro o protocolo, a través de la firma en definitivo de la persona titular de la Dirección de Notarías y
 
 Registros Públicos, e 6 UMA
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 28 DE NOVIEMBRE DE 2025*
 
-Por la búsqueda de testamentos por persona. 2 UMA
+d) Por la búsqueda de testamentos por persona. 2 UMA
 
 *REFORMADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Por la búsqueda de bienes inmuebles por cada distrito judicial. 2 UMA
+XXXIII. Por la búsqueda de bienes inmuebles por cada distrito judicial. 2 UMA
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 18 DE DICIEMBRE DE 2024*
 
-Por las certificaciones y cotejos de instrumentos que se realicen en el Archivo General de Notarías de una a diez fojas:
+XXXIV. Por las certificaciones y cotejos de instrumentos que se realicen en el Archivo General de Notarías de una a diez fojas:
 
-Por búsqueda, cotejo y certificación, e 3 UMA
+a) Por búsqueda, cotejo y certificación, e 3 UMA
 
-Por cada foja adicional. 0.5 UMA
-
-*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
-
-Búsqueda de instrumentos en los protocolos o volúmenes; 2 UMA por cada libro
+b) Por cada foja adicional. 0.5 UMA
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Expedición de primer testimonio de las escrituras que obren en los protocolos depositados en el archivo general de notarías, con los documentos respectivos que obren en el Apéndice. 14 UMA por expedición de primer testimonio
+XXXV. Búsqueda de instrumentos en los protocolos o volúmenes; 2 UMA por cada libro
+
+*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
+
+XXXVI. Expedición de primer testimonio de las escrituras que obren en los protocolos depositados en el archivo general de notarías, con los documentos respectivos que obren en el Apéndice. 14 UMA por expedición de primer testimonio
 
 *ADICIONADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Por la realización de los trámites descritos en las fracciones anteriores, en un plazo máximo de cuarenta y ocho horas, siempre y cuando no se encuentre un documento pendiente de calificación registral, se pagará una cuota adicional. 9 UMA
+XXXVII. Por la realización de los trámites descritos en las fracciones anteriores, en un plazo máximo de cuarenta y ocho horas, siempre y cuando no se encuentre un documento pendiente de calificación registral, se pagará una cuota adicional. 9 UMA
 
 *ADICIONADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Expedición de copias certificadas de los instrumentos en libros y apéndices por cada foja, y 1 UMA
+XXXVIII. Expedición de copias certificadas de los instrumentos en libros y apéndices por cada foja, y 1 UMA
 
 *ADICIONADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Por la segunda reimpresión de la boleta de trámite, siempre que el usuario la solicite nuevamente. 0.50 UMA
+XXXIX. Por la segunda reimpresión de la boleta de trámite, siempre que el usuario la solicite nuevamente. 0.50 UMA
 
 Cuando se trate de la reimpresión del sello registral, siempre que el usuario lo solicite nuevamente.
 
@@ -3185,19 +3247,19 @@ Las reinscripciones de toda clase de documentos se gravarán con las mismas cuot
 
 Los derechos correspondientes a las funciones notariales, que deben cubrir los interesados, son los siguientes:
 
-Por derecho a examen para obtener la patente de aspirante a Notario Público, 300 UMA;
+I. Por derecho a examen para obtener la patente de aspirante a Notario Público, 300 UMA;
 
-Por la expedición de patente de aspirante al ejercicio del notariado, 600 UMA;
+II. Por la expedición de patente de aspirante al ejercicio del notariado, 600 UMA;
 
-Por derechos de examen para obtener la patente de Notario Público, 400 UMA;
+III. Por derechos de examen para obtener la patente de Notario Público, 400 UMA;
 
-Por la expedición de patente de Notario Público, 1000 UMA;
+IV. Por la expedición de patente de Notario Público, 1000 UMA;
 
-Por la autorización de cada libro del protocolo abierto o cerrado de los notarios públicos, 150 UMA;
+V. Por la autorización de cada libro del protocolo abierto o cerrado de los notarios públicos, 150 UMA;
 
-Por la autorización de cada libro de protocolo correspondiente a los actos en los que intervenga el Gobierno del Estado, la Federación, los ayuntamientos y las entidades paraestatales, 10 UMA, y
+VI. Por la autorización de cada libro de protocolo correspondiente a los actos en los que intervenga el Gobierno del Estado, la Federación, los ayuntamientos y las entidades paraestatales, 10 UMA, y
 
-Por la autorización de cada libro de cotejo, 60 UMA.
+VII. Por la autorización de cada libro de cotejo, 60 UMA.
 
 ###### Artículo 152.
 
@@ -3237,81 +3299,81 @@ CONCEPTO DERECHOS CAUSADOS
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2024*
 
-Servicios proporcionados a través de la Dirección de Ingresos y Fiscalización:
+I. Servicios proporcionados a través de la Dirección de Ingresos y Fiscalización:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Expedición de copia certificada de declaraciones de impuestos y pago de derechos estatales. 1 UMA por cada una.
+a) Expedición de copia certificada de declaraciones de impuestos y pago de derechos estatales. 1 UMA por cada una.
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Expedición de copias simples de datos o documentos. 0.25 UMA por cada foja.
+b) Expedición de copias simples de datos o documentos. 0.25 UMA por cada foja.
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Búsqueda de datos o documentos para la expedición de copias certificadas o simples, por cada período de cinco años o fracción del mismo. 1 UMA.
+c) Búsqueda de datos o documentos para la expedición de copias certificadas o simples, por cada período de cinco años o fracción del mismo. 1 UMA.
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Expedición de copia certificada 1 UMA, por las primeras de otro tipo de documentos. diez fojas y por cada una de las adicionales
+d) Expedición de copia certificada 1 UMA, por las primeras de otro tipo de documentos. diez fojas y por cada una de las adicionales
 
 0.25 UMA.
 
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2024*
 
-Constancia de registro de personas físicas con carácter de gestor autorizado para trámites vehiculares, con vigencia de un año, e 25 UMA
+e) Constancia de registro de personas físicas con carácter de gestor autorizado para trámites vehiculares, con vigencia de un año, e 25 UMA
 
 *ADICIONADO, P.O. 18 DE DICIEMBRE DE 2024*
 
-Expedición de constancia de no adeudo. 1 UMA
+f) Expedición de constancia de no adeudo. 1 UMA
 
-(DEROGADA, P.O. 23 DE DICIEMBRE DE 2008)
+II. (DEROGADA, P.O. 23 DE DICIEMBRE DE 2008)
 
 *ADICIONADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2022*
 
-Para el caso de validación de documentos que acrediten la propiedad y/o legal estancia de vehículos nacionales y extranjeros:
+III. Para el caso de validación de documentos que acrediten la propiedad y/o legal estancia de vehículos nacionales y extranjeros:
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2022*
 
-Validación de documentos de vehículo nacional. 1 UMA
+a) Validación de documentos de vehículo nacional. 1 UMA
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2022*
 
-Validación de documentos de vehículo extranjero. 1 UMA
+b) Validación de documentos de vehículo extranjero. 1 UMA
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2022*
 
-Expedición de cédula extranjera del año 1990 al 2009. 15 UMA
+c) Expedición de cédula extranjera del año 1990 al 2009. 15 UMA
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2022*
 
-Expedición de cédula extranjera del año 2010 al 2017. 20 UMA
+d) Expedición de cédula extranjera del año 2010 al 2017. 20 UMA
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2022*
 
-Expedición de cédula extranjera de vehículo clásico. 25 UMA
+e) Expedición de cédula extranjera de vehículo clásico. 25 UMA
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2022*
 
-Actualización de cédula extranjera. 3 UMA
+f) Actualización de cédula extranjera. 3 UMA
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2022*
 
-Cambio de propietario de vehículo extranjero. 10 UMA
+g) Cambio de propietario de vehículo extranjero. 10 UMA
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 29 DE NOVIEMBRE DE 2023*
 
-Servicios proporcionados a través de la Dirección de Administración.
+IV. Servicios proporcionados a través de la Dirección de Administración.
 
 Respecto del padrón de proveedores y contratistas de obra pública del Gobierno del Estado y los municipios del Estado:
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
-Inscripción 24 UMA
+a) Inscripción 24 UMA
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
-Refrendo 12 UMA
+b) Refrendo 12 UMA
 
 ###### Artículo 155.
 
@@ -3341,91 +3403,91 @@ Por ningún motivo se podrán encontrar en el interior de los establecimientos c
 
 Para efectos del artículo anterior, los establecimientos o locales, se definen como siguen:
 
-ENAJENACIÓN.
+I. ENAJENACIÓN.
 
-Abarrotes en general con venta de vinos y licores en botella cerrada al mayoreo. Local o establecimiento donde se venden productos comerciales, ya sea en empaque o a granel y que además preponderantemente vendan vinos y licores en caja cerrada al mayoreo.
+a) Abarrotes en general con venta de vinos y licores en botella cerrada al mayoreo. Local o establecimiento donde se venden productos comerciales, ya sea en empaque o a granel y que además preponderantemente vendan vinos y licores en caja cerrada al mayoreo.
 
-Abarrotes en general con venta de vinos y licores en botella cerrada al menudeo. Local o establecimiento donde se venden productos comerciales, ya sea en empaque o a granel y que además preponderantemente vendan vinos y licores en botella cerrada al menudeo.
+b) Abarrotes en general con venta de vinos y licores en botella cerrada al menudeo. Local o establecimiento donde se venden productos comerciales, ya sea en empaque o a granel y que además preponderantemente vendan vinos y licores en botella cerrada al menudeo.
 
-Agencias o depósitos de cerveza en botella cerrada.
+c) Agencias o depósitos de cerveza en botella cerrada.
 
 Agencias de cerveza en botella cerrada. Establecimientos o locales donde se realiza la distribución de cerveza de barril, en bote o botella cerrada a detallistas, al mayoreo. Además se concentra toda la información de las ventas realizadas por las sucursales.
 
 Depósito de cerveza en botella cerrada. Establecimientos o locales donde se realiza la venta de cervezas de barril en bote o botella cerrada al mayoreo o menudeo.
 
-Bodegas con actividad comercial y venta de vinos y licores. Lugar o establecimiento en el que se guardan o almacenan productos comerciales y vinos y licores para posteriormente ser vendidos al mayoreo exclusivamente.
+d) Bodegas con actividad comercial y venta de vinos y licores. Lugar o establecimiento en el que se guardan o almacenan productos comerciales y vinos y licores para posteriormente ser vendidos al mayoreo exclusivamente.
 
-Mini súper con venta de vinos y licores. Establecimiento donde se venden diversos productos comerciales además de vinos y licores y cerveza en bote o botella cerrada al menudeo principalmente; además de que la clientela se puede o no servir así misma los productos.
+e) Mini súper con venta de vinos y licores. Establecimiento donde se venden diversos productos comerciales además de vinos y licores y cerveza en bote o botella cerrada al menudeo principalmente; además de que la clientela se puede o no servir así misma los productos.
 
-Miscelánea con venta de vinos y licores y cerveza en botella cerrada. Establecimiento donde se venden diversos productos comerciales además de vinos y licores y cerveza en bote o botella cerrada al menudeo principalmente.
+f) Miscelánea con venta de vinos y licores y cerveza en botella cerrada. Establecimiento donde se venden diversos productos comerciales además de vinos y licores y cerveza en bote o botella cerrada al menudeo principalmente.
 
-Supermercados. Establecimientos comerciales donde la clientela se sirve a sí misma los diversos productos que se venden ahí, perecederos y no perecederos, ya sea al mayoreo o al menudeo, y que incluyen la venta de vinos, licores y cerveza en bote o botella cerrada.
+g) Supermercados. Establecimientos comerciales donde la clientela se sirve a sí misma los diversos productos que se venden ahí, perecederos y no perecederos, ya sea al mayoreo o al menudeo, y que incluyen la venta de vinos, licores y cerveza en bote o botella cerrada.
 
-Tendajones, con venta de cerveza en botella cerrada. Establecimientos o locales comerciales donde se venden productos comerciales perecederos y que además venden cervezas en bote o botella cerrada.
+h) Tendajones, con venta de cerveza en botella cerrada. Establecimientos o locales comerciales donde se venden productos comerciales perecederos y que además venden cervezas en bote o botella cerrada.
 
-Vinaterías. Establecimientos o locales donde se venden exclusivamente vinos y licores en envase cerrado principalmente, al público en general, ya sea en botella o caja cerrada al mayoreo o menudeo.
+i) Vinaterías. Establecimientos o locales donde se venden exclusivamente vinos y licores en envase cerrado principalmente, al público en general, ya sea en botella o caja cerrada al mayoreo o menudeo.
 
-Ultramarinos. Establecimientos o locales donde se venden carnes frías y otros productos, así como vinos, licores, cerveza en bote o botella en envase cerrado al público en general.
+j) Ultramarinos. Establecimientos o locales donde se venden carnes frías y otros productos, así como vinos, licores, cerveza en bote o botella en envase cerrado al público en general.
 
-PRESTACIÓN DE SERVICIOS.
+II. PRESTACIÓN DE SERVICIOS.
 
-Bares. Establecimientos o locales donde se sirven preponderantemente bebidas alcohólicas al copeo, para su consumo en el mismo lugar, incluyendo o no botana, pudiendo de manera adicional presentar música viva, grabada o video grabada al público en general.
+a) Bares. Establecimientos o locales donde se sirven preponderantemente bebidas alcohólicas al copeo, para su consumo en el mismo lugar, incluyendo o no botana, pudiendo de manera adicional presentar música viva, grabada o video grabada al público en general.
 
-Cantina. Establecimiento o local donde se sirven bebidas alcohólicas al copeo o en botella, para su consumo en el mismo lugar al público en general.
+b) Cantina. Establecimiento o local donde se sirven bebidas alcohólicas al copeo o en botella, para su consumo en el mismo lugar al público en general.
 
-Discotecas. Establecimiento o local de baile con música grabada y que además se sirven bebidas alcohólicas.
+c) Discotecas. Establecimiento o local de baile con música grabada y que además se sirven bebidas alcohólicas.
 
-Cervecerías. Establecimiento donde se sirven exclusivamente cervezas de cualquier tipo y forma de envase, para consumirse en el interior de dicho establecimiento, al público en general, siempre y cuando sean mayores de edad.
+d) Cervecerías. Establecimiento donde se sirven exclusivamente cervezas de cualquier tipo y forma de envase, para consumirse en el interior de dicho establecimiento, al público en general, siempre y cuando sean mayores de edad.
 
-Cevicherías, ostionerías y similares con venta de cerveza en alimentos. Establecimiento o local, donde se sirven mariscos de cualquier tipo además de cerveza en envase de cualquier tipo, al público en general.
+e) Cevicherías, ostionerías y similares con venta de cerveza en alimentos. Establecimiento o local, donde se sirven mariscos de cualquier tipo además de cerveza en envase de cualquier tipo, al público en general.
 
-Cevicherías, ostionerías y similares con venta de vinos y licores en alimentos. Establecimiento o local, donde se sirven mariscos de cualquier tipo además de vinos y licores en cualquier presentación, ya sea en botella cerrada o al copeo, al público en general.
+f) Cevicherías, ostionerías y similares con venta de vinos y licores en alimentos. Establecimiento o local, donde se sirven mariscos de cualquier tipo además de vinos y licores en cualquier presentación, ya sea en botella cerrada o al copeo, al público en general.
 
-Fonda con venta de cervezas en los alimentos. Establecimiento o local público donde se sirven alimentos de cualquier tipo, así como cerveza en bote o botella al público en general.
+g) Fonda con venta de cervezas en los alimentos. Establecimiento o local público donde se sirven alimentos de cualquier tipo, así como cerveza en bote o botella al público en general.
 
-Loncherías, taquerías, torterías, pozolerías y antojitos con venta de cerveza en alimentos. Lugar o establecimiento donde se venden alimentos tales como tacos, tortas, pozole y otros antojitos, así como cerveza ya sea en bote o botella, para ser consumidos en el mismo lugar de su venta.
+h) Loncherías, taquerías, torterías, pozolerías y antojitos con venta de cerveza en alimentos. Lugar o establecimiento donde se venden alimentos tales como tacos, tortas, pozole y otros antojitos, así como cerveza ya sea en bote o botella, para ser consumidos en el mismo lugar de su venta.
 
-Restaurante con servicio de bar. Establecimientos o lugares donde se sirven alimentos de cualquier tipo y bebidas alcohólicas conjunta o separadamente con alimentos para ser consumidos en el mismo lugar al público en general.
+i) Restaurante con servicio de bar. Establecimientos o lugares donde se sirven alimentos de cualquier tipo y bebidas alcohólicas conjunta o separadamente con alimentos para ser consumidos en el mismo lugar al público en general.
 
-Billares. Establecimientos o lugares de recreación donde se llevan a cabo diversos juegos de mesa y además se consumen cervezas en bote o botella en el interior de dichos establecimientos o locales.
-
-*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2007*
-
-Centro Botanero. Es el local en el que se venden y consumen bebidas alcohólicas en botella o al copeo, así como botanas.
+j) Billares. Establecimientos o lugares de recreación donde se llevan a cabo diversos juegos de mesa y además se consumen cervezas en bote o botella en el interior de dichos establecimientos o locales.
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2007*
 
-Video-bar. Es el local o establecimiento habilitado como bar o restaurante, que efectúa proyecciones de video cassette, DVD, TV por cable o aire o cualquier tipo de imágenes en movimiento, grabadas o no.
+k) Centro Botanero. Es el local en el que se venden y consumen bebidas alcohólicas en botella o al copeo, así como botanas.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2007*
+
+l) Video-bar. Es el local o establecimiento habilitado como bar o restaurante, que efectúa proyecciones de video cassette, DVD, TV por cable o aire o cualquier tipo de imágenes en movimiento, grabadas o no.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA EL CÓDIGO.
 
 *ADICIONADO [N. DE E. REFORMADO], P.O. 7 DE DICIEMBRE DE 2009) (F. DE E., P.O. 22 DE FEBRERO DE 2011*
 
-Café Bar. Lugar donde se expenden bebidas con contenido alcohólico para su consumo en el interior del propio establecimiento.
+m) Café Bar. Lugar donde se expenden bebidas con contenido alcohólico para su consumo en el interior del propio establecimiento.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA EL CÓDIGO.
 
 *ADICIONADO [N. DE E. REFORMADO], P.O. 7 DE DICIEMBRE DE 2009) (F. DE E., P.O. 22 DE FEBRERO DE 2011*
 
-Pizzería con venta de cerveza. Establecimiento público, dedicado a la preparación y venta de pizzas con cerveza, para su consumo en sus propias instalaciones.
+n) Pizzería con venta de cerveza. Establecimiento público, dedicado a la preparación y venta de pizzas con cerveza, para su consumo en sus propias instalaciones.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA EL CÓDIGO.
 
 *ADICIONADO, P.O. 7 DE DICIEMBRE DE 2009) (F. DE E., P.O. 22 DE FEBRERO DE 2011*
 
-Canta bar. Establecimiento en el que se realizan actividades artísticas con venta de bebidas alcohólicas en envase abierto o al copeo.
+ñ) Canta bar. Establecimiento en el que se realizan actividades artísticas con venta de bebidas alcohólicas en envase abierto o al copeo.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA EL CÓDIGO.
 
 *ADICIONADO, P.O. 7 DE DICIEMBRE DE 2009) (F. DE E., P.O. 22 DE FEBRERO DE 2011*
 
-Cabaret. Sala de espectáculos, generalmente nocturnos, contando con un bar o restaurante, que durante las actuaciones, se expenden bebidas alcohólicas en envase abierto, cerrado o al copeo, para su consumo en el interior del local.
+o) Cabaret. Sala de espectáculos, generalmente nocturnos, contando con un bar o restaurante, que durante las actuaciones, se expenden bebidas alcohólicas en envase abierto, cerrado o al copeo, para su consumo en el interior del local.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA EL CÓDIGO.
 
 *ADICIONADO, P.O. 7 DE DICIEMBRE DE 2009) (F. DE E., P.O. 22 DE FEBRERO DE 2011*
 
-Centro nocturno. Establecimiento con pista para bailar o para presentar espectáculos artísticos donde se expenden bebidas con contenido alcohólico en envase abierto y al copeo para su consumo en el interior del establecimiento.
+p) Centro nocturno. Establecimiento con pista para bailar o para presentar espectáculos artísticos donde se expenden bebidas con contenido alcohólico en envase abierto y al copeo para su consumo en el interior del establecimiento.
 
 Subsección Cuarta
 
@@ -3447,25 +3509,25 @@ Los servicios de estancia que proporcione el Centro de Atención Infantil del Go
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Lactantes y maternal:
+I. Lactantes y maternal:
 
 CONCEPTO DERECHOS CAUSADOS
 
-Por inscripción 8.5 UMA
+a) Por inscripción 8.5 UMA
 
-Cuota mensual por educando. 8.5 UMA
+b) Cuota mensual por educando. 8.5 UMA
 
-Por reinscripción anual individual 7.5 UMA
+c) Por reinscripción anual individual 7.5 UMA
 
-(DEROGADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2022)
+II. (DEROGADO [N. DE E. ESTE PÁRRAFO], P.O. 26 DE DICIEMBRE DE 2022)
 
 CONCEPTO DERECHOS CAUSADOS
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2022)
+a) (DEROGADO, P.O. 26 DE DICIEMBRE DE 2022)
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2022)
+b) (DEROGADO, P.O. 26 DE DICIEMBRE DE 2022)
 
-(DEROGADO, P.O. 26 DE DICIEMBRE DE 2022)
+c) (DEROGADO, P.O. 26 DE DICIEMBRE DE 2022)
 
 *REFORMADA SU DENOMINACIÓN, P.O. 22 DE DICIEMBRE DE 2021*
 
@@ -3481,47 +3543,47 @@ Los servicios proporcionados por la Secretaría de Infraestructura, causarán lo
 
 CONCEPTO DERECHOS CAUSADOS
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
+I. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2021)
+a) (DEROGADO, P.O. 22 DE DICIEMBRE DE 2021)
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2021)
+b) (DEROGADO, P.O. 22 DE DICIEMBRE DE 2021)
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2021)
+c) (DEROGADO, P.O. 22 DE DICIEMBRE DE 2021)
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2021)
+d) (DEROGADO, P.O. 22 DE DICIEMBRE DE 2021)
 
-(DEROGADO, P.O. 22 DE DICIEMBRE DE 2021)
+e) (DEROGADO, P.O. 22 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
+II. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
+III. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
 
 *REFORMADA, P.O. 29 DE NOVIEMBRE DE 2023*
 
-Por el registro de
+IV. Por el registro de
 
 Director Responsable de Obra o Corresponsable, con vigencia de un año fiscal. 15 UMA
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
+V. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
+VI. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
+VII. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
 
 *REFORMADA, P.O. 29 DE NOVIEMBRE DE 2023*
 
-Curso para la capacitación de aspirantes a inscripción 31 UMA y renovación del registro como Director Responsable de
+VIII. Curso para la capacitación de aspirantes a inscripción 31 UMA y renovación del registro como Director Responsable de
 
 Obra o Corresponsable;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 29 DE NOVIEMBRE DE 2023*
 
-Copias certificadas
+IX. Copias certificadas
 
-por las primeras diez fojas; 1 UMA
+a) por las primeras diez fojas; 1 UMA
 
-por cada foja adicional 0.02 UMA
+b) por cada foja adicional 0.02 UMA
 
 *ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 22 DE DICIEMBRE DE 2021*
 
@@ -3535,43 +3597,43 @@ Derechos por los Servicios Prestados por la Secretaría de Ordenamiento Territor
 
 Los servicios brindados por la Secretaría de Ordenamiento Territorial y Vivienda, causarán los respectivos derechos, mismos que deberán pagarse de la manera siguiente:
 
-Por la expedición de permisos de usos de suelo, se considerará el tipo de uso o destino del inmueble, la superficie construida y la superficie de terreno:
+I. Por la expedición de permisos de usos de suelo, se considerará el tipo de uso o destino del inmueble, la superficie construida y la superficie de terreno:
 
 Concepto Derechos causados
 
-Para vivienda. 0.1 UMA por metro cuadrado de construcción más 0.02 UMA por metro cuadrado de terreno para servicios.
+a) Para vivienda. 0.1 UMA por metro cuadrado de construcción más 0.02 UMA por metro cuadrado de terreno para servicios.
 
-Comercios y servicios 0.15 UMA por metro cuadrado de construcción más 0.02 UMA por metro cuadrado de terreno para servicios.
+b) Comercios y servicios 0.15 UMA por metro cuadrado de construcción más 0.02 UMA por metro cuadrado de terreno para servicios.
 
-Industria. 0.20 UMA por metro cuadrado de construcción más 0.02 UMA por metro cuadrado de terreno para servicios.
+c) Industria. 0.20 UMA por metro cuadrado de construcción más 0.02 UMA por metro cuadrado de terreno para servicios.
 
-Equipamiento urbano, bancos de materiales, minas, canteras y otros similares. 10 UMA.
+d) Equipamiento urbano, bancos de materiales, minas, canteras y otros similares. 10 UMA.
 
-Expedición de dictámenes de no afectación por obra pública 38 UMA.
+e) Expedición de dictámenes de no afectación por obra pública 38 UMA.
 
 Por cada renovación de dictamen de uso de suelo correspondiente, se cobrará solo el 50% de lo establecido en esta fracción, siempre y cuando se haya cubierto anteriormente el cien por ciento del importe fijado.
 
-Por la autorización de fraccionamientos y lotificaciones de terrenos con fines urbanos, se pagarán 0.05 UMA;
+II. Por la autorización de fraccionamientos y lotificaciones de terrenos con fines urbanos, se pagarán 0.05 UMA;
 
-Por la división o fusión de predios, se pagarán 0.05 UMA por metro cuadrado de terreno;
+III. Por la división o fusión de predios, se pagarán 0.05 UMA por metro cuadrado de terreno;
 
-Por la expedición de dictámenes de congruencia, se causarán los siguientes derechos:
+IV. Por la expedición de dictámenes de congruencia, se causarán los siguientes derechos:
 
 Concepto Derechos causados
 
-Fraccionamientos en todos sus tipos y lotificaciones de terreno para uso habitacional; 50 UMA
+a) Fraccionamientos en todos sus tipos y lotificaciones de terreno para uso habitacional; 50 UMA
 
-Equipamiento urbano, bancos de materiales, minas, canteras y otros similares; 50 UMA
+b) Equipamiento urbano, bancos de materiales, minas, canteras y otros similares; 50 UMA
 
-Comercios y Servicios; 75 UMA
+c) Comercios y Servicios; 75 UMA
 
-Industria; 100 UMA
+d) Industria; 100 UMA
 
-Por la prórroga en la vigencia de los Dictámenes de congruencia por un año. El 50% de los derechos causados
+e) Por la prórroga en la vigencia de los Dictámenes de congruencia por un año. El 50% de los derechos causados
 
-Por la expedición de copias certificadas, se pagarán 0.06 UMA por cada hoja;
+V. Por la expedición de copias certificadas, se pagarán 0.06 UMA por cada hoja;
 
-Las sanciones impuestas por infracciones a la normatividad, se cobrarán de acuerdo a lo previsto en la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Tlaxcala.
+VI. Las sanciones impuestas por infracciones a la normatividad, se cobrarán de acuerdo a lo previsto en la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Tlaxcala.
 
 Para que la Secretaría de Ordenamiento Territorial y Vivienda pueda realizar el cobro de los derechos a que se refieren las fracciones I, II y III de este artículo, será necesaria la celebración del convenio correspondiente con el Municipio, derivado de la carencia de órganos técnicos y administrativos municipales para otorgar los permisos de uso de suelo y licencias de fraccionamientos y lotificaciones o cualquier otra causa justificada.
 
@@ -3643,9 +3705,723 @@ Derechos por los Servicios Prestados por la Secretaría de Salud
 
 Los servicios prestados por la Secretaría de Salud, a través de su Organismo Desconcentrado Instituto Tlaxcalteca de Asistencia Especializada a la Salud, que de manera específica se señalan en este artículo causarán los derechos siguientes:
 
-*[N. DE E. VÉASE TABLA EN EL P.O. DE 30 DE DICIEMBRE DE 2005, PÁGINAS DE LA 23 A LA 30.]*
+*REFORMADA, P.O. 07 DE DICIEMBRE DE 2026*
 
-*[N. DE E. VÉASE REFORMAS A LA TABLA, P.O. 30 DE DICIEMBRE DE 2006, PÁGINAS DE LA 9 A LA 13; 31 DE DICIEMBRE DE 2007, PÁGINAS DE LA 12 A LA 19; 23 DE DICIEMBRE DE 2008, PÁGINAS DE LA 5 A LA 14; 23 DE DICIEMBRE DE 2013, PÁGINAS DE LA 5 A LA 25; 24 DE DICIEMBRE DE 2014, PÁGINAS DE LA 3 A LA 29; 21 DE JUNIO DE 2021, PÁGINAS DE LA 34 A LA 65; 26 DE DICIEMBRE DE 2022, PÁGINAS DE LA 5 A LA 21; 29 DE NOVIEMBRE DE 2023, PÁGINAS DE LA 18 A LA 29 18 DE DICIEMBRE DE 2024, PÁGINAS DE LA 23 A LA 40; 28 DE NOVIEMBRE DE 2025, PÁGINAS DE LA 9 A LA 27.]*
+```text
+I.      Servicios del Módulo de Imagenología:
+
+a) Estudios de Radiología e Imagen.
+
+                                                                                    Nivel  Nivel  Nivel    Nivel   Nivel
+        Clave                              Descripción                                5      4      3        2       1
+                                                                                      DERECHOS CAUSADOS EN UMA
+   02-DEN-001   Edad ósea                                                         1.94       1.73   1.52 1.3     1.08
+   02-DEN-003   Examen general de huesos (serie ósea)                             8.92        7.6   6.28 4.97    3.63
+   02-DEN-004   Examen general de huesos (serie ósea) niños                       6.66       6.44   6.23 5.99    5.75
+   02-RX-001    Simple de Abdomen                                                 2.07       1.85   1.63 1.41    1.19
+   02-RX-002    Abdomen de pie y en decúbito                                      3.09       2.86   2.28 2.06    1.84
+   02-RX-003    Abdomen 3 p                                                       4.47       3.81   3.34 2.9     2.43
+   02-RX-004    Abdomen 4 p                                                       6.33       5.88   5.42 4.98    4.51
+   02-RX-005    Antebrazo (radio y cubito) 2 P bilateral                          3.65       3.21   2.78 2.34    1.91
+   02-RX-006    Articulación acromio-clavicular (comparativa) método de Pearson   2.64       2.42    2.2 1.98    1.76
+                Articulación acromio-clavicular (comparativa) neutra y con peso
+   02-RX-007                                                                      4.84       4.42     4.2 3.97     3.74
+                método de Pearson
+   02-RX-008    Antebrazo (radio y cubito) 2 P unilateral                         2.52       2.29    2.08 1.87     1.65
+   02-RX-009    Brazo (húmero) 2 P bilateral                                      3.99       3.52    3.09 2.64     2.21
+   02-RX-010    Brazo (húmero) 2 P unilateral                                     2.75       2.54    2.32 2.1      1.87
+   02-RX-011    Calcáneo unilateral (1P) Tangencial                               1.79       1.58    1.36 1.16     0.95
+   02-RX-012    Calcáneo bilateral (1P) Tangencial                                2.52       2.15    1.79 1.51     1.31
+   02-RX-013    Codo 2 P bilateral                                                2.84        2.4    2.04 1.74     1.46
+   02-RX-014    Codo 2 P unilateral                                               2.04       1.81    1.63 1.41     1.19
+   02-RX-015    Col. Cervical Lateral (Adenoides)                                 1.79       1.65    1.44 1.24     1.03
+   02-RX-016    Col. Cervical 2 p (AP y Lateral)                                  3.17       2.95    2.73 2.5      2.29
+   02-RX-017    Col. Cervical 4 p (AP, Lateral y Oblicuas)                        5.27       4.84     4.2 3.97     3.52
+   02-RX-018    Col. Cervical 4 p (AP, Lateral y Dinámicas)                       5.27       4.84     4.2 3.97     3.52
+   02-RX-019    Col. Dorsal 2 p (AP y Lateral)                                    3.09       2.64    2.21 1.77     1.33
+   02-RX-020    Col. Lumbo-sacra 2 p (AP y Lateral)                               3.09       2.64    2.21 1.77     1.33
+   02-RX-021    Col. Lumbo-sacra 4 p (AP, Lateral y Oblicuas)                     5.27       4.62     4.2 3.52     2.86
+   02-RX-022    Col. Lumbo-sacra 4 p (AP, Lateral y Dinámicas)                    5.27       4.62     4.2 3.52     2.86
+   02-RX-025    Colangiografía por sonda                                          12.14     11.68   11.03 10.36    9.71
+   02-RX-027    Colon por enema                                                   9.63       8.53    7.64 6.78     5.67
+   02-RX-029    Cráneo 1 p                                                        1.7        1.48    1.26 1.04     0.82
+   02-RX-030    Cráneo 2 p, (AP y Lateral)                                        2.31       2.08    1.87 1.65     1.2
+   02-RX-031    Cráneo 3 p (AP, Lateral y Towne)                                  3.89       3.48    3.05 2.84     2.21
+   02-RX-032    Esófago                                                           6.91       6.24    5.37 4.48     3.6
+   02-RX-033    Fistulografía                                                     9.21       8.11    7.01 5.69     4.81
+   02-RX-035    Histerosalpingografía                                             9.84       9.18    8.52 7.84     6.99
+   02-RX-036    Hombro 1 p (unilateral)                                           1.7        1.48    1.26 1.04     0.82
+   02-RX-037    Hombro 1 p (bilateral)                                            2.51       2.08    1.86 1.64     1.2
+   02-RX-038    Hombro 2 p (unilateral)                                           2.72        2.5    2.07 1.85     1.41
+   02-RX-039    Hombro 2 p (bilateral)                                            3.35       3.13    2.47 2.04     1.81
+   02-RX-040    Intestino Delgado (Tránsito intestinal) niño                      9.42       8.32    7.43 6.56     5.46
+   02-RX-041    Intestino Delgado (Tránsito intestinal) adulto                    7.94       7.51    7.08 6.19     5.76
+   02-RX-042    Mamografía/Mastografía                                            10.04      9.16    8.06 7.18     6.07
+   02-RX-043    Mamografía/Mastografía para pacientes con prótesis                20.3       18.3   16.32 14.13    11.71
+   02-RX-044    Mano 2 p bilateral                                                2.31       2.08    1.87 1.65     1.2
+   02-RX-045    Mano 2 p unilateral                                               1.88       1.66    1.45 1.22     1
+   02-RX-048    Maxilar inferior (mandíbula) comparativa                          2.31       2.08    1.87 1.65     1.2
+   02-RX-049    Maxilar inferior (mandíbula) 1 p                                  1.66       1.45    1.24 1.02     0.9
+   02-RX-051    Muñeca 2 p bilateral                                              2.31       2.08    1.87 1.65     1.2
+   02-RX-052    Muñeca 2 p unilateral                                             1.88       1.66    1.45 1.22     1
+   02-RX-053    Muslo (fémur) 2 p bilateral                                       3.77       3.33    2.67 2.45     2.01
+   02-RX-054    Muslo (fémur) 2 p unilateral                                      2.92        2.7    2.28 2.04     1.61
+   02-RX-055    Nariz (perfilograma)                                              1.79       1.58    1.36 1.16     0.95
+   02-RX-056    Órbita                                                            1.79       1.58    1.36 1.16     0.95
+   02-RX-057    Tomografía de orbitas simple                                      21.73     18.87   16.22 13.45    10.73
+   02-RX-058    Tomografía de orbitas con contraste                               32.84     30.19   27.33 24.47    21.61
+   02-RX-059    Pelvis 1 p                                                        2.7        2.29    1.87 1.44     1.15
+   02-RX-060    Pelvis 2 p                                                        3.01       2.59    2.19 1.77     1.43
+   02-RX-061    Pie 2 p bilateral                                                 3.77       3.33    2.67 2.45     2.01
+   02-RX-062    Pie 2 p unilateral                                                2.92       2.48    2.28 1.83     1.61
+
+02-RX-063     Pie 2 p (pie decapitado)                                         2.86     2.64 2.42    2.2      1.76
+02-RX-065     Pierna (tibia y peroné) 2 p bilateral                            3.77     3.33 2.67    2.45     2.01
+02-RX-066     Pierna (tibia y peroné) 2 p unilateral                           2.52     2.29 2.08    1.87     1.65
+02-RX-067     Rodilla 2 p bilateral                                            3.55     3.34 2.67    2.46     1.8
+02-RX-068     Rodilla 2 p unilateral                                           2.58     2.14 1.7     1.25     1.03
+02-RX-069     Senos paranasales 1 p (waters)                                   2.04      1.8 1.58    1.36     1.13
+02-RX-070     Senos paranasales 2 p (waters y cadwell)                         3.35     2.92 2.47    2.04     1.81
+02-RX-071     Senos paranasales 3 p (waters, cadwell y lateral)                3.77     2.89 2.67    2.45     2.01
+02-RX-072     Serie gastroduodenal pediátrica con Bario                        8.59     7.93 6.61    5.74     4.84
+02-RX-073     Serie gastroduodenal pediátrica con Contraste Hidrosoluble       13.64   12.99 12.33   11.89    11.01
+02-RX-074     Serie gastroduodenal adulto con Bario                            8.81     7.71 6.61    5.74     4.84
+02-RX-075     Serie gastroduodenal adulto con Contraste Hidrosoluble           25.95   23.07 20.43   17.78    16.25
+02-RX-076     Tránsito Intestinal                                              26.56   23.92 21.28   18.42    15.78
+02-RX-078     Tobillo 2 p bilateral                                            3.99     3.46 3.1     2.88     2
+02-RX-079     Tobillo 2 p unilateral                                           2.28     2.06 1.62    1.38     0.95
+02-RX-080     Tórax óseo                                                       2.28     2.06 1.62    1.38     0.95
+02-RX-081     Tórax óseo (AP y Oblicua)                                        2.75     2.48 2.12    1.76     1.41
+02-RX-082     Tele de Tórax                                                    2.42     2.22 2       1.79     1.57
+02-RX-083     Tele de Tórax PA y lateral                                       3.09     2.64 2.21    1.79     1.37
+02-RX-084     Tórax 3 p                                                        4.2      3.97 3.3     2.86     2.42
+02-RX-085     Tórax 4p                                                         4.92     4.22 3.73    3.25     2.75
+02-RX-086     Tórax fluoroscopia                                               5.74     5.27 4.62    3.97     3.74
+02-RX-088     Urografía excretora                                              13.64   12.11 10.13   8.59     6.83
+02-RX-089     Venografía o flebografía extremidades                            16.07   14.52 12.54   10.78    9.03
+02-RX-090     Articulación sacro-iliaca (1p)                                   3.09     2.86 2.42    2.2      1.76
+02-RX-091     Articulación sacro-coxis (1p)                                    3.09     2.86 2.42    2.2      1.76
+02-RX-092     Articulación sacro-coxis (2p)                                    3.74     3.52 3.09    2.86     2.42
+02-RX-093     Pelvis alar y obturatriz                                         3.52     3.09 2.64    2.2      1.98
+02-RX-094     Pelvis (1p)                                                      2.84      2.5 2.14    1.8      1.45
+02-RX-095     Pelvis (2p)                                                      3.52      3.3 3.09    2.86     2.64
+02-RX-096     Serie cardiaca                                                   7.05     6.61 6.17    5.74     5.27
+02-RX-097     Radiometría                                                      3.97     3.52 3.09    2.64     2.2
+02-RX-099     Waters y perfilograma                                            3.52     3.09 2.64    2.2      1.98
+02-RX-100     Mecanismo de la deglución (Esofagograma) Pediátrico con Bario    8.59     7.71 6.61    5.74     4.84
+              Mecanismo de la deglución (Esofagograma) Pediátrico con Contaste
+02-RX-101                                                                      13.64   12.99 12.33   11.67    11.01
+              Hidrosoluble
+02-RX-102     Mecanismo de la deglución (Esofagograma) adulto con Bario        8.59     7.71 6.61    5.74     4.84
+              Mecanismo de la deglución (Esofagograma) adulto con Contaste
+02-RX-103                                                                      27.3    24.43 21.79   18.72    16.52
+              Hidrosoluble
+02-RX-104     Pies con apoyo (Lateral)                                         3.55     3.34 2.9     2.46     2.02
+02-RX-105     Tangenciales de rotula 30°, 60° y 90°                            3.55     3.12 2.67    2.46     1.8
+02-RX-106     Shuller boca abierta y boca cerrada (comparativa)                4.6      3.95 3.5     2.84     2.4
+02-RX-109     AP de Apófisis odontoides                                        2.31     2.08 1.87    1.65     1.2
+02-RX-110     Lateral de esternón                                              2.92     2.48 2.26    1.82     1.6
+02-RX-111     Oblicua de esternón                                              2.92     2.48 2.26    1.82     1.6
+02-RX-112     Tangencial de calcáneo (Bilateral)                               2.92     2.48 2.26    1.82     1.6
+02-RX-115     Urografía Pediátrica (Menores de 10 años)                        7.95     7.08 6.2     5.32     4.43
+02-RX-116     Cistouretografía Pediátrica (Menores de 8 años)                  8.44     7.52 6.59    5.68     4.74
+02-RX-117     Cistouretografía Adulto                                          9.64      9.2 8.33    7.88     7
+02-RX-118     Colon por Enema Pediátrico con Bario                             10.37    9.92 9.00    8.55     7.63
+02-RX-119     Colon por Enema Pediátrico con Contraste Hidrosoluble            12.35   11.67 11.02   10.36    9.7
+02-RX-120     Colon por Enema Adulto con Bario                                 13.49   12.80 12.12   11.44    10.75
+02-RX-126     Mano 1p                                                          1.76     1.54 1.32    1.1      0.88
+02-TM-003     Angiotac carótidas                                               34.27    30.1 25.91   21.73    17.77
+02-TM-004     Angiotac cráneo                                                  34.27    30.1 25.91   21.73    17.77
+02-TM-005     Angiotac cráneo y cuello                                         43.14   38.96 34.78   30.82    26.62
+02-TM-006     Angiotac aorta torácica                                          34.27    30.1 25.91   21.73    17.77
+02-TM-007     Angiotac aorta abdominal                                         34.27    30.1 25.91   21.73    17.77
+02-TM-008     Angiotac aorta toraco-abdominal                                  43.14   38.96 34.78   30.82    26.62
+02-TM-009     Angiotac miembros inferiores                                     43.14   38.96 34.78   30.82    26.62
+02-TM-010     Angiotac pulmonar                                                34.27    30.1 25.91   21.73    17.77
+02-TM-014     Tac área músculo esquelético simple                              23.61   20.76 18.12   15.48    12.61
+02-TM-015     Tac área músculo esquelético con contraste                       32.59   29.73 26.88   24.24    21.59
+02-TM-016     Tac abdomen superior                                             20.82   17.96 15.32   12.68    9.81
+02-TM-016-C   Tac Abdomen Contrastado                                          30.28   25.89 22.15   18.4     14.66
+02-TM-017     Tac abdomen y pelvis                                             23.9     20.6 17.74   14.43    11.57
+02-TM-017-C   Tac de abdomen y pelvis cte oral + cte IV                        30.28   25.89 22.15   18.4     14.66
+
+02-TM-018     Tac columna vertebral 1 región                                   20.82   17.96   15.32 12.68     9.81
+02-TM-018-C   Tac columna vertebral 1 región con contraste                     30.28   25.89   22.15 18.4     14.66
+02-TM-019     Tac columna vertebral 2 regiones                                 42.92   38.31   33.24 28.4     23.77
+02-TM-019-C   Tac columna vertebral 2 regiones con contraste                   53.04   48.87   44.89 40.72    36.55
+02-TM-020     Tac columna vertebral 3 regiones                                 62.96   56.12   49.09 42.04    34.99
+02-TM-020-C   Tac columna vertebral 3 regiones con contraste                   74.18   68.67    63.4 57.66    52.39
+02-TM-022     Tac cráneo simple                                                18.65   16.79   14.14 11.28     9.46
+02-TM-022-C   Tac cráneo contrastado                                           26.76    24.9   22.26 19.39    17.57
+02-TM-023     Tac cuello simple                                                18.65   16.79   14.14 11.28     9.46
+02-TM-023-C   Tac cuello contrastado                                           26.76    24.9   22.26 19.39    17.57
+02-TM-024     Tac hígado y vías biliares simple                                20.82   17.96   15.32 12.68     9.81
+02-TM-024-C   Tac hígado y vías biliares simple contrastado                    30.28   25.89   22.15 18.4     14.66
+02-TM-025     Tac laringe simple                                               18.65   16.79   14.14 11.28     9.46
+02-TM-025-C   Tac laringe simple contrastada                                   26.76    24.9   22.26 19.39    17.57
+02-TM-026     Tac mastoides u oídos simple                                     28.84    26.2   23.55 20.69    17.42
+02-TM-026-C   Tac mastoides u oídos simple contrastada                         39.1    34.92   30.74 26.56    22.59
+02-TM-027     Tac mediastino simple                                            30.38   27.74   25.09 22.23    19.37
+02-TM-027-C   Tac mediastino contrastada                                       41.16   36.99   33.02 28.63    24.65
+02-TM-029     Tac pelvis simple                                                20.82   17.96   15.32 12.68     9.81
+02-TM-029-C   Tac pelvis contrastado                                           30.28   25.89   22.15 18.4     14.66
+02-TM-031     Urotac simple                                                    29.68   26.82   24.18 21.32    18.68
+02-TM-031-C   Urotac con contraste                                             39.49   36.85   33.99 31.13     28.5
+02-TM-032     Tac senos paranasales simple                                     22.89   20.04   17.39 14.52    11.89
+02-TM-032-C   Tac senos paranasales contrastado                                34.56    31.7   29.06 26.41    23.33
+02-TM-034     Tac tórax simple                                                 22.89   20.04   17.39 14.52    11.89
+02-TM-034-C   Tac tórax contrastado                                            34.56    31.7   29.06 26.41    23.33
+02-TM-038     TAC de miembros pélvicos simple                                  40.95   36.77   32.59 28.63    24.43
+02-TM-039     TAC de abdomen y pelvis contrastada                              36.93    35.4   34.07 32.75    31.43
+02-TM-040     Angiotac de cuello                                               34.27    30.1   25.91 21.73    17.77
+02-TM-041     TAC de macizo facial                                             22.89   20.04   17.39 14.52    11.89
+02-TM-042     TAC de miembro superior simple                                   31.97   28.23   24.49 20.75    17.02
+02-TM-042-C   TAC de miembro superior contrastada                              45.78   41.16   36.74 32.36    27.96
+02-TM-043     Tomografía de corazón (Angiotomografía coronaria)                52.71   51.74   50.27 48.81    47.04
+02-TM-044     Tomografía de Corazón (Protocolo TAVI)                           52.71   51.74   50.27 48.81    47.04
+02-TM-045-C   Tomografía Cardiaca Contrastada                                  48.66   47.45   46.47 45.42    44.08
+02-TM-046     Tomografía Neuro perfusión Cerebral                              47.33   44.41   41.78 38.96    36.32
+02-TM-048     Colonografía por Tomografía (COLOTAC)                            43.79   40.95   39.42 38.42       37
+02-TM-049     TAC score coronario                                              23.71   20.85   18.21 15.34     12.7
+02-USG-002    Ultrasonido abdominal (Abdomen y pelvis)                         10.78    9.25    7.93 6.61      5.27
+02-USG-003    Ultrasonido doppler                                              13.86   12.54   11.01 9.68      8.36
+02-USG-004    Ultrasonido endocavitano (endovaginal o transrectal)             7.5      6.61    5.95 5.27      4.84
+02-USG-005    Ultrasonido de hígado y vías biliares                            6.17     5.27    4.62 3.97       3.3
+02-USG-006    Ultrasonido pélvico                                              6.17     5.27    4.62 3.97       3.3
+02-USG-007    Ultrasonido de pequeñas partes                                   4.84     4.42    3.97 3.52       3.3
+02-USG-008    Ultrasonido de próstata                                          6.17     5.27    4.62 3.97       3.3
+02-USG-009    Ultrasonido renal                                                6.17     5.27    4.62 3.97       3.3
+02-USG-010    Ultrasonido obstétrico                                           6.17     5.27    4.62 3.97       3.3
+02-USG-011    Ultrasonido mamario                                              7.5      6.61    5.95 5.27      4.84
+02-USG-012    Ultrasonido de tiroides                                          7.5      6.61    5.95 5.27      4.84
+02-USG-013    Ecocardiograma (Estudio realizado por médico cardiólogo)         14.08   12.77   11.23 10.13     8.59
+02-USG-014    Ultrasonido de Abdomen Superior                                  6.17     5.27    4.62 3.97       3.3
+02-USG-015    Ultrasonido 4D                                                   12.77   11.45   10.13 8.59      7.28
+02-USG-016    Ultrasonido Doppler venoso una extremidad                        17.17   15.86   14.76 12.33     9.91
+02-USG-017    Ultrasonido Doppler venoso dos extremidades                      29.28   27.96   26.41 24       21.14
+02-USG-018    Ultrasonido Doppler arterial una extremidad                      19.37   18.05   16.74 14.08    11.23
+02-USG-019    Ultrasonido Doppler arterial dos extremidades                    32.58   31.26   29.94 27.08    24.43
+02-USG-020    Ultrasonido Doppler arterial y venoso una extremidad             31.26   29.94   28.63 25.99    23.11
+02-USG-021    Ultrasonido Doppler arterial y venoso dos extremidades           52.83   51.72   50.41 47.75    36.32
+02-USG-022    Ultrasonido Doppler hepático (portal)                            14.52   13.21   11.89 10.57     9.25
+02-USG-023    Ultrasonido Doppler renal                                        14.52   13.21   11.89 10.57     9.25
+02-USG-024    Ultrasonido Doppler renal (trasplantado)                         13.86   12.77   11.23 10.13     8.59
+02-USG-025    Ultrasonido Doppler obstétrico (flujos fetoplacentarios)         15.19   14.08   12.77 11.23    10.13
+02-USG-026    Ultrasonido Doppler carotideo y vertebral                        16.74   15.19   13.86 12.54    11.23
+02-USG-027    Ultrasonido Doppler una región (testicular, tiroideo, pélvico)   12.11   10.78    9.47 7.93      6.61
+02-USG-028    Ultrasonido una articulación (hombro, cadera, codo, rodilla …)   12.77   11.45   10.13 8.59      7.28
+02-USG-029    Ultrasonido tejidos blandos                                      6.61     6.17    5.27 4.62      3.97
+02-USG-030    Ultrasonido testicular                                           7.93      7.5    6.61 5.95      5.27
+
+02-USG-031     Ultrasonido inguinal                                      6.61      6.17    5.27 4.62      3.97
+02-USG-032     Ultrasonido de cuello                                     7.5       6.61    5.95 5.27      4.84
+02-USG-033     Ultrasonido transfontanelar                               7.93       7.5    6.61 5.95      5.27
+02-USG-034     Ultrasonido renal y vías urinarias                        5.95      5.27    4.62 3.97       3.3
+02-USG-035     Ultrasonido Obstétrico con Perfil Biofísico               6.61      5.74    5.06 4.42      3.97
+02-USG-036     Ultrasonido Obstétrico con Doppler Fetal                  8.36      7.93    7.05 6.39      5.74
+02-RMN-001     Resonancia Magnética de Cráneo “simple”                   46.48    39.65   32.84 26        19.2
+02-RMN-001-C   Resonancia Magnética de Cráneo “contrastada”              54.85    47.79   40.99 35.48    27.33
+02-RMN-002     Resonancia Magnética de cuello “simple”                   46.48    39.65   32.84 26        19.2
+02-RMN-002-C   Resonancia Magnética de cuello “contrastada”              54.85    47.79   40.99 35.48    27.33
+02-RMN-003     Resonancia Magnética de Columna cervical “simple”         46.48    39.65   32.84 26        19.2
+02-RMN-003-C   Resonancia Magnética de Columna cervical “contrastada”    54.85    47.79   40.99 35.48    27.33
+02-RMN-004     Resonancia Magnética de Columna toráxica simple           46.48    39.65   32.84 26        19.2
+02-RMN-004-C   Resonancia Magnética de Columna toráxica “contrastada”    54.85    47.79   40.99 35.48    27.33
+02-RMN-005     Resonancia Magnética de Columna lumbar “simple”           46.48    39.65   32.84 26        19.2
+02-RMN-005-C   Resonancia Magnética de Columna lumbar “contrastada”      54.85    47.79   40.99 35.48    27.33
+02-RMN-006     Resonancia Magnética de pelvis “simple”                   46.48    39.65   32.84 26        19.2
+02-RMN-006-C   Resonancia Magnética de pelvis “contrastada”              54.85    47.79   40.99 35.48    27.33
+02-RMN-007     Resonancia Magnética de hombro “simple”                   46.48    39.65   32.84 26        19.2
+02-RMN-007-C   Resonancia Magnética de hombro “contrastada”              54.85    47.79   40.99 35.48    27.33
+02-RMN-008     Resonancia Magnética de rodilla “simple”                  46.48    39.65   32.84 26        19.2
+02-RMN-008-C   Resonancia Magnética de rodilla “contrastada”             54.85    47.79   40.99 35.48    27.33
+02-RMN-009     Resonancia Magnética de tobillo “simple”                  46.48    39.65   32.84 26        19.2
+02-RMN-009-C   Resonancia Magnética de tobillo “contrastada”             54.85    47.79   40.99 35.48    27.33
+02-RMN-010     Resonancia Magnética de muñeca “simple”                   46.48    39.65   32.84 26        19.2
+02-RMN-010-C   Resonancia Magnética de muñeca “contrastada”              54.85    47.79   40.99 35.48    27.33
+02-RMN-011     Resonancia Magnética de codo “simple”                     46.48    39.65   32.84 26        19.2
+02-RMN-011-C   Resonancia Magnética de codo “contrastada”                54.85    47.79   40.99 35.48    27.33
+02-RMN-012     Resonancia Magnética de mano “simple”                     46.48    39.65   32.84 26        19.2
+02-RMN-012-C   Resonancia Magnética de mano “contrastada”                54.85    47.79   40.99 35.48    27.33
+02-RMN-013     Resonancia Magnética de mama                              46.48    39.65   32.84 26        19.2
+02-RMN-013-C   Resonancia Magnética de mama contrastada                  52.01    48.06   42.55 38.38    35.27
+02-RMN-014     Resonancia Magnética de Embarazo                          46.48    39.65   32.84 26        19.2
+02-RMN-015     Angioresonancia de carótidas                              57.05    53.09   47.58 43.4     40.32
+02-RMN-016     Angioresonancia de cráneo                                 57.05    53.09   47.58 43.4     40.32
+02-RMN-017     Angioresonancia de cuello y cráneo                        69.71     62.9   56.07 49.26    42.43
+02-RMN-018     Angioresonancia de aorta torácica                         57.05    53.09   47.58 43.4     40.32
+02-RMN-019     Angioresonancia de aorta abdominal                        57.05    53.09   47.58 43.4     40.32
+02-RMN-020     Angioresonancia de miembros inferiores                    57.05    53.09   47.58 43.4     40.32
+02-RMN-021     Angioresonancia pulmonar                                  57.05    53.09   47.58 43.4     40.32
+02-RMN-022     Resonancia Magnética de Abdomen                           46.48    39.65   32.84 26        19.2
+02-RMN-022-C   Resonancia Magnética de Abdomen contrastada               60.12    56.16   50.65 46.48    43.39
+02-RMN-023     Colangioresonancia                                        46.48    39.65   32.84 26        19.2
+02-RMN-024     Uroresonancia simple                                      46.48    39.65   32.84 26        19.2
+02-RMN-024-C   Uroresonancia contrastada                                 52.01    48.06   42.55 38.38    35.27
+02-RMN-025     Neuroeje simple (3 regiones)                              81.88    68.23   54.59 45.53    35.27
+02-RMN-025-C   Neuroeje con contraste (3 regiones)                       107.67    88.3   66.51 58.76       51
+02-RMN-026     Neuroeje simple pediátrico                                40.72    35.16   29.87 22.16       21
+02-RMN-026-C   Neuroeje con contraste pediátrico                         77.25    71.09   62.96 49.09    40.99
+02-RMN-027     Resonancia Magnética de oído medio simple                 46.48    39.65   32.84 26        19.2
+02-RMN-027-C   Resonancia Magnética de oído medio contrastada            54.85    47.79   40.99 35.48    27.33
+02-RMN-029     Resonancia Magnética de silla turca                       54.85    47.79   40.99 35.48    27.33
+02-RMN-030     Resonancia Magnética de pie simple                        46.48    39.65   32.84 26        19.2
+02-RMN-030-C   Resonancia Magnética de pie contrastada                   54.85    47.79   40.99 35.48    27.33
+02-RMN-031     Colangioresonancia contrastada                            58.8     50.65   42.52 34.15    34.12
+02-RMN-032     Resonancia Magnética de miembros inferiores simple        47.79    45.15   40.62 38.33    36.58
+02-RMN-032-C   Resonancia Magnética de miembros inferiores contrastada   52.01    48.06   42.55 38.38    35.27
+02-RMN-033     Resonancia Magnética de muslo simple                      46.48    39.65   32.84 26        19.2
+02-RMN-033-C   Resonancia Magnética de muslo contrastada                 54.85    47.79   40.99 35.48    27.33
+02-RMN-034     Resonancia Magnética de órbita simple                     46.48    39.65   32.84 26        19.2
+02-RMN-034-C   Resonancia Magnética de órbita contrastado                54.85    47.79   40.99 35.48    27.33
+02-RMN-037-C   Resonancia Magnética de Próstata Contrastada              59.68    56.16   50.65 46.48    42.91
+02-RMN-038     Resonancia Magnética Cardiaca/Morfológico Simple          48.66    47.12   45.57 44.03    40.95
+02-RMN-038-C   Resonancia Magnética Cardiaca/Morfológico con Contraste   56.77    55.23   53.68 52.15    49.06
+02-RMN-039     Entero Resonancia Magnética                               60.02    51.95   44.78 38.51    33.13
+02-RMN-040     Perfil Hepático por Elastografía - RM                     60.02    51.95   44.78 38.51    33.13
+02-RMN-049     Resonancia Magnética de cráneo con tractografía           54.85    47.79   40.99 35.48    27.33
+
+    02-RMN-050      Resonancia Magnética de senos para nasales simple                46.48        39.65      32.84 26               19.2
+    02-RMN-051      Resonancia Magnética de senos para nasales contrastado           54.85        47.79      40.99 35.48           27.33
+    02-RMN-052      Resonancia magnética de columna cervical con tractografía        54.85        47.79      40.99 35.48           27.33
+    02-RMN-053      Resonancia magnética dinámica de columna cervical Simple         46.48        39.65      32.84 26               19.2
+    02-RMN-054      Resonancia magnética dinámica de columna cervical, contrastada   54.85        47.79      40.99 35.48           27.33
+    02-RMN-055      Resonancia magnética de columna dorsal con tractografía          54.85        47.79      40.99 35.48           27.33
+    02-RMN-056      Resonancia magnética de columna lumbar con tractografía          54.85        47.79      40.99 35.48           27.33
+    02-RMN-057      Resonancia magnética de hígado con elastografía                  58.8         50.65      42.52 34.15           34.12
+    02-RMN-058      Resonancia magnética de próstata, multiparamétrica               59.68        56.16      50.65 46.48           42.91
+    02-RMN-059      Resonancia magnética dinámica de piso pélvico                    54.85        47.79      40.99 35.48           27.33
+    02-RMN-060      Resonancia magnética de cuerpo entero Simple                     77.25        71.09      62.96 49.09           40.99
+    02-RMN-061      Resonancia magnética de cuerpo entero, contrastado               107.67        88.3      66.51 58.76              51
+    02-RMN-062      Resonancia magnética, tractografía de nervios medianos           54.85        47.79      40.99 35.48           27.33
+    02-RMN-063      Angiotomografía de corazón, protocolo (cierre de orejuela)       52.71        51.74      50.27 48.81           47.04
+    02-RMN-064      Angiotomografía de corazón, protocolo (Valve-in-Valve)           48.66        47.45      46.47 45.42           44.08
+    02-RMN-065      Angiotomografía de venas pulmonares                              34.27         30.1      25.91 21.73           17.77
+    02-RMN-066      Angiotomografía de aorta gatillada al ECG.                       52.71        51.74      50.27 48.81           47.04
+    02-RMN-067      Resonancia magnética cardiaca corazón perfusión                  56.76        55.22      53.67 52.13           49.05
+    02-RMN-068      Angioresonancia pulmonar (corazón+ arterias pulmonares)          56.77        55.23      53.68 52.15           49.06
+    02-RMN-069      Angioresonancia cardiaca, protocolo (TAKAYASU)                   56.77        55.23      53.68 52.15           49.06
+    02-RMN-070      Angioresonancia cardiaca, protocolo (KAWASAKI)                   56.77        55.23      53.68 52.15           49.06
+    02-RMN-071      Resonancia magnética cardiaca morfológica-funcional simple       48.66        47.12      45.57 44.03           40.95
+    02-CONTRASTE-   Contraste Hidrosoluble Tomografía 100 ml                         14.52        13.64      12.99 12.33           11.67
+    001
+    02-CONTRASTE-   Contraste para Resonancia Magnética Pediátrico                   6.17          5.51        4.84 4.2             3.52
+    003
+    02-CONTRASTE-   Contraste para Resonancia Magnética Adulto                       12.33        11.01        9.68 8.14            6.83
+    004
+    05-ELE-001      Electrocardiograma                                               2.04          1.79       1.46 1.09             0.98
+    04-CG-001       Consulta General                                                 1.1           0.88       0.66 0.44             0.23
+    05-CCAR-001     Consulta Cardiólogo                                              2.42           2.2       1.98 1.76             1.32
+    04-EEFG-001     Electroencefalograma                                             16.74        14.76      12.77 11.01            9.25
+
+b) Paquetes Integrales.
+
+                                                                                                                   Paquete
+           Clave                                                Descripción                                        Integral
+                                                                                                                   UMA
+    02 DOCM40-001-15 Detección Oportuna de Cáncer de Mama (Mayores de 40 Años)                                 5.74
+    02-DOCM38-001-15 Detección Oportuna de Cáncer de Mama (Menores de 40 Años)                                 3.97
+    02-EICAR-001     Estudio Integral Cardiológico                                                             3.97
+    02-DOCP-001-15   Detección Oportuna de Cáncer de Próstata                                                  5.74
+                     Estudio Integral de Resonancia Magnética de Próstata (RM de Próstata,
+    02-EIRMP-001-25                                                                                            28.38
+                     Antígeno Prostático y Urea con Creatinina)
+
+(REFORMADA, P.O. 07 DE DICIEMBRE DE 2026)
+II. Servicios del Módulo de Microbiología:
+
+a) Estudios de Laboratorio Clínico y Patología.
+   Clave                                          Descripción                         Nivel 5 Nivel 4 Nivel 3 Nivel 2 Nivel 1
+                                                                                      DERECHOS   CAUSADOS          EN     UMA
+
+   03-CB-002        Coprocultivo                                                      1.66       1.42       1.15        1.06     0.88
+
+   03-CB-003        Cultivo de Exudado nasofaríngeo                                   1.66       1.42       1.15        1.06     0.88
+
+   03-CB-004        Cultivo de Exudado uretral                                        1.66       1.42       1.15        1.06     0.88
+
+03-CB-005     Cultivo de Exudado vaginal                                          1.66    1.42    1.15    1.06     0.88
+03-CB-006     Hemocultivo                                                         3.25    3.05    2.84    2.64     2.42
+03-CB-007     Cultivo de Herida quirúrgica                                        1.66    1.42    1.15    1.06     0.88
+03-CB-008     Cultivo de Líquido cefalorraquídeo                                  1.66    1.42    1.15    1.06     0.88
+03-CB-009     Cultivo de Líquido pleural o de secreción de pulmones               1.66    1.42    1.15    1.06     0.88
+03-CB-010     Cultivo de Liquido sinovial                                         1.66    1.42    1.15    1.06     0.88
+03-CB-011     Urocultivo                                                          1.66    1.42    1.15    1.06     0.88
+03-CB-012     Coproparasitoscópico seriado X 3                                    1.46    1.37    1.31    1.22     1.15
+03-CB-013     Amiba en Fresco y Citología de Moco Fecal                           1.31    1.22    1.15    1.06     0.98
+03-CB-015     BARR en orina                                                       1.37    1.31    1.22    1.15     1.06
+03-CB-016     Antígeno prostático Especifico (PSAt)                               2.12    1.87    1.7     1.63     1.54
+03-CB-017     Examen General de orina (EGO)                                       0.97    0.88    0.83    0.71     0.66
+03-CB-018     Cultivo de Secreciones                                              1.66    1.42    1.15    1.06     0.88
+03-CB-019     Cultivo de Exudado Faringeo                                         1.66    1.42    1.15    1.06     0.88
+
+ 03-CB-020    Cultivo de Lavado Bronquial                                         1.66    1.42    1.15    1.06      0.88
+ 03-CB-021    Cultivo de oído medio                                               1.66    1.42    1.15    1.06      0.88
+ 03-CB-022    Cultivo de Punta de Catéter                                         1.66    1.42    1.15    1.06      0.88
+ 03-CB-023    Cultivo de Secreción Vulvar                                         1.66    1.42    1.15    1.06      0.88
+ 03-CB-024    Cultivo de Sonda Vesical                                            1.66    1.42    1.15    1.06      0.88
+ 03-CB-025    Antibiograma Bauer Kirby                                            0.75    0.71    0.59    0.44      0.4
+ 03-CB-026    Antifungigramas levaduriformes                                      3.17    3       2.84    2.75      2.68
+ 03-CB-027    Coaglutinación de Líquido Cefalorraquídeo                           4.42    4.2     3.97    3.3       2.12
+ 03-CB-028    Cultivo de líquido peritoneal                                       1.66    1.42    1.15    1.06      0.88
+ 03-CB-029    Cultivo de Mycoplasma sp                                            2.86    2.56    2.34    2.12      1.94
+ 03-CB-030    Cultivo de Ureaplasma Urealyticum                                   2.86    2.56    2.34    2.12      1.94
+ 03-CB-031    Cultivo Micológico (Hongos)                                         2.47    2.37    2.29    2.15      1.98
+ 03-CB-032    Cultivo Mycobacterium Tuberculosis                                  5.06    4.84    4.62    4.42      4.2
+              Cultivo de exudado cérvico-vaginal completo (Exudado vaginal,
+ 03-CB-033                                                                        5.74    5.51    5.06    4.84      4.42
+              Chlamydia trachomatis, Mycoplasma sp y Ureaplasma sp.)
+ 03-CB-034    Hemocultivo (Frasco BD BACTEC)                                      3.97    3.83    3.74    3.52      3.09
+              Hemocultivo (Frasco BD BACTEC) con antibiograma Bauer Kirby
+ 03-CB-035                                                                        4.62    4.42    4.2     3.97      3.52
+ 03-CB-036    Cultivo microbiológico con antibiograma Bauer Kirby                2.29     1.94    1.64    1.42      1.2
+ 03-CB-037    Baciloscopia 3 muestras                                            1.37     1.31    1.22    1.15      1.06
+ 03-CB-038    Espermocultivo                                                     1.64     1.32    1.1     1.06      0.88
+              Espermocultivo 2 (Incluye cultivo de Mycoplasma sp. Ureaplasma sp.
+ 03-CB-039    Y búsqueda de Chlamydia trachomatis por                            5.51     5.06    4.84    4.66      4.42
+              inmunofluorescencia)
+              Exudado uretral 2 (Incluye cultivo de Mycoplasma sp. Ureaplasma sp.
+ 03-CB-040    Y búsqueda de Chlamydia trachomatis por                             5.51    5.06    4.84    4.66      4.42
+              inmunofluorescencia)
+ 03-CB-041    Cultivo de con antibiograma                                         1.92    1.6     1.57    1.48      1.33
+ 03-CB-042    Examen en fresco para la búsqueda de hongos (KOH)                   0.97    0.81    0.71    0.59      0.44
+ 03-CB-043    Tinción de tinta china                                              0.97    0.81    0.71    0.59      0.44
+ 03-EF-002    Inmunofluorescencia para Chlamydia trachomatis                      2.86    2.64    2.42    2.2       2.12
+ 03-IN-001    Cultivo bacteriológico de superficies                               1.66    1.42    1.15    1.06      0.88
+ 03-IN-002    Cultivo bacteriológico de manos                                     1.66    1.42    1.15    1.06      0.88
+ 03-IN-003    Cultivo bacteriológico de soluciones                                1.66    1.42    1.15    1.06      0.88
+ 03-IN-004    Cultivo de Aerobios                                                 1.66    1.42    1.15    1.06      0.88
+ 03-IN-005    Cultivo de Aerobios y Anaerobios                                    2.64    2.42    2.2     1.98      1.76
+ 03-IN-008    Cultivo de Anaerobios                                               2.64    2.42    2.2     1.98      1.76
+ 03-PCR-003   Vitamina D 1,25 Total (Calcitriol)                                  9.91    9.68    9.47    9.25      9.03
+ 03-PCR-010   Mycobacterium Tuberculosis PCR                                      28.63   27.52   26.19   25.09     24
+ 03-PAT-001   Citología en Orina (Papanicolaou)                                   2.64    2.42    2.15    1.98      1.64
+ 03-PAT-002   Papanicolaou Cérvico Vaginal                                        2.64    2.42    2.15    1.98      1.64
+ 03-PAT-003   Cono Cervical                                                       7.5     6.61    6.17    5.27      4.62
+ 03-PAT-004   Biopsia de Cérvix                                                   4.62    4.32    3.97    3.52      3.09
+ 03-PAT-005   Biopsia Vaginal                                                     4.62    4.32    3.97    3.52      3.09
+ 03-PAT-006   Biopsia de Endocérvix                                               4.62    4.32    3.97    3.52      3.09
+ 03-PAT-007   Biopsia de Mama                                                     4.62    4.32    3.97    3.52      3.09
+ 03-PAT-008   Biopsia Endometrio                                                  4.62    4.32    3.97    3.52      3.09
+ 03-PAT-009   Biopsia de Endocérvix                                               4.62    4.32    3.97    3.52      3.09
+ 03-PAT-010   Biopsia de Tubo digestivo                                           4.62    4.32    3.97    3.52      3.09
+ 03-PAT-011   Biopsia de cuerda vocal                                             4.62    4.32    3.97    3.52      3.09
+ 03-PAT-012   Biopsia de vejiga                                                   4.62    4.32    3.97    3.52      3.09
+ 03-PAT-013   Biopsia de ovario                                                   4.62    4.32    3.97    3.52      3.09
+
+03-PAT-014   Biopsia de pene                                                          4.62    4.32    3.97    3.52     3.09
+03-PAT-015   Biopsia de piel                                                          4.62    4.32    3.97    3.52     3.09
+03-PAT-016   Pieza quirúrgica chica de Venas                                          6.17    5.74    5.06    4.42     3.97
+03-PAT-017   Pieza quirúrgica chica de Salpinges                                      6.17    5.74    5.06    4.42     3.97
+03-PAT-018   Pieza quirúrgica chica de Útero sin anexos                               6.17    5.74    5.06    4.42     3.97
+03-PAT-019   Pieza quirúrgica chica de Ovarios                                        6.17    5.74    5.06    4.42     3.97
+03-PAT-020   Pieza quirúrgica chica de restos ovulares                                6.17    5.74    5.06    4.42     3.97
+03-PAT-021   Pieza quirúrgica chica de Testículos sin tumor                           6.17    5.74    5.06    4.42     3.97
+03-PAT-022   Pieza quirúrgica chica de Amígdalas                                      6.17    5.74    5.06    4.42     3.97
+03-PAT-023   Pieza quirúrgica chica de Ganglio linfático                              6.17    5.74    5.06    4.42     3.97
+03-PAT-024   Pieza quirúrgica chica de Conducto deferente                             6.17    5.74    5.06    4.42     3.97
+03-PAT-025   Pieza quirúrgica chica de Apéndice cecal                                 6.17    5.74    5.06    4.42     3.97
+03-PAT-026   Pieza quirúrgica chica de Saco herniario                                 6.17    5.74    5.06    4.42     3.97
+03-PAT-027   Pieza quirúrgica chica de Tejido de cavidad oral                         6.17    5.74    5.06    4.42     3.97
+03-PAT-028   Pieza quirúrgica chica de Tejido ano-rectal                              6.17    5.74    5.06    4.42     3.97
+
+03-PAT-029   Pieza quirúrgica chica de Vesícula biliar                                6.17    5.74    5.06    4.42       3.97
+             Pieza quirúrgica chica de Tejidos blandos (tejido adioposo, epiplón)
+03-PAT-030                                                                            6.17    5.74    5.06    4.42       3.97
+
+             Pza. quirúrgica grande de Segmento de intestino delgado/grueso
+03-PAT-031                                                                            7.5     6.61    5.95    5.27       4.62
+
+             Pza. quirúrgica grande de útero con anexos (ovarios y salpinges)
+03-PAT-032                                                                            7.5     6.61    5.95    5.27       4.62
+03-PAT-033   Pza. quirúrgica grande de Tiroides                                       7.5     6.61    5.95    5.27       4.62
+03-PAT-034   Pza. quirúrgica grande de Nódulo mamario                                 7.5     6.61    5.95    5.27       4.62
+03-PAT-037   Pza. quirúrgica grande de Piel con tumor                                 7.5     6.61    5.95    5.27       4.62
+03-PAT-038   Pza. quirúrgica grande de Bazo                                           7.5     6.61    5.95    5.27       4.62
+03-PAT-039   Pza. quirúrgica grande de Próstata multifragmentada                      7.5     6.61    5.95    5.27       4.62
+             Pza. quirúrgica grande de Próstata (resección trans-rectal por lóbulo)
+03-PAT-040                                                                            7.5     6.61    5.95    5.27       4.62
+03-PAT-041   Prostatectomía (próstata completa)                                       14.52   13.21   11.89   10.57      9.25
+03-PAT-042   Gastrectomía                                                             11.89   10.57   9.25    7.93       6.61
+03-PAT-043   Tumor de intestino delgado / grueso                                      11.89   10.57   9.25    7.93       6.61
+03-PAT-044   Tumor de ovario (ooforectomía)                                           10.57   9.25    7.93    6.61       6.39
+             Útero con tumor (Ovarios y salpinges)
+03-PAT-045                                                                            14.52   13.21   11.89   10.57      9.25
+03-PAT-046   Tumor de testículo (orquiectomía)                                        10.57   9.25    7.93    6.61       6.39
+03-PAT-047   Citología diversa Líquido de ascitis                                     2.64    2.37    2.15    1.98       1.64
+03-PAT-048   Citología diversa de Líquido de quistes                                  2.64    2.37    2.15    1.98       1.64
+03-PAT-049   Biopsia por aspiración con aguja delgada (BAFF)                          4.42    4.2     3.97    3.52       3.09
+03-PAT-050   Secreción de pezón                                                       2.64    2.37    2.15    1.98       1.64
+03-PAT-051   Citología de líquido pleural                                             2.64    2.37    2.15    1.98       1.64
+03-PAT-052   Pza. quirúrgica grande, placenta                                         7.5     6.61    5.95    5.27       4.42
+03-PAT-053   Mastectomía                                                              14.52   13.21   11.89   10.57      9.25
+03-PAT-054   Mastectomía simple                                                       11.89   10.57   9.25    7.93       6.61
+03-PAT-055   Cuadrantectomía                                                          11.89   10.57   9.25    7.93       6.61
+03-PAT-056   Tiroides con tumor                                                       10.57   9.25    7.93    6.61       6.39
+03-PAT-057   Pza. quirúrgica grande de Riñón con tumor                                13.21   11.89   10.57   9.6        8.36
+03-PAT-058   Leiomioma                                                                6.17    5.74    5.06    4.42       3.97
+03-PAT-059   Pólipo endocervical                                                      7.5     6.61    6.17    5.27       4.62
+03-PAT-060   Disección ganglionar                                                     7.5     6.61    5.95    5.27       4.62
+03-PAT-061   Citología de líquidos diversos                                           2.64    2.37    2.15    1.98       1.64
+03-PI-001    Chlamydia trachomatis por fluorescencia directa                          2.86    2.64    2.42    2.34        2.2
+03-PI-002    Anticuerpos Anti Citomegalovirus CMV IgG                                 2.86    2.78    2.64    2.56       2.42
+03-PI-003    Anticuerpos Anti Citomegalovirus CMV IgM                                 2.86    2.78    2.64    2.56       2.42
+03-PI-004    Anticuerpos Anti EPSTEIN BARR EBV-VCA IgG                                3.66    3.52    3.3     3.21       3.09
+03-PI-005    Anticuerpos Anti EPSTEIN BARR EBV-VCA IgM                                3.66    3.52    3.3     3.21       3.09
+             Anticuerpos Anti EPSTEIN BARR EBV-VCAgG (recombinante)
+03-PI-006                                                                             12.54   12.33   12.11   11.89     11.45
+03-PI-007    Anticuerpos Anti Helicobacter pylori IgG                                 3.26    3.09    3.05    2.86       2.64
+03-PI-008    Anticuerpos Anti Herpes simple 1 HSV 1 IgG                               2.29    2.2     2.15    2.12       1.98
+03-PI-009    Anticuerpos Anti Herpes Simple 1 HSVIgM                                  2.29    2.2     2.15    2.12       1.98
+03-PI-010    Anticuerpos Anti Herpes Simple 2 HSV IgG                                 2.29    2.2     2.15    2.12       1.98
+03-PI-011    Anticuerpos Anti Herpes Simple 2 HSV2 IgM                                2.29    2.2     2.15    2.12       1.98
+03-PI-012    Anticuerpos Anti Micoplasma pneumoniae IgG                               8.04    7.87    7.71    7.63       7.55
+03-PI-013    Anticuerpos Anti Parotiditis IgG, IgM                                    8.72    8.59    8.36    8.14       7.93
+03-PI-014    Anticuerpos Anti Rubéola IgG                                             2.86    2.78    2.64    2.56       2.42
+
+03-PI-015    Anticuerpos Anti Rubéola IgM                                        2.86    2.78    2.64    2.56      2.42
+03-PI-017    Anticuerpos Anti Sarampión IgM e IgG                                8.92    8.52    8.11    7.71      7.29
+03-PI-018    Anticuerpos Anti Toxoplasma IgG                                     2.86    2.78    2.64    2.56      2.42
+03-PI-019    Anticuerpos Anti Toxoplasma IgM                                     2.86    2.78    2.64    2.56      2.42
+03-PI-021    Anticuerpos Anti Varicela zoster IgM e IgG                          8.52    8.11    7.71    7.29      6.89
+03-PI-022    Anticuerpos Anti VIH 1 / 2 (ELISA)                                  2.86    2.74    2.64    2.5       2.42
+03-PI-024    Anticuerpos Anti Hepatitis A                                        3.74    3.66    3.3     3.09      2.86
+03-PI-025    Anticuerpos Anti Hepatitis B                                        3.66    3.52    3.39    3.3       3.09
+03-PI-026    Anticuerpos Anti Hepatitis C                                        3.66    3.52    3.39    3.3       3.09
+03-PI-028    Ac Anti Parvovirus IgM e IgG                                        11.35   10.95   10.55   10.14     9.73
+03-PI-029    Alfafetoproteína                                                    1.98    1.76    1.66    1.54      1.42
+03-PI-030    Anfetaminas Cualitativo                                             2.28    2.12    1.94    1.87       1.7
+03-PI-031    Antígeno Carcinoembrionario (CEA)                                   2.04    1.94    1.81    1.66      1.59
+03-PI-032    Barbitúricos Cualitativo                                            1.15    1.06    0.97    0.81      0.71
+03-PI-033    Benzodiacepinas Cualitativas                                        1.15    1.06    0.97    0.81      0.71
+03-PI-034    Cannabinoides THC (Marihuana) Cualitativo                           2.28    2.12    1.94    1.87       1.7
+
+03-PI-035    Cocaína Cualitativa                                                 2.28    2.12    1.94    1.87      1.79
+03-PI-037    Ferritina                                                           2.37    2.34    2.29    2.2       2.15
+03-PI-038    Insulina                                                            1.79    1.7     1.63    1.54      1.46
+03-PI-039    Insulina post-prandial (con carga de glucosa)                       2.42    2.36    2.28    2.2       2.12
+03-PI-040    Metanfetaminas Cualitativas                                         2.28    2.12    1.94    1.87      1.79
+03-PI-041    Perfil de Drogas de Abuso (6)                                       4.42    4.2     3.97    3.74      3.52
+03-PI-042    Anticuerpos Anti VIH 1 / 2 (prueba rápida)                          2.75    2.59    2.42    2.28      2.12
+03-PI-045    Antígeno Prostático libre                                           2.36    2.28    2.2     2.12      2.04
+             Pruebas de Coaglutinación para Streptococcus pneumoniae,
+03-PR-001                                                                        1.45    1.42    1.32    1.24       1.2
+             Haemophilus influenzae, streptococcus agalactiae
+03-PS-003    Antibiograma Concentración Inhibitoria Mínima MIC                   3.17    3.09    3.05    3         2.91
+03-TN-001    Cryptosporidium                                                     0.97    0.81    0.71    0.59      0.44
+03-TN-002    Eosinófilos en moco Nasal (3 Muestras)                              1.94    1.79    1.63    1.54      1.46
+03-TN-003    Tinción de GRAM o Ziehls Neelsen                                    0.97    0.81    0.71    0.59      0.44
+03-VPH-001   Detección de VPH de Alto Riesgo por PCR                             23.52   22.71   21.89   21.49    21.09
+03-AC-001    Biometría Hemática                                                  1.28    1.15    1.06    0.97      0.81
+03-AC-002    Grupo sanguíneo ABO                                                 0.97    0.81    0.71    0.59      0.44
+03-AC-003    Tiempo de Protombina                                                0.83    0.81    0.75    0.71      0.66
+03-AC-004    Tiempo de Tromboplastina                                            0.97    0.81    0.71    0.59      0.44
+03-AC-005    Amiba en fresco                                                     0.83    0.81    0.75    0.71      0.59
+03-AC-006    Química sanguínea parcial: Gluc, Urea, BUN, Crea, (QSP)             1.42    1.28    1.15    1.06      0.88
+             Química sanguínea completa: Gluc, Urea, BUN, Crea, AU, CT(QSC)
+03-AC-007                                                                        1.76    1.46    1.24    1.1       0.97
+03-AC-008    Glucosa                                                             0.75    0.61    0.59    0.53      0.44
+03-AC-009    Nitrógeno ureico                                                    0.75    0.61    0.59    0.53      0.44
+03-AC-010    Creatinina                                                          0.75    0.61    0.59    0.53      0.44
+03-AC-011    Ácido úrico                                                         0.75    0.61    0.59    0.53      0.44
+03-AC-012    Colesterol total                                                    0.81    0.71    0.66    0.59      0.53
+03-AC-013    Triglicéridos                                                       0.66    0.59    0.53    0.44       0.4
+             Prueba de funcionamiento Hepático: BT, BD, BI, AST, ALT, ALP, PT,
+03-AC-014                                                                        2.64    2.42    2.34    2.12      1.76
+             ALB, RA /G (PFH)
+03-AC-015    Bilirrubinas: BT, BD, BI                                            1.1     1.06    0.97    0.93      0.88
+03-AC-016    AST (Aspartato Aminotransferasa)                                    0.61    0.53    0.44    0.35      0.32
+03-AC-017    ALT (Leucina Aminotransferasa)                                      0.61    0.53    0.44    0.35      0.32
+03-AC-018    Fosfatasa Alcalina                                                  0.66    0.59    0.53    0.44       0.4
+03-AC-019    Proteínas totales                                                   0.66    0.61    0.59    0.53      0.44
+03-AC-020    Albumina                                                            0.66    0.61    0.59    0.53      0.44
+03-AC-021    Perfil cardiaco (AST, CK, LDH, CK-MB)                               3.66    3.34    3.17    2.64      2.42
+03-AC-022    Amilasa                                                             1.28    1.24    1.15    1.1       1.06
+03-AC-023    Electrolitos séricos (Na, K, Cl, Ca)                                2.36    2.2     2.04    1.87       1.7
+03-AC-024    Factor reumatoide                                                   2.12    1.94    1.79    1.63      1.46
+03-AC-025    Proteína C reactiva                                                 1.1     1.03    0.93    0.88      0.81
+03-AC-026    Reacciones febriles                                                 1.28    1.15    1.06    0.97      0.81
+03-AC-027    Antiestreptolisinas                                                 1.94    1.79    1.63    1.46      1.31
+03-AC-028    Prueba para detección de sífilis (VDRL)                             0.81    0.75    0.71    0.66      0.59
+03-AC-029    Prueba de embarazo (PIE)                                            1.1     0.97    0.88    0.81      0.75
+03-AC-030    Gasometría arterial                                                 5.27    5.2     5.15    5.06      4.84
+             Perfil hormonal ginecológico (FSH, LH, ET, PROG, TEST, PROL)
+03-AC-031                                                                        6.49    6.29    6.09    6.01      5.92
+03-AC-032    Perfil Torch Completo (IGG, IGM)                                    16.96   16.52   16.3    16.07    15.64
+
+03-AC-033   Perfil Torch IGG                                                     8.81   8.59   8.14   7.93        7.71
+03-AC-034   Perfil Torch Igm                                                     8.81   8.59   8.14   7.93        7.71
+03-AC-035   Perfil Ginecológico I (Climaterio FSH, LH, Estrógenos)               4.77   4.62   4.42   4.2         3.97
+03-AC-036   Perfil Ginecológico 2 (FSH, LH, ET, PROG)                            6.61   6.39   5.95   5.74        5.51
+            Perfil Ginecológico 3 (FSH, LH, TES, PRL, PROG, ET, Estradiol)
+03-AC-037                                                                        6.49   6.29   6.09   6.01        5.92
+03-AC-038   Hormona Luteinizante                                                 2.12   1.98   1.9    1.76        1.64
+03-AC-039   Hormona Folículo Estimulante                                         2.12   1.98   1.9    1.76        1.64
+03-AC-040   Prolactina                                                           1.76   1.54   1.45   1.32         1.2
+03-AC-041   Testosterona                                                         1.86   1.66   1.64   1.59        1.54
+03-AC-042   Progesterona                                                         1.86   1.66   1.64   1.59        1.54
+03-AC-043   Estrógenos                                                           1.66   1.54   1.51   1.45        1.42
+03-AC-044   Estradiol                                                            1.66   1.54   1.51   1.45        1.42
+03-AC-045   Azucares Reductores y Ph                                             1.46   1.37   1.31   1.22        1.15
+03-AC-046   Calcio (Ca)                                                          0.81   0.75   0.71   0.66        0.53
+03-AC-047   Creatina Cinasa (CK)                                                 0.97   0.88   0.83   0.75        0.71
+03-AC-048   Creatina Cinasa Fracción Mb (CK- MB)                                 1.63   1.54   1.46   1.37        1.31
+
+03-AC-049   Células LE                                                           1.42   1.32   1.28   1.24     1.15
+03-AC-050   Citoquímico de Líquido Cefalorraquídeo                               3.17   3      2.84   2.68     2.52
+03-AC-051   Citoquímico de Líquido de Diálisis                                   3.17   3      2.84   2.68     2.52
+03-AC-052   Colesterol de Alta Densidad (HDL)                                    0.83   0.81   0.75   0.71     0.66
+03-AC-053   Colesterol de Baja Densidad (LDL)                                    0.83   0.81   0.75   0.71     0.66
+03-AC-054   Perfil de Lípidos (C.T. Trig. HL, LDL, VLDL)                         2.29   2.2    2.12   1.98     1.76
+03-AC-055   COOMBS Directo (Ac. Anti Rh Eritrocitarios)                          1.42   1.28   1.15   1.06     0.88
+03-AC-056   COOMBS Indirecto (Ac. Anti Rh Séricos)                               1.42   1.28   1.15   1.06     0.88
+            Cuantificación de Hormona Gonadotropina Coriónica Humana (B-
+03-AC-057                                                                        2.04   1.94   1.76   1.64     1.45
+            HGC)
+03-AC-058   Deshidrogenasa Láctica (DHL)                                         0.83   0.81   0.75   0.71     0.66
+03-AC-059   Depuración de Creatinina en Orina de 24 Hr                           1.03   0.97   0.88   0.81     0.75
+03-AC-060   Espermatobioscopia Directa (EBD)                                     2.12   1.98   1.9    1.76     1.64
+03-AC-061   Fibrinógeno                                                          2.29   2.2    2.15   2.12     1.98
+03-AC-062   Fosfatasa Ácida                                                      1.28   1.15   1.06   0.97     0.81
+03-AC-063   Fósforo Sérico                                                       0.81   0.71   0.66   0.59     0.53
+03-AC-064   Magnesio Sérico                                                      0.81   0.71   0.66   0.59     0.53
+03-AC-065   Gota Gruesa (Plasmodium SP)                                          1.15   1.06   0.97   0.81     0.71
+03-AC-066   Graham A (Inv. De Oxiuros)                                           1.15   1.06   0.97   0.81     0.71
+03-AC-067   Hierro Sérico                                                        1.32   1.28   1.24   1.15     1.1
+03-AC-069   Perfil Reumático (VSG, ASLO, FR, PCR, AU)                            4.05   3.99   3.89   3.73     3.57
+03-AC-070   Perfil Tiroideo 1 (T3, T4, TSH. Libre O Total)                       3.09   2.96   2.86   2.78     2.64
+03-AC-071   Perfil Tiroideo 2 (TSH, FT3, FT4, T-Captación)                       4.05   3.97   3.74   3.66     3.52
+03-AC-072   Hormona Estimulante Del Tiroides (TSH)                               1.51   1.42   1.28   1.15     1.06
+03-AC-073   Triyodotironina Libre (T3 Libre)                                     1.51   1.42   1.28   1.15     1.06
+03-AC-074   Triyodotironina Total (T3 Total)                                     1.45   1.32   1.24   1.1      0.97
+03-AC-075   Tiroxina Libre (T4 Libre)                                            1.51   1.42   1.28   1.15     1.06
+03-AC-076   Tiroxina Total (T4 Total)                                            1.45   1.32   1.24   1.1      0.97
+03-AC-077   Captación De Triyodotironina (T-Captación)                           1.98   1.9    1.81   1.76     1.66
+03-AC-078   Reticulocitos                                                        0.75   0.71   0.66   0.59     0.53
+03-AC-079   Sangre Oculta en Heces                                               1.22   1.15   1.06   0.98     0.89
+03-AC-080   Velocidad De Sedimentación Globular (VSG)                            0.66   0.61   0.59   0.53     0.44
+03-AC-081   Ac anticitoplasmaticos (ANCA)                                        4.42   4.2    3.97   3.52     3.09
+03-AC-082   Ac antinucleares (ANA)                                               2.75   2.59   2.42   2.28     2.12
+03-AC-083   Ácido Valproico                                                      3.52   3.34   3.3    3.09     2.86
+03-AC-084   Aclaramiento de Ácido úrico de 24hrs                                 1.28   1.06   0.97   0.81     0.71
+03-AC-085   Apolipoproteína A1 y B                                               5.51   5.27   5.2    5.06     4.84
+03-AC-087   Complemento C3                                                       2.12   2.04   1.98   1.9      1.76
+03-AC-088   Complemento C4                                                       2.12   2.04   1.98   1.9      1.76
+            Curva de tolerancia a la glucosa (4 Muestras) C/ glucosa 100gr/250
+03-AC-089                                                                        3.66   3.34   3.17   2.86     2.42
+            mL
+03-AC-090   Electrolitos séricos 2 (Na, K, Cl, Ca, P, Mg)                        3.33   3.25   3.17   3        2.84
+03-AC-091   Electrolitos urinarios (Na, K, Cl)                                   1.28   1.24   1.15   1.1      1.06
+03-AC-092   Electrolitos urinarios (Na, K, Cl, Ca, P, Mg)                        3.33   3.25   3.17   3        2.84
+03-AC-093   Excreción fraccional en orina minutada                               1.15   1.1    1.06   1.03     0.88
+03-AC-094   Factor reumatoide cuantitativo                                       1.98   1.9    1.76   1.64     1.45
+03-AC-096   Fenobarbital                                                         2.64   2.5    2.42   2.2      2.12
+03-AC-097   Fosfatasa ácida (FAC)                                                1.03   0.97   0.88   0.81     0.75
+03-AC-098   Gamma glutamiltransferasa (GGT)                                      0.83   0.81   0.75   0.71     0.66
+
+    03-AC-099         Gasometría venosa                                                    5.74     5.51     5.27    5.06       4.84
+    03-AC-100         Glicohemoglobina (HbA1c)                                             2.2      2.12     2.06    1.94       1.87
+    03-AC-101         Glucosa post-prandial                                                1.51     1.45     1.42    1.32       1.28
+    03-AC-102         Índice BUN/Creatinina                                                1.15     1.06     0.97    0.81       0.71
+    03-AC-103         Inmunoglobulina A IgA                                                1.86     1.76     1.64    1.45       1.32
+    03-AC-104         Inmunoglobulina E IgE                                                1.86     1.76     1.64    1.45       1.32
+    03-AC-105         Inmunoglobulina G IgG                                                1.86     1.76     1.64    1.45       1.32
+    03-AC-106         Inmunoglobulina M IgM                                                1.86     1.76     1.64    1.45       1.32
+    03-AC-107         Lípidos Totales                                                      0.81     0.75     0.71    0.66       0.59
+    03-AC-108         Microalbuminuria                                                     2.04     1.94     1.87    1.79       1.7
+    03-AC-109         Microproteínas totales                                               0.83     0.81     0.75    0.71       0.66
+    03-AC-110         Perfil de Hierro 1 (Fe-S, Ferritina, Transferrina)                   3.66     3.52     3.3     3.21       3.09
+    03-AC-111         Perfil de Inmunoglobulinas (IgA, IgG, IgM, IgE)                      6.49     6.09     5.68    5.27       4.87
+    03-AC-112         Perfil de Coagulación 1 (TP, INR, TTP)                               1.87     1.7      1.63    1.54       1.46
+    03-AC-114         Proteína C reactiva cuantitativa                                     2.84     2.68     2.59    2.52       2.42
+                      Proteínas Totales en Orina de 24 hrs (microproteínas y
+    03-AC-115                                                                              1.51     1.42     1.28    1.15       1.06
+                      microalbumina)
+    03-AC-120         Tinción de Wright                                                    1.03     0.97     0.88    0.81       0.75
+
+    03-AC-121         Transferrina                                                         2.86     2.64     2.56    2.5        2.42
+                      Química sanguínea 7: Gluc, Urea, BUN, Crea, AU, CT, TG, (QS7)
+    03-AC-122                                                                              2.4      2.31     2.23    2.04       1.87
+    03-AC-123         Perfil tiroideo completo (TSH, T3, T4, FT3, FT4,)                    5.06     4.84     4.77    4.66       4.42
+    03-AC-124         Perfil Tumoral Femenino (CEA, AFP, CA125)                            6.24     6.09     5.84    5.76       5.71
+    03-AC-125         Perfil Tumoral Masculino (CEA, PSA TOTAL, AFP)                       5.44     5.27     5.11    4.87       4.47
+    03-AC-126         Ac anti DNA                                                          4.2      3.97     3.52    3.3        3.09
+    03-AC-127         Antígeno CA 125 (ovario)                                             2.29     2.2      2.12    1.98       1.76
+                      COPROLÓGICO (Examen físico, SOH, grasa en heces, amiba en
+    03-AC-128                                                                              5.27     4.87     4.47    3.65       3.25
+                      fresco, CMF, CPS 1 o 3 muestras y Coprocultivo)
+    03-AC-129         Antígeno Carcinoembrionario CA 19-9                                  2.64     2.5      2.42    2.29       2.15
+    03-AC-132         Prueba rápida de Ag SARS COV-2 (COVID-19)                            3.88     3.71     3.52    3.34       3.17
+    03-AC-133         HGC Beta Libre (tumoral)                                             6.41     6.17     5.92    5.84       5.76
+    03-AC-134         Antígeno CA 15-3 (mama)                                              2.75     2.59     2.42    2.28       2.12
+    03-AC-135         Gamma Glutamil Transpeptidasa (GGT)                                  0.81     0.78     0.74    0.65       0.58
+    03-AC-136         Vitamina D 25 Hidroxi Total (Calciferol)                             4.44     4.28     4.12    4.04       3.96
+
+b). Paquetes Integrales.
+
+                                                                                                                    Paquete
+           Clave                                               Descripción                                          Integral UMA
+
+    03-CHUH-001           CHECK UK Hombres                                                                       19.81
+    03-CHUM-001           CHECK UP Mujeres                                                                       12.15
+    03-CM-CENDI-001       Certificado Médico Cendi (BH, Gpo, EGO, CPS1-3M, Ex faríngeo).                         3.65
+    03-CM-PRE-001         Certificado Médico Preescolar (BH, Gpo, EGO).                                          1.79
+    03-CM-PREP-001        Certificado Médico Preparatoria (BH, Gpo, EGO),                                        1.79
+    03-CM-PRIM-001        Certificado Médico Primaria (BH, Gpo, EGO),                                            1.79
+    03-CM-SEC-001         Certificado Médico Secundaria (BH, Gpo, EGO),                                          1.79
+    03-CM-UNIV-001        Certificado Médico Universidad (BH, Gpo, EGO, Glucosa),                                1.94
+    03-CM-TOXI-001        Certificado Médico Toxicologico (BH, GPO, EGO, Toxicologico)                           2.83
+    03-EIDIS-001          Estudio Integral de Dislipidemias (BH, QS7, Perfil de lípidos, Consulta General).      2.64
+    03-EIGER-001          Estudio Integral Geriátrico (Dep. de creatinina de 24 hrs, QS7, Perfil de lípidos,     4.42
+                          Consulta General).
+    03-EIGRAL-001         Estudio Integral de Exámenes Generales (BH, QS7, EGO).                                 2.64
+    03-PCUJ-001-12        Paquete CHECK UP Juvenil (BH, QS7, EGO, Consulta General)                              3.09
+                          Paquete de Detección de Enfermedades de Transmisión Sexual (Cultivo vaginal o
+    03-PDETS-001-12                                                                                              4.42
+                          Uretral, Chlamydia trachomatis, V.I.H. VDRL
+    03-PPN-001-12         Paquete Prenupcial (Gpo Sanguíneo, V.I.H. VDRL,)                                       2.75
+    03-EIDIU-001-12       Estudio Integral de Detección de Infecciones Urinarias (EGO, Urocultivo, Antibiograma) 1.32
+    03-PECM-001-12        Paquete de Estudios para Obtención de Certificado Médico (BH,Grupo Sanguíneo,          2.64
+                          QS7, EGO).
+    03-PCH-001-12         Paquete de Captura de Híbridos                                                         10.13
+                          Prevención de Infecciones Cérvico-Vaginales (Cultivo vaginal, Ureaplasma,
+    03-PICV-001-15                                                                                               5.27
+                          Mycoplasma, Chlamydia trachomatis, Consulta Ginecológica)
+
+III. (DEROGADO, P.O. 29 DICIEMBRE 2010)
+(REFORMADA, P.O. 07 DE DICIEMBRE DE 2026)
+IV. Servicios del Módulo de la Mujer:
+
+a) Estudios de Atención a la Mujer.
+
+   Clave                                 Descripción                     Nivel 5     Nivel 4        Nivel     Nivel     Nivel 1
+                                                                                                    3         2
+                                                                       DERECHOS    CAUSADOS        EN          UMA
+   01-MU-001       Colposcopia                                         2.42        2.2          1.98      1.76      1.54
+   01-MU-002       Conización cervical                                 30.38       26.62        23.33     20.26     16.74
+   01-MU-003       Crioterapia                                         10.35       9.25         7.93      6.83      5.95
+   01-MU-004       Electro fulguración                                 10.35       9.25         7.93      6.83      5.95
+   01-MU-005       Cirugía de cuello uterino                           10.35       9.25         7.93      6.83      5.95
+   01-MU-006       Consulta Ginecólogo                                 2.42        2.2          1.98      1.76      1.54
+   01-MU-007       Colposcopia Interpretada                            4.84        4.2          3.52      2.86      2.2
+   01-MU-008       Cirugía Laser                                       12.99       11.67        9.68      8.59      6.83
+   01-MU-009       Biopsia                                             6.83        6.83         6.83      6.83      6.83
+   01-MU-010       Cono                                                8.36        8.36         8.36      8.36      8.36
+   01-MU-011       BAFF de Mama                                        4.2         4.2          4.2       4.2       4.2
+   01-MU-012       Biopsia de Canal Endocervical                       6.83        6.83         6.83      6.83      6.83
+
+b) Paquetes Integrales.
+
+                                                                                                  Paquete Integral
+               Clave                                     Descripción
+                                                                                                      UMA
+    01-DOCCU-001-15            Detección de Cáncer Cérvico-Uterino                       4.42
+    01-PMJ-001-12              Paquete para Mujeres Jóvenes                              2.64
+
+Los costos de los servicios que presta el Instituto Tlaxcalteca de Asistencia
+Especializada a la Salud dentro del marco de las instituciones de salud del Estado
+de Tlaxcala, se regirán por un convenio específico.
+```
 
 ###### Artículo 162 C.
 
@@ -3669,13 +4445,13 @@ Por los servicios de verificación o fomento sanitario, cuando se realice a soli
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE NOVIEMBRE DE 2023*
 
-Por cada visita de verificación, solicitada para determinar las condiciones sanitarias de las actividades, productos y servicios, se pagará de 10 a 32 UMA.
+I. Por cada visita de verificación, solicitada para determinar las condiciones sanitarias de las actividades, productos y servicios, se pagará de 10 a 32 UMA.
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2005*
 
 El pago de los derechos por la prestación de los servicios antes descritos, estará en función de las condiciones y circunstancias del lugar a verificarse.
 
-(DEROGADA, P.O. 21 DE JUNIO DE 2021)
+II. (DEROGADA, P.O. 21 DE JUNIO DE 2021)
 
 ###### Artículo 162 E.
 
@@ -3841,191 +4617,191 @@ CONCEPTO DERECHOS
 
 CAUSADOS
 
-Por deslindes, rectificación o aclaración de medidas de predios urbanos:
+I. Por deslindes, rectificación o aclaración de medidas de predios urbanos:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-De 0.01 hasta 250.00 metros cuadrados. 13 UMA
+a) De 0.01 hasta 250.00 metros cuadrados. 13 UMA
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-De 250.01 a 500.00 metros cuadrados. 15 UMA
+b) De 250.01 a 500.00 metros cuadrados. 15 UMA
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-De 500.01 a 1000.00 metros cuadrados. 17 UMA
+c) De 500.01 a 1000.00 metros cuadrados. 17 UMA
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-De 1000.01 a 1500.00 metros cuadrados. 21 UMA
+d) De 1000.01 a 1500.00 metros cuadrados. 21 UMA
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-De 1500.01 metros cuadrados en adelante, además de lo preceptuado en el rango inmediato anterior. 0.02 UMA por cada metro cuadrado o fracción que exceda.
+e) De 1500.01 metros cuadrados en adelante, además de lo preceptuado en el rango inmediato anterior. 0.02 UMA por cada metro cuadrado o fracción que exceda.
 
-Por deslindes, rectificación o aclaración de medidas de predios rústicos:
-
-*REFORMADO, P.O. 21 DE JUNIO DE 2021*
-
-De 0.01 hectáreas hasta 1.00 hectárea. 10.5 UMA
+II. Por deslindes, rectificación o aclaración de medidas de predios rústicos:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-De 1.01 hectáreas hasta 2.00 hectáreas 21 UMA
+a) De 0.01 hectáreas hasta 1.00 hectárea. 10.5 UMA
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-De 2.01 hectáreas hasta 3.00 hectáreas. 32 UMA
+b) De 1.01 hectáreas hasta 2.00 hectáreas 21 UMA
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-De 3.01 hectáreas en adelante, además de lo preceptuado en el rango inmediato anterior. 10.5 UMA por cada hectárea o fracción que exceda.
+c) De 2.01 hectáreas hasta 3.00 hectáreas. 32 UMA
 
-Por levantamiento de construcción existente en los predios en general.
+*REFORMADO, P.O. 21 DE JUNIO DE 2021*
+
+d) De 3.01 hectáreas en adelante, además de lo preceptuado en el rango inmediato anterior. 10.5 UMA por cada hectárea o fracción que exceda.
+
+III. Por levantamiento de construcción existente en los predios en general.
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-De 0.01 a 150.00 metros cuadrados. 1.5 UMA
+a) De 0.01 a 150.00 metros cuadrados. 1.5 UMA
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-De 150.01 a 250.00 metros cuadrados. 2 UMA
+b) De 150.01 a 250.00 metros cuadrados. 2 UMA
 
 *ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-De 250.01 metros cuadrados en adelante, además de lo señalado en el inciso b). 0.02 UMA por cada metro cuadrado o fracción que exceda.
+c) De 250.01 metros cuadrados en adelante, además de lo señalado en el inciso b). 0.02 UMA por cada metro cuadrado o fracción que exceda.
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por certificación de documentos y/o planos catastrales expedidos por el
+IV. Por certificación de documentos y/o planos catastrales expedidos por el
 
 Instituto de Catastro o que obre en sus archivos, por foja. 3 UMA
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por la expedición de planos catastrales de población de 90x60 centímetros; 2 UMA
+V. Por la expedición de planos catastrales de población de 90x60 centímetros; 2 UMA
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por la expedición de copia de planos catastrales de 90x50 centímetros de manzana, predios, construcciones, banquetas, nomenclatura o cotas fotogramétricas; 10.5 UMA
+VI. Por la expedición de copia de planos catastrales de 90x50 centímetros de manzana, predios, construcciones, banquetas, nomenclatura o cotas fotogramétricas; 10.5 UMA
 
 *REFORMADA, P.O. 26 DE DICIEMBRE DE 2022*
 
-Por avalúos catastrales de predios urbanos y rústicos. 3 UMA
+VII. Por avalúos catastrales de predios urbanos y rústicos. 3 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Por expedición de constancias de registro o inscripciones de predios en el padrón catastral. 2.12 UMA
+VIII. Por expedición de constancias de registro o inscripciones de predios en el padrón catastral. 2.12 UMA
 
-Por avalúos comerciales de Tres al millar del predios y/o construcciones en valor comercial.
+IX. Por avalúos comerciales de Tres al millar del predios y/o construcciones en valor comercial.
 
 general que se practiquen a solicitud de los particulares o de cualquier institución.
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Por copia de contacto en papel fotográfico blanco y negro en formato
+X. Por copia de contacto en papel fotográfico blanco y negro en formato
 
 23x23 centímetros, escala 1:4,500. 6.5 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Por cada diapositiva blanco y negro en formato 23 x 23 centímetros escala 1:4,500. 8.5 UMA
+XI. Por cada diapositiva blanco y negro en formato 23 x 23 centímetros escala 1:4,500. 8.5 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Por copia fotostática de cada fotografía de contacto en formato 23x23 centímetros, escala 1:4,500. 1 UMA
+XII. Por copia fotostática de cada fotografía de contacto en formato 23x23 centímetros, escala 1:4,500. 1 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Por vértices geodésicos de apoyo directo, incluyendo fotografía de contacto con ubicación, listado de coordenadas Universal Transversal de Mercator y geográficas, así como un croquis. 69 UMA
+XIII. Por vértices geodésicos de apoyo directo, incluyendo fotografía de contacto con ubicación, listado de coordenadas Universal Transversal de Mercator y geográficas, así como un croquis. 69 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Por banco de nivel incluyendo fotografía de contacto con ubicación, listado de coordenadas Universal Transversal de
+XIV. Por banco de nivel incluyendo fotografía de contacto con ubicación, listado de coordenadas Universal Transversal de
 
 Mercator y geográficas, así como un croquis. 69 UMA
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE JUNIO DE 2021*
 
-Original Impreso de cartografía a escala 1:1,000 en formato 18x25 pulgadas,
+XV. Original Impreso de cartografía a escala 1:1,000 en formato 18x25 pulgadas,
 
 0.4 kilómetro cuadrado aproximado:
 
-Manzanas, banquetas, nomenclatura en coordenadas Universal Transversal de Mercator. 21 UMA
+a) Manzanas, banquetas, nomenclatura en coordenadas Universal Transversal de Mercator. 21 UMA
 
-Manzanas, banquetas, nomenclatura, cotas fotogramétricas, altimetría en coordenadas Universal
+b) Manzanas, banquetas, nomenclatura, cotas fotogramétricas, altimetría en coordenadas Universal
 
 Transversal de Mercator. 51 UMA
 
-Manzanas, predios, construcciones, banquetas, nomenclatura, cotas fotogramétricas en coordenadas Universal Transversal de Mercator. 51 UMA
+c) Manzanas, predios, construcciones, banquetas, nomenclatura, cotas fotogramétricas en coordenadas Universal Transversal de Mercator. 51 UMA
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE JUNIO DE 2021*
 
-Formato digital de cartografía a escala 1:1,000 en formato 18x25 pulgadas,
+XVI. Formato digital de cartografía a escala 1:1,000 en formato 18x25 pulgadas,
 
 0.4 kilómetro cuadrado aproximado:
 
-Archivos DWG de manzanas, predios, nomenclaturas. 67 UMA
+a) Archivos DWG de manzanas, predios, nomenclaturas. 67 UMA
 
-Archivos DWG de manzanas, predios, construcciones, nomenclatura, cotas fotogramétricas, altimetría en coordenadas
+b) Archivos DWG de manzanas, predios, construcciones, nomenclatura, cotas fotogramétricas, altimetría en coordenadas
 
 Universal Transversal de Mercator. 131 UMA
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por la consulta del producto del vuelo aerofotográfico, a los archivos catastrales y planos. 1 UMA
+XVII. Por la consulta del producto del vuelo aerofotográfico, a los archivos catastrales y planos. 1 UMA
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por la elaboración y la expedición de propuestas de tablas de valores catastrales de terrenos y/o construcciones; 5 UMA
+XVIII. Por la elaboración y la expedición de propuestas de tablas de valores catastrales de terrenos y/o construcciones; 5 UMA
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
-
-*REFORMADA, P.O. 21 DE JUNIO DE 2021*
-
-Por la expedición de una cédula catastral. 6 UMA
-
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
+XIX. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Por copias de plano de región catastral, sin escala, con nomenclatura de valores catastrales del suelo urbano, por plano. 3 UMA
+XX. Por la expedición de una cédula catastral. 6 UMA
+
+XXI. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Por copias del plano perimetral tamaño carta de un predio registrado en la cartografía catastral urbana, escala 1:1,500, por plano. 3 UMA
+XXII. Por copias de plano de región catastral, sin escala, con nomenclatura de valores catastrales del suelo urbano, por plano. 3 UMA
+
+*REFORMADA, P.O. 21 DE JUNIO DE 2021*
+
+XXIII. Por copias del plano perimetral tamaño carta de un predio registrado en la cartografía catastral urbana, escala 1:1,500, por plano. 3 UMA
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE JUNIO DE 2021*
 
-Por la expedición de cartografía digital escala 1:1,000 en formatos DXF,
+XXIV. Por la expedición de cartografía digital escala 1:1,000 en formatos DXF,
 
 DWG, y ARC/INFO, por km²:
 
-Cobertura de manzanas. 23 UMA
+a) Cobertura de manzanas. 23 UMA
 
-Cobertura de predios. 66 UMA
+b) Cobertura de predios. 66 UMA
 
-Cobertura de construcciones. 66 UMA
+c) Cobertura de construcciones. 66 UMA
 
-Cobertura de curvas de nivel a cada metro. 10.5 UMA
+d) Cobertura de curvas de nivel a cada metro. 10.5 UMA
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
+XXV. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por la inspección ocular del predio urbano o rústico, con fines de levantamiento cartográfico y/o avalúo comercial por predio; 6 UMA
+XXVI. Por la inspección ocular del predio urbano o rústico, con fines de levantamiento cartográfico y/o avalúo comercial por predio; 6 UMA
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
+XXVII. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
+XXVIII. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
 
-(DEROGADA, P.O. 26 DE DICIEMBRE DE 2022)
+XXIX. (DEROGADA, P.O. 26 DE DICIEMBRE DE 2022)
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
+XXX. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por la expedición de avalúos comerciales. 3 al millar del costo que arroje el cálculo del valor comercial.
+XXXI. Por la expedición de avalúos comerciales. 3 al millar del costo que arroje el cálculo del valor comercial.
 
 *REFORMADA SU DENOMINACIÓN, P.O. 29 DE NOVIEMBRE DE 2023*
 
@@ -4045,21 +4821,21 @@ CONCEPTO DERECHOS CAUSADOS
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Expedición del certificado médico a las personas aseguradas, detenidas, puestas a disposición o en custodia de esta dependencia, que tengan a partir de segundo grado de intoxicación etílica, así como le sean valoradas lesiones y se le den curaciones; 20 UMA
+I. Expedición del certificado médico a las personas aseguradas, detenidas, puestas a disposición o en custodia de esta dependencia, que tengan a partir de segundo grado de intoxicación etílica, así como le sean valoradas lesiones y se le den curaciones; 20 UMA
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Expedición de Constancia de
+II. Expedición de Constancia de
 
 Legalidad de Vehículos; 4 UMA
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2024*
 
-Los servicios prestados a través del departamento de vialidad administrativa, causarán los derechos siguientes:
+III. Los servicios prestados a través del departamento de vialidad administrativa, causarán los derechos siguientes:
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 18 DE DICIEMBRE DE 2024*
 
-Salvamento y arrastre efectuado por grúas de la Secretaría de Seguridad Ciudadana a los corralones autorizados por la Secretaría de Movilidad y Transporte:
+a) Salvamento y arrastre efectuado por grúas de la Secretaría de Seguridad Ciudadana a los corralones autorizados por la Secretaría de Movilidad y Transporte:
 
 1\. Banderazo:
 
@@ -4105,7 +4881,7 @@ Salvamento y arrastre efectuado por grúas de la Secretaría de Seguridad Ciudad
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 18 DE DICIEMBRE DE 2024*
 
-Derecho de piso por tiempo que permanezca un vehículo en el corralón autorizado por la Secretaría de Movilidad y Transporte, de acuerdo a la clasificación siguiente:
+b) Derecho de piso por tiempo que permanezca un vehículo en el corralón autorizado por la Secretaría de Movilidad y Transporte, de acuerdo a la clasificación siguiente:
 
 1\. Bicicletas; 0.2 UMA
 
@@ -4139,11 +4915,11 @@ Quedan exceptuados del pago de los derechos establecidos en esta fracción los p
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2024*
 
-Los servicios prestados a través del departamento de seguridad privada, causarán los derechos siguientes:
+IV. Los servicios prestados a través del departamento de seguridad privada, causarán los derechos siguientes:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 28 DE NOVIEMBRE DE 2025*
 
-Por el trámite de solicitud, estudio y expedición de autorización de funcionamiento para prestar servicios de seguridad privada en el Estado, de acuerdo a las modalidades siguientes:
+a) Por el trámite de solicitud, estudio y expedición de autorización de funcionamiento para prestar servicios de seguridad privada en el Estado, de acuerdo a las modalidades siguientes:
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
@@ -4159,7 +4935,7 @@ Por el trámite de solicitud, estudio y expedición de autorización de funciona
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 18 DE DICIEMBRE DE 2024*
 
-Si la autorización de funcionamiento para prestar servicios de seguridad privada en el Estado, incluye dos o más modalidades causará los derechos siguientes:
+b) Si la autorización de funcionamiento para prestar servicios de seguridad privada en el Estado, incluye dos o más modalidades causará los derechos siguientes:
 
 1\. Protección, custodia y vigilancia de personas o bienes muebles e inmuebles e instalación, mantenimiento y monitoreo de sistemas de alarmas; 300 UMA
 
@@ -4173,11 +4949,11 @@ instalación, mantenimiento y monitoreo de sistemas de alarmas y traslado y cust
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por la autorización de ampliación o modificación de la modalidad autorizada, para la prestación de servicios de seguridad privada en el Estado; 50 UMA
+c) Por la autorización de ampliación o modificación de la modalidad autorizada, para la prestación de servicios de seguridad privada en el Estado; 50 UMA
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 18 DE DICIEMBRE DE 2024*
 
-Expedición del refrendo anual de autorización de funcionamiento para prestar servicios de seguridad privada en el Estado, causará los derechos siguientes de acuerdo a las siguientes modalidades:
+d) Expedición del refrendo anual de autorización de funcionamiento para prestar servicios de seguridad privada en el Estado, causará los derechos siguientes de acuerdo a las siguientes modalidades:
 
 1\. Protección, custodia y vigilancia de personas o bienes muebles e inmuebles; 230 UMA
 
@@ -4187,7 +4963,7 @@ Expedición del refrendo anual de autorización de funcionamiento para prestar s
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 18 DE DICIEMBRE DE 2024*
 
-Cuando el refrendo anual de autorización de funcionamiento para prestar servicios de seguridad privada en el Estado; incluye dos o más modalidades causará los derechos siguientes:
+e) Cuando el refrendo anual de autorización de funcionamiento para prestar servicios de seguridad privada en el Estado; incluye dos o más modalidades causará los derechos siguientes:
 
 1\. Protección, custodia y vigilancia de personas o bienes muebles e inmuebles e instalación, mantenimiento y monitoreo de sistemas de alarmas; 240 UMA
 
@@ -4199,21 +4975,21 @@ Cuando el refrendo anual de autorización de funcionamiento para prestar servici
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por la consulta de antecedentes policiales en el Registro Nacional del Personal de Seguridad Pública, respecto del personal con que cuenta las instituciones que presten los servicios de seguridad privada, e 1 UMA por cada integrante
+f) Por la consulta de antecedentes policiales en el Registro Nacional del Personal de Seguridad Pública, respecto del personal con que cuenta las instituciones que presten los servicios de seguridad privada, e 1 UMA por cada integrante
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por la expedición de cada Clave
+g) Por la expedición de cada Clave
 
 Única de Identificación Personal; 1 UMA por cada integrante
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2024*
 
-Los servicios prestados a través de la Policía Industrial y Bancaria de seguridad, protección y vigilancia intramuros para industrias, comercios o establecimientos de cualquier naturaleza que requieran de este servicio, causara los derechos siguientes:
+V. Los servicios prestados a través de la Policía Industrial y Bancaria de seguridad, protección y vigilancia intramuros para industrias, comercios o establecimientos de cualquier naturaleza que requieran de este servicio, causara los derechos siguientes:
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 18 DE DICIEMBRE DE 2024*
 
-Jornada laboral:
+a) Jornada laboral:
 
 1\) 48 horas, (8 horas diarias de lunes a sábado) por elemento; 100 UMA
 
@@ -4225,11 +5001,11 @@ Jornada laboral:
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
-Supervisión y Sobrevigilancia por servicio;
+b) Supervisión y Sobrevigilancia por servicio;
 
 *REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 18 DE DICIEMBRE DE 2024*
 
-Servicios extraordinarios adicionales:
+c) Servicios extraordinarios adicionales:
 
 1\) 8 horas diarias por elemento; 10 UMA
 
@@ -4239,23 +5015,23 @@ Servicios extraordinarios adicionales:
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
-Las jornadas laborales contratadas que no se encuentren indicadas en el inciso a) se cobrarán de acuerdo a la jornada laboral inmediata superior;
+d) Las jornadas laborales contratadas que no se encuentren indicadas en el inciso a) se cobrarán de acuerdo a la jornada laboral inmediata superior;
 
 *REFORMADO, P.O. 29 DE NOVIEMBRE DE 2023) (F. DE E., P.O. 12 DE ABRIL DE 2024*
 
-Los servicios extraordinarios adicionales contratados que no se encuentren indicados en el inciso c) se cobrarán de acuerdo al servicio extraordinario inmediato superior.
+e) Los servicios extraordinarios adicionales contratados que no se encuentren indicados en el inciso c) se cobrarán de acuerdo al servicio extraordinario inmediato superior.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 29 DE NOVIEMBRE DE 2023*
 
-La jornada laboral por elemento se cobra de forma mensual, independientemente de los días de cada mes (28, 30 y/o 31 dias)
+f) La jornada laboral por elemento se cobra de forma mensual, independientemente de los días de cada mes (28, 30 y/o 31 dias)
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 29 DE NOVIEMBRE DE 2023*
 
-La jornada laboral por elemento se cobrará a partir de cuándo se proporcione el servicio de la Policía Industrial y Bancaria que contrate el contribuyente
+g) La jornada laboral por elemento se cobrará a partir de cuándo se proporcione el servicio de la Policía Industrial y Bancaria que contrate el contribuyente
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 29 DE NOVIEMBRE DE 2023*
 
-El inciso b) Supervisión y Sobrevigilancia por servicio, se cobrará de forma mensual, no contando cuando se proporcione el servicio de la Policía Industrial y Bancaria que contrate el contribuyente de la jornada laboral por elemento en el mes.
+h) El inciso b) Supervisión y Sobrevigilancia por servicio, se cobrará de forma mensual, no contando cuando se proporcione el servicio de la Policía Industrial y Bancaria que contrate el contribuyente de la jornada laboral por elemento en el mes.
 
 *ADICIONADO, P.O. 7 DE DICIEMBRE DE 2009*
 
@@ -4263,7 +5039,7 @@ El pago deberá realizarse en forma mensual dentro de los primeros quince días 
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2024*
 
-Los servicios prestados por el Heroico Cuerpo de Bomberos, por la capacitación o actualización que se proporcione a las brigadas de las industrias, comercios o establecimientos de cualquier naturaleza, causaran los derechos siguientes:
+VI. Los servicios prestados por el Heroico Cuerpo de Bomberos, por la capacitación o actualización que se proporcione a las brigadas de las industrias, comercios o establecimientos de cualquier naturaleza, causaran los derechos siguientes:
 
 (ADICIONADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2024]
 
@@ -4273,7 +5049,7 @@ CAUSADO
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2024*
 
-Capacitación o actualización:
+a) Capacitación o actualización:
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
@@ -4287,7 +5063,7 @@ Capacitación o actualización:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2024*
 
-Medidas de seguridad:
+b) Medidas de seguridad:
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
@@ -4299,17 +5075,17 @@ Medidas de seguridad:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 18 DE DICIEMBRE DE 2024*
 
-Expedición de copias certificadas:
+VII. Expedición de copias certificadas:
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
-Copias certificadas que expida el Consejo de Honor y Justicia de la Secretaría de Seguridad Ciudadana; 1 UMA por las primeras diez fojas utilizadas y 0.20
+a) Copias certificadas que expida el Consejo de Honor y Justicia de la Secretaría de Seguridad Ciudadana; 1 UMA por las primeras diez fojas utilizadas y 0.20
 
 UMA por cada foja adicional.
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
-Copias certificadas que expida (sic) las demás áreas de la Secretaría de Seguridad Ciudadana; 1 UMA por las primeras diez fojas utilizadas y 0.20
+b) Copias certificadas que expida (sic) las demás áreas de la Secretaría de Seguridad Ciudadana; 1 UMA por las primeras diez fojas utilizadas y 0.20
 
 UMA por cada foja adicional.
 
@@ -4333,27 +5109,27 @@ CONCEPTO DERECHOS CAUSADOS
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2011*
 
-Por el servicio de laboratorio de análisis de aguas:
+I. Por el servicio de laboratorio de análisis de aguas:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Servicio de análisis de agua residual 25.5 UMA
+a) Servicio de análisis de agua residual 25.5 UMA
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Servicio de análisis de agua potable 19 UMA
+b) Servicio de análisis de agua potable 19 UMA
 
 *ADICIONADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Por reúso de agua tratada; 0.25 UMA por m3, dicho concepto no incluye traslado de agua.
+I Bis. Por reúso de agua tratada; 0.25 UMA por m3, dicho concepto no incluye traslado de agua.
 
 Cuando el destino del agua tratada sea para uso agrícola, no se causará derecho alguno.
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2011*
 
-Servicios de tratamiento de Agua Residual:
+II. Servicios de tratamiento de Agua Residual:
 
-Servicio de tratamiento de Agua Residual:
+a) Servicio de tratamiento de Agua Residual:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
@@ -4415,15 +5191,15 @@ Industrias o Menor a 50 m3/mes 7.5 empresas 51 - 100 m3/mes 10.5 que no 101 - 15
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2011*
 
-Expedición de copias certificadas
+III. Expedición de copias certificadas
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Copias certificadas 0.1 UMA
+a) Copias certificadas 0.1 UMA
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO, P.O. 21 DE JUNIO DE 2021*
 
-Cuota por limpieza y desazolve de colectores:
+IV. Cuota por limpieza y desazolve de colectores:
 
 *REFORMADO, P.O. 29 DE NOVIEMBRE DE 2023*
 
@@ -4441,7 +5217,7 @@ Por cada metro lineal adicional Metro cúbico 1 UMA de desazolve y limpieza a qu
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2011*
 
-Las sanciones impuestas por infracciones a la normatividad se cobrarán de acuerdo a lo previsto por la Ley de Aguas del Estado de Tlaxcala y al Reglamento que de ella emane.
+V. Las sanciones impuestas por infracciones a la normatividad se cobrarán de acuerdo a lo previsto por la Ley de Aguas del Estado de Tlaxcala y al Reglamento que de ella emane.
 
 *REFORMADA SU DENOMINACIÓN, P.O. 29 DE NOVIEMBRE DE 2023*
 
@@ -4457,13 +5233,13 @@ Los servicios prestados por la Secretaría de Impulso Agropecuario causarán los
 
 *ADICIONADA, P.O. 23 DE DICIEMBRE DE 2013*
 
-Servicios proporcionados a través de la Dirección de Ganadería:
+I. Servicios proporcionados a través de la Dirección de Ganadería:
 
 CONCEPTO DERECHOS CAUSADOS
 
 *REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
 
-Expedición de Guías de Tránsito para la movilización de animales, sus productos y subproductos. 0.5 UMA
+a) Expedición de Guías de Tránsito para la movilización de animales, sus productos y subproductos. 0.5 UMA
 
 *ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 29 DE NOVIEMBRE DE 2023*
 
@@ -4477,13 +5253,13 @@ Derechos por los servicios prestados por la Coordinación de Bienestar Animal
 
 Los derechos por los servicios que presta la Coordinación de Bienestar Animal, serán los siguientes:
 
-Por los servicios veterinarios siguientes:
+I. Por los servicios veterinarios siguientes:
 
 *[N. DE E. VÉASE TABLA, EN EL P.O. DE 18 DE DICIEMBRE DE 2024, PÁGINAS DE LA 46 A LA 47.]*
 
 *[N. DE E. VÉASE REFORMAS A LA TABLA, P.O. 28 DE NOVIEMBRE DE 2025, PÁGINAS DE LA 28 A LA 29.]*
 
-Por los servicios administrativos:
+II. Por los servicios administrativos:
 
 No. CONCEPTO DERECHO
 
@@ -4509,39 +5285,39 @@ Los derechos por los servicios que presta el Archivo General e Histórico del Es
 
 Concepto Derechos causados
 
-Digitalización:
+I. Digitalización:
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Carta, 1 UMA
+a) Carta, 1 UMA
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Oficio, 2 UMA
+b) Oficio, 2 UMA
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Doble oficio, 4 UMA
+c) Doble oficio, 4 UMA
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Mapas, 7 UMA
+d) Mapas, 7 UMA
 
 *REFORMADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Uso de imágenes contenidas en documentos originales por parte del acervo y propiedad del Archivo General e Histórico del Estado de
+II. Uso de imágenes contenidas en documentos originales por parte del acervo y propiedad del Archivo General e Histórico del Estado de
 
 Tlaxcala; 3 UMA
 
-Certificación o constancia de distinta unidad documental simple o compuesta de los acervos que resguarda el Archivo General e
+III. Certificación o constancia de distinta unidad documental simple o compuesta de los acervos que resguarda el Archivo General e
 
 Histórico del Estado de Tlaxcala (legajo, volumen, expediente, mapa, foto, plano) así como emisión de constancia en referencia a la búsqueda; 1 UMA
 
-Reproducción certifica a a (sic) color Hasta 10 UMA de unidad documental simple (foto, plano, debido a los mapa, foja) de acervos digitalizados; diferentes tamaños del documento.
+IV. Reproducción certifica a a (sic) color Hasta 10 UMA de unidad documental simple (foto, plano, debido a los mapa, foja) de acervos digitalizados; diferentes tamaños del documento.
 
-Credencial vigencia un año; y 1 UMA
+V. Credencial vigencia un año; y 1 UMA
 
-Búsqueda e identificación de referencias documentales. 15 UMA
+VI. Búsqueda e identificación de referencias documentales. 15 UMA
 
 *ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 18 DE DICIEMBRE DE 2024*
 
@@ -4559,21 +5335,21 @@ CONCEPTO DERECHOS
 
 CAUSADOS
 
-Expedición de Carta de Pasante; 2 UMA
+I. Expedición de Carta de Pasante; 2 UMA
 
-Corrección de Certificados de educación básica; 0.30 UMA
+II. Corrección de Certificados de educación básica; 0.30 UMA
 
-Equivalencia de Estudios por ciclo escolar; 5 UMA
+III. Equivalencia de Estudios por ciclo escolar; 5 UMA
 
-Examen Extraordinario a particulares; 0.25 UMA
+IV. Examen Extraordinario a particulares; 0.25 UMA
 
-Expedición de Duplicados de
+V. Expedición de Duplicados de
 
 Certificado de educación básica; 0.30 UMA
 
-Inscripciones de nivel medio y superior a particulares, y 2 UMA
+VI. Inscripciones de nivel medio y superior a particulares, y 2 UMA
 
-Revalidación de Estudios de educación media superior. 2 UMA
+VII. Revalidación de Estudios de educación media superior. 2 UMA
 
 *ADICIONADA CON EL ARTÍCULO QUE LA INTEGRA, P.O. 18 DE DICIEMBRE DE 2024*
 
@@ -4591,7 +5367,7 @@ CONCEPTO DERECHOS
 
 CAUSADOS
 
-Expedición de copias certificadas de datos o documentos que obren en la dependencia. 1 UMA por las primeras diez fojas y 0.20 UMA por cada foja adicional.
+I. Expedición de copias certificadas de datos o documentos que obren en la dependencia. 1 UMA por las primeras diez fojas y 0.20 UMA por cada foja adicional.
 
 ##### Sección Segunda · Derechos por los Servicios Prestados por el Poder Judicial
 
@@ -4601,27 +5377,27 @@ Los servicios que proporcione el Poder Judicial a través de la Secretaría Gene
 
 CONCEPTO DERECHOS CAUSADOS
 
-(DEROGADA, P.O. 16 DE MAYO DE 2019)
+I. (DEROGADA, P.O. 16 DE MAYO DE 2019)
 
-DEROGADA, P.O. 16 DE MAYO DE 2019)
+II. DEROGADA, P.O. 16 DE MAYO DE 2019)
 
-DEROGADA, P.O. 16 DE MAYO DE 2019)
-
-*REFORMADA, P.O. 21 DE JUNIO DE 2021*
-
-Registro de título profesional o cédula de licenciado en derecho. 6 UMA
+III. DEROGADA, P.O. 16 DE MAYO DE 2019)
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Expedición de constancia de registro del título profesional. 8 UMA
+IV. Registro de título profesional o cédula de licenciado en derecho. 6 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Refrendo cada dos años de la constancia de inscripción de cédula profesional de abogados postulantes. 11 UMA
+V. Expedición de constancia de registro del título profesional. 8 UMA
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Constancia de inscripción de peritos auxiliares en la administración de la justicia, incluye credencial enmicada expedida por la Secretaría General de Acuerdos. 2 UMA
+VI. Refrendo cada dos años de la constancia de inscripción de cédula profesional de abogados postulantes. 11 UMA
+
+*REFORMADA, P.O. 21 DE JUNIO DE 2021*
+
+VII. Constancia de inscripción de peritos auxiliares en la administración de la justicia, incluye credencial enmicada expedida por la Secretaría General de Acuerdos. 2 UMA
 
 ##### Sección Tercera · Servicios Generales
 
@@ -4633,11 +5409,11 @@ Los servicios que proporcione cualquier otra dependencia o entidad, de los Poder
 
 T A R I F A
 
-Copias certificadas de datos o documentos que obren en las dependencias oficiales, por cada foja, 1 UMA.
+I. Copias certificadas de datos o documentos que obren en las dependencias oficiales, por cada foja, 1 UMA.
 
-Copias simples de datos o documentos que obren en las dependencias o entidades oficiales, por cada foja, 0.25 UMA.
+II. Copias simples de datos o documentos que obren en las dependencias o entidades oficiales, por cada foja, 0.25 UMA.
 
-Búsqueda de datos o documentos para la expedición de copias certificadas o simples de que tratan las fracciones anteriores; por cada período de cinco años o fracción del mismo, 1 UMA.
+III. Búsqueda de datos o documentos para la expedición de copias certificadas o simples de que tratan las fracciones anteriores; por cada período de cinco años o fracción del mismo, 1 UMA.
 
 Las copias certificadas o certificaciones deberán expedirse siempre y cuando los interesados o sus representantes legales lo soliciten por escrito y expresen el uso o destino que se les vaya a dar, lo cual se hará constar en su texto por la autoridad que las proporcione, si no hubiere ordenamiento legal que lo impida.
 
@@ -4653,23 +5429,23 @@ Los servicios que proporcionen las dependencias del Poder Ejecutivo en virtud de
 
 Se consideran productos a favor del Estado los que obtenga por los conceptos que de manera enunciativa se señalan a continuación:
 
-Enajenación de bienes muebles e inmuebles propiedad del Estado;
+I. Enajenación de bienes muebles e inmuebles propiedad del Estado;
 
-El arrendamiento de bienes muebles e inmuebles propiedad del Estado;
+II. El arrendamiento de bienes muebles e inmuebles propiedad del Estado;
 
-La explotación o enajenación de cualquier naturaleza de los bienes propiedad del Estado;
+III. La explotación o enajenación de cualquier naturaleza de los bienes propiedad del Estado;
 
-Explotación de las empresas propiedad del Estado o aquéllas en que tenga participación;
+IV. Explotación de las empresas propiedad del Estado o aquéllas en que tenga participación;
 
-Rendimiento o intereses de capitales y valores del Estado;
+V. Rendimiento o intereses de capitales y valores del Estado;
 
-Venta de publicaciones oficiales, leyes y reglamentos que edite el Gobierno del Estado;
+VI. Venta de publicaciones oficiales, leyes y reglamentos que edite el Gobierno del Estado;
 
-Venta del Periódico Oficial del Estado;
+VII. Venta del Periódico Oficial del Estado;
 
-Venta de formas oficiales, incluyendo las hojas para copias de actas de Registro Civil, y
+VIII. Venta de formas oficiales, incluyendo las hojas para copias de actas de Registro Civil, y
 
-Otros productos no especificados.
+IX. Otros productos no especificados.
 
 ###### Artículo 167.
 
@@ -4677,37 +5453,37 @@ Otros productos no especificados.
 
 Los productos a que se refiere este artículo se recaudarán conforme a la tarifa siguiente:
 
-Por cada ejemplar del Periódico Oficial que no contenga Ley, de hasta 20 páginas, 0.5 UMA, y por 10 páginas adicionales, 0.25 UMA.
+I. Por cada ejemplar del Periódico Oficial que no contenga Ley, de hasta 20 páginas, 0.5 UMA, y por 10 páginas adicionales, 0.25 UMA.
 
-Por cada ejemplar del Periódico Oficial que contenga Ley o Reglamento de hasta 20 páginas, 1 UMA, y por cada 10 páginas adicionales 0.5 UMA.
+II. Por cada ejemplar del Periódico Oficial que contenga Ley o Reglamento de hasta 20 páginas, 1 UMA, y por cada 10 páginas adicionales 0.5 UMA.
 
-Por la adquisición de ejemplares del Periódico Oficial de años anteriores, se deberá pagar, 0.5 UMA, más el precio que le corresponda de acuerdo a las fracciones anteriores.
+III. Por la adquisición de ejemplares del Periódico Oficial de años anteriores, se deberá pagar, 0.5 UMA, más el precio que le corresponda de acuerdo a las fracciones anteriores.
 
 *REFORMADA, P.O. 29 DE NOVIEMBRE DE 2023*
 
-Por la suscripción al Periódico Oficial:
+IV. Por la suscripción al Periódico Oficial:
 
-Anual, 79 UMA
+a) Anual, 79 UMA
 
-Semestral, 59.5 UMA
+b) Semestral, 59.5 UMA
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Juego de hojas especiales para la inscripción de actos de matrimonio, divorcio, reconocimiento de hijos, adopción, así como la inscripción de sentencias y orden de inhumación e inscripción de sociedad de convivencia solidaria; 1 UMA;
+V. Juego de hojas especiales para la inscripción de actos de matrimonio, divorcio, reconocimiento de hijos, adopción, así como la inscripción de sentencias y orden de inhumación e inscripción de sociedad de convivencia solidaria; 1 UMA;
 
-Hoja especial para solicitud de dispensa de publicaciones para contraer matrimonio, 1 UMA;
+VI. Hoja especial para solicitud de dispensa de publicaciones para contraer matrimonio, 1 UMA;
 
-Hoja especial para copias certificadas de actas de nacimiento, matrimonio, defunción, divorcio, reconocimiento de hijos, adopción, inscripción de sentencias y registro, modificaciones o finiquito de sociedad de convivencia solidaria, 1 UMA;
+VII. Hoja especial para copias certificadas de actas de nacimiento, matrimonio, defunción, divorcio, reconocimiento de hijos, adopción, inscripción de sentencias y registro, modificaciones o finiquito de sociedad de convivencia solidaria, 1 UMA;
 
-Por cada ejemplar de las Cartas Síntesis de los Programas (sic) Directores Urbanos, se pagará, 4 UMA.
+VIII. Por cada ejemplar de las Cartas Síntesis de los Programas (sic) Directores Urbanos, se pagará, 4 UMA.
 
-Por cada ejemplar de traza urbana de cabecera municipal o localidad, 3 UMA.
+IX. Por cada ejemplar de traza urbana de cabecera municipal o localidad, 3 UMA.
 
-Por cada ejemplar de fotografía aérea blanco y negro en papel albanene, formatos de 90 x 60 centímetros, 3 UMA.
+X. Por cada ejemplar de fotografía aérea blanco y negro en papel albanene, formatos de 90 x 60 centímetros, 3 UMA.
 
-Por cada fotografía aérea en archivo magnético que abarca 25 kilómetros cuadrados de superficie del Estado, Escala 1:25,000 resolución 600 Dpi, 3 UMA.
+XI. Por cada fotografía aérea en archivo magnético que abarca 25 kilómetros cuadrados de superficie del Estado, Escala 1:25,000 resolución 600 Dpi, 3 UMA.
 
-Por cada fotografía aérea en archivo magnético que abarca 25 kilómetros cuadrados de superficie del Estado, Escala 1:25,000 resolución 1200 Dpi, 6 UMA.
+XII. Por cada fotografía aérea en archivo magnético que abarca 25 kilómetros cuadrados de superficie del Estado, Escala 1:25,000 resolución 1200 Dpi, 6 UMA.
 
 ###### Artículo 168.
 
@@ -4717,11 +5493,11 @@ El arrendamiento de todo tipo de instalaciones dentro del Centro Expositor y de 
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Centro Expositor "Adolfo López Mateos":
+I. Centro Expositor "Adolfo López Mateos":
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Salón Joaquín Cisneros Molina:
+a) Salón Joaquín Cisneros Molina:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4737,7 +5513,7 @@ Salón Joaquín Cisneros Molina:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Restaurante "La Cabaña":
+b) Restaurante "La Cabaña":
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4749,7 +5525,7 @@ Restaurante "La Cabaña":
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Lienzo Charro:
+c) Lienzo Charro:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4765,7 +5541,7 @@ Lienzo Charro:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Salón Huamantla:
+d) Salón Huamantla:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4781,7 +5557,7 @@ Salón Huamantla:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Salón Calpulalpan:
+e) Salón Calpulalpan:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4793,7 +5569,7 @@ Salón Calpulalpan:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Centro de Convenciones:
+f) Centro de Convenciones:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4813,7 +5589,7 @@ Estas cuotas se aplicarán de manera proporcional al área solicitada.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Salón Tlaxcala:
+g) Salón Tlaxcala:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4829,7 +5605,7 @@ Salón Tlaxcala:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Domo Grande:
+h) Domo Grande:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4845,7 +5621,7 @@ Domo Grande:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Palenque:
+i) Palenque:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4861,7 +5637,7 @@ Palenque:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Explanada 1:
+j) Explanada 1:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4877,7 +5653,7 @@ Explanada 1:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Estacionamiento 2:
+k) Estacionamiento 2:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4893,7 +5669,7 @@ Estacionamiento 2:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Vestíbulo del Centro de Convenciones:
+I) Vestíbulo del Centro de Convenciones:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4905,7 +5681,7 @@ Vestíbulo del Centro de Convenciones:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Salón Apizaco:
+m) Salón Apizaco:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4921,7 +5697,7 @@ Salón Apizaco:
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Domo Chico:
+n) Domo Chico:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -4941,69 +5717,69 @@ Estas cuotas se aplicarán de manera proporcional al área solicitada.
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Otras instalaciones, de 20 a 60 UMA de acuerdo a la naturaleza del evento.
+o) Otras instalaciones, de 20 a 60 UMA de acuerdo a la naturaleza del evento.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE NOVIEMBRE DE 2023*
 
-Por la realización de eventos en el "Estadio Tlahuicole":
+II. Por la realización de eventos en el "Estadio Tlahuicole":
 
 *REFORMADO, P.O. 29 DE NOVIEMBRE DE 2023*
 
-Deportivos sin fines de lucro, hasta por dos horas, 15 UMA
+a) Deportivos sin fines de lucro, hasta por dos horas, 15 UMA
 
 *REFORMADO, P.O. 29 DE NOVIEMBRE DE 2023*
 
-Institucionales; 100 UMA, por día.
+b) Institucionales; 100 UMA, por día.
 
 *REFORMADO, P.O. 29 DE NOVIEMBRE DE 2023*
 
-Religiosos o políticos, 100 UMA por día.
+c) Religiosos o políticos, 100 UMA por día.
 
 *REFORMADO, P.O. 29 DE NOVIEMBRE DE 2023*
 
-Artísticos con fines de lucro, 578 UMA por día. e
+d) Artísticos con fines de lucro, 578 UMA por día. e
 
 *ADICIONADO, P.O. 29 DE NOVIEMBRE DE 2023*
 
-Deportivos con fines de lucro, 100 UMA por día.
+e) Deportivos con fines de lucro, 100 UMA por día.
 
 *REFORMADO [N. DE E, ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Sala Miguel N. Lira:
+III. Sala Miguel N. Lira:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Cuando se trate de eventos lucrativos, 68 UMA;
+a) Cuando se trate de eventos lucrativos, 68 UMA;
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Cuando se trate de eventos sociales, 57 UMA;
+b) Cuando se trate de eventos sociales, 57 UMA;
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Cuando se trate de eventos culturales, 49 UMA, e (sic)
+c) Cuando se trate de eventos culturales, 49 UMA, e (sic)
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Cuando se trate de apoyo a instituciones, 41 UMA.
+d) Cuando se trate de apoyo a instituciones, 41 UMA.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 21 DE JUNIO DE 2021*
 
-Inscripción a torneos:
+IV. Inscripción a torneos:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Fútbol categoría master y libre, fútbol rápido, básquetbol, voleibol mixto, fútbol femenil, 4 UMA, e (sic)
+a) Fútbol categoría master y libre, fútbol rápido, básquetbol, voleibol mixto, fútbol femenil, 4 UMA, e (sic)
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Fútbol infantil y juvenil, 3 UMA.
+b) Fútbol infantil y juvenil, 3 UMA.
 
 *REFORMADA [N. DE E. CON SUS INCISOS Y SUS NUMERALES], P.O. 18 DE DICIEMBRE DE 2024*
 
-Instituto de Fauna Silvestre para el Estado de Tlaxcala:
+V. Instituto de Fauna Silvestre para el Estado de Tlaxcala:
 
-Por el ingreso a las instalaciones del Zoológico del Altiplano.
+a) Por el ingreso a las instalaciones del Zoológico del Altiplano.
 
 No. Tipo de entrada Costo
 
@@ -5019,7 +5795,7 @@ No. Tipo de entrada Costo
 
 Los días martes, miércoles y jueves se exentará del pago del derecho a ingresar al Zoológico a grupos de estudiantes y un profesor o un responsable del grupo, siempre y cuando pertenezcan a escuelas de educación básica o media superior y lo hayan solicitado previamente por escrito avalado por la institución educativa, dependencia del Ejecutivo Estatal, o titulares de la Presidencia Municipal o de Comunidad, e
 
-Arrendamiento de locales y espacios al interior del Zoológico del Altiplano, previa firma del contrato anual respectivo con el Instituto de Fauna Silvestre para el Estado de Tlaxcala. Los particulares interesados en el arrendamiento deberán cubrir de manera mensual, durante los primeros cinco días hábiles del mes que corresponda las cuotas establecidas en la tabla siguiente:
+b) Arrendamiento de locales y espacios al interior del Zoológico del Altiplano, previa firma del contrato anual respectivo con el Instituto de Fauna Silvestre para el Estado de Tlaxcala. Los particulares interesados en el arrendamiento deberán cubrir de manera mensual, durante los primeros cinco días hábiles del mes que corresponda las cuotas establecidas en la tabla siguiente:
 
 No. SERVICIO DERECHO
 
@@ -5037,17 +5813,17 @@ CAUSADO
 
 *REFORMADA [N. DE E. CON SUS INCISOS], P.O. 18 DE DICIEMBRE DE 2024*
 
-Museo de la Memoria:
+VI. Museo de la Memoria:
 
 CONCEPTO DERECHO
 
 CAUSADO
 
-Renta de espacio, Patio Central; 13 UMA
+a) Renta de espacio, Patio Central; 13 UMA
 
-Renta de espacio, Salas Temporales, e 5 UMA
+b) Renta de espacio, Salas Temporales, e 5 UMA
 
-Acceso a las instalaciones del
+c) Acceso a las instalaciones del
 
 Museo de la Memoria propiedad del
 
@@ -5055,27 +5831,27 @@ Gobierno del Estado; 0.29 UMA, por persona
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por el arrendamiento mensual del inmueble construido en el predio “Esquina que forma la avenida Independencia y calle Guerrero”, se causaran derechos por un monto de 572 UMA;
+VII. Por el arrendamiento mensual del inmueble construido en el predio “Esquina que forma la avenida Independencia y calle Guerrero”, se causaran derechos por un monto de 572 UMA;
 
 *ADICIONADA [N. DE E. CON SUS NUMERALES], P.O. 18 DE DICIEMBRE DE 2024*
 
-Por el arrendamiento mensual de los locales construidos al interior de la “Zona Arqueológica Cacaxtla”, se causarán los derechos siguientes:
+VIII. Por el arrendamiento mensual de los locales construidos al interior de la “Zona Arqueológica Cacaxtla”, se causarán los derechos siguientes:
 
-Local 1 “Artesanías”, 20 UMA, e
+a) Local 1 “Artesanías”, 20 UMA, e
 
-Local 2 “Miscelánea”, 9.5 UMA;
-
-*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
-
-Por el arrendamiento mensual del local ubicado en el interior de la “Unidad Deportiva Apetatitlán”, se causarán derechos por 15 UMA;
+b) Local 2 “Miscelánea”, 9.5 UMA;
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por el arrendamiento mensual del local ubicado en el interior del “Centro de las Artes”, se causarán derechos por un monto de 8 UMA, y
+IX. Por el arrendamiento mensual del local ubicado en el interior de la “Unidad Deportiva Apetatitlán”, se causarán derechos por 15 UMA;
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por el arrendamiento del inmueble construido en el interior del predio “Molino de Jesús”, se causarán derechos mensuales por un monto de 2,422 UMA.
+X. Por el arrendamiento mensual del local ubicado en el interior del “Centro de las Artes”, se causarán derechos por un monto de 8 UMA, y
+
+*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
+
+XI. Por el arrendamiento del inmueble construido en el interior del predio “Molino de Jesús”, se causarán derechos mensuales por un monto de 2,422 UMA.
 
 ###### Artículo 169.
 
@@ -5087,25 +5863,25 @@ Los productos no especificados en este capítulo se recaudarán de conformidad a
 
 Se considerarán aprovechamientos, los ingresos que el Estado obtenga, derivados de:
 
-Recargos;
+I. Recargos;
 
-Multas;
+II. Multas;
 
-Gastos de ejecución;
+III. Gastos de ejecución;
 
-Actualizaciones;
+IV. Actualizaciones;
 
-Donaciones, herencias y legados;
+V. Donaciones, herencias y legados;
 
-Tesoros;
+VI. Tesoros;
 
-Subsidios;
+VII. Subsidios;
 
-Fianzas que se hagan efectivas;
+VIII. Fianzas que se hagan efectivas;
 
-Indemnizaciones, y
+IX. Indemnizaciones, y
 
-Los demás ingresos no clasificables, que se obtengan, derivados de financiamientos o por las dependencias y entidades del Gobierno del Estado.
+X. Los demás ingresos no clasificables, que se obtengan, derivados de financiamientos o por las dependencias y entidades del Gobierno del Estado.
 
 ###### Artículo 171.
 
@@ -5127,25 +5903,25 @@ Son objeto de este impuesto, la propiedad o posesión de los predios urbanos y r
 
 Son sujetos de este impuesto:
 
-Los propietarios, poseedores civiles o precarios de predios ubicados en el territorio de los municipios del Estado;
+I. Los propietarios, poseedores civiles o precarios de predios ubicados en el territorio de los municipios del Estado;
 
-Los fideicomitentes, mientras el fiduciario no transmita la propiedad, y
+II. Los fideicomitentes, mientras el fiduciario no transmita la propiedad, y
 
-Los propietarios de solares urbanos, en los núcleos de población ejidal.
+III. Los propietarios de solares urbanos, en los núcleos de población ejidal.
 
 ###### Artículo 175.
 
 Son responsables solidarios del pago de este impuesto:
 
-Los poseedores, cuando no se encuentre registrado el propietario;
+I. Los poseedores, cuando no se encuentre registrado el propietario;
 
-Los copropietarios o coposeedores;
+II. Los copropietarios o coposeedores;
 
-Los fideicomisarios;
+III. Los fideicomisarios;
 
-Los notarios públicos que autoricen escrituras sin cerciorarse previamente de que se está al corriente del pago del impuesto predial, hasta por el importe del impuesto omitido y sus accesorios, y
+IV. Los notarios públicos que autoricen escrituras sin cerciorarse previamente de que se está al corriente del pago del impuesto predial, hasta por el importe del impuesto omitido y sus accesorios, y
 
-Los servidores públicos que alteren los datos que sirvan de base para el cobro del impuesto o expidan o autoricen comprobantes de pago de este impuesto o los trámites relativos al traslado de dominio.
+V. Los servidores públicos que alteren los datos que sirvan de base para el cobro del impuesto o expidan o autoricen comprobantes de pago de este impuesto o los trámites relativos al traslado de dominio.
 
 ###### Artículo 176.
 
@@ -5155,11 +5931,11 @@ Los sujetos de este impuesto, tramitarán ante el Instituto de Catastro, los ava
 
 Los avalúos para predios urbanos o rústicos tendrán vigencia de un año. Para que el municipio pueda emitir los avalúos catastrales, deberá cumplir con lo siguiente:
 
-Crear la Comisión Consultiva Municipal;
+I. Crear la Comisión Consultiva Municipal;
 
-Actualizar las tablas de valores y planos cartográficos sectoriales, validados por la Comisión Consultiva Municipal, aprobados por el Congreso del Estado y publicados en el Periódico Oficial del Gobierno del Estado de Tlaxcala; y
+II. Actualizar las tablas de valores y planos cartográficos sectoriales, validados por la Comisión Consultiva Municipal, aprobados por el Congreso del Estado y publicados en el Periódico Oficial del Gobierno del Estado de Tlaxcala; y
 
-Cumplir con el procedimiento establecido en la Ley de Catastro del Estado, en materia de operaciones y la valuación catastral.
+III. Cumplir con el procedimiento establecido en la Ley de Catastro del Estado, en materia de operaciones y la valuación catastral.
 
 ###### Artículo 177.
 
@@ -5173,13 +5949,13 @@ La base de este impuesto se modificará de acuerdo a la ley correspondiente, cua
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-Cuando el último avalúo practicado tenga más de un año, tratándose de predios urbanos o rústicos, excepto en el caso de avalúos provisionales, los cuales tendrán la vigencia que en los mismos se determine;
+I. Cuando el último avalúo practicado tenga más de un año, tratándose de predios urbanos o rústicos, excepto en el caso de avalúos provisionales, los cuales tendrán la vigencia que en los mismos se determine;
 
-Cuando en el predio se hagan construcciones, reconstrucciones, ampliaciones o demoliciones de las construcciones ya existentes;
+II. Cuando en el predio se hagan construcciones, reconstrucciones, ampliaciones o demoliciones de las construcciones ya existentes;
 
-Cuando se fusionen o fraccionen, dividan, lotifiquen o subdividan los predios, y
+III. Cuando se fusionen o fraccionen, dividan, lotifiquen o subdividan los predios, y
 
-Cuando el predio sufra un cambio físico que modifique su valor.
+IV. Cuando el predio sufra un cambio físico que modifique su valor.
 
 *REFORMADO, P.O. 29 DE NOVIEMBRE DE 2023*
 
@@ -5205,19 +5981,19 @@ Sus acuerdos y toma de decisiones tendrán el carácter de obligatorios, coadyuv
 
 La Comisión Consultiva Municipal estará constituida de la manera siguiente:
 
-Un Presidente, que será el Presidente Municipal, o quien lo sustituya en sus funciones;
+I. Un Presidente, que será el Presidente Municipal, o quien lo sustituya en sus funciones;
 
-Un Secretario, que será el representante del Instituto de Catastro del Estado;
+II. Un Secretario, que será el representante del Instituto de Catastro del Estado;
 
-Los Presidentes de comunidad;
+III. Los Presidentes de comunidad;
 
-Un representante de los propietarios de predios urbanos;
+IV. Un representante de los propietarios de predios urbanos;
 
-Un representante de los propietarios de predios rústicos;
+V. Un representante de los propietarios de predios rústicos;
 
-Un representante de los ejidatarios y de los campesinos, y
+VI. Un representante de los ejidatarios y de los campesinos, y
 
-Un representante de los propietarios de las industrias establecidas en el Municipio.
+VII. Un representante de los propietarios de las industrias establecidas en el Municipio.
 
 Los integrantes de las comisiones consultivas del impuesto predial a que se refieren las fracciones IV a VII de este artículo, serán nombrados por el Ayuntamiento correspondiente, bajo su responsabilidad, por insaculación, con base en el padrón de contribuyentes del impuesto.
 
@@ -5227,13 +6003,13 @@ Los cargos dentro de estas comisiones serán de carácter honorífico.
 
 Las comisiones consultivas tendrán las siguientes facultades y obligaciones:
 
-Mantener actualizada la tabla de valores para establecer los precios unitarios de los terrenos urbanos y rústicos y las construcciones, de acuerdo a sus características;
+I. Mantener actualizada la tabla de valores para establecer los precios unitarios de los terrenos urbanos y rústicos y las construcciones, de acuerdo a sus características;
 
-Solicitar al Instituto de Catastro del Estado, los estudios de valores catastrales, con los soportes técnicos que en cada caso procedan, y
+II. Solicitar al Instituto de Catastro del Estado, los estudios de valores catastrales, con los soportes técnicos que en cada caso procedan, y
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Turnar al Congreso del Estado, las tablas de valores o coeficientes de incremento o demérito de los predios y de las construcciones, para su aprobación y en su caso la publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+III. Turnar al Congreso del Estado, las tablas de valores o coeficientes de incremento o demérito de los predios y de las construcciones, para su aprobación y en su caso la publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
 
 ###### Artículo 184.
 
@@ -5251,23 +6027,23 @@ La valoración se fundará en el valor del terreno y de las construcciones, así
 
 Para la determinación de los valores unitarios de predios, se considerará:
 
-Tratándose de predios urbanos, el valor unitario por calle o zona, considerando además:
+I. Tratándose de predios urbanos, el valor unitario por calle o zona, considerando además:
 
-Los servicios municipales existentes;
+a) Los servicios municipales existentes;
 
-Las vías de comunicación;
+b) Las vías de comunicación;
 
-La cercanía con centros de abasto, y
+c) La cercanía con centros de abasto, y
 
-La cercanía con centros comerciales establecidos.
+d) La cercanía con centros comerciales establecidos.
 
-Para predios rústicos, los valores unitarios de la zona, tomando en cuenta además:
+II. Para predios rústicos, los valores unitarios de la zona, tomando en cuenta además:
 
-El tipo o clase de tierra;
+a) El tipo o clase de tierra;
 
-La calidad, condiciones hidrológicas, humedad relativa y cualquier otra característica que pueda influir en los mismos, y
+b) La calidad, condiciones hidrológicas, humedad relativa y cualquier otra característica que pueda influir en los mismos, y
 
-La ubicación y cercanía a las vías de comunicación y centros de población.
+c) La ubicación y cercanía a las vías de comunicación y centros de población.
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
@@ -5277,23 +6053,23 @@ Las personas que sean propietarias de un solo predio destinado para su casa habi
 
 Para los efectos de este título, se entenderá por:
 
-Predio, la porción de terreno comprendida dentro de un perímetro cerrado, con construcciones o sin ellas, que pertenezca en propiedad o posesión a una o varias personas;
+I. Predio, la porción de terreno comprendida dentro de un perímetro cerrado, con construcciones o sin ellas, que pertenezca en propiedad o posesión a una o varias personas;
 
-Predio urbano, el que se encuentra dentro de los límites del área de influencia de las ciudades o poblaciones y cuente como mínimo con los servicios de agua y electricidad, y se localice sobre calles trazadas;
+II. Predio urbano, el que se encuentra dentro de los límites del área de influencia de las ciudades o poblaciones y cuente como mínimo con los servicios de agua y electricidad, y se localice sobre calles trazadas;
 
-Predio rústico, el que estando fuera de los límites a que se refiere la fracción anterior, sea, por su naturaleza, susceptible de actividades agropecuarias, o en general de cualquier otra actividad económica primaria, y
+III. Predio rústico, el que estando fuera de los límites a que se refiere la fracción anterior, sea, por su naturaleza, susceptible de actividades agropecuarias, o en general de cualquier otra actividad económica primaria, y
 
-Valores unitarios, los que permitan realizar un avalúo general de la propiedad raíz en el Estado, tomando en cuenta los elementos físicos, económicos o cualquier otro que influya o pudiera influir en el valor de los precios y las construcciones.
+IV. Valores unitarios, los que permitan realizar un avalúo general de la propiedad raíz en el Estado, tomando en cuenta los elementos físicos, económicos o cualquier otro que influya o pudiera influir en el valor de los precios y las construcciones.
 
 ###### Artículo 189.
 
 Para la determinación de valores unitarios de los diferentes tipos de construcciones, se observarán las reglas siguientes:
 
-Se clasificarán los diferentes tipos de edificaciones tomando en cuenta su estructura y materiales empleados;
+I. Se clasificarán los diferentes tipos de edificaciones tomando en cuenta su estructura y materiales empleados;
 
-Para cada uno de los tipos de construcción resultantes se fijarán valores unitarios conforme al estado de conservación de las construcciones, y
+II. Para cada uno de los tipos de construcción resultantes se fijarán valores unitarios conforme al estado de conservación de las construcciones, y
 
-Los valores unitarios determinados conforme a la fracción anterior, se modificarán de acuerdo con las tablas de coeficientes de incrementos o deméritos.
+III. Los valores unitarios determinados conforme a la fracción anterior, se modificarán de acuerdo con las tablas de coeficientes de incrementos o deméritos.
 
 ###### Artículo 190.
 
@@ -5327,9 +6103,9 @@ Los contribuyentes de este impuesto tendrán las siguientes obligaciones especí
 
 *REFORMADA, P.O. 29 DE NOVIEMBRE DE 2023*
 
-Presentar anualmente los avisos y manifestaciones por cada uno de los predios urbanos o rústicos, que sean de su propiedad o posean, en los términos que dispone este Código, y
+I. Presentar anualmente los avisos y manifestaciones por cada uno de los predios urbanos o rústicos, que sean de su propiedad o posean, en los términos que dispone este Código, y
 
-Proporcionar a la autoridad fiscal los datos e informes que le soliciten, así como permitir el libre acceso a los predios para la realización de los trabajos catastrales.
+II. Proporcionar a la autoridad fiscal los datos e informes que le soliciten, así como permitir el libre acceso a los predios para la realización de los trabajos catastrales.
 
 ###### Artículo 197.
 
@@ -5367,25 +6143,25 @@ Es objeto de este impuesto, la celebración de todo convenio o contrato que impl
 
 Para los efectos de este código, se entenderá por traslación de dominio de bienes inmuebles, todo acto por el cual:
 
-Se transmita la propiedad, incluyendo la donación y la aportación a toda clase de sociedades, asociaciones y fideicomisos;
+I. Se transmita la propiedad, incluyendo la donación y la aportación a toda clase de sociedades, asociaciones y fideicomisos;
 
-Se prometa o celebre la compraventa con reserva de dominio, o se pacte que el adquirente entrará en posesión del bien antes de satisfacer el precio;
+II. Se prometa o celebre la compraventa con reserva de dominio, o se pacte que el adquirente entrará en posesión del bien antes de satisfacer el precio;
 
-Se dé en pago, se liquide o reduzca el capital social, pague en especie utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
+III. Se dé en pago, se liquide o reduzca el capital social, pague en especie utilidades o dividendos de asociaciones o sociedades civiles o mercantiles;
 
-Se adjudiquen los derechos al heredero o legatario, o se declare la usucapión;
+IV. Se adjudiquen los derechos al heredero o legatario, o se declare la usucapión;
 
-Se cedan los derechos de posesión, a título oneroso o gratuito;
+V. Se cedan los derechos de posesión, a título oneroso o gratuito;
 
-Se enajenen bienes a través de fideicomiso o asociaciones en participación, en los términos de ley;
+VI. Se enajenen bienes a través de fideicomiso o asociaciones en participación, en los términos de ley;
 
-Se constituya o transmita el usufructo o la nuda propiedad o se extinga el usufructo temporal;
+VII. Se constituya o transmita el usufructo o la nuda propiedad o se extinga el usufructo temporal;
 
-Se transmitan derechos sobre inmuebles por fusión o escisión de sociedades mercantiles;
+VIII. Se transmitan derechos sobre inmuebles por fusión o escisión de sociedades mercantiles;
 
-Se permuten bienes, en cuyo caso se considerará que existen dos adquisiciones, y
+IX. Se permuten bienes, en cuyo caso se considerará que existen dos adquisiciones, y
 
-Se adquiera la propiedad de bienes inmuebles en virtud de remate judicial o administrativo.
+X. Se adquiera la propiedad de bienes inmuebles en virtud de remate judicial o administrativo.
 
 ###### Artículo 204.
 
@@ -5395,11 +6171,11 @@ Son sujetos de este impuesto, las personas físicas o morales que realicen algun
 
 Son responsables solidarios:
 
-Quienes transmitan los bienes a que se refieren los dos artículos anteriores, según el caso;
+I. Quienes transmitan los bienes a que se refieren los dos artículos anteriores, según el caso;
 
-Los notarios y corredores públicos que, sin cerciorarse previamente del pago de este impuesto, expidan testimonios en los cuales se consignen actos, convenios, contratos u operaciones con cualquier denominación, que sean objeto de este impuesto, y
+II. Los notarios y corredores públicos que, sin cerciorarse previamente del pago de este impuesto, expidan testimonios en los cuales se consignen actos, convenios, contratos u operaciones con cualquier denominación, que sean objeto de este impuesto, y
 
-Los servidores públicos que intervengan en la tramitación de los documentos a que se refiere la fracción anterior, cuando el impuesto no se haya cubierto.
+III. Los servidores públicos que intervengan en la tramitación de los documentos a que se refiere la fracción anterior, cuando el impuesto no se haya cubierto.
 
 ###### Artículo 206.
 
@@ -5409,27 +6185,27 @@ Los notarios y corredores públicos, deberán solicitar a las tesorerías previa
 
 Las personas físicas o morales cuya actividad sea la venta de inmuebles, tendrán las obligaciones siguientes:
 
-Presentar para su autorización, ante la oficina recaudadora que corresponda, los contratos debidamente prenumerados;
+I. Presentar para su autorización, ante la oficina recaudadora que corresponda, los contratos debidamente prenumerados;
 
-Conservar copia de los contratos, facturas y recibos de cobranza que originen las ventas;
+II. Conservar copia de los contratos, facturas y recibos de cobranza que originen las ventas;
 
-Llevar un registro, por cada operación que consigne como mínimo los datos siguientes:
+III. Llevar un registro, por cada operación que consigne como mínimo los datos siguientes:
 
-Nombre del comprador.
+a) Nombre del comprador.
 
-Domicilio.
+b) Domicilio.
 
-Número de contrato.
+c) Número de contrato.
 
-Manzana y lote.
+d) Manzana y lote.
 
-Monto total de la operación e importe de cada una de las mensualidades.
+e) Monto total de la operación e importe de cada una de las mensualidades.
 
-Fecha y número del recibo de abono.
+f) Fecha y número del recibo de abono.
 
-Saldo por amortizar, incluyendo capital e interés, determinado mensualmente, y
+g) Saldo por amortizar, incluyendo capital e interés, determinado mensualmente, y
 
-Deberá formular una declaración mensual, para el pago de este impuesto en las formas oficiales, dentro de los primeros quince días siguientes al mes en que se realizaron las operaciones. Estas declaraciones deberán presentarse en la oficina recaudadora que corresponda al contribuyente, adjuntando copia de los contratos celebrados.
+IV. Deberá formular una declaración mensual, para el pago de este impuesto en las formas oficiales, dentro de los primeros quince días siguientes al mes en que se realizaron las operaciones. Estas declaraciones deberán presentarse en la oficina recaudadora que corresponda al contribuyente, adjuntando copia de los contratos celebrados.
 
 La oficina recaudadora al recibir el pago del impuesto a que se refiere este Capítulo, deberá entregar al contribuyente, un recibo por cada predio, que contendrá la clave catastral, número del contrato, nombre del comprador, número de lote, número de manzana e importe de la operación.
 
@@ -5463,17 +6239,17 @@ Sin perjuicio de lo previsto en el artículo anterior, no habrá obligación de 
 
 El pago del impuesto sobre adquisición de inmuebles, deberá hacerse dentro de los quince días siguientes a aquél en que se realice, cualquiera de los supuestos siguientes:
 
-Cuando se adquiera o constituya el usufructo o la nuda propiedad y en el caso de usufructo temporal, cuando se extinga;
+I. Cuando se adquiera o constituya el usufructo o la nuda propiedad y en el caso de usufructo temporal, cuando se extinga;
 
-Cuando se adjudiquen los bienes de la sucesión;
+II. Cuando se adjudiquen los bienes de la sucesión;
 
-Cuando se realicen los supuestos de la enajenación a través de fideicomiso;
+III. Cuando se realicen los supuestos de la enajenación a través de fideicomiso;
 
-Cuando se declare ejecutoriada la resolución por la cual se adjudiquen inmuebles, por remate judicial o por haber operado la usucapión;
+IV. Cuando se declare ejecutoriada la resolución por la cual se adjudiquen inmuebles, por remate judicial o por haber operado la usucapión;
 
-En los contratos de compraventa con reserva de dominio o de promesa de venta, cuando se celebre el contrato respectivo, y
+V. En los contratos de compraventa con reserva de dominio o de promesa de venta, cuando se celebre el contrato respectivo, y
 
-En los casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o si se trata de documentos privados, cuando se inscriban en el Registro Público de la Propiedad y del Comercio.
+VI. En los casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o si se trata de documentos privados, cuando se inscriban en el Registro Público de la Propiedad y del Comercio.
 
 ###### Artículo 212.
 
@@ -5523,9 +6299,9 @@ La Ley de Ingresos para los municipios fijará anualmente las tasas o tarifas de
 
 Serán productos municipales, los ingresos que obtengan los municipios, por concepto de:
 
-Enajenación, arrendamiento, administración o explotación de bienes de dominio privado, y
+I. Enajenación, arrendamiento, administración o explotación de bienes de dominio privado, y
 
-Intereses por inversión de capitales.
+II. Intereses por inversión de capitales.
 
 ###### Artículo 222.
 
@@ -5537,17 +6313,17 @@ Las tesorerías administrarán los productos, en los términos previstos por las
 
 Son aprovechamientos municipales, los ingresos que los municipios percibirán por los conceptos siguientes:
 
-Los derivados de sus funciones de derecho público y por el uso o explotación de bienes de dominio público, distintos de las contribuciones municipales;
+I. Los derivados de sus funciones de derecho público y por el uso o explotación de bienes de dominio público, distintos de las contribuciones municipales;
 
-Recargos, multas, actualizaciones y gastos de ejecución;
+II. Recargos, multas, actualizaciones y gastos de ejecución;
 
-Herencias y donaciones;
+III. Herencias y donaciones;
 
-Subsidios;
+IV. Subsidios;
 
-Indemnizaciones, y
+V. Indemnizaciones, y
 
-Los demás ingresos no clasificables, que se obtengan, derivados de financiamientos o por los organismos descentralizados y empresas de participación estatal o municipal.
+VI. Los demás ingresos no clasificables, que se obtengan, derivados de financiamientos o por los organismos descentralizados y empresas de participación estatal o municipal.
 
 ### Título OCTAVO · CONTRIBUCIONES ESPECIALES
 
@@ -5573,15 +6349,15 @@ Determinado el importe neto de la obra, se dividirá entre el valor total de los
 
 La autoridad que coordine la ejecución de la obra o acción de beneficio social mediante contribuciones especiales, deberá:
 
-Elaborar los programas, proyectos, presupuestos y especificaciones de la obra o acción a realizar;
+I. Elaborar los programas, proyectos, presupuestos y especificaciones de la obra o acción a realizar;
 
-Determinar el área de beneficio;
+II. Determinar el área de beneficio;
 
-Desglosar los conceptos y montos que integran el costo total de la obra;
+III. Desglosar los conceptos y montos que integran el costo total de la obra;
 
-Definir los conceptos que servirán de base para determinar la contribución especial, y
+IV. Definir los conceptos que servirán de base para determinar la contribución especial, y
 
-Integrar el padrón de beneficiarios y de predios beneficiados, indicando sus características, para someterlo a la aprobación del consejo de beneficiarios.
+V. Integrar el padrón de beneficiarios y de predios beneficiados, indicando sus características, para someterlo a la aprobación del consejo de beneficiarios.
 
 #### Capítulo II · Organización de los Beneficiarios
 
@@ -5597,21 +6373,21 @@ El Consejo de beneficiarios se integrará por un Presidente, un Secretario y el 
 
 El Consejo tendrá las facultades y obligaciones siguientes:
 
-Representar a los beneficiarios;
+I. Representar a los beneficiarios;
 
-Difundir los beneficios de la obra o acción de beneficio social de que se trate;
+II. Difundir los beneficios de la obra o acción de beneficio social de que se trate;
 
-Participar en la licitación o concurso y adjudicación de la obra, cuando se encomiende su ejecución a un tercero;
+III. Participar en la licitación o concurso y adjudicación de la obra, cuando se encomiende su ejecución a un tercero;
 
-Supervisar que la obra se lleve a cabo de acuerdo a los lineamientos y especificaciones establecidos en el proyecto aprobado;
+IV. Supervisar que la obra se lleve a cabo de acuerdo a los lineamientos y especificaciones establecidos en el proyecto aprobado;
 
-Vigilar que se cumplan los procedimientos establecidos en este código, en cuanto al pago de las contribuciones;
+V. Vigilar que se cumplan los procedimientos establecidos en este código, en cuanto al pago de las contribuciones;
 
-Promover el pago de las contribuciones de mejoras y coadyuvar en la notificación que en su caso se practique con tal finalidad;
+VI. Promover el pago de las contribuciones de mejoras y coadyuvar en la notificación que en su caso se practique con tal finalidad;
 
-Informar a los beneficiarios de los avances de la obra y de los importes recuperados por la autoridad por ese concepto, y
+VII. Informar a los beneficiarios de los avances de la obra y de los importes recuperados por la autoridad por ese concepto, y
 
-Las demás que determine el reglamento respectivo.
+VIII. Las demás que determine el reglamento respectivo.
 
 #### Capítulo III · Pago de las Contribuciones Especiales
 
@@ -5703,21 +6479,21 @@ La planeación estatal y municipal del desarrollo, constituye la ordenación rac
 
 La Planeación del Desarrollo del Estado estará basada además de lo señalado por el artículo anterior, en los siguientes principios:
 
-La Igualdad de Género: Es un principio constitucional que estipula que mujeres y hombres son iguales ante la ley, lo que significa que todas las personas, sin distingo alguno tenemos los mismos derechos y deberes frente al Estado y la sociedad en su conjunto. Consiste en la igualdad sustantiva o real que requiere de mecanismos especiales para el aceleramiento de las mujeres a dicha igualdad, en términos de la ley de la materia, a fin de lograr una sociedad más justa e igualitaria;
+I. La Igualdad de Género: Es un principio constitucional que estipula que mujeres y hombres son iguales ante la ley, lo que significa que todas las personas, sin distingo alguno tenemos los mismos derechos y deberes frente al Estado y la sociedad en su conjunto. Consiste en la igualdad sustantiva o real que requiere de mecanismos especiales para el aceleramiento de las mujeres a dicha igualdad, en términos de la ley de la materia, a fin de lograr una sociedad más justa e igualitaria;
 
-La Perspectiva de Género: Para garantizar la igualdad de oportunidades entre mujeres y hombres, y promover el adelanto de las mujeres mediante el acceso equitativo a los bienes, recursos y beneficios del desarrollo;
-
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
-
-La No Discriminación de Género: Consistente en la prohibición de llevar a cabo distinción, exclusión o restricción basada en el género, que tiene por objetivo o resultado menoscabar o anular el reconocimiento, goce o ejercicio de sus derechos humanos. Esta discriminación se expresa en todas las esferas públicas y privadas de la vida de las mujeres, a través de actitudes misóginas y excluyentes, que sitúan a las mujeres de todas las edades, en desventaja, inequidad, marginalidad y exclusión;
+II. La Perspectiva de Género: Para garantizar la igualdad de oportunidades entre mujeres y hombres, y promover el adelanto de las mujeres mediante el acceso equitativo a los bienes, recursos y beneficios del desarrollo;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-La Transversalidad de la Perspectiva de Género en lo político, económico, social y cultural, a fin de generar un medio ambiente adecuado para el desarrollo de las mujeres y hombres del Estado. La transversalidad se materializa cuando es operada o realizada por dos o más dependencias administrativas o por dos órdenes de gobierno, y
+III. La No Discriminación de Género: Consistente en la prohibición de llevar a cabo distinción, exclusión o restricción basada en el género, que tiene por objetivo o resultado menoscabar o anular el reconocimiento, goce o ejercicio de sus derechos humanos. Esta discriminación se expresa en todas las esferas públicas y privadas de la vida de las mujeres, a través de actitudes misóginas y excluyentes, que sitúan a las mujeres de todas las edades, en desventaja, inequidad, marginalidad y exclusión;
+
+*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
+
+IV. La Transversalidad de la Perspectiva de Género en lo político, económico, social y cultural, a fin de generar un medio ambiente adecuado para el desarrollo de las mujeres y hombres del Estado. La transversalidad se materializa cuando es operada o realizada por dos o más dependencias administrativas o por dos órdenes de gobierno, y
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Las acciones afirmativas: Se incorporan en los instrumentos de planeación los criterios y orientaciones que permitan ejecutar acciones afirmativas por parte del Poder Ejecutivo y los Municipios encaminadas al cumplimiento de los derechos humanos.
+V. Las acciones afirmativas: Se incorporan en los instrumentos de planeación los criterios y orientaciones que permitan ejecutar acciones afirmativas por parte del Poder Ejecutivo y los Municipios encaminadas al cumplimiento de los derechos humanos.
 
 ###### Artículo 247.
 
@@ -5729,37 +6505,37 @@ La conducción del desarrollo del Estado es facultad del Gobernador, quien elabo
 
 El Gobernador del Estado y los Presidentes Municipales, en el ámbito de sus respectivas competencias, elaboraran sus Planes de Desarrollo incorporando la perspectiva de género, debiendo contemplar:
 
-Las acciones que promuevan la igualdad entre mujeres y hombres, la erradicación de la violencia de género y cualquier forma de discriminación de las mujeres;
+I. Las acciones que promuevan la igualdad entre mujeres y hombres, la erradicación de la violencia de género y cualquier forma de discriminación de las mujeres;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Transversalizar la perspectiva de género en todo el plan estatal o municipal de desarrollo;
+II. Transversalizar la perspectiva de género en todo el plan estatal o municipal de desarrollo;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Acciones para erradicar estereotipos de supremacía masculina, y patrones machistas que generan violencia y discriminación contra las mujeres, y
+III. Acciones para erradicar estereotipos de supremacía masculina, y patrones machistas que generan violencia y discriminación contra las mujeres, y
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Acciones para erradicar la discriminación mediante la aplicación de acciones afirmativas cuyo objetivo es garantizar los derechos humanos.
+IV. Acciones para erradicar la discriminación mediante la aplicación de acciones afirmativas cuyo objetivo es garantizar los derechos humanos.
 
 ###### Artículo 248.
 
 Son autoridades y órganos responsables de la planeación del desarrollo estatal y municipal:
 
-El Gobernador;
+I. El Gobernador;
 
-Los presidentes municipales;
+II. Los presidentes municipales;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-La Secretaría de Fmanzas (sic);
+III. La Secretaría de Fmanzas (sic);
 
-Los Comités de Planeación para el Desarrollo Municipal;
+IV. Los Comités de Planeación para el Desarrollo Municipal;
 
-Los titulares de las dependencias y entidades de la administración pública estatal, y
+V. Los titulares de las dependencias y entidades de la administración pública estatal, y
 
-Los titulares de las dependencias y entidades de los gobiernos municipales.
+VI. Los titulares de las dependencias y entidades de los gobiernos municipales.
 
 ###### Artículo 249.
 
@@ -5847,13 +6623,13 @@ Los programas se identificarán como sectoriales, regionales, institucionales y 
 
 Para efectos de este código, los programas se definen de la manera siguiente:
 
-Los programas sectoriales corresponderán a las actividades de un determinado sector de la administración pública estatal o municipal;
+I. Los programas sectoriales corresponderán a las actividades de un determinado sector de la administración pública estatal o municipal;
 
-Los programas institucionales estarán circunscritos a cada una de las entidades y se formularán con base en el plan de desarrollo correspondiente y en el programa sectorial;
+II. Los programas institucionales estarán circunscritos a cada una de las entidades y se formularán con base en el plan de desarrollo correspondiente y en el programa sectorial;
 
-Los programas regionales se establecerán en función de prioridades y estrategias determinadas para una región específica, que así se considere, de acuerdo a lo que señale el Plan Estatal de Desarrollo y cuya extensión territorial rebase el ámbito jurisdiccional de un Municipio, y
+III. Los programas regionales se establecerán en función de prioridades y estrategias determinadas para una región específica, que así se considere, de acuerdo a lo que señale el Plan Estatal de Desarrollo y cuya extensión territorial rebase el ámbito jurisdiccional de un Municipio, y
 
-Los programas especiales que se establezcan en su caso, obedecerán a la atención de alguna prioridad del desarrollo, en los que participen dos o más dependencias o entidades.
+IV. Los programas especiales que se establezcan en su caso, obedecerán a la atención de alguna prioridad del desarrollo, en los que participen dos o más dependencias o entidades.
 
 ###### Artículo 265.
 
@@ -5883,29 +6659,29 @@ El Presupuesto de Egresos es el documento aprobado por el H. Congreso del Estado
 
 El gasto público comprende todas aquellas erogaciones que se realicen por concepto de gasto corriente, inversión física, inversión financiera, así como pagos de deuda pública y de responsabilidad patrimonial, que realicen:
 
-En el ámbito estatal:
+I. En el ámbito estatal:
 
-El Poder Legislativo;
+a) El Poder Legislativo;
 
-El Poder Judicial;
+b) El Poder Judicial;
 
-El Despacho del Gobernador;
+c) El Despacho del Gobernador;
 
-Las dependencias del Ejecutivo;
+d) Las dependencias del Ejecutivo;
 
-Las entidades paraestatales, y
+e) Las entidades paraestatales, y
 
-Los organismos autónomos.
+f) Los organismos autónomos.
 
-En el ámbito municipal:
+II. En el ámbito municipal:
 
-La Presidencia Municipal;
+a) La Presidencia Municipal;
 
-La Tesorería Municipal;
+b) La Tesorería Municipal;
 
-Las presidencias de comunidad, y
+c) Las presidencias de comunidad, y
 
-Las dependencias y entidades municipales.
+d) Las dependencias y entidades municipales.
 
 De manera genérica y para efectos de este capítulo, se denominará a los órganos descritos, como unidades presupuéstales.
 
@@ -5919,39 +6695,39 @@ En materia de presupuesto de egresos, la Secretaría y las tesorerías tendrán,
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-Diseñar la estructura e integración del anteproyecto y proyecto del Presupuesto de Egresos, así como la de expedir el manual para la formulación y aplicación del Presupuesto de Egresos con perspectiva de género a que se refiere este código;
+I. Diseñar la estructura e integración del anteproyecto y proyecto del Presupuesto de Egresos, así como la de expedir el manual para la formulación y aplicación del Presupuesto de Egresos con perspectiva de género a que se refiere este código;
 
 *REFORMADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-Determinar anualmente las sumas definitivas que habrán de incluirse en el Proyecto de Presupuesto de Egresos para cada una de las unidades presupuestales con la debida perspectiva de género, sin que el total de las sumas exceda el pronóstico de los ingresos del ejercicio fiscal;
+II. Determinar anualmente las sumas definitivas que habrán de incluirse en el Proyecto de Presupuesto de Egresos para cada una de las unidades presupuestales con la debida perspectiva de género, sin que el total de las sumas exceda el pronóstico de los ingresos del ejercicio fiscal;
 
-Revisar e integrar los anteproyectos del Presupuesto de Egresos que presenten las unidades presupuéstales, aumentando o disminuyendo sus asignaciones de acuerdo a las políticas fijadas por el Titular del Ejecutivo o por el Presidente Municipal, según corresponda;
+III. Revisar e integrar los anteproyectos del Presupuesto de Egresos que presenten las unidades presupuéstales, aumentando o disminuyendo sus asignaciones de acuerdo a las políticas fijadas por el Titular del Ejecutivo o por el Presidente Municipal, según corresponda;
 
-Preparar y formular el Anteproyecto de Presupuesto de Egresos conforme a las previsiones específicas de la materia;
+IV. Preparar y formular el Anteproyecto de Presupuesto de Egresos conforme a las previsiones específicas de la materia;
 
-Revisar y autorizar, en caso de que procedan, los pagos o erogaciones de fondos que deben hacerse con cargo al Presupuesto de Egresos respectivo. Asimismo, establecerán la forma de comprobar y justificar que la comprobación del gasto público se realice conforme a las disposiciones jurídicas, administrativas y de tipo fiscal que sean aplicables. Cualquier excepción tendrá que ser aprobada previamente a la realización del gasto, por la Secretaría o la Tesorería, según corresponda;
+V. Revisar y autorizar, en caso de que procedan, los pagos o erogaciones de fondos que deben hacerse con cargo al Presupuesto de Egresos respectivo. Asimismo, establecerán la forma de comprobar y justificar que la comprobación del gasto público se realice conforme a las disposiciones jurídicas, administrativas y de tipo fiscal que sean aplicables. Cualquier excepción tendrá que ser aprobada previamente a la realización del gasto, por la Secretaría o la Tesorería, según corresponda;
 
-Autorizar las transferencias de recursos entre partidas y unidades presupuéstales, en caso de ser procedente;
+VI. Autorizar las transferencias de recursos entre partidas y unidades presupuéstales, en caso de ser procedente;
 
-Autorizar la calendarización de la ministración de recursos a las unidades presupuéstales, en función de la disponibilidad financiera existente;
+VII. Autorizar la calendarización de la ministración de recursos a las unidades presupuéstales, en función de la disponibilidad financiera existente;
 
-Vigilar la estricta ejecución del presupuesto de egresos y dictar las normas a que debe sujetarse su ejercicio;
+VIII. Vigilar la estricta ejecución del presupuesto de egresos y dictar las normas a que debe sujetarse su ejercicio;
 
 *REFORMADA, P.O. 16 DE NOVIEMBRE DE 2016*
 
-Formular los proyectos para la contratación de deuda pública en los términos establecidos por la Constitución;
+IX. Formular los proyectos para la contratación de deuda pública en los términos establecidos por la Constitución;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-La Secretaría, a petición del Congreso, realizará una estimación del impacto presupuestario de las iniciativas de ley o decretos que se presenten a la consideración del mismo. Asimismo, realizará estimaciones sobre el impacto presupuestario de las disposiciones administrativas que emita el Ejecutivo que impliquen costos para su implementación, y
+X. La Secretaría, a petición del Congreso, realizará una estimación del impacto presupuestario de las iniciativas de ley o decretos que se presenten a la consideración del mismo. Asimismo, realizará estimaciones sobre el impacto presupuestario de las disposiciones administrativas que emita el Ejecutivo que impliquen costos para su implementación, y
 
 *ADICIONADA, P.O. 29 DE DICIEMBRE DE 2017*
 
-No se podrán realizar reducciones a los programas presupuestarios ni a las inversiones dirigidas a la atención de la Igualdad entre Mujeres y Hombres.
+XI. No se podrán realizar reducciones a los programas presupuestarios ni a las inversiones dirigidas a la atención de la Igualdad entre Mujeres y Hombres.
 
 *ADICIONADA, P.O. 16 DE NOVIEMBRE DE 2016*
 
-Las demás que le confieran las disposiciones de este código u otras leyes.
+XII. Las demás que le confieran las disposiciones de este código u otras leyes.
 
 ###### Artículo 271-A.
 
@@ -5979,29 +6755,29 @@ El presupuesto de egresos se realizará con base en la formulación de presupues
 
 *REFORMADA, P.O. 16 DE NOVIEMBRE DE 2016*
 
-Objetivos anuales, estrategias y metas;
+I. Objetivos anuales, estrategias y metas;
 
 *REFORMADA, P.O. 16 DE NOVIEMBRE DE 2016*
 
-Proyecciones de finanzas públicas, considerando las premisas empleadas en los Criterios Generales de Política Económica, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, los cuales sirven de base para la elaboración de la Ley de Ingresos y el Presupuesto de Egresos de la Federación.
+II. Proyecciones de finanzas públicas, considerando las premisas empleadas en los Criterios Generales de Política Económica, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, los cuales sirven de base para la elaboración de la Ley de Ingresos y el Presupuesto de Egresos de la Federación.
 
 Las proyecciones se realizarán con base en los formatos que emita el Consejo Nacional de Armonización Contable y abarcarán un periodo de cinco años en adición al ejercicio fiscal en cuestión, las que se revisarán y, en su caso, se adecuarán anualmente en los ejercicios subsecuentes;
 
 *REFORMADA, P.O. 16 DE NOVIEMBRE DE 2016*
 
-Descripción de los riesgos relevantes para las finanzas públicas, incluyendo los montos de Deuda Contingente, acompañados de propuestas de acción para enfrentarlos;
+III. Descripción de los riesgos relevantes para las finanzas públicas, incluyendo los montos de Deuda Contingente, acompañados de propuestas de acción para enfrentarlos;
 
 *REFORMADA, P.O. 16 DE NOVIEMBRE DE 2016*
 
-Los resultados de las finanzas públicas que abarquen un periodo de los cinco últimos años para el caso de la (sic) Estado y los tres últimos para el caso de los Municipios, y el ejercicio fiscal en cuestión, de acuerdo con los formatos que emita el Consejo Nacional de Armonización Contable para este fin, y
+IV. Los resultados de las finanzas públicas que abarquen un periodo de los cinco últimos años para el caso de la (sic) Estado y los tres últimos para el caso de los Municipios, y el ejercicio fiscal en cuestión, de acuerdo con los formatos que emita el Consejo Nacional de Armonización Contable para este fin, y
 
 *REFORMADA, P.O. 16 DE NOVIEMBRE DE 2016*
 
-Un estudio actuarial de las pensiones de sus trabajadores, el cual como mínimo deberá actualizarse cada tres años para el caso del Estado y cuatro para el caso de los Municipios. El estudio deberá incluir la población afiliada, la edad promedio, las características de las prestaciones otorgadas por la ley aplicable, el monto de reservas de pensiones, así como el periodo de suficiencia y el balance actuarial en valor presente.
+V. Un estudio actuarial de las pensiones de sus trabajadores, el cual como mínimo deberá actualizarse cada tres años para el caso del Estado y cuatro para el caso de los Municipios. El estudio deberá incluir la población afiliada, la edad promedio, las características de las prestaciones otorgadas por la ley aplicable, el monto de reservas de pensiones, así como el periodo de suficiencia y el balance actuarial en valor presente.
 
 *REFORMADA, P.O. 16 DE NOVIEMBRE DE 2016*
 
-Deberá ser congruente con los Criterios Generales de Política Económica antes mencionados y las estimaciones de las participaciones y Transferencias federales etiquetadas que se incluyan no deberán exceder a las previstas en la iniciativa de la Ley de Ingresos de la Federación y en el proyecto de Presupuesto de Egresos de la Federación del ejercicio fiscal correspondiente, así como aquellas transferencias del Estado, para el caso de los Municipios.
+VI. Deberá ser congruente con los Criterios Generales de Política Económica antes mencionados y las estimaciones de las participaciones y Transferencias federales etiquetadas que se incluyan no deberán exceder a las previstas en la iniciativa de la Ley de Ingresos de la Federación y en el proyecto de Presupuesto de Egresos de la Federación del ejercicio fiscal correspondiente, así como aquellas transferencias del Estado, para el caso de los Municipios.
 
 *REFORMADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
@@ -6037,15 +6813,15 @@ La elaboración del Presupuesto de Egresos con enfoque de género, implicará el
 
 La elaboración del Presupuesto con perspectiva de género tiene como finalidad:
 
-Demostrar el reconocimiento de las diferentes necesidades, intereses y realidades que las mujeres y los hombres del Estado de Tlaxcala tienen en la sociedad y las desigualdades subyacentes derivadas de las mismas aportando recursos para abordarlas;
+I. Demostrar el reconocimiento de las diferentes necesidades, intereses y realidades que las mujeres y los hombres del Estado de Tlaxcala tienen en la sociedad y las desigualdades subyacentes derivadas de las mismas aportando recursos para abordarlas;
 
-Mejorar la adjudicación de recursos a las mujeres;
+II. Mejorar la adjudicación de recursos a las mujeres;
 
-Apoyar la incorporación de la perspectiva de género en la economía del Estado;
+III. Apoyar la incorporación de la perspectiva de género en la economía del Estado;
 
-Fortalecer la participación de la sociedad civil en la elaboración de políticas económicas, y
+IV. Fortalecer la participación de la sociedad civil en la elaboración de políticas económicas, y
 
-Hacer un seguimiento del gasto público en relación a los compromisos en cuestiones de género y desarrollo, y contribuir al cumplimiento de la Política Nacional Integral y de los instrumentos internacionales en materia de género e igualdad.
+V. Hacer un seguimiento del gasto público en relación a los compromisos en cuestiones de género y desarrollo, y contribuir al cumplimiento de la Política Nacional Integral y de los instrumentos internacionales en materia de género e igualdad.
 
 ###### Artículo 274.
 
@@ -6059,11 +6835,11 @@ El Financiamiento Neto que, en su caso se contrate y se utilice para el cálculo
 
 Debido a razones excepcionales, las iniciativas de Ley de Ingresos y de Presupuesto de Egresos podrán prever un Balance presupuestario de recursos disponibles negativo. En estos casos, el Ejecutivo del Estado o el Tesorero Municipal, según sea el caso, deberá dar cuenta al Congreso de los siguientes aspectos:
 
-Las razones excepcionales que justifican el Balance presupuestario de recursos disponibles negativo, conforme a lo dispuesto en el siguiente artículo;
+I. Las razones excepcionales que justifican el Balance presupuestario de recursos disponibles negativo, conforme a lo dispuesto en el siguiente artículo;
 
-Las fuentes de recursos necesarias y el monto específico para cubrir el Balance presupuestario de recursos disponibles negativo, y
+II. Las fuentes de recursos necesarias y el monto específico para cubrir el Balance presupuestario de recursos disponibles negativo, y
 
-El número de ejercicios fiscales y las acciones requeridas para que dicho Balance presupuestario de recursos disponibles negativo sea eliminado y se restablezca el Balance presupuestario de recursos disponibles sostenible.
+III. El número de ejercicios fiscales y las acciones requeridas para que dicho Balance presupuestario de recursos disponibles negativo sea eliminado y se restablezca el Balance presupuestario de recursos disponibles sostenible.
 
 El Ejecutivo del Estado, a través de la Secretaría, reportará en informes trimestrales y en la Cuenta Pública que entregue al Congreso y a través de su página oficial de Internet, el avance de las acciones, hasta en tanto se recupere el presupuesto sostenible de recursos disponibles.
 
@@ -6075,11 +6851,11 @@ En caso de que el Congreso modifique el Presupuesto de Egresos de tal manera que
 
 Se podrá incurrir en un Balance presupuestario de recursos disponibles negativo cuando:
 
-Se presente una caída en el Producto Interno Bruto nacional en términos reales, y lo anterior origine una caída en las participaciones federales con respecto a lo aprobado en el Presupuesto de Egresos de la Federación, y ésta no logre compensarse con los recursos que, en su caso, reciban del Fondo de Estabilización de los Ingresos de las Entidades Federativas en los términos del artículo 19 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria;
+I. Se presente una caída en el Producto Interno Bruto nacional en términos reales, y lo anterior origine una caída en las participaciones federales con respecto a lo aprobado en el Presupuesto de Egresos de la Federación, y ésta no logre compensarse con los recursos que, en su caso, reciban del Fondo de Estabilización de los Ingresos de las Entidades Federativas en los términos del artículo 19 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria;
 
-Sea necesario cubrir el costo de la reconstrucción provocada por los desastres naturales declarados en los términos de la Ley General de Protección Civil, o
+II. Sea necesario cubrir el costo de la reconstrucción provocada por los desastres naturales declarados en los términos de la Ley General de Protección Civil, o
 
-Se tenga la necesidad de prever un costo mayor al 2 por ciento del Gasto no etiquetado observado en el Presupuesto de Egresos del ejercicio fiscal inmediato anterior, derivado de la implementación de ordenamientos jurídicos o medidas de política fiscal que, en ejercicios fiscales posteriores, contribuyan a mejorar ampliamente el Balance presupuestario de recursos disponibles negativo, ya sea porque generen mayores ingresos o menores gastos permanentes; es decir, que el valor presente neto de dicha medida supere ampliamente el costo de la misma en el ejercicio fiscal que se implemente.
+III. Se tenga la necesidad de prever un costo mayor al 2 por ciento del Gasto no etiquetado observado en el Presupuesto de Egresos del ejercicio fiscal inmediato anterior, derivado de la implementación de ordenamientos jurídicos o medidas de política fiscal que, en ejercicios fiscales posteriores, contribuyan a mejorar ampliamente el Balance presupuestario de recursos disponibles negativo, ya sea porque generen mayores ingresos o menores gastos permanentes; es decir, que el valor presente neto de dicha medida supere ampliamente el costo de la misma en el ejercicio fiscal que se implemente.
 
 ###### Artículo 274 B.
 
@@ -6149,11 +6925,11 @@ Las previsiones de egresos a que se refiere este código se clasificarán por: p
 
 En materia de servicios personales se observará lo siguiente:
 
-La asignación global de recursos para servicios personales que se apruebe en el Presupuesto de Egresos, tendrá como límite, el producto que resulte de aplicar al monto aprobado en el Presupuesto de Egresos del ejercicio inmediato anterior, una tasa de crecimiento equivalente al valor que resulte menor entre:
+I. La asignación global de recursos para servicios personales que se apruebe en el Presupuesto de Egresos, tendrá como límite, el producto que resulte de aplicar al monto aprobado en el Presupuesto de Egresos del ejercicio inmediato anterior, una tasa de crecimiento equivalente al valor que resulte menor entre:
 
-El 3 por ciento de crecimiento real, y
+a) El 3 por ciento de crecimiento real, y
 
-El crecimiento real del Producto Interno Bruto señalado en los Criterios Generales de Política Económica para el ejercicio que se está presupuestando. En caso de que el Producto Interno Bruto presente una variación real negativa para el ejercicio que se está presupuestando, se deberá considerar un crecimiento real igual a cero.
+b) El crecimiento real del Producto Interno Bruto señalado en los Criterios Generales de Política Económica para el ejercicio que se está presupuestando. En caso de que el Producto Interno Bruto presente una variación real negativa para el ejercicio que se está presupuestando, se deberá considerar un crecimiento real igual a cero.
 
 Se exceptúa del cumplimiento de la presente fracción, el monto erogado por sentencias laborales definitivas emitidas por la autoridad competente.
 
@@ -6161,11 +6937,11 @@ Se exceptúa del cumplimiento de la presente fracción, el monto erogado por sen
 
 Los gastos en servicios personales que sean estrictamente indispensables para la implementación de nuevas leyes federales y estatales, o reformas a las mismas, podrán autorizarse sin sujetarse al límite establecido en la presente fracción, hasta por el monto que específicamente se requiera para dar cumplimiento a la ley respectiva.
 
-En el proyecto de Presupuesto de Egresos se deberá presentar en una sección específica, las erogaciones correspondientes al gasto en servicios personales, el cual comprende:
+II. En el proyecto de Presupuesto de Egresos se deberá presentar en una sección específica, las erogaciones correspondientes al gasto en servicios personales, el cual comprende:
 
-Las remuneraciones de los servidores públicos, desglosando las Percepciones ordinarias y extraordinarias, e incluyendo las erogaciones por concepto de obligaciones de carácter fiscal y de seguridad social inherentes a dichas remuneraciones, y
+a) Las remuneraciones de los servidores públicos, desglosando las Percepciones ordinarias y extraordinarias, e incluyendo las erogaciones por concepto de obligaciones de carácter fiscal y de seguridad social inherentes a dichas remuneraciones, y
 
-Las previsiones salariales y económicas para cubrir los incrementos salariales, la creación de plazas y otras medidas económicas de índole laboral. Dichas previsiones serán incluidas en un capítulo específico del Presupuesto de Egresos.
+b) Las previsiones salariales y económicas para cubrir los incrementos salariales, la creación de plazas y otras medidas económicas de índole laboral. Dichas previsiones serán incluidas en un capítulo específico del Presupuesto de Egresos.
 
 ###### Artículo 275-B.
 
@@ -6183,13 +6959,21 @@ Los recursos para cubrir adeudos del ejercicio fiscal anterior, previstos en el 
 
 ###### Artículo 276.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2021*
+*REFORMADO PRIMER PÁRRAFO, P.O. 07 DE DICIEMBRE DE 2026*
 
-Las unidades presupuestales, a más tardar el día treinta de septiembre de cada ejercicio, enviarán a la Secretaría y a la Tesorería Municipal, según corresponda, sus anteproyectos de presupuesto con enfoque a resultados para el ejercicio fiscal siguiente; excepto cuando corresponda a la transmisión del Poder Ejecutivo del Estado será a más tardar el treinta y uno de octubre de ese ejercicio.
+Las unidades presupuestales, a más tardar el día treinta de septiembre de cada ejercicio, enviarán a la Secretaría y a la Tesorería Municipal, según corresponda, sus anteproyectos de presupuesto con enfoque a resultados para el ejercicio fiscal siguiente.
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2008*
 
 Los poderes Legislativo y Judicial y los organismos autónomos con base en las previsiones del ingreso y del gasto acordadas con el Poder Ejecutivo, formularán sus respectivos anteproyectos de presupuesto con enfoque a resultados, respetando los plazos que para este proceso señala este código, a efecto de que se integren al documento que se presentará al Congreso para su análisis y aprobación.
+
+*ADICIONADO, P.O. 07 DE DICIEMBRE DE 2026*
+
+El presupuesto anual del Poder Legislativo no excederá del cero punto setenta por ciento del presupuesto de egresos del Estado. El monto del presupuesto anual del Poder Legislativo únicamente podrá actualizarse conforme a la inflación anual.
+
+*ADICIONADO, P.O. 07 DE DICIEMBRE DE 2026*
+
+No podrán aprobarse ampliaciones presupuestarias, transferencias, reasignaciones, adecuaciones presupuestarias, reclasificaciones administrativas o cualquier otro mecanismo que tenga por objeto incrementar directamente el presupuesto del Poder Legislativo por encima del límite previsto en el párrafo anterior.
 
 ###### Artículo 277.
 
@@ -6219,41 +7003,41 @@ La Comisión actuará durante todo el proceso de planeación, programación, pre
 
 Corresponde a la Comisión el desempeño de las siguientes funciones:
 
-Dictar disposiciones de racionalidad y austeridad, cuidando que las decisiones que se tomen en materia de gasto público y su financiamiento, mantengan congruencia con las directrices marcadas por el Titular del Ejecutivo Estatal;
+I. Dictar disposiciones de racionalidad y austeridad, cuidando que las decisiones que se tomen en materia de gasto público y su financiamiento, mantengan congruencia con las directrices marcadas por el Titular del Ejecutivo Estatal;
 
-Asegurar que las Dependencias y Entidades de la Administración Pública Estatal se ajusten a los criterios generales de gasto y financiamiento que emanen de los presupuestos anuales de ingresos y egresos, así como de las disposiciones dictadas por dicha Comisión;
+II. Asegurar que las Dependencias y Entidades de la Administración Pública Estatal se ajusten a los criterios generales de gasto y financiamiento que emanen de los presupuestos anuales de ingresos y egresos, así como de las disposiciones dictadas por dicha Comisión;
 
 *REFORMADA, P.O. 29 DE NOVIEMBRE DE 2023*
 
-Apoyar los procesos de creación, constitución, organización, funcionamiento, control, desincorporación, disolución, liquidación y extinción de entidades del sector paraestatal, analizando las propuestas que se planteen al respecto;
+III. Apoyar los procesos de creación, constitución, organización, funcionamiento, control, desincorporación, disolución, liquidación y extinción de entidades del sector paraestatal, analizando las propuestas que se planteen al respecto;
 
-Proponer y apoyar los programas y acciones que se orienten al uso eficiente y racional de los recursos públicos;
+IV. Proponer y apoyar los programas y acciones que se orienten al uso eficiente y racional de los recursos públicos;
 
-Coadyuvar a la instrumentación de medidas para lograr un gasto público eficiente;
+V. Coadyuvar a la instrumentación de medidas para lograr un gasto público eficiente;
 
-Analizar el comportamiento del gasto público y su financiamiento para detectar diferencias respecto a lo programado y sugerir las medidas correctivas, así como recomendar los ajustes a los programas anuales de gasto y financiamiento de la Administración Pública Estatal;
+VI. Analizar el comportamiento del gasto público y su financiamiento para detectar diferencias respecto a lo programado y sugerir las medidas correctivas, así como recomendar los ajustes a los programas anuales de gasto y financiamiento de la Administración Pública Estatal;
 
-Intervenir en aquellos asuntos que, por sus implicaciones en los programas de gasto y financiamiento, requieran de la participación de la Comisión; y
+VII. Intervenir en aquellos asuntos que, por sus implicaciones en los programas de gasto y financiamiento, requieran de la participación de la Comisión; y
 
-En materia de deuda pública deberá:
+VIII. En materia de deuda pública deberá:
 
-Evaluar las necesidades y capacidad de endeudamiento del Estado y Municipios;
+a) Evaluar las necesidades y capacidad de endeudamiento del Estado y Municipios;
 
-Evaluar los programas de endeudamiento que presenten las Entidades Paraestatales;
+b) Evaluar los programas de endeudamiento que presenten las Entidades Paraestatales;
 
-Evaluar y opinar respecto de los empréstitos o créditos que se otorguen al Estado o de aquellos que requieran su garantía, la que sólo se otorgará cuando se trate de programas prioritarios señalados en el Plan Estatal de Desarrollo y que sean a la vez inversiones recuperables y no desequilibradoras de las finanzas públicas;
+c) Evaluar y opinar respecto de los empréstitos o créditos que se otorguen al Estado o de aquellos que requieran su garantía, la que sólo se otorgará cuando se trate de programas prioritarios señalados en el Plan Estatal de Desarrollo y que sean a la vez inversiones recuperables y no desequilibradoras de las finanzas públicas;
 
-Dar asesoría a las Entidades Públicas que lo requieran, en materia de Deuda Pública;
+d) Dar asesoría a las Entidades Públicas que lo requieran, en materia de Deuda Pública;
 
-Recabar y mantener información actualizada sobre la solvencia económica y técnica de contratistas y entidades financieras;
+e) Recabar y mantener información actualizada sobre la solvencia económica y técnica de contratistas y entidades financieras;
 
-Coadyuvar en el registro y control de la deuda pública, aportando o solicitando información para tal efecto;
+f) Coadyuvar en el registro y control de la deuda pública, aportando o solicitando información para tal efecto;
 
-Evaluar y opinar en general sobre cualquier operación que se realice en materia de deuda pública y que amerite la afectación directa de los recursos del Estado, o indirecta, al otorgar su aval o garantía a la operación, y
+g) Evaluar y opinar en general sobre cualquier operación que se realice en materia de deuda pública y que amerite la afectación directa de los recursos del Estado, o indirecta, al otorgar su aval o garantía a la operación, y
 
 *REFORMADO, P.O. 30 DE DICIEMBRE DE 2005*
 
-Respetar y apegarse estrictamente a los montos de endeudamiento señalados en el penúltimo párrafo del artículo 101 de la Constitución Política del Estado. Para tales efectos no constituirán deuda pública las obligaciones directas a corto plazo, entendiéndose por éste el que no exceda de 90 días, que se contraigan para solventar necesidades urgentes, saneamiento financiero y posibles contingencias, siempre que su vencimiento y liquidación, se realice en el mismo ejercicio en el cual fueron contratadas, y que su monto neto no exceda del establecido en el mencionado artículo.
+h) Respetar y apegarse estrictamente a los montos de endeudamiento señalados en el penúltimo párrafo del artículo 101 de la Constitución Política del Estado. Para tales efectos no constituirán deuda pública las obligaciones directas a corto plazo, entendiéndose por éste el que no exceda de 90 días, que se contraigan para solventar necesidades urgentes, saneamiento financiero y posibles contingencias, siempre que su vencimiento y liquidación, se realice en el mismo ejercicio en el cual fueron contratadas, y que su monto neto no exceda del establecido en el mencionado artículo.
 
 ###### Artículo 282.
 
@@ -6267,19 +7051,19 @@ La Comisión estará integrada por las personas titulares de la Oficialía Mayor
 
 La Comisión estará orgánicamente estructurada de la manera siguiente:
 
-Presidencia, estará a cargo de la persona titular de la Secretaría, quien preferentemente designará como suplente a quien funja como titular de la Dirección de Presupuesto de la Secretaría;
+I. Presidencia, estará a cargo de la persona titular de la Secretaría, quien preferentemente designará como suplente a quien funja como titular de la Dirección de Presupuesto de la Secretaría;
 
-Secretaría, que ocupará la persona titular de la Oficialía Mayor de Gobierno;
+II. Secretaría, que ocupará la persona titular de la Oficialía Mayor de Gobierno;
 
-Tres vocalías que serán las personas titulares de la:
+III. Tres vocalías que serán las personas titulares de la:
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Secretaría Anticorrupción y Buen Gobierno;
+a) Secretaría Anticorrupción y Buen Gobierno;
 
-Coordinación General de Planeación e Inversión, e
+b) Coordinación General de Planeación e Inversión, e
 
-Consejería Jurídica del Ejecutivo del Estado.
+c) Consejería Jurídica del Ejecutivo del Estado.
 
 En los casos que así lo requieran los asuntos a tratar, las personas titulares de las dependencias y entidades de la administración pública estatal podrán ser invitadas a participar en las sesiones de la Comisión para apoyar los análisis y soluciones que se planteen en la misma.
 
@@ -6291,43 +7075,43 @@ Las personas invitadas tendrán derecho a voz, pero no a voto.
 
 Quienes integran la Comisión tendrán las atribuciones siguientes:
 
-Presidencia:
+I. Presidencia:
 
-Convocar y presidir las sesiones;
+a) Convocar y presidir las sesiones;
 
-Dirigir y moderar los debates durante las sesiones;
+b) Dirigir y moderar los debates durante las sesiones;
 
-Informar a la persona titular del Ejecutivo las resoluciones y recomendaciones aprobadas; e
+c) Informar a la persona titular del Ejecutivo las resoluciones y recomendaciones aprobadas; e
 
-Citar a reuniones extraordinarias cuando así se ajuste.
+d) Citar a reuniones extraordinarias cuando así se ajuste.
 
-Secretaría de la Comisión:
+II. Secretaría de la Comisión:
 
-Propiciar la comunicación permanente entre la Comisión y dependencias y entidades de la administración pública;
+a) Propiciar la comunicación permanente entre la Comisión y dependencias y entidades de la administración pública;
 
-Apoyar a la Presidencia, en el cumplimiento de los acuerdos que emita la Comisión;
+b) Apoyar a la Presidencia, en el cumplimiento de los acuerdos que emita la Comisión;
 
-Apoyar los trabajos de la Comisión;
+c) Apoyar los trabajos de la Comisión;
 
-Formular las actas de las sesiones y establecer el registro y seguimiento de los acuerdos que en ellas se adopten; e
+d) Formular las actas de las sesiones y establecer el registro y seguimiento de los acuerdos que en ellas se adopten; e
 
-Cuidar que la documentación correspondiente a los asuntos a tratar en las sesiones, sea entregada a sus miembros con una antelación no menor de tres días hábiles al día de la sesión.
+e) Cuidar que la documentación correspondiente a los asuntos a tratar en las sesiones, sea entregada a sus miembros con una antelación no menor de tres días hábiles al día de la sesión.
 
 (F. DE E., P.O. 12 DE ABRIL DE 2024)
 
-Vocalías:
+III. Vocalías:
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Secretaría Anticorrupción y Buen Gobierno. Dar seguimiento en los procesos de la aplicación del presupuesto asignado, así como, en los actos de entrega recepción del despacho de personas titulares de dependencias y entidades, del personal servidor público de mandos medios y de aquellos que por la naturaleza de las funciones que realicen indique la Secretaría, en términos de la Ley Orgánica de la Administración Pública del Estado de Tlaxcala.
+a) Secretaría Anticorrupción y Buen Gobierno. Dar seguimiento en los procesos de la aplicación del presupuesto asignado, así como, en los actos de entrega recepción del despacho de personas titulares de dependencias y entidades, del personal servidor público de mandos medios y de aquellos que por la naturaleza de las funciones que realicen indique la Secretaría, en términos de la Ley Orgánica de la Administración Pública del Estado de Tlaxcala.
 
-Coordinación General de Planeación e Inversión:
+b) Coordinación General de Planeación e Inversión:
 
 1\. Examinar la congruencia entre las políticas de gasto y financiamiento con lo establecido en el Plan Estatal de Desarrollo, y
 
 2\. Verificar la congruencia entre las políticas de gasto y financiamiento y los programas implementados por las dependencias de la administración pública y se apeguen a lo establecido en el Plan Estatal de Desarrollo.
 
-Consejería Jurídica del Ejecutivo:
+c) Consejería Jurídica del Ejecutivo:
 
 1\. Brindar asesoría y apoyo técnico jurídico, y
 
@@ -6335,21 +7119,21 @@ Consejería Jurídica del Ejecutivo:
 
 (F. DE E., P.O. 12 DE ABRIL DE 2024)
 
-Además tendrán las atribuciones comunes siguientes:
+IV. Además tendrán las atribuciones comunes siguientes:
 
-Asistir a las sesiones cuando se emita convocatoria;
+a) Asistir a las sesiones cuando se emita convocatoria;
 
 (F. DE E., P.O. 12 DE ABRIL DE 2024)
 
-Elaborar estudios y proyectos en el ámbito de su competencia, cuya instrumentación, una vez aprobados, será de su responsabilidad;
+b) Elaborar estudios y proyectos en el ámbito de su competencia, cuya instrumentación, una vez aprobados, será de su responsabilidad;
 
-Presentar la información necesaria para la evaluación de los asuntos de su competencia;
+c) Presentar la información necesaria para la evaluación de los asuntos de su competencia;
 
-Dictar a las instancias responsables las medidas para resolver los asuntos que sean sometidos a la consideración de la Comisión;
+d) Dictar a las instancias responsables las medidas para resolver los asuntos que sean sometidos a la consideración de la Comisión;
 
-Emitir su opinión, y en su caso su conformidad, respecto de los asuntos tratados en las sesiones; e
+e) Emitir su opinión, y en su caso su conformidad, respecto de los asuntos tratados en las sesiones; e
 
-Designar, por acuerdo de quienes integren la Comisión, al personal servidor público capacitado para la integración de las subcomisiones, comités técnicos y grupos de trabajo, que en su caso se establezcan.
+f) Designar, por acuerdo de quienes integren la Comisión, al personal servidor público capacitado para la integración de las subcomisiones, comités técnicos y grupos de trabajo, que en su caso se establezcan.
 
 ##### Sección Cuarta · Iniciativa, Discusión y Aprobación del Presupuesto de Egresos
 
@@ -6377,17 +7161,17 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE A
 
 *REFORMADA, P.O. 23 DE DICIEMBRE DE 2008*
 
-Descripción clara de los programas-proyectos, en los que se señalen objetivos estratégicos, metas, costos y unidades responsables de su ejecución;
+I. Descripción clara de los programas-proyectos, en los que se señalen objetivos estratégicos, metas, costos y unidades responsables de su ejecución;
 
-Explicación y justificación de los programas sectoriales, institucionales, regionales y especiales, que considere el proyecto;
+II. Explicación y justificación de los programas sectoriales, institucionales, regionales y especiales, que considere el proyecto;
 
-Estimación total de los ingresos señalados en la iniciativa de la Ley de Ingresos que sustente al presupuesto;
+III. Estimación total de los ingresos señalados en la iniciativa de la Ley de Ingresos que sustente al presupuesto;
 
-Previsiones de egresos destinados para cada capítulo de gasto público;
+IV. Previsiones de egresos destinados para cada capítulo de gasto público;
 
-Una exposición de la situación hacendaría estatal o municipal de que se trate, durante el último ejercicio, el periodo que haya transcurrido del corriente y respecto a las condiciones previstas para el próximo, y
+V. Una exposición de la situación hacendaría estatal o municipal de que se trate, durante el último ejercicio, el periodo que haya transcurrido del corriente y respecto a las condiciones previstas para el próximo, y
 
-Los demás informes financieros y datos estadísticos que resulte conveniente agregar, para la mejor comprensión de su política hacendaría y de los objetivos de cada uno de los programas.
+VI. Los demás informes financieros y datos estadísticos que resulte conveniente agregar, para la mejor comprensión de su política hacendaría y de los objetivos de cada uno de los programas.
 
 ##### Sección Quinta · Ejecución del Presupuesto
 
@@ -6401,13 +7185,13 @@ Ningún gasto podrá efectuarse sin que exista partida específica en el presupu
 
 Una vez aprobado el Presupuesto de Egresos las unidades presupuestales deberán observar las disposiciones siguientes:
 
-Sólo podrán comprometer recursos con cargo al presupuesto autorizado, contando previamente con la suficiencia presupuestaria, identificando la fuente de ingresos;
+I. Sólo podrán comprometer recursos con cargo al presupuesto autorizado, contando previamente con la suficiencia presupuestaria, identificando la fuente de ingresos;
 
-Podrán realizar erogaciones adicionales a las aprobadas en el Presupuesto de Egresos con cargo a los Ingresos excedentes que obtengan y con la autorización previa de la Secretaría, Tesorería o su equivalente;
+II. Podrán realizar erogaciones adicionales a las aprobadas en el Presupuesto de Egresos con cargo a los Ingresos excedentes que obtengan y con la autorización previa de la Secretaría, Tesorería o su equivalente;
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2021*
 
-Previo al ejercicio o contratación de cualquier programa o proyecto de inversión cuyo monto rebase el equivalente a 10 millones de Unidades de Inversión, deberá realizarse un análisis costo y beneficio, en donde se muestre que dichos programas y proyectos son susceptibles de generar, en cada caso, un beneficio social neto bajo supuestos razonables. Dicho análisis no se requerirá en el caso del gasto de inversión que se destine a la atención prioritaria de desastres naturales declarados en los términos de la Ley General de Protección Civil. De igual forma, no se requerirá realizar un análisis costo y beneficio, cuando el gasto de inversión se destine a la atención prioritaria de desastres naturales y sea financiado con ingresos de libre disposición.
+III. Previo al ejercicio o contratación de cualquier programa o proyecto de inversión cuyo monto rebase el equivalente a 10 millones de Unidades de Inversión, deberá realizarse un análisis costo y beneficio, en donde se muestre que dichos programas y proyectos son susceptibles de generar, en cada caso, un beneficio social neto bajo supuestos razonables. Dicho análisis no se requerirá en el caso del gasto de inversión que se destine a la atención prioritaria de desastres naturales declarados en los términos de la Ley General de Protección Civil. De igual forma, no se requerirá realizar un análisis costo y beneficio, cuando el gasto de inversión se destine a la atención prioritaria de desastres naturales y sea financiado con ingresos de libre disposición.
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2021*
 
@@ -6419,19 +7203,19 @@ Tratándose de proyectos de Inversión pública productiva que se pretendan cont
 
 Dichas evaluaciones deberán ser públicas a través de las páginas oficiales de Internet de la Secretaría o Tesorería;
 
-Sólo procederá hacer pagos con base en el Presupuesto de Egresos autorizado, y por los conceptos efectivamente devengados, siempre que se hubieren registrado y contabilizado debida y oportunamente las operaciones consideradas en éste;
+IV. Sólo procederá hacer pagos con base en el Presupuesto de Egresos autorizado, y por los conceptos efectivamente devengados, siempre que se hubieren registrado y contabilizado debida y oportunamente las operaciones consideradas en éste;
 
-La asignación global de servicios personales aprobada originalmente en el Presupuesto de Egresos no podrá incrementarse durante el ejercicio fiscal. Lo anterior, exceptuando el pago de sentencias laborales definitivas emitidas por la autoridad competente;
+V. La asignación global de servicios personales aprobada originalmente en el Presupuesto de Egresos no podrá incrementarse durante el ejercicio fiscal. Lo anterior, exceptuando el pago de sentencias laborales definitivas emitidas por la autoridad competente;
 
-Las unidades presupuestales deberán tomar medidas para racionalizar el Gasto corriente.
+VI. Las unidades presupuestales deberán tomar medidas para racionalizar el Gasto corriente.
 
 Los ahorros y economías generados como resultado de la aplicación de dichas medidas, así como los ahorros presupuestarios y las economías que resulten por concepto de un costo financiero de la Deuda Pública menor al presupuestado, deberán destinarse en primer lugar a corregir desviaciones del Balance presupuestario de recursos disponibles negativo, y en segundo lugar a los programas prioritarios del Estado o del Municipio, según sea el caso;
 
-En materia de subsidios se deberá identificar la población objetivo, el propósito o destino principal y la temporalidad de su otorgamiento. Los mecanismos de distribución, operación y administración de los subsidios deberán garantizar que los recursos se entreguen a la población objetivo y reduzcan los gastos administrativos del programa correspondiente.
+VII. En materia de subsidios se deberá identificar la población objetivo, el propósito o destino principal y la temporalidad de su otorgamiento. Los mecanismos de distribución, operación y administración de los subsidios deberán garantizar que los recursos se entreguen a la población objetivo y reduzcan los gastos administrativos del programa correspondiente.
 
 La información señalada en el párrafo anterior deberá hacerse pública a través de las páginas oficiales de Internet de la Secretaría o Tesorería, y
 
-Una vez concluida la vigencia del Presupuesto de Egresos, sólo procederá realizar pagos con base en dicho presupuesto, por los conceptos efectivamente devengados en el año que corresponda y que se hubieren registrado en el informe de cuentas por pagar y que integran el pasivo circulante al cierre del ejercicio. En el caso de las Transferencias federales etiquetadas se estará a lo dispuesto en el artículo 292-A de este Código.
+VIII. Una vez concluida la vigencia del Presupuesto de Egresos, sólo procederá realizar pagos con base en dicho presupuesto, por los conceptos efectivamente devengados en el año que corresponda y que se hubieren registrado en el informe de cuentas por pagar y que integran el pasivo circulante al cierre del ejercicio. En el caso de las Transferencias federales etiquetadas se estará a lo dispuesto en el artículo 292-A de este Código.
 
 ###### Artículo 289.
 
@@ -6473,15 +7257,15 @@ La Secretaría o las tesorerías, en el ámbito de su competencia, podrán suspe
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-Cuando no envíen la información que le sea requerida, en relación con la ejecución de sus programas y presupuestos;
+I. Cuando no envíen la información que le sea requerida, en relación con la ejecución de sus programas y presupuestos;
 
-Cuando se detecte incumplimiento de metas o programas establecidos o desviaciones en su ejecución o en la aplicación de los recursos asignados;
+II. Cuando se detecte incumplimiento de metas o programas establecidos o desviaciones en su ejecución o en la aplicación de los recursos asignados;
 
-Cuando incumplan con las disposiciones que emita la Secretaría o la Tesorería, en relación con el manejo de sus disponibilidades presupuestales, así como para la comprobación;
+III. Cuando incumplan con las disposiciones que emita la Secretaría o la Tesorería, en relación con el manejo de sus disponibilidades presupuestales, así como para la comprobación;
 
-Cuando, en el caso de transferencias y aportaciones autorizadas, omitan remitir los informes programático presupuestales en los términos y plazos establecidos, y
+IV. Cuando, en el caso de transferencias y aportaciones autorizadas, omitan remitir los informes programático presupuestales en los términos y plazos establecidos, y
 
-Cuando no ejerzan sus presupuestos de conformidad con las disposiciones aplicables.
+V. Cuando no ejerzan sus presupuestos de conformidad con las disposiciones aplicables.
 
 Independientemente de lo anterior, la unidad presupuestal de que se trate y los servidores públicos que resulten responsables, están obligados a realizar el reintegro de los recursos que no hubiesen sido aplicados o comprobados correctamente, independientemente de las sanciones previstas en la ley aplicable en la materia.
 
@@ -6489,17 +7273,17 @@ Independientemente de lo anterior, la unidad presupuestal de que se trate y los 
 
 Las dependencias y entidades, y las demás unidades presupuestales a que refiere éste código, en el pago de servicios personales, observarán las disposiciones siguientes:
 
-Ajustarse al número de plazas o empleos consignados en sus presupuestos aprobados;
+I. Ajustarse al número de plazas o empleos consignados en sus presupuestos aprobados;
 
-Apegarse a las necesidades de personal que estrictamente requiera el desarrollo de sus programas aprobados;
+II. Apegarse a las necesidades de personal que estrictamente requiera el desarrollo de sus programas aprobados;
 
-Tratándose de personal que desempeñe otro empleo, cargo, o comisión, remunerado por la Federación, el Estado o los municipios, se requerirá obtener previamente a la designación, nombramiento o contratación, declaración sobre la compatibilidad de los mismos;
+III. Tratándose de personal que desempeñe otro empleo, cargo, o comisión, remunerado por la Federación, el Estado o los municipios, se requerirá obtener previamente a la designación, nombramiento o contratación, declaración sobre la compatibilidad de los mismos;
 
-La correspondiente asignación de remuneraciones, sueldos y honorarios se realizará de conformidad con los catálogos, tabuladores, cuotas y tarifas que establezca el Presupuesto de Egresos respectivo, el cual no podrá establecer para niveles o categorías similares, remuneraciones distintas entre unidades presupuestales, ni aprobarse en disposiciones distintas al Presupuesto de Egresos, y
+IV. La correspondiente asignación de remuneraciones, sueldos y honorarios se realizará de conformidad con los catálogos, tabuladores, cuotas y tarifas que establezca el Presupuesto de Egresos respectivo, el cual no podrá establecer para niveles o categorías similares, remuneraciones distintas entre unidades presupuestales, ni aprobarse en disposiciones distintas al Presupuesto de Egresos, y
 
 *REFORMADA, P.O. 16 DE NOVIEMBRE DE 2016*
 
-Llevar un sistema de registro de su personal con base en el nombramiento, filiación y las normas que dicte la unidad administrativa a quien corresponda la administración de recursos humanos en la unidad presupuestal de que se trate.
+V. Llevar un sistema de registro de su personal con base en el nombramiento, filiación y las normas que dicte la unidad administrativa a quien corresponda la administración de recursos humanos en la unidad presupuestal de que se trate.
 
 *ADICIONADO, P.O. 16 DE NOVIEMBRE DE 2016*
 
@@ -6541,21 +7325,21 @@ Los recursos excedentes que reciban los poderes Ejecutivo, Legislativo, Judicial
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-Para la amortización anticipada de la Deuda Pública, el pago de adeudos de ejercicios fiscales anteriores, pasivos circulantes y otras obligaciones, en cuyos contratos se haya pactado el pago anticipado sin incurrir en penalidades y representen una disminución del saldo registrado en la cuenta pública del cierre del ejercicio inmediato anterior, así como el pago de sentencias definitivas emitidas por la autoridad competente, la aportación a fondos para desastres naturales y de pensiones, conforme a lo siguiente:
+I. Para la amortización anticipada de la Deuda Pública, el pago de adeudos de ejercicios fiscales anteriores, pasivos circulantes y otras obligaciones, en cuyos contratos se haya pactado el pago anticipado sin incurrir en penalidades y representen una disminución del saldo registrado en la cuenta pública del cierre del ejercicio inmediato anterior, así como el pago de sentencias definitivas emitidas por la autoridad competente, la aportación a fondos para desastres naturales y de pensiones, conforme a lo siguiente:
 
 *ADICIONADO, P.O. 22 DE DICIEMBRE DE 2021*
 
-Cuando la Entidad Federativa se clasifique en un nivel de endeudamiento elevado, de acuerdo al Sistema de Alertas, cuando menos el 50 por ciento;
+a) Cuando la Entidad Federativa se clasifique en un nivel de endeudamiento elevado, de acuerdo al Sistema de Alertas, cuando menos el 50 por ciento;
 
 *ADICIONADO, P.O. 22 DE DICIEMBRE DE 2021*
 
-Cuando la Entidad Federativa se clasifique en un nivel de endeudamiento en observación, de acuerdo al Sistema de Alertas, cuando menos el 30 por ciento, y
+b) Cuando la Entidad Federativa se clasifique en un nivel de endeudamiento en observación, de acuerdo al Sistema de Alertas, cuando menos el 30 por ciento, y
 
-En su caso, el remanente para:
+II. En su caso, el remanente para:
 
-Inversión pública productiva, a través del Fondo de Inversión Pública Productiva Estatal o Municipal, según sea el caso, con el fin de que los recursos correspondientes se ejerzan a más tardar en el ejercicio inmediato siguiente, e
+a) Inversión pública productiva, a través del Fondo de Inversión Pública Productiva Estatal o Municipal, según sea el caso, con el fin de que los recursos correspondientes se ejerzan a más tardar en el ejercicio inmediato siguiente, e
 
-El Fondo de Compensación Estatal o Municipal, según sea el caso, que tiene por objeto compensar la caída de Ingresos de libre disposición de ejercicios subsecuentes.
+b) El Fondo de Compensación Estatal o Municipal, según sea el caso, que tiene por objeto compensar la caída de Ingresos de libre disposición de ejercicios subsecuentes.
 
 Los Ingresos excedentes podrán destinarse a los rubros mencionados en el presente artículo, sin limitación alguna, siempre y cuando el Estado se clasifique en un nivel de endeudamiento sostenible de acuerdo al Sistema de Alertas.
 
@@ -6587,11 +7371,11 @@ Asimismo, si el Estado percibe menores recursos en el transcurso del año por di
 
 En los casos en que se presente una disminución no prevista de los ingresos, la Secretaría y las tesorerías, con la finalidad de cumplir con el principio de sostenibilidad del Balance presupuestario y del Balance presupuestario de recursos disponibles, determinarán los diferimientos, reducciones, modificaciones o cancelación de las asignaciones presupuéstales originalmente aprobadas en el Presupuesto de Egresos, cuidando de no afectar los programas considerados prioritarios, debiendo comunicarlo al Congreso del Estado mediante la presentación de la cuenta pública o al Ayuntamiento, según corresponda, y aplicando los ajustes en los rubros de gasto en el siguiente orden:
 
-Gastos de comunicación social;
+I. Gastos de comunicación social;
 
-Gasto corriente que no constituya un subsidio entregado directamente a la población; en términos de lo dispuesto por el artículo 288, fracción VII del presente, y
+II. Gasto corriente que no constituya un subsidio entregado directamente a la población; en términos de lo dispuesto por el artículo 288, fracción VII del presente, y
 
-Gasto en servicios personales, prioritariamente las erogaciones por concepto de Percepciones extraordinarias.
+III. Gasto en servicios personales, prioritariamente las erogaciones por concepto de Percepciones extraordinarias.
 
 En caso de que los ajustes anteriores no sean suficientes para compensar la disminución de ingresos, podrán realizarse ajustes en otros conceptos de gasto, siempre y cuando se procure no afectar los programas sociales.
 
@@ -6657,9 +7441,9 @@ Las dependencias y entidades del poder Ejecutivo; los poderes Legislativo y Judi
 
 Son objetivos de la contabilidad gubernamental:
 
-Registrar contable y presupuestalmente los ingresos y los egresos públicos, y las operaciones financieras, y
+I. Registrar contable y presupuestalmente los ingresos y los egresos públicos, y las operaciones financieras, y
 
-Informar sobre la aplicación de los fondos públicos, para la evaluación de las acciones de gobierno, la planeación y programación de la gestión pública y para la integración de la cuenta pública.
+II. Informar sobre la aplicación de los fondos públicos, para la evaluación de las acciones de gobierno, la planeación y programación de la gestión pública y para la integración de la cuenta pública.
 
 ###### Artículo 309.
 
@@ -6727,67 +7511,67 @@ No se impondrán sanciones cuando se cumplan de manera espontánea las obligacio
 
 Se considerará que el cumplimiento no es espontáneo cuando:
 
-La omisión sea descubierta por las autoridades fiscales;
+I. La omisión sea descubierta por las autoridades fiscales;
 
-La omisión haya sido corregida por el contribuyente después de que las autoridades fiscales hubieren notificado una orden de visita domiciliaria, o haya mediado requerimiento, notificación o cualquier otra gestión escrita notificada por las mismas, tendientes a la comprobación del cumplimiento de disposiciones fiscales, y
+II. La omisión haya sido corregida por el contribuyente después de que las autoridades fiscales hubieren notificado una orden de visita domiciliaria, o haya mediado requerimiento, notificación o cualquier otra gestión escrita notificada por las mismas, tendientes a la comprobación del cumplimiento de disposiciones fiscales, y
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
+III. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
 
 ###### Artículo 316.
 
 La autoridad fiscal, al imponer las sanciones por infracciones a las disposiciones fiscales, emitirá resolución debidamente fundada y motivada, en la cual deberá considerar:
 
-(DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
+I. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
 
-La gravedad de la infracción;
+II. La gravedad de la infracción;
 
-La condición socioeconómica del infractor, y
+III. La condición socioeconómica del infractor, y
 
-La reincidencia.
+IV. La reincidencia.
 
 ###### Artículo 317.
 
 Para efectos del artículo anterior, se considerará como agravantes, las siguientes:
 
-El hecho de que el infractor sea reincidente. Se da la reincidencia cuando:
+I. El hecho de que el infractor sea reincidente. Se da la reincidencia cuando:
 
-Tratándose de infracciones que tengan como consecuencia la omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia, y
+a) Tratándose de infracciones que tengan como consecuencia la omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción que tenga esa consecuencia, y
 
-Tratándose de infracciones que no impliquen la omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción establecida en este código.
+b) Tratándose de infracciones que no impliquen la omisión en el pago de contribuciones, la segunda o posteriores veces que se sancione al infractor por la comisión de una infracción establecida en este código.
 
-También será agravante en la comisión de una infracción, cuando se dé cualquiera de los supuestos siguientes:
+II. También será agravante en la comisión de una infracción, cuando se dé cualquiera de los supuestos siguientes:
 
-Que se haga uso de documentos falsos, o en los que se hagan constar operaciones inexistentes;
+a) Que se haga uso de documentos falsos, o en los que se hagan constar operaciones inexistentes;
 
-Que se utilicen, sin derecho a ello, documentos expedidos a nombre de un tercero para deducir su importe al calcular las contribuciones;
+b) Que se utilicen, sin derecho a ello, documentos expedidos a nombre de un tercero para deducir su importe al calcular las contribuciones;
 
-Que se lleven dos o más sistemas de contabilidad con distinto contenido;
+c) Que se lleven dos o más sistemas de contabilidad con distinto contenido;
 
-Que se lleven dos o más libros sociales similares con distinto contenido, y
+d) Que se lleven dos o más libros sociales similares con distinto contenido, y
 
-Que se destruya, ordene o permita la destrucción total o parcial de la contabilidad.
+e) Que se destruya, ordene o permita la destrucción total o parcial de la contabilidad.
 
-Igualmente es agravante, el que la comisión de la infracción sea en forma continuada, y
+III. Igualmente es agravante, el que la comisión de la infracción sea en forma continuada, y
 
-Cuando por un solo acto u omisión se infrinjan diversas disposiciones fiscales.
+IV. Cuando por un solo acto u omisión se infrinjan diversas disposiciones fiscales.
 
 ###### Artículo 318.
 
 Cuando la comisión de una o varias infracciones origine la omisión total o parcial en el pago de contribuciones, y dicha omisión haya sido corregida por el contribuyente después de que las autoridades fiscales hubieran notificado una orden de visita domiciliaria, haya mediado requerimiento o cualquier otra gestión notificada por las mismas, tendientes a la comprobación del cumplimiento de las disposiciones fiscales, se aplicarán las siguientes multas:
 
-El 50 por ciento de las contribuciones omitidas, actualizadas, cuando el infractor las pague junto con sus accesorios antes de la notificación de la resolución que determine el monto de la contribución que omitió, y
+I. El 50 por ciento de las contribuciones omitidas, actualizadas, cuando el infractor las pague junto con sus accesorios antes de la notificación de la resolución que determine el monto de la contribución que omitió, y
 
-Del 70 al 100 por ciento de las contribuciones omitidas actualizadas en los demás casos;
+II. Del 70 al 100 por ciento de las contribuciones omitidas actualizadas en los demás casos;
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA EL CÓDIGO.
 
 *ADICIONADA, P.O. 7 DE DICIEMBRE DE 2009*
 
-Los contribuyentes que corrijan en forma total y satisfactoria su situación fiscal, después de iniciadas las facultades de comprobación y antes de que se emita la resolución que determine el crédito fiscal, tendrán derecho a una reducción del 30 % sobre las multas impuestas por infracciones establecidas en el artículo 320 de este código.
+III. Los contribuyentes que corrijan en forma total y satisfactoria su situación fiscal, después de iniciadas las facultades de comprobación y antes de que se emita la resolución que determine el crédito fiscal, tendrán derecho a una reducción del 30 % sobre las multas impuestas por infracciones establecidas en el artículo 320 de este código.
 
 *ADICIONADO, P.O. 22 DE DICIEMBRE DE 2021*
 
-Los contribuyentes que corrijan en forma total y satisfactoria su situación fiscal, después de iniciadas las facultades de comprobación y hasta antes de que se emita la resolución que determine el crédito fiscal, tendrán derecho a una reducción del 40%, sobre la multa impuesta por la omisión en el pago de contribuciones, establecida en la fracción I de este artículo.
+IV. Los contribuyentes que corrijan en forma total y satisfactoria su situación fiscal, después de iniciadas las facultades de comprobación y hasta antes de que se emita la resolución que determine el crédito fiscal, tendrán derecho a una reducción del 40%, sobre la multa impuesta por la omisión en el pago de contribuciones, establecida en la fracción I de este artículo.
 
 Si las autoridades fiscales determinan contribuciones omitidas mayores que las consideradas por el contribuyente para calcular la multa en los términos de la fracción I de este artículo, aplicarán el por ciento que corresponda en los términos de la fracción II sobre el remanente no pagado de las contribuciones.
 
@@ -6807,143 +7591,143 @@ No se impondrá sanción alguna cuando el infractor demuestre o la autoridad apr
 
 Son infracciones relacionadas con la obligación de pago de las contribuciones, así como de la presentación de declaraciones, solicitudes, avisos y otros documentos señalados en el presente código, las que se describen a continuación, seguidas de la sanción correspondiente a cada una de ellas, expresada en multa equivalente a la UMA:
 
-No cumplir con las obligaciones que señala este código, respecto de:
+I. No cumplir con las obligaciones que señala este código, respecto de:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Solicitar su inscripción o cambio de situación fiscal en el registro estatal o municipal de contribuyentes, o fuera de los plazos señalados en este Código, multa de 10 a 30 UMA;
+a) Solicitar su inscripción o cambio de situación fiscal en el registro estatal o municipal de contribuyentes, o fuera de los plazos señalados en este Código, multa de 10 a 30 UMA;
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Citar la clave del registro estatal o municipal de contribuyentes o utilizar alguna clave no asignada por la autoridad fiscal en las declaraciones, avisos, solicitudes y demás documentos que presenten ante las citadas autoridades, cuando se esté obligado conforme a este Código, multa de 3 a 10 UMA, e (sic)
+b) Citar la clave del registro estatal o municipal de contribuyentes o utilizar alguna clave no asignada por la autoridad fiscal en las declaraciones, avisos, solicitudes y demás documentos que presenten ante las citadas autoridades, cuando se esté obligado conforme a este Código, multa de 3 a 10 UMA, e (sic)
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Señalar un domicilio fiscal distinto del que corresponda de conformidad con este Código, multa de 10 a 30 UMA.
+c) Señalar un domicilio fiscal distinto del que corresponda de conformidad con este Código, multa de 10 a 30 UMA.
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Obtener o usar más de un número de registro para el cumplimiento de sus obligaciones, multa de 10 a 50 UMA;
+II. Obtener o usar más de un número de registro para el cumplimiento de sus obligaciones, multa de 10 a 50 UMA;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Utilizar interpósita persona para manifestar negociaciones propias o para percibir ingresos gravables, dejando de pagar total o parcialmente los impuestos correspondientes, multa de 10 a 50 UMA;
+III. Utilizar interpósita persona para manifestar negociaciones propias o para percibir ingresos gravables, dejando de pagar total o parcialmente los impuestos correspondientes, multa de 10 a 50 UMA;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Llevar doble juego de libros, no llevar los registros contables que establezcan las disposiciones fiscales o llevarlos en forma distinta a la señalada en este código, no hacer los asientos correspondientes o no hacerlos en forma completa o hacerlos en forma extemporánea, multa de 12 a 52 UMA;
+IV. Llevar doble juego de libros, no llevar los registros contables que establezcan las disposiciones fiscales o llevarlos en forma distinta a la señalada en este código, no hacer los asientos correspondientes o no hacerlos en forma completa o hacerlos en forma extemporánea, multa de 12 a 52 UMA;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Alterar su contabilidad, con anotaciones, asientos, cuentas, nombres, cantidades, o datos falsos; modificar, raspar, o tachar en perjuicio de la hacienda pública estatal o municipal cualquier anotación asiento de constancia hecha en la contabilidad, mandar o consentir que se hagan alteraciones raspaduras o enmendaduras, se sancionará con multa de hasta un tanto de la contribución omitida, si se puede determinar ésta o en caso contrario de 20 a 80 UMA;
+V. Alterar su contabilidad, con anotaciones, asientos, cuentas, nombres, cantidades, o datos falsos; modificar, raspar, o tachar en perjuicio de la hacienda pública estatal o municipal cualquier anotación asiento de constancia hecha en la contabilidad, mandar o consentir que se hagan alteraciones raspaduras o enmendaduras, se sancionará con multa de hasta un tanto de la contribución omitida, si se puede determinar ésta o en caso contrario de 20 a 80 UMA;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Destruir o inutilizar los registros contables cuando no haya transcurrido el plazo durante el cual conforme a este código se deban conservar, multa de 20 a 80 UMA;
+VI. Destruir o inutilizar los registros contables cuando no haya transcurrido el plazo durante el cual conforme a este código se deban conservar, multa de 20 a 80 UMA;
 
-Faltar a la obligación de expedir o no entregar comprobantes o cualquier otro documento que señale este código, multa de cinco a diez veces el importe del comprobante no expedido;
+VII. Faltar a la obligación de expedir o no entregar comprobantes o cualquier otro documento que señale este código, multa de cinco a diez veces el importe del comprobante no expedido;
 
 *REFORMADA, P.O. 29 DE NOVIEMBRE DE 2023*
 
-No presentar en los plazos señalados en este código los avisos, declaraciones, pagos de contribuciones, solicitudes o documentos en general que exija este ordenamiento, o presentarlos a requerimiento de las autoridades, multa de 30 a 50 UMA.
+VIII. No presentar en los plazos señalados en este código los avisos, declaraciones, pagos de contribuciones, solicitudes o documentos en general que exija este ordenamiento, o presentarlos a requerimiento de las autoridades, multa de 30 a 50 UMA.
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-No proporcionar, comprobar o aclarar los informes, copias, datos, libros, o documentos en general, relacionados con el cumplimiento de las obligaciones fiscales, cuando las autoridades fiscales lo soliciten, multa de 10 a 30 UMA;
+IX. No proporcionar, comprobar o aclarar los informes, copias, datos, libros, o documentos en general, relacionados con el cumplimiento de las obligaciones fiscales, cuando las autoridades fiscales lo soliciten, multa de 10 a 30 UMA;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-Presentar las declaraciones, solicitudes, los avisos y documentos a que se refieren las fracciones anteriores en forma incompleta, con errores o en forma distinta a la señalada en este código, que traigan consigo la evasión fiscal, multa de 20 a 60 UMA, cuando no pueda precisarse el monto de la contribución omitida; en caso contrario será otro tanto de la misma;
+X. Presentar las declaraciones, solicitudes, los avisos y documentos a que se refieren las fracciones anteriores en forma incompleta, con errores o en forma distinta a la señalada en este código, que traigan consigo la evasión fiscal, multa de 20 a 60 UMA, cuando no pueda precisarse el monto de la contribución omitida; en caso contrario será otro tanto de la misma;
 
-Presentar avisos, declaraciones, solicitudes, datos, informes, libros y documentos en general, que presenten alteraciones o se encuentren falsificadas, la multa será la misma que la establecida en la fracción anterior;
-
-*REFORMADA, P.O. 21 DE JUNIO DE 2021*
-
-No pagar en forma total o parcial las contribuciones dentro de los plazos señalados por las autoridades fiscales, multa de 10 a 30 UMA;
+XI. Presentar avisos, declaraciones, solicitudes, datos, informes, libros y documentos en general, que presenten alteraciones o se encuentren falsificadas, la multa será la misma que la establecida en la fracción anterior;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Traficar con los documentos o comprobantes del cumplimiento de las obligaciones fiscales o hacer uso ilegal de ellos, multa de 20 a 60 UMA;
+XII. No pagar en forma total o parcial las contribuciones dentro de los plazos señalados por las autoridades fiscales, multa de 10 a 30 UMA;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Resistirse por cualquier medio a las visitas en el domicilio fiscal o no proporcionar los datos, informes, documentos, registros, y en general los elementos necesarios para la práctica de la visita, multa de 20 a 100 UMA;
+XIII. Traficar con los documentos o comprobantes del cumplimiento de las obligaciones fiscales o hacer uso ilegal de ellos, multa de 20 a 60 UMA;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-No conservar los documentos y registros contables que se les entreguen en calidad de depósito por los visitadores al estarse practicando visitas de inspección y verificación, multa de 20 a 100 UMA;
+XIV. Resistirse por cualquier medio a las visitas en el domicilio fiscal o no proporcionar los datos, informes, documentos, registros, y en general los elementos necesarios para la práctica de la visita, multa de 20 a 100 UMA;
 
-No obtengan y refrenden la licencia a que se refiere el artículo 155 de este código serán sancionadas independientemente de que se exija el pago de dichos derechos, de la siguiente manera:
+*REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-*REFORMADO, P.O. 21 DE JUNIO DE 2021*
+XV. No conservar los documentos y registros contables que se les entreguen en calidad de depósito por los visitadores al estarse practicando visitas de inspección y verificación, multa de 20 a 100 UMA;
 
-Por expender bebidas alcohólicas sin contar con la licencia correspondiente, multa de 50 a 100 UMA;
-
-*REFORMADO, P.O. 21 DE JUNIO DE 2021*
-
-Por no solicitar la licencia en los plazos señalados en esta Ley, multa de 30 a 50 UMA;
+XVI. No obtengan y refrenden la licencia a que se refiere el artículo 155 de este código serán sancionadas independientemente de que se exija el pago de dichos derechos, de la siguiente manera:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Por no realizar el refrendo de las licencias antes citadas, dentro del plazo establecido, multa de 10 a 30 UMA;
+a) Por expender bebidas alcohólicas sin contar con la licencia correspondiente, multa de 50 a 100 UMA;
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Por no presentar los avisos de cambio de actividad, multa de 50 a 100 UMA;
+b) Por no solicitar la licencia en los plazos señalados en esta Ley, multa de 30 a 50 UMA;
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-En el caso de que el contribuyente sea reincidente, se aplicará la multa máxima o cierre del establecimiento hasta subsanar la infracción, a juicio de la autoridad, y
+c) Por no realizar el refrendo de las licencias antes citadas, dentro del plazo establecido, multa de 10 a 30 UMA;
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-En caso de que se encuentre a alguna de las personas señaladas en el artículo 155-B, en el interior de los establecimientos previstos en la fracción II del artículo 155 de este Código, se aplicará multa de 100 UMA; en caso de ser reincidente se aplicará multa de 100 UMA y cierre temporal del establecimiento por un periodo de 30 días naturales. Si el contribuyente incurriera en la misma infracción se aplicará multa de 100 UMA y la autoridad procederá a la clausura definitiva del establecimiento.
+d) Por no presentar los avisos de cambio de actividad, multa de 50 a 100 UMA;
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2021*
+
+e) En el caso de que el contribuyente sea reincidente, se aplicará la multa máxima o cierre del establecimiento hasta subsanar la infracción, a juicio de la autoridad, y
+
+*REFORMADO, P.O. 21 DE JUNIO DE 2021*
+
+f) En caso de que se encuentre a alguna de las personas señaladas en el artículo 155-B, en el interior de los establecimientos previstos en la fracción II del artículo 155 de este Código, se aplicará multa de 100 UMA; en caso de ser reincidente se aplicará multa de 100 UMA y cierre temporal del establecimiento por un periodo de 30 días naturales. Si el contribuyente incurriera en la misma infracción se aplicará multa de 100 UMA y la autoridad procederá a la clausura definitiva del establecimiento.
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE TRANSITORIO ÚNICO DEL DECRETO QUE MODIFICA EL CÓDIGO.
 
 *REFORMADA, P.O. 7 DE DICIEMBRE DE 2009*
 
-El incumplimiento por parte de los prestadores de servicios de seguridad privada a las obligaciones establecidas en los ordenamientos jurídicos aplicables, será sancionado de acuerdo con lo siguiente, sin perjuicio de las sanciones previstas en otras disposiciones legales:
+XVII. El incumplimiento por parte de los prestadores de servicios de seguridad privada a las obligaciones establecidas en los ordenamientos jurídicos aplicables, será sancionado de acuerdo con lo siguiente, sin perjuicio de las sanciones previstas en otras disposiciones legales:
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Proporcionar los servicios de seguridad privada sin contar con la autorización correspondiente o sin haber obtenido el refrendo de la misma, multa de 1,850 a 5,000 UMA;
+a) Proporcionar los servicios de seguridad privada sin contar con la autorización correspondiente o sin haber obtenido el refrendo de la misma, multa de 1,850 a 5,000 UMA;
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Alterar la documentación que autorice la prestación del servicio, proporcionar información, documentación falsa o alterada para obtener la autorización correspondiente, multa de 1,500 a 1,850 UMA;
+b) Alterar la documentación que autorice la prestación del servicio, proporcionar información, documentación falsa o alterada para obtener la autorización correspondiente, multa de 1,500 a 1,850 UMA;
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Prestar el servicio en modalidades no autorizadas, multa de 800 a 1,000 UMA;
+c) Prestar el servicio en modalidades no autorizadas, multa de 800 a 1,000 UMA;
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-Impedir por cualquier medio que la autoridad realice las visitas de inspección y verificación ordenadas, multa de 500 a 800 UMA;
+d) Impedir por cualquier medio que la autoridad realice las visitas de inspección y verificación ordenadas, multa de 500 a 800 UMA;
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-No realizar el registro de socios, representante o apoderado legal, directivos, personal administrativo y operativo ante la autoridad administrativa correspondiente, multa de 300 a 500 UMA, y
+e) No realizar el registro de socios, representante o apoderado legal, directivos, personal administrativo y operativo ante la autoridad administrativa correspondiente, multa de 300 a 500 UMA, y
 
 *REFORMADO, P.O. 21 DE JUNIO DE 2021*
 
-El incumplimiento a los demás ordenamientos legales aplicables a la materia, multa hasta por el equivalente a 300 UMA.
+f) El incumplimiento a los demás ordenamientos legales aplicables a la materia, multa hasta por el equivalente a 300 UMA.
 
 Cuando la liquidación de algún crédito fiscal esté encomendada a servidores públicos del Estado o de los municipios, estos serán responsables de las infracciones que se cometan y se les aplicarán las sanciones que correspondan, quedando únicamente obligados los contribuyentes a pagar el crédito fiscal omitido, excepto en los casos en que este código o alguna ley fiscal disponga que no se podrá exigir al contribuyente dicho pago.
 
 *ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 29 DE NOVIEMBRE DE 2023*
 
-Los contribuyentes a que hace referencia el artículo 107 de este Código serán sancionados por las conductas siguientes:
+XVIII. Los contribuyentes a que hace referencia el artículo 107 de este Código serán sancionados por las conductas siguientes:
 
-No dar aviso del espectáculo público 5 días antes del evento a realizar, multa de 50 a 100 UMAS;
+a) No dar aviso del espectáculo público 5 días antes del evento a realizar, multa de 50 a 100 UMAS;
 
-Por vender boletos para el acceso de espectáculos públicos sin autorización de la Secretaría de Finanzas, multa de 50 a 100 UMAS;
+b) Por vender boletos para el acceso de espectáculos públicos sin autorización de la Secretaría de Finanzas, multa de 50 a 100 UMAS;
 
-Por expedir boletos sin los requisitos previstos en este Código, multa de 30 a 50 UMAS;
+c) Por expedir boletos sin los requisitos previstos en este Código, multa de 30 a 50 UMAS;
 
-Por permitir el acceso al espectador al evento público, sin boleto, excepto los que haya autorizado la Secretaría como cortesías, de conformidad con lo establecido en el cuarto párrafo del artículo 108 de este Código, se cobrará multa de 30 a 50 UMAS, e
+d) Por permitir el acceso al espectador al evento público, sin boleto, excepto los que haya autorizado la Secretaría como cortesías, de conformidad con lo establecido en el cuarto párrafo del artículo 108 de este Código, se cobrará multa de 30 a 50 UMAS, e
 
-A las personas y/o entes públicos que, mediante cualquier acto, contrato presten o arrienden los inmuebles expresamente para que se lleven a cabo actividades gravadas del artículo 107 de este Código y que autoricen o permitan la realización del espectáculo público sin solicitar el comprobante de pago de dicho impuesto a los organizadores y/o comisiones encargadas de realizar, presentar dichos espectáculos públicos se les impondrá una multa de 150 a 200 UMAS.
+e) A las personas y/o entes públicos que, mediante cualquier acto, contrato presten o arrienden los inmuebles expresamente para que se lleven a cabo actividades gravadas del artículo 107 de este Código y que autoricen o permitan la realización del espectáculo público sin solicitar el comprobante de pago de dicho impuesto a los organizadores y/o comisiones encargadas de realizar, presentar dichos espectáculos públicos se les impondrá una multa de 150 a 200 UMAS.
 
 ###### Artículo 321.
 
@@ -6951,27 +7735,27 @@ Son infracciones y sanciones aplicables a notarios y corredores públicos, del D
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Omitir el cálculo de las contribuciones causadas por los actos que consten en las escrituras y documentos otorgados ante su fe o expedir las notas de liquidación en forma que dé lugar a la evasión parcial o total de algún gravamen, la sanción correspondiente será de tres veces el importe de la contribución omitida y cuando no se pueda precisar dicho importe, multa de 100 a 300 UMA;
+I. Omitir el cálculo de las contribuciones causadas por los actos que consten en las escrituras y documentos otorgados ante su fe o expedir las notas de liquidación en forma que dé lugar a la evasión parcial o total de algún gravamen, la sanción correspondiente será de tres veces el importe de la contribución omitida y cuando no se pueda precisar dicho importe, multa de 100 a 300 UMA;
 
-Autorizar actos, contratos o escrituras sin cerciorarse del cumplimiento de las contribuciones, estatales y municipales correspondientes, las sanciones previstas en la fracción anterior;
-
-*REFORMADA, P.O. 21 DE JUNIO DE 2021*
-
-No proporcionar los informes, documentos o datos que les soliciten las autoridades fiscales, en los plazos que se fijen, multa de 100 a 300 UMA;
+II. Autorizar actos, contratos o escrituras sin cerciorarse del cumplimiento de las contribuciones, estatales y municipales correspondientes, las sanciones previstas en la fracción anterior;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Proporcionar datos o informes falsos o incorrectos o alterados o tachados, multa de 200 a 300 UMA;
+III. No proporcionar los informes, documentos o datos que les soliciten las autoridades fiscales, en los plazos que se fijen, multa de 100 a 300 UMA;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-Resistirse por cualquier medio a las visitas de verificación, multa de 150 a 500 UMA;
+IV. Proporcionar datos o informes falsos o incorrectos o alterados o tachados, multa de 200 a 300 UMA;
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2021*
 
-No expedir comprobantes de pago de los honorarios que perciban por los servicios que presten o lo hagan por un monto inferior al cobrado, de 500 a 1000 UMA y en caso de reincidencia se duplicará la sanción y se solicitará a la instancia que corresponda la cancelación de la patente correspondiente, y
+V. Resistirse por cualquier medio a las visitas de verificación, multa de 150 a 500 UMA;
 
-No enterar, dentro del plazo legal los créditos fiscales correspondientes a los actos en que intervengan, multa que no exceda de un tanto de lo que importe el crédito fiscal y los accesorios legales respectivos.
+*REFORMADA, P.O. 21 DE JUNIO DE 2021*
+
+VI. No expedir comprobantes de pago de los honorarios que perciban por los servicios que presten o lo hagan por un monto inferior al cobrado, de 500 a 1000 UMA y en caso de reincidencia se duplicará la sanción y se solicitará a la instancia que corresponda la cancelación de la patente correspondiente, y
+
+VII. No enterar, dentro del plazo legal los créditos fiscales correspondientes a los actos en que intervengan, multa que no exceda de un tanto de lo que importe el crédito fiscal y los accesorios legales respectivos.
 
 ###### Artículo 322.
 
@@ -6979,15 +7763,15 @@ No enterar, dentro del plazo legal los créditos fiscales correspondientes a los
 
 Son infracciones y sanciones aplicables a terceros:
 
-Hacer constar asientos, datos o documentos falsos, multa de 20 a 60 UMA;
+I. Hacer constar asientos, datos o documentos falsos, multa de 20 a 60 UMA;
 
-Omitir el pago de las contribuciones que los contribuyentes les hubieren ministrado, multa de 20 a 60 UMA, si la contribución no estuviese determinada con precisión, de lo contrario, se aplicará un tanto de la contribución omitida;
+II. Omitir el pago de las contribuciones que los contribuyentes les hubieren ministrado, multa de 20 a 60 UMA, si la contribución no estuviese determinada con precisión, de lo contrario, se aplicará un tanto de la contribución omitida;
 
-Consentir o tolerar que se inscriban a su nombre en el registro estatal o municipal de contribuyentes, negociaciones ajenas o percibir a nombre propio ingresos gravables que correspondan a otra persona, cuando esto último traiga como consecuencia la omisión del pago de contribuciones, multa de 20 a 60 UMA;
+III. Consentir o tolerar que se inscriban a su nombre en el registro estatal o municipal de contribuyentes, negociaciones ajenas o percibir a nombre propio ingresos gravables que correspondan a otra persona, cuando esto último traiga como consecuencia la omisión del pago de contribuciones, multa de 20 a 60 UMA;
 
-No proporcionar los informes, datos o documentos requeridos por las autoridades fiscales, relacionados con operaciones realizadas con contribuyentes sujetos a las facultades de comprobación, o no exhibirlos en los plazos fijados por este código, multa de 20 a 60 UMA, y
+IV. No proporcionar los informes, datos o documentos requeridos por las autoridades fiscales, relacionados con operaciones realizadas con contribuyentes sujetos a las facultades de comprobación, o no exhibirlos en los plazos fijados por este código, multa de 20 a 60 UMA, y
 
-Asesorar, aconsejar o prestar servicios a contribuyentes para omitir total o parcialmente el pago de alguna contribución en contravención a las disposiciones fiscales; colaborar a la alteración, inscripción de cuentas, asientos o datos falsos de la contabilidad o en los documentos que se expidan, multa de 20 a 200 UMA.
+V. Asesorar, aconsejar o prestar servicios a contribuyentes para omitir total o parcialmente el pago de alguna contribución en contravención a las disposiciones fiscales; colaborar a la alteración, inscripción de cuentas, asientos o datos falsos de la contabilidad o en los documentos que se expidan, multa de 20 a 200 UMA.
 
 ###### Artículo 323.
 
@@ -7019,9 +7803,9 @@ Los procesos por los delitos a que se refiere este capítulo se sobreseerán a p
 
 Es responsable de encubrimiento en materia fiscal, quien, sin previo acuerdo y sin haber participado en él, después de la ejecución del delito:
 
-Con ánimo de lucro adquiera, reciba, traslade u oculte el objeto del delito a sabiendas de que provenía de éste, o sí de acuerdo con las circunstancias debía presumir su legítima procedencia, o ayude a otro a los mismos fines, y
+I. Con ánimo de lucro adquiera, reciba, traslade u oculte el objeto del delito a sabiendas de que provenía de éste, o sí de acuerdo con las circunstancias debía presumir su legítima procedencia, o ayude a otro a los mismos fines, y
 
-Ayude en cualquier forma al inculpado a eludir las investigaciones de la autoridad o a sustraerse de la acción de ésta, u oculte, altere, destruya o haga desaparecer las huellas, pruebas o instrumentos del delito o asegure para el inculpado el objeto o provecho del mismo.
+II. Ayude en cualquier forma al inculpado a eludir las investigaciones de la autoridad o a sustraerse de la acción de ésta, u oculte, altere, destruya o haga desaparecer las huellas, pruebas o instrumentos del delito o asegure para el inculpado el objeto o provecho del mismo.
 
 El encubrimiento a que se refiere este artículo se sancionará con prisión de tres meses a seis años.
 
@@ -7043,11 +7827,11 @@ Cuando no se pueda determinar la cuantía de lo que se defraudó, la pena será 
 
 La penalidad se aumentará en una mitad, cuando el delito a que se refiere este artículo se cometa por:
 
-Usar documentos falsos;
+I. Usar documentos falsos;
 
-Manifestar datos falsos para obtener de la autoridad fiscal la devolución de contribuciones que no le correspondan, y
+II. Manifestar datos falsos para obtener de la autoridad fiscal la devolución de contribuciones que no le correspondan, y
 
-No llevar los sistemas o registros contables a que se esté obligado conforme a las disposiciones fiscales o asentar datos falsos en dichos sistemas o registros.
+III. No llevar los sistemas o registros contables a que se esté obligado conforme a las disposiciones fiscales o asentar datos falsos en dichos sistemas o registros.
 
 ###### Artículo 330.
 
@@ -7087,9 +7871,9 @@ Las autoridades fiscales, mediante acuerdo debidamente razonado, podrán habilit
 
 Para lograr el eficaz cumplimiento de sus determinaciones, la autoridad fiscal podrá emplear las medidas de apremio conforme a lo siguiente:
 
-Apercibimiento, y
+I. Apercibimiento, y
 
-Multa de 5 a 50 UMA.
+II. Multa de 5 a 50 UMA.
 
 En caso de reincidencia, podrá duplicarse la multa prevista por la fracción segunda del presente artículo.
 
@@ -7101,11 +7885,11 @@ En caso de reincidencia, podrá duplicarse la multa prevista por la fracción se
 
 Los servidores públicos que conozcan o dictaminen y quienes los asesoren, estarán obligados a excusarse de intervenir en cualquier forma, dentro del procedimiento administrativo, en cualquiera de los casos siguientes:
 
-Cuando tengan parentesco con el interesado, por consanguinidad dentro del cuarto grado o por afinidad dentro del segundo;
+I. Cuando tengan parentesco con el interesado, por consanguinidad dentro del cuarto grado o por afinidad dentro del segundo;
 
-Cuando exista enemistad manifiesta o estrecha amistad con los interesados, y
+II. Cuando exista enemistad manifiesta o estrecha amistad con los interesados, y
 
-Cuando tengan interés personal en el asunto.
+III. Cuando tengan interés personal en el asunto.
 
 ###### Artículo 340.
 
@@ -7127,21 +7911,21 @@ Las promociones que se presenten en los procedimientos administrativos previstos
 
 Cuando no exista un formato específico, las promociones deberán presentarse cumpliendo los requisitos siguientes:
 
-Formularse por escrito, en idioma español, sin tachaduras, ni enmendaduras;
+I. Formularse por escrito, en idioma español, sin tachaduras, ni enmendaduras;
 
-Contener la firma autógrafa o la huella digital del promovente, en caso de no saber firmar, haciendo constar esta circunstancia y con la firma de otra persona que firme a ruego y encargo del promovente;
+II. Contener la firma autógrafa o la huella digital del promovente, en caso de no saber firmar, haciendo constar esta circunstancia y con la firma de otra persona que firme a ruego y encargo del promovente;
 
-Indicar la autoridad a quien se dirige y el motivo o propósito de la promoción;
+III. Indicar la autoridad a quien se dirige y el motivo o propósito de la promoción;
 
-Expresar la razón o denominación social o nombre del promovente;
+IV. Expresar la razón o denominación social o nombre del promovente;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-Precisar el carácter con el que se promueve y acreditar la personalidad, de acuerdo con lo establecido en el artículo 345 de este Código;
+V. Precisar el carácter con el que se promueve y acreditar la personalidad, de acuerdo con lo establecido en el artículo 345 de este Código;
 
-Señalar domicilio para recibir notificaciones, dentro de la población donde se encuentre la autoridad a quien se dirige, y
+VI. Señalar domicilio para recibir notificaciones, dentro de la población donde se encuentre la autoridad a quien se dirige, y
 
-Anexar los ejemplares que señalen las disposiciones legales y la documentación en que se apoye la promoción respectiva.
+VII. Anexar los ejemplares que señalen las disposiciones legales y la documentación en que se apoye la promoción respectiva.
 
 ###### Artículo 344.
 
@@ -7157,31 +7941,31 @@ Cuando no se cumplan los requisitos previstos por las fracciones III a VII del a
 
 En los trámites administrativos, la gestión de negocios se aceptará bajo los requisitos siguientes:
 
-La representación de las personas morales se acreditará ante las autoridades fiscales, mediante escritura pública otorgada ante Notario Público y registrada ante la Dirección de Notarias y Registros Públicos;
+I. La representación de las personas morales se acreditará ante las autoridades fiscales, mediante escritura pública otorgada ante Notario Público y registrada ante la Dirección de Notarias y Registros Públicos;
 
-Para el caso de las personas físicas, mediante carta poder otorgada ante dos testigos, además deberá anexar:
+II. Para el caso de las personas físicas, mediante carta poder otorgada ante dos testigos, además deberá anexar:
 
-Identificación oficial vigente;
+a) Identificación oficial vigente;
 
-Clave Única de Registro de Población actualizado;
+b) Clave Única de Registro de Población actualizado;
 
-Comprobante de domicilio;
+c) Comprobante de domicilio;
 
-Carta responsiva firmada por ambas partes;
+d) Carta responsiva firmada por ambas partes;
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Constancia de situación fiscal en la cual se establezca el giro de servicios profesionales debidamente inscrito en el Registro Federal de Contribuyentes, comprobando estar al corriente con sus obligaciones fiscales;
+e) Constancia de situación fiscal en la cual se establezca el giro de servicios profesionales debidamente inscrito en el Registro Federal de Contribuyentes, comprobando estar al corriente con sus obligaciones fiscales;
 
-Constancia de no adeudo de obligaciones fiscales estatales, con fecha no mayor a treinta días.
-
-*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2025*
-
-Constancia de no deudor alimentario, e
+f) Constancia de no adeudo de obligaciones fiscales estatales, con fecha no mayor a treinta días.
 
 *ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Constancia de no antecedentes penales vigente.
+g) Constancia de no deudor alimentario, e
+
+*ADICIONADO, P.O. 28 DE NOVIEMBRE DE 2025*
+
+h) Constancia de no antecedentes penales vigente.
 
 Se exceptúa de los requisitos establecidos de esta fracción para personas físicas cuando el trámite sea realizado por un familiar, quien deberá acreditar el parentesco en línea recta, ascendente, descendente, o colateral hasta el segundo grado mediante documento idóneo.
 
@@ -7195,27 +7979,27 @@ Los promoventes podrán autorizar por escrito a personas que a su nombre y repre
 
 Las notificaciones de los actos administrativos se realizarán:
 
-Personalmente, cuando se trate de requerimientos o cualquier otro acto considerado como de molestia al contribuyente;
+I. Personalmente, cuando se trate de requerimientos o cualquier otro acto considerado como de molestia al contribuyente;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-Por edictos, únicamente en el caso de que la persona a quien deba notificarse hubiera fallecido y no se conozca al representante de la sucesión, hubiese desaparecido, se ignore su domicilio o que éste o el de su representante no se encuentre en territorio del Estado de Tlaxcala;
+II. Por edictos, únicamente en el caso de que la persona a quien deba notificarse hubiera fallecido y no se conozca al representante de la sucesión, hubiese desaparecido, se ignore su domicilio o que éste o el de su representante no se encuentre en territorio del Estado de Tlaxcala;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-Por correo certificado con acuse de recibo, cuando se trate de citaciones;
+III. Por correo certificado con acuse de recibo, cuando se trate de citaciones;
 
-Por mensajería cuando se trate de actos distintos a los enumerados en las fracciones anteriores;
+IV. Por mensajería cuando se trate de actos distintos a los enumerados en las fracciones anteriores;
 
 *REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por estrados, cuando no se hubiere señalado domicilio en la misma población donde se encuentre radicado el procedimiento; la persona a quien deba notificarse desaparezca después de iniciadas las facultades de comprobación, o se oponga a la diligencia de notificación, y
+V. Por estrados, cuando no se hubiere señalado domicilio en la misma población donde se encuentre radicado el procedimiento; la persona a quien deba notificarse desaparezca después de iniciadas las facultades de comprobación, o se oponga a la diligencia de notificación, y
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
+VI. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
 
 *ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
 
-Por instructivo, solamente en los casos y con las formalidades a que se refiere el artículo 348 de este Código.
+VII. Por instructivo, solamente en los casos y con las formalidades a que se refiere el artículo 348 de este Código.
 
 [N. DE E. ESTE PÁRRAFO PERTENECE A LA FRACCIÓN VII, P.O. 18 DE DICIEMBRE DE 2024)
 
@@ -7297,11 +8081,11 @@ Las autoridades fiscales están investidas de la facultad económica coactiva, p
 
 Se podrá practicar el embargo precautorio sobre los bienes o la negociación del contribuyente para asegurar el interés fiscal, cuando:
 
-El contribuyente se oponga u obstaculice la iniciación o desarrollo de las facultades de comprobación de las autoridades fiscales o no se pueda notificar su inicio por haber desaparecido o por ignorarse su domicilio;
+I. El contribuyente se oponga u obstaculice la iniciación o desarrollo de las facultades de comprobación de las autoridades fiscales o no se pueda notificar su inicio por haber desaparecido o por ignorarse su domicilio;
 
-Después de iniciadas las facultades de comprobación, el contribuyente desaparezca, exista riesgo inminente de que oculte, enajene o dilapide sus bienes, o realice cualquier maniobra tendiente a evadir el cumplimiento de sus obligaciones fiscales, y
+II. Después de iniciadas las facultades de comprobación, el contribuyente desaparezca, exista riesgo inminente de que oculte, enajene o dilapide sus bienes, o realice cualquier maniobra tendiente a evadir el cumplimiento de sus obligaciones fiscales, y
 
-El crédito fiscal no sea exigible pero haya sido determinado por el contribuyente o por la autoridad en el ejercicio de sus facultades de comprobación, cuando a juicio de ésta exista peligro inminente de que el obligado realice cualquier maniobra tendiente a evadir su cumplimiento. En este caso, la autoridad trabará el embargo precautorio hasta por un monto equivalente al de la contribución o contribuciones determinadas, incluyendo sus accesorios. Si el pago se hiciera dentro del plazo de treinta días, el contribuyente no estará obligado a cubrir los gastos que origine la diligencia y se levantará el embargo. Transcurrido el plazo antes señalado, sin que el obligado hubiera desvirtuado el monto del embargo precautorio, éste quedará firme.
+III. El crédito fiscal no sea exigible pero haya sido determinado por el contribuyente o por la autoridad en el ejercicio de sus facultades de comprobación, cuando a juicio de ésta exista peligro inminente de que el obligado realice cualquier maniobra tendiente a evadir su cumplimiento. En este caso, la autoridad trabará el embargo precautorio hasta por un monto equivalente al de la contribución o contribuciones determinadas, incluyendo sus accesorios. Si el pago se hiciera dentro del plazo de treinta días, el contribuyente no estará obligado a cubrir los gastos que origine la diligencia y se levantará el embargo. Transcurrido el plazo antes señalado, sin que el obligado hubiera desvirtuado el monto del embargo precautorio, éste quedará firme.
 
 La autoridad que practique el embargo precautorio levantará acta circunstanciada en la que precisen las razones del embargo.
 
@@ -7323,11 +8107,11 @@ Las facultades de las autoridades fiscales se ejercerán en la forma y términos
 
 Cuando sea necesario emplear el procedimiento administrativo de ejecución para hacer efectivo un crédito fiscal, las personas físicas y las morales estarán obligadas a pagar el 2% del crédito fiscal, por concepto de gastos de ejecución, por cada una de las diligencias que a continuación se indican:
 
-Por el requerimiento de pago;
+I. Por el requerimiento de pago;
 
-Por la del embargo, y
+II. Por la del embargo, y
 
-Por la de remate, enajenación fuera de remate o adjudicación a la hacienda pública estatal o municipal.
+III. Por la de remate, enajenación fuera de remate o adjudicación a la hacienda pública estatal o municipal.
 
 *REFORMADO, P.O. 29 DE NOVIEMBRE DE 2023*
 
@@ -7421,13 +8205,13 @@ Tratándose de contribuciones relacionadas con bienes inmuebles, se estará a lo
 
 Una vez agotado el procedimiento administrativo de ejecución con el responsable principal, para iniciar el mismo en contra de un responsable solidario del crédito fiscal, es necesario notificarle el mandamiento de ejecución. La notificación deberá señalar además lo siguiente:
 
-El nombre del contribuyente;
+I. El nombre del contribuyente;
 
-La resolución de la cual se derive el crédito fiscal y el monto de éste;
+II. La resolución de la cual se derive el crédito fiscal y el monto de éste;
 
-Los motivos y fundamentos por los cuales se le considere responsable solidario del crédito, y
+III. Los motivos y fundamentos por los cuales se le considere responsable solidario del crédito, y
 
-Que deberá proceder al pago del crédito dentro de los quince días hábiles siguientes.
+IV. Que deberá proceder al pago del crédito dentro de los quince días hábiles siguientes.
 
 ##### Sección Segunda · Embargo e Intervención
 
@@ -7437,9 +8221,9 @@ Que deberá proceder al pago del crédito dentro de los quince días hábiles si
 
 Las autoridades fiscales, para hacer efectivo un crédito fiscal exigible y sus accesorios legales, en caso de que el deudor no cubra el importe en la misma diligencia de requerimiento podrán:
 
-Embargar bienes suficientes para, en su caso, enajenarlos al mejor postor en pública almoneda o adjudicarlos a favor de la hacienda pública estatal o municipal; o
+I. Embargar bienes suficientes para, en su caso, enajenarlos al mejor postor en pública almoneda o adjudicarlos a favor de la hacienda pública estatal o municipal; o
 
-Intervenir negociaciones con todo cuanto de hecho y por derecho les corresponda, mediante embargo de los ingresos necesarios para satisfacer el interés fiscal.
+II. Intervenir negociaciones con todo cuanto de hecho y por derecho les corresponda, mediante embargo de los ingresos necesarios para satisfacer el interés fiscal.
 
 ###### Artículo 367.
 
@@ -7447,15 +8231,15 @@ El embargo de bienes en la vía administrativa, procederá:
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-Transcurrido el plazo establecido en el artículo 45 de este Código, si el deudor no ha cubierto totalmente el crédito a su cargo;
+I. Transcurrido el plazo establecido en el artículo 45 de este Código, si el deudor no ha cubierto totalmente el crédito a su cargo;
 
-A petición del interesado, para garantizar un crédito fiscal;
+II. A petición del interesado, para garantizar un crédito fiscal;
 
-Cuando a juicio de la autoridad fiscal, hubiere peligro de que el obligado se ausente, enajene u oculte sus bienes o realice cualquier maniobra tendiente a dejar insoluto el crédito;
+III. Cuando a juicio de la autoridad fiscal, hubiere peligro de que el obligado se ausente, enajene u oculte sus bienes o realice cualquier maniobra tendiente a dejar insoluto el crédito;
 
 En estos casos, si el crédito fiscal se cubre dentro de los plazos legales, el deudor no estará obligado a pagar gastos de ejecución, y
 
-Cuando al realizarse actos de inspección se descubran negociaciones, vehículos u objetos, cuya tenencia, producción, explotación o transporte deba ser manifestada a las autoridades fiscales o autorizadas por ellas, sin que se hubiere cumplido con las obligaciones respectivas.
+IV. Cuando al realizarse actos de inspección se descubran negociaciones, vehículos u objetos, cuya tenencia, producción, explotación o transporte deba ser manifestada a las autoridades fiscales o autorizadas por ellas, sin que se hubiere cumplido con las obligaciones respectivas.
 
 Tratándose de las fracciones III y IV de este artículo, la autoridad deberá iniciar el procedimiento tendiente a determinar y liquidar el crédito fiscal en un plazo que no excederá de treinta días.
 
@@ -7471,19 +8255,19 @@ Si el requerimiento de pago se hizo por edictos, la diligencia de embargo se ent
 
 El contribuyente deudor, su representante legal o, en su defecto, la persona con quien se entienda la diligencia, tendrá derecho a designar los bienes que deban embargarse, siempre que se sujete al siguiente orden:
 
-Dinero, inversiones y depósitos bancarios, alhajas, objetos de arte y metales preciosos;
+I. Dinero, inversiones y depósitos bancarios, alhajas, objetos de arte y metales preciosos;
 
-Acciones, bonos, cupones vencidos, valores inmobiliarios y, en general, documentos de crédito de inmediato y fácil cobro, a cargo de instituciones o empresas particulares de reconocida solvencia;
+II. Acciones, bonos, cupones vencidos, valores inmobiliarios y, en general, documentos de crédito de inmediato y fácil cobro, a cargo de instituciones o empresas particulares de reconocida solvencia;
 
-Frutos o rentas de toda especie;
+III. Frutos o rentas de toda especie;
 
-Bienes muebles no comprendidos en las fracciones anteriores;
+IV. Bienes muebles no comprendidos en las fracciones anteriores;
 
 V Bienes inmuebles propiedad del contribuyente deudor, que se encuentren ubicados dentro de la jurisdicción de la autoridad que hubiese realizado el requerimiento;
 
-Negociaciones comerciales, industriales o agrícolas, y
+VI. Negociaciones comerciales, industriales o agrícolas, y
 
-Créditos o derechos no comprendidos en las fracciones anteriores.
+VII. Créditos o derechos no comprendidos en las fracciones anteriores.
 
 *ADICIONADO, P.O. 24 DE DICIEMBRE DE 2003*
 
@@ -7495,21 +8279,21 @@ La persona con quien se entienda la diligencia de embargo podrá designar dos te
 
 El notificador-ejecutor podrá señalar los bienes a embargar, sin sujetarse al orden establecido en el artículo anterior, en los casos siguientes:
 
-Cuando el contribuyente o la persona con quien se entienda la diligencia no señale bienes;
+I. Cuando el contribuyente o la persona con quien se entienda la diligencia no señale bienes;
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-Cuando los bienes señalados por el contribuyente o la persona con quien se entienda la diligencia, no sean suficientes, a juicio del notificador- ejecutor;
+II. Cuando los bienes señalados por el contribuyente o la persona con quien se entienda la diligencia, no sean suficientes, a juicio del notificador- ejecutor;
 
-Cuando el contribuyente o la persona con quien se entienda la diligencia, no siga el orden señalado, al hacer la designación, y
+III. Cuando el contribuyente o la persona con quien se entienda la diligencia, no siga el orden señalado, al hacer la designación, y
 
-Cuando el contribuyente o la persona con quien se entienda la diligencia, teniendo otros bienes susceptibles de embargo, señalare:
+IV. Cuando el contribuyente o la persona con quien se entienda la diligencia, teniendo otros bienes susceptibles de embargo, señalare:
 
-Bienes de fácil descomposición, deterioro o materiales peligrosos;
+a) Bienes de fácil descomposición, deterioro o materiales peligrosos;
 
-Bienes ubicados fuera del Estado o de la jurisdicción de la Autoridad Fiscal que realice el requerimiento; o
+b) Bienes ubicados fuera del Estado o de la jurisdicción de la Autoridad Fiscal que realice el requerimiento; o
 
-Bienes que ya tuviesen cualquier gravamen.
+c) Bienes que ya tuviesen cualquier gravamen.
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2021*
 
@@ -7533,35 +8317,35 @@ La determinación tomada en este momento tendrá el carácter de provisional y d
 
 Quedan exceptuados de embargo:
 
-Las prendas de vestir del contribuyente y de sus familiares;
+I. Las prendas de vestir del contribuyente y de sus familiares;
 
-Los muebles de la casa habitación, que sean de uso indispensable del contribuyente y de sus familiares, a juicio del Actuario;
+II. Los muebles de la casa habitación, que sean de uso indispensable del contribuyente y de sus familiares, a juicio del Actuario;
 
-Los libros, instrumentos, útiles y mobiliario de oficina, indispensable para el ejercicio de la profesión, arte u oficio a que se dedique el contribuyente;
+III. Los libros, instrumentos, útiles y mobiliario de oficina, indispensable para el ejercicio de la profesión, arte u oficio a que se dedique el contribuyente;
 
-La maquinaria, enseres y semovientes propios de las actividades de las negociaciones industriales, comerciales, agrícolas y ganaderas, en cuanto fueren necesarios para su funcionamiento, pero podrán ser objeto de embargo cuando éste recaiga en la totalidad de la negociación;
+IV. La maquinaria, enseres y semovientes propios de las actividades de las negociaciones industriales, comerciales, agrícolas y ganaderas, en cuanto fueren necesarios para su funcionamiento, pero podrán ser objeto de embargo cuando éste recaiga en la totalidad de la negociación;
 
-Las pensiones alimenticias;
+V. Las pensiones alimenticias;
 
-Los granos, mientras éstos no hayan sido cosechados, pero no los derechos sobre las siembras;
+VI. Los granos, mientras éstos no hayan sido cosechados, pero no los derechos sobre las siembras;
 
-El derecho de usufructo, pero no los frutos de éste;
+VII. El derecho de usufructo, pero no los frutos de éste;
 
-Los derechos de uso o de habitación;
+VIII. Los derechos de uso o de habitación;
 
-El patrimonio de familia en los términos que establezcan las leyes, desde su inscripción en el Registro Público de la Propiedad y del Comercio;
+IX. El patrimonio de familia en los términos que establezcan las leyes, desde su inscripción en el Registro Público de la Propiedad y del Comercio;
 
-Los sueldos y los salarios de los trabajadores, en los términos que establezca la Ley Federal del Trabajo;
+X. Los sueldos y los salarios de los trabajadores, en los términos que establezca la Ley Federal del Trabajo;
 
-Las armas, vehículos y caballos que los militares en servicio deban usar conforme a las leyes;
+XI. Las armas, vehículos y caballos que los militares en servicio deban usar conforme a las leyes;
 
-Las pensiones civiles y militares, concedidas por el Gobierno Federal, del Estado o de los municipios, así como por instituciones especializadas o empresas particulares;
+XII. Las pensiones civiles y militares, concedidas por el Gobierno Federal, del Estado o de los municipios, así como por instituciones especializadas o empresas particulares;
 
-Las tierras comunales y ejidales, sean de explotación colectiva o parcelas de uso individual del ejidatario, pero no las cosechas que pertenezcan personalmente a los ejidatarios en los términos de la Ley Agraria;
+XIII. Las tierras comunales y ejidales, sean de explotación colectiva o parcelas de uso individual del ejidatario, pero no las cosechas que pertenezcan personalmente a los ejidatarios en los términos de la Ley Agraria;
 
-La renta vitalicia para alimentos, en los términos del Código Civil del Estado, y
+XIV. La renta vitalicia para alimentos, en los términos del Código Civil del Estado, y
 
-Las servidumbres, cuando no se embargue también el predio dominante.
+XV. Las servidumbres, cuando no se embargue también el predio dominante.
 
 ###### Artículo 374.
 
@@ -7635,11 +8419,11 @@ Tratándose de negociaciones que no constituyan una sociedad, el interventor adm
 
 El interventor administrador tendrá las obligaciones siguientes:
 
-Rendir cuentas mensuales comprobadas a la autoridad fiscal competente;
+I. Rendir cuentas mensuales comprobadas a la autoridad fiscal competente;
 
-Recaudar el diez por ciento de las ventas o ingresos diarios en la negociación intervenida y entregar su importe en la caja de la autoridad fiscal competente a medida que se efectúe la recaudación. Cuando se trate de bienes inmuebles, la recaudación se sujetará a las fechas en que se generen los ingresos respectivos, y
+II. Recaudar el diez por ciento de las ventas o ingresos diarios en la negociación intervenida y entregar su importe en la caja de la autoridad fiscal competente a medida que se efectúe la recaudación. Cuando se trate de bienes inmuebles, la recaudación se sujetará a las fechas en que se generen los ingresos respectivos, y
 
-El interventor administrador no podrá enajenar los bienes del activo fijo.
+III. El interventor administrador no podrá enajenar los bienes del activo fijo.
 
 El nombramiento de interventor administrador deberá anotarse en el Registro Público correspondiente.
 
@@ -7681,9 +8465,9 @@ Los remates que se celebren en contravención a lo dispuesto en el párrafo ante
 
 La base para el remate de los bienes embargados ya sean bienes muebles, bienes inmuebles, derechos o negociaciones, será el de avalúo que practique cualquiera de los señalados en el artículo 54 de este Código.
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
+I. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
+II. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2005*
 
@@ -7781,23 +8565,23 @@ El documento digital en que se haga la postura, deberá contener los siguientes 
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-Cuando se trate de personas físicas, el nombre, la nacionalidad y el domicilio del postor y el registro federal de contribuyentes; tratándose de personas morales, el nombre o razón social, la fecha de constitución, la clave del registro federal de contribuyentes, y el domicilio fiscal.
+I. Cuando se trate de personas físicas, el nombre, la nacionalidad y el domicilio del postor y el registro federal de contribuyentes; tratándose de personas morales, el nombre o razón social, la fecha de constitución, la clave del registro federal de contribuyentes, y el domicilio fiscal.
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-La cantidad que se ofrezca, que en ningún caso podrá ser menor a la postura legal.
+II. La cantidad que se ofrezca, que en ningún caso podrá ser menor a la postura legal.
 
 *REFORMADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-El número de cuenta bancaria y nombre de la institución de crédito en la que se reintegrarán, en su caso, las cantidades que se hubieran dado en depósito.
+III. El número de cuenta bancaria y nombre de la institución de crédito en la que se reintegrarán, en su caso, las cantidades que se hubieran dado en depósito.
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-La dirección de correo electrónico y el domicilio para oír y recibir notificaciones.
+IV. La dirección de correo electrónico y el domicilio para oír y recibir notificaciones.
 
 *ADICIONADA, P.O. 22 DE DICIEMBRE DE 2021*
 
-Una vez aprobada la postura legal, el postor contará con un día hábil para realizar el depósito, debiendo señalar el número de cuenta bancaria y nombre de la institución de crédito en la que se reintegrarán, en su caso, las cantidades que se hubieran dado en depósito.
+V. Una vez aprobada la postura legal, el postor contará con un día hábil para realizar el depósito, debiendo señalar el número de cuenta bancaria y nombre de la institución de crédito en la que se reintegrarán, en su caso, las cantidades que se hubieran dado en depósito.
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2021*
 
@@ -7857,13 +8641,13 @@ Queda estrictamente prohibido a los servidores públicos estatales o municipales
 
 El producto del remate se aplicará al pago del crédito fiscal, en el orden siguiente:
 
-Los gastos de ejecución;
+I. Los gastos de ejecución;
 
-Los recargos y las multas;
+II. Los recargos y las multas;
 
-Los impuestos, derechos, aprovechamientos y productos que dieron lugar al embargo, y
+III. Los impuestos, derechos, aprovechamientos y productos que dieron lugar al embargo, y
 
-(DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
+IV. (DEROGADA, P.O. 22 DE DICIEMBRE DE 2021)
 
 Cuando hubiere varios créditos en un mismo procedimiento de ejecución, la aplicación se hará por orden de antigüedad.
 
@@ -7875,13 +8659,13 @@ Si hubiere otros acreedores, los derechos de la hacienda pública estatal o muni
 
 La hacienda pública estatal o municipal podrá adjudicarse, en cualquier almoneda, los bienes ofrecidos en remate:
 
-A falta de postores, por la base de la postura legal que habría de servir para la almoneda siguiente;
+I. A falta de postores, por la base de la postura legal que habría de servir para la almoneda siguiente;
 
-A falta de pujas, por la base de la postura legal no mejorada;
+II. A falta de pujas, por la base de la postura legal no mejorada;
 
-En caso de posturas o pujas iguales, por la cantidad en que se haya producido el empate, y
+III. En caso de posturas o pujas iguales, por la cantidad en que se haya producido el empate, y
 
-Hasta por el monto del adeudo, si éste no excede la cantidad en que deba fincarse el remate en la tercera almoneda, de acuerdo con lo estipulado en la parte final del siguiente artículo.
+IV. Hasta por el monto del adeudo, si éste no excede la cantidad en que deba fincarse el remate en la tercera almoneda, de acuerdo con lo estipulado en la parte final del siguiente artículo.
 
 La adjudicación regulada en este artículo sólo será válida si es aprobada por la autoridad fiscal competente.
 
@@ -7923,9 +8707,9 @@ De todo remate, se hará constar en la misma página electrónica de la autorida
 
 Las tercerías sólo podrán ser excluyentes de dominio o de preferencia en el pago; no suspenderán el procedimiento administrativo de ejecución y podrán intentarse en cualquier momento, siempre que:
 
-No se haya aprobado el remate y dado posesión de los bienes al adjudicatario, si fueren excluyentes de dominio, y
+I. No se haya aprobado el remate y dado posesión de los bienes al adjudicatario, si fueren excluyentes de dominio, y
 
-No se haya aplicado el producto del remate o los frutos de los bienes secuestrados al pago de los créditos fiscales adeudados, si fueren de preferencia en el pago.
+II. No se haya aplicado el producto del remate o los frutos de los bienes secuestrados al pago de los créditos fiscales adeudados, si fueren de preferencia en el pago.
 
 ###### Artículo 417.
 
@@ -7941,13 +8725,13 @@ Transcurrido el término a que se refiere el artículo anterior, de oficio se ab
 
 Las autoridades fiscales competentes, con vista en las pruebas presentadas, resolverán en un término de diez días:
 
-Si el tercero ha comprobado o no sus derechos;
+I. Si el tercero ha comprobado o no sus derechos;
 
-Si tratándose de tercerías excluyentes de dominio, ha lugar a levantar el secuestro administrativo;
+II. Si tratándose de tercerías excluyentes de dominio, ha lugar a levantar el secuestro administrativo;
 
-Si conviene a los intereses de la hacienda pública estatal o municipal, cambiar el embargo a otros bienes del deudor, y
+III. Si conviene a los intereses de la hacienda pública estatal o municipal, cambiar el embargo a otros bienes del deudor, y
 
-Si embargados los bienes señalados por los terceros, conforme al artículo anterior, procede levantar los embargos, por haber quedado asegurados los intereses fiscales y sin perjuicio de trabar nueva ejecución, en caso necesario.
+IV. Si embargados los bienes señalados por los terceros, conforme al artículo anterior, procede levantar los embargos, por haber quedado asegurados los intereses fiscales y sin perjuicio de trabar nueva ejecución, en caso necesario.
 
 ###### Artículo 420.
 
@@ -7957,9 +8741,9 @@ Los terceros podrán ocurrir ante la autoridad fiscal competente, señalándole 
 
 Los terceros que, satisfechos los créditos fiscales, pretendan cobrar adeudos sobre el remanente del producto del remate, sólo podrán hacerlo antes de que ese remanente sea devuelto o distribuido y siempre que concurra alguna de las circunstancias siguientes:
 
-Que el deudor se conforme con ello, por escrito, ante la autoridad fiscal competente, y
+I. Que el deudor se conforme con ello, por escrito, ante la autoridad fiscal competente, y
 
-Que medie orden escrita de autoridad competente.
+II. Que medie orden escrita de autoridad competente.
 
 #### Capítulo V · Recurso de Revocación
 
@@ -7989,17 +8773,17 @@ Tratándose de notificaciones, cuando se alegue que éstas no se realizaron conf
 
 Es improcedente el recurso, cuando se haga valer contra actos:
 
-Que no afecten los intereses jurídicos del recurrente;
+I. Que no afecten los intereses jurídicos del recurrente;
 
-Que se hubieren consentido expresa o tácitamente, entendiéndose por consentimiento tácito el hecho de que el recurso se plantee fuera del término concedido para hacerlo;
+II. Que se hubieren consentido expresa o tácitamente, entendiéndose por consentimiento tácito el hecho de que el recurso se plantee fuera del término concedido para hacerlo;
 
-Que se hayan consumado de modo irreparable, y
+III. Que se hayan consumado de modo irreparable, y
 
-Que se encuentren ventilando mediante cualquier otro medio de defensa ante otra autoridad.
+IV. Que se encuentren ventilando mediante cualquier otro medio de defensa ante otra autoridad.
 
 *ADICIONADA, P.O. 24 DE DICIEMBRE DE 2003*
 
-Que tengan por objeto hacer efectivas fianzas otorgadas en garantía de obligaciones fiscales a cargo de terceros.
+V. Que tengan por objeto hacer efectivas fianzas otorgadas en garantía de obligaciones fiscales a cargo de terceros.
 
 ###### Artículo 424.
 
@@ -8013,11 +8797,11 @@ La omisión de los requisitos antes descritos, hará que la autoridad requiera a
 
 Deberán acompañarse al escrito de interposición del recurso, en original y copia legible o certificada ante notario:
 
-Los documentos que acrediten la personalidad;
+I. Los documentos que acrediten la personalidad;
 
-El documento en que conste el acto o resolución impugnada, y
+II. El documento en que conste el acto o resolución impugnada, y
 
-Las pruebas documentales que se ofrezcan y el dictamen pericial, en su caso.
+III. Las pruebas documentales que se ofrezcan y el dictamen pericial, en su caso.
 
 Ante la omisión de alguno de los documentos a que se refieren las fracciones anteriores, la autoridad que conozca del recurso, requerirá al promovente para que subsane dicha omisión dentro del término de cinco días hábiles, con el apercibimiento de tener por no interpuesto el recurso en caso de incumplimiento.
 
@@ -8049,21 +8833,21 @@ La resolución deberá contener los motivos y razonamientos en que se apoye, fun
 
 La resolución que ponga fin al recurso podrá:
 
-Confirmar el acto o resolución impugnada;
+I. Confirmar el acto o resolución impugnada;
 
-Mandar reponer el acto administrativo u ordenar se realice determinado acto administrativo;
+II. Mandar reponer el acto administrativo u ordenar se realice determinado acto administrativo;
 
-Revocar, total o parcialmente, el acto o resolución impugnada. En este último caso se deberá precisar con claridad el monto del crédito fiscal que se deja sin efecto y el que subsiste, y
+III. Revocar, total o parcialmente, el acto o resolución impugnada. En este último caso se deberá precisar con claridad el monto del crédito fiscal que se deja sin efecto y el que subsiste, y
 
-Sobreseer el recurso cuando el recurrente se desista del mismo, o por muerte del mismo, ocurrida durante la tramitación del procedimiento, si su pretensión es intransferible o con tal evento se deje sin materia el medio de defensa.
-
-*ADICIONADA, P.O. 24 DE DICIEMBRE DE 2003*
-
-Desecharlo por improcedente; o
+IV. Sobreseer el recurso cuando el recurrente se desista del mismo, o por muerte del mismo, ocurrida durante la tramitación del procedimiento, si su pretensión es intransferible o con tal evento se deje sin materia el medio de defensa.
 
 *ADICIONADA, P.O. 24 DE DICIEMBRE DE 2003*
 
-Tenerlo por no interpuesto.
+V. Desecharlo por improcedente; o
+
+*ADICIONADA, P.O. 24 DE DICIEMBRE DE 2003*
+
+VI. Tenerlo por no interpuesto.
 
 ###### Artículo 433.
 
@@ -8085,19 +8869,19 @@ Cuando la resolución recaída a un recurso administrativo no satisfaga el inter
 
 Son partes en el juicio contencioso administrativo:
 
-El demandante;
+I. El demandante;
 
-Los demandados. Tendrán ese carácter:
+II. Los demandados. Tendrán ese carácter:
 
-La autoridad que dictó la resolución impugnada.
+a) La autoridad que dictó la resolución impugnada.
 
-El particular a quien favorezca la resolución cuya modificación o nulidad pida la autoridad administrativa.
+b) El particular a quien favorezca la resolución cuya modificación o nulidad pida la autoridad administrativa.
 
-Los titulares de la Secretaría y Tesorerías y los titulares de las que dependa la autoridad mencionada en la fracción anterior;
+III. Los titulares de la Secretaría y Tesorerías y los titulares de las que dependa la autoridad mencionada en la fracción anterior;
 
 Dentro del mismo plazo que corresponda a la autoridad demandada, la Secretaría y las Tesorerías podrán apersonarse como parte en los otros juicios en que se controvierta el interés fiscal del Estado o del Municipio según corresponda, y
 
-El tercero que tenga un derecho incompatible con la pretensión del demandante.
+IV. El tercero que tenga un derecho incompatible con la pretensión del demandante.
 
 En cada escrito de demanda sólo podrá aparecer un demandante, salvo en los casos que se trate de la impugnación de resoluciones conexas que afecten los intereses jurídicos de dos o más personas, mismas que podrán promover el juicio de nulidad contra dichas resoluciones en un solo escrito de demanda, siempre que en el escrito designen de entre ellas mismas un representante común, en caso de no hacer la designación, el magistrado al admitir la demanda hará la designación.
 
@@ -8127,27 +8911,27 @@ En los juicios que se tramiten ante el Tribunal no habrá lugar a condenación e
 
 Es improcedente el juicio ante el Tribunal en los casos, por las causales y contra los actos siguientes:
 
-Que no afecten los intereses jurídicos del demandante;
+I. Que no afecten los intereses jurídicos del demandante;
 
-Cuya impugnación no corresponda conocer a dicho tribunal;
+II. Cuya impugnación no corresponda conocer a dicho tribunal;
 
-Que hayan sido materia de sentencia pronunciada por el Tribunal, siempre que hubiera identidad de partes y se trate del mismo acto impugnado, aunque las violaciones alegadas sean diversas;
+III. Que hayan sido materia de sentencia pronunciada por el Tribunal, siempre que hubiera identidad de partes y se trate del mismo acto impugnado, aunque las violaciones alegadas sean diversas;
 
-Respecto de las cuales hubiere consentimiento, entendiéndose que hay consentimiento únicamente cuando no se promovió el medio de defensa o juicio ante el Tribunal en los plazos que señala este código;
+IV. Respecto de las cuales hubiere consentimiento, entendiéndose que hay consentimiento únicamente cuando no se promovió el medio de defensa o juicio ante el Tribunal en los plazos que señala este código;
 
-Que sean materia de un recurso o juicio que se encuentre pendiente de resolución ante una autoridad administrativa o ante el propio Tribunal;
+V. Que sean materia de un recurso o juicio que se encuentre pendiente de resolución ante una autoridad administrativa o ante el propio Tribunal;
 
-Conexos a otro que haya sido impugnado por medio de algún recurso o medio de defensa diferente;
+VI. Conexos a otro que haya sido impugnado por medio de algún recurso o medio de defensa diferente;
 
-Que hayan sido impugnados en otro procedimiento judicial;
+VII. Que hayan sido impugnados en otro procedimiento judicial;
 
-Contra ordenamientos que den normas o instrucciones de carácter general y abstracto, sin haber sido aplicados concretamente al promovente;
+VIII. Contra ordenamientos que den normas o instrucciones de carácter general y abstracto, sin haber sido aplicados concretamente al promovente;
 
-Cuando no se hagan valer conceptos de impugnación;
+IX. Cuando no se hagan valer conceptos de impugnación;
 
-Cuando de las constancias de autos apareciere claramente que no existe el acto reclamado, y
+X. Cuando de las constancias de autos apareciere claramente que no existe el acto reclamado, y
 
-En los demás casos en que la improcedencia resulte de alguna disposición de este Código.
+XI. En los demás casos en que la improcedencia resulte de alguna disposición de este Código.
 
 La procedencia del juicio será examinada de oficio.
 
@@ -8155,17 +8939,17 @@ La procedencia del juicio será examinada de oficio.
 
 Procede el sobreseimiento:
 
-Por desistimiento del demandante;
+I. Por desistimiento del demandante;
 
-Cuando durante el juicio aparezca o sobrevenga alguna de las causas de improcedencia a que se refiere el artículo anterior;
+II. Cuando durante el juicio aparezca o sobrevenga alguna de las causas de improcedencia a que se refiere el artículo anterior;
 
-En el caso de que el demandante muera durante el juicio, si su pretensión es intransmisible o si su muerte deja sin materia el proceso;
+III. En el caso de que el demandante muera durante el juicio, si su pretensión es intransmisible o si su muerte deja sin materia el proceso;
 
-Si la autoridad demandada deja sin efecto el acto impugnado;
+IV. Si la autoridad demandada deja sin efecto el acto impugnado;
 
-En los demás casos en que por disposición legal haya impedimento para emitir resolución en cuanto al fondo, y
+V. En los demás casos en que por disposición legal haya impedimento para emitir resolución en cuanto al fondo, y
 
-El sobreseimiento del juicio podrá ser total o parcial.
+VI. El sobreseimiento del juicio podrá ser total o parcial.
 
 #### Capítulo III · De los Impedimentos y Excusas
 
@@ -8173,19 +8957,19 @@ El sobreseimiento del juicio podrá ser total o parcial.
 
 El magistrado estará impedido para conocer, cuando:
 
-Tenga interés personal en el negocio;
+I. Tenga interés personal en el negocio;
 
-Sean parientes consanguíneos, afines o civiles de alguna de las partes o de sus patronos o representantes, en línea recta sin limitación de grado y en línea transversal dentro del cuarto grado por consanguinidad y segundo por afinidad;
+II. Sean parientes consanguíneos, afines o civiles de alguna de las partes o de sus patronos o representantes, en línea recta sin limitación de grado y en línea transversal dentro del cuarto grado por consanguinidad y segundo por afinidad;
 
-Haya sido patrón o apoderado en el mismo negocio;
+III. Haya sido patrón o apoderado en el mismo negocio;
 
-Tenga amistad estrecha o enemistad con alguna de las partes o con sus patronos o representantes;
+IV. Tenga amistad estrecha o enemistad con alguna de las partes o con sus patronos o representantes;
 
-Haya dictado el acto impugnado o intervenido con cualquier carácter en la emisión del mismo en su ejecución;
+V. Haya dictado el acto impugnado o intervenido con cualquier carácter en la emisión del mismo en su ejecución;
 
-Figure como parte en un juicio similar, pendiente de resolución, y
+VI. Figure como parte en un juicio similar, pendiente de resolución, y
 
-Esté en una situación que pueda afectar su imparcialidad en forma análoga o más grave que las mencionadas.
+VII. Esté en una situación que pueda afectar su imparcialidad en forma análoga o más grave que las mencionadas.
 
 Los peritos del Tribunal estarán impedidos para dictaminar en los casos a que se refiere este artículo.
 
@@ -8215,21 +8999,21 @@ En los casos de incapacidad o declaración de ausencia, decretadas por autoridad
 
 La demanda deberá indicar:
 
-El nombre del demandante y su domicilio para recibir notificaciones;
+I. El nombre del demandante y su domicilio para recibir notificaciones;
 
-La resolución que se impugna;
+II. La resolución que se impugna;
 
-La autoridad o autoridades demandadas o el nombre y domicilio del particular demandado cuando el juicio sea promovido por la autoridad administrativa;
+III. La autoridad o autoridades demandadas o el nombre y domicilio del particular demandado cuando el juicio sea promovido por la autoridad administrativa;
 
-Los hechos que den motivo a la demanda;
+IV. Los hechos que den motivo a la demanda;
 
-Las pruebas que ofrezca. En caso de que se ofrezca prueba pericial o testimonial se precisarán los hechos sobre los que deban versar y señalarán los nombres y domicilios del perito o de los testigos;
+V. Las pruebas que ofrezca. En caso de que se ofrezca prueba pericial o testimonial se precisarán los hechos sobre los que deban versar y señalarán los nombres y domicilios del perito o de los testigos;
 
-Los conceptos de impugnación;
+VI. Los conceptos de impugnación;
 
-El nombre y domicilio del tercero interesado, cuando lo haya, y
+VII. El nombre y domicilio del tercero interesado, cuando lo haya, y
 
-Lo que se pida, señalando en caso de solicitar una sentencia de condena, las cantidades o actos cuyo cumplimiento se demanda.
+VIII. Lo que se pida, señalando en caso de solicitar una sentencia de condena, las cantidades o actos cuyo cumplimiento se demanda.
 
 Cuando se omita el nombre del demandante o los datos precisados en las fracciones II y VI de este artículo, el magistrado desechará por improcedente la demanda interpuesta.
 
@@ -8239,21 +9023,21 @@ Si se omiten los datos previstos en las fracciones III, IV, V, VII y VIII de est
 
 Los particulares o sus representantes legales, que soliciten la suspensión de la ejecución del acto impugnado deberán cumplir con los siguientes requisitos:
 
-Se podrá solicitar en el escrito de demanda;
+I. Se podrá solicitar en el escrito de demanda;
 
-Por escrito presentado en cualquier tiempo, hasta que se dicte sentencia;
+II. Por escrito presentado en cualquier tiempo, hasta que se dicte sentencia;
 
-En el auto que acuerde la solicitud de suspensión de la ejecución del acto impugnado, se podrá decretar la suspensión provisional de la ejecución.
+III. En el auto que acuerde la solicitud de suspensión de la ejecución del acto impugnado, se podrá decretar la suspensión provisional de la ejecución.
 
 Contra el auto que decrete o niegue la suspensión provisional no procederá recurso alguno.
 
-El magistrado dará cuenta en el término máximo de cinco días, dicte sentencia interlocutoria que decrete o niegue la suspensión definitiva;
+IV. El magistrado dará cuenta en el término máximo de cinco días, dicte sentencia interlocutoria que decrete o niegue la suspensión definitiva;
 
-Cuando la ejecución o inejecución del acto impugnado pueda ocasionar perjuicios al interés general, se denegará la suspensión solicitada;
+V. Cuando la ejecución o inejecución del acto impugnado pueda ocasionar perjuicios al interés general, se denegará la suspensión solicitada;
 
-Cuando sea procedente la suspensión o inejecución del acto impugnado, pero con ella se pueda ocasionar daños o perjuicios a la otra parte o a terceros, se concederá al particular si otorga garantía bastante para reparar el daño o indemnizar por los perjuicios que con ello pudieran causar si no se obtiene sentencia favorable en el juicio de nulidad, y
+VI. Cuando sea procedente la suspensión o inejecución del acto impugnado, pero con ella se pueda ocasionar daños o perjuicios a la otra parte o a terceros, se concederá al particular si otorga garantía bastante para reparar el daño o indemnizar por los perjuicios que con ello pudieran causar si no se obtiene sentencia favorable en el juicio de nulidad, y
 
-Tratándose de la solicitud de suspensión de la ejecución contra el cobro de contribuciones, procederá la suspensión, previo deposito de la cantidad que se adeude ante la Secretaría o Tesorería.
+VII. Tratándose de la solicitud de suspensión de la ejecución contra el cobro de contribuciones, procederá la suspensión, previo deposito de la cantidad que se adeude ante la Secretaría o Tesorería.
 
 El depósito no se exigirá cuando se trate del cobro de sumas que excedan de la posibilidad del actor según apreciación del magistrado, o cuando previamente se haya constituido la garantía del interés fiscal ante la autoridad exactora, o cuando se trate de persona distinta del causante obligado directamente al pago; en este último caso, se asegurará el interés fiscal por cualquiera de los medios de garantía permitidos en el presente código.
 
@@ -8263,23 +9047,23 @@ Mientras no se dicte sentencia, el Magistrado podrá modificar o revocar el auto
 
 El demandante deberá adjuntar a su demanda:
 
-Una copia de la misma y de los documentos anexos, para cada una de las partes;
+I. Una copia de la misma y de los documentos anexos, para cada una de las partes;
 
-El documento que acredite su personalidad o en el que conste que le fue reconocida por la autoridad demandada, o bien señalar los datos de registro del documento con el que la acredite ante el Tribunal, cuando no gestione en nombre propio;
+II. El documento que acredite su personalidad o en el que conste que le fue reconocida por la autoridad demandada, o bien señalar los datos de registro del documento con el que la acredite ante el Tribunal, cuando no gestione en nombre propio;
 
-El documento en que conste el acto impugnado;
+III. El documento en que conste el acto impugnado;
 
-En el supuesto de que se impugne una resolución negativa ficta deberá acompañarse una copia, en la que obre el sello de recepción, de la instancia no resuelta expresamente por la autoridad;
+IV. En el supuesto de que se impugne una resolución negativa ficta deberá acompañarse una copia, en la que obre el sello de recepción, de la instancia no resuelta expresamente por la autoridad;
 
-La constancia de la notificación del acto impugnado;
+V. La constancia de la notificación del acto impugnado;
 
-Cuando no se haya recibido constancia de notificación o la misma hubiere sido practicada por correo, así se hará constar en el escrito de demanda, señalando la fecha en que dicha notificación se practicó. Si la demandada al contestar la demanda hace valer su extemporaneidad, anexando las constancias de notificación en que la apoya, el magistrado concederá a la actora el término de cinco días para que la desvirtúe. Si durante dicho término no se controvierte la legalidad de la notificación de la resolución impugnada, se presumirá legal la diligencia de la notificación de la referida resolución;
+VI. Cuando no se haya recibido constancia de notificación o la misma hubiere sido practicada por correo, así se hará constar en el escrito de demanda, señalando la fecha en que dicha notificación se practicó. Si la demandada al contestar la demanda hace valer su extemporaneidad, anexando las constancias de notificación en que la apoya, el magistrado concederá a la actora el término de cinco días para que la desvirtúe. Si durante dicho término no se controvierte la legalidad de la notificación de la resolución impugnada, se presumirá legal la diligencia de la notificación de la referida resolución;
 
-El cuestionario que debe desahogar el perito, el cual deberá ir firmado por el demandante;
+VII. El cuestionario que debe desahogar el perito, el cual deberá ir firmado por el demandante;
 
-El interrogatorio para el desahogo de la prueba testimonial, el que deberá ir firmado por el demandante, y
+VIII. El interrogatorio para el desahogo de la prueba testimonial, el que deberá ir firmado por el demandante, y
 
-Las pruebas documentales que ofrezca.
+IX. Las pruebas documentales que ofrezca.
 
 Los particulares demandantes deberán señalar, sin acompañar, los documentos que fueron considerados en el procedimiento administrativo como conteniendo información confidencial o comercial reservada. La sala solicitará los documentos antes de cerrar la instrucción.
 
@@ -8291,15 +9075,15 @@ Si no se adjuntan a la demanda los documentos a que se refiere este precepto, el
 
 Cuando se alegue que el acto administrativo no fue notificado o que lo fue ilegalmente, siempre que se trate de los impugnables en el juicio contencioso administrativo, se estará a las reglas siguientes:
 
-Si el demandante afirma conocer el acto administrativo, la impugnación contra la notificación se hará valer en la demanda, en la que manifestará la fecha en que lo conoció.
+I. Si el demandante afirma conocer el acto administrativo, la impugnación contra la notificación se hará valer en la demanda, en la que manifestará la fecha en que lo conoció.
 
 En caso de que también impugne el acto administrativo, los conceptos de nulidad se expresarán en la demanda, conjuntamente con los que se formulen contra la notificación;
 
-Si el actor manifiesta que no conoce el acto administrativo que pretende impugnar, así lo expresará en su demanda, señalando la autoridad a quien atribuye el acto, su notificación, o su ejecución.
+II. Si el actor manifiesta que no conoce el acto administrativo que pretende impugnar, así lo expresará en su demanda, señalando la autoridad a quien atribuye el acto, su notificación, o su ejecución.
 
 En este caso, al contestar la demanda, la autoridad acompañará constancia del acto administrativo y de su notificación, mismos que el actor podrá combatir mediante ampliación de la demanda, y
 
-El tribunal estudiará los conceptos de nulidad expresados contra la notificación, previamente al examen de la impugnación del acto administrativo.
+III. El tribunal estudiará los conceptos de nulidad expresados contra la notificación, previamente al examen de la impugnación del acto administrativo.
 
 Si resuelve que no hubo notificación o que fue ilegal, considerará que el actor fue sabedor del acto administrativo desde la fecha en que se le dio a conocer en los términos de la fracción II de este artículo, quedando sin efectos todo lo actuado en base a aquella, y procederá al estudio de la impugnación que, en su caso, se hubiese formulado contra dicho acto.
 
@@ -8309,13 +9093,13 @@ Si resuelve que la notificación fue legalmente practicada, y como consecuencia 
 
 Se podrá ampliar la demanda, dentro de los veinte días siguientes a aquel en que surta efectos la notificación del acuerdo que admita su contestación, en los casos siguientes:
 
-Cuando se impugne una negativa ficta;
+I. Cuando se impugne una negativa ficta;
 
-Contra el acto principal del que derive el impugnado en la demanda, así como su notificación, cuando se den a conocer en la contestación;
+II. Contra el acto principal del que derive el impugnado en la demanda, así como su notificación, cuando se den a conocer en la contestación;
 
-En los casos previstos por el artículo 448, y
+III. En los casos previstos por el artículo 448, y
 
-Cuando con motivo de la contestación, se introduzcan cuestiones que sin violar el primer párrafo del artículo 454 no sean conocidas por el actor al presentar la demanda.
+IV. Cuando con motivo de la contestación, se introduzcan cuestiones que sin violar el primer párrafo del artículo 454 no sean conocidas por el actor al presentar la demanda.
 
 En el escrito de ampliación de demanda se deberá señalar el nombre del actor y el juicio en que se actúa, debiendo adjuntar, con las copias necesarias para el traslado, las pruebas y documentos que en su caso se presenten.
 
@@ -8343,15 +9127,15 @@ Cuando los demandados fueren varios el término para contestar les correrá indi
 
 El demandado en su contestación y en la contestación de ampliación de la demanda expresará:
 
-Los incidentes de previo y especial pronunciamiento a que haya lugar;
+I. Los incidentes de previo y especial pronunciamiento a que haya lugar;
 
-Las consideraciones que a su juicio impidan se emita decisión en cuanto al fondo, o demuestren que no ha nacido o se ha extinguido el derecho en que el actor apoya su demanda;
+II. Las consideraciones que a su juicio impidan se emita decisión en cuanto al fondo, o demuestren que no ha nacido o se ha extinguido el derecho en que el actor apoya su demanda;
 
-Se referirá concretamente a cada uno de los hechos que el demandante le impute de manera expresa, afirmándolos, negándolos, expresando que los ignora por no ser propios o exponiendo como ocurrieron, según sea el caso;
+III. Se referirá concretamente a cada uno de los hechos que el demandante le impute de manera expresa, afirmándolos, negándolos, expresando que los ignora por no ser propios o exponiendo como ocurrieron, según sea el caso;
 
-Los argumentos por medio de los cuales se demuestra la ineficacia de los conceptos de impugnación, y
+IV. Los argumentos por medio de los cuales se demuestra la ineficacia de los conceptos de impugnación, y
 
-Las pruebas que ofrezca.
+V. Las pruebas que ofrezca.
 
 En caso de que se ofrezca prueba pericial o testimonial, se precisarán los hechos sobre los que deban versar y se señalarán los nombres y domicilios del perito o de los testigos. Sin estos señalamientos se tendrán por no ofrecidas dichas pruebas.
 
@@ -8359,15 +9143,15 @@ En caso de que se ofrezca prueba pericial o testimonial, se precisarán los hech
 
 El demandado deberá adjuntar a su contestación:
 
-Copias de la misma y de los documentos que acompañe para el demandante y para el tercero señalado en la demanda;
+I. Copias de la misma y de los documentos que acompañe para el demandante y para el tercero señalado en la demanda;
 
-El documento en que acredite su personalidad cuando el demandado sea un particular y no gestione en nombre propio;
+II. El documento en que acredite su personalidad cuando el demandado sea un particular y no gestione en nombre propio;
 
-El cuestionario que debe desahogar el perito, el cual deberá ir firmado por el demandado;
+III. El cuestionario que debe desahogar el perito, el cual deberá ir firmado por el demandado;
 
-En su caso, la ampliación del cuestionario para el desahogo de la pericial ofrecida por el demandante, y
+IV. En su caso, la ampliación del cuestionario para el desahogo de la pericial ofrecida por el demandante, y
 
-Las pruebas documentales que ofrezca.
+V. Las pruebas documentales que ofrezca.
 
 Tratándose de la contestación a la ampliación de la demanda, se deberán adjuntar también los documentos previstos en este artículo, excepto aquellos que ya se hubieran acompañado al escrito de contestación de la demanda.
 
@@ -8391,31 +9175,31 @@ Cuando haya contradicciones entre los fundamentos de hecho y de derecho dados en
 
 En el juicio contencioso administrativo sólo serán de previo y especial pronunciamiento:
 
-El de acumulación de autos;
+I. El de acumulación de autos;
 
-El de nulidad de notificaciones;
+II. El de nulidad de notificaciones;
 
-El de interrupción por causa de muerte, disolución, incapacidad o declaratoria de ausencia, y
+III. El de interrupción por causa de muerte, disolución, incapacidad o declaratoria de ausencia, y
 
-La Recusación por causa de impedimento.
+IV. La Recusación por causa de impedimento.
 
 ###### Artículo 457.
 
 Procede la acumulación de dos o más juicios pendientes de resolución en los casos en que:
 
-Las partes sean las mismas y se invoquen idénticos agravios;
+I. Las partes sean las mismas y se invoquen idénticos agravios;
 
-Siendo diferentes las partes e invocándose distintos agravios al acto impugnado sea uno mismo o se impugnen varias partes del mismo acto, y
+II. Siendo diferentes las partes e invocándose distintos agravios al acto impugnado sea uno mismo o se impugnen varias partes del mismo acto, y
 
-Independientemente de que las partes y los agravios sean o no diversos, se impugnen actos que sean unos antecedentes o consecuencia de los otros.
+III. Independientemente de que las partes y los agravios sean o no diversos, se impugnen actos que sean unos antecedentes o consecuencia de los otros.
 
 ###### Artículo 458.
 
 La interrupción del juicio por causa de muerte, disolución, incapacidad o declaratoria de ausencia durará como máximo un año y se sujetará a lo siguiente:
 
-Se decretará por el magistrado a partir de la fecha en que éste tenga conocimiento de la existencia de alguno de los supuestos a que se refiere este artículo, y
+I. Se decretará por el magistrado a partir de la fecha en que éste tenga conocimiento de la existencia de alguno de los supuestos a que se refiere este artículo, y
 
-Si transcurrido el plazo máximo de interrupción, no comparece el albacea, el representante legal o el tutor, el magistrado acordará la reanudación del juicio, ordenando que todas las notificaciones se efectúen por lista al representante de la sucesión o de la liquidación, según sea el caso.
+II. Si transcurrido el plazo máximo de interrupción, no comparece el albacea, el representante legal o el tutor, el magistrado acordará la reanudación del juicio, ordenando que todas las notificaciones se efectúen por lista al representante de la sucesión o de la liquidación, según sea el caso.
 
 ###### Artículo 459.
 
@@ -8483,15 +9267,15 @@ El magistrado podrá acordar la exhibición de cualquier documento que tenga rel
 
 La prueba pericial se sujetará a lo siguiente:
 
-En el auto que recaiga a la contestación de la demanda o de su ampliación, se requerirá a las partes para que dentro del plazo de diez días presenten a sus peritos, a fin de que acrediten que reúnen los requisitos correspondientes, acepten el cargo y protesten su legal desempeño, apercibiéndolos de que si no lo hacen sin justa causa, o la persona propuesta no acepta el cargo o no reúne los requisitos de ley, sólo se considerará el peritaje de quien haya cumplimentado el requerimiento;
+I. En el auto que recaiga a la contestación de la demanda o de su ampliación, se requerirá a las partes para que dentro del plazo de diez días presenten a sus peritos, a fin de que acrediten que reúnen los requisitos correspondientes, acepten el cargo y protesten su legal desempeño, apercibiéndolos de que si no lo hacen sin justa causa, o la persona propuesta no acepta el cargo o no reúne los requisitos de ley, sólo se considerará el peritaje de quien haya cumplimentado el requerimiento;
 
-El magistrado, cuando a su juicio deba presidir la diligencia y lo permita la naturaleza de ésta, señalará lugar, día y hora para el desahogo de la prueba pericial pudiendo pedir a los peritos todas las aclaraciones que estime conducentes y exigirles la práctica de nuevas diligencias;
+II. El magistrado, cuando a su juicio deba presidir la diligencia y lo permita la naturaleza de ésta, señalará lugar, día y hora para el desahogo de la prueba pericial pudiendo pedir a los peritos todas las aclaraciones que estime conducentes y exigirles la práctica de nuevas diligencias;
 
-En los acuerdos por los que se les reconozca a cada perito, el magistrado instructor le concederá un plazo mínimo de quince días para que rinda su dictamen, con el apercibimiento a la parte que lo propuso de que únicamente se considerarán los dictámenes rendidos dentro del plazo concedido;
+III. En los acuerdos por los que se les reconozca a cada perito, el magistrado instructor le concederá un plazo mínimo de quince días para que rinda su dictamen, con el apercibimiento a la parte que lo propuso de que únicamente se considerarán los dictámenes rendidos dentro del plazo concedido;
 
-Por una sola vez y por causa que lo justifique, comunicada al magistrado antes de vencer los plazos mencionados en este artículo, las partes podrán solicitar la sustitución de su perito, señalando el nombre y domicilio de la nueva persona propuesta. La parte que haya sustituido a su perito conforme a la fracción I, ya no podrá hacerlo en el caso previsto en la fracción III de este precepto, y
+IV. Por una sola vez y por causa que lo justifique, comunicada al magistrado antes de vencer los plazos mencionados en este artículo, las partes podrán solicitar la sustitución de su perito, señalando el nombre y domicilio de la nueva persona propuesta. La parte que haya sustituido a su perito conforme a la fracción I, ya no podrá hacerlo en el caso previsto en la fracción III de este precepto, y
 
-El perito tercero será designado por el Magistrado de entre los que tenga registrado el Tribunal. En el caso de que no hubiere perito registrado en la ciencia o arte sobre el cual verse el peritaje, el magistrado designará bajo su responsabilidad a la persona que debe rendir dicho dictamen y las partes cubrirán sus honorarios. Cuando haya lugar a designar perito tercero valuador, el nombramiento deberá recaer en un perito legalmente autorizado, debiendo cubrirse sus honorarios por las partes.
+V. El perito tercero será designado por el Magistrado de entre los que tenga registrado el Tribunal. En el caso de que no hubiere perito registrado en la ciencia o arte sobre el cual verse el peritaje, el magistrado designará bajo su responsabilidad a la persona que debe rendir dicho dictamen y las partes cubrirán sus honorarios. Cuando haya lugar a designar perito tercero valuador, el nombramiento deberá recaer en un perito legalmente autorizado, debiendo cubrirse sus honorarios por las partes.
 
 ###### Artículo 467.
 
@@ -8513,13 +9297,13 @@ Cuando se soliciten copias de documentos que no puedan proporcionarse en la prá
 
 La valoración de las pruebas se hará de acuerdo con las siguientes disposiciones:
 
-Harán prueba plena la confesión expresa de las partes, las presunciones legales que no admitan prueba en contrario, así como los hechos legalmente afirmados por autoridades en documentos públicos; pero, si en estos últimos se contienen declaraciones de verdad o manifestaciones de hechos de particulares, los documentos sólo prueban plenamente que, ante la autoridad que los expidió, se hicieron tales declaraciones o manifestaciones, pero no prueban la verdad de lo declarado o manifestado;
+I. Harán prueba plena la confesión expresa de las partes, las presunciones legales que no admitan prueba en contrario, así como los hechos legalmente afirmados por autoridades en documentos públicos; pero, si en estos últimos se contienen declaraciones de verdad o manifestaciones de hechos de particulares, los documentos sólo prueban plenamente que, ante la autoridad que los expidió, se hicieron tales declaraciones o manifestaciones, pero no prueban la verdad de lo declarado o manifestado;
 
-Tratándose de actos de comprobación de las autoridades administrativas, se entenderán como legalmente afirmados los hechos que constan en las actas respectivas;
+II. Tratándose de actos de comprobación de las autoridades administrativas, se entenderán como legalmente afirmados los hechos que constan en las actas respectivas;
 
-El valor de las pruebas pericial y testimonial, así como el de las demás pruebas quedará a la prudente apreciación del magistrado, y
+III. El valor de las pruebas pericial y testimonial, así como el de las demás pruebas quedará a la prudente apreciación del magistrado, y
 
-Cuando por el enlace de las pruebas rendidas y de las presunciones formadas, el magistrado adquiera convicción distinta acerca de los hechos materia del litigio, podrá valorar las pruebas sin sujetarse a lo dispuesto en las fracciones anteriores, debiendo fundar razonadamente esta parte de su sentencia.
+IV. Cuando por el enlace de las pruebas rendidas y de las presunciones formadas, el magistrado adquiera convicción distinta acerca de los hechos materia del litigio, podrá valorar las pruebas sin sujetarse a lo dispuesto en las fracciones anteriores, debiendo fundar razonadamente esta parte de su sentencia.
 
 #### Capítulo VIII · Del Cierre de la Instrucción
 
@@ -8551,15 +9335,15 @@ En el caso de sentencias en que se condene a la autoridad a la restitución de u
 
 Se declarará que una resolución administrativa es ilegal cuando se demuestre alguna de las siguientes causales:
 
-Incompetencia del funcionario que la haya dictado u ordenado o tramitado el procedimiento del que deriva dicha resolución;
+I. Incompetencia del funcionario que la haya dictado u ordenado o tramitado el procedimiento del que deriva dicha resolución;
 
-Omisión de los requisitos formales exigidos por las leyes, que afecte las defensas del particular y trascienda al sentido de la resolución impugnada, inclusive la ausencia de fundamentación o motivación, en su caso;
+II. Omisión de los requisitos formales exigidos por las leyes, que afecte las defensas del particular y trascienda al sentido de la resolución impugnada, inclusive la ausencia de fundamentación o motivación, en su caso;
 
-Vicios del procedimiento que afecten las defensas del particular y trasciendan al sentido de la resolución impugnada;
+III. Vicios del procedimiento que afecten las defensas del particular y trasciendan al sentido de la resolución impugnada;
 
-Si los hechos que la motivaron no se realizaron, fueron distintos o se apreciaron en forma equivocada, o bien si se dicto en contravención de las disposiciones aplicadas o dejo de aplicar las debidas, y
+IV. Si los hechos que la motivaron no se realizaron, fueron distintos o se apreciaron en forma equivocada, o bien si se dicto en contravención de las disposiciones aplicadas o dejo de aplicar las debidas, y
 
-Cuando la resolución administrativa dictada en ejercicio de facultades discrecionales no corresponda a los fines para los cuales la ley confiera dichas facultades.
+V. Cuando la resolución administrativa dictada en ejercicio de facultades discrecionales no corresponda a los fines para los cuales la ley confiera dichas facultades.
 
 La sala podrá hacer valer de oficio, por ser de orden público, la incompetencia de la autoridad para dictar la resolución impugnada y la ausencia total de fundamentación o motivación en dicha resolución.
 
@@ -8567,13 +9351,13 @@ La sala podrá hacer valer de oficio, por ser de orden público, la incompetenci
 
 La sentencia definitiva podrá:
 
-Reconocer la validez de la resolución impugnada;
+I. Reconocer la validez de la resolución impugnada;
 
-Declarar la nulidad de la resolución impugnada;
+II. Declarar la nulidad de la resolución impugnada;
 
-Declarar la nulidad de la resolución impugnada para determinados efectos, debiendo precisar con claridad la forma y términos en que la autoridad debe cumplirla, salvo que se trate de facultades discrecionales, y
+III. Declarar la nulidad de la resolución impugnada para determinados efectos, debiendo precisar con claridad la forma y términos en que la autoridad debe cumplirla, salvo que se trate de facultades discrecionales, y
 
-Declarar la existencia de un derecho subjetivo y condenar al cumplimiento de una obligación, así como declarar la nulidad de la resolución impugnada.
+IV. Declarar la existencia de un derecho subjetivo y condenar al cumplimiento de una obligación, así como declarar la nulidad de la resolución impugnada.
 
 Si la sentencia obliga a la autoridad a realizar un determinado acto o iniciar un procedimiento, deberá cumplirse en un plazo de dos meses contados a partir de que la sentencia quede firme.
 
@@ -8615,43 +9399,43 @@ La aplicación de las disposiciones en materia de coordinación hacendaria corre
 
 El presente título contiene los principios fundamentales bajo los cuales se establecerá la coordinación hacendaria entre el Gobierno del Estado y los municipios, cuyas disposiciones tienen por objeto:
 
-Normar y definir, conforme a las atribuciones constitucionales del Congreso, las bases de operación de carácter general y específico, a que habrán de sujetarse los recursos que se ejercerán en el Estado, a través de lo establecido en la Ley de Coordinación Fiscal y en el Decreto del Presupuesto de Egresos de la Federación y del Estado para el año correspondiente, así como en otros ordenamientos, a través de los que se deriven programas de descentralización del gasto;
+I. Normar y definir, conforme a las atribuciones constitucionales del Congreso, las bases de operación de carácter general y específico, a que habrán de sujetarse los recursos que se ejercerán en el Estado, a través de lo establecido en la Ley de Coordinación Fiscal y en el Decreto del Presupuesto de Egresos de la Federación y del Estado para el año correspondiente, así como en otros ordenamientos, a través de los que se deriven programas de descentralización del gasto;
 
-Establecer el Sistema Estatal de Coordinación Hacendaria para consolidar un federalismo hacendario garante de la soberanía estatal; respetuoso de los municipios, y para que con justicia y equidad, se asignen recursos considerando los rezagos sociales y las disparidades regionales del Estado;
+II. Establecer el Sistema Estatal de Coordinación Hacendaria para consolidar un federalismo hacendario garante de la soberanía estatal; respetuoso de los municipios, y para que con justicia y equidad, se asignen recursos considerando los rezagos sociales y las disparidades regionales del Estado;
 
-Establecer las bases de cálculo para la distribución a los municipios de los ingresos derivados de los Sistema (sic) Nacional de Coordinación Fiscal y Estatal de Coordinación Hacendaria, determinando montos y plazos de pago de las participaciones;
+III. Establecer las bases de cálculo para la distribución a los municipios de los ingresos derivados de los Sistema (sic) Nacional de Coordinación Fiscal y Estatal de Coordinación Hacendaria, determinando montos y plazos de pago de las participaciones;
 
 *REFORMADA, P.O. 30 DE DICIEMBRE DE 2005*
 
-Determinar las participaciones que corresponderán a los municipios, y éstos a su vez determinar y entregar las que le correspondan a las Presidencias de Comunidad, en el marco del Sistema Estatal de Coordinación Hacendaria;
+IV. Determinar las participaciones que corresponderán a los municipios, y éstos a su vez determinar y entregar las que le correspondan a las Presidencias de Comunidad, en el marco del Sistema Estatal de Coordinación Hacendaria;
 
-Procurar entre las instancias de Gobierno y sus competencias, la coordinación en materia de gasto, para garantizar que la presupuestación, ejercicio, control y evaluación de los recursos se realice con base en criterios de oportunidad, equidad y eficiencia;
+V. Procurar entre las instancias de Gobierno y sus competencias, la coordinación en materia de gasto, para garantizar que la presupuestación, ejercicio, control y evaluación de los recursos se realice con base en criterios de oportunidad, equidad y eficiencia;
 
-Definir las bases para ejercer el control coordinado de los patrimonios estatal y municipal, así como ofrecer en garantía parte de estos patrimonios sin comprometer necesariamente las participaciones fiscales federales;
+VI. Definir las bases para ejercer el control coordinado de los patrimonios estatal y municipal, así como ofrecer en garantía parte de estos patrimonios sin comprometer necesariamente las participaciones fiscales federales;
 
-Fijar las facultades y obligaciones de los órganos estatales en materia de coordinación hacendaria, a efecto de propiciar una adecuada coordinación entre el Estado y los municipios para la administración de los ingresos que les corresponde, en cuanto a la recaudación, vigilancia, control y evaluación del gasto público;
+VII. Fijar las facultades y obligaciones de los órganos estatales en materia de coordinación hacendaria, a efecto de propiciar una adecuada coordinación entre el Estado y los municipios para la administración de los ingresos que les corresponde, en cuanto a la recaudación, vigilancia, control y evaluación del gasto público;
 
-Promover en el marco del Sistema Estatal de Coordinación Hacendaria, dar mayor equidad, claridad y transparencia a la fórmula de distribución de participaciones a los municipios, bajo un permanente esquema de incentivos al esfuerzo recaudatorio que cada uno realice, particularmente en impuestos municipales;
+VIII. Promover en el marco del Sistema Estatal de Coordinación Hacendaria, dar mayor equidad, claridad y transparencia a la fórmula de distribución de participaciones a los municipios, bajo un permanente esquema de incentivos al esfuerzo recaudatorio que cada uno realice, particularmente en impuestos municipales;
 
-Constituir los organismos en materia hacendaria para el cumplimiento de los objetivos de este código. Así como de los convenios de coordinación;
+IX. Constituir los organismos en materia hacendaria para el cumplimiento de los objetivos de este código. Así como de los convenios de coordinación;
 
-Promover la participación ciudadana en los ámbitos estatal y municipales para la toma de decisiones en la orientación, definición y jerarquización de los programas y proyectos públicos, de acuerdo a las normas establecidas, y
+X. Promover la participación ciudadana en los ámbitos estatal y municipales para la toma de decisiones en la orientación, definición y jerarquización de los programas y proyectos públicos, de acuerdo a las normas establecidas, y
 
-Reducir la dependencia financiera de los municipios, promoviendo la eficiencia en la recaudación de sus ingresos propios.
+XI. Reducir la dependencia financiera de los municipios, promoviendo la eficiencia en la recaudación de sus ingresos propios.
 
 ###### Artículo 481.
 
 Los recursos objeto de coordinación hacendaria son los siguientes:
 
-Las participaciones federales, establecidas en el capítulo I de la Ley de Coordinación Fiscal que se aplican en el Estado;
+I. Las participaciones federales, establecidas en el capítulo I de la Ley de Coordinación Fiscal que se aplican en el Estado;
 
-Las aportaciones federales, constituidas por los fondos establecidos en el capítulo V de la Ley de Coordinación Fiscal y que se regulan en el presente ordenamiento en uso de las facultades conferidas al Estado en la Constitución Federal y en la Constitución Local para establecer el destino de dichos recursos, mismos que se aplicarán, administrarán, ejercerán, supervisarán y fiscalizarán a través del ejercicio de las atribuciones contenidas en el presente código y demás ordenamientos;
+II. Las aportaciones federales, constituidas por los fondos establecidos en el capítulo V de la Ley de Coordinación Fiscal y que se regulan en el presente ordenamiento en uso de las facultades conferidas al Estado en la Constitución Federal y en la Constitución Local para establecer el destino de dichos recursos, mismos que se aplicarán, administrarán, ejercerán, supervisarán y fiscalizarán a través del ejercicio de las atribuciones contenidas en el presente código y demás ordenamientos;
 
-Las reasignaciones del gasto derivados del Presupuesto de Egresos de la Federación y del Estado que se ejerzan a través de convenios o acuerdos;
+III. Las reasignaciones del gasto derivados del Presupuesto de Egresos de la Federación y del Estado que se ejerzan a través de convenios o acuerdos;
 
-Los ingresos provenientes de empréstitos y créditos que contraten conjunta o separadamente, el Gobierno del Estado, los ayuntamientos y sus entidades, en los términos y condiciones previstas en este código, y
+IV. Los ingresos provenientes de empréstitos y créditos que contraten conjunta o separadamente, el Gobierno del Estado, los ayuntamientos y sus entidades, en los términos y condiciones previstas en este código, y
 
-Los ingresos propios que corresponden a impuestos, derechos, aprovechamientos, productos y los demás que previene este código, en cuanto a su captación, participaciones en su caso y entero correspondiente.
+V. Los ingresos propios que corresponden a impuestos, derechos, aprovechamientos, productos y los demás que previene este código, en cuanto a su captación, participaciones en su caso y entero correspondiente.
 
 ###### Artículo 482.
 
@@ -8661,29 +9445,29 @@ Los municipios que no cuenten con la capacidad e infraestructura administrativa 
 
 El Congreso conocerá de los convenios de coordinación y de colaboración administrativa que se celebren entre el Estado y los municipios o éstos entre sí, mismos que deberán contener las disposiciones generales y específicas de acuerdo con las bases y contenidos mínimos que se establecen en este ordenamiento y demás Leyes aplicables; dichos convenios deberán publicarse en el Periódico Oficial del Estado tratarán entre otras materias, las siguientes:
 
-Registro de contribuyentes;
+I. Registro de contribuyentes;
 
-Determinación y liquidación de contribuciones y de sus accesorios;
+II. Determinación y liquidación de contribuciones y de sus accesorios;
 
-Recaudación, notificación y cobranza de créditos fiscales;
+III. Recaudación, notificación y cobranza de créditos fiscales;
 
-Asistencia al contribuyente;
+IV. Asistencia al contribuyente;
 
-Autorización del pago de créditos fiscales en plazo diferido o en parcialidades;
+V. Autorización del pago de créditos fiscales en plazo diferido o en parcialidades;
 
-Aplicación y condonación de multas;
+VI. Aplicación y condonación de multas;
 
-Comprobación del cumplimiento de disposiciones fiscales;
+VII. Comprobación del cumplimiento de disposiciones fiscales;
 
-Asesoría y apoyo técnico en informática;
+VIII. Asesoría y apoyo técnico en informática;
 
-Tramitación y resolución del recurso administrativo de inconformidad;
+IX. Tramitación y resolución del recurso administrativo de inconformidad;
 
-Intervención en los procedimientos administrativos;
+X. Intervención en los procedimientos administrativos;
 
-Elaboración de programas financieros, de planeación, programación, evaluación y control, gestión, contratación de deuda pública, de inversión, de administración del patrimonio o en materia de gasto público, y
+XI. Elaboración de programas financieros, de planeación, programación, evaluación y control, gestión, contratación de deuda pública, de inversión, de administración del patrimonio o en materia de gasto público, y
 
-Las demás no comprendidas en las fracciones anteriores, relacionadas con la materia hacendaría.
+XII. Las demás no comprendidas en las fracciones anteriores, relacionadas con la materia hacendaría.
 
 ###### Artículo 484.
 
@@ -8741,11 +9525,11 @@ Con las atribuciones conferidas al Gobierno del Estado y a los ayuntamientos der
 
 El Sistema Estatal de Coordinación Hacendaria tiene por objeto:
 
-Armonizar la Hacienda Estatal con las Haciendas de los municipios;
+I. Armonizar la Hacienda Estatal con las Haciendas de los municipios;
 
-Establecer las bases para la coordinación de las haciendas públicas en materia de ingresos, gasto, patrimonio y financiamiento, y
+II. Establecer las bases para la coordinación de las haciendas públicas en materia de ingresos, gasto, patrimonio y financiamiento, y
 
-Fijar los criterios para la distribución de recursos a los municipios.
+III. Fijar los criterios para la distribución de recursos a los municipios.
 
 ###### Artículo 493.
 
@@ -8809,63 +9593,63 @@ Los fondos creados a favor del Estado y de sus municipios, con cargo a recursos 
 
 Los ingresos municipales derivados del Sistema Nacional de Coordinación Fiscal e incentivos federales derivados de convenios y del Sistema Estatal de Coordinación Hacendaria serán equivalentes a:
 
-Ingresos ministrados por el Gobierno Federal:
+I. Ingresos ministrados por el Gobierno Federal:
 
-El 100% del Fondo de Fomento Municipal;
+a) El 100% del Fondo de Fomento Municipal;
 
-El 20% del Fondo General de Participaciones;
+b) El 20% del Fondo General de Participaciones;
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2007)
+c) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2007)
 
 *ADICIONADO, P.O. 30 DE DICIEMBRE DE 2005*
 
-El 20% de los ingresos correspondientes a la actualización del 80% de las Bases Especiales de Tributación (BET);
+d) El 20% de los ingresos correspondientes a la actualización del 80% de las Bases Especiales de Tributación (BET);
 
 *REFORMADO [N. DE E. REPUBLICADO], P.O. 31 DE DICIEMBRE DE 2007*
 
-El 20% de la recaudación correspondiente al Impuesto Especial Sobre Producción y Servicios;
+e) El 20% de la recaudación correspondiente al Impuesto Especial Sobre Producción y Servicios;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2007*
 
-El 20% de la recaudación correspondiente al Impuesto Sobre Automóviles Nuevos;
+f) El 20% de la recaudación correspondiente al Impuesto Sobre Automóviles Nuevos;
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2007*
 
-El 20% de la recaudación correspondiente al Impuesto Sobre Tenencia o Uso de Vehículos;
+g) El 20% de la recaudación correspondiente al Impuesto Sobre Tenencia o Uso de Vehículos;
 
 N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO QUE MODIFICA EL CÓDIGO.
 
 *REFORMADO, P.O. 23 DE DICIEMBRE DE 2008*
 
-El 20% del incentivo derivado de la recaudación del impuesto especial sobre producción y servicios a la venta final de gasolinas y diesel;
+h) El 20% del incentivo derivado de la recaudación del impuesto especial sobre producción y servicios a la venta final de gasolinas y diesel;
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2021*
 
-El 20% del Fondo de Compensación;
+i) El 20% del Fondo de Compensación;
 
 *REFORMADO, P.O. 22 DE DICIEMBRE DE 2021*
 
-El 20% del Fondo de Fiscalización y Recaudación, e
+j) El 20% del Fondo de Fiscalización y Recaudación, e
 
 *ADICIONADO, P.O. 22 DE DICIEMBRE DE 2021*
 
-El 20% de la recaudación del Impuesto Sobre la Renta por la enajenación de bienes inmuebles.
+k) El 20% de la recaudación del Impuesto Sobre la Renta por la enajenación de bienes inmuebles.
 
 *ADICIONADO, P.O. 29 DE NOVIEMBRE DE 2023*
 
-El 20% de la recaudación del Fondo de Compensación del Impuesto Sobre automóviles Nuevos.
+l) El 20% de la recaudación del Fondo de Compensación del Impuesto Sobre automóviles Nuevos.
 
-Ingresos ministrados por el Gobierno del Estado:
+II. Ingresos ministrados por el Gobierno del Estado:
 
-El 60% de la recaudación correspondiente al Impuesto sobre diversiones y espectáculos públicos;
+a) El 60% de la recaudación correspondiente al Impuesto sobre diversiones y espectáculos públicos;
 
-El 50% de la recaudación correspondiente al Impuesto sobre loterías, rifas, sorteos, concursos y juegos con cruce de apuestas;
+b) El 50% de la recaudación correspondiente al Impuesto sobre loterías, rifas, sorteos, concursos y juegos con cruce de apuestas;
 
-El 20% de la recaudación correspondiente al Impuesto sobre servicios de hospedaje;
+c) El 20% de la recaudación correspondiente al Impuesto sobre servicios de hospedaje;
 
-El 10% de la recaudación correspondiente al impuesto sobre nóminas, y
+d) El 10% de la recaudación correspondiente al impuesto sobre nóminas, y
 
-El 10% de la recaudación correspondiente al Impuesto sobre Tenencia o Uso de Vehículos.
+e) El 10% de la recaudación correspondiente al Impuesto sobre Tenencia o Uso de Vehículos.
 
 ###### Artículo 503 A.
 
@@ -8893,7 +9677,7 @@ Los ingresos señalados en el artículo anterior, integrarán el Fondo Estatal P
 
 *REFORMADA, P.O. 24 DE DICIEMBRE DE 2003*
 
-El Fondo de Garantía estará constituido por los ingresos que establece el Artículo anterior, determinados sólo para efectos de referencia, con base en la Ley de Ingresos del Estado, para el Ejercicio Fiscal de que se trate.
+I. El Fondo de Garantía estará constituido por los ingresos que establece el Artículo anterior, determinados sólo para efectos de referencia, con base en la Ley de Ingresos del Estado, para el Ejercicio Fiscal de que se trate.
 
 La distribución por municipio, se realizará con base en el coeficiente efectivo del ejercicio inmediato anterior.
 
@@ -8901,15 +9685,15 @@ El coeficiente efectivo será el resultado de dividir el monto de las participac
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2007*
 
-Adicionalmente se asignarán a los municipios, la diferencia que resulte de restar al Fondo Estatal Participable observado, el Fondo de Garantía, de la siguiente forma:
+II. Adicionalmente se asignarán a los municipios, la diferencia que resulte de restar al Fondo Estatal Participable observado, el Fondo de Garantía, de la siguiente forma:
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2007*
 
-Fondo Poblacional. El Fondo de Población se constituirá con un monto igual al 20% de la citada diferencia y se distribuirá entre los municipios del Estado con base al número de habitantes, de acuerdo a la última información oficial que hubiera dado a conocer el Instituto de Estadística, Geografía e Informática.
+a) Fondo Poblacional. El Fondo de Población se constituirá con un monto igual al 20% de la citada diferencia y se distribuirá entre los municipios del Estado con base al número de habitantes, de acuerdo a la última información oficial que hubiera dado a conocer el Instituto de Estadística, Geografía e Informática.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2007*
 
-Fondo Recaudatorio Predial. El Fondo Recaudatorio se constituirá con un monto igual al 25% de dicha diferencia y se distribuirá entre los municipios del Estado con base a la dinámica de la recaudación del Impuesto Predial, correspondiente al ejercicio fiscal inmediato anterior al de la entrega del Fondo Estatal Participable.
+b) Fondo Recaudatorio Predial. El Fondo Recaudatorio se constituirá con un monto igual al 25% de dicha diferencia y se distribuirá entre los municipios del Estado con base a la dinámica de la recaudación del Impuesto Predial, correspondiente al ejercicio fiscal inmediato anterior al de la entrega del Fondo Estatal Participable.
 
 La dinámica de recaudación del Impuesto predial, será el resultado de multiplicar el coeficiente de crecimiento del Impuesto Predial de cada Municipio por el importe a que hace referencia el párrafo anterior.
 
@@ -8919,7 +9703,7 @@ El coeficiente derivado del párrafo anterior, se dividirá entre la sumatoria d
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2007*
 
-Fondo Recaudatorio Derechos de Agua. El Fondo Recaudatorio se constituirá con un monto igual al 25% de dicha diferencia y se distribuirá entre los municipios del Estado con base a la dinámica de la recaudación de los Derechos de Agua, correspondiente al ejercicio fiscal inmediato anterior al de la entrega del Fondo Estatal Participable.
+c) Fondo Recaudatorio Derechos de Agua. El Fondo Recaudatorio se constituirá con un monto igual al 25% de dicha diferencia y se distribuirá entre los municipios del Estado con base a la dinámica de la recaudación de los Derechos de Agua, correspondiente al ejercicio fiscal inmediato anterior al de la entrega del Fondo Estatal Participable.
 
 La dinámica de recaudación de los Derechos de Agua, será el resultado de multiplicar el coeficiente de crecimiento de los Derechos de Agua de cada Municipio por el importe a que hace referencia el párrafo anterior.
 
@@ -8927,11 +9711,11 @@ Para la obtención del crecimiento de los derechos de agua en primer lugar se di
 
 El coeficiente derivado del párrafo anterior, se dividirá entre la sumatoria de coeficientes de todos los municipios determinado con base a dicho párrafo, y
 
-(DEROGADO, P.O. 31 DE DICIEMBRE DE 2007)
+d) (DEROGADO, P.O. 31 DE DICIEMBRE DE 2007)
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2007*
 
-Fondo de Estabilización a la Recaudación del Impuesto Predial. Se integrará con un 10% de la diferencia establecida en la fracción II de este artículo, multiplicada por el coeficiente de recaudación determinado con base en el esfuerzo recaudatorio de cada municipio correspondiente al ejercicio inmediato anterior al de la entrega del Fondo Estatal Participable.
+e) Fondo de Estabilización a la Recaudación del Impuesto Predial. Se integrará con un 10% de la diferencia establecida en la fracción II de este artículo, multiplicada por el coeficiente de recaudación determinado con base en el esfuerzo recaudatorio de cada municipio correspondiente al ejercicio inmediato anterior al de la entrega del Fondo Estatal Participable.
 
 El coeficiente de cada Municipio se obtendrá dividiendo su recaudación, entre la sumatoria del total de municipios.
 
@@ -8939,7 +9723,7 @@ Se entiende por esfuerzo recaudatorio las acciones de carácter administrativo o
 
 *ADICIONADO, P.O. 31 DE DICIEMBRE DE 2007*
 
-Fondo de Estabilización a la Recaudación de los Derechos de Agua. Se integrará con un 10% de la diferencia establecida en la fracción II de este artículo, multiplicada por el coeficiente de recaudación determinado con base en el esfuerzo recaudatorio de cada Municipio correspondiente al ejercicio inmediato anterior al de la entrega del Fondo Estatal Participable.
+f) Fondo de Estabilización a la Recaudación de los Derechos de Agua. Se integrará con un 10% de la diferencia establecida en la fracción II de este artículo, multiplicada por el coeficiente de recaudación determinado con base en el esfuerzo recaudatorio de cada Municipio correspondiente al ejercicio inmediato anterior al de la entrega del Fondo Estatal Participable.
 
 El coeficiente de cada Municipio se obtendrá dividiendo su recaudación, entre la sumatoria del total de municipios.
 
@@ -8947,7 +9731,7 @@ Se entiende por esfuerzo recaudatorio las acciones de carácter administrativo o
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2007*
 
-Fondo de Desarrollo Municipal. El Fondo de Desarrollo Municipal se constituirá con un monto igual al 10% de la misma diferencia y se distribuirá en proporción inversa a las participaciones por habitante que tenga cada Municipio, éstas serán el resultado de la suma de los Fondos a que se refieren las fracciones I y II en sus incisos a), b), c), e) y f) de este artículo en el ejercicio de que se trate.
+g) Fondo de Desarrollo Municipal. El Fondo de Desarrollo Municipal se constituirá con un monto igual al 10% de la misma diferencia y se distribuirá en proporción inversa a las participaciones por habitante que tenga cada Municipio, éstas serán el resultado de la suma de los Fondos a que se refieren las fracciones I y II en sus incisos a), b), c), e) y f) de este artículo en el ejercicio de que se trate.
 
 ###### Artículo 504 A.
 
@@ -8957,11 +9741,11 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE ART
 
 Los ingresos municipales establecidos en el artículo 503, fracción I, incisos h) e i), ministrados por el Gobierno Federal al Estado por concepto de incentivo derivado de la recaudación que este último realice por el impuesto especial sobre producción y servicios a la venta final de gasolinas y diesel (incentivo IEPS), a que refiere el artículo 2-A fracción II de la ley del citado impuesto y por el Fondo de Compensación (FOCO), se distribuirá entre los municipios del Estado a través de la constitución de los siguientes fondos:
 
-Determinación con base a la población. Se constituirá con el 70% de los ingresos que por concepto del incentivo IEPS y del FOCO obtenga el Estado, mismos que se distribuirán entre los municipios, multiplicados por el coeficiente de población de cada Municipio.
+I. Determinación con base a la población. Se constituirá con el 70% de los ingresos que por concepto del incentivo IEPS y del FOCO obtenga el Estado, mismos que se distribuirán entre los municipios, multiplicados por el coeficiente de población de cada Municipio.
 
 El coeficiente de población se obtendrá dividiendo el número de habitantes del Municipio de que se trate entre el total del número de habitantes de los 60 municipios. El número de habitantes se tomará de acuerdo a la última información oficial que hubiera dado a conocer el Instituto Nacional de Estadística, Geografía e Informática.
 
-Determinación del fondo recaudatorio predial. El fondo recaudatorio se constituirá con el 10% de los ingresos que por concepto del incentivo IEPS y del FOCO obtenga el Estado, que se distribuirá entre los municipios, multiplicados por el coeficiente de crecimiento de la recaudación del impuesto predial.
+II. Determinación del fondo recaudatorio predial. El fondo recaudatorio se constituirá con el 10% de los ingresos que por concepto del incentivo IEPS y del FOCO obtenga el Estado, que se distribuirá entre los municipios, multiplicados por el coeficiente de crecimiento de la recaudación del impuesto predial.
 
 El coeficiente de crecimiento de la recaudación del impuesto predial se obtendrá dividiendo el crecimiento de la recaudación del impuesto predial del municipio del año de que se trate, entre el total de crecimiento de la recaudación de impuesto predial de los 60 municipios.
 
@@ -8969,7 +9753,7 @@ El crecimiento de la recaudación del impuesto predial se obtendrá dividiendo e
 
 Las cifras de impuesto predial se tomarán de acuerdo a la última información oficial validada por la Secretaría de Hacienda y Crédito Público.
 
-Determinación del fondo recaudatorio derechos de agua. El fondo recaudatorio se constituirá con el 10% de los ingresos que por concepto del incentivo IEPS y del FOCO obtenga el Estado, que se distribuirá entre los municipios, multiplicados por el coeficiente de crecimiento de la recaudación de los derechos de agua.
+III. Determinación del fondo recaudatorio derechos de agua. El fondo recaudatorio se constituirá con el 10% de los ingresos que por concepto del incentivo IEPS y del FOCO obtenga el Estado, que se distribuirá entre los municipios, multiplicados por el coeficiente de crecimiento de la recaudación de los derechos de agua.
 
 El coeficiente de crecimiento de la recaudación de los derechos de agua se obtendrá dividiendo el crecimiento de la recaudación de los derechos de agua del Municipio del año de que se trate, entre el total de crecimiento de la recaudación de los derechos de agua de los 60 municipios.
 
@@ -8977,11 +9761,11 @@ El crecimiento de la recaudación de los derechos de agua se obtendrá dividiend
 
 Las cifras de los derechos de agua se tomarán de acuerdo a la última información oficial validada por la Secretaría de Hacienda y Crédito Público.
 
-Fondo de estabilización a la recaudación del impuesto predial. Se constituirá con un 5% de los ingresos que por concepto del incentivo IEPS y del FOCO obtenga el Estado, que se distribuirá entre los municipios, multiplicados por el coeficiente de recaudación del impuesto predial, tomando en cuenta las cifras más recientes validadas por la Secretaría de Hacienda y Crédito Público.
+IV. Fondo de estabilización a la recaudación del impuesto predial. Se constituirá con un 5% de los ingresos que por concepto del incentivo IEPS y del FOCO obtenga el Estado, que se distribuirá entre los municipios, multiplicados por el coeficiente de recaudación del impuesto predial, tomando en cuenta las cifras más recientes validadas por la Secretaría de Hacienda y Crédito Público.
 
 El coeficiente de recaudación del impuesto predial se obtendrá dividiendo la recaudación del impuesto predial del Municipio de que se trate, correspondiente al ejercicio inmediato anterior al ejercicio por el que se determina la distribución, entre el total de la recaudación del impuesto predial de los 60 municipios.
 
-Fondo de estabilización a la recaudación de los derechos de agua. Se constituirá con un 5% de los ingresos que por concepto del incentivo IEPS y del FOCO obtenga el Estado, que se distribuirá entre los municipios, multiplicados por el coeficiente de recaudación de los derechos de agua, tomando en cuenta las cifras más recientes validadas por la Secretaría de Hacienda y Crédito Público.
+V. Fondo de estabilización a la recaudación de los derechos de agua. Se constituirá con un 5% de los ingresos que por concepto del incentivo IEPS y del FOCO obtenga el Estado, que se distribuirá entre los municipios, multiplicados por el coeficiente de recaudación de los derechos de agua, tomando en cuenta las cifras más recientes validadas por la Secretaría de Hacienda y Crédito Público.
 
 El coeficiente de recaudación de los derechos de agua, se obtendrá dividiendo la recaudación de los derechos de agua del Municipio de que se trate, correspondiente al ejercicio inmediato anterior al ejercicio por el que se determina la distribución, entre el total de la recaudación de los derechos de agua de los 60 municipios.
 
@@ -8997,11 +9781,11 @@ Los ingresos por concepto de incentivo derivado de la recaudación que el Estado
 
 Los ingresos municipales establecidos en el artículo 503, fracción I, inciso k), que por concepto de incentivo del Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles a que se refiere el artículo 126 de la Ley del Impuesto Sobre la Renta, obtenga el Estado y que le sean transferidos por el Gobierno Federal, se distribuirán entre los municipios del Estado a través de la constitución de los fondos siguientes:
 
-Fondo Poblacional. Se constituirá con el 20% de los ingresos a que se refiere el artículo 503, fracción I, inciso k), que por concepto de la recaudación del Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles obtenga el Estado, mismos que se distribuirán entre los municipios, multiplicando por el coeficiente de población de cada Municipio.
+I. Fondo Poblacional. Se constituirá con el 20% de los ingresos a que se refiere el artículo 503, fracción I, inciso k), que por concepto de la recaudación del Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles obtenga el Estado, mismos que se distribuirán entre los municipios, multiplicando por el coeficiente de población de cada Municipio.
 
 El coeficiente de población se obtendrá dividiendo el número de habitantes del Municipio de que se trate entre el total del número de habitantes de los 60 municipios. El número de habitantes se tomará de acuerdo a la última información oficial que hubiera dado a conocer el Instituto Nacional de Estadística y Geografía.
 
-Fondo recaudatorio del impuesto predial. Este fondo se constituirá con el 25% de los ingresos a que se refiere el artículo 503, fracción I, inciso k), que por concepto de la recaudación del Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles obtenga el Estado, que se distribuirá entre los municipios, multiplicando por el coeficiente de crecimiento de la recaudación del impuesto predial.
+II. Fondo recaudatorio del impuesto predial. Este fondo se constituirá con el 25% de los ingresos a que se refiere el artículo 503, fracción I, inciso k), que por concepto de la recaudación del Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles obtenga el Estado, que se distribuirá entre los municipios, multiplicando por el coeficiente de crecimiento de la recaudación del impuesto predial.
 
 El coeficiente de crecimiento de la recaudación del impuesto predial se obtendrá dividiendo el crecimiento de la recaudación del impuesto predial del municipio del año de que se trate, entre el total de crecimiento de la recaudación de impuesto predial de los 60 municipios.
 
@@ -9009,7 +9793,7 @@ El crecimiento de la recaudación del impuesto predial se obtendrá dividiendo e
 
 Las cifras de impuesto predial se tomarán de acuerdo a la última información oficial validada por la Secretaría de Hacienda y Crédito Público.
 
-Fondo recaudatorio de los derechos por suministro de agua potable. Este fondo recaudatorio se constituirá con el 25% de los ingresos a que se refiere el artículo 503, fracción I, inciso k), que por concepto de la recaudación del Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles obtenga el Estado, y se distribuirá entre los municipios, multiplicando por el coeficiente de crecimiento de la recaudación de los derechos por suministro de agua potable.
+III. Fondo recaudatorio de los derechos por suministro de agua potable. Este fondo recaudatorio se constituirá con el 25% de los ingresos a que se refiere el artículo 503, fracción I, inciso k), que por concepto de la recaudación del Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles obtenga el Estado, y se distribuirá entre los municipios, multiplicando por el coeficiente de crecimiento de la recaudación de los derechos por suministro de agua potable.
 
 El coeficiente de crecimiento de la recaudación de los derechos por suministro de agua potable se obtendrá dividiendo el crecimiento de la recaudación de los derechos por suministro de agua potable del Municipio del año de que se trate, entre el total de crecimiento de la recaudación de los derechos por suministro de agua potable de los 60 municipios.
 
@@ -9017,15 +9801,15 @@ El crecimiento de la recaudación de los derechos por suministro de agua potable
 
 Las cifras de los derechos por suministro de agua potable se tomarán de acuerdo a la última información oficial validada por la Secretaría de Hacienda y Crédito Público.
 
-Fondo de estabilización a la recaudación del impuesto predial. Se constituirá con un 10% de los ingresos a que se refiere el artículo 503, fracción I, inciso k), que por concepto de la recaudación del Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles obtenga el Estado, que se distribuirá entre los municipios, multiplicados por el coeficiente de recaudación del impuesto predial, tomando en cuenta las cifras más recientes validadas por la Secretaría de Hacienda y Crédito Público.
+IV. Fondo de estabilización a la recaudación del impuesto predial. Se constituirá con un 10% de los ingresos a que se refiere el artículo 503, fracción I, inciso k), que por concepto de la recaudación del Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles obtenga el Estado, que se distribuirá entre los municipios, multiplicados por el coeficiente de recaudación del impuesto predial, tomando en cuenta las cifras más recientes validadas por la Secretaría de Hacienda y Crédito Público.
 
 El coeficiente de recaudación del impuesto predial se obtendrá dividiendo la recaudación del impuesto predial del Municipio de que se trate, correspondiente al ejercicio inmediato anterior al ejercicio por el que se determina la distribución, entre el total de la recaudación del impuesto predial de los 60 municipios.
 
-Fondo de estabilización a la recaudación de los derechos de agua. Se constituirá con un 10% de los ingresos a que se refiere el artículo 503, fracción I, inciso k), que por concepto de la recaudación del Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles obtenga el Estado, que se distribuirá entre los municipios, multiplicando por el coeficiente de recaudación de los derechos por summistro (sic) de agua potable, tomando en cuenta las cifras más recientes validadas por la Secretaría de Hacienda y Crédito Público.
+V. Fondo de estabilización a la recaudación de los derechos de agua. Se constituirá con un 10% de los ingresos a que se refiere el artículo 503, fracción I, inciso k), que por concepto de la recaudación del Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles obtenga el Estado, que se distribuirá entre los municipios, multiplicando por el coeficiente de recaudación de los derechos por summistro (sic) de agua potable, tomando en cuenta las cifras más recientes validadas por la Secretaría de Hacienda y Crédito Público.
 
 El coeficiente de recaudación de los derechos de agua, se obtendrá dividiendo la recaudación de los derechos de agua del Municipio de que se trate, correspondiente al ejercicio inmediato anterior al ejercicio por el que se determina la distribución, entre el total de la recaudación de los derechos de agua de los 60 municipios.
 
-Fondo de Desarrollo Municipal. El Fondo de Desarrollo Municipal se constituirá con un monto igual al 10% de la misma diferencia y se distribuirá en proporción inversa a las participaciones por habitante que tenga cada Municipio, éstas serán el resultado de la suma de los Fondos a que se refieren las fracciones I a V de este artículo, en el ejercicio de que se trate.
+VI. Fondo de Desarrollo Municipal. El Fondo de Desarrollo Municipal se constituirá con un monto igual al 10% de la misma diferencia y se distribuirá en proporción inversa a las participaciones por habitante que tenga cada Municipio, éstas serán el resultado de la suma de los Fondos a que se refieren las fracciones I a V de este artículo, en el ejercicio de que se trate.
 
 Los ingresos por concepto de incentivo del Impuesto Sobre la Renta por la Enajenación de Bienes Inmuebles, a que se refiere el artículo 126 de la Ley del Impuesto Sobre la Renta, que obtenga el Estado y le sean transferidos por el Gobierno Federal, se determinarán, distribuirán y pagarán a los municipios dentro de los cinco días posteriores al en que el Estado los reciba.
 
@@ -9035,17 +9819,17 @@ Los ingresos por concepto de incentivo del Impuesto Sobre la Renta por la Enajen
 
 Los ingresos municipales establecidos en el artículo 503, fracción I, inciso f), que, por concepto de incentivo del Impuesto Sobre Automóviles Nuevos, obtenga el Estado y que le sean transferidos por el Gobierno Federal, se distribuirán entre los municipios del Estado a través de la constitución de los siguientes fondos:
 
-Fondo Poblacional. Se constituirá con el 20% de los ingresos a que se refiere el artículo 503, fracción I, inciso f), que por concepto de la recaudación del Impuesto Sobre Automóviles Nuevos obtenga el Estado, mismos que se distribuirán entre los municipios, multiplicando por el coeficiente de población de cada Municipio.
+I. Fondo Poblacional. Se constituirá con el 20% de los ingresos a que se refiere el artículo 503, fracción I, inciso f), que por concepto de la recaudación del Impuesto Sobre Automóviles Nuevos obtenga el Estado, mismos que se distribuirán entre los municipios, multiplicando por el coeficiente de población de cada Municipio.
 
 El coeficiente de población se obtendrá dividiendo el número de habitantes del Municipio de que se trate entre el total del número de habitantes de los 60 municipios. El número de habitantes se tomará de acuerdo a la última información oficial que hubiera dado a conocer el Instituto Nacional de Estadística, Geografía e Informática.
 
-Fondo recaudatorio del impuesto predial. Este fondo se constituirá con el 25% de los ingresos a que se refiere el artículo 503, fracción I, inciso f), que por concepto de la recaudación del Impuesto Sobre Automóviles Nuevos obtenga el Estado, que se distribuirá entre los municipios, multiplicando por el coeficiente de crecimiento de la recaudación del impuesto predial.
+II. Fondo recaudatorio del impuesto predial. Este fondo se constituirá con el 25% de los ingresos a que se refiere el artículo 503, fracción I, inciso f), que por concepto de la recaudación del Impuesto Sobre Automóviles Nuevos obtenga el Estado, que se distribuirá entre los municipios, multiplicando por el coeficiente de crecimiento de la recaudación del impuesto predial.
 
 El coeficiente de crecimiento de la recaudación del impuesto predial se obtendrá dividiendo el crecimiento de la recaudación del impuesto predial del municipio del año de que se trate, entre el total de crecimiento de la recaudación de impuesto predial de los 60 municipios.
 
 El crecimiento de la recaudación del impuesto predial se obtendrá dividiendo el monto de la recaudación del impuesto predial del municipio de que se trate del ejercicio inmediato anterior al ejercicio por el que se determina la distribución, entre la recaudación de dicho impuesto del ejercicio inmediato anterior a este último. Las cifras de (sic) impuesto predial se tomarán de acuerdo a la última información oficial validada por la Secretaría de Hacienda y Crédito Público.
 
-Fondo recaudatorio de los derechos por suministro de agua potable. Este fondo recaudatorio se constituirá con el 25% de los ingresos a que se refiere el artículo 503, fracción I, inciso f), que por concepto de la recaudación del Impuesto Sobre Automóviles Nuevos obtenga el Estado, y se distribuirá entre los municipios, multiplicando por el coeficiente de crecimiento de la recaudación de los derechos por suministro de agua potable.
+III. Fondo recaudatorio de los derechos por suministro de agua potable. Este fondo recaudatorio se constituirá con el 25% de los ingresos a que se refiere el artículo 503, fracción I, inciso f), que por concepto de la recaudación del Impuesto Sobre Automóviles Nuevos obtenga el Estado, y se distribuirá entre los municipios, multiplicando por el coeficiente de crecimiento de la recaudación de los derechos por suministro de agua potable.
 
 El coeficiente de crecimiento de la recaudación de los derechos por suministro de agua potable se obtendrá dividiendo el crecimiento de la recaudación de los derechos por sumimstro (sic) de agua potable del Municipio del año de que se trate, entre el total de crecimiento de la recaudación de los derechos por suministro de agua potable de los 60 municipios.
 
@@ -9053,15 +9837,15 @@ El crecimiento de la recaudación de los derechos por suministro de agua potable
 
 Las cifras de los derechos por suministro de agua potable se tomarán de acuerdo a la última información oficial validada por la Secretaría de Hacienda y Crédito Público.
 
-Fondo de estabilización a la recaudación del impuesto predial. Se constituirá con un 10% de los ingresos a que se refiere el artículo 503, fracción I, inciso f), que por concepto de la recaudación del Impuesto Sobre Automóviles Nuevos obtenga el Estado, que se distribuirá entre los municipios, multiplicados por el coeficiente de recaudación del impuesto predial, tomando en cuenta las cifras más recientes validadas por la Secretaría de Hacienda y Crédito Público.
+IV. Fondo de estabilización a la recaudación del impuesto predial. Se constituirá con un 10% de los ingresos a que se refiere el artículo 503, fracción I, inciso f), que por concepto de la recaudación del Impuesto Sobre Automóviles Nuevos obtenga el Estado, que se distribuirá entre los municipios, multiplicados por el coeficiente de recaudación del impuesto predial, tomando en cuenta las cifras más recientes validadas por la Secretaría de Hacienda y Crédito Público.
 
 El coeficiente de recaudación del impuesto predial se obtendrá dividiendo la recaudación del impuesto predial del Municipio de que se trate, correspondiente al ejercicio inmediato anterior al ejercicio por el que se determina la distribución, entre el total de la recaudación del impuesto predial de los 60 municipios.
 
-Fondo de estabilización a la recaudación de los derechos de agua. Se constituirá con un 10% de los ingresos a que se refiere el artículo 503, fracción I, inciso f), que por concepto de la recaudación del Impuesto Sobre Automóviles Nuevos obtenga el Estado, que se distribuirá entre los municipios, multiplicando por el coeficiente de recaudación de los derechos por suministro de agua potable, tomando en cuenta las cifras más recientes validadas por la Secretaría de Hacienda y Crédito Público.
+V. Fondo de estabilización a la recaudación de los derechos de agua. Se constituirá con un 10% de los ingresos a que se refiere el artículo 503, fracción I, inciso f), que por concepto de la recaudación del Impuesto Sobre Automóviles Nuevos obtenga el Estado, que se distribuirá entre los municipios, multiplicando por el coeficiente de recaudación de los derechos por suministro de agua potable, tomando en cuenta las cifras más recientes validadas por la Secretaría de Hacienda y Crédito Público.
 
 El coeficiente de recaudación de los derechos de agua, se obtendrá dividiendo la recaudación de los derechos de agua del Municipio de que se trate, correspondiente al ejercicio inmediato anterior al ejercicio por el que se determina la distribución, entre el total de la recaudación de los derechos de agua de los 60 municipios.
 
-Fondo de Desarrollo Municipal. El Fondo de Desarrollo Municipal se constituirá con un monto igual al 10% de la misma diferencia y se distribuirá en proporción inversa a las participaciones por habitante que tenga cada Municipio, éstas serán el resultado de la suma de los Fondos a que se refieren las fracciones I a V de este artículo, en el ejercicio de que se trate.
+VI. Fondo de Desarrollo Municipal. El Fondo de Desarrollo Municipal se constituirá con un monto igual al 10% de la misma diferencia y se distribuirá en proporción inversa a las participaciones por habitante que tenga cada Municipio, éstas serán el resultado de la suma de los Fondos a que se refieren las fracciones I a V de este artículo, en el ejercicio de que se trate.
 
 Los ingresos que por concepto de incentivo del Impuesto Sobre Automóviles Nuevos, recaude y cobre el Estado y que le sean otorgados por el Gobierno Federal, se determinarán, distribuirán y pagarán a los municipios una vez que se hayan considerado los montos de los incentivos que le correspondan al Estado en la Cuenta Mensual Comprobada de Ingresos Coordinados, tanto de los que sean recaudados directamente por éste, como los que, previa autorización de la Secretaría pueda autoliquidarse la entidad, dentro de los cinco días posteriores al en que el Estado los obtenga.
 
@@ -9149,27 +9933,27 @@ Para la interpretación, aplicación, control, vigilancia y fiscalización de su
 
 Son fondos de aportaciones federales:
 
-Fondo de Aportaciones para la Educación Básica y Normal;
+I. Fondo de Aportaciones para la Educación Básica y Normal;
 
-Fondo de Aportaciones para los Servicios de Salud;
+II. Fondo de Aportaciones para los Servicios de Salud;
 
-Fondo de Aportaciones para la Infraestructura Social;
+III. Fondo de Aportaciones para la Infraestructura Social;
 
-Fondo de Aportaciones para el Fortalecimiento de los municipios y de las Demarcaciones Territoriales del Distrito Federal;
+IV. Fondo de Aportaciones para el Fortalecimiento de los municipios y de las Demarcaciones Territoriales del Distrito Federal;
 
-Fondo de Aportaciones Múltiples;
-
-*REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
-
-Fondo de Aportaciones para la Educación Tecnológica y de Adultos;
+V. Fondo de Aportaciones Múltiples;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-Fondo de Aportaciones para la Seguridad Pública de los Estados y del Distrito Federal, y
+VI. Fondo de Aportaciones para la Educación Tecnológica y de Adultos;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
+
+VII. Fondo de Aportaciones para la Seguridad Pública de los Estados y del Distrito Federal, y
 
 *ADICIONADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-Fondo de Aportaciones para el Fortalecimiento de las Entidades Federativas.
+VIII. Fondo de Aportaciones para el Fortalecimiento de las Entidades Federativas.
 
 ###### Artículo 514.
 
@@ -9263,15 +10047,15 @@ Los ingresos que, por la recaudación de derechos por la explotación, uso o apr
 
 El Ejecutivo por conducto de la Secretaría, el Congreso a través del Órgano de Fiscalización y los ayuntamientos participarán en el desarrollo, vigilancia y mejoramiento del Sistema Estatal de Coordinación Hacendaria, para estos efectos se crean:
 
-La Reunión Estatal de Servidores Públicos Hacendarios;
+I. La Reunión Estatal de Servidores Públicos Hacendarios;
 
-El Consejo Permanente de Coordinación Hacendaria;
+II. El Consejo Permanente de Coordinación Hacendaria;
 
-El Instituto de Capacitación Hacendaria del Estado de Tlaxcala;
+III. El Instituto de Capacitación Hacendaria del Estado de Tlaxcala;
 
-El Instituto de Catastro, y
+IV. El Instituto de Catastro, y
 
-Las demás instancias que se decida crear para Fortalecer la Coordinación Hacendaria.
+V. Las demás instancias que se decida crear para Fortalecer la Coordinación Hacendaria.
 
 ###### Artículo 525.
 
@@ -9283,35 +10067,35 @@ La Reunión Estatal de Servidores Públicos Hacendarios se llevará a cabo cuand
 
 En la Reunión se conocerá, por lo menos de los siguientes asuntos:
 
-Presentación de los proyectos de Ley de Ingresos de los municipios;
+I. Presentación de los proyectos de Ley de Ingresos de los municipios;
 
-Pronóstico de los Ingresos que reciba el Estado para el próximo año y análisis de su recaudación;
+II. Pronóstico de los Ingresos que reciba el Estado para el próximo año y análisis de su recaudación;
 
-Presentación de los avances del Presupuesto de Egresos y alcances con los Planes de Desarrollo Estatal y Municipal;
+III. Presentación de los avances del Presupuesto de Egresos y alcances con los Planes de Desarrollo Estatal y Municipal;
 
-Presentación y comentarios de proyectos de reformas, adiciones o derogaciones de disposiciones sobre ingresos, egresos, financiamiento y patrimonio de los municipios; por los ayuntamientos, por el Titular del Poder Ejecutivo o por el Poder Legislativo;
+IV. Presentación y comentarios de proyectos de reformas, adiciones o derogaciones de disposiciones sobre ingresos, egresos, financiamiento y patrimonio de los municipios; por los ayuntamientos, por el Titular del Poder Ejecutivo o por el Poder Legislativo;
 
 *REFORMADA, P.O. 31 DE DICIEMBRE DE 2007*
 
-Elección de los presidentes municipales que integrarán el Consejo Permanente de Coordinación Hacendaria, excepto cuando se trate del último año del período constitucional;
+V. Elección de los presidentes municipales que integrarán el Consejo Permanente de Coordinación Hacendaria, excepto cuando se trate del último año del período constitucional;
 
-Nombrar al Director del Instituto de Capacitación Hacendaria del Estado de Tlaxcala, y
+VI. Nombrar al Director del Instituto de Capacitación Hacendaria del Estado de Tlaxcala, y
 
-Las demás que se incluyan en la convocatoria respectiva.
+VII. Las demás que se incluyan en la convocatoria respectiva.
 
 ###### Artículo 527.
 
 El Consejo Permanente de Coordinación Hacendaria es un órgano de consulta, análisis, promoción y evaluación y tendrá a su cargo:
 
-Proponer las medidas que estime convenientes para mejorar o actualizar este código;
+I. Proponer las medidas que estime convenientes para mejorar o actualizar este código;
 
-Analizar y emitir un dictamen sobre la distribución y liquidación de los pagos provisionales y de diferencia con cargo a los Fondos e Ingresos Federales;
+II. Analizar y emitir un dictamen sobre la distribución y liquidación de los pagos provisionales y de diferencia con cargo a los Fondos e Ingresos Federales;
 
-Proponer una terna de especialistas en la materia para que en la Reunión Estatal de Servidores Públicos Hacendarios, se designe al director del Instituto, así como autorizar sus reglamentos;
+III. Proponer una terna de especialistas en la materia para que en la Reunión Estatal de Servidores Públicos Hacendarios, se designe al director del Instituto, así como autorizar sus reglamentos;
 
-Efectuar en forma permanente estudios y emitir criterios interpretativos para facilitar la aplicación de las disposiciones fiscales de carácter municipal y estatal, y
+IV. Efectuar en forma permanente estudios y emitir criterios interpretativos para facilitar la aplicación de las disposiciones fiscales de carácter municipal y estatal, y
 
-Hacer estudios y propuestas para mejorar la recaudación de los municipios.
+V. Hacer estudios y propuestas para mejorar la recaudación de los municipios.
 
 ###### Artículo 528.
 
@@ -9345,15 +10129,15 @@ Para el análisis de asuntos específicos el Consejo Permanente de Coordinación
 
 El Instituto de Capacitación Hacendaria del Estado de Tlaxcala tiene encomendadas las siguientes funciones:
 
-Actuar como consultor de las tesorerías Municipales y promover su desarrollo administrativo;
+I. Actuar como consultor de las tesorerías Municipales y promover su desarrollo administrativo;
 
-Capacitar a servidores públicos fiscales;
+II. Capacitar a servidores públicos fiscales;
 
-Formular un programa de integración y control patrimonial municipal;
+III. Formular un programa de integración y control patrimonial municipal;
 
-Actuar como Secretario Técnico de la Reunión Estatal de Servidores Públicos Hacendarios y del Consejo Permanente de Coordinación Hacendaria, a través de su director, y
+IV. Actuar como Secretario Técnico de la Reunión Estatal de Servidores Públicos Hacendarios y del Consejo Permanente de Coordinación Hacendaria, a través de su director, y
 
-Elaborar estadísticas y demás información que sirva de sustento para estudios y dictámenes a los Organismos de Coordinación Hacendaria que lo soliciten.
+V. Elaborar estadísticas y demás información que sirva de sustento para estudios y dictámenes a los Organismos de Coordinación Hacendaria que lo soliciten.
 
 ###### Artículo 531.
 
@@ -9381,19 +10165,19 @@ El control, vigilancia y supervisión en la aplicación de los recursos quedará
 
 *REFORMADA, P.O. 28 DE NOVIEMBRE DE 2025*
 
-Recibidos los recursos destinados al Gobierno del Estado, el control y supervisión, corresponderá a la Secretaría Anticorrupción y Buen Gobierno; respecto de los recursos asignados a los municipios corresponderá a su órgano de control, cuando no exista este último quedará bajo la responsabilidad del Órgano de Fiscalización, y
+I. Recibidos los recursos destinados al Gobierno del Estado, el control y supervisión, corresponderá a la Secretaría Anticorrupción y Buen Gobierno; respecto de los recursos asignados a los municipios corresponderá a su órgano de control, cuando no exista este último quedará bajo la responsabilidad del Órgano de Fiscalización, y
 
-La fiscalización de cuentas públicas del Estado y los municipios será efectuada por el Órgano de Fiscalización.
+II. La fiscalización de cuentas públicas del Estado y los municipios será efectuada por el Órgano de Fiscalización.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2021*
 
 Las irregularidades que los órganos de control detecten en el ingreso y gasto públicos, deberán reportarlas de inmediato a las instancias siguientes:
 
-Al Congreso del Estado a través del Órgano de Fiscalización Superior del Estado, si corresponde a recursos propios y participaciones.
+a) Al Congreso del Estado a través del Órgano de Fiscalización Superior del Estado, si corresponde a recursos propios y participaciones.
 
 *REFORMADO, P.O. 28 DE NOVIEMBRE DE 2025*
 
-A la Secretaría Anticorrupción y Buen Gobierno del Gobierno Federal, en caso de los recursos que correspondan al Ramo XXXIII.
+b) A la Secretaría Anticorrupción y Buen Gobierno del Gobierno Federal, en caso de los recursos que correspondan al Ramo XXXIII.
 
 ###### Artículo 535.
 
@@ -9559,11 +10343,11 @@ Los incisos h), i) y j) de la fracción I del artículo 503 de este código entr
 
 Para efectos de aplicar los recursos a que hace referencia el párrafo anterior se estará a lo siguiente:
 
-Los ingresos derivados de la venta final de gasolinas y diesel se ajustarán en su importe, y destino con base en los convenios de colaboración que se celebren con la Secretaría de Hacienda y Crédito Público, de conformidad con el artículo 4-A fracción I de la Ley de Coordinación Fiscal;
+I. Los ingresos derivados de la venta final de gasolinas y diesel se ajustarán en su importe, y destino con base en los convenios de colaboración que se celebren con la Secretaría de Hacienda y Crédito Público, de conformidad con el artículo 4-A fracción I de la Ley de Coordinación Fiscal;
 
-El Fondo de Compensación se sujetará a lo establecido en el artículo 4-A fracción II de la Ley mencionada en la fracción anterior, y
+II. El Fondo de Compensación se sujetará a lo establecido en el artículo 4-A fracción II de la Ley mencionada en la fracción anterior, y
 
-El Fondo de Fiscalización, se ajustará a lo que establezcan las Reglas de Operación que publique la Secretaría de Hacienda y Crédito Público.
+III. El Fondo de Fiscalización, se ajustará a lo que establezcan las Reglas de Operación que publique la Secretaría de Hacienda y Crédito Público.
 
 P.O. 23 DE DICIEMBRE DE 2008.
 
@@ -10059,11 +10843,11 @@ El presente Decreto entrará en vigor el día siguiente al de su publicación en
 
 Sin perjuicio de lo anterior, la aplicación de la Ley de Gobernanza Digital del Estado de Tlaxcala se realizará progresivamente conforme a la declaratoria que emita la persona titular del Poder Ejecutivo al respecto. Esa declaratoria deberá contener un programa de trabajo en el que se considere el procedimiento de transición y migración de información y activo, para las dependencias y entidades y los municipios, que contenga:
 
-La calendarización para la migración de la información en posesión de otras dependencias y entidades y los Municipios;
+a) La calendarización para la migración de la información en posesión de otras dependencias y entidades y los Municipios;
 
-Los plazos propuestos para el funcionamiento del Sistema Estatal de Gobernanza Digital a través de sus plataformas, mismo que no deberá exceder de dos años a partir de la instalación de la Agencia, e
+b) Los plazos propuestos para el funcionamiento del Sistema Estatal de Gobernanza Digital a través de sus plataformas, mismo que no deberá exceder de dos años a partir de la instalación de la Agencia, e
 
-El mecanismo de transición y traspaso de atribuciones operativas, funcionales y de recursos humanos de otras dependencias que pasen a formar parte de la Agencia Estatal de Gobernanza Digital.
+c) El mecanismo de transición y traspaso de atribuciones operativas, funcionales y de recursos humanos de otras dependencias que pasen a formar parte de la Agencia Estatal de Gobernanza Digital.
 
 **Artículo SEGUNDO.**
 
@@ -10148,3 +10932,39 @@ El presente Decreto entrará en vigor el día siguiente al de su publicación en
 **Artículo SEGUNDO.**
 
 Se derogan todas las disposiciones que se contrapongan al presente Decreto.
+
+P.O. 07 DE DICIEMBRE DE 2026
+
+[N. DE E. TRANSITORIOS DEL "DECRETO NO. 363.- SE REFORMAN: LA FRACCIÓN XLII DEL ARTÍCULO 2, LA FRACCIÓN I DEL ARTÍCULO 59, EL ARTÍCULO 162-B, EL PRIMER PÁRRAFO DEL ARTÍCULO 276, Y SE ADICIONAN: LAS FRACCIONES XXXV BIS Y XLI BIS AL ARTÍCULO 2, LOS PÁRRAFOS TERCERO Y CUARTO AL ARTÍCULO 276, TODOS DEL CÓDIGO FINANCIERO PARA EL ESTADO DE TLAXCALA Y SUS MUNICIPIOS.”]
+
+**Artículo Primero.**
+
+El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Tlaxcala.
+
+**Artículo Segundo.**
+
+El límite al presupuesto anual del Congreso del Estado previsto en el artículo 276 del Código Financiero para el Estado de Tlaxcala y sus Municipios, armonizado con el artículo 54 de la Constitución Política del Estado Libre y Soberano de Tlaxcala, causará efectos a partir del día 29 de agosto de 2027, fecha de inicio de la LXVI Legislatura.
+
+En consecuencia, las reducciones presupuestarias que, en su caso, resulten necesarias para ajustar el presupuesto anual del Congreso del Estado al límite del cero punto setenta por ciento del Presupuesto de Egresos del Estado, surtirán efectos a partir del inicio de la subsecuente Legislatura, sin resultar aplicables al presupuesto autorizado para la Legislatura en funciones al momento de la entrada en vigor del presente Decreto.
+
+**Artículo Tercero.**
+
+Para el ejercicio fiscal 2027, el Presupuesto de Egresos del Estado deberá prever las medidas presupuestarias necesarias para que, a partir del inicio de la LXVI Legislatura del Congreso del Estado, el presupuesto que corresponda ejercer a dicha Legislatura no exceda el límite del cero punto setenta por ciento del Presupuesto de Egresos del Estado.
+
+La previsión anterior, no implicará la reducción automática e inmediata del presupuesto que corresponda ejercer a la LXV Legislatura durante el periodo previo al inicio de funciones de la Legislatura subsecuente.
+
+El tope presupuestal previsto en el artículo 276 del Código Financiero para el Estado de Tlaxcala y sus Municipios comenzará a regir a partir del 29 de agosto de 2027, fecha en que comienza la LXVI Legislatura del Congreso del Estado, sin afectar esta disposición a la LXV Legislatura que se encuentra en funciones. Esto de conformidad con lo previsto en los ARTÍCULOS SEGUNDO y TERCERO TRANSITORIOS del Decreto No. 285 por el que se reforman el párrafo primero del artículo 32, la fracción XIII del artículo 54, y el párrafo segundo del artículo 90; y se
+
+adiciona un Apartado C al artículo 95, todos de la Constitución Política del Estado Libre y Soberano de Tlaxcala, publicado en el Periódico Oficial No. Extraordinario, en fecha 10 de agosto de 2026.
+
+**Artículo Cuarto.**
+
+Derivado de lo previsto en el Artículo Transitorio que antecede, a partir del inicio de la LXVI Legislatura del Congreso del Estado, será aplicable a lo dispuesto por los artículos 298, 299 y 301 del Código Financiero para el Estado de Tlaxcala y sus Municipios materia del presente decreto, en lo conducente, las disposiciones previstas por el Decreto publicado con fecha 23 de abril de 2026, por el que se reforman los artículos 115, fracción I, párrafo primero, y 116, fracción II, párrafo segundo, y se adiciona al artículo 134, un párrafo cuarto, recorriéndose los subsecuentes en su orden, de la Constitución Política de los Estados Unidos Mexicanos; así como el Decreto No. 285 por el que se reforman el párrafo primero del artículo 32, la fracción XIII del artículo 54, y el párrafo segundo del artículo 90; y se adiciona un Apartado C al artículo 95, todos de la Constitución Política del Estado Libre y Soberano de Tlaxcala, publicado en el Periódico Oficial No. Extraordinario, en fecha 10 de agosto de 2026.
+
+**Artículo Quinto.**
+
+En caso de que se generen economías o ahorros presupuestarios, con motivo de la aplicación del presente Decreto, se estará a lo dispuesto en el ARTÍCULO CUARTO TRANSITORIO del Decreto No. 285 por el que se reforman el párrafo primero del artículo 32, la fracción XIII del artículo 54, y el párrafo segundo del artículo 90; y se adiciona un Apartado C al artículo 95, todos de la Constitución Política del Estado Libre y Soberano de Tlaxcala, publicado en el Periódico Oficial No. Extraordinario, en fecha 10 de agosto de 2026.
+
+**Artículo Sexto.**
+
+Se derogan todas aquellas disposiciones que se opongan al presente Decreto.

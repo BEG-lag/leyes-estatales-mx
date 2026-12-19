@@ -5,14 +5,21 @@ slug: veracruz_ley_organica_municipal
 kind: ley
 jurisdiction: Veracruz
 published: '2001-01-05'
-last_reform: '2026-10-29'
+last_reform: '2026-12-10'
 articles: 252
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=21400&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
-audit: atrasado
+publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
+captured: '2026-12-19'
+audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-12-10'
+congress_source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEYORGANICADELMUNICIPIOLIBRE10122026.pdf
+updated_articles:
+- Artículo 35
+- Artículo 36
+- Artículo 40
+- Artículo 58
+- Artículo 60 Bis
+audit_note: Los artículos 22 y 171 dicen tres años en la versión de la Suprema Corte y cuatro en la del congreso. Confirma cuál rige.
 ---
 
 # Ley Número 9 Orgánica del Municipio Libre, Veracruz
@@ -57,13 +64,13 @@ La opinión se producirá con el voto de las dos terceras partes de los integran
 
 Para crear un nuevo municipio se deberán satisfacer los requisitos siguientes:
 
-Contar con una población mayor de veinticinco mil habitantes;
+I. Contar con una población mayor de veinticinco mil habitantes;
 
-Disponer de los recursos económicos suficientes para cubrir las erogaciones que demande la administración municipal y para prestar los servicios públicos municipales;
+II. Disponer de los recursos económicos suficientes para cubrir las erogaciones que demande la administración municipal y para prestar los servicios públicos municipales;
 
-Que la cabecera municipal cuente con: locales adecuados para la instalación de oficinas públicas, infraestructura urbana y medios de comunicación con las poblaciones circunvecinas; y
+III. Que la cabecera municipal cuente con: locales adecuados para la instalación de oficinas públicas, infraestructura urbana y medios de comunicación con las poblaciones circunvecinas; y
 
-Contar con reservas territoriales suficientes para satisfacer las necesidades de la población.
+IV. Contar con reservas territoriales suficientes para satisfacer las necesidades de la población.
 
 ###### Artículo 7.
 
@@ -87,31 +94,31 @@ El territorio del Estado se divide en doscientos doce municipios denominados com
 
 El territorio de los municipios se constituirá por:
 
-Cabecera, que será el centro de población donde resida el Ayuntamiento;
+I. Cabecera, que será el centro de población donde resida el Ayuntamiento;
 
-Manzana, que será la superficie de terreno urbano delimitado por vía pública, donde residirá el jefe de manzana;
+II. Manzana, que será la superficie de terreno urbano delimitado por vía pública, donde residirá el jefe de manzana;
 
-Congregación, que será el área rural o urbana, donde residirá el Agente Municipal; y
+III. Congregación, que será el área rural o urbana, donde residirá el Agente Municipal; y
 
-Ranchería, que será una porción de la población y del área rural de una congregación, donde residirá el Subagente Municipal.
+IV. Ranchería, que será una porción de la población y del área rural de una congregación, donde residirá el Subagente Municipal.
 
 *ADICIONADA, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Caserío que será una porción de la población y del área rural de una ranchería donde residirá el Comisario Municipal.
+V. Caserío que será una porción de la población y del área rural de una ranchería donde residirá el Comisario Municipal.
 
 ###### Artículo 11.
 
 Los centros de población de los municipios, conforme al grado de concentración demográfica que señale el último Censo General de Población y Vivienda de los Estados Unidos Mexicanos, así como por su importancia y servicios públicos, podrán tener las siguientes categorías y denominaciones:
 
-Ciudad, cuando el centro de población tenga más de treinta mil habitantes y la infraestructura urbana necesaria para la prestación de sus servicios públicos;
+I. Ciudad, cuando el centro de población tenga más de treinta mil habitantes y la infraestructura urbana necesaria para la prestación de sus servicios públicos;
 
-Villa, cuando el centro de población tenga al menos diez mil habitantes y la infraestructura urbana necesaria para la prestación de sus servicios públicos;
+II. Villa, cuando el centro de población tenga al menos diez mil habitantes y la infraestructura urbana necesaria para la prestación de sus servicios públicos;
 
-Pueblo, cuando el centro de población tenga al menos cinco mil habitantes y los servicios públicos y educativos indispensables;
+III. Pueblo, cuando el centro de población tenga al menos cinco mil habitantes y los servicios públicos y educativos indispensables;
 
-Ranchería, cuando el centro de población tenga más de quinientos y menos de dos mil habitantes y edificios para escuela rural; y
+IV. Ranchería, cuando el centro de población tenga más de quinientos y menos de dos mil habitantes y edificios para escuela rural; y
 
-Caserío, cuando el centro de población tenga menos de quinientos habitantes.
+V. Caserío, cuando el centro de población tenga menos de quinientos habitantes.
 
 *REFORMADO, G.O. 27 DE NOVIEMBRE DE 2014*
 
@@ -131,33 +138,33 @@ Los centros de población que cumplan los requisitos señalados para cada catego
 
 Son habitantes del Municipio los veracruzanos con domicilio establecido en el mismo municipio, así como los vecinos de éste, los que tendrán los derechos y obligaciones siguientes:
 
-Derechos:
+I. Derechos:
 
-Utilizar los servicios públicos que preste el municipio, de acuerdo con los requisitos que establezcan esta Ley, los reglamentos municipales respectivos y demás ordenamientos legales aplicables;
+a) Utilizar los servicios públicos que preste el municipio, de acuerdo con los requisitos que establezcan esta Ley, los reglamentos municipales respectivos y demás ordenamientos legales aplicables;
 
-Ser atendidos por las autoridades municipales en todo asunto relacionado con su calidad de habitante;
+b) Ser atendidos por las autoridades municipales en todo asunto relacionado con su calidad de habitante;
 
-Recibir los beneficios de la obra pública de interés colectivo que realice el Ayuntamiento;
+c) Recibir los beneficios de la obra pública de interés colectivo que realice el Ayuntamiento;
 
-Recibir la educación básica y hacer que sus hijos y pupilos menores la reciban en la forma prevista por las leyes de la materia;
+d) Recibir la educación básica y hacer que sus hijos y pupilos menores la reciban en la forma prevista por las leyes de la materia;
 
-Proponer ante las autoridades municipales las medidas o acciones que juzguen de utilidad pública; y
+e) Proponer ante las autoridades municipales las medidas o acciones que juzguen de utilidad pública; y
 
-Los demás que otorguen la Constitución y las leyes del Estado.
+f) Los demás que otorguen la Constitución y las leyes del Estado.
 
-Obligaciones:
+II. Obligaciones:
 
-Respetar las instituciones y autoridades de los gobiernos federal, estatal y municipal, así como acatar sus leyes y reglamentos;
+a) Respetar las instituciones y autoridades de los gobiernos federal, estatal y municipal, así como acatar sus leyes y reglamentos;
 
-Contribuir para los gastos públicos en la forma que lo dispongan las leyes;
+b) Contribuir para los gastos públicos en la forma que lo dispongan las leyes;
 
-Prestar auxilio a las autoridades cuando para ello sean requeridos legalmente;
+c) Prestar auxilio a las autoridades cuando para ello sean requeridos legalmente;
 
-Cumplir, en su caso, con las obligaciones que señala el Código Electoral del Estado;
+d) Cumplir, en su caso, con las obligaciones que señala el Código Electoral del Estado;
 
-Inscribirse en el padrón y catastro de su municipalidad, manifestando sus propiedades, la industria, profesión o trabajo de que se subsista; y
+e) Inscribirse en el padrón y catastro de su municipalidad, manifestando sus propiedades, la industria, profesión o trabajo de que se subsista; y
 
-Las demás que establezcan la Constitución y las leyes del Estado.
+f) Las demás que establezcan la Constitución y las leyes del Estado.
 
 ###### Artículo 14.
 
@@ -177,21 +184,21 @@ Los empleados públicos, los militares en servicio activo, los estudiantes, los 
 
 Los Ayuntamientos promoverán la participación de los ciudadanos para el desarrollo comunitario en el municipio, conforme a las bases siguientes:
 
-El Ayuntamiento podrá celebrar consultas populares cuando se requiera tomar decisiones que por su naturaleza afecten el interés público del municipio;
+I. El Ayuntamiento podrá celebrar consultas populares cuando se requiera tomar decisiones que por su naturaleza afecten el interés público del municipio;
 
 *REFORMADA, G.O. 5 DE OCTUBRE DE 2017*
 
-Los ciudadanos podrán solicitar al Ayuntamiento la realización de consultas populares con fines específicos que tiendan al interés público, siempre que lo soliciten al menos el 0.5% de los ciudadanos registrados en el listado nominal en la elección local anterior del municipio de que se trate, aplicando en lo conducente las disposiciones legales relativas a la Iniciativa Popular y en los términos que señale el Reglamento Municipal de la materia.
+II. Los ciudadanos podrán solicitar al Ayuntamiento la realización de consultas populares con fines específicos que tiendan al interés público, siempre que lo soliciten al menos el 0.5% de los ciudadanos registrados en el listado nominal en la elección local anterior del municipio de que se trate, aplicando en lo conducente las disposiciones legales relativas a la Iniciativa Popular y en los términos que señale el Reglamento Municipal de la materia.
 
-Los ciudadanos podrán organizarse para colaborar con el Ayuntamiento a través de las siguientes acciones:
+III. Los ciudadanos podrán organizarse para colaborar con el Ayuntamiento a través de las siguientes acciones:
 
-Participar organizadamente en comités municipales de naturaleza consultiva;
+a) Participar organizadamente en comités municipales de naturaleza consultiva;
 
-Proponer medidas para la preservación y restauración del ambiente;
+b) Proponer medidas para la preservación y restauración del ambiente;
 
-Proponer medidas para mejorar la prestación de los servicios públicos y la realización de obra pública; y
+c) Proponer medidas para mejorar la prestación de los servicios públicos y la realización de obra pública; y
 
-Coadyuvar en la ejecución de la obra pública.
+d) Coadyuvar en la ejecución de la obra pública.
 
 *ADICIONADO, G.O. 5 DE OCTUBRE DE 2017*
 
@@ -213,11 +220,11 @@ El Ayuntamiento residirá en la cabecera del municipio y sólo podrá trasladars
 
 El Ayuntamiento se integrará por los siguientes Ediles:
 
-El Presidente Municipal;
+I. El Presidente Municipal;
 
-El Síndico, y
+II. El Síndico, y
 
-Los Regidores.
+III. Los Regidores.
 
 ###### Artículo 19.
 
@@ -227,13 +234,13 @@ Las congregaciones estarán a cargo de un servidor público denominado Agente Mu
 
 Para ser edil se requiere:
 
-Ser ciudadano veracruzano en pleno ejercicio de sus derechos, originario del municipio o con residencia efectiva en su territorio no menor de tres años anteriores al día de la elección;
+I. Ser ciudadano veracruzano en pleno ejercicio de sus derechos, originario del municipio o con residencia efectiva en su territorio no menor de tres años anteriores al día de la elección;
 
-No ser ministro de algún culto religioso, a menos que se separe conforme a lo establecido en la Constitución Federal y en la ley de la materia;
+II. No ser ministro de algún culto religioso, a menos que se separe conforme a lo establecido en la Constitución Federal y en la ley de la materia;
 
-No ser servidor público en ejercicio de autoridad, en los últimos sesenta días anteriores al día de la elección ordinaria, o a partir del quinto día posterior a la publicación de la convocatoria para la elección extraordinaria; y
+III. No ser servidor público en ejercicio de autoridad, en los últimos sesenta días anteriores al día de la elección ordinaria, o a partir del quinto día posterior a la publicación de la convocatoria para la elección extraordinaria; y
 
-No tener antecedentes penales por la comisión de delitos realizados con dolo, exceptuando aquellos en los que se hayan concedido los beneficios de conmutación o suspensión condicional de la sanción.
+IV. No tener antecedentes penales por la comisión de delitos realizados con dolo, exceptuando aquellos en los que se hayan concedido los beneficios de conmutación o suspensión condicional de la sanción.
 
 *REFORMADO, G.O. 15 DE FEBRERO DE 2010*
 
@@ -243,25 +250,25 @@ Para ser Agente o Subagente Municipal se requiere ser ciudadano veracruzano en p
 
 El número de Ediles de un Ayuntamiento será de:
 
-Tres para los municipios de hasta 40 000 habitantes;
+I. Tres para los municipios de hasta 40 000 habitantes;
 
-Cinco, para los municipios de más de 40 000 y hasta 70 000 habitantes;
+II. Cinco, para los municipios de más de 40 000 y hasta 70 000 habitantes;
 
-Siete, para los municipios de más de 70 000 y hasta 125 000 habitantes;
+III. Siete, para los municipios de más de 70 000 y hasta 125 000 habitantes;
 
-Nueve, para los municipios de más de 125 000 y hasta 250 000 habitantes;
-
-*REFORMADA, G.O. 28 DE MAYO DE 2026*
-
-Trece, para los municipios de más de 250 000 y hasta 400 000 habitantes;
+IV. Nueve, para los municipios de más de 125 000 y hasta 250 000 habitantes;
 
 *REFORMADA, G.O. 28 DE MAYO DE 2026*
 
-Quince, para los municipios de más de 400 000 y hasta 750 000 habitantes; y
+V. Trece, para los municipios de más de 250 000 y hasta 400 000 habitantes;
+
+*REFORMADA, G.O. 28 DE MAYO DE 2026*
+
+VI. Quince, para los municipios de más de 400 000 y hasta 750 000 habitantes; y
 
 *ADICIONADA, G.O. 28 DE MAYO DE 2026*
 
-Hasta diecisiete, para los municipios cuya población exceda de 750 000 habitantes y su capacidad económica lo permita.
+VII. Hasta diecisiete, para los municipios cuya población exceda de 750 000 habitantes y su capacidad económica lo permita.
 
 *REFORMADO, G.O. 21 DE MARZO DE 2007*
 
@@ -329,11 +336,11 @@ Durante el mes de enero posterior a la elección, el Ayuntamiento deberá:
 
 *REFORMADA, G.O. 25 DE DICIEMBRE DE 2013*
 
-Celebrar, el primero de enero, su primera sesión ordinaria a efecto de designar al Tesorero, al Secretario del Ayuntamiento y al titular del Órgano de Control Interno, así como distribuir entre los Ediles las Comisiones Municipales.
+I. Celebrar, el primero de enero, su primera sesión ordinaria a efecto de designar al Tesorero, al Secretario del Ayuntamiento y al titular del Órgano de Control Interno, así como distribuir entre los Ediles las Comisiones Municipales.
 
-Levantar un acta de la instalación y designaciones, y remitirla al Congreso del Estado;
+II. Levantar un acta de la instalación y designaciones, y remitirla al Congreso del Estado;
 
-En sesión de Cabildo, por conducto del Presidente Municipal, dar a conocer a la población los aspectos generales de su plan de trabajo y ordenar su publicación mediante bando.
+III. En sesión de Cabildo, por conducto del Presidente Municipal, dar a conocer a la población los aspectos generales de su plan de trabajo y ordenar su publicación mediante bando.
 
 ###### Artículo 28.
 
@@ -363,11 +370,11 @@ Serán solemnes las sesiones en que se instale el Ayuntamiento, se rinda el info
 
 Todas las sesiones serán públicas, excepto aquéllas cuya materia deba tratarse en sesión secreta. Al efecto, se considerarán materia de sesión secreta:
 
-Los asuntos graves que alteren el orden y la tranquilidad públicos del municipio;
+I. Los asuntos graves que alteren el orden y la tranquilidad públicos del municipio;
 
-Las comunicaciones que, con nota de reservado, que lo ameriten, le dirijan al Ayuntamiento los Poderes Legislativo, Ejecutivo o Judicial; o
+II. Las comunicaciones que, con nota de reservado, que lo ameriten, le dirijan al Ayuntamiento los Poderes Legislativo, Ejecutivo o Judicial; o
 
-Las solicitudes de remoción de servidores públicos municipales que hayan sido nombrados por el Ayuntamiento.
+III. Las solicitudes de remoción de servidores públicos municipales que hayan sido nombrados por el Ayuntamiento.
 
 ###### Artículo 33.
 
@@ -383,11 +390,11 @@ Durante el mes de diciembre o, en su caso, en fecha que no corresponda a ese mes
 
 Los Municipios contarán con un Prontuario Municipal, que tendrá por objeto la recopilación de los siguientes instrumentos normativos aplicables en sus respectivos ámbitos de validez:
 
-Bando de Policía y Gobierno;
+I. Bando de Policía y Gobierno;
 
-Reglamentos; y
+II. Reglamentos; y
 
-Plan Municipal de Desarrollo.
+III. Plan Municipal de Desarrollo.
 
 Dichos instrumentos normativos serán relativos a las funciones y servicios públicos que sean competencia del Municipio.
 
@@ -429,15 +436,15 @@ Los actos y procedimientos administrativos municipales, medios de impugnación y
 
 Los Ayuntamientos tendrán las siguientes atribuciones:
 
-Iniciar, ante el Congreso del Estado, leyes o decretos en lo relativo a sus localidades y sobre los ramos que administre;
+I. Iniciar, ante el Congreso del Estado, leyes o decretos en lo relativo a sus localidades y sobre los ramos que administre;
 
-Recaudar y administrar en forma directa y libre los recursos que integren la Hacienda Municipal;
+II. Recaudar y administrar en forma directa y libre los recursos que integren la Hacienda Municipal;
 
-Recibir las participaciones federales, que serán cubiertas a los municipios con arreglo a las bases, montos y plazos que anualmente determine el Congreso del Estado;
+III. Recibir las participaciones federales, que serán cubiertas a los municipios con arreglo a las bases, montos y plazos que anualmente determine el Congreso del Estado;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 11 DE MARZO DE 2021*
+*REFORMADO, PRIMER PÁRRAFO; G.O. 10 DE DICIEMBRE DE 2026*
 
-Elaborar, aprobar, ejecutar, evaluar, actualizar y publicar el Plan Municipal de Desarrollo, de conformidad con la ley de la materia en los términos que la misma establezca e incorporando en el documento los principios de protección integral e interés superior de niñas, niños y adolescentes, igualdad y no discriminación, establecidos en la Constitución Política de los Estados Unidos Mexicanos, en la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, así como lo previsto en los tratados internacionales en materia de derechos humanos;
+IV. Elaborar, aprobar, ejecutar, evaluar, actualizar y publicar el Plan Municipal de Desarrollo, de conformidad con la ley de la materia en los términos que la misma establezca, asegurando la integración transversal de la perspectiva de género en todos sus ejes, e incorporando en el documento los principios de protección integral e interés superior de niñas, niños y adolescentes, igualdad y no discriminación, establecidos en la Constitución Política de los Estados Unidos Mexicanos, en la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, así como lo previsto en los tratados internacionales en materia de derechos humanos;
 
 *ADICIONADO, G.O. 18 DE NOVIEMBRE DE 2020*
 
@@ -445,49 +452,49 @@ Con la finalidad de que las localidades y asentamientos urbanos o rurales que fo
 
 *REFORMADA, G.O. 22 DE ABRIL DE 2003*
 
-Aprobar los presupuestos de egresos según los ingresos disponibles, conforme a las leyes que para tal efecto expida el Congreso del Estado. Anexo al presupuesto de egresos, se aprobará la plantilla de personal, que contendrá categoría, nombre del titular y percepciones;
+V. Aprobar los presupuestos de egresos según los ingresos disponibles, conforme a las leyes que para tal efecto expida el Congreso del Estado. Anexo al presupuesto de egresos, se aprobará la plantilla de personal, que contendrá categoría, nombre del titular y percepciones;
 
 *REFORMADA, G.O. 22 DE ABRIL DE 2003*
 
-Revisar y aprobar los estados financieros mensuales y la Cuenta Pública anual que le presente la Comisión de Hacienda y Patrimonio Municipal;
+VI. Revisar y aprobar los estados financieros mensuales y la Cuenta Pública anual que le presente la Comisión de Hacienda y Patrimonio Municipal;
 
 *REFORMADA, G.O. 22 DE ABRIL DE 2003*
 
-Presentar al Congreso del Estado, para su revisión, sus estados financieros mensuales y la Cuenta Pública anual, de conformidad con las disposiciones legales aplicables;
+VII. Presentar al Congreso del Estado, para su revisión, sus estados financieros mensuales y la Cuenta Pública anual, de conformidad con las disposiciones legales aplicables;
 
-Determinar y cobrar las contribuciones que las leyes del Estado establezcan a su favor, las cuales no podrán establecer exenciones ni subsidios a favor de persona o institución alguna. Sólo estarán exentos del pago de contribuciones a que se refiere el párrafo anterior los bienes de dominio público de la Federación, del Estado y de los municipios;
+VIII. Determinar y cobrar las contribuciones que las leyes del Estado establezcan a su favor, las cuales no podrán establecer exenciones ni subsidios a favor de persona o institución alguna. Sólo estarán exentos del pago de contribuciones a que se refiere el párrafo anterior los bienes de dominio público de la Federación, del Estado y de los municipios;
 
-Proponer al Congreso del Estado las cuotas y tarifas aplicables a los impuestos, derechos, contribuciones, productos y aprovechamientos municipales, así como las tablas de valores unitarios de suelo y construcciones que sirvan de base para el cobro de las contribuciones sobre la propiedad inmobiliaria;
+IX. Proponer al Congreso del Estado las cuotas y tarifas aplicables a los impuestos, derechos, contribuciones, productos y aprovechamientos municipales, así como las tablas de valores unitarios de suelo y construcciones que sirvan de base para el cobro de las contribuciones sobre la propiedad inmobiliaria;
 
-Distribuir los recursos que le asigne el Congreso del Estado considerando de manera prioritaria a las comunidades indígenas, con un sentido de equidad, de acuerdo a la disponibilidad presupuestal y a las necesidades de dichas comunidades, incorporando representantes de éstas a los órganos de planeación y participación ciudadana, en los términos que señalen la Constitución del Estado y esta Ley;
+X. Distribuir los recursos que le asigne el Congreso del Estado considerando de manera prioritaria a las comunidades indígenas, con un sentido de equidad, de acuerdo a la disponibilidad presupuestal y a las necesidades de dichas comunidades, incorporando representantes de éstas a los órganos de planeación y participación ciudadana, en los términos que señalen la Constitución del Estado y esta Ley;
 
-Crear los órganos centralizados y desconcentrados que requiera la administración pública municipal para la mejor prestación de los servicios de su competencia, de conformidad con las disposiciones presupuestales y reglamentarias municipales aplicables;
+XI. Crear los órganos centralizados y desconcentrados que requiera la administración pública municipal para la mejor prestación de los servicios de su competencia, de conformidad con las disposiciones presupuestales y reglamentarias municipales aplicables;
 
 *REFORMADA, G.O. 26 DE DICIEMBRE DE 2017*
 
-Resolver sobre el nombramiento a propuesta del presidente municipal, y, en su caso, remoción o licencia del tesorero, del secretario del Ayuntamiento, del titular del Órgano de Control Interno y del jefe o comandante de la Policía Municipal; de no resolver sobre el nombramiento de los servidores públicos mencionados, el presidente municipal procederá conforme lo establece la fracción XIV del artículo 36 de esta Ley;
+XII. Resolver sobre el nombramiento a propuesta del presidente municipal, y, en su caso, remoción o licencia del tesorero, del secretario del Ayuntamiento, del titular del Órgano de Control Interno y del jefe o comandante de la Policía Municipal; de no resolver sobre el nombramiento de los servidores públicos mencionados, el presidente municipal procederá conforme lo establece la fracción XIV del artículo 36 de esta Ley;
 
-(DEROGADA, G.O. 15 DE FEBRERO DE 2010)
+XIII. (DEROGADA, G.O. 15 DE FEBRERO DE 2010)
 
-Expedir los reglamentos de las dependencias y órganos de la administración pública municipal de naturaleza centralizada, manuales de organización y procedimientos y los de atención y servicios al público, así como ordenar su publicación en los términos de esta ley;
+XIV. Expedir los reglamentos de las dependencias y órganos de la administración pública municipal de naturaleza centralizada, manuales de organización y procedimientos y los de atención y servicios al público, así como ordenar su publicación en los términos de esta ley;
 
-Crear, previa autorización del Congreso del Estado, las entidades paramunicipales necesarias para el correcto desempeño de sus atribuciones;
+XV. Crear, previa autorización del Congreso del Estado, las entidades paramunicipales necesarias para el correcto desempeño de sus atribuciones;
 
-Acordar el régimen de seguridad social de los servidores públicos municipales;
+XVI. Acordar el régimen de seguridad social de los servidores públicos municipales;
 
-Promover el desarrollo del personal estableciendo los términos y condiciones para crear el servicio civil de carrera;
+XVII. Promover el desarrollo del personal estableciendo los términos y condiciones para crear el servicio civil de carrera;
 
 *REFORMADA, G.O. 27 DE OCTUBRE DE 2021*
 
-Capacitar a las personas servidoras públicas de los diversos niveles y áreas de la administración pública municipal, Agentes y Subagentes Municipales, a las personas Comisarias Municipales y Jefas de Manzana, así como a todas aquellas que integran la Policía Municipal, para el ejercicio de sus respectivas funciones, incorporándoles para ello conocimientos sobre el respeto de los derechos humanos, el interés superior de la niñez y la igualdad sustantiva.
+XVIII. Capacitar a las personas servidoras públicas de los diversos niveles y áreas de la administración pública municipal, Agentes y Subagentes Municipales, a las personas Comisarias Municipales y Jefas de Manzana, así como a todas aquellas que integran la Policía Municipal, para el ejercicio de sus respectivas funciones, incorporándoles para ello conocimientos sobre el respeto de los derechos humanos, el interés superior de la niñez y la igualdad sustantiva.
 
 En el caso de las personas que integran la Policía Municipal, la capacitación deberá ser permanente e integral, y se llevará a cabo en institutos y academias certificadas por el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.
 
 *REFORMADA, G.O. 18 DE NOVIEMBRE DE 2020*
 
-Realizar estudios, programas de investigación, capacitación y orientación en materia de desarrollo municipal, comunitario, de participación social, perspectiva de género y desarrollo sostenible.
+XIX. Realizar estudios, programas de investigación, capacitación y orientación en materia de desarrollo municipal, comunitario, de participación social, perspectiva de género y desarrollo sostenible.
 
-Sujetarse, en las relaciones con sus trabajadores, a las leyes que en esta materia expida el Congreso del Estado y a los convenios que se celebren con base en dichas leyes, de conformidad con los presupuestos de egresos que apruebe el Ayuntamiento;
+XX. Sujetarse, en las relaciones con sus trabajadores, a las leyes que en esta materia expida el Congreso del Estado y a los convenios que se celebren con base en dichas leyes, de conformidad con los presupuestos de egresos que apruebe el Ayuntamiento;
 
 *ADICIONADO, G.O. 3 DE NOVIEMBRE DE 2010*
 
@@ -499,161 +506,161 @@ Cada Ayuntamiento clasificará los puestos de confianza conforme a sus propios c
 
 *REFORMADA, G.O. 19 DE DICIEMBRE DE 2017*
 
-Establecer sus propios órganos de control interno autónomos, de conformidad con lo establecido en esta Ley y las demás disposiciones legales aplicables;
+XXI. Establecer sus propios órganos de control interno autónomos, de conformidad con lo establecido en esta Ley y las demás disposiciones legales aplicables;
 
-Celebrar, previo acuerdo de sus respectivos Cabildos, convenios de coordinación y asociación con otros municipios para la más eficaz prestación de los servicios públicos o el mejor ejercicio de las funciones que les correspondan. En este caso y tratándose de la asociación de municipios del Estado con municipios de otras entidades federativas, deberán contar con la aprobación del Congreso. Asimismo, cuando a juicio del Ayuntamiento respectivo sea necesario, podrán celebrar convenios con el Estado para que éste, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de algunos servicios públicos o funciones, o bien se presten o ejerzan coordinadamente por el Estado y el propio municipio;
+XXII. Celebrar, previo acuerdo de sus respectivos Cabildos, convenios de coordinación y asociación con otros municipios para la más eficaz prestación de los servicios públicos o el mejor ejercicio de las funciones que les correspondan. En este caso y tratándose de la asociación de municipios del Estado con municipios de otras entidades federativas, deberán contar con la aprobación del Congreso. Asimismo, cuando a juicio del Ayuntamiento respectivo sea necesario, podrán celebrar convenios con el Estado para que éste, de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de algunos servicios públicos o funciones, o bien se presten o ejerzan coordinadamente por el Estado y el propio municipio;
 
 *REFORMADA, G.O. 12 DE DICIEMBRE DE 2005*
 
-Otorgar concesiones a los particulares, previa autorización del Congreso del Estado en los términos que señale esta ley, para la prestación de servicios públicos municipales y para el uso, explotación y aprovechamiento de bienes de dominio público de los municipios;
+XXIII. Otorgar concesiones a los particulares, previa autorización del Congreso del Estado en los términos que señale esta ley, para la prestación de servicios públicos municipales y para el uso, explotación y aprovechamiento de bienes de dominio público de los municipios;
 
 *REFORMADA, G.O. 29 DE NOVIEMBRE DE 2018*
 
-Celebrar, previa autorización del Congreso del Estado, convenios de coordinación con municipios de otras entidades federativas, así como con el Estado, en este último caso cuando tengan por objeto lo señalado en las fracciones III y X del artículo 71 de la Constitución y aquellos por los que el Estado se haga cargo de algunas de las funciones relacionadas con la administración de las contribuciones sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejora, y las que tengan por base el cambio de valor de los inmuebles;
+XXIV. Celebrar, previa autorización del Congreso del Estado, convenios de coordinación con municipios de otras entidades federativas, así como con el Estado, en este último caso cuando tengan por objeto lo señalado en las fracciones III y X del artículo 71 de la Constitución y aquellos por los que el Estado se haga cargo de algunas de las funciones relacionadas con la administración de las contribuciones sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejora, y las que tengan por base el cambio de valor de los inmuebles;
 
-Tener a su cargo las siguientes funciones y servicios públicos municipales:
+XXV. Tener a su cargo las siguientes funciones y servicios públicos municipales:
 
-Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales;
+a) Agua potable, drenaje, alcantarillado, tratamiento y disposición de sus aguas residuales;
 
-Alumbrado público;
+b) Alumbrado público;
 
-Limpia, recolección, traslado, tratamiento y disposición final de residuos sólidos municipales;
+c) Limpia, recolección, traslado, tratamiento y disposición final de residuos sólidos municipales;
 
-Mercados y centrales de abasto;
+d) Mercados y centrales de abasto;
 
-Panteones;
+e) Panteones;
 
-Rastros;
+f) Rastros;
 
-Construcción y mantenimiento de calles, parques y jardines y su equipamiento;
+g) Construcción y mantenimiento de calles, parques y jardines y su equipamiento;
 
-Seguridad pública, policía preventiva municipal, protección civil y tránsito;
+h) Seguridad pública, policía preventiva municipal, protección civil y tránsito;
 
 *REFORMADO, G.O. 18 DE NOVIEMBRE DE 2020*
 
-Promoción y organización de la sociedad, para la planeación del desarrollo urbano, cultural, económico, forestal y del equilibrio ecológico con un enfoque de igualdad y sostenibilidad.
+i) Promoción y organización de la sociedad, para la planeación del desarrollo urbano, cultural, económico, forestal y del equilibrio ecológico con un enfoque de igualdad y sostenibilidad.
 
-Salud pública municipal; y
+j) Salud pública municipal; y
 
-Las demás que el Congreso del Estado determine según las condiciones territoriales, socioeconómicas y la capacidad administrativa y financiera de los municipios.
+k) Las demás que el Congreso del Estado determine según las condiciones territoriales, socioeconómicas y la capacidad administrativa y financiera de los municipios.
 
-Acordar la integración de las Comisiones Municipales, de conformidad con la propuesta que al efecto formule el Presidente Municipal;
+XXVI. Acordar la integración de las Comisiones Municipales, de conformidad con la propuesta que al efecto formule el Presidente Municipal;
 
-Formular, aprobar y administrar, en términos de las disposiciones legales aplicables, la zonificación y planes de desarrollo urbano municipal;
+XXVII. Formular, aprobar y administrar, en términos de las disposiciones legales aplicables, la zonificación y planes de desarrollo urbano municipal;
 
-Participar, en términos de las disposiciones legales aplicables, en la creación y administración de sus reservas territoriales, así como autorizar, controlar y vigilar la utilización del suelo en sus jurisdicciones territoriales, e intervenir en la regularización de la tenencia de la tierra urbana;
+XXVIII. Participar, en términos de las disposiciones legales aplicables, en la creación y administración de sus reservas territoriales, así como autorizar, controlar y vigilar la utilización del suelo en sus jurisdicciones territoriales, e intervenir en la regularización de la tenencia de la tierra urbana;
 
-Otorgar, en el ámbito de su competencia, licencias para construcciones;
+XXIX. Otorgar, en el ámbito de su competencia, licencias para construcciones;
 
 *REFORMADA, G.O. 18 DE NOVIEMBRE DE 2020*
 
-Desarrollar planes y programas destinados a la preservación, restauración, aprovechamiento racional y mejoramiento de los recursos naturales, de la flora y la fauna existentes en su territorio y al desarrollo forestal sustentable; así como para la prevención y combate a la contaminación ambiental, mismos que deberán alinearse con los Objetivos de Desarrollo Sostenible contenidos en la Agenda 2030 para el Desarrollo Sostenible y demás resoluciones e instrumentos adoptados en esa materia, por los organismos internacionales de los que el Estado Mexicano es miembro y signatario, y convocar, coordinar y apoyar a los ejidatarios, propietarios y comuneros, para que establezcan cercas vivas en las zonas limítrofes de sus predios o terrenos y reforestar las franjas de tierra al lado de los ríos y cañadas;
+XXX. Desarrollar planes y programas destinados a la preservación, restauración, aprovechamiento racional y mejoramiento de los recursos naturales, de la flora y la fauna existentes en su territorio y al desarrollo forestal sustentable; así como para la prevención y combate a la contaminación ambiental, mismos que deberán alinearse con los Objetivos de Desarrollo Sostenible contenidos en la Agenda 2030 para el Desarrollo Sostenible y demás resoluciones e instrumentos adoptados en esa materia, por los organismos internacionales de los que el Estado Mexicano es miembro y signatario, y convocar, coordinar y apoyar a los ejidatarios, propietarios y comuneros, para que establezcan cercas vivas en las zonas limítrofes de sus predios o terrenos y reforestar las franjas de tierra al lado de los ríos y cañadas;
 
 *ADICIONADA, G.O. 21 DE ABRIL DE 2021*
 
-Proteger, preservar y mantener la originalidad de los centros históricos en los municipios, considerándolos como agentes del desarrollo social;
+XXX Bis. Proteger, preservar y mantener la originalidad de los centros históricos en los municipios, considerándolos como agentes del desarrollo social;
 
-Participar en la creación y administración de zonas de reservas ecológicas, en la elaboración y aplicación de programas de ordenamiento en esta materia y en la formulación de programas de desarrollo regional;
+XXXI. Participar en la creación y administración de zonas de reservas ecológicas, en la elaboración y aplicación de programas de ordenamiento en esta materia y en la formulación de programas de desarrollo regional;
 
-Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando afecte su ámbito territorial;
+XXXII. Intervenir en la formulación y aplicación de programas de transporte público de pasajeros cuando afecte su ámbito territorial;
 
-Celebrar convenios para la administración y custodia de las zonas federales;
+XXXIII. Celebrar convenios para la administración y custodia de las zonas federales;
 
-Expedir en lo conducente, para efectos de lo dispuesto en las fracciones XXVII a XXXIII de este artículo, de conformidad con los fines señalados en el párrafo tercero del artículo 27 de la Constitución Federal, los reglamentos y disposiciones administrativas que fueren necesarias;
+XXXIV. Expedir en lo conducente, para efectos de lo dispuesto en las fracciones XXVII a XXXIII de este artículo, de conformidad con los fines señalados en el párrafo tercero del artículo 27 de la Constitución Federal, los reglamentos y disposiciones administrativas que fueren necesarias;
 
 (NOTA: EL 9 DE MAYO DE 2024, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 111/2020, DECLARÓ LA OMISIÓN LEGISLATIVA INCONSTITUCIONAL EN LA QUE INCURRE EL PODER LEGISLATIVO DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, AL NO ADECUAR LA CONSTITUCIÓN LOCAL Y LEGISLACIÓN SECUNDARIA A LO ESTABLECIDO EN EL ARTÍCULO 115, FRACCIÓN II, INCISO b), DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN RELACIÓN CON EL ARTÍCULO TRANSITORIO SEGUNDO ‘DEL DECRETO POR EL QUE SE DECLARA REFORMADO Y ADICIONADO EL ARTÍCULO 115 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS’, PUBLICADO EN EL DIARIO OFICIAL DE LA FEDERACIÓN EL VEINTITRÉS DE DICIEMBRE DE MIL NOVECIENTOS NOVENTA Y NUEVE, LA CUAL SURTIÓ EFECTOS EL 6 DE MARZO DE 2025 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
 
 [En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
 
-Dictar, previo acuerdo de las dos terceras partes de sus integrantes, disposiciones que afecten al patrimonio inmobiliario municipal. La enajenación, transmisión de la posesión o dominio de bienes inmuebles se podrá otorgar siempre que medie autorización expresa del Congreso del Estado;
+XXXV. Dictar, previo acuerdo de las dos terceras partes de sus integrantes, disposiciones que afecten al patrimonio inmobiliario municipal. La enajenación, transmisión de la posesión o dominio de bienes inmuebles se podrá otorgar siempre que medie autorización expresa del Congreso del Estado;
 
 *REFORMADA, G.O. 29 DE NOVIEMBRE DE 2018*
 
-Cuando se trate de la contratación de obras y servicios públicos que comprometan al municipio por un plazo mayor al periodo del Ayuntamiento, se requerirá el acuerdo del Cabildo, para someterlo a la aprobación del Congreso del Estado;
+XXXVI. Cuando se trate de la contratación de obras y servicios públicos que comprometan al municipio por un plazo mayor al periodo del Ayuntamiento, se requerirá el acuerdo del Cabildo, para someterlo a la aprobación del Congreso del Estado;
 
 *REFORMADA, G.O. 24 DE AGOSTO DE 2004*
 
-Contratar empréstitos, previa autorización del Congreso del Estado o de la Diputación Permanente;
+XXXVII. Contratar empréstitos, previa autorización del Congreso del Estado o de la Diputación Permanente;
 
-Participar en la elección de Agentes y Subagentes Municipales, de conformidad con lo dispuesto por esta ley;
+XXXVIII. Participar en la elección de Agentes y Subagentes Municipales, de conformidad con lo dispuesto por esta ley;
 
 *REFORMADA, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Fraccionar las localidades de su territorio urbano en manzanas y designar a los jefes de las mismas, de conformidad con las reglas que expida el Ayuntamiento, así como determinar los caseríos que contarán con Comisario Municipal y designarlos.
+XXXIX. Fraccionar las localidades de su territorio urbano en manzanas y designar a los jefes de las mismas, de conformidad con las reglas que expida el Ayuntamiento, así como determinar los caseríos que contarán con Comisario Municipal y designarlos.
 
-Convocar, en los términos que establezcan la Constitución del Estado y la ley de la materia, a referendo o plebiscito;
+XL. Convocar, en los términos que establezcan la Constitución del Estado y la ley de la materia, a referendo o plebiscito;
 
 *REFORMADA, G.O. 25 DE DICIEMBRE DE 2013*
 
-Tomar la protesta de ley al Secretario del Ayuntamiento, al Tesorero Municipal, al titular del órgano de control interno y al Jefe o Comandante de la Policía Municipal.
+XLI. Tomar la protesta de ley al Secretario del Ayuntamiento, al Tesorero Municipal, al titular del órgano de control interno y al Jefe o Comandante de la Policía Municipal.
 
-Procurar, promover y vigilar el cuidado de los bienes y otorgamiento de los servicios públicos necesarios para la seguridad, bienestar e interés general de los habitantes del Municipio;
+XLII. Procurar, promover y vigilar el cuidado de los bienes y otorgamiento de los servicios públicos necesarios para la seguridad, bienestar e interés general de los habitantes del Municipio;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2009*
 
-Fomentar la educación y la creación de bibliotecas públicas, así como desarrollar programas de alfabetización y promoción de la lectura, para el progreso social;
+XLIII. Fomentar la educación y la creación de bibliotecas públicas, así como desarrollar programas de alfabetización y promoción de la lectura, para el progreso social;
 
 *REFORMADA, G.O. 22 DE FEBRERO DE 2018*
 
-Integrar, de conformidad con lo dispuesto por esta Ley y demás disposiciones legales aplicables, la Unidad Municipal de Protección Civil; y en el caso de aquellos municipios que no cuenten con Cuerpos de Bomberos podrán integrarlos para su respectiva operatividad;
+XLIV. Integrar, de conformidad con lo dispuesto por esta Ley y demás disposiciones legales aplicables, la Unidad Municipal de Protección Civil; y en el caso de aquellos municipios que no cuenten con Cuerpos de Bomberos podrán integrarlos para su respectiva operatividad;
 
-Aprobar el funcionamiento interno de la Unidad Municipal de Protección Civil, con base en la propuesta que ésta le presente;
+XLV. Aprobar el funcionamiento interno de la Unidad Municipal de Protección Civil, con base en la propuesta que ésta le presente;
 
 *ADICIONADA, G.O. 29 DE FEBRERO DE 2024*
 
-Autorizar, por conducto de la Unidad Municipal de Protección Civil, la celebración de carreras atléticas organizadas por personas físicas o morales, previa revisión de los siguientes requisitos:
+XLV Bis. Autorizar, por conducto de la Unidad Municipal de Protección Civil, la celebración de carreras atléticas organizadas por personas físicas o morales, previa revisión de los siguientes requisitos:
 
-Que la distancia a recorrer guarde un margen razonable de exactitud con la anunciada por los organizadores;
+a) Que la distancia a recorrer guarde un margen razonable de exactitud con la anunciada por los organizadores;
 
-Que el terreno que comprende el recorrido sea seguro para las y los participantes;
+b) Que el terreno que comprende el recorrido sea seguro para las y los participantes;
 
-Que se establezca un número máximo de personas corredoras, mismo que deberá guardar relación con las dimensiones de la vialidad a recorrer. De observarse que el número de participantes previsto es mayor a la capacidad de la vialidad, se deberá reducir el número de personas corredoras, a fin de garantizar su seguridad;
+c) Que se establezca un número máximo de personas corredoras, mismo que deberá guardar relación con las dimensiones de la vialidad a recorrer. De observarse que el número de participantes previsto es mayor a la capacidad de la vialidad, se deberá reducir el número de personas corredoras, a fin de garantizar su seguridad;
 
-Que se establezca como requisito esencial para obtener la inscripción respectiva, la presentación de certificado médico por parte de las personas interesadas en participar, mismo que deberá expresar su óptimo estado de salud para el esfuerzo físico requerido en cada carrera;
+d) Que se establezca como requisito esencial para obtener la inscripción respectiva, la presentación de certificado médico por parte de las personas interesadas en participar, mismo que deberá expresar su óptimo estado de salud para el esfuerzo físico requerido en cada carrera;
 
-Que la convocatoria emitida al público por las personas organizadoras, atendiendo a la naturaleza de cada carrera, considere como obligatorio el uso del equipamiento idóneo y necesario por parte de las personas participantes, estableciendo en la misma que la falta de algún elemento del equipo necesario dará lugar a denegar la participación de las personas atletas inscritas;
+e) Que la convocatoria emitida al público por las personas organizadoras, atendiendo a la naturaleza de cada carrera, considere como obligatorio el uso del equipamiento idóneo y necesario por parte de las personas participantes, estableciendo en la misma que la falta de algún elemento del equipo necesario dará lugar a denegar la participación de las personas atletas inscritas;
 
-Que se contemplen mecanismos que permitan dar auxilio oportuno a las personas participantes que pudieran quedarse rezagadas; y
+f) Que se contemplen mecanismos que permitan dar auxilio oportuno a las personas participantes que pudieran quedarse rezagadas; y
 
-Los demás que a juicio de la Unidad deban observarse.
+g) Los demás que a juicio de la Unidad deban observarse.
 
 La realización de carreras atléticas sin la autorización a que se refiere esta fracción o la inobservancia de algunos de los requisitos señalados por parte de las personas organizadoras al momento de la celebración de la carrera, dará lugar a una sanción económica de entre trescientas y seiscientas Unidades de Medida y Actualización, de acuerdo a la gravedad de la falta.
 
 *REFORMADA, G.O. 24 DE FEBRERO DE 2017*
 
-Aprobar los programas municipales de protección civil y seguridad pública, con base en los lineamientos que establezcan los Sistemas Estatales respectivos;
+XLVI. Aprobar los programas municipales de protección civil y seguridad pública, con base en los lineamientos que establezcan los Sistemas Estatales respectivos;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 3 DE ENERO DE 2007*
 
-Nombrar al Cronista Municipal quien deberá llevar el registro escrito del acontecer histórico local, que preserve y fomente la identidad de los pobladores con su Municipio y con el Estado; y
+XLVII. Nombrar al Cronista Municipal quien deberá llevar el registro escrito del acontecer histórico local, que preserve y fomente la identidad de los pobladores con su Municipio y con el Estado; y
 
 *REFORMADA, G.O. 17 DE FEBRERO DE 2016*
 
-Promover entre los habitantes del Municipio el conocimiento, respeto y defensa de los derechos humanos y la igualdad de oportunidades.
+XLVIII. Promover entre los habitantes del Municipio el conocimiento, respeto y defensa de los derechos humanos y la igualdad de oportunidades.
 
-*ADICIONADA, G.O. 8 DE AGOSTO DE 2023*
+*REFORMADA, G.O. 19 DE NOVIEMBRE DE 2026*
 
-Impulsar una eficiente y eficaz política de Mejora Regulatoria mediante el diseño y la ejecución de estrategias sustentadas en principios, bases, procedimientos, instrumentos y acciones en términos de lo previsto por la legislación aplicable.
+XLVIII Bis. Planear, coordinar e implementar las políticas públicas en materia de simplificación administrativa, digitalización de trámites y servicios, buenas prácticas regulatorias, interoperabilidad tecnológica, desarrollo y fortalecimiento de capacidades tecnológicas públicas, así como promover en el orden municipal un Gobierno Digital, abierto, eficiente, transparente y centrado en las personas.
 
 *REFORMADA, G.O. 27 DE FEBRERO DE 2015*
 
-Determinar y expedir los indicadores de desempeño; y
+XLIX. Determinar y expedir los indicadores de desempeño; y
 
-*REFORMADA, G.O. 20 DE OCTUBRE DE 2025*
+*REFORMADA, G.O. 27 DE NOVIEMBRE DE 2025*
 
-Aprobar el Programa Municipal de Protección de Niñas, Niños y Adolescentes que le proponga el Sistema Municipal de Protección Integral: fortalecer la estructura y coadyuvar en la operación tanto de la Secretaría Ejecutiva de dicho Sistema, así como de la Procuraduría Municipal de Protección, ambas, de niñas, niños y adolescentes, en los términos previstos en la legislación de la materia y demás disposiciones aplicables;
+L. Aprobar el Programa Municipal de Protección de Niñas, Niños y Adolescentes que le proponga el Sistema Municipal de Protección Integral; fortalecer la estructura y coadyuvar en la operación tanto de la Secretaría Ejecutiva de dicho Sistema, así como de la Procuraduría Municipal de Protección, ambas, de niñas, niños y adolescentes, en los términos previstos en la legislación de la materia y demás disposiciones aplicables; y fomentar, en el ámbito de su competencia y conforme a su disponibilidad presupuestal, la creación y operación de espacios en los que las niñas, niños y adolescentes en situación de vulnerabilidad cuenten con atención médica y psicológica integral, a fin de contribuir a su inclusión, protección y desarrollo.
 
 *REFORMADA [N. DE E. REPUBLICADA], G.O. 19 DE DICIEMBRE DE 2025*
 
-Instalar la Casa Municipal de las Artesanías, el Consejo Municipal de Desarrollo Artesanal y, en su caso, el Subcomité Municipal de Desarrollo Artesanal, de conformidad con lo establecido en la Ley de Fomento a la Actividad Artesanal del Estado, así como integrar un padrón de personas artesanas del Municipio; y
+LI. Instalar la Casa Municipal de las Artesanías, el Consejo Municipal de Desarrollo Artesanal y, en su caso, el Subcomité Municipal de Desarrollo Artesanal, de conformidad con lo establecido en la Ley de Fomento a la Actividad Artesanal del Estado, así como integrar un padrón de personas artesanas del Municipio; y
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 19 DE DICIEMBRE DE 2025*
 
-Crear, de conformidad con su disponibilidad presupuestal, la casa de día para adultos mayores, que brinde servicios de atención integral durante el día, promoviendo la convivencia, el desarrollo de actividades recreativas, culturales, deportivas y terapéuticas, así como atención geriátrica y nutricional básica, en los términos que establezcan los reglamentos municipales correspondientes y en coordinación con el Sistema Municipal para el Desarrollo Integral de la Familia; y
+LII. Crear, de conformidad con su disponibilidad presupuestal, la casa de día para adultos mayores, que brinde servicios de atención integral durante el día, promoviendo la convivencia, el desarrollo de actividades recreativas, culturales, deportivas y terapéuticas, así como atención geriátrica y nutricional básica, en los términos que establezcan los reglamentos municipales correspondientes y en coordinación con el Sistema Municipal para el Desarrollo Integral de la Familia; y
 
 *ADICIONADA [N. DE E. REUBICADA], G.O. 19 DE DICIEMBRE DE 2025*
 
-Las demás que expresamente le confieran esta ley y demás leyes del Estado.
+LIII. Las demás que expresamente le confieran esta ley y demás leyes del Estado.
 
 #### Capítulo IV · DEL PRESIDENTE MUNICIPAL
 
@@ -663,91 +670,93 @@ Las demás que expresamente le confieran esta ley y demás leyes del Estado.
 
 Son atribuciones de la Presidenta o Presidente Municipal:
 
-Convocar a las sesiones del Ayuntamiento;
+I. Convocar a las sesiones del Ayuntamiento;
 
-Citar a sesión extraordinaria cuando la urgencia del caso lo reclame o alguno de los Ediles lo solicite;
+II. Citar a sesión extraordinaria cuando la urgencia del caso lo reclame o alguno de los Ediles lo solicite;
 
 *REFORMADA, G.O. 15 DE FEBRERO DE 2010*
 
-Presidir y dirigir los debates en las sesiones del Ayuntamiento, en las que participará con voz y voto;
+III. Presidir y dirigir los debates en las sesiones del Ayuntamiento, en las que participará con voz y voto;
 
-Ejecutar los acuerdos del Ayuntamiento;
+IV. Ejecutar los acuerdos del Ayuntamiento;
 
-Suspender la ejecución de los acuerdos que estime contrarios a la ley, informando al Ayuntamiento, a más tardar en ocho días, para que éste los confirme, modifique o revoque;
+V. Suspender la ejecución de los acuerdos que estime contrarios a la ley, informando al Ayuntamiento, a más tardar en ocho días, para que éste los confirme, modifique o revoque;
 
-Suscribir, en unión del Síndico, los convenios y contratos necesarios, previa autorización del Ayuntamiento;
+VI. Suscribir, en unión del Síndico, los convenios y contratos necesarios, previa autorización del Ayuntamiento;
 
-Cumplir y hacer cumplir los reglamentos de los diversos ramos municipales;
+VII. Cumplir y hacer cumplir los reglamentos de los diversos ramos municipales;
 
-Vigilar que diariamente se califiquen las infracciones a los reglamentos, bandos de policía y gobierno, y demás disposiciones administrativas de observancia general, imponiendo en ese acto a los infractores la sanción que les corresponda;
+VIII. Vigilar que diariamente se califiquen las infracciones a los reglamentos, bandos de policía y gobierno, y demás disposiciones administrativas de observancia general, imponiendo en ese acto a los infractores la sanción que les corresponda;
 
-Dictar los acuerdos de trámite del cabildo;
+IX. Dictar los acuerdos de trámite del cabildo;
 
-Tener bajo su mando la policía municipal preventiva, en términos del reglamento correspondiente, excepto cuando ésta deba acatar las órdenes que el Gobernador del Estado le transmita en aquellos casos que éste juzgue como de fuerza mayor o alteración grave del orden público;
+X. Tener bajo su mando la policía municipal preventiva, en términos del reglamento correspondiente, excepto cuando ésta deba acatar las órdenes que el Gobernador del Estado le transmita en aquellos casos que éste juzgue como de fuerza mayor o alteración grave del orden público;
 
-Vigilar la exacta recaudación de las contribuciones municipales cuidando que su inversión se efectúe con estricto apego a los criterios de racionalidad y disciplina fiscal, así como a la contabilidad, evaluación, información periódica, auditoría interna y control de gestión que dispongan las leyes de la materia;
+XI. Vigilar la exacta recaudación de las contribuciones municipales cuidando que su inversión se efectúe con estricto apego a los criterios de racionalidad y disciplina fiscal, así como a la contabilidad, evaluación, información periódica, auditoría interna y control de gestión que dispongan las leyes de la materia;
 
-Proponer al Ayuntamiento las medidas necesarias para mejorar la prestación de los servicios públicos municipales;
+*REFORMADA, G.O. 19 DE NOVIEMBRE DE 2026*
 
-Autorizar en unión de los Ediles de la Comisión de Hacienda, con la firma del Secretario del Ayuntamiento, las órdenes de pago a la Tesorería Municipal que procedan, de conformidad con las disposiciones legales y presupuestales aplicables;
+XII. Promover al Ayuntamiento las medidas necesarias para mejorar la prestación de los servicios públicos municipales, así como designar a la persona responsable de coordinar, articular y vigilar el cumplimiento de las disposiciones en materia de simplificación y digitalización.
+
+XIII. Autorizar en unión de los Ediles de la Comisión de Hacienda, con la firma del Secretario del Ayuntamiento, las órdenes de pago a la Tesorería Municipal que procedan, de conformidad con las disposiciones legales y presupuestales aplicables;
 
 *REFORMADA, G.O. 26 DE DICIEMBRE DE 2017*
 
-Proponer al Cabildo los nombramientos del secretario del Ayuntamiento, del tesorero municipal, del titular del Órgano de Control Interno y del jefe o comandante de la Policía Municipal. Si el cabildo no resolviere sobre alguna propuesta, el presidente municipal designará libremente al titular del área que corresponda;
+XIV. Proponer al Cabildo los nombramientos del secretario del Ayuntamiento, del tesorero municipal, del titular del Órgano de Control Interno y del jefe o comandante de la Policía Municipal. Si el cabildo no resolviere sobre alguna propuesta, el presidente municipal designará libremente al titular del área que corresponda;
 
-Proponer al Ayuntamiento la integración de las Comisiones Municipales;
+XV. Proponer al Ayuntamiento la integración de las Comisiones Municipales;
 
-Vigilar las labores de la Secretaría del Ayuntamiento;
+XVI. Vigilar las labores de la Secretaría del Ayuntamiento;
 
 *REFORMADA, G.O. 15 DE FEBRERO DE 2010*
 
-Resolver sobre el nombramiento, remoción, licencia, permiso o comisión de los demás servidores públicos del Ayuntamiento, de lo cual deberá informar al Cabildo;
+XVII. Resolver sobre el nombramiento, remoción, licencia, permiso o comisión de los demás servidores públicos del Ayuntamiento, de lo cual deberá informar al Cabildo;
 
 *REFORMADA, G.O. 25 DE DICIEMBRE DE 2013*
 
-Tomar, a nombre del Ayuntamiento, en sesión ordinaria, la protesta de ley al Secretario, al Tesorero Municipal, al Titular del Órgano de Control Interno y al Jefe o Comandante de la Policía Municipal;
+XVIII. Tomar, a nombre del Ayuntamiento, en sesión ordinaria, la protesta de ley al Secretario, al Tesorero Municipal, al Titular del Órgano de Control Interno y al Jefe o Comandante de la Policía Municipal;
 
-Ordenar al personal del Ayuntamiento la ejecución de los trabajos a su cargo;
+XIX. Ordenar al personal del Ayuntamiento la ejecución de los trabajos a su cargo;
 
-Supervisar por sí o a través del Síndico o del Regidor que designe, el funcionamiento de las dependencias del Ayuntamiento;
+XX. Supervisar por sí o a través del Síndico o del Regidor que designe, el funcionamiento de las dependencias del Ayuntamiento;
 
 *REFORMADA, G.O. 15 DE NOVIEMBRE DE 2024*
 
-Rendir al Ayuntamiento, en el mes de diciembre, o en su caso, en fecha que no corresponda a ese mes, acordada por el Cabildo, un informe anual sobre el estado que guarda la administración pública municipal;
+XXI. Rendir al Ayuntamiento, en el mes de diciembre, o en su caso, en fecha que no corresponda a ese mes, acordada por el Cabildo, un informe anual sobre el estado que guarda la administración pública municipal;
 
-Promover la educación cívica y la celebración de ceremonias públicas conforme al calendario cívico oficial;
+XXII. Promover la educación cívica y la celebración de ceremonias públicas conforme al calendario cívico oficial;
 
 *REFORMADA, G.O. 24 DE FEBRERO DE 2017*
 
-Presidir los Consejos Municipales de Protección Civil y Seguridad Pública;
+XXIII. Presidir los Consejos Municipales de Protección Civil y Seguridad Pública;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 22 DE ABRIL DE 2003*
 
-Asumir la representación jurídica del Ayuntamiento en los actos y hechos en que éste fuera parte, cuando el Síndico esté impedido legalmente para ello, se excuse o se niegue a asumirla, requiriéndose, en este último caso, la previa autorización del Cabildo; y
+XXIV. Asumir la representación jurídica del Ayuntamiento en los actos y hechos en que éste fuera parte, cuando el Síndico esté impedido legalmente para ello, se excuse o se niegue a asumirla, requiriéndose, en este último caso, la previa autorización del Cabildo; y
 
 *REFORMADA, G.O. 3 DE ENERO DE 2007*
 
-Tener bajo su mando al personal que preste en el Municipio el Servicio Público de Tránsito, cuando éste se encuentre a cargo del Ayuntamiento;
+XXV. Tener bajo su mando al personal que preste en el Municipio el Servicio Público de Tránsito, cuando éste se encuentre a cargo del Ayuntamiento;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 3 DE ENERO DE 2007*
 
-Proponer al Cabildo a la persona que ejercerá las funciones de Cronista Municipal, misma que deberá cumplir los requisitos que establece esta Ley; y
+XXVI. Proponer al Cabildo a la persona que ejercerá las funciones de Cronista Municipal, misma que deberá cumplir los requisitos que establece esta Ley; y
 
 *REFORMADA, G.O. 27 DE FEBRERO DE 2015*
 
-Vigilar y cumplir el uso de indicadores de desempeño; y
+XXVII. Vigilar y cumplir el uso de indicadores de desempeño; y
 
 *ADICIONADA, G.O. 13 DE FEBRERO DE 2020*
 
-Procurar la participación paritaria entre mujeres y hombres en cargos públicos de Directora o Director General, Directora o Director de Área, de las dependencias centralizadas o de los organismos descentralizados de la administración pública municipal. El seguimiento y vigilancia al cumplimiento de esta atribución estará a cargo de la Comisión Edilicia para la Igualdad de Género; y
+XXVIII. Procurar la participación paritaria entre mujeres y hombres en cargos públicos de Directora o Director General, Directora o Director de Área, de las dependencias centralizadas o de los organismos descentralizados de la administración pública municipal. El seguimiento y vigilancia al cumplimiento de esta atribución estará a cargo de la Comisión Edilicia para la Igualdad de Género; y
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 11 DE MARZO DE 2021*
 
-Garantizar la debida instalación, integración y operación del Sistema Municipal de Protección Integral de Niñas, Niños y Adolescentes, de su Secretaría Ejecutiva y de la Procuraduría Municipal de Protección, en los términos establecidos en la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Veracruz de Ignacio de la Llave, y
+XXIX. Garantizar la debida instalación, integración y operación del Sistema Municipal de Protección Integral de Niñas, Niños y Adolescentes, de su Secretaría Ejecutiva y de la Procuraduría Municipal de Protección, en los términos establecidos en la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Veracruz de Ignacio de la Llave, y
 
 *REFORMADA Y REUBICADA, G.O. 11 DE MARZO DE 2021*
 
-Las demás que expresamente le confieran esta Ley y demás leyes del Estado.
+XXX. Las demás que expresamente le confieran esta Ley y demás leyes del Estado.
 
 #### Capítulo V · DEL SÍNDICO
 
@@ -757,37 +766,37 @@ Son atribuciones del Síndico:
 
 *REFORMADA, G.O. 2 DE MARZO DE 2006*
 
-Procurar, defender y promover los intereses del municipio en los litigio (sic) en los que fuere parte, comparecer a las diligencias, interponer recursos, ofrecer pruebas y formular alegatos, formular posiciones y, en su caso, rendir informes, promover el juicio de amparo y el juicio de lesividad. Para delegar poderes, otorgar el perdón judicial, desistirse, transigir, comprometerse en árbitros o hacer cesión de bienes municipales, el Síndico requiere la autorización previa del Cabildo;
+I. Procurar, defender y promover los intereses del municipio en los litigio (sic) en los que fuere parte, comparecer a las diligencias, interponer recursos, ofrecer pruebas y formular alegatos, formular posiciones y, en su caso, rendir informes, promover el juicio de amparo y el juicio de lesividad. Para delegar poderes, otorgar el perdón judicial, desistirse, transigir, comprometerse en árbitros o hacer cesión de bienes municipales, el Síndico requiere la autorización previa del Cabildo;
 
-Representar legalmente al Ayuntamiento;
+II. Representar legalmente al Ayuntamiento;
 
 *REFORMADA, G.O. 2 DE MARZO DE 2006*
 
-Vigilar las labores de la Tesorería y promover la gestión de los negocios de la Hacienda Municipal, así como coadyuvar con el órgano de control interno del Ayuntamiento en el ejercicio de las funciones de éste;
+III. Vigilar las labores de la Tesorería y promover la gestión de los negocios de la Hacienda Municipal, así como coadyuvar con el órgano de control interno del Ayuntamiento en el ejercicio de las funciones de éste;
 
 *REFORMADA, G.O. 22 DE ABRIL DE 2003*
 
-Vigilar que, con oportunidad, se presenten los estados financieros mensuales y la Cuenta Pública anual al Congreso del Estado;
+IV. Vigilar que, con oportunidad, se presenten los estados financieros mensuales y la Cuenta Pública anual al Congreso del Estado;
 
-Realizar los actos que le encomiende el Ayuntamiento;
+V. Realizar los actos que le encomiende el Ayuntamiento;
 
-Fungir como Agente del Ministerio Público en los casos que la ley así lo establezca;
+VI. Fungir como Agente del Ministerio Público en los casos que la ley así lo establezca;
 
-Formar parte de las Comisiones de Gobernación, de Reglamentos y Circulares, y de Hacienda y Patrimonio Municipal, así como firmar las cuentas, órdenes de pago, los cortes de caja de la Tesorería y demás documentación relativa;
+VII. Formar parte de las Comisiones de Gobernación, de Reglamentos y Circulares, y de Hacienda y Patrimonio Municipal, así como firmar las cuentas, órdenes de pago, los cortes de caja de la Tesorería y demás documentación relativa;
 
-Colaborar en la formulación anual de la ley de ingresos del municipio, en los términos señalados por esta ley y demás disposiciones legales aplicables;
+VIII. Colaborar en la formulación anual de la ley de ingresos del municipio, en los términos señalados por esta ley y demás disposiciones legales aplicables;
 
-Registrar y, en su caso, reivindicar la propiedad de los bienes inmuebles municipales;
+IX. Registrar y, en su caso, reivindicar la propiedad de los bienes inmuebles municipales;
 
-Intervenir en la formulación y actualización de los inventarios de bienes muebles e inmuebles del municipio, cuidando que se cumplan los requisitos legales y reglamentarios para su adecuado control y vigilancia;
+X. Intervenir en la formulación y actualización de los inventarios de bienes muebles e inmuebles del municipio, cuidando que se cumplan los requisitos legales y reglamentarios para su adecuado control y vigilancia;
 
-Asistir y participar, con voz y voto, en las sesiones del Ayuntamiento;
+XI. Asistir y participar, con voz y voto, en las sesiones del Ayuntamiento;
 
-Presidir las comisiones que acuerde el Ayuntamiento;
+XII. Presidir las comisiones que acuerde el Ayuntamiento;
 
-Asociarse a las Comisiones cuando se trate de asuntos que afecten a todo el Municipio; y
+XIII. Asociarse a las Comisiones cuando se trate de asuntos que afecten a todo el Municipio; y
 
-Las demás que expresamente le confieran esta ley y demás leyes del Estado.
+XIV. Las demás que expresamente le confieran esta ley y demás leyes del Estado.
 
 #### Capítulo VI · DE LOS REGIDORES
 
@@ -795,21 +804,21 @@ Las demás que expresamente le confieran esta ley y demás leyes del Estado.
 
 Son atribuciones de los Regidores:
 
-Asistir puntualmente a las sesiones del Ayuntamiento y de las Comisiones de que formen parte, y participar en ellas con voz y voto;
+I. Asistir puntualmente a las sesiones del Ayuntamiento y de las Comisiones de que formen parte, y participar en ellas con voz y voto;
 
-Informar al Ayuntamiento de los resultados de las Comisiones a que pertenezcan;
+II. Informar al Ayuntamiento de los resultados de las Comisiones a que pertenezcan;
 
-Proponer al Ayuntamiento los acuerdos que deban dictarse para el mejoramiento de los servicios públicos municipales cuya vigilancia les haya sido encomendada;
+III. Proponer al Ayuntamiento los acuerdos que deban dictarse para el mejoramiento de los servicios públicos municipales cuya vigilancia les haya sido encomendada;
 
-Vigilar los ramos de la administración que les encomiende el Ayuntamiento, informando periódicamente de sus gestiones;
+IV. Vigilar los ramos de la administración que les encomiende el Ayuntamiento, informando periódicamente de sus gestiones;
 
-Concurrir a las ceremonias cívicas y a los demás actos a que fueren convocados por el Presidente Municipal;
+V. Concurrir a las ceremonias cívicas y a los demás actos a que fueren convocados por el Presidente Municipal;
 
-En su caso, formar parte de la Comisión de Hacienda y Patrimonio Municipal, así como visar las cuentas, órdenes de pago, los cortes de caja de la Tesorería y demás documentación relativa;
+VI. En su caso, formar parte de la Comisión de Hacienda y Patrimonio Municipal, así como visar las cuentas, órdenes de pago, los cortes de caja de la Tesorería y demás documentación relativa;
 
-Colaborar en la formulación anual de la ley de ingresos del municipio, en los términos señalados por esta ley y demás disposiciones legales aplicables; y
+VII. Colaborar en la formulación anual de la ley de ingresos del municipio, en los términos señalados por esta ley y demás disposiciones legales aplicables; y
 
-Las demás que expresamente le confieran esta ley y demás leyes del Estado.
+VIII. Las demás que expresamente le confieran esta ley y demás leyes del Estado.
 
 #### Capítulo VII · DE LAS COMISIONES MUNICIPALES
 
@@ -825,99 +834,99 @@ Las Comisiones Municipales son órganos que se integran por ediles con el propó
 
 El Ayuntamiento tendrá las comisiones Municipales siguientes:
 
-Hacienda y Patrimonio Municipal;
+I. Hacienda y Patrimonio Municipal;
 
-Educación, Recreación, Cultura, Actos Cívicos y Fomento Deportivo;
+II. Educación, Recreación, Cultura, Actos Cívicos y Fomento Deportivo;
 
-Policía y Prevención del Delito;
+III. Policía y Prevención del Delito;
 
-Tránsito y Vialidad;
+IV. Tránsito y Vialidad;
 
-Salud y Asistencia Pública;
+V. Salud y Asistencia Pública;
 
-Comunicaciones y Obras Públicas;
+VI. Comunicaciones y Obras Públicas;
 
-Asentamientos Humanos, Fraccionamientos, Licencias y Regularización de la Tenencia de la Tierra;
+VII. Asentamientos Humanos, Fraccionamientos, Licencias y Regularización de la Tenencia de la Tierra;
 
-Participación Ciudadana y Vecinal;
+VIII. Participación Ciudadana y Vecinal;
 
-Limpia Pública;
+IX. Limpia Pública;
 
-Fomento Agropecuario;
+X. Fomento Agropecuario;
 
-Comercio, Centrales de Abasto, Mercados y Rastros;
+XI. Comercio, Centrales de Abasto, Mercados y Rastros;
 
-Agua Potable, Drenaje, Alcantarillado, Tratamiento y Disposición de Aguas Residuales;
+XII. Agua Potable, Drenaje, Alcantarillado, Tratamiento y Disposición de Aguas Residuales;
 
-Ornato, Parques, Jardines y Alumbrado;
+XIII. Ornato, Parques, Jardines y Alumbrado;
 
-*REFORMADA, G.O. 10 DE AGOSTO DE 2015*
+*REFORMADA; G.O. 19 DE NOVIEMBRE DE 2026*
 
-Fomento Forestal, Ecología y Medio Ambiente;
+XIV. Fomento Forestal, Ecología, Medio Ambiente y de Protección y Bienestar Animal;
 
 *REFORMADA, G.O. 7 DE ENERO DE 2009*
 
-Registro Civil, Panteones y Reclutamiento;
+XV. Registro Civil, Panteones y Reclutamiento;
 
 *REFORMADA, G.O. 29 DE DICIEMBRE DE 2009*
 
-Gobernación, Reglamentos y Circulares;
+XVI. Gobernación, Reglamentos y Circulares;
 
 *REFORMADA, G.O. 17 DE FEBRERO DE 2016*
 
-Para la Igualdad de Género;
+XVII. Para la Igualdad de Género;
 
 *ADICIONADA, G.O. 29 DE DICIEMBRE DE 2009*
 
-Bibliotecas, Fomento a la Lectura y Alfabetización;
+XVIII. Bibliotecas, Fomento a la Lectura y Alfabetización;
 
 *ADICIONADA, G.O. 15 DE FEBRERO DE 2010*
 
-Turismo;
+XIX. Turismo;
 
 *ADICIONADA, G.O. 22 DE FEBRERO DE 2010*
 
-Promoción y Defensa de los Derechos Humanos.
+XX. Promoción y Defensa de los Derechos Humanos.
 
 *ADICIONADA, G.O. 10 DE ENERO DE 2013*
 
-Ciencia y Tecnología.
+XXI. Ciencia y Tecnología.
 
 *ADICIONADA, G.O. 18 DE JULIO DE 2014*
 
-Impulso a la Juventud.
+XXII. Impulso a la Juventud.
 
 *ADICIONADA, G.O. 26 DE AGOSTO DE 2014*
 
-De Protección Civil.
+XXIII. De Protección Civil.
 
 *ADICIONADA, G.O. 27 DE NOVIEMBRE DE 2014*
 
-Desarrollo Social, Humano y Regional.
+XXIV. Desarrollo Social, Humano y Regional.
 
 *ADICIONADA, G.O. 27 DE FEBRERO DE 2015*
 
-Desempeño.
+XXV. Desempeño.
 
 *ADICIONADA, G.O. 20 DE ABRIL DE 2015*
 
-De Desarrollo Económico.
+XXVI. De Desarrollo Económico.
 
 *ADICIONADA, G.O. 30 DE DICIEMBRE DE 2016*
 
-De la niñez y la familia.
+XXVII. De la niñez y la familia.
 
 *ADICIONADA, G.O. 23 DE MARZO DE 2017*
 
-Transparencia y Acceso a la Información.
+XXVIII. Transparencia y Acceso a la Información.
 
 *ADICIONADA, G.O. 31 DE MAYO DE 2017*
 
-Población.
+XXIX. Población.
 
 *ADICIONADA, G.O. 26 DE DICIEMBRE DE 2017*
 
-Planeación del Desarrollo Municipal.
+XXX. Planeación del Desarrollo Municipal.
 
 ###### Artículo 41.
 
@@ -939,153 +948,153 @@ Los Regidores no tendrán facultades ejecutivas, pero podrán someter a la consi
 
 Para la atención de los servicios públicos, las Comisiones tendrán las atribuciones siguientes:
 
-Formular y proponer al Ayuntamiento un programa para la atención del servicio público de que se trate;
+I. Formular y proponer al Ayuntamiento un programa para la atención del servicio público de que se trate;
 
-Supervisar que el servicio público se preste con eficiencia;
+II. Supervisar que el servicio público se preste con eficiencia;
 
-Proponer al Ayuntamiento, previo estudio y dictamen, acuerdos para la solución de asuntos de las respectivas ramas de la administración pública municipal;
+III. Proponer al Ayuntamiento, previo estudio y dictamen, acuerdos para la solución de asuntos de las respectivas ramas de la administración pública municipal;
 
-Vigilar la exacta aplicación de los recursos económicos destinados a la prestación del servicio;
+IV. Vigilar la exacta aplicación de los recursos económicos destinados a la prestación del servicio;
 
-Promover ante los ciudadanos lo conducente al mejoramiento del servicio;
+V. Promover ante los ciudadanos lo conducente al mejoramiento del servicio;
 
-Informar al Ayuntamiento, en virtud del servicio que supervisa, cuando haya coincidencia de funciones con el Estado o la Federación;
+VI. Informar al Ayuntamiento, en virtud del servicio que supervisa, cuando haya coincidencia de funciones con el Estado o la Federación;
 
-Proponer con oportunidad, al Ayuntamiento, el presupuesto de gastos necesarios para la mejor prestación del servicio; y
+VII. Proponer con oportunidad, al Ayuntamiento, el presupuesto de gastos necesarios para la mejor prestación del servicio; y
 
-Vigilar la aplicación del Reglamento correspondiente, proponiendo al Ayuntamiento las reformas que estime necesarias.
+VIII. Vigilar la aplicación del Reglamento correspondiente, proponiendo al Ayuntamiento las reformas que estime necesarias.
 
 ###### Artículo 45.
 
 La Comisión de Hacienda y Patrimonio Municipal se integrará por el Síndico y un Regidor y tendrá las atribuciones siguientes:
 
-Inspeccionar las labores de la Tesorería y dar cuenta al Ayuntamiento de todo aquello que estime pertinente;
+I. Inspeccionar las labores de la Tesorería y dar cuenta al Ayuntamiento de todo aquello que estime pertinente;
 
-Vigilar que la recaudación en todos los ramos que forman la Hacienda Municipal se haga con la eficacia debida y con apego a la Ley y que la distribución de los productos sea conforme a las partidas del presupuesto de egresos respectivo;
+II. Vigilar que la recaudación en todos los ramos que forman la Hacienda Municipal se haga con la eficacia debida y con apego a la Ley y que la distribución de los productos sea conforme a las partidas del presupuesto de egresos respectivo;
 
-Revisar y firmar los cortes de caja mensuales de la Tesorería Municipal;
-
-*REFORMADA, G.O. 22 DE ABRIL DE 2003*
-
-Formular los proyectos anuales de ingresos y egresos, así como de la plantilla de personal, para que sean presentados al Ayuntamiento en su oportunidad, de conformidad con lo establecido por esta ley y demás disposiciones aplicables;
+III. Revisar y firmar los cortes de caja mensuales de la Tesorería Municipal;
 
 *REFORMADA, G.O. 22 DE ABRIL DE 2003*
 
-Revisar los estados financieros mensuales y la Cuenta Pública anual que deba rendir la Tesorería y presentarlos al Ayuntamiento con las observaciones que juzgue convenientes;
+IV. Formular los proyectos anuales de ingresos y egresos, así como de la plantilla de personal, para que sean presentados al Ayuntamiento en su oportunidad, de conformidad con lo establecido por esta ley y demás disposiciones aplicables;
 
-Vigilar la debida actualización del inventario de los bienes y derechos del Municipio;
+*REFORMADA, G.O. 22 DE ABRIL DE 2003*
 
-Vigilar que las adquisiciones y transmisión de bienes o derechos municipales se realicen en los términos de esta ley y demás disposiciones aplicables;
+V. Revisar los estados financieros mensuales y la Cuenta Pública anual que deba rendir la Tesorería y presentarlos al Ayuntamiento con las observaciones que juzgue convenientes;
 
-Proponer la práctica de auditorías;
+VI. Vigilar la debida actualización del inventario de los bienes y derechos del Municipio;
 
-Promover lo conducente al mejoramiento de la Hacienda y el Patrimonio Municipal; y
+VII. Vigilar que las adquisiciones y transmisión de bienes o derechos municipales se realicen en los términos de esta ley y demás disposiciones aplicables;
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+VIII. Proponer la práctica de auditorías;
+
+IX. Promover lo conducente al mejoramiento de la Hacienda y el Patrimonio Municipal; y
+
+X. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 46.
 
 Son atribuciones de la Comisión de Educación, Recreación, Cultura, Actos Cívicos y Fomento Deportivo;
 
-Visitar con la mayor frecuencia posible los establecimientos de enseñanza, cuidando de que respondan a su objeto y que se observen en ellos todas las disposiciones que consignen las leyes y reglamentos relativos;
+I. Visitar con la mayor frecuencia posible los establecimientos de enseñanza, cuidando de que respondan a su objeto y que se observen en ellos todas las disposiciones que consignen las leyes y reglamentos relativos;
 
-Cuidar el cumplimiento de la obligación de que los niños en edad escolar asistan a las escuelas;
+II. Cuidar el cumplimiento de la obligación de que los niños en edad escolar asistan a las escuelas;
 
-Promover cuanto estime conveniente para el mejoramiento de la instrucción pública;
+III. Promover cuanto estime conveniente para el mejoramiento de la instrucción pública;
 
-Promover la realización de actividades recreativas y culturales, procurando en todas ellas la participación popular;
+IV. Promover la realización de actividades recreativas y culturales, procurando en todas ellas la participación popular;
 
-Vigilar el estricto cumplimiento del calendario cívico;
+V. Vigilar el estricto cumplimiento del calendario cívico;
 
-Promover el deporte municipal procurando la realización de competencias y el apoyo a quienes se distingan en la práctica del deporte;
+VI. Promover el deporte municipal procurando la realización de competencias y el apoyo a quienes se distingan en la práctica del deporte;
 
-Proponer la creación de becas para estudiantes sobresalientes de escasos recursos, según las posibilidades económicas del Ayuntamiento;
+VII. Proponer la creación de becas para estudiantes sobresalientes de escasos recursos, según las posibilidades económicas del Ayuntamiento;
 
 *REFORMADA, G.O. 20 DE OCTUBRE DE 2025*
 
-Fomentar los valores culturales e históricos del municipio, así como promover y proponer ante el Cabildo programas integrales e incluyentes para el rescate, preservación e impulso de la riqueza cultural del municipio;
+VIII. Fomentar los valores culturales e históricos del municipio, así como promover y proponer ante el Cabildo programas integrales e incluyentes para el rescate, preservación e impulso de la riqueza cultural del municipio;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 20 DE OCTUBRE DE 2025*
 
-Promover la preservación de las técnicas artesanales y productos de la región, así mismo, la participación de las personas artesanas en ferias y exposiciones culturales dentro y fuera del territorio municipal; y
+IX. Promover la preservación de las técnicas artesanales y productos de la región, así mismo, la participación de las personas artesanas en ferias y exposiciones culturales dentro y fuera del territorio municipal; y
 
 *ADICIONADA [N. DE E. REUBICADA], G.O. 20 DE OCTUBRE DE 2025*
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+X. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 47.
 
 Son atribuciones de la Comisión de Policía y Prevención del Delito:
 
-Denunciar la realización de juegos prohibidos por la Ley y demás disposiciones aplicables, así como vigilar que los permitidos se instalen en lugares públicos con la autorización correspondiente;
+I. Denunciar la realización de juegos prohibidos por la Ley y demás disposiciones aplicables, así como vigilar que los permitidos se instalen en lugares públicos con la autorización correspondiente;
 
-Denunciar la comisión de actos ilícitos y coadyuvar con las autoridades competentes en su investigación y persecución;
+II. Denunciar la comisión de actos ilícitos y coadyuvar con las autoridades competentes en su investigación y persecución;
 
-Proponer normas reglamentarias para el funcionamiento de centros de diversión, procurando que no se ofrezcan al público espectáculos que ofendan la moral y buenas costumbres y que no se produzcan alteraciones del orden público;
+III. Proponer normas reglamentarias para el funcionamiento de centros de diversión, procurando que no se ofrezcan al público espectáculos que ofendan la moral y buenas costumbres y que no se produzcan alteraciones del orden público;
 
-Vigilar que los responsables de la operación de las cárceles las conserven en estado higiénico y de seguridad;
+IV. Vigilar que los responsables de la operación de las cárceles las conserven en estado higiénico y de seguridad;
 
-Vigilar que los alimentos que se den a los presos sean sanos y en cantidad suficiente, poniendo el visto bueno a las papeletas que diariamente expida el director para el número de raciones que deban administrarse conforme al número de presos y empleados;
+V. Vigilar que los alimentos que se den a los presos sean sanos y en cantidad suficiente, poniendo el visto bueno a las papeletas que diariamente expida el director para el número de raciones que deban administrarse conforme al número de presos y empleados;
 
-Oír las quejas de los presos y atenderlas en términos de justicia, trato humanitario, higiene y salud;
+VI. Oír las quejas de los presos y atenderlas en términos de justicia, trato humanitario, higiene y salud;
 
-Vigilar que no se permita el acceso de los menores de edad a los establecimientos o espectáculos no aptos para ellos;
+VII. Vigilar que no se permita el acceso de los menores de edad a los establecimientos o espectáculos no aptos para ellos;
 
-Proponer al Ayuntamiento las medidas para hacer cumplir los reglamentos relativos que resguarden la paz, la tranquilidad y el orden público;
+VIII. Proponer al Ayuntamiento las medidas para hacer cumplir los reglamentos relativos que resguarden la paz, la tranquilidad y el orden público;
 
 *REFORMADA, G.O. 17 DE DICIEMBRE DE 2025*
 
-Promover la capacitación, formación y el desempeño de las personas que integran la Policía Municipal, fundadas en el servicio a la sociedad, la disciplina, el respeto a los derechos humanos, el imperio de la Ley, el mando superior y en todo lo conducente a la perspectiva de género; así como supervisar que la persona encargada de la seguridad pública municipal, cuente con la acreditación de las pruebas de evaluación de control y confianza expedidas por los órganos públicos facultados para su aplicación;
+IX. Promover la capacitación, formación y el desempeño de las personas que integran la Policía Municipal, fundadas en el servicio a la sociedad, la disciplina, el respeto a los derechos humanos, el imperio de la Ley, el mando superior y en todo lo conducente a la perspectiva de género; así como supervisar que la persona encargada de la seguridad pública municipal, cuente con la acreditación de las pruebas de evaluación de control y confianza expedidas por los órganos públicos facultados para su aplicación;
 
-Procurar que los elementos de la policía municipal sepan leer y escribir y, en caso de analfabetismo, promover su asistencia a los cursos de educación básica para adultos;
+X. Procurar que los elementos de la policía municipal sepan leer y escribir y, en caso de analfabetismo, promover su asistencia a los cursos de educación básica para adultos;
 
-Apoyar a las demás Comisiones para el mejor desempeño de sus funciones; y
+XI. Apoyar a las demás Comisiones para el mejor desempeño de sus funciones; y
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+XII. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 48.
 
 Son atribuciones de la Comisión de Tránsito y Vialidad:
 
-Intervenir en la planeación de los servicios de vigilancia y control del tránsito de vehículos;
+I. Intervenir en la planeación de los servicios de vigilancia y control del tránsito de vehículos;
 
-Promover acciones de vialidad tendientes a la protección de los peatones;
+II. Promover acciones de vialidad tendientes a la protección de los peatones;
 
-Gestionar la instalación de señalamientos, nomenclatura vial, y áreas de estacionamiento de vehículos;
+III. Gestionar la instalación de señalamientos, nomenclatura vial, y áreas de estacionamiento de vehículos;
 
-Diseñar programas para la vigilancia y control vehicular a fin de disminuir la contaminación del ambiente;
+IV. Diseñar programas para la vigilancia y control vehicular a fin de disminuir la contaminación del ambiente;
 
-Inspeccionar las labores de los servidores públicos de tránsito municipal y dar cuenta al Ayuntamiento de todo aquello que estime pertinente; y
+V. Inspeccionar las labores de los servidores públicos de tránsito municipal y dar cuenta al Ayuntamiento de todo aquello que estime pertinente; y
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+VI. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 49.
 
 Son atribuciones de la Comisión de Salud y Asistencia Pública:
 
-Proponer la creación y fomento de establecimientos de asistencia pública, conservar y mejorar los existentes y favorecer la beneficencia privada;
+I. Proponer la creación y fomento de establecimientos de asistencia pública, conservar y mejorar los existentes y favorecer la beneficencia privada;
 
-Promover el establecimiento de centros de integración, adaptación y tratamiento juvenil;
+II. Promover el establecimiento de centros de integración, adaptación y tratamiento juvenil;
 
-Inspeccionar los hospitales cuidando de que se asista con eficiencia a los enfermos, que los empleados cumplan con sus deberes, que los alimentos y medicinas proporcionados a los enfermos sean de buena calidad, en cantidad suficiente y conforme a las prescripciones del facultativo y disposiciones reglamentarias; asimismo, vigilar que los cobros por la atención hospitalaria sean moderados y proporcionales al servicio otorgado y que los estudios socioeconómicos se realicen de acuerdo a lo establecido por la Secretaría de Salud y Asistencia del Estado;
+III. Inspeccionar los hospitales cuidando de que se asista con eficiencia a los enfermos, que los empleados cumplan con sus deberes, que los alimentos y medicinas proporcionados a los enfermos sean de buena calidad, en cantidad suficiente y conforme a las prescripciones del facultativo y disposiciones reglamentarias; asimismo, vigilar que los cobros por la atención hospitalaria sean moderados y proporcionales al servicio otorgado y que los estudios socioeconómicos se realicen de acuerdo a lo establecido por la Secretaría de Salud y Asistencia del Estado;
 
-Opinar sobre las condiciones de salubridad de las construcciones y los giros comerciales;
+IV. Opinar sobre las condiciones de salubridad de las construcciones y los giros comerciales;
 
 *REFORMADA, G.O. 30 DE DICIEMBRE DE 2014*
 
-Procurar la creación, a través de instalaciones óptimas y dignas, de asilos, casas hogares y centros de atención médica, psicológica y de rehabilitación integral para personas con discapacidad;
+V. Procurar la creación, a través de instalaciones óptimas y dignas, de asilos, casas hogares y centros de atención médica, psicológica y de rehabilitación integral para personas con discapacidad;
 
-Cuidar de la buena calidad de los alimentos y bebidas que se expenden denunciando la venta de víveres y substancias en estado de descomposición;
+VI. Cuidar de la buena calidad de los alimentos y bebidas que se expenden denunciando la venta de víveres y substancias en estado de descomposición;
 
-Auxiliar en las campañas de vacunación;
+VII. Auxiliar en las campañas de vacunación;
 
-Colaborar con las autoridades sanitarias en la vigilancia de los establecimientos e industrias insalubres o peligrosas;
+VIII. Colaborar con las autoridades sanitarias en la vigilancia de los establecimientos e industrias insalubres o peligrosas;
 
-Colaborar con las autoridades respectivas para combatir la propagación de las epidemias y plagas;
+IX. Colaborar con las autoridades respectivas para combatir la propagación de las epidemias y plagas;
 
-Coadyuvar en todo lo necesario para que en los teatros, templos, escuelas y demás edificios de uso público se observen las disposiciones sanitarias; y
+X. Coadyuvar en todo lo necesario para que en los teatros, templos, escuelas y demás edificios de uso público se observen las disposiciones sanitarias; y
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+XI. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 50.
 
@@ -1093,245 +1102,267 @@ Son atribuciones de la Comisión de Comunicaciones y Obras Públicas:
 
 *REFORMADA, G.O. 11 DE ENERO DE 2021*
 
-Proponer la nomenclatura de las calles, plazas, jardines y paseos públicos, incorporando, cuando sea posible, una traducción del español a la lengua originaria que se hable en el municipio, procurando que no se empleen nombres de personas que aún vivan, mandar fijar las placas correspondientes, exigir a los propietarios de fincas urbanas la numeración progresiva de éstas e informar a la autoridad catastral, al Registro Público de la Propiedad y a las oficinas recaudadoras de contribuciones de los cambios acordados en las numeraciones de las casas y denominaciones de las calles;
+I. Proponer la nomenclatura de las calles, plazas, jardines y paseos públicos, incorporando, cuando sea posible, una traducción del español a la lengua originaria que se hable en el municipio, procurando que no se empleen nombres de personas que aún vivan, mandar fijar las placas correspondientes, exigir a los propietarios de fincas urbanas la numeración progresiva de éstas e informar a la autoridad catastral, al Registro Público de la Propiedad y a las oficinas recaudadoras de contribuciones de los cambios acordados en las numeraciones de las casas y denominaciones de las calles;
 
 *ADICIONADA, G.O. 10 DE MAYO DE 2010*
 
-Proponer al Ayuntamiento un padrón regional de contratistas de acuerdo al registro de la Secretaría de Finanzas y Planeación, para los casos de contratación de obra por adjudicación directa y por invitación restringida;
+II. Proponer al Ayuntamiento un padrón regional de contratistas de acuerdo al registro de la Secretaría de Finanzas y Planeación, para los casos de contratación de obra por adjudicación directa y por invitación restringida;
 
-Procurar y cuidar la pavimentación, embanquetado, nivelación y apertura de calles y plazas;
+III. Procurar y cuidar la pavimentación, embanquetado, nivelación y apertura de calles y plazas;
 
-Promover la conservación de edificios y monumentos municipales;
+IV. Promover la conservación de edificios y monumentos municipales;
 
-Inspeccionar la construcción de toda clase de obras materiales propiedad del Municipio, intervenir en la formulación de los presupuestos respectivos y opinar acerca de los que se presenten;
+V. Inspeccionar la construcción de toda clase de obras materiales propiedad del Municipio, intervenir en la formulación de los presupuestos respectivos y opinar acerca de los que se presenten;
 
-Inspeccionar la construcción de edificios públicos a fin de garantizar su seguridad y alineación respecto de los contiguos;
+VI. Inspeccionar la construcción de edificios públicos a fin de garantizar su seguridad y alineación respecto de los contiguos;
 
 *REFORMADA, G.O. 10 DE MAYO DE 2010*
 
-Proponer proyectos para la construcción de puentes, acueductos, presas y la creación, conservación y mejoramiento de toda clase de vías de comunicación dentro del municipio;
+VII. Proponer proyectos para la construcción de puentes, acueductos, presas y la creación, conservación y mejoramiento de toda clase de vías de comunicación dentro del municipio;
 
-Auxiliar a las autoridades federales y estatales en la conservación del patrimonio histórico y cultural; y
+VIII. Auxiliar a las autoridades federales y estatales en la conservación del patrimonio histórico y cultural; y
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+IX. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 51.
 
 Son atribuciones de la Comisión de Asentamientos Humanos, Fraccionamientos, Licencias y Regularización de la Tenencia de la Tierra:
 
-Vigilar el cumplimiento de las disposiciones legales aplicables en materia de asentamientos humanos;
+I. Vigilar el cumplimiento de las disposiciones legales aplicables en materia de asentamientos humanos;
 
-Vigilar el cumplimiento de las disposiciones legales en materia de fusión, subdivisión, relotificación y fraccionamiento de terrenos;
+II. Vigilar el cumplimiento de las disposiciones legales en materia de fusión, subdivisión, relotificación y fraccionamiento de terrenos;
 
-Vigilar que las licencias del uso del suelo se apeguen a las disposiciones legales respectivas;
+III. Vigilar que las licencias del uso del suelo se apeguen a las disposiciones legales respectivas;
 
-Supervisar el cumplimiento del reglamento de construcciones; y
+IV. Supervisar el cumplimiento del reglamento de construcciones; y
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 2 DE MARZO DE 2006*
 
-Intervenir en la regularización de la tenencia de la tierra urbana; y
+V. Intervenir en la regularización de la tenencia de la tierra urbana; y
 
 *ADICIONADA [N. DE E. REUBICADA], G.O. 2 DE MARZO DE 2006*
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+VI. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 52.
 
 Son atribuciones de la Comisión de Participación Ciudadana y Vecinal:
 
-Promover y organizar la participación de los ciudadanos y de los vecinos en las actividades del Ayuntamiento;
+I. Promover y organizar la participación de los ciudadanos y de los vecinos en las actividades del Ayuntamiento;
 
-Apoyar las acciones de los Comités o Patronatos que constituyan los habitantes y vecinos para la realización de obras de beneficio colectivo; y
+II. Apoyar las acciones de los Comités o Patronatos que constituyan los habitantes y vecinos para la realización de obras de beneficio colectivo; y
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+III. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 53.
 
 Son atribuciones de la Comisión de Limpia Pública:
 
-Fomentar los hábitos de limpieza a nivel municipal, así como las medidas que podrán adoptarse con la participación comunitaria a fin de promover una conciencia social en la población;
+I. Fomentar los hábitos de limpieza a nivel municipal, así como las medidas que podrán adoptarse con la participación comunitaria a fin de promover una conciencia social en la población;
 
 *ADICIONADA, G.O. 13 DE AGOSTO DE 2010*
 
-Elaborar, en coordinación con la Comisión Municipal de Gobernación, Reglamentos y Circulares, un proyecto de reglamento en materia de limpia pública;
+II. Elaborar, en coordinación con la Comisión Municipal de Gobernación, Reglamentos y Circulares, un proyecto de reglamento en materia de limpia pública;
 
-Vigilar la óptima aplicación de los sistemas de recolección y disposición final de la basura;
+III. Vigilar la óptima aplicación de los sistemas de recolección y disposición final de la basura;
 
-Promover y vigilar la adecuada limpieza de las vías urbanas, los parques y las áreas públicas;
+IV. Promover y vigilar la adecuada limpieza de las vías urbanas, los parques y las áreas públicas;
 
-Vigilar la operación de los rellenos sanitarios y plantas de tratamiento de basura;
+V. Vigilar la operación de los rellenos sanitarios y plantas de tratamiento de basura;
 
-Coordinarse y apoyar a la Comisión Municipal de Ecología y Medio Ambiente; y
+VI. Coordinarse y apoyar a la Comisión Municipal de Ecología y Medio Ambiente; y
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+VII. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 54.
 
 Son atribuciones de la Comisión de Fomento Agropecuario:
 
-Vigilar el cumplimiento de las disposiciones legales que señalan obligaciones al Ayuntamiento en materia de tierras, bosques, minas y aguas;
+I. Vigilar el cumplimiento de las disposiciones legales que señalan obligaciones al Ayuntamiento en materia de tierras, bosques, minas y aguas;
 
 *ADICIONADA, G.O. 22 DE ABRIL DE 2010*
 
-Promover en el municipio esquemas de distribución de insumos tales como tianguis y ferias agropecuarias en coordinación con el sector privado rural y con los organismos y asociaciones de productores, a efecto de lograr que la población tenga acceso a productos del campo y para el campo a un precio accesible, permitiendo un mayor desarrollo de la industria agropecuaria;
+II. Promover en el municipio esquemas de distribución de insumos tales como tianguis y ferias agropecuarias en coordinación con el sector privado rural y con los organismos y asociaciones de productores, a efecto de lograr que la población tenga acceso a productos del campo y para el campo a un precio accesible, permitiendo un mayor desarrollo de la industria agropecuaria;
 
 *REFORMADA, G.O. 13 DE JUNIO DE 2022*
 
-Elaborar y poner en marcha, con el apoyo de la persona titular de la Dirección de Fomento Agropecuario, acciones y programas orientados a promover, gestionar, desarrollar y consolidar permanentemente, las actividades agropecuarias;
+III. Elaborar y poner en marcha, con el apoyo de la persona titular de la Dirección de Fomento Agropecuario, acciones y programas orientados a promover, gestionar, desarrollar y consolidar permanentemente, las actividades agropecuarias;
 
-Informar a las autoridades agrarias, cuando éstas lo requieran, de las parcelas ejidales que sean dadas en arrendamiento y de las que permanezcan abandonadas o sin cultivo;
+IV. Informar a las autoridades agrarias, cuando éstas lo requieran, de las parcelas ejidales que sean dadas en arrendamiento y de las que permanezcan abandonadas o sin cultivo;
 
-Informar al Presidente del Comité Directivo del Distrito de Temporal o su equivalente para que se proporcionen cursos intensivos que permitan a ejidatarios, comuneros y pequeños propietarios, utilizar positivamente los avances de la tecnología;
+V. Informar al Presidente del Comité Directivo del Distrito de Temporal o su equivalente para que se proporcionen cursos intensivos que permitan a ejidatarios, comuneros y pequeños propietarios, utilizar positivamente los avances de la tecnología;
 
-Fomentar, solicitar y proporcionar, a través del auxilio de las dependencias o entidades federales, estatales y municipales, asesoría agropecuaria a ejidatarios, comuneros y pequeños propietarios;
+VI. Fomentar, solicitar y proporcionar, a través del auxilio de las dependencias o entidades federales, estatales y municipales, asesoría agropecuaria a ejidatarios, comuneros y pequeños propietarios;
 
 *REFORMADA, G.O. 10 DE AGOSTO DE 2015*
 
-Fomentar en el municipio, atendiendo a la actividad que predomine, la producción agrícola, ganadera, frutícola, apícola y pesquera para procurar el uso de los recursos naturales en la forma más productiva y razonable;
+VII. Fomentar en el municipio, atendiendo a la actividad que predomine, la producción agrícola, ganadera, frutícola, apícola y pesquera para procurar el uso de los recursos naturales en la forma más productiva y razonable;
 
-Coadyuvar en el establecimiento y organización rural para proporcionar cursos intensivos que permitan a ejidatarios, comuneros y pequeños propietarios utilizar positivamente los avances de la tecnología;
+VIII. Coadyuvar en el establecimiento y organización rural para proporcionar cursos intensivos que permitan a ejidatarios, comuneros y pequeños propietarios utilizar positivamente los avances de la tecnología;
 
-(DEROGADA, G.O. 10 DE AGOSTO DE 2015)
+IX. (DEROGADA, G.O. 10 DE AGOSTO DE 2015)
 
-(DEROGADA, G.O. 10 DE AGOSTO DE 2015)
+X. (DEROGADA, G.O. 10 DE AGOSTO DE 2015)
 
-(DEROGADA, G.O. 10 DE AGOSTO DE 2015)
+XI. (DEROGADA, G.O. 10 DE AGOSTO DE 2015)
 
 *REFORMADA, G.O. 22 DE ABRIL DE 2010*
 
-Las demás que expresamente le señalen esta Ley y demás leyes aplicables.
+XII. Las demás que expresamente le señalen esta Ley y demás leyes aplicables.
 
 ###### Artículo 55.
 
 Son atribuciones de la Comisión de Comercio, Centrales de Abasto, Mercados y Rastros:
 
-Proponer al Ayuntamiento las medidas que estime necesarias para evitar la carestía de los artículos de primera necesidad y las franquicias tendientes a lograr ese objeto, así como las medidas correctivas necesarias;
+I. Proponer al Ayuntamiento las medidas que estime necesarias para evitar la carestía de los artículos de primera necesidad y las franquicias tendientes a lograr ese objeto, así como las medidas correctivas necesarias;
 
 *ADICIONADA, G.O. 10 DE MAYO DE 2010*
 
-Proponer mecanismos de coordinación entre productores, comerciantes y empresarios del municipio para promover y ofertar sus productos en la región, mediante mercados, tianguis y ferias populares;
+II. Proponer mecanismos de coordinación entre productores, comerciantes y empresarios del municipio para promover y ofertar sus productos en la región, mediante mercados, tianguis y ferias populares;
 
-Cuidar del buen funcionamiento de los mercados y plazas, procurando la mejor y más cómoda colocación de los vendedores;
+III. Cuidar del buen funcionamiento de los mercados y plazas, procurando la mejor y más cómoda colocación de los vendedores;
 
-Vigilar que el manejo de alimentos y bebidas se haga en los lugares y formas adecuadas y que las centrales de abastos y mercados reúnan las condiciones higiénicas necesarias;
+IV. Vigilar que el manejo de alimentos y bebidas se haga en los lugares y formas adecuadas y que las centrales de abastos y mercados reúnan las condiciones higiénicas necesarias;
 
-Vigilar que no se cometan fraudes en el peso, medida y precio de las mercancías; y
+V. Vigilar que no se cometan fraudes en el peso, medida y precio de las mercancías; y
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+VI. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 56.
 
 Son atribuciones de la Comisión de Agua Potable, Drenaje, Alcantarillado, Tratamiento y disposición de Aguas Residuales:
 
-Procurar y vigilar la administración y servicio de la distribución del agua potable;
+I. Procurar y vigilar la administración y servicio de la distribución del agua potable;
 
-Cuidar de la conservación y limpieza de las fuentes y lavaderos públicos;
+II. Cuidar de la conservación y limpieza de las fuentes y lavaderos públicos;
 
-Promover el establecimiento de sistemas de recolección de aguas residuales y, en su caso, el tratamiento de dichas aguas para su posible reutilización;
+III. Promover el establecimiento de sistemas de recolección de aguas residuales y, en su caso, el tratamiento de dichas aguas para su posible reutilización;
 
-Vigilar y autorizar, previa aprobación de las dependencias de carácter federal y estatal competentes en la materia, la desecación de pantanos, ciénagas, manglares, esteros y lagunas y proponer las medidas necesarias para dar corriente a las aguas estancadas e insalubres; y
+IV. Vigilar y autorizar, previa aprobación de las dependencias de carácter federal y estatal competentes en la materia, la desecación de pantanos, ciénagas, manglares, esteros y lagunas y proponer las medidas necesarias para dar corriente a las aguas estancadas e insalubres; y
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+V. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 57.
 
 Son atribuciones de la Comisión de Ornato, Parques, Jardines y Alumbrado:
 
-Velar por la conservación y mejora del alumbrado público;
+I. Velar por la conservación y mejora del alumbrado público;
 
-Procurar y vigilar la adecuada contratación del alumbrado público;
+II. Procurar y vigilar la adecuada contratación del alumbrado público;
 
-Promover acciones entre los vecinos para el mejoramiento y conservación de los parques y jardines;
+III. Promover acciones entre los vecinos para el mejoramiento y conservación de los parques y jardines;
 
-Opinar sobre los proyectos de obras de mejoramiento y conservación del patrimonio urbano;
+IV. Opinar sobre los proyectos de obras de mejoramiento y conservación del patrimonio urbano;
 
-Inspeccionar la conservación y mejoramiento de las calles y parajes públicos y privados; y
+V. Inspeccionar la conservación y mejoramiento de las calles y parajes públicos y privados; y
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+VI. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 58.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 10 DE AGOSTO DE 2015*
+*REFORMADO, 19 DE NOVIEMBRE DE 2026*
 
-Son atribuciones de la Comisión de Fomento Forestal, Ecología y Medio Ambiente:
-
-*REFORMADA, G.O. 10 DE AGOSTO DE 2015*
-
-Vigilar el cumplimiento de las disposiciones legales que establezcan obligaciones al Ayuntamiento, en materia forestal, ecológica y ambiental;
-
-Coordinarse y apoyar a las autoridades competentes en las actividades para preservar, conservar y restaurar el equilibrio ecológico y protección al ambiente;
-
-Promover las medidas necesarias para el uso racional de los recursos naturales;
-
-Recomendar acciones para el desarrollo sustentable del municipio;
-
-Colaborar con la Comisión de Limpia Pública en la vigilancia de la operación de los rellenos sanitarios, sistemas de recolección, tratamiento y disposición final de basura; y
-
-Proponer medidas tendientes a la debida protección de la flora y fauna existente en el municipio; y
-
-*ADICIONADA, G.O. 10 DE AGOSTO DE 2015*
-
-Promover, en concordancia con la política nacional y estatal, acciones para propiciar el desarrollo forestal sustentable del municipio;
-
-*ADICIONADA, G.O. 10 DE AGOSTO DE 2015*
-
-Promover y difundir programas y proyectos de educación y capacitación de desarrollo forestal; así como de prevención y combate de plagas y enfermedades forestales.
-
-*ADICIONADA, G.O. 10 DE AGOSTO DE 2015*
-
-Impulsar dentro de su ámbito de competencia, la reforestación, forestación, restauración de suelos y conservación de los bienes y servicios ambientales forestales:
-
-*ADICIONADA, G.O. 10 DE AGOSTO DE 2015*
-
-Denunciar la tala ilegal de árboles; así como las infracciones o delitos que se cometan en materia forestal, ecológica o ambiental;
-
-*REFORMADA, G.O. 11 DE NOVIEMBRE DE 2016*
-
-Emitir autorización, previa solicitud fundada y motivada aprobada en Sesión de Cabildo para el derribo o desrame de árboles en lugares públicos urbanos y aquellos necesarios para obras públicas del Ayuntamiento en predios urbanos o rurales;
-
-*REFORMADA, G.O. 11 DE NOVIEMBRE DE 2016*
-
-Autorizar con la aprobación del Presidente Municipal, el derribo o desrame de árboles que pongan en riesgo la seguridad de las personas en predios urbanos o rurales; y
+Son atribuciones de la Comisión de Fomento Forestal, Ecología, Medio Ambiente y de Protección y Bienestar Animal:
 
 *REFORMADA, G.O. 10 DE AGOSTO DE 2015*
 
-Las demás que expresamente le señalen esta Ley y demás leyes aplicables.
+I. Vigilar el cumplimiento de las disposiciones legales que establezcan obligaciones al Ayuntamiento, en materia forestal, ecológica y ambiental;
+
+II. Coordinarse y apoyar a las autoridades competentes en las actividades para preservar, conservar y restaurar el equilibrio ecológico y protección al ambiente;
+
+III. Promover las medidas necesarias para el uso racional de los recursos naturales;
+
+IV. Recomendar acciones para el desarrollo sustentable del municipio;
+
+V. Colaborar con la Comisión de Limpia Pública en la vigilancia de la operación de los rellenos sanitarios, sistemas de recolección, tratamiento y disposición final de basura; y
+
+*REFORMADA, G.O. 19 DE NOVIEMBRE DE 2026*
+
+VI. Proponer y vigilar las medidas tendientes a la debida protección de la flora y la fauna, así como al trato digno de los animales y al fomento de su bienestar en el municipio;
+
+*ADICIONADA, G.O. 10 DE AGOSTO DE 2015*
+
+VII. Promover, en concordancia con la política nacional y estatal, acciones para propiciar el desarrollo forestal sustentable del municipio;
+
+*ADICIONADA, G.O. 10 DE AGOSTO DE 2015*
+
+VIII. Promover y difundir programas y proyectos de educación y capacitación de desarrollo forestal; así como de prevención y combate de plagas y enfermedades forestales.
+
+*ADICIONADA, G.O. 10 DE AGOSTO DE 2015*
+
+IX. Impulsar dentro de su ámbito de competencia, la reforestación, forestación, restauración de suelos y conservación de los bienes y servicios ambientales forestales:
+
+*ADICIONADA, G.O. 10 DE AGOSTO DE 2015*
+
+X. Denunciar la tala ilegal de árboles; así como las infracciones o delitos que se cometan en materia forestal, ecológica o ambiental;
+
+*REFORMADA, G.O. 11 DE NOVIEMBRE DE 2016*
+
+XI. Emitir autorización, previa solicitud fundada y motivada aprobada en Sesión de Cabildo para el derribo o desrame de árboles en lugares públicos urbanos y aquellos necesarios para obras públicas del Ayuntamiento en predios urbanos o rurales;
+
+*REFORMADA; G.O. 19 DE NOVIEMBRE DE 2026*
+
+XII. Autorizar con la aprobación del Presidente Municipal, el derribo o desrame de árboles que pongan en riesgo la seguridad de las personas en predios urbanos o rurales;
+
+*REFORMADA; G.O. 19 DE NOVIEMBRE DE 2026*
+
+XIII. Promover y coadyuvar en la realización de campañas de salud para el bienestar animal, en coordinación con las autoridades estatales y la sociedad civil;
+
+*ADICIONADA; G.O. 19 DE NOVIEMBRE DE 2026*
+
+XIV. Vigilar, en el ámbito de la competencia municipal, el cumplimiento de las leyes y reglamentos en materia de protección y bienestar animal, y proponer al Cabildo los bandos y reglamentos necesarios en la materia;
+
+*ADICIONADA; G.O. 19 DE NOVIEMBRE DE 2026*
+
+XV. Fomentar una cultura de respeto a los animales, de tenencia responsable y de protección y bienestar animal, en concordancia con los programas educativos estatales;
+
+*ADICIONADA; G.O. 19 DE NOVIEMBRE DE 2026*
+
+XVI. Proponer la creación de centros de salud animal en el municipio y supervisar su funcionamiento, incluidos los albergues o espacios destinados para tal fin, de conformidad con la disponibilidad presupuestal;
+
+*ADICIONADA; G.O. 19 DE NOVIEMBRE DE 2026*
+
+XVII. Coordinar la vinculación del Ayuntamiento con asociaciones civiles y protectores independientes dedicados al bienestar animal; y
+
+*ADICIONADA; G.O. 19 DE NOVIEMBRE DE 2026*
+
+XVIII. Las demás que expresamente le señale esta Ley y demás leyes aplicables.
 
 ###### Artículo 59.
 
 Son atribuciones de la Comisión del Registro Civil, Panteones y Reclutamiento:
 
-Vigilar el estricto cumplimiento de las disposiciones legales en materia de Registro Civil;
+I. Vigilar el estricto cumplimiento de las disposiciones legales en materia de Registro Civil;
 
-Promover ante las instancias responsables la realización de acciones tendientes a la regularización de las actas del Registro Civil;
+II. Promover ante las instancias responsables la realización de acciones tendientes a la regularización de las actas del Registro Civil;
 
-Vigilar que en los cementerios se cumpla con las disposiciones sanitarias;
+III. Vigilar que en los cementerios se cumpla con las disposiciones sanitarias;
 
 *ADICIONADA, G.O. 27 DE ABRIL DE 2015*
 
-Llevar un registro de panteones públicos y privados existentes en el territorio municipal, que contenga los datos de ubicación, denominación, extensión, capacidad y demás información pertinente que señale la Secretaría de Salud. La información generada deberá remitirse en el mes de octubre de cada anualidad a la dependencia antes mencionada;
+IV. Llevar un registro de panteones públicos y privados existentes en el territorio municipal, que contenga los datos de ubicación, denominación, extensión, capacidad y demás información pertinente que señale la Secretaría de Salud. La información generada deberá remitirse en el mes de octubre de cada anualidad a la dependencia antes mencionada;
 
-Vigilar el cumplimiento de las disposiciones aplicables al reclutamiento de los jóvenes en edad para el servicio militar; y
+V. Vigilar el cumplimiento de las disposiciones aplicables al reclutamiento de los jóvenes en edad para el servicio militar; y
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+VI. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 60.
 
 Son atribuciones de la Comisión de Gobernación, Reglamentos y Circulares:
 
-Vigilar el debido trámite de la documentación oficial del Ayuntamiento;
+I. Vigilar el debido trámite de la documentación oficial del Ayuntamiento;
 
 *REFORMADA, G.O. 13 DE AGOSTO DE 2010*
 
-Proponer la expedición de los reglamentos, circulares y disposiciones administrativas de observancia general, en coordinación con las Comisiones Municipales de la materia;
+II. Proponer la expedición de los reglamentos, circulares y disposiciones administrativas de observancia general, en coordinación con las Comisiones Municipales de la materia;
 
-Proponer al Ayuntamiento las reformas que resulten necesarias para la actualización de los reglamentos y circulares;
+III. Proponer al Ayuntamiento las reformas que resulten necesarias para la actualización de los reglamentos y circulares;
 
-Divulgar el contenido de los reglamentos y circulares, así como sus reformas;
+IV. Divulgar el contenido de los reglamentos y circulares, así como sus reformas;
 
-Dar a conocer los bandos solemnes; y
+V. Dar a conocer los bandos solemnes; y
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+VI. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 60 Bis.
 
@@ -1341,47 +1372,47 @@ Son atribuciones de la Comisión para la Igualdad de Género:
 
 *ADICIONADA, G.O. 7 DE ENERO DE 2009*
 
-Establecer coordinación con el Instituto Veracruzano de las Mujeres para la creación de la instancia e Instituto de la Mujer;
+I. Establecer coordinación con el Instituto Veracruzano de las Mujeres para la creación de la instancia e Instituto de la Mujer;
 
 *ADICIONADA, G.O. 7 DE ENERO DE 2009*
 
-Fomentar la creación de los espacios de expresión para que las mujeres puedan dar a conocer sus necesidades e inquietudes sin distinción o discriminación;
+II. Fomentar la creación de los espacios de expresión para que las mujeres puedan dar a conocer sus necesidades e inquietudes sin distinción o discriminación;
 
 *ADICIONADA, G.O. 7 DE ENERO DE 2009*
 
-Fomentar la generación y aplicación de mecanismos que permitan el acceso de la mujer a los beneficios de los programas municipales en condiciones de igualdad;
+III. Fomentar la generación y aplicación de mecanismos que permitan el acceso de la mujer a los beneficios de los programas municipales en condiciones de igualdad;
 
 *ADICIONADA, G.O. 7 DE ENERO DE 2009*
 
-Impulsar en el municipio los programas que en favor de las mujeres promuevan organismos nacionales e internacionales y diseñar y aplicar los propios;
+IV. Impulsar en el municipio los programas que en favor de las mujeres promuevan organismos nacionales e internacionales y diseñar y aplicar los propios;
 
 *ADICIONADA, G.O. 7 DE ENERO DE 2009*
 
-Cuidar el cumplimiento de la obligación de que las niñas y los niños en edad escolar asistan a las escuelas;
+V. Cuidar el cumplimiento de la obligación de que las niñas y los niños en edad escolar asistan a las escuelas;
+
+*REFORMADA, G.O. 10 DE DICIEMBRE DE 2026*
+
+VI. Promover que la planeación del desarrollo municipal se realice con perspectiva de género, en observancia del principio de igualdad sustantiva entre mujeres y hombres, e impulsar, conforme al Plan Municipal de Desarrollo, procesos de participación ciudadana para la presentación de proyectos con dicha perspectiva;
 
 *ADICIONADA, G.O. 7 DE ENERO DE 2009*
 
-Promover la planeación del desarrollo municipal, bajo una perspectiva de equidad de género;
+VII. Gestionar que los apoyos y recursos que se soliciten, ya sea individualmente o a través de organizaciones y asociaciones, cumplan en su distribución con el principio de equidad de género;
 
 *ADICIONADA, G.O. 7 DE ENERO DE 2009*
 
-Gestionar que los apoyos y recursos que se soliciten, ya sea individualmente o a través de organizaciones y asociaciones, cumplan en su distribución con el principio de equidad de género;
-
-*ADICIONADA, G.O. 7 DE ENERO DE 2009*
-
-Promover y organizar la participación de los ciudadanos y de los vecinos en las actividades del Ayuntamiento, desde una perspectiva de equidad de género; y
+VIII. Promover y organizar la participación de los ciudadanos y de los vecinos en las actividades del Ayuntamiento, desde una perspectiva de equidad de género; y
 
 *ADICIONADA, G.O. 17 DE FEBRERO DE 2016*
 
-Impulsar la creación del Instituto Municipal de las Mujeres como un Organismo Público Descentralizado de la Administración Municipal.
+IX. Impulsar la creación del Instituto Municipal de las Mujeres como un Organismo Público Descentralizado de la Administración Municipal.
 
 *ADICIONADA, G.O. 17 DE FEBRERO DE 2016*
 
-Formular en coordinación con el Instituto Municipal de las Mujeres, el Plan de Igualdad del Municipio; y
+X. Formular en coordinación con el Instituto Municipal de las Mujeres, el Plan de Igualdad del Municipio; y
 
 *ADICIONADA, G.O. 7 DE ENERO DE 2009*
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+XI. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 60 ter.
 
@@ -1389,15 +1420,15 @@ Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 Son atribuciones de la Comisión de Bibliotecas, Fomento a la Lectura y Alfabetización:
 
-Promover la creación de bibliotecas públicas y las acciones orientadas a su funcionalidad y modernización.
+I. Promover la creación de bibliotecas públicas y las acciones orientadas a su funcionalidad y modernización.
 
-Proponer al Ayuntamiento la realización de gestiones para incrementar el acervo bibliográfico de las bibliotecas públicas, así como campañas de donación de libros y equipos audiovisuales para las mismas.
+II. Proponer al Ayuntamiento la realización de gestiones para incrementar el acervo bibliográfico de las bibliotecas públicas, así como campañas de donación de libros y equipos audiovisuales para las mismas.
 
-Difundir información entre los estudiantes y público en general acerca del material de consulta disponible y demás servicios que se presten en las bibliotecas públicas.
+III. Difundir información entre los estudiantes y público en general acerca del material de consulta disponible y demás servicios que se presten en las bibliotecas públicas.
 
-Procurar la implementación de programas de fomento a la lectura entre los habitantes del municipio; y
+IV. Procurar la implementación de programas de fomento a la lectura entre los habitantes del municipio; y
 
-Promover ante el Ayuntamiento programas municipales de alfabetización, en coordinación con las autoridades federales y estatales competentes.
+V. Promover ante el Ayuntamiento programas municipales de alfabetización, en coordinación con las autoridades federales y estatales competentes.
 
 ###### Artículo 60 quáter.
 
@@ -1405,25 +1436,25 @@ Promover ante el Ayuntamiento programas municipales de alfabetización, en coord
 
 Son atribuciones de la Comisión de Turismo:
 
-Proponer al Ayuntamiento los principios rectores para impulsar al sector turístico del municipio;
+I. Proponer al Ayuntamiento los principios rectores para impulsar al sector turístico del municipio;
 
-Promover la planeación del desarrollo del ramo del turismo del municipio;
+II. Promover la planeación del desarrollo del ramo del turismo del municipio;
 
-Coadyuvar con la Comisión de Gobernación, Reglamentos y Circulares, con el fin de diseñar y actualizar el reglamento del ramo;
+III. Coadyuvar con la Comisión de Gobernación, Reglamentos y Circulares, con el fin de diseñar y actualizar el reglamento del ramo;
 
-Promover y organizar la participación y capacitación de los ciudadanos y de los vecinos del municipio, con el fin de incentivarles una cultura de atención y cordialidad al turista;
+IV. Promover y organizar la participación y capacitación de los ciudadanos y de los vecinos del municipio, con el fin de incentivarles una cultura de atención y cordialidad al turista;
 
 *REFORMADA, G.O. 20 DE OCTUBRE DE 2025*
 
-Coordinarse con las instancias estatales, nacionales e internacionales correspondientes, a efecto de diseñar y cumplir programas tendientes a la promoción turística del municipio;
+V. Coordinarse con las instancias estatales, nacionales e internacionales correspondientes, a efecto de diseñar y cumplir programas tendientes a la promoción turística del municipio;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 20 DE OCTUBRE DE 2025*
 
-Contemplar la actividad artesanal dentro de los programas y políticas de promoción turística del Municipio, impulsar campañas de difusión y promoción del arte popular y propiciar intercambios turísticos relacionados con las artesanías, y.
+VI. Contemplar la actividad artesanal dentro de los programas y políticas de promoción turística del Municipio, impulsar campañas de difusión y promoción del arte popular y propiciar intercambios turísticos relacionados con las artesanías, y.
 
 *ADICIONADA [N. DE E. REUBICADA], G.O. 20 DE OCTUBRE DE 2025*
 
-Las demás que expresamente le señalen otras disposiciones normativas.
+VII. Las demás que expresamente le señalen otras disposiciones normativas.
 
 ###### Artículo 60 quinquies.
 
@@ -1431,21 +1462,21 @@ Las demás que expresamente le señalen otras disposiciones normativas.
 
 Son atribuciones de la Comisión de Promoción y Defensa de los Derechos Humanos:
 
-Promover que el Ayuntamiento establezca políticas públicas, disposiciones y lineamientos generales, en su ámbito competencial, orientados a la difusión, respeto y defensa de los derechos humanos;
+I. Promover que el Ayuntamiento establezca políticas públicas, disposiciones y lineamientos generales, en su ámbito competencial, orientados a la difusión, respeto y defensa de los derechos humanos;
 
 *REFORMADA, G.O. 27 DE ENERO DE 2014*
 
-Vigilar que los acuerdos del Ayuntamiento y los actos realizados por las dependencias y entidades de la administración pública municipal no violenten, en general, los derechos humanos fundamentales de las personas y, en forma especial, de mujeres, menores de edad, discapacitados, adultos mayores, migrantes y de integrantes de comunidades indígenas.
+II. Vigilar que los acuerdos del Ayuntamiento y los actos realizados por las dependencias y entidades de la administración pública municipal no violenten, en general, los derechos humanos fundamentales de las personas y, en forma especial, de mujeres, menores de edad, discapacitados, adultos mayores, migrantes y de integrantes de comunidades indígenas.
 
-Proponer acciones coordinadas con los organismos públicos y sociales protectores de derechos humanos, para el estudio, la cultura y difusión de los mismos en el municipio;
+III. Proponer acciones coordinadas con los organismos públicos y sociales protectores de derechos humanos, para el estudio, la cultura y difusión de los mismos en el municipio;
 
-En su caso, supervisar y evaluar los trabajos de la dependencia o entidad municipal encargada del fomento y la protección de los derechos humanos;
+IV. En su caso, supervisar y evaluar los trabajos de la dependencia o entidad municipal encargada del fomento y la protección de los derechos humanos;
 
-Conocer de la situación imperante en los centros de detención y custodia dependientes del municipio, para cuidar que se respeten los derechos humanos de los detenidos y, en su caso, proponer al Ayuntamiento las medidas administrativas orientadas al efecto;
+V. Conocer de la situación imperante en los centros de detención y custodia dependientes del municipio, para cuidar que se respeten los derechos humanos de los detenidos y, en su caso, proponer al Ayuntamiento las medidas administrativas orientadas al efecto;
 
-Revisar la reglamentación municipal y proponer modificaciones a las disposiciones que, en forma explícita o por omisión, resulten discriminatorias; y
+VI. Revisar la reglamentación municipal y proponer modificaciones a las disposiciones que, en forma explícita o por omisión, resulten discriminatorias; y
 
-Promover entre los servidores públicos municipales, por medio de la dependencia correspondiente, relaciones laborales y de atención al público que eviten discriminaciones por razón de origen étnico o nacional, género, edad, discapacidad, condición social, salud, religión, opiniones, preferencias, estado civil o cualquier otra que atente contra los derechos y libertades de las personas.
+VII. Promover entre los servidores públicos municipales, por medio de la dependencia correspondiente, relaciones laborales y de atención al público que eviten discriminaciones por razón de origen étnico o nacional, género, edad, discapacidad, condición social, salud, religión, opiniones, preferencias, estado civil o cualquier otra que atente contra los derechos y libertades de las personas.
 
 ###### Artículo 60 Sexies.
 
@@ -1453,15 +1484,15 @@ Promover entre los servidores públicos municipales, por medio de la dependencia
 
 Son atribuciones de la Comisión de Ciencia y Tecnología:
 
-Desarrollar actividades con el objeto de fortalecer el fomento de la investigación científica y el desarrollo tecnológico en el ámbito municipal.
+I. Desarrollar actividades con el objeto de fortalecer el fomento de la investigación científica y el desarrollo tecnológico en el ámbito municipal.
 
-Fijar en el presupuesto de egresos del municipio los recursos necesarios para la realización de las actividades relacionadas con la Ciencia y Tecnología.
+II. Fijar en el presupuesto de egresos del municipio los recursos necesarios para la realización de las actividades relacionadas con la Ciencia y Tecnología.
 
-Instalar en los principales parques y bibliotecas públicas municipales, el servicio de Internet gratuito, siempre y cuando lo permitan las condiciones técnicas y geográficas de los municipios.
+III. Instalar en los principales parques y bibliotecas públicas municipales, el servicio de Internet gratuito, siempre y cuando lo permitan las condiciones técnicas y geográficas de los municipios.
 
-Las que señalan el artículo 8 de la Ley de Fomento a la Investigación Científica y Tecnológica del Estado de Veracruz de Ignacio de la Llave.
+IV. Las que señalan el artículo 8 de la Ley de Fomento a la Investigación Científica y Tecnológica del Estado de Veracruz de Ignacio de la Llave.
 
-Las demás que expresamente le señalen otras disposiciones normativas.
+V. Las demás que expresamente le señalen otras disposiciones normativas.
 
 ###### Artículo 60 septies.
 
@@ -1469,15 +1500,15 @@ Las demás que expresamente le señalen otras disposiciones normativas.
 
 Son atribuciones de la Comisión de Impulso a la Juventud:
 
-Proponer al Ayuntamiento la implementación de programas enfocados a la participación activa de los jóvenes;
+I. Proponer al Ayuntamiento la implementación de programas enfocados a la participación activa de los jóvenes;
 
-Establecer una coordinación eficiente y efectiva con los gobiernos Federal y Estatal, para diseñar políticas públicas orientadas al desarrollo integral de la juventud en el municipio;
+II. Establecer una coordinación eficiente y efectiva con los gobiernos Federal y Estatal, para diseñar políticas públicas orientadas al desarrollo integral de la juventud en el municipio;
 
-Realizar periódicamente actividades dirigidas a la inclusión de los jóvenes en el ámbito laboral, a través de la capacitación, priorizando en madres solteras, discapacitados e integrantes de comunidades indígenas;
+III. Realizar periódicamente actividades dirigidas a la inclusión de los jóvenes en el ámbito laboral, a través de la capacitación, priorizando en madres solteras, discapacitados e integrantes de comunidades indígenas;
 
-Emprender las gestiones que sean necesarias ante las autoridades competentes, a efecto de impulsar los proyectos que presenten los jóvenes al Ayuntamiento; y
+IV. Emprender las gestiones que sean necesarias ante las autoridades competentes, a efecto de impulsar los proyectos que presenten los jóvenes al Ayuntamiento; y
 
-Lo que para tal efecto señale la Ley de Desarrollo Integral de la Juventud para el Estado de Veracruz de Ignacio de la Llave.
+V. Lo que para tal efecto señale la Ley de Desarrollo Integral de la Juventud para el Estado de Veracruz de Ignacio de la Llave.
 
 ###### Artículo 60 octies.
 
@@ -1485,25 +1516,25 @@ Lo que para tal efecto señale la Ley de Desarrollo Integral de la Juventud para
 
 Son atribuciones de la Comisión de Protección Civil:
 
-Coadyuvar con el Presidente Municipal en la integración del Sistema Municipal de Protección Civil;
+I. Coadyuvar con el Presidente Municipal en la integración del Sistema Municipal de Protección Civil;
 
-Cuidar que los Sistemas Municipales se vinculen con los programas y políticas del Sistema Estatal;
+II. Cuidar que los Sistemas Municipales se vinculen con los programas y políticas del Sistema Estatal;
 
-Dar seguimiento y evaluar las atribuciones del Consejo y de la Unidad Municipal de Protección Civil;
+III. Dar seguimiento y evaluar las atribuciones del Consejo y de la Unidad Municipal de Protección Civil;
 
-Canalizar al Órgano de Control Interno las quejas y denuncias que se presenten en contra de los servidores públicos municipales del Sistema de Protección Civil;
+IV. Canalizar al Órgano de Control Interno las quejas y denuncias que se presenten en contra de los servidores públicos municipales del Sistema de Protección Civil;
 
 *REFORMADA, G.O. 29 DE FEBRERO DE 2024*
 
-Contribuir al cumplimiento de las disposiciones legales en materia de Protección Civil;
+V. Contribuir al cumplimiento de las disposiciones legales en materia de Protección Civil;
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 29 DE FEBRERO DE 2024*
 
-Supervisar el actuar de la Unidad Municipal de Protección Civil en lo relativo a las autorizaciones otorgadas para la celebración de las carreras atléticas; y
+VI. Supervisar el actuar de la Unidad Municipal de Protección Civil en lo relativo a las autorizaciones otorgadas para la celebración de las carreras atléticas; y
 
 *ADICIONADA [N. DE E. REPUBLICADA Y REUBICADA ANTES FRACCIÓN VI], G.O. 29 DE FEBRERO DE 2024*
 
-Las demás señaladas en esta Ley y otras disposiciones legales aplicables.
+VII. Las demás señaladas en esta Ley y otras disposiciones legales aplicables.
 
 ###### Artículo 60 nonies.
 
@@ -1511,23 +1542,23 @@ Las demás señaladas en esta Ley y otras disposiciones legales aplicables.
 
 Son atribuciones de la Comisión de Desarrollo Social, Humano y Regional:
 
-Promover acciones con el Ejecutivo Estatal y Federal, en su caso, para la ejecución de los programas de desarrollo social que se apliquen en su territorio;
+I. Promover acciones con el Ejecutivo Estatal y Federal, en su caso, para la ejecución de los programas de desarrollo social que se apliquen en su territorio;
 
-Proponer acciones de desarrollo social con municipios vecinos, cuando la naturaleza de los programas así lo requiera;
+II. Proponer acciones de desarrollo social con municipios vecinos, cuando la naturaleza de los programas así lo requiera;
 
-Proponer acciones de desarrollo social con municipios de otras Entidades Federativas, previa autorización del Cabildo y del Congreso del Estado;
+III. Proponer acciones de desarrollo social con municipios de otras Entidades Federativas, previa autorización del Cabildo y del Congreso del Estado;
 
-Inspeccionar el ejercicio de los fondos y recursos federales en materia de desarrollo social destinados al municipio en términos de las disposiciones aplicables, informando al Cabildo sobre el avance y los resultados generados con los mismos;
+IV. Inspeccionar el ejercicio de los fondos y recursos federales en materia de desarrollo social destinados al municipio en términos de las disposiciones aplicables, informando al Cabildo sobre el avance y los resultados generados con los mismos;
 
-Promover acciones con los sectores social y privado del Municipio en materia de desarrollo social;
+V. Promover acciones con los sectores social y privado del Municipio en materia de desarrollo social;
 
-Vigilar que la distribución y aplicación de los recursos provenientes de los programas sociales cumplan con la normatividad vigente para su ejecución y se reflejen en las zonas de atención prioritaria, previstas en la Ley de Desarrollo Social y Humano del Estado;
+VI. Vigilar que la distribución y aplicación de los recursos provenientes de los programas sociales cumplan con la normatividad vigente para su ejecución y se reflejen en las zonas de atención prioritaria, previstas en la Ley de Desarrollo Social y Humano del Estado;
 
-Difundir los programas de desarrollo social con que cuente el Ayuntamiento;
+VII. Difundir los programas de desarrollo social con que cuente el Ayuntamiento;
 
-Impulsar la prestación de servicios públicos, prioritariamente en las comunidades más necesitadas; y
+VIII. Impulsar la prestación de servicios públicos, prioritariamente en las comunidades más necesitadas; y
 
-Las demás que expresamente le señalen esta Ley y las demás Leyes aplicables.
+IX. Las demás que expresamente le señalen esta Ley y las demás Leyes aplicables.
 
 ###### Artículo 60 decies.
 
@@ -1535,13 +1566,13 @@ Las demás que expresamente le señalen esta Ley y las demás Leyes aplicables.
 
 Son atribuciones de la Comisión de Desempeño:
 
-Participar en la elaboración de los indicadores de desempeño;
+I. Participar en la elaboración de los indicadores de desempeño;
 
-Proponer al Ayuntamiento los mecanismos de control y seguimiento en los indicadores de desempeño;
+II. Proponer al Ayuntamiento los mecanismos de control y seguimiento en los indicadores de desempeño;
 
-Vigilar el turno de los indicadores de desempeño a las instancias competentes; y
+III. Vigilar el turno de los indicadores de desempeño a las instancias competentes; y
 
-Las demás que expresamente le señalen esta Ley y demás leyes aplicables.
+IV. Las demás que expresamente le señalen esta Ley y demás leyes aplicables.
 
 ###### Artículo 60 undecies.
 
@@ -1549,19 +1580,19 @@ Las demás que expresamente le señalen esta Ley y demás leyes aplicables.
 
 Son atribuciones de la Comisión de Desarrollo Económico:
 
-Proponer ante el H. Ayuntamiento la creación de la Dirección Municipal de Desarrollo Económico;
+I. Proponer ante el H. Ayuntamiento la creación de la Dirección Municipal de Desarrollo Económico;
 
-Promover y organizar la participación de todas las ramas de producción y de servicios, relacionados con el Desarrollo Económico;
+II. Promover y organizar la participación de todas las ramas de producción y de servicios, relacionados con el Desarrollo Económico;
 
 *REFORMADA, G.O. 20 DE OCTUBRE DE 2025*
 
-Fomentar el impulso del aparato productivo con el fin de reactivar el autoempleo, las micros, pequeñas, medianas y grandes empresas para que tenga todo el apoyo de la Comisión de Desarrollo Económico Municipal; así como vincular al sector artesanal con las dependencias del ramo para que tengan capacitación y asesoramiento en aspectos relacionados con la comercialización, calidad y registro de sus productos artesanales;
+IIII. Fomentar el impulso del aparato productivo con el fin de reactivar el autoempleo, las micros, pequeñas, medianas y grandes empresas para que tenga todo el apoyo de la Comisión de Desarrollo Económico Municipal; así como vincular al sector artesanal con las dependencias del ramo para que tengan capacitación y asesoramiento en aspectos relacionados con la comercialización, calidad y registro de sus productos artesanales;
 
-Proponer al Ayuntamiento la realización de acciones, ante los Ejecutivos Estatal y Federal, para obtener recursos económicos destinados a programas productivos que lleven un alto sentido de responsabilidad social;
+IV. Proponer al Ayuntamiento la realización de acciones, ante los Ejecutivos Estatal y Federal, para obtener recursos económicos destinados a programas productivos que lleven un alto sentido de responsabilidad social;
 
-Promover acciones de desarrollo económico con los municipios vecinos, cuando la naturaleza de los programas así lo requiera, proyectando agro parques que impulsen esa región como polo de desarrollo en el Estado; y
+V. Promover acciones de desarrollo económico con los municipios vecinos, cuando la naturaleza de los programas así lo requiera, proyectando agro parques que impulsen esa región como polo de desarrollo en el Estado; y
 
-Vigilar la aplicación de los recursos provenientes de los programas productivos basados en la agricultura por contrato y agricultura certificada, dirigidos a los productores, cumpliendo con la normatividad establecida por el Estado o la Federación.
+VI. Vigilar la aplicación de los recursos provenientes de los programas productivos basados en la agricultura por contrato y agricultura certificada, dirigidos a los productores, cumpliendo con la normatividad establecida por el Estado o la Federación.
 
 ###### Artículo 60 duodecies.
 
@@ -1569,19 +1600,19 @@ Vigilar la aplicación de los recursos provenientes de los programas productivos
 
 Son atribuciones de la Comisión de la Niñez y la Familia:
 
-Garantizar el ejercicio pleno del interés superior de la niñez previsto en nuestra Carta Magna y en los tratados internacionales;
+I. Garantizar el ejercicio pleno del interés superior de la niñez previsto en nuestra Carta Magna y en los tratados internacionales;
 
-Promover y realizar acciones encaminadas al respeto de los derechos humanos de las niñas, niños y adolescentes, a través de la vinculación interinstitucional y la sociedad civil;
-
-*REFORMADA, G.O. 11 DE MARZO DE 2021*
-
-Promover la planeación del Desarrollo Municipal bajo el principio del interés superior de la niñez, y destinar mayores recursos orientados a los programas, políticas públicas y acciones de protección integral, procuración y restitución de los derechos de niñas, niños y adolescentes;
+II. Promover y realizar acciones encaminadas al respeto de los derechos humanos de las niñas, niños y adolescentes, a través de la vinculación interinstitucional y la sociedad civil;
 
 *REFORMADA, G.O. 11 DE MARZO DE 2021*
 
-Coadyuvar y fortalecer a la Secretaría Ejecutiva del Sistema Municipal de Protección Integral de Niñas, Niños y Adolescentes, para la realización del diagnóstico sobre la situación del cumplimiento y observancia de los derechos de la niñez y la adolescencia en el Municipio, a que se refiere el Capítulo VII del Título Quinto de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Veracruz de Ignacio de la Llave, el cual servirá como base para la elaboración del Programa Municipal de Protección de Niñas, Niños y Adolescentes, en los términos de la misma legislación;
+III. Promover la planeación del Desarrollo Municipal bajo el principio del interés superior de la niñez, y destinar mayores recursos orientados a los programas, políticas públicas y acciones de protección integral, procuración y restitución de los derechos de niñas, niños y adolescentes;
 
-Coadyuvar en la detección y orientación de denuncia en materia de trata de personas, en específico, lo referente a niñas, niños y adolescentes observando en todo momento los principios rectores, entre ellos el interés superior de la niñez.
+*REFORMADA, G.O. 11 DE MARZO DE 2021*
+
+IV. Coadyuvar y fortalecer a la Secretaría Ejecutiva del Sistema Municipal de Protección Integral de Niñas, Niños y Adolescentes, para la realización del diagnóstico sobre la situación del cumplimiento y observancia de los derechos de la niñez y la adolescencia en el Municipio, a que se refiere el Capítulo VII del Título Quinto de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Veracruz de Ignacio de la Llave, el cual servirá como base para la elaboración del Programa Municipal de Protección de Niñas, Niños y Adolescentes, en los términos de la misma legislación;
+
+V. Coadyuvar en la detección y orientación de denuncia en materia de trata de personas, en específico, lo referente a niñas, niños y adolescentes observando en todo momento los principios rectores, entre ellos el interés superior de la niñez.
 
 ###### Artículo 60 terdecies.
 
@@ -1589,19 +1620,19 @@ Coadyuvar en la detección y orientación de denuncia en materia de trata de per
 
 Son atribuciones de la Comisión de Transparencia y Acceso a la Información:
 
-Proponer, en coordinación con la Unidad de Transparencia, estrategias y lineamientos que permitan dotar al Ayuntamiento de las herramientas propias de un Gobierno Abierto, con miras de fortalecer, de forma coordinada, mecanismos de acceso a la información municipal;
+I. Proponer, en coordinación con la Unidad de Transparencia, estrategias y lineamientos que permitan dotar al Ayuntamiento de las herramientas propias de un Gobierno Abierto, con miras de fortalecer, de forma coordinada, mecanismos de acceso a la información municipal;
 
-Impulsar acciones para que el titular de la Unidad de Transparencia y el personal a su cargo, reciban capacitación continua y cuente con lo necesario para el eficaz y eficiente desempeño de sus funciones;
+II. Impulsar acciones para que el titular de la Unidad de Transparencia y el personal a su cargo, reciban capacitación continua y cuente con lo necesario para el eficaz y eficiente desempeño de sus funciones;
 
-Supervisar que la Unidad de Transparencia realice sus funciones debidamente, y en caso de que así no lo sea, informar al Cabildo para que determine lo conducente, para lo cual llevará a cabo inspecciones de vigilancia con la finalidad de garantizar que los ciudadanos ejerzan su derecho de acceso a la información;
+III. Supervisar que la Unidad de Transparencia realice sus funciones debidamente, y en caso de que así no lo sea, informar al Cabildo para que determine lo conducente, para lo cual llevará a cabo inspecciones de vigilancia con la finalidad de garantizar que los ciudadanos ejerzan su derecho de acceso a la información;
 
-Promover la realización de cursos y talleres que fomenten en los servidores públicos municipales una cultura sustentada en los principios de transparencia y de rendición de cuentas;
+IV. Promover la realización de cursos y talleres que fomenten en los servidores públicos municipales una cultura sustentada en los principios de transparencia y de rendición de cuentas;
 
-Proponer al Cabildo, la elaboración de políticas públicas en materia de transparencia y la celebración de acuerdos de coordinación con los tres niveles de Gobierno, con organismos públicos y privados e instituciones académicas;
+V. Proponer al Cabildo, la elaboración de políticas públicas en materia de transparencia y la celebración de acuerdos de coordinación con los tres niveles de Gobierno, con organismos públicos y privados e instituciones académicas;
 
-Organizar eventos, foros, mesas de trabajo con el propósito de discutir y generar propuestas en materia de transparencia y Gobierno Abierto, para lo cual podrá fomentar la coordinación necesaria con universidades y organismos especializados en el tema; y
+VI. Organizar eventos, foros, mesas de trabajo con el propósito de discutir y generar propuestas en materia de transparencia y Gobierno Abierto, para lo cual podrá fomentar la coordinación necesaria con universidades y organismos especializados en el tema; y
 
-Lo que para tal efecto señale la Ley de Transparencia y Acceso a la Información Pública para el Estado de Veracruz de Ignacio de la Llave y otras disposiciones legales aplicables.
+VII. Lo que para tal efecto señale la Ley de Transparencia y Acceso a la Información Pública para el Estado de Veracruz de Ignacio de la Llave y otras disposiciones legales aplicables.
 
 ###### Artículo 60 Quaterdecies.
 
@@ -1609,15 +1640,15 @@ Lo que para tal efecto señale la Ley de Transparencia y Acceso a la Informació
 
 Son atribuciones de la Comisión de Población:
 
-Implementar acciones, lineamientos y políticas de población, que correspondan a las características culturales y valores propios de los habitantes del municipio, para la prevención de factores de riesgo:
+I. Implementar acciones, lineamientos y políticas de población, que correspondan a las características culturales y valores propios de los habitantes del municipio, para la prevención de factores de riesgo:
 
-Fomentar entre la población una cultura demográfica y dar prioridad a programas orientados de acuerdo a problemas de población de cada localidad del municipio:
+II. Fomentar entre la población una cultura demográfica y dar prioridad a programas orientados de acuerdo a problemas de población de cada localidad del municipio:
 
-Coadyuvar, en el ámbito de su competencia, al mejoramiento de las condiciones de vida de los habitantes del municipio, en los aspectos económico, social y cultural:
+III. Coadyuvar, en el ámbito de su competencia, al mejoramiento de las condiciones de vida de los habitantes del municipio, en los aspectos económico, social y cultural:
 
-Identificar las necesidades de la población, con base en el análisis de las tendencias y la dinámica demográfica para mejorar la planeación de los servicios municipales; y
+IV. Identificar las necesidades de la población, con base en el análisis de las tendencias y la dinámica demográfica para mejorar la planeación de los servicios municipales; y
 
-Coordinarse de forma interinstitucional para la participación en programas estatales, federales e interinstitucionales que impacten en el desarrollo y bienestar de la población.
+V. Coordinarse de forma interinstitucional para la participación en programas estatales, federales e interinstitucionales que impacten en el desarrollo y bienestar de la población.
 
 ###### Artículo 60 Quindecies.
 
@@ -1625,19 +1656,19 @@ Coordinarse de forma interinstitucional para la participación en programas esta
 
 Son atribuciones de la Comisión de Planeación del Desarrollo Municipal:
 
-Proponer al cabildo la creación del Instituto Municipal de Planeación;
+I. Proponer al cabildo la creación del Instituto Municipal de Planeación;
 
-Participar en el proceso de elaboración, implementación, puesta en marcha, evaluación y actualización del Plan de Desarrollo Municipal;
+II. Participar en el proceso de elaboración, implementación, puesta en marcha, evaluación y actualización del Plan de Desarrollo Municipal;
 
-Proponer al cabildo la aprobación del Plan de Desarrollo Municipal y sus actualizaciones;
+III. Proponer al cabildo la aprobación del Plan de Desarrollo Municipal y sus actualizaciones;
 
-Proponer políticas que impulsen la cultura de la planeación estratégica para el desarrollo municipal sustentable e incluyente a corto, mediano y largo plazo;
+IV. Proponer políticas que impulsen la cultura de la planeación estratégica para el desarrollo municipal sustentable e incluyente a corto, mediano y largo plazo;
 
-Elaborar, actualizar, modificar y someter a aprobación del cabildo el Reglamento de Planeación del Desarrollo Municipal;
+V. Elaborar, actualizar, modificar y someter a aprobación del cabildo el Reglamento de Planeación del Desarrollo Municipal;
 
-Asegurar la continuidad del Plan de Desarrollo Municipal; y
+VI. Asegurar la continuidad del Plan de Desarrollo Municipal; y
 
-Fortalecer y dar un carácter institucional al proceso de planeación estratégica integral para el desarrollo sustentable e incluyente a mediano y largo plazo del municipio.
+VII. Fortalecer y dar un carácter institucional al proceso de planeación estratégica integral para el desarrollo sustentable e incluyente a mediano y largo plazo del municipio.
 
 #### Capítulo VIII · DE LOS AGENTES Y SUBAGENTES MUNICIPALES
 
@@ -1651,51 +1682,51 @@ Los Agentes y Subagentes Municipales son servidores públicos que funcionarán e
 
 Los Agentes y Subagentes Municipales cuidarán la observancia de las leyes y reglamentos aplicables en el lugar de su residencia y tomarán las medidas que se requieran para mantener la tranquilidad y seguridad de los habitantes de las congregaciones y rancherías, según el caso. Al efecto, estarán obligados a:
 
-Dar aviso inmediato al Ayuntamiento de cualquier alteración en el orden público y de las medidas que hayan tomado para corregirlas;
+I. Dar aviso inmediato al Ayuntamiento de cualquier alteración en el orden público y de las medidas que hayan tomado para corregirlas;
 
 *REFORMADA, G.O. 7 DE ENERO DE 2009*
 
-Coadyuvar en la incorporación de la perspectiva de género en sus localidades, promoviendo el desarrollo integral de las mujeres para lograr su plena integración a la vida económica, política, cultural y social de sus comunidades;
+II. Coadyuvar en la incorporación de la perspectiva de género en sus localidades, promoviendo el desarrollo integral de las mujeres para lograr su plena integración a la vida económica, política, cultural y social de sus comunidades;
 
 *REFORMADA, G.O. 7 DE ENERO DE 2009*
 
-Formular y remitir al Ayuntamiento, en el primer mes del año, el padrón de los habitantes de su demarcación, facilitando toda la información y datos estadísticos que les sean solicitados;
+III. Formular y remitir al Ayuntamiento, en el primer mes del año, el padrón de los habitantes de su demarcación, facilitando toda la información y datos estadísticos que les sean solicitados;
 
 *REFORMADA, G.O. 7 DE ENERO DE 2009*
 
-Expedir gratuitamente las constancias requeridas por el Encargado del Registro Civil y cualquier otra autoridad en ejercicio de sus funciones;
+IV. Expedir gratuitamente las constancias requeridas por el Encargado del Registro Civil y cualquier otra autoridad en ejercicio de sus funciones;
 
 *REFORMADA, G.O. 7 DE ENERO DE 2009*
 
-Promover que en sus respectivas demarcaciones se establezcan los servicios públicos que requiera la comunidad;
+V. Promover que en sus respectivas demarcaciones se establezcan los servicios públicos que requiera la comunidad;
 
 *REFORMADA, G.O. 7 DE ENERO DE 2009*
 
-Vigilar el cumplimiento del precepto de la enseñanza obligatoria, tanto para los niños como para las niñas;
+VI. Vigilar el cumplimiento del precepto de la enseñanza obligatoria, tanto para los niños como para las niñas;
 
 *REFORMADA, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Dar parte a las autoridades de la aparición de cualquier calamidad pública para que se tomen las medidas convenientes, así como participar activamente en los programas de protección civil implementados por las autoridades federales y estatales;
+VII. Dar parte a las autoridades de la aparición de cualquier calamidad pública para que se tomen las medidas convenientes, así como participar activamente en los programas de protección civil implementados por las autoridades federales y estatales;
 
 *REFORMADA, G.O. 7 DE ENERO DE 2009*
 
-Actuar por delegación en el ejercicio de las funciones, comisiones o encargos que el Ayuntamiento le encomiende;
+VIII. Actuar por delegación en el ejercicio de las funciones, comisiones o encargos que el Ayuntamiento le encomiende;
 
 *REFORMADA, G.O. 7 DE ENERO DE 2009*
 
-Fungir como Auxiliar del Ministerio Público;
+IX. Fungir como Auxiliar del Ministerio Público;
 
 *REFORMADA, G.O. 7 DE ENERO DE 2009*
 
-Tomar las medidas conducentes para el desempeño de sus funciones;
+X. Tomar las medidas conducentes para el desempeño de sus funciones;
 
 *REFORMADA, G.O. 7 DE ENERO DE 2009*
 
-Solicitar al Ayuntamiento los medios que estimen necesarios para el desempeño de sus funciones; y
+XI. Solicitar al Ayuntamiento los medios que estimen necesarios para el desempeño de sus funciones; y
 
 *ADICIONADA, G.O. 7 DE ENERO DE 2009*
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+XII. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 #### Capítulo IX · DE LOS JEFES DE MANZANA, COMISARIO MUNICIPAL Y ORGANISMOS AUXILIARES
 
@@ -1719,29 +1750,29 @@ Para ser Jefe de Manzana o Comisario Municipal se requiere tener su domicilio en
 
 Los Jefes de Manzana y el Comisario Municipal tendrán las atribuciones siguientes:
 
-Ejecutar las resoluciones y acuerdos que le instruya el Ayuntamiento, dentro de la circunscripción territorial correspondiente a su nombramiento;
+I. Ejecutar las resoluciones y acuerdos que le instruya el Ayuntamiento, dentro de la circunscripción territorial correspondiente a su nombramiento;
 
-Informar al Presidente Municipal de todos los asuntos relacionados con su cargo;
+II. Informar al Presidente Municipal de todos los asuntos relacionados con su cargo;
 
-Promover la vigilancia del orden público;
+III. Promover la vigilancia del orden público;
 
-Promover el establecimiento de servicios públicos;
+IV. Promover el establecimiento de servicios públicos;
 
 *REFORMADA, G.O. 9 DE NOVIEMBRE DE 2016*
 
-Actuar como conciliador o mediador en los conflictos que se les presenten y en su caso orientar a las partes, a acudir ante algún centro de Justicia Alternativa o Centro de Mediación y Conciliación de la Fiscalía General, ambas del Estado de Veracruz de Ignacio de la Llave.
+V. Actuar como conciliador o mediador en los conflictos que se les presenten y en su caso orientar a las partes, a acudir ante algún centro de Justicia Alternativa o Centro de Mediación y Conciliación de la Fiscalía General, ambas del Estado de Veracruz de Ignacio de la Llave.
 
-Auxiliar a las autoridades federales, estatales o municipales, en el desempeño de sus atribuciones;
+VI. Auxiliar a las autoridades federales, estatales o municipales, en el desempeño de sus atribuciones;
 
-Colaborar en las campañas de alfabetización emprendidas por las autoridades;
+VII. Colaborar en las campañas de alfabetización emprendidas por las autoridades;
 
-Expedir, gratuitamente, constancias de residencia y buena conducta para su certificación por el Secretario del Ayuntamiento; y
+VIII. Expedir, gratuitamente, constancias de residencia y buena conducta para su certificación por el Secretario del Ayuntamiento; y
 
 *ADICIONADA, G.O. 1 DE FEBRERO DE 2016*
 
-Poder solicitar la implementación de programas de vigilancia, prevención, supervisión y de apoyo a la seguridad pública, así como de acciones de promoción de la cultura de la seguridad pública, seguridad vial, protección civil, prevención del delito y adicciones, entre otras; y
+IX. Poder solicitar la implementación de programas de vigilancia, prevención, supervisión y de apoyo a la seguridad pública, así como de acciones de promoción de la cultura de la seguridad pública, seguridad vial, protección civil, prevención del delito y adicciones, entre otras; y
 
-Procurar todo aquello que tienda al bienestar de la comunidad.
+X. Procurar todo aquello que tienda al bienestar de la comunidad.
 
 ###### Artículo 66.
 
@@ -1755,9 +1786,9 @@ Son organismos auxiliares de los Ayuntamientos los Comités y Patronatos que con
 
 Los Municipios designarán a un Cronista Municipal, tendrá la responsabilidad de elaborar la crónica sobre los acontecimientos más relevantes de la vida municipal. El nombramiento recaerá en la persona que cumpla con los siguientes requisitos:
 
-Ser oriundo del Municipio o con una residencia cuando menos de 10 años en el Municipio;
+I. Ser oriundo del Municipio o con una residencia cuando menos de 10 años en el Municipio;
 
-Contar con prestigio en los aspectos históricos y culturales del Municipio.
+II. Contar con prestigio en los aspectos históricos y culturales del Municipio.
 
 ###### Artículo 66-B.
 
@@ -1771,25 +1802,25 @@ El nombramiento del Cronista municipal será por el término de diez años, pudi
 
 Son facultades del Cronista Municipal:
 
-Llevar el registro cronológico de los sucesos notables de su Municipio;
+I. Llevar el registro cronológico de los sucesos notables de su Municipio;
 
-Investigar, conservar, exponer y promover la Cultura e Historia Municipal;
+II. Investigar, conservar, exponer y promover la Cultura e Historia Municipal;
 
-Elaborar la monografía del Municipio actualizándola regularmente; compilar tradiciones y leyendas o crónicas;
+III. Elaborar la monografía del Municipio actualizándola regularmente; compilar tradiciones y leyendas o crónicas;
 
-Levantar un inventario de monumentos arqueológicos, artísticos e históricos de su municipio;
+IV. Levantar un inventario de monumentos arqueológicos, artísticos e históricos de su municipio;
 
-Elaborar el calendario cívico municipal, derivándose de éste la promoción de eventos cívicos a conmemorarse;
+V. Elaborar el calendario cívico municipal, derivándose de éste la promoción de eventos cívicos a conmemorarse;
 
-Proponer la creación, modificación o cambio de escudos y lemas del Municipio;
+VI. Proponer la creación, modificación o cambio de escudos y lemas del Municipio;
 
-Participar en eventos culturales, académicos y conferencias donde se promueva al Municipio;
+VII. Participar en eventos culturales, académicos y conferencias donde se promueva al Municipio;
 
-Asistir a Congresos y Convenciones;
+VIII. Asistir a Congresos y Convenciones;
 
-Establecer comunicación eficiente con los medios de comunicación impresos y electrónicos; y
+IX. Establecer comunicación eficiente con los medios de comunicación impresos y electrónicos; y
 
-Las demás que le confiera el Ayuntamiento, esta Ley, Reglamentos o disposiciones jurídicas aplicables.
+X. Las demás que le confiera el Ayuntamiento, esta Ley, Reglamentos o disposiciones jurídicas aplicables.
 
 ###### Artículo 66-D.
 
@@ -1803,11 +1834,11 @@ El Ayuntamiento podrá acordar, dentro de su presupuesto, la remuneración econ�
 
 Son causas de remoción del nombramiento de Cronista Municipal:
 
-El incumplimiento de sus obligaciones;
+I. El incumplimiento de sus obligaciones;
 
-El cambio de residencia; y
+II. El cambio de residencia; y
 
-La renuncia.
+III. La renuncia.
 
 ###### Artículo 66-F.
 
@@ -1815,17 +1846,17 @@ La renuncia.
 
 El Cronista Municipal tendrá las siguientes obligaciones:
 
-Dar asesoramiento histórico, cívico y cultural a quien se lo solicite, por medio del archivo municipal;
+I. Dar asesoramiento histórico, cívico y cultural a quien se lo solicite, por medio del archivo municipal;
 
-Realizar investigaciones históricas del Municipio;
+II. Realizar investigaciones históricas del Municipio;
 
-Publicar periódicamente sus investigaciones en prensa, folletos y libros, así como en el órgano de difusión del Ayuntamiento;
+III. Publicar periódicamente sus investigaciones en prensa, folletos y libros, así como en el órgano de difusión del Ayuntamiento;
 
-Poner a disposición del público en general la información recopilada;
+IV. Poner a disposición del público en general la información recopilada;
 
-Promover la conservación y cuidado del Patrimonio Histórico-Cultural; y
+V. Promover la conservación y cuidado del Patrimonio Histórico-Cultural; y
 
-Promover el reconocimiento de los ciudadanos que se distingan por sus acciones e investigaciones históricas del Municipio.
+VI. Promover el reconocimiento de los ciudadanos que se distingan por sus acciones e investigaciones históricas del Municipio.
 
 ###### Artículo 66-G.
 
@@ -1833,11 +1864,11 @@ Promover el reconocimiento de los ciudadanos que se distingan por sus acciones e
 
 El Cronista Municipal tendrá la obligación de:
 
-Publicar las crónicas, folletos y libros respetando el derecho de autor, de la historia municipal;
+I. Publicar las crónicas, folletos y libros respetando el derecho de autor, de la historia municipal;
 
-Asistir a Congresos y Convenciones; y
+II. Asistir a Congresos y Convenciones; y
 
-Crear un Consejo de la Crónica, con los ciudadanos de mayor reconocimiento y que por su avanzada edad, experiencia, conocimiento, aporten sus conocimientos para enriquecer la historia municipal.
+III. Crear un Consejo de la Crónica, con los ciudadanos de mayor reconocimiento y que por su avanzada edad, experiencia, conocimiento, aporten sus conocimientos para enriquecer la historia municipal.
 
 ### Título TERCERO · DE LA ADMINISTRACIÓN PÚBLICA MUNICIPAL
 
@@ -1871,27 +1902,27 @@ La Secretaría del Ayuntamiento se ubicará en el Palacio Municipal, donde se gu
 
 Son facultades y obligaciones del Secretario del Ayuntamiento:
 
-Estar presente en las sesiones del Ayuntamiento con derecho a voz y levantar las actas al terminar cada una de ellas;
+I. Estar presente en las sesiones del Ayuntamiento con derecho a voz y levantar las actas al terminar cada una de ellas;
 
-Dar cuenta diariamente de todos los asuntos al Presidente para acordar el trámite que deba recaer a los mismos;
+II. Dar cuenta diariamente de todos los asuntos al Presidente para acordar el trámite que deba recaer a los mismos;
 
-Informar, cuando así lo solicite el Ayuntamiento, sobre el estado que guardan los asuntos a su cargo;
+III. Informar, cuando así lo solicite el Ayuntamiento, sobre el estado que guardan los asuntos a su cargo;
 
-Expedir las copias, credenciales y demás certificados que acuerde el Ayuntamiento, así como llevar el registro de la plantilla de servidores públicos de éste;
+IV. Expedir las copias, credenciales y demás certificados que acuerde el Ayuntamiento, así como llevar el registro de la plantilla de servidores públicos de éste;
 
-Autorizar con su firma y rúbrica, según corresponda, las actas y documentos emanados del Ayuntamiento;
+V. Autorizar con su firma y rúbrica, según corresponda, las actas y documentos emanados del Ayuntamiento;
 
-Proponer el nombramiento de los empleados de su dependencia;
+VI. Proponer el nombramiento de los empleados de su dependencia;
 
-Presentar, en la primera sesión de cada mes, informe que exprese el número y asunto de los expedientes que hayan pasado a Comisión, los despachados en el mes anterior y el total de los pendientes;
+VII. Presentar, en la primera sesión de cada mes, informe que exprese el número y asunto de los expedientes que hayan pasado a Comisión, los despachados en el mes anterior y el total de los pendientes;
 
-Observar y hacer cumplir las disposiciones que reglamentan el funcionamiento de la Secretaría, procurando el pronto y eficaz despacho de los negocios;
+VIII. Observar y hacer cumplir las disposiciones que reglamentan el funcionamiento de la Secretaría, procurando el pronto y eficaz despacho de los negocios;
 
-Compilar las leyes, decretos, reglamentos, Gacetas Oficiales del Gobierno del Estado, circulares y órdenes relativas a los distintos órganos, dependencias y entidades de la administración pública municipal, así como tramitar la publicación de los bandos, reglamentos, circulares y disposiciones de observancia general que acuerde el Ayuntamiento;
+IX. Compilar las leyes, decretos, reglamentos, Gacetas Oficiales del Gobierno del Estado, circulares y órdenes relativas a los distintos órganos, dependencias y entidades de la administración pública municipal, así como tramitar la publicación de los bandos, reglamentos, circulares y disposiciones de observancia general que acuerde el Ayuntamiento;
 
-Llevar el registro de los ciudadanos en el padrón municipal; y
+X. Llevar el registro de los ciudadanos en el padrón municipal; y
 
-Las demás que expresamente le señalen esta ley y demás leyes aplicables.
+XI. Las demás que expresamente le señalen esta ley y demás leyes aplicables.
 
 ###### Artículo 71.
 
@@ -1905,95 +1936,95 @@ El Secretario, en sus faltas temporales, será sustituido por el servidor públi
 
 Cada Ayuntamiento contará con una Tesorería, cuyo titular deberá reunir los requisitos establecidos en el artículo 68 de esta Ley y ser nombrado conforme a lo dispuesto por este ordenamiento, y tendrá las atribuciones siguientes:
 
-Recaudar, administrar, concentrar, custodiar, vigilar y situar los fondos municipales, así como los conceptos que deba percibir el Ayuntamiento, de conformidad con las disposiciones legales aplicables en materia de ingresos;
+I. Recaudar, administrar, concentrar, custodiar, vigilar y situar los fondos municipales, así como los conceptos que deba percibir el Ayuntamiento, de conformidad con las disposiciones legales aplicables en materia de ingresos;
 
-Dirigir las labores de la Tesorería y hacer que los empleados cumplan con sus deberes;
+II. Dirigir las labores de la Tesorería y hacer que los empleados cumplan con sus deberes;
 
-Participar con voz en la formación y discusión de los presupuestos;
+III. Participar con voz en la formación y discusión de los presupuestos;
 
-Ordenar y practicar visitas domiciliarias así como los demás actos y procedimientos que establezcan las disposiciones fiscales y el Código de Procedimientos Administrativos del Estado, para comprobar el cumplimiento de las obligaciones de los contribuyentes, responsables solidarios y demás obligados en materia de impuestos, derechos, contribuciones de mejoras y aprovechamientos de carácter municipal;
+IV. Ordenar y practicar visitas domiciliarias así como los demás actos y procedimientos que establezcan las disposiciones fiscales y el Código de Procedimientos Administrativos del Estado, para comprobar el cumplimiento de las obligaciones de los contribuyentes, responsables solidarios y demás obligados en materia de impuestos, derechos, contribuciones de mejoras y aprovechamientos de carácter municipal;
 
-Determinar y cobrar las contribuciones de carácter municipal, así como sus accesorios;
+V. Determinar y cobrar las contribuciones de carácter municipal, así como sus accesorios;
 
-Imponer las sanciones por infracción a las disposiciones fiscales y administrativas que rigen las materias de su competencia;
+VI. Imponer las sanciones por infracción a las disposiciones fiscales y administrativas que rigen las materias de su competencia;
 
-Ejercer la facultad económico-coactiva a través del procedimiento administrativo de ejecución que establece el Código de Procedimientos Administrativos del Estado;
+VII. Ejercer la facultad económico-coactiva a través del procedimiento administrativo de ejecución que establece el Código de Procedimientos Administrativos del Estado;
 
-Informar al Ayuntamiento de los derechos que tenga a su favor el fisco municipal, para que sean ejercitados o deducidos por el Síndico;
+VIII. Informar al Ayuntamiento de los derechos que tenga a su favor el fisco municipal, para que sean ejercitados o deducidos por el Síndico;
 
-Cuidar de que los cobros se hagan con exactitud y oportunidad, siendo responsables de las pérdidas que se originen por falta de ellos en los casos que no haya exigido el pago conforme a la facultad económica coactiva;
+IX. Cuidar de que los cobros se hagan con exactitud y oportunidad, siendo responsables de las pérdidas que se originen por falta de ellos en los casos que no haya exigido el pago conforme a la facultad económica coactiva;
 
-Caucionar el manejo de los fondos o valores de propiedad municipal;
+X. Caucionar el manejo de los fondos o valores de propiedad municipal;
 
-Pagar las primas relativas a las fianzas suficientes para garantizar el pago de las responsabilidades en que pudiera incurrir en el desempeño de su encargo;
+XI. Pagar las primas relativas a las fianzas suficientes para garantizar el pago de las responsabilidades en que pudiera incurrir en el desempeño de su encargo;
 
-Presentar, el primer día de cada mes, el corte de caja del movimiento de caudales del mes anterior con la intervención de la Comisión de Hacienda y Patrimonio Municipal. De este documento remitirán una copia al Congreso del Estado, así como a los Ediles que lo soliciten y, en su caso, contestar a éstos, por escrito y en el término de diez días hábiles, las dudas que tuvieren;
+XII. Presentar, el primer día de cada mes, el corte de caja del movimiento de caudales del mes anterior con la intervención de la Comisión de Hacienda y Patrimonio Municipal. De este documento remitirán una copia al Congreso del Estado, así como a los Ediles que lo soliciten y, en su caso, contestar a éstos, por escrito y en el término de diez días hábiles, las dudas que tuvieren;
 
 *REFORMADA, G.O. 15 DE FEBRERO DE 2010*
 
-Preparar, para su presentación al Cabildo dentro de los primeros quince días de cada mes, los estados financieros del mes inmediato anterior para su glosa preventiva y remisión al Congreso del Estado, dentro de los diez días siguientes, así como la Cuenta Pública anual conforme a las disposiciones legales vigentes, y proporcionar la información y documentos necesarios para aclarar las dudas que sobre el particular planteen la Comisión de Hacienda y Patrimonio Municipal o el Cabildo;
+XIII. Preparar, para su presentación al Cabildo dentro de los primeros quince días de cada mes, los estados financieros del mes inmediato anterior para su glosa preventiva y remisión al Congreso del Estado, dentro de los diez días siguientes, así como la Cuenta Pública anual conforme a las disposiciones legales vigentes, y proporcionar la información y documentos necesarios para aclarar las dudas que sobre el particular planteen la Comisión de Hacienda y Patrimonio Municipal o el Cabildo;
 
-Remitir, dentro de los tres primeros meses de cada año, al Congreso del Estado los padrones de todos los ingresos sujetos a pagos periódicos;
+XIV. Remitir, dentro de los tres primeros meses de cada año, al Congreso del Estado los padrones de todos los ingresos sujetos a pagos periódicos;
 
-Proporcionar todos los informes que el Ayuntamiento o alguno de los Ediles le solicite;
+XV. Proporcionar todos los informes que el Ayuntamiento o alguno de los Ediles le solicite;
 
-Informar al Ayuntamiento sobre los inconvenientes o dificultades que ofrezca en la práctica el cobro de impuestos, manifestando su opinión sobre el particular;
+XVI. Informar al Ayuntamiento sobre los inconvenientes o dificultades que ofrezca en la práctica el cobro de impuestos, manifestando su opinión sobre el particular;
 
-Proponer el nombramiento o remoción de los servidores públicos y empleados a sus órdenes;
+XVII. Proponer el nombramiento o remoción de los servidores públicos y empleados a sus órdenes;
 
-Proponer al Ayuntamiento, para su aprobación, el Reglamento Interior de la Tesorería;
+XVIII. Proponer al Ayuntamiento, para su aprobación, el Reglamento Interior de la Tesorería;
 
-En materia de Catastro y de conformidad con los convenios que al efecto se celebren:
+XIX. En materia de Catastro y de conformidad con los convenios que al efecto se celebren:
 
-Recabar la información necesaria de las autoridades, dependencias y entidades de carácter federal, estatal o municipal y de los particulares, para la formación y conservación del banco de datos;
+a) Recabar la información necesaria de las autoridades, dependencias y entidades de carácter federal, estatal o municipal y de los particulares, para la formación y conservación del banco de datos;
 
-Localizar cada predio, mediante su deslinde y medida, incorporando los elementos jurídicos, sociales, económicos y estadísticos que lo constituyen, con observancia de los métodos que determine la autoridad catastral estatal;
+b) Localizar cada predio, mediante su deslinde y medida, incorporando los elementos jurídicos, sociales, económicos y estadísticos que lo constituyen, con observancia de los métodos que determine la autoridad catastral estatal;
 
-Contratar los servicios de empresas o particulares especializados en materia de catastro, los trabajos topográficos, fotogramétricos, valuaciones y los necesarios para la ejecución del catastro como sistema técnico, bajo la norma y supervisión que establezca el Gobierno del Estado;
+c) Contratar los servicios de empresas o particulares especializados en materia de catastro, los trabajos topográficos, fotogramétricos, valuaciones y los necesarios para la ejecución del catastro como sistema técnico, bajo la norma y supervisión que establezca el Gobierno del Estado;
 
-Valuar los predios conforme a las tablas de valores unitarios en vigor, que establezca el Congreso del Estado y conforme a las normas y procedimientos instaurados por el Estado para este efecto;
+d) Valuar los predios conforme a las tablas de valores unitarios en vigor, que establezca el Congreso del Estado y conforme a las normas y procedimientos instaurados por el Estado para este efecto;
 
-Elaborar y conservar los registros catastrales en los modelos diseñados y disposiciones establecidas por el Estado en este concepto, así como el archivo de los mismos;
+e) Elaborar y conservar los registros catastrales en los modelos diseñados y disposiciones establecidas por el Estado en este concepto, así como el archivo de los mismos;
 
-Actualizar los registros catastrales cuando por cualquier circunstancia sufran alteración, registrando oportunamente todas las modificaciones que se produzcan;
+f) Actualizar los registros catastrales cuando por cualquier circunstancia sufran alteración, registrando oportunamente todas las modificaciones que se produzcan;
 
-Informar a la autoridad catastral del Estado, sobre los valores de los terrenos y las modificaciones que sobre ellos recaigan por tráfico inmobiliario o sobre la infraestructura y equipamiento urbanos;
+g) Informar a la autoridad catastral del Estado, sobre los valores de los terrenos y las modificaciones que sobre ellos recaigan por tráfico inmobiliario o sobre la infraestructura y equipamiento urbanos;
 
-Expedir certificados de valor catastral y demás constancias de los registros catastrales de su circunscripción territorial, previo pago de los derechos correspondientes;
+h) Expedir certificados de valor catastral y demás constancias de los registros catastrales de su circunscripción territorial, previo pago de los derechos correspondientes;
 
-Notificar a los interesados, por medio de la cédula catastral, el resultado de las operaciones catastrales en su jurisdicción;
+i) Notificar a los interesados, por medio de la cédula catastral, el resultado de las operaciones catastrales en su jurisdicción;
 
-Recibir y, en su caso, turnar a la autoridad competente, para su resolución, los escritos de interposición del recurso administrativo de revocación que, en materia catastral, presenten los interesados;
+j) Recibir y, en su caso, turnar a la autoridad competente, para su resolución, los escritos de interposición del recurso administrativo de revocación que, en materia catastral, presenten los interesados;
 
-Turnar periódicamente a la autoridad catastral del Estado toda modificación a los registros catastrales, conforme a lo establecido en la ley de la materia;
+k) Turnar periódicamente a la autoridad catastral del Estado toda modificación a los registros catastrales, conforme a lo establecido en la ley de la materia;
 
 *ADICIONADO, G.O. 4 DE NOVIEMBRE DE 2004*
 
-Elaborar y mantener actualizado un padrón de terrenos baldíos, ubicados dentro de las zonas urbanas y suburbanas del Municipio;
+l) Elaborar y mantener actualizado un padrón de terrenos baldíos, ubicados dentro de las zonas urbanas y suburbanas del Municipio;
 
-Abstenerse de hacer pago o firmar orden de pago alguna que no esté autorizado conforme a lo previsto por esta ley y las disposiciones presupuestales aplicables;
+XX. Abstenerse de hacer pago o firmar orden de pago alguna que no esté autorizado conforme a lo previsto por esta ley y las disposiciones presupuestales aplicables;
 
-Negar el pago, fundando por escrito su negativa, cuando el Ayuntamiento ordene algún gasto que no reúna todos los requisitos que señalen las disposiciones aplicables, pero si el Ayuntamiento insistiere en dicha orden, la cumplirá protestando dejar a salvo su responsabilidad;
+XXI. Negar el pago, fundando por escrito su negativa, cuando el Ayuntamiento ordene algún gasto que no reúna todos los requisitos que señalen las disposiciones aplicables, pero si el Ayuntamiento insistiere en dicha orden, la cumplirá protestando dejar a salvo su responsabilidad;
 
-Abstenerse de entregar documento original alguno que pertenezca al archivo de la oficina, salvo acuerdo expreso del Ayuntamiento;
+XXII. Abstenerse de entregar documento original alguno que pertenezca al archivo de la oficina, salvo acuerdo expreso del Ayuntamiento;
 
-Expedir copias certificadas de los documentos que obren en sus archivos; y
+XXIII. Expedir copias certificadas de los documentos que obren en sus archivos; y
 
 *REFORMADA, G.O. 27 DE FEBRERO DE 2015*
 
-Cumplir con los indicadores de desempeño del ámbito de su competencia y turnarlos a los órganos de control y autoridad competente; y
+XXIV. Cumplir con los indicadores de desempeño del ámbito de su competencia y turnarlos a los órganos de control y autoridad competente; y
 
 *REFORMADA, G.O. 22 DE FEBRERO DE 2018*
 
-Etiquetar en el presupuesto municipal recursos para la operación o ejecución del Instituto Municipal de las Mujeres, para el Plan Municipal para la Igualdad; así como para contribuir, en su caso, al sostenimiento de los Cuerpos de Bomberos que corresponda según su regionalización y de acuerdo a su capacidad presupuestal; y
+XXV. Etiquetar en el presupuesto municipal recursos para la operación o ejecución del Instituto Municipal de las Mujeres, para el Plan Municipal para la Igualdad; así como para contribuir, en su caso, al sostenimiento de los Cuerpos de Bomberos que corresponda según su regionalización y de acuerdo a su capacidad presupuestal; y
 
 *REFORMADA [N. DE E. ADICIONADA], G.O. 11 DE MARZO DE 2021*
 
-Etiquetar en el presupuesto municipal recursos para la operación de la Secretaría Ejecutiva del Sistema Municipal de Protección Integral y de la Procuraduría Municipal de Protección, así como para la ejecución del Programa Municipal de Protección, todos, de Niñas, Niños y Adolescentes, los cuales serán de realización progresiva, en los términos de las disposiciones legislativas en la materia; y
+XXVI. Etiquetar en el presupuesto municipal recursos para la operación de la Secretaría Ejecutiva del Sistema Municipal de Protección Integral y de la Procuraduría Municipal de Protección, así como para la ejecución del Programa Municipal de Protección, todos, de Niñas, Niños y Adolescentes, los cuales serán de realización progresiva, en los términos de las disposiciones legislativas en la materia; y
 
 (REPUBLICADA Y REUBICADA, G.O. 11 DE MARZO DE 2021)
 
-Las demás que expresamente le confieran esta Ley y otras aplicables.
+XXVII. Las demás que expresamente le confieran esta Ley y otras aplicables.
 
 ###### Artículo 73.
 
@@ -2015,25 +2046,25 @@ Cada Ayuntamiento contará con una Dirección de Obras Públicas, cuyo titular d
 
 Son atribuciones del Director de Obras Públicas:
 
-Elaborar y proponer al Ayuntamiento, conforme al Plan Municipal de Desarrollo, los proyectos y presupuestos base de las obras a ejecutarse;
+I. Elaborar y proponer al Ayuntamiento, conforme al Plan Municipal de Desarrollo, los proyectos y presupuestos base de las obras a ejecutarse;
 
-La elaboración, dirección y ejecución de los programas destinados a la construcción de obras;
+II. La elaboración, dirección y ejecución de los programas destinados a la construcción de obras;
 
-Observar y vigilar el cumplimiento de las leyes, reglamentos y demás disposiciones correspondientes a la obra pública municipal;
+III. Observar y vigilar el cumplimiento de las leyes, reglamentos y demás disposiciones correspondientes a la obra pública municipal;
 
-Supervisar la correcta ejecución de las obras por contrato y por administración directa;
+IV. Supervisar la correcta ejecución de las obras por contrato y por administración directa;
 
-Rendir en tiempo y forma al Ayuntamiento, los informes de avances físicos de obras o proyectos, mediante bitácoras de obra;
+V. Rendir en tiempo y forma al Ayuntamiento, los informes de avances físicos de obras o proyectos, mediante bitácoras de obra;
 
-Al término de cada obra o acción, elaborar los finiquitos y expedientes unitarios, conforme a la documentación comprobatoria, según corresponda el origen del recurso;
+VI. Al término de cada obra o acción, elaborar los finiquitos y expedientes unitarios, conforme a la documentación comprobatoria, según corresponda el origen del recurso;
 
-Presentar, al término de cada ejercicio fiscal, el cierre de ejercicio físico financiero de las obras ejecutadas y en proceso de ejecución o transferidas al ejercicio siguiente;
+VII. Presentar, al término de cada ejercicio fiscal, el cierre de ejercicio físico financiero de las obras ejecutadas y en proceso de ejecución o transferidas al ejercicio siguiente;
 
-Asistir a las visitas de inspección y auditorías que se practiquen a las obras o acciones ejecutadas o en proceso;
+VIII. Asistir a las visitas de inspección y auditorías que se practiquen a las obras o acciones ejecutadas o en proceso;
 
-Autorizar con su firma las estimaciones, avances de cuenta mensual y toda documentación que le corresponda; y
+IX. Autorizar con su firma las estimaciones, avances de cuenta mensual y toda documentación que le corresponda; y
 
-Las demás que le otorguen esta ley y las leyes del Estado.
+X. Las demás que le otorguen esta ley y las leyes del Estado.
 
 ##### Sección CUARTA · DE LA CONTRALORÍA
 
@@ -2049,15 +2080,15 @@ Para ocupar el cargo de contralor se requiere:
 
 *ADICIONADA, G.O. 19 DE DICIEMBRE DE 2017*
 
-Ser veracruzano, o ciudadano mexicano con residencia en el Estado no menor de tres años, mayor de treinta años de edad, en pleno goce de sus derechos civiles y políticos;
+I. Ser veracruzano, o ciudadano mexicano con residencia en el Estado no menor de tres años, mayor de treinta años de edad, en pleno goce de sus derechos civiles y políticos;
 
 *ADICIONADA, G.O. 19 DE DICIEMBRE DE 2017*
 
-Contar con título profesional legalmente expedido y cédula profesional en alguna de las áreas económicas, contables, jurídicas o administrativas y contar con experiencia profesional de, cuando menos, tres años en actividades afines; y
+II. Contar con título profesional legalmente expedido y cédula profesional en alguna de las áreas económicas, contables, jurídicas o administrativas y contar con experiencia profesional de, cuando menos, tres años en actividades afines; y
 
 *ADICIONADA, G.O. 19 DE DICIEMBRE DE 2017*
 
-No haber sido condenado por delito intencional que amerite pena privativa de libertad.
+III. No haber sido condenado por delito intencional que amerite pena privativa de libertad.
 
 *ADICIONADO, G.O. 19 DE DICIEMBRE DE 2017*
 
@@ -2071,11 +2102,11 @@ Corresponde a la Contraloría coordinar los sistemas de auditoría interna, así
 
 Los sistemas de auditoría interna permitirán:
 
-Verificar el cumplimiento de normas, objetivos, políticas y lineamientos;
+I. Verificar el cumplimiento de normas, objetivos, políticas y lineamientos;
 
-Promover la eficiencia y eficacia operativa; y
+II. Promover la eficiencia y eficacia operativa; y
 
-La protección de los activos y la comprobación de la exactitud y confiabilidad de la información financiera y presupuestal.
+III. La protección de los activos y la comprobación de la exactitud y confiabilidad de la información financiera y presupuestal.
 
 ###### Artículo 73 Sexies.
 
@@ -2111,67 +2142,67 @@ La Contraloría realizará las actividades siguientes:
 
 *ADICIONADA, G.O. 12 DE JUNIO DE 2013*
 
-Evaluar los sistemas y procedimientos de las dependencias y entidades;
+I. Evaluar los sistemas y procedimientos de las dependencias y entidades;
 
 *ADICIONADA, G.O. 12 DE JUNIO DE 2013*
 
-Revisar las operaciones, transacciones, registros, informes y estados financieros;
+II. Revisar las operaciones, transacciones, registros, informes y estados financieros;
 
 *ADICIONADA, G.O. 12 DE JUNIO DE 2013*
 
-Comprobar el cumplimiento de las normas, disposiciones legales y políticas aplicables a la entidad, en el desarrollo de sus actividades;
+III. Comprobar el cumplimiento de las normas, disposiciones legales y políticas aplicables a la entidad, en el desarrollo de sus actividades;
 
 *ADICIONADA, G.O. 12 DE JUNIO DE 2013*
 
-Examinar la asignación y utilización de los recursos financieros, humanos y materiales;
+IV. Examinar la asignación y utilización de los recursos financieros, humanos y materiales;
 
 *ADICIONADA, G.O. 12 DE JUNIO DE 2013*
 
-Revisar el cumplimiento de los objetivos y metas fijados en los programas a cargo de la dependencia o entidad;
+V. Revisar el cumplimiento de los objetivos y metas fijados en los programas a cargo de la dependencia o entidad;
 
 *ADICIONADA, G.O. 12 DE JUNIO DE 2013*
 
-Participar en la determinación de indicadores para la realización de auditorías operacionales y de resultados de los programas;
+VI. Participar en la determinación de indicadores para la realización de auditorías operacionales y de resultados de los programas;
 
 *ADICIONADA, G.O. 12 DE JUNIO DE 2013*
 
-Analizar y opinar sobre la información que produzca la dependencia o entidad para efectos de evaluación;
+VII. Analizar y opinar sobre la información que produzca la dependencia o entidad para efectos de evaluación;
 
 *ADICIONADA, G.O. 12 DE JUNIO DE 2013*
 
-Promover la capacitación del personal de auditoría;
+VIII. Promover la capacitación del personal de auditoría;
 
 *REFORMADA, G.O. 19 DE DICIEMBRE DE 2017*
 
-Vigilar el cumplimiento de las medidas correctivas;
+IX. Vigilar el cumplimiento de las medidas correctivas;
 
 *REFORMADA, G.O. 19 DE DICIEMBRE DE 2017*
 
-Recibir, registrar, verificar y generar la información que, para efectos de los Sistemas Nacional y Estatal Anticorrupción, deberán contener las Plataformas Digitales respectivas, en relación a las declaraciones patrimoniales que obren en el sistema de evolución patrimonial, así como de la evolución del patrimonio de los servidores públicos del Ayuntamiento. También podrá requerir información adicional, realizando las investigaciones pertinentes; de no existir anomalía alguna tendrá que expedir la certificación correspondiente;
+X. Recibir, registrar, verificar y generar la información que, para efectos de los Sistemas Nacional y Estatal Anticorrupción, deberán contener las Plataformas Digitales respectivas, en relación a las declaraciones patrimoniales que obren en el sistema de evolución patrimonial, así como de la evolución del patrimonio de los servidores públicos del Ayuntamiento. También podrá requerir información adicional, realizando las investigaciones pertinentes; de no existir anomalía alguna tendrá que expedir la certificación correspondiente;
 
 *ADICIONADA, G.O. 19 DE DICIEMBRE DE 2017*
 
-Supervisar y coordinar los procesos de entrega y recepción de los servidores públicos de las áreas administrativas del Ayuntamiento, para verificar que se realicen conforme a las normas y lineamientos aplicables;
+XI. Supervisar y coordinar los procesos de entrega y recepción de los servidores públicos de las áreas administrativas del Ayuntamiento, para verificar que se realicen conforme a las normas y lineamientos aplicables;
 
 *ADICIONADA, G.O. 19 DE DICIEMBRE DE 2017*
 
-Participar dentro del Sistema Estatal Anticorrupción en las acciones de apoyo que requiera el Sistema Estatal de Fiscalización para la implementación de mejoras en la fiscalización del Ayuntamiento;
+XII. Participar dentro del Sistema Estatal Anticorrupción en las acciones de apoyo que requiera el Sistema Estatal de Fiscalización para la implementación de mejoras en la fiscalización del Ayuntamiento;
 
 *ADICIONADA, G.O. 19 DE DICIEMBRE DE 2017*
 
-Recibir las denuncias y quejas en contra de los servidores públicos del Ayuntamiento por hechos presuntamente constitutivos de faltas administrativas por conductas sancionables en términos de la ley que corresponda;
+XIII. Recibir las denuncias y quejas en contra de los servidores públicos del Ayuntamiento por hechos presuntamente constitutivos de faltas administrativas por conductas sancionables en términos de la ley que corresponda;
 
 *ADICIONADA, G.O. 19 DE DICIEMBRE DE 2017*
 
-Iniciar, investigar, substanciar y resolver los procedimientos de responsabilidad administrativa, por actos u omisiones de los servidores públicos que hayan sido calificados como faltas administrativas no graves, en términos de la ley de la materia, así como realizar la defensa jurídica de sus resoluciones; para lo cual podrán aplicar las sanciones que correspondan. Cuando se trate de faltas administrativas graves, ejercer la acción de responsabilidad ante el Tribunal Estatal de Justicia Administrativa; así como presentar las denuncias correspondientes ante la Fiscalía Especializada en Combate a la Corrupción y ante otras autoridades competentes, en términos de las disposiciones aplicables;
+XIV. Iniciar, investigar, substanciar y resolver los procedimientos de responsabilidad administrativa, por actos u omisiones de los servidores públicos que hayan sido calificados como faltas administrativas no graves, en términos de la ley de la materia, así como realizar la defensa jurídica de sus resoluciones; para lo cual podrán aplicar las sanciones que correspondan. Cuando se trate de faltas administrativas graves, ejercer la acción de responsabilidad ante el Tribunal Estatal de Justicia Administrativa; así como presentar las denuncias correspondientes ante la Fiscalía Especializada en Combate a la Corrupción y ante otras autoridades competentes, en términos de las disposiciones aplicables;
 
 *ADICIONADA, G.O. 19 DE DICIEMBRE DE 2017*
 
-Resolver el recurso de revocación que interpongan los servidores públicos municipales respecto de las resoluciones por las que se les impongan sanciones administrativas, y dar seguimiento al cumplimiento de las resoluciones dictadas por los órganos jurisdiccionales; y
+XV. Resolver el recurso de revocación que interpongan los servidores públicos municipales respecto de las resoluciones por las que se les impongan sanciones administrativas, y dar seguimiento al cumplimiento de las resoluciones dictadas por los órganos jurisdiccionales; y
 
 *ADICIONADA, G.O. 19 DE DICIEMBRE DE 2017*
 
-Las demás que determine el Cabildo.
+XVI. Las demás que determine el Cabildo.
 
 ###### Artículo 73 Undecies.
 
@@ -2179,13 +2210,13 @@ Las demás que determine el Cabildo.
 
 La Contraloría elaborará un programa anual de auditoría, el cual contendrá:
 
-Los tipos de auditoría a practicar;
+I. Los tipos de auditoría a practicar;
 
-Las dependencias y entidades, programas y actividades a examinar;
+II. Las dependencias y entidades, programas y actividades a examinar;
 
-Los períodos estimados de realización; y
+III. Los períodos estimados de realización; y
 
-Los días-hombre a utilizar.
+IV. Los días-hombre a utilizar.
 
 ###### Artículo 73 Duodecies.
 
@@ -2213,11 +2244,11 @@ La Contraloría tendrá a su cargo un control de las observaciones y recomendaci
 
 Las dependencias y entidades enviarán a la Contraloría, en la forma y términos que ésta indique, los siguientes documentos:
 
-Informe sobre el avance del cumplimiento de los programas anuales de las dependencias y entidades;
+I. Informe sobre el avance del cumplimiento de los programas anuales de las dependencias y entidades;
 
-Informes de las observaciones derivadas de las auditorías, y
+II. Informes de las observaciones derivadas de las auditorías, y
 
-Informes sobre el seguimiento de las medidas correctivas aprobadas por el titular de la dependencia o entidad.
+III. Informes sobre el seguimiento de las medidas correctivas aprobadas por el titular de la dependencia o entidad.
 
 ###### Artículo 73 Sedecies.
 
@@ -2233,17 +2264,17 @@ Las dependencias y entidades proporcionarán los informes, documentos y, en gene
 
 Cada Ayuntamiento contará con una persona encargada de la seguridad pública municipal, quien deberá sujetarse a los principios previstos en el artículo 21 de la Constitución Política de los Estados Unidos Mexicanos y sus leyes complementarias, asimismo tendrá las siguientes atribuciones y obligaciones:
 
-Preservar, mantener y restablecer la tranquilidad y seguridad de la ciudadanía;
+I. Preservar, mantener y restablecer la tranquilidad y seguridad de la ciudadanía;
 
-Vigilar el debido cumplimiento del Bando de Policía y Gobierno;
+II. Vigilar el debido cumplimiento del Bando de Policía y Gobierno;
 
-Colaborar, en los términos establecidos por las leyes aplicables, con el Ministerio Público y con las autoridades jurisdiccionales y administrativas de los órdenes federal y estatal, para el ejercicio de sus funciones;
+III. Colaborar, en los términos establecidos por las leyes aplicables, con el Ministerio Público y con las autoridades jurisdiccionales y administrativas de los órdenes federal y estatal, para el ejercicio de sus funciones;
 
-Coadyuvar en la prevención de los delitos y demás conductas antisociales;
+IV. Coadyuvar en la prevención de los delitos y demás conductas antisociales;
 
-Coordinar sus actividades con las demás corporaciones policiales de la Federación y del Estado, de conformidad con las disposiciones legales aplicables, y
+V. Coordinar sus actividades con las demás corporaciones policiales de la Federación y del Estado, de conformidad con las disposiciones legales aplicables, y
 
-Las demás que le confiera esta Ley, reglamentos y las disposiciones jurídicas aplicables.
+VI. Las demás que le confiera esta Ley, reglamentos y las disposiciones jurídicas aplicables.
 
 Para ocupar el citado cargo, la persona designada deberá acreditar los procesos de evaluación de control de confianza, la certificación institucional y contar con experiencia de al menos tres años en materia de seguridad, y demás disposiciones legales aplicables.
 
@@ -2261,27 +2292,27 @@ Cada Ayuntamiento, en cuyo municipio se realicen preponderantemente actividades 
 
 Son atribuciones del director de Fomento Agropecuario:
 
-Observar y vigilar el cumplimiento de las leyes, reglamentos y demás disposiciones en materia de tierra, bosques y agua;
+I. Observar y vigilar el cumplimiento de las leyes, reglamentos y demás disposiciones en materia de tierra, bosques y agua;
 
-Fomentar y asesorar el desarrollo de actividades agrícolas, forestales, ganaderas y acuícolas, promoviendo el adecuado aprovechamiento de los recursos renovables, así como la óptima utilización de los avances tecnológicos;
+II. Fomentar y asesorar el desarrollo de actividades agrícolas, forestales, ganaderas y acuícolas, promoviendo el adecuado aprovechamiento de los recursos renovables, así como la óptima utilización de los avances tecnológicos;
 
-Promover la protección, restauración y el aprovechamiento sustentable de los recursos naturales;
+III. Promover la protección, restauración y el aprovechamiento sustentable de los recursos naturales;
 
-Promover la organización de los productores, para la capacitación, transformación, producción y comercialización de los productos;
+IV. Promover la organización de los productores, para la capacitación, transformación, producción y comercialización de los productos;
 
-Proponer esquemas de comercialización y financiamiento para los productores del municipio;
+V. Proponer esquemas de comercialización y financiamiento para los productores del municipio;
 
-Colaborar en la promoción, organización, difusión y ejecución de esquemas de distribución de insumos, tales como tianguis y ferias agropecuarias, para lograr que la población tenga acceso a productos del campo a precios accesibles y un mayor desarrollo de la industria agropecuaria;
+VI. Colaborar en la promoción, organización, difusión y ejecución de esquemas de distribución de insumos, tales como tianguis y ferias agropecuarias, para lograr que la población tenga acceso a productos del campo a precios accesibles y un mayor desarrollo de la industria agropecuaria;
 
-Diseñar proyectos agroindustriales que permitan mejorar las condiciones de comercialización de los productos agropecuarios para acortar la cadena de comercialización;
+VII. Diseñar proyectos agroindustriales que permitan mejorar las condiciones de comercialización de los productos agropecuarios para acortar la cadena de comercialización;
 
-Proponer la celebración de acuerdos y convenios en materia forestal con la Federación y el Estado y, de manera especial, en materia de deforestación y tala clandestina de bosques;
+VIII. Proponer la celebración de acuerdos y convenios en materia forestal con la Federación y el Estado y, de manera especial, en materia de deforestación y tala clandestina de bosques;
 
-Gestionar, ante la Federación y el Estado, la asignación de recursos al municipio para actividades agropecuarias;
+IX. Gestionar, ante la Federación y el Estado, la asignación de recursos al municipio para actividades agropecuarias;
 
-Coadyuvar, en el ámbito de su competencia, a implementar las medidas administrativas y de control a que deba sujetarse la actividad agropecuaria; y
+X. Coadyuvar, en el ámbito de su competencia, a implementar las medidas administrativas y de control a que deba sujetarse la actividad agropecuaria; y
 
-Las demás que le otorguen esta Ley y demás leyes aplicables del Estado.
+XI. Las demás que le otorguen esta Ley y demás leyes aplicables del Estado.
 
 #### Capítulo III · DE LA ADMINISTRACIÓN PÚBLICA PARAMUNICIPAL
 
@@ -2301,17 +2332,17 @@ Los Presidentes y miembros de los órganos de gobierno, consejos de administraci
 
 Para ser Director General, o su similar, de entidad paramunicipal, se deberán reunir los requisitos siguientes:
 
-Ser vecino del municipio de que se trate;
+I. Ser vecino del municipio de que se trate;
 
-Contar con título profesional expedido por autoridad o institución legalmente facultada para ello;
+II. Contar con título profesional expedido por autoridad o institución legalmente facultada para ello;
 
-Tener un modo honesto de vivir;
+III. Tener un modo honesto de vivir;
 
-No tener antecedentes penales por la comisión de delitos realizados con dolo;
+IV. No tener antecedentes penales por la comisión de delitos realizados con dolo;
 
-Haber desempeñado cargos cuyo ejercicio requiera conocimientos y experiencia en materia administrativa, y
+V. Haber desempeñado cargos cuyo ejercicio requiera conocimientos y experiencia en materia administrativa, y
 
-No encontrarse en alguno de los impedimentos que para ser miembro del Órgano de Gobierno señalan las fracciones II, III y IV del artículo 81 de esta ley.
+VI. No encontrarse en alguno de los impedimentos que para ser miembro del Órgano de Gobierno señalan las fracciones II, III y IV del artículo 81 de esta ley.
 
 ###### Artículo 77.
 
@@ -2329,29 +2360,29 @@ Se exceptúa lo señalado en este artículo cuando se trate de entidades paramun
 
 Son organismos descentralizados las entidades creadas por acuerdo del Ayuntamiento, previa autorización del Congreso, con personalidad jurídica y patrimonio propios, cualquiera que sea la estructura legal que adopten y cuyo objeto sea:
 
-La prestación de una función o servicio público a cargo del municipio; o
+I. La prestación de una función o servicio público a cargo del municipio; o
 
-La obtención o aplicación de recursos para fines de asistencia o seguridad social.
+II. La obtención o aplicación de recursos para fines de asistencia o seguridad social.
 
 ###### Artículo 79.
 
 En los acuerdos que se aprueben para la creación de un organismo descentralizado se establecerán, entre otros elementos:
 
-Su denominación;
+I. Su denominación;
 
-El domicilio legal;
+II. El domicilio legal;
 
-Su objeto, conforme a lo señalado en el artículo anterior;
+III. Su objeto, conforme a lo señalado en el artículo anterior;
 
-Las aportaciones y fuentes de recursos para integrar su patrimonio, así como las que se determinen para su incremento;
+IV. Las aportaciones y fuentes de recursos para integrar su patrimonio, así como las que se determinen para su incremento;
 
-La manera de integrar el órgano de gobierno y de designar al Director General, así como a los servidores públicos en las dos jerarquías inferiores a éste;
+V. La manera de integrar el órgano de gobierno y de designar al Director General, así como a los servidores públicos en las dos jerarquías inferiores a éste;
 
-Las facultades y obligaciones del órgano de gobierno, señalando cuáles de dichas facultades son indelegables;
+VI. Las facultades y obligaciones del órgano de gobierno, señalando cuáles de dichas facultades son indelegables;
 
-Las atribuciones del Director General, quien tendrá la representación legal del organismo; y
+VII. Las atribuciones del Director General, quien tendrá la representación legal del organismo; y
 
-Sus órganos de vigilancia, así como sus respectivas atribuciones.
+VIII. Sus órganos de vigilancia, así como sus respectivas atribuciones.
 
 Cuando algún organismo descentralizado deje de cumplir sus fines u objeto, o su funcionamiento no resulte ya conveniente desde el punto de vista económico o del interés público, se podrá disolver, fusionar, liquidar o extinguir, según sea el caso, siempre que se observen las mismas formalidades establecidas para su creación y se fijen los términos de su disolución, fusión, liquidación o extinción.
 
@@ -2365,13 +2396,13 @@ El Órgano de Gobierno estará integrado por no menos de tres ni más de seis mi
 
 No pueden ser miembros del Órgano de Gobierno:
 
-El Director General del organismo de que se trate, con excepción de aquellos casos en que así lo determinen expresamente el respectivo acuerdo de creación;
+I. El Director General del organismo de que se trate, con excepción de aquellos casos en que así lo determinen expresamente el respectivo acuerdo de creación;
 
-Los cónyuges y las personas que tengan parentesco por consanguinidad o afinidad hasta el cuarto grado o quienes tengan relaciones profesionales, laborales o de negocios con cualquiera de los miembros del Órgano de Gobierno o con el Director General;
+II. Los cónyuges y las personas que tengan parentesco por consanguinidad o afinidad hasta el cuarto grado o quienes tengan relaciones profesionales, laborales o de negocios con cualquiera de los miembros del Órgano de Gobierno o con el Director General;
 
-Las personas que tengan litigios pendientes con el organismo de que se trata; y
+III. Las personas que tengan litigios pendientes con el organismo de que se trata; y
 
-Las personas sentenciadas por delitos patrimoniales, las inhabilitadas para ejercer el comercio o para desempeñar un empleo, cargo o comisión en el servicio público.
+IV. Las personas sentenciadas por delitos patrimoniales, las inhabilitadas para ejercer el comercio o para desempeñar un empleo, cargo o comisión en el servicio público.
 
 ###### Artículo 81 Bis.
 
@@ -2379,53 +2410,53 @@ Las personas sentenciadas por delitos patrimoniales, las inhabilitadas para ejer
 
 El Instituto Municipal de las Mujeres es el órgano rector en materia de igualdad y no discriminación en contra de las mujeres en el ámbito municipal; el cual se creará como un Organismo Público Descentralizado de la Administración Pública Municipal, con personalidad jurídica y patrimonio propio, el cual deberá contar con autonomía técnica y de gestión para el cumplimiento de sus objetivos; y tendrá las siguientes atribuciones:
 
-Establecer la vinculación y coordinación con el Instituto Veracruzano de las Mujeres para transversalizar la perspectiva de género en la administración pública municipal, a través de la asesoría, orientación y capacitación en materia de derechos humanos, género y políticas públicas;
+I. Establecer la vinculación y coordinación con el Instituto Veracruzano de las Mujeres para transversalizar la perspectiva de género en la administración pública municipal, a través de la asesoría, orientación y capacitación en materia de derechos humanos, género y políticas públicas;
 
-Impulsar la elaboración de un diagnóstico integral de la situación de las mujeres y los hombres, con la participación de la sociedad civil e instituciones académicas, públicas y privadas, con el fin de identificar la desigualdad e inequidad y establecer políticas municipales para su erradicación;
+II. Impulsar la elaboración de un diagnóstico integral de la situación de las mujeres y los hombres, con la participación de la sociedad civil e instituciones académicas, públicas y privadas, con el fin de identificar la desigualdad e inequidad y establecer políticas municipales para su erradicación;
 
-Participar en la elaboración del Plan Municipal de Desarrollo, incorporando la perspectiva de igualdad de género e interculturalidad, en coordinación con la comisión edilicia para la Igualdad de Género.
+III. Participar en la elaboración del Plan Municipal de Desarrollo, incorporando la perspectiva de igualdad de género e interculturalidad, en coordinación con la comisión edilicia para la Igualdad de Género.
 
-Promover y participar en la elaboración del presupuesto de egresos del municipio con perspectiva de género, en coordinación con la Tesorería, el Órgano de Control Interno y los diversos niveles y áreas de la administración pública municipal, incorporando la asignación de recursos para el cumplimiento, en el ámbito de su competencia, de las políticas de igualdad y una vida libre de violencia;
+IV. Promover y participar en la elaboración del presupuesto de egresos del municipio con perspectiva de género, en coordinación con la Tesorería, el Órgano de Control Interno y los diversos niveles y áreas de la administración pública municipal, incorporando la asignación de recursos para el cumplimiento, en el ámbito de su competencia, de las políticas de igualdad y una vida libre de violencia;
 
-Promover y coadyuvar en la elaboración del Programa Municipal para la igualdad entre mujeres y hombres y una vida libre de violencia en coordinación con integrantes del Sistema Municipal para la Igualdad entre Mujeres y Hombres y una vida libre de violencia, en concordancia con las políticas nacional y estatal para la igualdad y no discriminación;
+V. Promover y coadyuvar en la elaboración del Programa Municipal para la igualdad entre mujeres y hombres y una vida libre de violencia en coordinación con integrantes del Sistema Municipal para la Igualdad entre Mujeres y Hombres y una vida libre de violencia, en concordancia con las políticas nacional y estatal para la igualdad y no discriminación;
 
-Impulsar la implementación de acciones, proyectos y políticas públicas municipales con perspectiva de género enfocadas a la igualdad sustantiva entre mujeres y hombres y a una vida libre de violencia;
+VI. Impulsar la implementación de acciones, proyectos y políticas públicas municipales con perspectiva de género enfocadas a la igualdad sustantiva entre mujeres y hombres y a una vida libre de violencia;
 
-Impulsar la armonización legislativa, bajo el principio de igualdad y no discriminación, de los instrumentos jurídicos normativos que rigen las funciones del Ayuntamiento, en coordinación con las áreas municipales competentes y personas expertas en la materia;
+VII. Impulsar la armonización legislativa, bajo el principio de igualdad y no discriminación, de los instrumentos jurídicos normativos que rigen las funciones del Ayuntamiento, en coordinación con las áreas municipales competentes y personas expertas en la materia;
 
-Brindar atención, orientación y asesoría a las mujeres en materia de derechos humanos y una vida libre de violencia para mejorar su condición social y su participación en todos los órdenes y ámbitos de la vida;
+VIII. Brindar atención, orientación y asesoría a las mujeres en materia de derechos humanos y una vida libre de violencia para mejorar su condición social y su participación en todos los órdenes y ámbitos de la vida;
 
-Promover la cultura de la denuncia ciudadana ante las autoridades competentes, en caso de violación a los derechos humanos de las mujeres;
+IX. Promover la cultura de la denuncia ciudadana ante las autoridades competentes, en caso de violación a los derechos humanos de las mujeres;
 
-Promover la capacitación permanente del funcionariado público municipal, así como de los sectores social y privado, en materia de derechos humanos y políticas públicas con perspectiva de género;
+X. Promover la capacitación permanente del funcionariado público municipal, así como de los sectores social y privado, en materia de derechos humanos y políticas públicas con perspectiva de género;
 
-Establecer la coordinación con instancias federales, estatales y municipales para el desarrollo de programas y proyectos encaminados a promover el desarrollo y la participación de las mujeres en el ámbito social, económico, político y cultural;
+XI. Establecer la coordinación con instancias federales, estatales y municipales para el desarrollo de programas y proyectos encaminados a promover el desarrollo y la participación de las mujeres en el ámbito social, económico, político y cultural;
 
-Celebrar y suscribir convenios o acuerdos de colaboración, previa aprobación de su Órgano de Gobierno, con el sector público, privado y social, para el desarrollo de acciones, programas y proyectos enfocados a lograr la igualdad sustantiva entre mujeres y hombres;
+XII. Celebrar y suscribir convenios o acuerdos de colaboración, previa aprobación de su Órgano de Gobierno, con el sector público, privado y social, para el desarrollo de acciones, programas y proyectos enfocados a lograr la igualdad sustantiva entre mujeres y hombres;
 
-Gestionar ante las diversas entidades o instituciones del sector público, privado y/o social del municipio, acciones de combate a la pobreza y contra la exclusión de las mujeres, especialmente las del medio rural e indígena, en situación de discapacidad, con VIH y las que se encuentren en alguna otra condición de vulnerabilidad;
+XIII. Gestionar ante las diversas entidades o instituciones del sector público, privado y/o social del municipio, acciones de combate a la pobreza y contra la exclusión de las mujeres, especialmente las del medio rural e indígena, en situación de discapacidad, con VIH y las que se encuentren en alguna otra condición de vulnerabilidad;
 
-Fomentar el respeto a los derechos humanos de las mujeres, la igualdad y una vida libre de violencia a través de congresos, foros, talleres, conferencias sobre la condición y posición de las mujeres, tanto en el ámbito público como privado, dirigidos a funcionariado público municipal y sociedad en general;
+XIV. Fomentar el respeto a los derechos humanos de las mujeres, la igualdad y una vida libre de violencia a través de congresos, foros, talleres, conferencias sobre la condición y posición de las mujeres, tanto en el ámbito público como privado, dirigidos a funcionariado público municipal y sociedad en general;
 
-Impulsar la investigación con perspectiva de género, sobre las diferentes problemáticas que enfrentan las mujeres;
+XV. Impulsar la investigación con perspectiva de género, sobre las diferentes problemáticas que enfrentan las mujeres;
 
-Promover los derechos humanos de las mujeres y los principios que construyan una cultura de igualdad sustantiva entre mujeres y hombres, para erradicar la violencia de género contra las mujeres, a través de los diferentes medios de comunicación: radio, televisión, internet, periódicos, además de audiovisuales, carteles, folletos, entre otros;
+XVI. Promover los derechos humanos de las mujeres y los principios que construyan una cultura de igualdad sustantiva entre mujeres y hombres, para erradicar la violencia de género contra las mujeres, a través de los diferentes medios de comunicación: radio, televisión, internet, periódicos, además de audiovisuales, carteles, folletos, entre otros;
 
-Elaborar su Programa Anual de Trabajo para promover la institucionalización de la perspectiva de género en las políticas públicas municipales;
+XVII. Elaborar su Programa Anual de Trabajo para promover la institucionalización de la perspectiva de género en las políticas públicas municipales;
 
-Presentar un informe anual de actividades ante su Órgano de Gobierno y remitir copia al Instituto Veracruzano de las Mujeres; y
+XVIII. Presentar un informe anual de actividades ante su Órgano de Gobierno y remitir copia al Instituto Veracruzano de las Mujeres; y
 
-Las demás que resulten de la legislación aplicable. Para el cumplimiento de su objeto, el Instituto Municipal de las Mujeres contará al menos con la siguiente estructura orgánica:
+XIX. Las demás que resulten de la legislación aplicable. Para el cumplimiento de su objeto, el Instituto Municipal de las Mujeres contará al menos con la siguiente estructura orgánica:
 
-Dirección General
+a) Dirección General
 
-Área administrativa.
+b) Área administrativa.
 
-Área jurídica.
+c) Área jurídica.
 
-Área psicológica
+d) Área psicológica
 
-Área de trabajo social.
+e) Área de trabajo social.
 
 A fin de promover el quehacer gubernamental con enfoque basado en derechos humanos (EBDH), en la perspectiva de género (PEG) e interculturalidad, las titulares de cada área, incluida la dirección general, deberán contar preferentemente, con título y cédula profesional.
 
@@ -2435,11 +2466,11 @@ A fin de promover el quehacer gubernamental con enfoque basado en derechos human
 
 Son empresas de participación municipal las que, además de lo dispuesto por esta ley y demás disposiciones aplicables, satisfagan alguno de los requisitos siguientes:
 
-Que el Gobierno Municipal, uno o más organismos descentralizados u otras empresas de participación municipal, considerados conjunta o separadamente, aporten o sean propietarios del cincuenta y uno por ciento o más del capital social;
+I. Que el Gobierno Municipal, uno o más organismos descentralizados u otras empresas de participación municipal, considerados conjunta o separadamente, aporten o sean propietarios del cincuenta y uno por ciento o más del capital social;
 
-Que en la constitución de su capital se hagan figurar acciones de serie especial, que sólo puedan ser suscritas por el Gobierno Municipal; y
+II. Que en la constitución de su capital se hagan figurar acciones de serie especial, que sólo puedan ser suscritas por el Gobierno Municipal; y
 
-Que al Gobierno Municipal corresponda la facultad de nombrar a la mayoría de los miembros del Consejo de Administración, Junta Directiva u Órgano de Gobierno, así como designar al Presidente, al Director, al Gerente o que el Gobierno municipal tenga facultades para vetar los acuerdos de la Asamblea General de Accionistas del Consejo de Administración o de la Junta Directiva u Órgano de Gobierno equivalente.
+III. Que al Gobierno Municipal corresponda la facultad de nombrar a la mayoría de los miembros del Consejo de Administración, Junta Directiva u Órgano de Gobierno, así como designar al Presidente, al Director, al Gerente o que el Gobierno municipal tenga facultades para vetar los acuerdos de la Asamblea General de Accionistas del Consejo de Administración o de la Junta Directiva u Órgano de Gobierno equivalente.
 
 ###### Artículo 83.
 
@@ -2477,21 +2508,21 @@ Los comités técnicos y los Directores Generales de los fideicomisos públicos 
 
 El Ayuntamiento, a través de la Tesorería Municipal, quien será el fideicomitente único del Gobierno Municipal, y en unión del Síndico, cuidará que los contratos mediante los cuales se constituyan los fideicomisos públicos contengan:
 
-Disposiciones que precisen los derechos y acciones que corresponda ejercer al fiduciario sobre los bienes fideicomitidos;
+I. Disposiciones que precisen los derechos y acciones que corresponda ejercer al fiduciario sobre los bienes fideicomitidos;
 
-Las instituciones que establezca o que se deriven de derechos de fideicomisarios;
+II. Las instituciones que establezca o que se deriven de derechos de fideicomisarios;
 
-Los derechos que el fideicomitente se reserve y las atribuciones que fije en su caso al Comité Técnico, el cual deberá existir obligadamente en los fideicomisos a que se refiere el artículo anterior;
+III. Los derechos que el fideicomitente se reserve y las atribuciones que fije en su caso al Comité Técnico, el cual deberá existir obligadamente en los fideicomisos a que se refiere el artículo anterior;
 
-La facultad expresa del Ayuntamiento de revocarlos, en su caso, sin perjuicio de los derechos que correspondan a los fideicomisarios, salvo que se trate de fideicomisos constituidos por mandato de la ley o que la naturaleza de sus fines no lo permita;
+IV. La facultad expresa del Ayuntamiento de revocarlos, en su caso, sin perjuicio de los derechos que correspondan a los fideicomisarios, salvo que se trate de fideicomisos constituidos por mandato de la ley o que la naturaleza de sus fines no lo permita;
 
-Las facultades especiales que en su caso se otorguen al Comité Técnico, indicando cuales asuntos requieren de la aprobación del mismo para el ejercicio de acciones y derechos que correspondan al fiduciario, entendiéndose que las facultades del citado cuerpo colegiado constituyen limitaciones para la institución fiduciaria;
+V. Las facultades especiales que en su caso se otorguen al Comité Técnico, indicando cuales asuntos requieren de la aprobación del mismo para el ejercicio de acciones y derechos que correspondan al fiduciario, entendiéndose que las facultades del citado cuerpo colegiado constituyen limitaciones para la institución fiduciaria;
 
-Disposiciones para la realización de actos urgentes cuya omisión pueda causar notorio perjuicio al fideicomiso, cuando no sea posible reunir al Comité Técnico, previa consulta del Tesorero Municipal al Ayuntamiento y con autorización de éste;
+VI. Disposiciones para la realización de actos urgentes cuya omisión pueda causar notorio perjuicio al fideicomiso, cuando no sea posible reunir al Comité Técnico, previa consulta del Tesorero Municipal al Ayuntamiento y con autorización de éste;
 
-Las estipulaciones que se deriven de la naturaleza específica del fideicomiso de que se trate y que sean necesarias para garantizar los recursos de la Administración Pública Municipal, de conformidad con lo señalado por esta ley y demás disposiciones aplicables; y
+VII. Las estipulaciones que se deriven de la naturaleza específica del fideicomiso de que se trate y que sean necesarias para garantizar los recursos de la Administración Pública Municipal, de conformidad con lo señalado por esta ley y demás disposiciones aplicables; y
 
-La determinación de su estructura administrativa.
+VIII. La determinación de su estructura administrativa.
 
 ###### Artículo 90.
 
@@ -2501,13 +2532,13 @@ Las instituciones fiduciarias, a través del delegado fiduciario general, dentro
 
 La institución fiduciaria tendrá las obligaciones siguientes:
 
-Realizar y celebrar, por instrucción del Comité Técnico, los actos, contratos y convenios de los que resulten derechos y obligaciones para el fideicomiso;
+I. Realizar y celebrar, por instrucción del Comité Técnico, los actos, contratos y convenios de los que resulten derechos y obligaciones para el fideicomiso;
 
-Informar al fideicomitente y al Comité Técnico acerca de la ejecución de los acuerdos;
+II. Informar al fideicomitente y al Comité Técnico acerca de la ejecución de los acuerdos;
 
-Presentar al fideicomitente y al Comité Técnico la información contable requerida para precisar la situación financiera del fideicomiso; y
+III. Presentar al fideicomitente y al Comité Técnico la información contable requerida para precisar la situación financiera del fideicomiso; y
 
-Cumplir con los demás requerimientos que se fijen de común acuerdo con el fideicomitente y el Comité Técnico.
+IV. Cumplir con los demás requerimientos que se fijen de común acuerdo con el fideicomitente y el Comité Técnico.
 
 ### Título CUARTO · DE LAS FUNCIONES Y SERVICIOS PÚBLICOS MUNICIPALES, CONCESIONES, CONTRIBUCIÓN PARA OBRAS PÚBLICAS Y CONVENIOS
 
@@ -2533,17 +2564,17 @@ Cuando se trate del cobro de cuotas o tarifas por concepto de servicios de agua 
 
 *REFORMADA, G.O. 23 DE NOVIEMBRE DE 2017*
 
-Que se compruebe de manera fehaciente la calidad de pensionista o, en su caso, el fallecimiento de éstos y la relación matrimonial o concubinaria legalmente reconocida; de la misma forma, los adultos mayores de sesenta y cinco años deberán acreditarse con la credencial de elector vigente y las personas con discapacidad física, intelectual, o sensorial con el documento que al efecto expida el Instituto Mexicano del Seguro Social, el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado o la Secretaría de Salud del Estado de Veracruz;
+I. Que se compruebe de manera fehaciente la calidad de pensionista o, en su caso, el fallecimiento de éstos y la relación matrimonial o concubinaria legalmente reconocida; de la misma forma, los adultos mayores de sesenta y cinco años deberán acreditarse con la credencial de elector vigente y las personas con discapacidad física, intelectual, o sensorial con el documento que al efecto expida el Instituto Mexicano del Seguro Social, el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado o la Secretaría de Salud del Estado de Veracruz;
 
-Que se encuentren al corriente en sus pagos;
+II. Que se encuentren al corriente en sus pagos;
 
-Que el pago se realice en forma anual o mensual; y
+III. Que el pago se realice en forma anual o mensual; y
 
-Que se trate de la casa habitación del beneficiario.
+IV. Que se trate de la casa habitación del beneficiario.
 
 *ADICIONADA, G.O. 23 DE NOVIEMBRE DE 2017*
 
-Que se acredite por la Autoridad Administrativa que la persona con discapacidad, habita en el domicilio.
+V. Que se acredite por la Autoridad Administrativa que la persona con discapacidad, habita en el domicilio.
 
 Por ningún motivo se extenderá este beneficio a más de un inmueble por persona y, en todo caso, corresponderá al Ayuntamiento, concesionario u organismo prestador del servicio, establecer con claridad los mecanismos o documentos con las que deban satisfacer los requisitos exigidos. Este beneficio se otorgará aún cuando el servicio sea concesionado.
 
@@ -2561,21 +2592,21 @@ El Congreso del Estado y la Diputación Permanente podrán autorizar a los Ayunt
 
 Las concesiones para prestar servicios públicos municipales deberán sujetarse a las bases siguientes:
 
-La determinación del Ayuntamiento sobre la imposibilidad de prestar por sí mismo el servicio o la conveniencia de concesionarlo o la imposibilidad de que el Estado lo atienda, deberá hacerse del dominio público;
+I. La determinación del Ayuntamiento sobre la imposibilidad de prestar por sí mismo el servicio o la conveniencia de concesionarlo o la imposibilidad de que el Estado lo atienda, deberá hacerse del dominio público;
 
-Que el interesado en obtenerla formule la solicitud respectiva cubriendo los gastos que demanden los estudios correspondientes;
+II. Que el interesado en obtenerla formule la solicitud respectiva cubriendo los gastos que demanden los estudios correspondientes;
 
-Determinación del régimen a que deberán estar sometidas las concesiones, limitando el término de las mismas, que no excederá de quince años, así como las causas de extinción y la forma de vigilancia en la prestación del servicio. Se exceptúa de la disposición anterior la concesión del servicio público de panteones, así como cualquier otra que el Congreso del Estado o la Diputación Permanente, en su caso, considere pertinente bien por el interés social de la concesión o porque su otorgamiento por mayor tiempo beneficie al Ayuntamiento;
+III. Determinación del régimen a que deberán estar sometidas las concesiones, limitando el término de las mismas, que no excederá de quince años, así como las causas de extinción y la forma de vigilancia en la prestación del servicio. Se exceptúa de la disposición anterior la concesión del servicio público de panteones, así como cualquier otra que el Congreso del Estado o la Diputación Permanente, en su caso, considere pertinente bien por el interés social de la concesión o porque su otorgamiento por mayor tiempo beneficie al Ayuntamiento;
 
-Fijar las condiciones bajo las cuales se garantice la generalidad, uniformidad, continuidad y regularidad del servicio;
+IV. Fijar las condiciones bajo las cuales se garantice la generalidad, uniformidad, continuidad y regularidad del servicio;
 
-Determinación de las condiciones y formas en que el concesionario deberá otorgar las garantías para responder de la prestación del servicio en los términos de la concesión, esta ley y demás disposiciones aplicables;
+V. Determinación de las condiciones y formas en que el concesionario deberá otorgar las garantías para responder de la prestación del servicio en los términos de la concesión, esta ley y demás disposiciones aplicables;
 
-Señalar el procedimiento que deberá tramitarse y los medios de impugnación que podrán interponerse, en aquellos casos en que resulten afectados los derechos de los usuarios del servicio concesionado; y
+VI. Señalar el procedimiento que deberá tramitarse y los medios de impugnación que podrán interponerse, en aquellos casos en que resulten afectados los derechos de los usuarios del servicio concesionado; y
 
 *REFORMADA, G.O. 9 DE NOVIEMBRE DE 2016*
 
-La aprobación del Ayuntamiento, escuchando la opinión de los Agentes, Subagentes Municipales, así como de los Jefes de Manzana y el Comisario Municipal.
+VII. La aprobación del Ayuntamiento, escuchando la opinión de los Agentes, Subagentes Municipales, así como de los Jefes de Manzana y el Comisario Municipal.
 
 ###### Artículo 96 ter.
 
@@ -2583,103 +2614,103 @@ La aprobación del Ayuntamiento, escuchando la opinión de los Agentes, Subagent
 
 Las concesiones para usar, explotar y aprovechar bienes de dominio público municipal deberán sujetarse a las bases siguientes:
 
-No crearán derechos reales a favor de los particulares, a quienes únicamente les conferirán frente a la administración municipal, y sin perjuicio de terceros, el derecho de realizar los usos, aprovechamientos y explotaciones que se establezcan en el título de concesión;
+I. No crearán derechos reales a favor de los particulares, a quienes únicamente les conferirán frente a la administración municipal, y sin perjuicio de terceros, el derecho de realizar los usos, aprovechamientos y explotaciones que se establezcan en el título de concesión;
 
-Sólo podrán ser otorgadas a favor de individuos mexicanos o de sociedades constituidas conforme a las leyes del país con cláusula de exclusión de extranjeros;
+II. Sólo podrán ser otorgadas a favor de individuos mexicanos o de sociedades constituidas conforme a las leyes del país con cláusula de exclusión de extranjeros;
 
-Los interesados en obtener una concesión para usar, explotar y aprovechar bienes de dominio público municipal presentarán solicitud al Ayuntamiento respectivo, acompañándola de los estudios que soporten la viabilidad técnica y financiera del proyecto, así como los beneficios sociales o económicos que la concesión signifique para el municipio de que se trate y los elementos que acrediten su capacidad para explotar la concesión. Los Ayuntamientos podrán solicitar que tales estudios sean ampliados en la medida que consideren necesaria y a costa de los interesados, así como requerir a estos últimos cualquier documentación relacionada con su organización, funcionamiento, personalidad, experiencia y capacidad técnica o financiera;
+III. Los interesados en obtener una concesión para usar, explotar y aprovechar bienes de dominio público municipal presentarán solicitud al Ayuntamiento respectivo, acompañándola de los estudios que soporten la viabilidad técnica y financiera del proyecto, así como los beneficios sociales o económicos que la concesión signifique para el municipio de que se trate y los elementos que acrediten su capacidad para explotar la concesión. Los Ayuntamientos podrán solicitar que tales estudios sean ampliados en la medida que consideren necesaria y a costa de los interesados, así como requerir a estos últimos cualquier documentación relacionada con su organización, funcionamiento, personalidad, experiencia y capacidad técnica o financiera;
 
-Los Ayuntamientos tendrán plena discreción para negar u otorgar la concesión solicitada, en este último caso, previa obtención de las autorizaciones y cumplimiento de los requisitos aplicables, pero evitarán el acaparamiento o concentración de concesiones municipales en una sola persona;
+IV. Los Ayuntamientos tendrán plena discreción para negar u otorgar la concesión solicitada, en este último caso, previa obtención de las autorizaciones y cumplimiento de los requisitos aplicables, pero evitarán el acaparamiento o concentración de concesiones municipales en una sola persona;
 
-Antes de pedir al Congreso o a la Diputación Permanente del Estado su autorización para otorgar la concesión de que se trate, los Ayuntamientos deberán haber publicado por, cuando menos, quince días naturales consecutivos, en la tabla de avisos del municipio correspondiente, una copia de la solicitud a que se refiere la fracción III de este artículo. Durante ese plazo, los terceros que consideren que pudieran resultar afectados sus derechos podrán acudir al Ayuntamiento a manifestar lo que les convenga;
+V. Antes de pedir al Congreso o a la Diputación Permanente del Estado su autorización para otorgar la concesión de que se trate, los Ayuntamientos deberán haber publicado por, cuando menos, quince días naturales consecutivos, en la tabla de avisos del municipio correspondiente, una copia de la solicitud a que se refiere la fracción III de este artículo. Durante ese plazo, los terceros que consideren que pudieran resultar afectados sus derechos podrán acudir al Ayuntamiento a manifestar lo que les convenga;
 
-Las solicitudes de autorización que sean presentadas al Congreso o la Diputación Permanente del Estado por parte de los Ayuntamientos deberán señalar, cuando menos:
+VI. Las solicitudes de autorización que sean presentadas al Congreso o la Diputación Permanente del Estado por parte de los Ayuntamientos deberán señalar, cuando menos:
 
-Los bienes del dominio público del municipio que serán materia de la concesión;
+a) Los bienes del dominio público del municipio que serán materia de la concesión;
 
-La forma en que el particular podrá usar, explotar y aprovechar los bienes concesionados;
+b) La forma en que el particular podrá usar, explotar y aprovechar los bienes concesionados;
 
-Los beneficios sociales o económicos que el municipio de que se trate pretenda obtener mediante la concesión;
+c) Los beneficios sociales o económicos que el municipio de que se trate pretenda obtener mediante la concesión;
 
-Las cargas que deberá cumplir el particular, en su caso, y el monto de las inversiones presupuestadas a cargo del mismo;
+d) Las cargas que deberá cumplir el particular, en su caso, y el monto de las inversiones presupuestadas a cargo del mismo;
 
-El plazo de la concesión, mismo que será fijado estimando el tiempo requerido para que el particular amortice sus inversiones y obtenga una utilidad razonable, sin que el plazo original de la concesión pueda exceder de treinta años; y
+e) El plazo de la concesión, mismo que será fijado estimando el tiempo requerido para que el particular amortice sus inversiones y obtenga una utilidad razonable, sin que el plazo original de la concesión pueda exceder de treinta años; y
 
-En su caso, los servicios inherentes, auxiliares o complementarios de la concesión que podrán ser prestados por el particular, y las cuotas o tarifas autorizadas;
+f) En su caso, los servicios inherentes, auxiliares o complementarios de la concesión que podrán ser prestados por el particular, y las cuotas o tarifas autorizadas;
 
-Además de los puntos mencionados en la fracción V de este artículo, los Ayuntamientos podrán establecer en los títulos de concesión:
+VII. Además de los puntos mencionados en la fracción V de este artículo, los Ayuntamientos podrán establecer en los títulos de concesión:
 
-Que el particular quede obligado a cubrirle al municipio contraprestaciones periódicas durante la vigencia de la concesión;
+a) Que el particular quede obligado a cubrirle al municipio contraprestaciones periódicas durante la vigencia de la concesión;
 
-Que el particular quede obligado a garantizarle al municipio el cumplimiento de las obligaciones a su cargo derivadas de la concesión;
+b) Que el particular quede obligado a garantizarle al municipio el cumplimiento de las obligaciones a su cargo derivadas de la concesión;
 
-La forma, términos y condiciones en que el particular ejercerá los derechos y cumplirá las obligaciones derivadas de la concesión, así como, en su caso, los plazos de cura de que gozará el particular para subsanar incumplimientos;
+c) La forma, términos y condiciones en que el particular ejercerá los derechos y cumplirá las obligaciones derivadas de la concesión, así como, en su caso, los plazos de cura de que gozará el particular para subsanar incumplimientos;
 
-Las medidas que podrá adoptar el Ayuntamiento para vigilar el cumplimiento de las cargas del particular durante la vigencia de la concesión, así como los procedimientos aplicables, en caso de revocación, para que el concesionario presente las aclaraciones, defensas, pruebas y alegatos que estime convenientes; y
+d) Las medidas que podrá adoptar el Ayuntamiento para vigilar el cumplimiento de las cargas del particular durante la vigencia de la concesión, así como los procedimientos aplicables, en caso de revocación, para que el concesionario presente las aclaraciones, defensas, pruebas y alegatos que estime convenientes; y
 
-Las fórmulas y procedimientos a seguir para fijar la indemnización que, en su caso, corresponda al particular si termina anticipadamente el plazo de vigencia de la concesión;
+e) Las fórmulas y procedimientos a seguir para fijar la indemnización que, en su caso, corresponda al particular si termina anticipadamente el plazo de vigencia de la concesión;
 
-Las concesiones sobre bienes de dominio público municipal podrán prorrogarse a petición del concesionario, siempre y cuando:
+VIII. Las concesiones sobre bienes de dominio público municipal podrán prorrogarse a petición del concesionario, siempre y cuando:
 
-El tiempo de la prórroga no sea mayor que el plazo original de la concesión, en el entendido que si se dan dos o más prórrogas, éstas, consideradas en su conjunto, no deberán sumar un plazo mayor que el plazo original de la concesión;
+a) El tiempo de la prórroga no sea mayor que el plazo original de la concesión, en el entendido que si se dan dos o más prórrogas, éstas, consideradas en su conjunto, no deberán sumar un plazo mayor que el plazo original de la concesión;
 
-El concesionario esté en cumplimiento de las obligaciones a su cargo derivadas de la concesión; y
+b) El concesionario esté en cumplimiento de las obligaciones a su cargo derivadas de la concesión; y
 
-El Ayuntamiento permanezca obteniendo beneficios económicos o sociales para el municipio durante las prórrogas de la concesión.
+c) El Ayuntamiento permanezca obteniendo beneficios económicos o sociales para el municipio durante las prórrogas de la concesión.
 
 Para prorrogar el plazo de vigencia de la concesión se requerirá autorización previa del Congreso o la Diputación Permanente del Estado, a menos que su autorización haya previsto la posibilidad de extender el plazo de la concesión y establecido los requisitos aplicables al efecto;
 
-Las concesiones terminarán su vigencia en los casos siguientes:
+IX. Las concesiones terminarán su vigencia en los casos siguientes:
 
-Si vence el plazo por el cual fueron conferidas;
+a) Si vence el plazo por el cual fueron conferidas;
 
-Si el Ayuntamiento decreta su rescate por causa de utilidad pública y cubre la indemnización que proceda;
+b) Si el Ayuntamiento decreta su rescate por causa de utilidad pública y cubre la indemnización que proceda;
 
-Si el Ayuntamiento acuerda revocar la concesión en términos de la fracción IX de este artículo;
+c) Si el Ayuntamiento acuerda revocar la concesión en términos de la fracción IX de este artículo;
 
-Si desaparece el bien objeto de la concesión; y
+d) Si desaparece el bien objeto de la concesión; y
 
-En los demás supuestos que, en su caso, se prevean en los títulos de concesión.
+e) En los demás supuestos que, en su caso, se prevean en los títulos de concesión.
 
 Al término de la concesión los bienes materia de la misma, incluyendo sus mejoras y accesiones, revertirán de pleno derecho al control y administración del Ayuntamiento. En los casos que conforme al título de concesión proceda el pago de una indemnización al particular, la reversión surtirá sus efectos, y el particular tendrá obligación de entregar los bienes al Ayuntamiento, una vez que haya sido pagada la indemnización respectiva.
 
-Los Ayuntamientos podrán revocar las concesiones antes de su vencimiento en cualquiera de los casos siguientes:
+X. Los Ayuntamientos podrán revocar las concesiones antes de su vencimiento en cualquiera de los casos siguientes:
 
-Si el concesionario cambia de nacionalidad o es declarado en quiebra;
+a) Si el concesionario cambia de nacionalidad o es declarado en quiebra;
 
-Si el concesionario incumple sin causa justificada las obligaciones a su cargo y no subsana el incumplimiento de que se trate dentro de los plazos de cura establecidos en el título de concesión;
+b) Si el concesionario incumple sin causa justificada las obligaciones a su cargo y no subsana el incumplimiento de que se trate dentro de los plazos de cura establecidos en el título de concesión;
 
-Si el concesionario abandona la explotación de la concesión y ésta se interrumpe, por causas imputables al propio concesionario, durante más tiempo del límite previsto en el título de concesión; y
+c) Si el concesionario abandona la explotación de la concesión y ésta se interrumpe, por causas imputables al propio concesionario, durante más tiempo del límite previsto en el título de concesión; y
 
-Si el concesionario cede o de cualquier forma transmite o grava a favor de terceros su concesión, o los derechos derivados de ella, sin autorización previa del Ayuntamiento, con excepción de los derechos al cobro de cualesquier cuotas, tarifas e indemnizaciones que correspondan al concesionario con base en la concesión, mismos que tendrá plena libertad de negociar, gravar, fideicomitir y transmitir a favor de terceros. Si, con autorización del Ayuntamiento, las inversiones del concesionario fueran financiadas o refinanciadas parcial o totalmente por terceros y los derechos de cobro a que este párrafo se refiere fueran fideicomitidos o de otra forma comprometidos como garantía o fuente de pago de los financiamientos respectivos, tales derechos de cobro y los flujos de efectivo derivados de los mismos deberán mantenerse afectos a favor de los terceros de que se trate, inclusive en caso de terminación anticipada de la concesión, hasta que sus financiamientos hayan sido totalmente liquidados.
+d) Si el concesionario cede o de cualquier forma transmite o grava a favor de terceros su concesión, o los derechos derivados de ella, sin autorización previa del Ayuntamiento, con excepción de los derechos al cobro de cualesquier cuotas, tarifas e indemnizaciones que correspondan al concesionario con base en la concesión, mismos que tendrá plena libertad de negociar, gravar, fideicomitir y transmitir a favor de terceros. Si, con autorización del Ayuntamiento, las inversiones del concesionario fueran financiadas o refinanciadas parcial o totalmente por terceros y los derechos de cobro a que este párrafo se refiere fueran fideicomitidos o de otra forma comprometidos como garantía o fuente de pago de los financiamientos respectivos, tales derechos de cobro y los flujos de efectivo derivados de los mismos deberán mantenerse afectos a favor de los terceros de que se trate, inclusive en caso de terminación anticipada de la concesión, hasta que sus financiamientos hayan sido totalmente liquidados.
 
 En cualquiera de los casos mencionados el Ayuntamiento podrá acordar la revocación de la concesión siempre y cuando previamente haya dado oportunidad suficiente al concesionario para presentar las aclaraciones, defensas, pruebas y alegatos que estime convenientes;
 
-Las controversias que se susciten sobre interpretación y cumplimiento de las concesiones para usar, explotar y aprovechar bienes del dominio público del municipio, y toda clase de contratos relacionados con estas últimas, se decidirán con base en los ordenamientos siguientes, en el orden de prioridad que se indica:
+XI. Las controversias que se susciten sobre interpretación y cumplimiento de las concesiones para usar, explotar y aprovechar bienes del dominio público del municipio, y toda clase de contratos relacionados con estas últimas, se decidirán con base en los ordenamientos siguientes, en el orden de prioridad que se indica:
 
-Por los términos de las autorizaciones dadas al Ayuntamiento por el Congreso o la Diputación Permanente del Estado para otorgar las concesiones;
+a) Por los términos de las autorizaciones dadas al Ayuntamiento por el Congreso o la Diputación Permanente del Estado para otorgar las concesiones;
 
-Por los términos mismos de las concesiones y contratos de que se trate;
+b) Por los términos mismos de las concesiones y contratos de que se trate;
 
-A falta de disposiciones aplicables en esta ley, por los preceptos del Código Civil del Estado; y
+c) A falta de disposiciones aplicables en esta ley, por los preceptos del Código Civil del Estado; y
 
-En su defecto, por las disposiciones del Código de Procedimientos Administrativos del Estado de Veracruz de Ignacio de la Llave y las demás leyes municipales y estatales que resulten aplicables.
+d) En su defecto, por las disposiciones del Código de Procedimientos Administrativos del Estado de Veracruz de Ignacio de la Llave y las demás leyes municipales y estatales que resulten aplicables.
 
 ###### Artículo 97.
 
 La extinción de las concesiones de servicios públicos municipales procederá cuando:
 
-Existan quejas razonadas de los usuarios;
+I. Existan quejas razonadas de los usuarios;
 
-Se constate que el servicio se presta en una forma distinta a la concesionada;
+II. Se constate que el servicio se presta en una forma distinta a la concesionada;
 
-No se cumpla con las obligaciones que se deriven de la concesión;
+III. No se cumpla con las obligaciones que se deriven de la concesión;
 
-No se preste el servicio concesionado con generalidad, continuidad, regularidad y uniformidad, a menos que se trate de caso fortuito o de fuerza mayor;
+IV. No se preste el servicio concesionado con generalidad, continuidad, regularidad y uniformidad, a menos que se trate de caso fortuito o de fuerza mayor;
 
-Se constate que el concesionario no conserva los bienes en buen estado o cuando sufran deterioro por su negligencia, con perjuicio de la prestación normal del servicio; y
+V. Se constate que el concesionario no conserva los bienes en buen estado o cuando sufran deterioro por su negligencia, con perjuicio de la prestación normal del servicio; y
 
-No se acaten las disposiciones aplicables.
+VI. No se acaten las disposiciones aplicables.
 
 ###### Artículo 98.
 
@@ -2693,11 +2724,11 @@ La resolución que declare o decrete la extinción de las concesiones se sujetar
 
 Las concesiones de servicios públicos se extinguen por:
 
-Conclusión de su vigencia,
+I. Conclusión de su vigencia,
 
-Falta de realización de la condición o término suspensivo dentro del plazo señalado para tal efecto; y
+II. Falta de realización de la condición o término suspensivo dentro del plazo señalado para tal efecto; y
 
-Rescate, revocación o reversión, según sea el caso, por cuestiones supervenientes de oportunidad o interés público, en términos de las disposiciones aplicables.
+III. Rescate, revocación o reversión, según sea el caso, por cuestiones supervenientes de oportunidad o interés público, en términos de las disposiciones aplicables.
 
 ###### Artículo 100.
 
@@ -2717,49 +2748,49 @@ En caso de extinción de la concesión de servicios públicos municipales, los b
 
 Los propietarios o poseedores de predios, con o sin edificaciones, estarán obligados a contribuir para el costo de las obras públicas municipales que planifiquen o realicen los municipios, en la medida que incrementen el valor e impliquen una mejora específica de esas propiedades o posesiones, siempre que se trate de predios comprendidos en la zona colindante a las obras realizadas, de acuerdo con las reglas siguientes:
 
-Todo habitante del municipio tiene el derecho y obligación de participar activamente en la planeación del desarrollo municipal y se le concede acción de proposición en la formulación de los planes respectivos, de conformidad con las disposiciones reglamentarias aplicables;
+I. Todo habitante del municipio tiene el derecho y obligación de participar activamente en la planeación del desarrollo municipal y se le concede acción de proposición en la formulación de los planes respectivos, de conformidad con las disposiciones reglamentarias aplicables;
 
-Las obras públicas a que se refiere este artículo deberán estar contenidas en los planes municipales de desarrollo urbano, para que las contribuciones de los particulares sean obligatorias;
+II. Las obras públicas a que se refiere este artículo deberán estar contenidas en los planes municipales de desarrollo urbano, para que las contribuciones de los particulares sean obligatorias;
 
-Estarán obligados al pago de estas contribuciones, los propietarios y poseedores de predios ubicados frente a las vías o áreas públicas en que se ejecuten las obras, o se encuentren dentro de la zona de influencia de las mismas. En los casos de copropiedad, el monto de las contribuciones se prorrateará entre los copropietarios;
+III. Estarán obligados al pago de estas contribuciones, los propietarios y poseedores de predios ubicados frente a las vías o áreas públicas en que se ejecuten las obras, o se encuentren dentro de la zona de influencia de las mismas. En los casos de copropiedad, el monto de las contribuciones se prorrateará entre los copropietarios;
 
-El proyecto técnico de la obra se acompañará del que corresponda a los costos, que deberá contener:
+IV. El proyecto técnico de la obra se acompañará del que corresponda a los costos, que deberá contener:
 
-Señalamiento de afectaciones, si las hubiere;
+a) Señalamiento de afectaciones, si las hubiere;
 
-Definición del área de influencia y beneficio específico;
+b) Definición del área de influencia y beneficio específico;
 
-Presupuesto de la obra, incluyendo: las indemnizaciones a las que hubiere lugar; el costo de los estudios y proyectos; el costo de la obra; los incrementos previsibles e imprevistos de costos; los intereses y gastos financieros; y, los demás costos requeridos para la realización del proyecto; y
+c) Presupuesto de la obra, incluyendo: las indemnizaciones a las que hubiere lugar; el costo de los estudios y proyectos; el costo de la obra; los incrementos previsibles e imprevistos de costos; los intereses y gastos financieros; y, los demás costos requeridos para la realización del proyecto; y
 
 *REFORMADO [N. DE E. ADICIONADO], G.O. 21 DE DICIEMBRE DE 2018*
 
-Las áreas y espacios destinados a garantizar la accesibilidad y movilidad de las personas con discapacidad; y
+d) Las áreas y espacios destinados a garantizar la accesibilidad y movilidad de las personas con discapacidad; y
 
 *ADICIONADO [N. DE E. REUBICADO], G.O. 21 DE DICIEMBRE DE 2018*
 
-Programa de la obra.
+e) Programa de la obra.
 
-El proyecto se pondrá por quince días hábiles en la tabla de avisos del Ayuntamiento, a la vista de los propietarios o poseedores de predios afectados por la obra comprendidos en el área de influencia, con los datos relativos a la afectación del inmueble, al importe de la indemnización, forma de financiamiento y crédito fiscal correspondiente, haciendo saber a los interesados, en vía de notificación, que tienen derecho a hacer las observaciones que consideren pertinentes;
+V. El proyecto se pondrá por quince días hábiles en la tabla de avisos del Ayuntamiento, a la vista de los propietarios o poseedores de predios afectados por la obra comprendidos en el área de influencia, con los datos relativos a la afectación del inmueble, al importe de la indemnización, forma de financiamiento y crédito fiscal correspondiente, haciendo saber a los interesados, en vía de notificación, que tienen derecho a hacer las observaciones que consideren pertinentes;
 
-La notificación a que se refiere la fracción anterior deberá ajustarse a las disposiciones de esta ley y al Código de la materia, la que deberá al menos contener:
+VI. La notificación a que se refiere la fracción anterior deberá ajustarse a las disposiciones de esta ley y al Código de la materia, la que deberá al menos contener:
 
-Una breve descripción de la obra de urbanización;
+a) Una breve descripción de la obra de urbanización;
 
-El costo de la obra que va a derramarse entre los propietarios o poseedores de los predios ubicados en el área de influencia; y
+b) El costo de la obra que va a derramarse entre los propietarios o poseedores de los predios ubicados en el área de influencia; y
 
-La contribución que deberá cubrir cada interesado y la fecha en que debe realizar el pago;
+c) La contribución que deberá cubrir cada interesado y la fecha en que debe realizar el pago;
 
-Aprobado el proyecto por el Ayuntamiento, lo enviará al Congreso del Estado para su estudio y, en su caso, expedición del Decreto respectivo que contendrá las tarifas a las que se sujetará el pago de la contribución;
+VII. Aprobado el proyecto por el Ayuntamiento, lo enviará al Congreso del Estado para su estudio y, en su caso, expedición del Decreto respectivo que contendrá las tarifas a las que se sujetará el pago de la contribución;
 
-El Decreto del Poder Legislativo será publicado en la Gaceta Oficial del Estado y, una vez que entre en vigor, el Presidente Municipal dictará acuerdo ordenando la ejecución de la obra, para lo cual se procederá a la adquisición de los inmuebles que resulten afectados por este motivo;
+VIII. El Decreto del Poder Legislativo será publicado en la Gaceta Oficial del Estado y, una vez que entre en vigor, el Presidente Municipal dictará acuerdo ordenando la ejecución de la obra, para lo cual se procederá a la adquisición de los inmuebles que resulten afectados por este motivo;
 
-Cuando el interesado no transmita en favor del Municipio el o los inmuebles afectados por medio de una operación de compraventa o a través de cualquier otro acto traslativo de dominio, mediante el pago del precio correspondiente, se turnará el expediente al Titular del Ejecutivo, a fin de que se haga la declaratoria específica de utilidad pública, se decrete la expropiación y se ordene la ocupación del o de las áreas necesarias de los inmuebles respectivos, en términos de lo dispuesto por la legislación del Estado;
+IX. Cuando el interesado no transmita en favor del Municipio el o los inmuebles afectados por medio de una operación de compraventa o a través de cualquier otro acto traslativo de dominio, mediante el pago del precio correspondiente, se turnará el expediente al Titular del Ejecutivo, a fin de que se haga la declaratoria específica de utilidad pública, se decrete la expropiación y se ordene la ocupación del o de las áreas necesarias de los inmuebles respectivos, en términos de lo dispuesto por la legislación del Estado;
 
-Para que los bienes a que se refiere este artículo pasen a ser del dominio del municipio respectivo, bastará la celebración de contrato privado ratificado ante Juez municipal o de Primera Instancia. En este caso, el Registro Público de la Propiedad hará las anotaciones marginales y las inscripciones correspondientes;
+X. Para que los bienes a que se refiere este artículo pasen a ser del dominio del municipio respectivo, bastará la celebración de contrato privado ratificado ante Juez municipal o de Primera Instancia. En este caso, el Registro Público de la Propiedad hará las anotaciones marginales y las inscripciones correspondientes;
 
-A partir de la fecha de publicación del Decreto expropiatorio, no deberán realizarse por particulares, construcciones o instalaciones en la zona comprendida en el proyecto respectivo, salvo que lo autorice el Ayuntamiento con aprobación del Congreso del Estado o de la Diputación Permanente en su caso. Esas obras no serán tomadas en cuenta para efectos de indemnización;
+XI. A partir de la fecha de publicación del Decreto expropiatorio, no deberán realizarse por particulares, construcciones o instalaciones en la zona comprendida en el proyecto respectivo, salvo que lo autorice el Ayuntamiento con aprobación del Congreso del Estado o de la Diputación Permanente en su caso. Esas obras no serán tomadas en cuenta para efectos de indemnización;
 
-El costo de las obras se dividirá en partes iguales entre el Municipio y los particulares que resulten beneficiados con las obras realizadas, incluyendo intereses sobre saldos insolutos, señalados por las instituciones bancarias en el momento de generarse. La forma de pago se fijará por el Ayuntamiento con autorización del Congreso del Estado o de la Diputación Permanente.
+XII. El costo de las obras se dividirá en partes iguales entre el Municipio y los particulares que resulten beneficiados con las obras realizadas, incluyendo intereses sobre saldos insolutos, señalados por las instituciones bancarias en el momento de generarse. La forma de pago se fijará por el Ayuntamiento con autorización del Congreso del Estado o de la Diputación Permanente.
 
 #### Capítulo IV · DE LOS CONVENIOS, LA COORDINACIÓN Y LA ASOCIACIÓN MUNICIPAL
 
@@ -2769,23 +2800,23 @@ El costo de las obras se dividirá en partes iguales entre el Municipio y los pa
 
 Los municipios podrán celebrar, previa autorización del Congreso del Estado o de la Diputación Permanente, los siguientes convenios de coordinación o asociación, siempre y cuando generen un beneficio en la prestación de los servicios a los habitantes:
 
-Con municipios de otras entidades federativas, para la más eficaz prestación de los servicios públicos o el mejor ejercicio de las funciones que les correspondan;
+I. Con municipios de otras entidades federativas, para la más eficaz prestación de los servicios públicos o el mejor ejercicio de las funciones que les correspondan;
 
-Con el Estado, para que éste de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de algunos servicios públicos o funciones, o bien se presten o ejerzan coordinadamente por el Estado y el propio municipio. El convenio que se celebre deberá establecer los derechos y obligaciones del Estado y del Municipio para la prestación de servicios públicos;
+II. Con el Estado, para que éste de manera directa o a través del organismo correspondiente, se haga cargo en forma temporal de algunos servicios públicos o funciones, o bien se presten o ejerzan coordinadamente por el Estado y el propio municipio. El convenio que se celebre deberá establecer los derechos y obligaciones del Estado y del Municipio para la prestación de servicios públicos;
 
-Con el Estado o la Federación, para que se hagan cargo de algunas de las funciones relacionadas con la administración y recaudación de las contribuciones y tasas adicionales que aquellos establezcan en su favor;
+III. Con el Estado o la Federación, para que se hagan cargo de algunas de las funciones relacionadas con la administración y recaudación de las contribuciones y tasas adicionales que aquellos establezcan en su favor;
 
-Con el Estado o la Federación, para asumir la ejecución y operación de obras y la prestación de servicios públicos que correspondan a aquellos, cuando el desarrollo económico y social lo hagan necesario;
+IV. Con el Estado o la Federación, para asumir la ejecución y operación de obras y la prestación de servicios públicos que correspondan a aquellos, cuando el desarrollo económico y social lo hagan necesario;
 
-Con el Estado o la Federación, para que éstos asuman la ejecución y operación de obras y la prestación de servicios públicos que corresponda a los municipios, cuando el desarrollo económico y social lo hagan necesario;
+V. Con el Estado o la Federación, para que éstos asuman la ejecución y operación de obras y la prestación de servicios públicos que corresponda a los municipios, cuando el desarrollo económico y social lo hagan necesario;
 
-(DEROGADA, G.O. 29 DE NOVIEMBRE DE 2018)
+VI. (DEROGADA, G.O. 29 DE NOVIEMBRE DE 2018)
 
-(DEROGADA, G.O. 29 DE NOVIEMBRE DE 2018)
+VII. (DEROGADA, G.O. 29 DE NOVIEMBRE DE 2018)
 
-Con el Estado, para que éste asuma actividades o ejerza facultades en la jurisdicción del municipio, ejecutando acciones conjuntas y atribuciones delegadas en materia catastral, como son la elaboración, mantenimiento y actualización del Catastro, dependiendo de la norma, asesoría y supervisión Estatal.
+VIII. Con el Estado, para que éste asuma actividades o ejerza facultades en la jurisdicción del municipio, ejecutando acciones conjuntas y atribuciones delegadas en materia catastral, como son la elaboración, mantenimiento y actualización del Catastro, dependiendo de la norma, asesoría y supervisión Estatal.
 
-(DEROGADA, G.O. 29 DE NOVIEMBRE DE 2018)
+IX. (DEROGADA, G.O. 29 DE NOVIEMBRE DE 2018)
 
 Tratándose de convenios con otros municipios de la entidad, sólo se requerirá el previo acuerdo entre sus respectivos Ayuntamientos, notificándolo al Congreso del Estado o a la Diputación Permanente.
 
@@ -2875,71 +2906,71 @@ Para efectos de la presente ley se consideran servidores públicos municipales a
 
 Los servidores públicos municipales deberán:
 
-Rendir, antes de tomar posesión de su cargo, la protesta de ley bajo la siguiente fórmula: para tomar la protesta, el Presidente Municipal, o el edil que éste designe, dirá: "¿Protestáis guardar y hacer guardar la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política de nuestro Estado, las leyes que de una y otra emanen, y cumplir leal y patrióticamente con los deberes del cargo de...que el Ayuntamiento le ha conferido?". El interrogado contestará: "Sí, protesto". Acto seguido, la misma autoridad que toma la protesta dirá: "Si no lo hiciere así, que el pueblo se lo demande";
+I. Rendir, antes de tomar posesión de su cargo, la protesta de ley bajo la siguiente fórmula: para tomar la protesta, el Presidente Municipal, o el edil que éste designe, dirá: "¿Protestáis guardar y hacer guardar la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política de nuestro Estado, las leyes que de una y otra emanen, y cumplir leal y patrióticamente con los deberes del cargo de...que el Ayuntamiento le ha conferido?". El interrogado contestará: "Sí, protesto". Acto seguido, la misma autoridad que toma la protesta dirá: "Si no lo hiciere así, que el pueblo se lo demande";
 
 *REFORMADA, G.O. 21 DE JULIO DE 2010*
 
-Al tomar posesión de su cargo y al concluirlo, levantarán inventarios de los bienes, así como de los documentos, archivos o expedientes impresos y electrónicos, que reciban o entreguen, según sea el caso, debiendo registrarlos ante el Síndico y dar cuenta de ello al Ayuntamiento;
+II. Al tomar posesión de su cargo y al concluirlo, levantarán inventarios de los bienes, así como de los documentos, archivos o expedientes impresos y electrónicos, que reciban o entreguen, según sea el caso, debiendo registrarlos ante el Síndico y dar cuenta de ello al Ayuntamiento;
 
-Abstenerse de aceptar o desempeñar dos o más cargos de carácter remunerado del Estado, de éste y la Federación, del Estado y el Municipio, o de dos o más municipios, salvo previa autorización del Congreso o la Diputación Permanente. Quedan exceptuados de esta disposición, los Agentes y Subagentes Municipales, así como los empleos del ramo de la enseñanza, las consejerías o representaciones ante órganos colegiados y los de carácter honorífico en asociaciones científicas, literarias o de beneficencia;
+III. Abstenerse de aceptar o desempeñar dos o más cargos de carácter remunerado del Estado, de éste y la Federación, del Estado y el Municipio, o de dos o más municipios, salvo previa autorización del Congreso o la Diputación Permanente. Quedan exceptuados de esta disposición, los Agentes y Subagentes Municipales, así como los empleos del ramo de la enseñanza, las consejerías o representaciones ante órganos colegiados y los de carácter honorífico en asociaciones científicas, literarias o de beneficencia;
 
-Comparecer ante el Ayuntamiento, a convocatoria expresa de éste, por conducto del Presidente Municipal, para dar cuenta del estado que guarda la dependencia o entidad a su cargo; así como cuando se discuta o estudie un negocio concerniente a su respectivo ramo o actividad;
+IV. Comparecer ante el Ayuntamiento, a convocatoria expresa de éste, por conducto del Presidente Municipal, para dar cuenta del estado que guarda la dependencia o entidad a su cargo; así como cuando se discuta o estudie un negocio concerniente a su respectivo ramo o actividad;
 
-Responsabilizarse de la posesión, vigilancia y conservación de los bienes municipales que administren, así como de la correcta aplicación de los recursos que les sean asignados y abstenerse de hacer pago alguno que no éste previsto en el presupuesto autorizado o determinado en las leyes de la materia.
+V. Responsabilizarse de la posesión, vigilancia y conservación de los bienes municipales que administren, así como de la correcta aplicación de los recursos que les sean asignados y abstenerse de hacer pago alguno que no éste previsto en el presupuesto autorizado o determinado en las leyes de la materia.
 
-Caucionar debidamente el manejo de los fondos y valores que administren;
+VI. Caucionar debidamente el manejo de los fondos y valores que administren;
 
-Otorgar, para efectos de la fracción anterior, fianza de compañía legalmente establecida, suficiente a juicio del Ayuntamiento o Concejo Municipal, para garantizar el pago de las responsabilidades en que pudieran incurrir en el desempeño de su encargo.
+VII. Otorgar, para efectos de la fracción anterior, fianza de compañía legalmente establecida, suficiente a juicio del Ayuntamiento o Concejo Municipal, para garantizar el pago de las responsabilidades en que pudieran incurrir en el desempeño de su encargo.
 
-Sujetar sus actos y procedimientos administrativos a lo previsto por esta ley y el Código de la materia;
+VIII. Sujetar sus actos y procedimientos administrativos a lo previsto por esta ley y el Código de la materia;
 
-Cumplir con la máxima diligencia el servicio que le sea encomendado y abstenerse de cualquier acto u omisión que cause la suspensión o deficiencia de dicho servicio o implique abuso o ejercicio indebido de un empleo, cargo o comisión;
+IX. Cumplir con la máxima diligencia el servicio que le sea encomendado y abstenerse de cualquier acto u omisión que cause la suspensión o deficiencia de dicho servicio o implique abuso o ejercicio indebido de un empleo, cargo o comisión;
 
-Formular y ejecutar, en su caso, los planes, programas y presupuestos correspondientes a su competencia, y cumplir las disposiciones legales que determinen el manejo de recursos económicos públicos;
+X. Formular y ejecutar, en su caso, los planes, programas y presupuestos correspondientes a su competencia, y cumplir las disposiciones legales que determinen el manejo de recursos económicos públicos;
 
-Utilizar los recursos que tengan asignados para el desempeño de su empleo, cargo o comisión exclusivamente para los fines a que están afectos;
+XI. Utilizar los recursos que tengan asignados para el desempeño de su empleo, cargo o comisión exclusivamente para los fines a que están afectos;
 
-Guardar estricta reserva respecto de la información confidencial o reservada que tengan bajo su custodia, la que solo deberá utilizarse para los fines a los que se encuentra afecta;
+XII. Guardar estricta reserva respecto de la información confidencial o reservada que tengan bajo su custodia, la que solo deberá utilizarse para los fines a los que se encuentra afecta;
 
-Impedir el uso indebido, sustracción, destrucción, ocultamiento o inutilización de los documentos que tengan bajo su custodia;
+XIII. Impedir el uso indebido, sustracción, destrucción, ocultamiento o inutilización de los documentos que tengan bajo su custodia;
 
-Observar buena conducta en su empleo, cargo o comisión, tratando con respeto, diligencia, imparcialidad y rectitud a las personas con las que tenga relación con motivo de su desempeño;
+XIV. Observar buena conducta en su empleo, cargo o comisión, tratando con respeto, diligencia, imparcialidad y rectitud a las personas con las que tenga relación con motivo de su desempeño;
 
-Observar en la dirección de sus inferiores jerárquicos las debidas reglas del trato y abstenerse de incurrir en agravio, desviación o abuso de autoridad;
+XV. Observar en la dirección de sus inferiores jerárquicos las debidas reglas del trato y abstenerse de incurrir en agravio, desviación o abuso de autoridad;
 
-Observar respeto y subordinación legítima con sus superiores jerárquicos inmediatos o mediatos, cumpliendo las disposiciones que éstos dicten u ordenen en el ejercicio de sus atribuciones;
+XVI. Observar respeto y subordinación legítima con sus superiores jerárquicos inmediatos o mediatos, cumpliendo las disposiciones que éstos dicten u ordenen en el ejercicio de sus atribuciones;
 
-Comunicar por escrito al titular de la dependencia o entidad en la que presten sus servicios, el incumplimiento de las obligaciones establecidas en este artículo o las dudas fundadas que les suscite la procedencia de las órdenes que reciban;
+XVII. Comunicar por escrito al titular de la dependencia o entidad en la que presten sus servicios, el incumplimiento de las obligaciones establecidas en este artículo o las dudas fundadas que les suscite la procedencia de las órdenes que reciban;
 
-Abstenerse de ejercer las funciones de su empleo, cargo o comisión después de haberse separado de él;
+XVIII. Abstenerse de ejercer las funciones de su empleo, cargo o comisión después de haberse separado de él;
 
-Abstenerse de disponer o autorizar a un subordinado a no asistir sin causa justificada a sus labores;
+XIX. Abstenerse de disponer o autorizar a un subordinado a no asistir sin causa justificada a sus labores;
 
-Abstenerse de autorizar la selección, contratación, nombramiento o designación de quien se encuentre inhabilitado por resolución firme de la autoridad competente para ocupar un empleo, cargo o comisión en el servicio público;
+XX. Abstenerse de autorizar la selección, contratación, nombramiento o designación de quien se encuentre inhabilitado por resolución firme de la autoridad competente para ocupar un empleo, cargo o comisión en el servicio público;
 
-Excusarse, en términos de las disposiciones legales aplicables, de intervenir en cualquier forma en la atención, tramitación o resolución de asuntos en los que tenga interés personal, familiar o de negocios, incluyendo aquellos de los que pueda resultar algún beneficio para él, su cónyuge o parientes consanguíneos o por afinidad hasta el cuarto grado, o para terceros con los que tenga relaciones profesionales, laborales o de negocios, o para socios, o sociedades de las que el servidor público o las personas antes referidas formen parte;
+XXI. Excusarse, en términos de las disposiciones legales aplicables, de intervenir en cualquier forma en la atención, tramitación o resolución de asuntos en los que tenga interés personal, familiar o de negocios, incluyendo aquellos de los que pueda resultar algún beneficio para él, su cónyuge o parientes consanguíneos o por afinidad hasta el cuarto grado, o para terceros con los que tenga relaciones profesionales, laborales o de negocios, o para socios, o sociedades de las que el servidor público o las personas antes referidas formen parte;
 
-Informar por escrito al jefe inmediato y en su caso al superior jerárquico, sobre la atención, trámite o resolución de los asuntos a que hace referencia la fracción anterior y que sean de su conocimiento; y observar sus instrucciones por escrito sobre su atención, tramitación y resolución, cuando el servidor público no pueda abstenerse de intervenir en ellos;
+XXII. Informar por escrito al jefe inmediato y en su caso al superior jerárquico, sobre la atención, trámite o resolución de los asuntos a que hace referencia la fracción anterior y que sean de su conocimiento; y observar sus instrucciones por escrito sobre su atención, tramitación y resolución, cuando el servidor público no pueda abstenerse de intervenir en ellos;
 
-Abstenerse, durante el ejercicio de sus funciones de solicitar, aceptar o recibir por sí o por interpósita persona, dinero, objetos mediante enajenación a su favor en precio notoriamente inferior al que el bien de que se trate tenga en el mercado ordinario, o cualquier donación, empleo, cargo o comisión para sí o para las personas a que se refiere la fracción XXI, y que procedan de cualquier persona física o moral cuyas actividades profesionales, comerciales o industriales se encuentren directamente vinculadas, reguladas o supervisadas por el servidor público de que se trate en el desempeño de su empleo, cargo o comisión y que implique intereses en conflicto;
+XXIII. Abstenerse, durante el ejercicio de sus funciones de solicitar, aceptar o recibir por sí o por interpósita persona, dinero, objetos mediante enajenación a su favor en precio notoriamente inferior al que el bien de que se trate tenga en el mercado ordinario, o cualquier donación, empleo, cargo o comisión para sí o para las personas a que se refiere la fracción XXI, y que procedan de cualquier persona física o moral cuyas actividades profesionales, comerciales o industriales se encuentren directamente vinculadas, reguladas o supervisadas por el servidor público de que se trate en el desempeño de su empleo, cargo o comisión y que implique intereses en conflicto;
 
-Desempeñar su empleo, cargo o comisión sin obtener o pretender obtener beneficios adicionales a las contraprestaciones que el Municipio le otorga por el desempeño de su función, sean para él o para las personas a las que se refiere la fracción XXI;
+XXIV. Desempeñar su empleo, cargo o comisión sin obtener o pretender obtener beneficios adicionales a las contraprestaciones que el Municipio le otorga por el desempeño de su función, sean para él o para las personas a las que se refiere la fracción XXI;
 
-Abstenerse de intervenir o participar indebidamente en la selección, nombramiento, designación, contratación, promoción, suspensión, remoción, cese o sanción de cualquier servidor público, cuando tenga interés personal, familiar o de negocios en el caso, o pueda derivar alguna ventaja o beneficios para él o para las personas a las que se refiere la fracción XXI;
+XXV. Abstenerse de intervenir o participar indebidamente en la selección, nombramiento, designación, contratación, promoción, suspensión, remoción, cese o sanción de cualquier servidor público, cuando tenga interés personal, familiar o de negocios en el caso, o pueda derivar alguna ventaja o beneficios para él o para las personas a las que se refiere la fracción XXI;
 
-Presentar, bajo protesta de decir verdad, la declaración de su situación patrimonial, en los términos que señale esta ley y demás disposiciones aplicables. Asimismo, deberán presentar dicha declaración, los demás servidores públicos que determine el Congreso del Estado, mediante disposiciones generales debidamente motivadas y fundadas;
+XXVI. Presentar, bajo protesta de decir verdad, la declaración de su situación patrimonial, en los términos que señale esta ley y demás disposiciones aplicables. Asimismo, deberán presentar dicha declaración, los demás servidores públicos que determine el Congreso del Estado, mediante disposiciones generales debidamente motivadas y fundadas;
 
-Atender con diligencia las instrucciones, requerimientos y resoluciones que reciba del Ayuntamiento o del Presidente Municipal;
+XXVII. Atender con diligencia las instrucciones, requerimientos y resoluciones que reciba del Ayuntamiento o del Presidente Municipal;
 
-Informar al superior jerárquico de todo acto u omisión de los servidores públicos sujetos a su dirección, que pueda implicar inobservancia de las obligaciones a que se refieren las fracciones de este artículo, y en los términos de las normas que al efecto se expidan;
+XXVIII. Informar al superior jerárquico de todo acto u omisión de los servidores públicos sujetos a su dirección, que pueda implicar inobservancia de las obligaciones a que se refieren las fracciones de este artículo, y en los términos de las normas que al efecto se expidan;
 
-Salvaguardar la legalidad, honradez, lealtad, imparcialidad y eficiencia que deben ser observadas en el desempeño de su empleo, cargo o comisión, cuyo incumplimiento dará lugar al procedimiento y a las sanciones que correspondan, según la naturaleza de la infracción en que se incurra, sin perjuicio de sus derechos laborales, según disponga la ley de la materia;
+XXIX. Salvaguardar la legalidad, honradez, lealtad, imparcialidad y eficiencia que deben ser observadas en el desempeño de su empleo, cargo o comisión, cuyo incumplimiento dará lugar al procedimiento y a las sanciones que correspondan, según la naturaleza de la infracción en que se incurra, sin perjuicio de sus derechos laborales, según disponga la ley de la materia;
 
-Abstenerse de cualquier acto u omisión que implique incumplimiento de cualquier disposición jurídica relacionada con el servicio público; y
+XXX. Abstenerse de cualquier acto u omisión que implique incumplimiento de cualquier disposición jurídica relacionada con el servicio público; y
 
 *REFORMADA, G.O. 17 DE FEBRERO DE 2016*
 
-Responsabilizarse por el incumplimiento de las obligaciones que les impongan esta ley, las demás leyes del Estado, así como las leyes federales y los tratados internacionales, conforme a los supuestos y consecuencias previstos en la Constitución Política del Estado, en esta ley y en la ley en materia de responsabilidad de los servidores públicos.
+XXXI. Responsabilizarse por el incumplimiento de las obligaciones que les impongan esta ley, las demás leyes del Estado, así como las leyes federales y los tratados internacionales, conforme a los supuestos y consecuencias previstos en la Constitución Política del Estado, en esta ley y en la ley en materia de responsabilidad de los servidores públicos.
 
 *REFORMADO, G.O. 15 DE FEBRERO DE 2010*
 
@@ -2949,11 +2980,11 @@ Se prohíbe designar, para desempeñar cargos de confianza en el Ayuntamiento, a
 
 Para efectos de la fracción XXVI del artículo anterior, la declaración de situación patrimonial deberá presentarse en los siguientes plazos:
 
-Dentro de los noventa días naturales siguientes a la toma de posesión;
+I. Dentro de los noventa días naturales siguientes a la toma de posesión;
 
-Dentro de los treinta días naturales siguientes a la conclusión del encargo; y
+II. Dentro de los treinta días naturales siguientes a la conclusión del encargo; y
 
-Durante el mes de mayo de cada año deberá presentarse la declaración de situación patrimonial, acompañada, en su caso, de una copia de la declaración anual presentada por personas físicas para los efectos de la Ley del Impuesto Sobre la Renta, salvo que en ese mismo año se hubiese presentado la declaración a que se refiere la fracción I.
+III. Durante el mes de mayo de cada año deberá presentarse la declaración de situación patrimonial, acompañada, en su caso, de una copia de la declaración anual presentada por personas físicas para los efectos de la Ley del Impuesto Sobre la Renta, salvo que en ese mismo año se hubiese presentado la declaración a que se refiere la fracción I.
 
 Si transcurrido el plazo a que hace referencia la fracción I no se hubiese presentado la declaración correspondiente, sin causa justificada, quedará sin efecto el nombramiento respectivo previa declaración del Congreso del Estado. Lo mismo ocurrirá cuando se omita la declaración contemplada en la fracción III. Cuando se trate de los Ediles o sus suplentes, en el caso de que estos sean llamados a asumir el cargo, se requerirá que el Congreso del Estado agote el procedimiento señalado en esta ley, y en ese caso, se considerarán suspendidos de su cargo hasta que se dé la resolución definitiva.
 
@@ -3011,13 +3042,13 @@ El Congreso del Estado, por acuerdo de las dos terceras partes de sus integrante
 
 Son causas graves para que se suspenda o revoque el mandato de los ediles, además de las que señala el artículo 13 de la Ley de Juicio Político y Declaración de Procedencia para el Estado de Veracruz de Ignacio de la Llave, las siguientes:
 
-Faltar a las sesiones del Ayuntamiento, sin causa justificada, por tres veces dentro del período de tres meses, o dejar de desempeñar las atribuciones propias de su encargo;
+I. Faltar a las sesiones del Ayuntamiento, sin causa justificada, por tres veces dentro del período de tres meses, o dejar de desempeñar las atribuciones propias de su encargo;
 
-Dejar de presentarse a las sesiones del Ayuntamiento o al desempeño de sus atribuciones, cuando habiendo solicitado su separación al cargo, el Congreso no haya resuelto sobre la procedencia de ésta;
+II. Dejar de presentarse a las sesiones del Ayuntamiento o al desempeño de sus atribuciones, cuando habiendo solicitado su separación al cargo, el Congreso no haya resuelto sobre la procedencia de ésta;
 
-La comisión de delitos intencionales durante su encargo; o
+III. La comisión de delitos intencionales durante su encargo; o
 
-Los actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia que deben observar en el desempeño de sus atribuciones.
+IV. Los actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia que deben observar en el desempeño de sus atribuciones.
 
 ###### Artículo 126.
 
@@ -3045,19 +3076,19 @@ Son causas graves para que se suspenda un Ayuntamiento:
 
 *REFORMADA, G.O. 8 DE AGOSTO DE 2007*
 
-Que incurran en actos u omisiones que constituyan perjuicio a los intereses públicos fundamentales y a su correcto despacho, en términos de lo establecido por el artículo 125 de esta ley; o
+I. Que incurran en actos u omisiones que constituyan perjuicio a los intereses públicos fundamentales y a su correcto despacho, en términos de lo establecido por el artículo 125 de esta ley; o
 
-Que por cualquier causa, exista falta de propietarios o suplentes y no hubiere el quórum que permita celebrar sesiones.
+II. Que por cualquier causa, exista falta de propietarios o suplentes y no hubiere el quórum que permita celebrar sesiones.
 
 ###### Artículo 130.
 
 Son causas graves para que se declare desaparecido un Ayuntamiento:
 
-Que se haya perdido el orden y la paz pública del Municipio;
+I. Que se haya perdido el orden y la paz pública del Municipio;
 
-Cuando el Ayuntamiento abandone sus funciones; o
+II. Cuando el Ayuntamiento abandone sus funciones; o
 
-La renuncia o separación mayoritaria de los Ediles, declarada procedente por el Congreso del Estado.
+III. La renuncia o separación mayoritaria de los Ediles, declarada procedente por el Congreso del Estado.
 
 #### Capítulo IV · DEL PROCEDIMIENTO PARA LA SUSPENSIÓN Y REVOCACIÓN DEL MANDATO DE LOS MIEMBROS DEL AYUNTAMIENTO Y SUSPENSIÓN DE AYUNTAMIENTOS
 
@@ -3133,9 +3164,9 @@ Si el Congreso del Estado acuerda suspender o revocar el mandato de algún miemb
 
 Toda resolución en la que se declare la suspensión de un Ayuntamiento, además de contener la orden para que se llame a los que lo sustituyan, contendrán las siguientes prevenciones:
 
-La designación de un interventor que reciba todo lo relativo a la administración municipal, se encargue de mantener el orden y la paz pública y atienda los servicios públicos urgentes; y
+I. La designación de un interventor que reciba todo lo relativo a la administración municipal, se encargue de mantener el orden y la paz pública y atienda los servicios públicos urgentes; y
 
-El señalamiento de un plazo no mayor de cinco días, para que se presenten los sustitutos a protestar el cargo y asumir sus funciones.
+II. El señalamiento de un plazo no mayor de cinco días, para que se presenten los sustitutos a protestar el cargo y asumir sus funciones.
 
 Si en el plazo indicado en la fracción II de este artículo no se presentaren los sustitutos, el interventor en un plazo no mayor de veinticuatro horas, comunicará esta circunstancia al Congreso del Estado, para que ésta designe una comisión de tres Diputados, para que investigue y proponga de entre los habitantes, a los que puedan integrar el Concejo Municipal. En este caso, el interventor continuará en funciones.
 
@@ -3171,11 +3202,11 @@ Cuando el planteamiento a que se refiere la fracción XXVIII del artículo 115, 
 
 Son competentes para aplicar las sanciones a que se refiere este Capítulo:
 
-El Ayuntamiento en sesión de Cabildo, cuando se trate de los Ediles, así como de los Agentes o Subagentes Municipales;
+I. El Ayuntamiento en sesión de Cabildo, cuando se trate de los Ediles, así como de los Agentes o Subagentes Municipales;
 
-El Presidente Municipal o el órgano de control interno, cuando se trate de cualquier otro servidor público; y
+II. El Presidente Municipal o el órgano de control interno, cuando se trate de cualquier otro servidor público; y
 
-El Congreso del Estado, cuando se trate de Ediles y la sanción que proceda sea de suspensión, separación del cargo o inhabilitación, conforme a lo dispuesto por esta ley.
+III. El Congreso del Estado, cuando se trate de Ediles y la sanción que proceda sea de suspensión, separación del cargo o inhabilitación, conforme a lo dispuesto por esta ley.
 
 ###### Artículo 152.
 
@@ -3185,17 +3216,17 @@ Los Ayuntamientos deberán dictar reglas de control interno, prevención y proce
 
 Las sanciones por falta administrativa consistirán en:
 
-Apercibimiento privado o público;
+I. Apercibimiento privado o público;
 
-Amonestación privada o pública;
+II. Amonestación privada o pública;
 
-Suspensión;
+III. Suspensión;
 
-Destitución del puesto;
+IV. Destitución del puesto;
 
-Sanción económica, cuando se haya causado un daño patrimonial u obtenido un lucro; o
+V. Sanción económica, cuando se haya causado un daño patrimonial u obtenido un lucro; o
 
-Inhabilitación temporal para desempeñar empleos, cargos o comisiones en el servicio público.
+VI. Inhabilitación temporal para desempeñar empleos, cargos o comisiones en el servicio público.
 
 *REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
@@ -3205,19 +3236,19 @@ Cuando la inhabilitación se imponga como consecuencia de un acto u omisión que
 
 Las sanciones administrativas se impondrán tomando en cuenta los siguientes elementos:
 
-La gravedad de la responsabilidad en que se incurra con el propósito de suprimir prácticas que infrinjan las disposiciones de esta Ley o las que se dicten con base en ella;
+I. La gravedad de la responsabilidad en que se incurra con el propósito de suprimir prácticas que infrinjan las disposiciones de esta Ley o las que se dicten con base en ella;
 
-Las circunstancias sociales y culturales del servidor público;
+II. Las circunstancias sociales y culturales del servidor público;
 
-El nivel jerárquico, los antecedentes y las condiciones personales del infractor;
+III. El nivel jerárquico, los antecedentes y las condiciones personales del infractor;
 
-Los medios de ejecución y la conducta de los que intervinieren;
+IV. Los medios de ejecución y la conducta de los que intervinieren;
 
-La antigüedad en el servicio;
+V. La antigüedad en el servicio;
 
-Si hubiese reincidencia en el incumplimiento de sus obligaciones; y
+VI. Si hubiese reincidencia en el incumplimiento de sus obligaciones; y
 
-El monto del beneficio, daño o perjuicio económicos derivados del incumplimiento de obligaciones.
+VII. El monto del beneficio, daño o perjuicio económicos derivados del incumplimiento de obligaciones.
 
 ###### Artículo 155.
 
@@ -3227,13 +3258,13 @@ En caso de aplicación de sanciones económicas por beneficios obtenidos y daño
 
 Para la aplicación de las sanciones a que hace referencia el artículo 153, se observarán las siguientes reglas:
 
-Cuando se trate de Ediles o de Agentes o Subagentes Municipales:
+I. Cuando se trate de Ediles o de Agentes o Subagentes Municipales:
 
-El apercibimiento, la amonestación y, en su caso, la sanción económica, serán impuestas por el Ayuntamiento en sesión de Cabildo; y
+a) El apercibimiento, la amonestación y, en su caso, la sanción económica, serán impuestas por el Ayuntamiento en sesión de Cabildo; y
 
-La suspensión, la destitución o la inhabilitación, serán impuestas por el Congreso del Estado, en términos del presente Título, con la denuncia que formule el Cabildo;
+b) La suspensión, la destitución o la inhabilitación, serán impuestas por el Congreso del Estado, en términos del presente Título, con la denuncia que formule el Cabildo;
 
-Cuando se trate de otros servidores públicos municipales, las sanciones serán impuestas por el Presidente Municipal o por el órgano de control interno.
+II. Cuando se trate de otros servidores públicos municipales, las sanciones serán impuestas por el Presidente Municipal o por el órgano de control interno.
 
 Para la destitución del empleo, cargo o comisión, previa suspensión, el Síndico lo demandará de acuerdo con los procedimientos consecuentes con la naturaleza de la relación y en los términos de esta ley y demás leyes del Estado.
 
@@ -3291,9 +3322,9 @@ Los Ediles y los servidores públicos municipales que hayan de intervenir en alg
 
 Presentada la excusa o la recusación, se calificará dentro de los tres días hábiles siguientes en un incidente que se sustanciará de acuerdo con las siguientes reglas:
 
-Si se trata de un procedimiento ante el Congreso del Estado se sustanciará ante la Comisión a cuyos miembros no se hubiese señalado impedimento para actuar. Si hay excusa o recusación de integrantes de ambas comisiones, se designará a quien haga la sustitución;
+I. Si se trata de un procedimiento ante el Congreso del Estado se sustanciará ante la Comisión a cuyos miembros no se hubiese señalado impedimento para actuar. Si hay excusa o recusación de integrantes de ambas comisiones, se designará a quien haga la sustitución;
 
-Si se trata del Presidente Municipal o de alguno de los Ediles, se sustanciará ante el Cabildo.
+II. Si se trata del Presidente Municipal o de alguno de los Ediles, se sustanciará ante el Cabildo.
 
 ###### Artículo 167.
 
@@ -3333,11 +3364,11 @@ Los Ayuntamientos serán responsables en la preparación, desarrollo y vigilanci
 
 Los Agentes y Subagentes Municipales, en sus respectivos centros de población, podrán ser electos mediante los procedimientos de auscultación, consulta ciudadana o voto secreto. Para estos efectos, se entenderá por:
 
-AUSCULTACION. El procedimiento por el cual los grupos de ciudadanos representativos de una congregación o comunidad, expresen espontáneamente y por escrito, su apoyo a favor de dos ciudadanos del lugar, para que sean designados Agentes o Subagentes municipales, propietario y suplente, siempre que no haya oposición manifiesta que se considere determinante para cambiar los resultados de la elección;
+I. AUSCULTACION. El procedimiento por el cual los grupos de ciudadanos representativos de una congregación o comunidad, expresen espontáneamente y por escrito, su apoyo a favor de dos ciudadanos del lugar, para que sean designados Agentes o Subagentes municipales, propietario y suplente, siempre que no haya oposición manifiesta que se considere determinante para cambiar los resultados de la elección;
 
-CONSULTA CIUDADANA. El procedimiento por el cual se convoca a todos los ciudadanos vecinos de una congregación o comunidad, para que en forma expresa y pública, elijan a los ciudadanos que deban ser Agentes o Subagentes municipales según el caso y manifiesten su voto, logrando el triunfo los candidatos que obtengan mayoría de votos;
+II. CONSULTA CIUDADANA. El procedimiento por el cual se convoca a todos los ciudadanos vecinos de una congregación o comunidad, para que en forma expresa y pública, elijan a los ciudadanos que deban ser Agentes o Subagentes municipales según el caso y manifiesten su voto, logrando el triunfo los candidatos que obtengan mayoría de votos;
 
-VOTO SECRETO. El procedimiento por el cual se convoca a los ciudadanos vecinos de una congregación o comunidad a emitir de manera libre, secreta y directa, su sufragio respecto de los candidatos registrados y mediante boletas únicas preparadas con anticipación, logrando el triunfo aquellos que obtengan la mayoría de votos.
+III. VOTO SECRETO. El procedimiento por el cual se convoca a los ciudadanos vecinos de una congregación o comunidad a emitir de manera libre, secreta y directa, su sufragio respecto de los candidatos registrados y mediante boletas únicas preparadas con anticipación, logrando el triunfo aquellos que obtengan la mayoría de votos.
 
 Los candidatos a ocupar los cargos de Agentes o Subagentes municipales deberán reunir los requisitos previstos en el artículo 20 de esta Ley. Los Agentes o Subagentes municipales propietarios no podrán ser electos para el periodo inmediato siguiente, pero quienes hayan tenido el carácter de suplentes, podrán ser electos para el periodo inmediato siguiente como propietarios, siempre que no hayan estado en funciones.
 
@@ -3365,105 +3396,105 @@ Los procedimientos de elección de los Agentes y Subagentes municipales se sujet
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2004*
 
-Los Ayuntamientos serán responsables en la preparación, desarrollo y vigilancia de la aplicación de los procedimientos de elección de los Agentes y Subagentes municipales;
+I. Los Ayuntamientos serán responsables en la preparación, desarrollo y vigilancia de la aplicación de los procedimientos de elección de los Agentes y Subagentes municipales;
 
 *REFORMADA, G.O. 10 DE FEBRERO DE 2005*
 
-El Congreso del Estado o la Diputación Permanente, sancionará y aprobará los procedimientos de elección de los Agentes y Subagentes municipales señalados en la convocatoria que al efecto expidan los Ayuntamientos;
+II. El Congreso del Estado o la Diputación Permanente, sancionará y aprobará los procedimientos de elección de los Agentes y Subagentes municipales señalados en la convocatoria que al efecto expidan los Ayuntamientos;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2011*
 
-El Tribunal Electoral del Poder Judicial del Estado resolverá sobre aquellas circunstancias que sean motivo de impugnación respecto al resultado en la aplicación de los procedimientos de elección o por motivo de inelegibilidad de los candidatos, por los que no pudiera desempeñar su cargo algún agente o subagente municipal;
+III. El Tribunal Electoral del Poder Judicial del Estado resolverá sobre aquellas circunstancias que sean motivo de impugnación respecto al resultado en la aplicación de los procedimientos de elección o por motivo de inelegibilidad de los candidatos, por los que no pudiera desempeñar su cargo algún agente o subagente municipal;
 
-Los Ayuntamientos, dentro de un plazo no mayor de veinte días contados a partir de su instalación, deberán celebrar la sesión de cabildo para aprobar los procedimientos de elección que se aplicarán en la elección de Agentes y Subagentes municipales en cada una de las congregaciones y comunidades que integren su territorio, así como la convocatoria respectiva, la que deberán remitir al Congreso del Estado, dentro de un plazo no mayor a las 48 horas siguientes a la celebración de la sesión de cabildo;
+IV. Los Ayuntamientos, dentro de un plazo no mayor de veinte días contados a partir de su instalación, deberán celebrar la sesión de cabildo para aprobar los procedimientos de elección que se aplicarán en la elección de Agentes y Subagentes municipales en cada una de las congregaciones y comunidades que integren su territorio, así como la convocatoria respectiva, la que deberán remitir al Congreso del Estado, dentro de un plazo no mayor a las 48 horas siguientes a la celebración de la sesión de cabildo;
 
 *REFORMADA, G.O. 10 DE FEBRERO DE 2005*
 
-Aprobada la convocatoria por el Congreso del Estado o la Diputación Permanente, se devolverá a los ayuntamientos, con las modificaciones que hubiesen procedido, en su caso, para su publicación en términos de lo que previene el artículo anterior;
+V. Aprobada la convocatoria por el Congreso del Estado o la Diputación Permanente, se devolverá a los ayuntamientos, con las modificaciones que hubiesen procedido, en su caso, para su publicación en términos de lo que previene el artículo anterior;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2004*
 
-Dentro de los tres días siguientes a la publicación de la convocatoria, el Ayuntamiento, y el Congreso del Estado o la Diputación Permanente, designarán a los integrantes de la Junta Municipal Electoral que será el órgano responsable de la aplicación de los procedimientos de elección, dentro de sus respectivos municipios, conforme a lo dispuesto en esta ley y demás disposiciones relativas. El representante del Ayuntamiento fungirá como Presidente de la Junta; el representante del Congreso del Estado, como Secretario; y el Vocal de Control y Vigilancia del Consejo de Desarrollo Municipal, como Vocal; todos ellos tendrán voz y voto; y
+VI. Dentro de los tres días siguientes a la publicación de la convocatoria, el Ayuntamiento, y el Congreso del Estado o la Diputación Permanente, designarán a los integrantes de la Junta Municipal Electoral que será el órgano responsable de la aplicación de los procedimientos de elección, dentro de sus respectivos municipios, conforme a lo dispuesto en esta ley y demás disposiciones relativas. El representante del Ayuntamiento fungirá como Presidente de la Junta; el representante del Congreso del Estado, como Secretario; y el Vocal de Control y Vigilancia del Consejo de Desarrollo Municipal, como Vocal; todos ellos tendrán voz y voto; y
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2011*
 
-Las inconformidades que se presenten durante el proceso de elección de agentes y subagentes municipales serán resueltas en definitiva por el Tribunal Electoral del Poder Judicial del Estado.
+VII. Las inconformidades que se presenten durante el proceso de elección de agentes y subagentes municipales serán resueltas en definitiva por el Tribunal Electoral del Poder Judicial del Estado.
 
 ###### Artículo 175.
 
 A la Junta Municipal Electoral le corresponden las siguientes atribuciones:
 
-Vigilar la observancia de esta Ley y demás disposiciones aplicables;
+I. Vigilar la observancia de esta Ley y demás disposiciones aplicables;
 
-Intervenir dentro de sus respectivas municipalidades, en la preparación desarrollo y vigilancia del proceso electoral;
+II. Intervenir dentro de sus respectivas municipalidades, en la preparación desarrollo y vigilancia del proceso electoral;
 
 *REFORMADA, G.O. 31 DE DICIEMBRE DE 2004*
 
-Cumplir con los acuerdos que tomen el Congreso del Estado o la Diputación Permanente y los Ayuntamientos;
+III. Cumplir con los acuerdos que tomen el Congreso del Estado o la Diputación Permanente y los Ayuntamientos;
 
-Publicar en sus respectivas municipalidades la lista que contenga la ubicación e integración de las mesas directivas de casillas;
+IV. Publicar en sus respectivas municipalidades la lista que contenga la ubicación e integración de las mesas directivas de casillas;
 
-Recibir las solicitudes de registro de candidatos que les sean presentadas por los propios ciudadanos que aspiren a los puestos a elegir;
+V. Recibir las solicitudes de registro de candidatos que les sean presentadas por los propios ciudadanos que aspiren a los puestos a elegir;
 
-Designar a los integrantes de las mesas directivas de casillas;
+VI. Designar a los integrantes de las mesas directivas de casillas;
 
-Nombrar a los auxiliares que sean necesarios para el ejercicio de sus funciones;
+VII. Nombrar a los auxiliares que sean necesarios para el ejercicio de sus funciones;
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2011*
 
-Gestionar oportunamente ante el Instituto Electoral Veracruzano, previo convenio de colaboración que éste celebre con el Instituto Federal Electoral, las listas nominales de electores, necesarias para aplicar el procedimiento de voto secreto en las congregaciones o rancherías;
+VIII. Gestionar oportunamente ante el Instituto Electoral Veracruzano, previo convenio de colaboración que éste celebre con el Instituto Federal Electoral, las listas nominales de electores, necesarias para aplicar el procedimiento de voto secreto en las congregaciones o rancherías;
 
-Entregar a los presidentes de las mesas directivas de casilla, las boletas, documentación, material de papelería y útiles necesarios para la elección;
+IX. Entregar a los presidentes de las mesas directivas de casilla, las boletas, documentación, material de papelería y útiles necesarios para la elección;
 
-Realizar el cómputo de la elección de agente o subagente municipal que se efectúen bajo el procedimiento de voto secreto;
+X. Realizar el cómputo de la elección de agente o subagente municipal que se efectúen bajo el procedimiento de voto secreto;
 
-Remitir al Ayuntamiento el o los paquetes electorales correspondientes respecto a la elección de los Agentes y Subagentes municipales, acompañando los recursos de impugnación que se hayan hecho valer en la aplicación de cada uno de los procedimientos; y
+XI. Remitir al Ayuntamiento el o los paquetes electorales correspondientes respecto a la elección de los Agentes y Subagentes municipales, acompañando los recursos de impugnación que se hayan hecho valer en la aplicación de cada uno de los procedimientos; y
 
-Las demás que les sean conferidas por esta Ley y demás disposiciones legales aplicables.
+XII. Las demás que les sean conferidas por esta Ley y demás disposiciones legales aplicables.
 
 ###### Artículo 176.
 
 Los integrantes de la Junta Electoral Municipal tendrán las siguientes atribuciones y facultades:
 
-El Presidente de la Junta Municipal Electoral:
+I. El Presidente de la Junta Municipal Electoral:
 
-Vigilar el cumplimiento de las disposiciones legales aplicables al proceso de elección;
+a) Vigilar el cumplimiento de las disposiciones legales aplicables al proceso de elección;
 
-Convocar y presidir las reuniones de la Junta Municipal Electoral;
+b) Convocar y presidir las reuniones de la Junta Municipal Electoral;
 
 *REFORMADO, G.O. 4 DE AGOSTO DE 2011*
 
-Remitir los informes que le sean solicitados por el Ayuntamiento, el Congreso del Estado o la Diputación Permanente y el Tribunal Electoral del Poder Judicial del Estado;
+c) Remitir los informes que le sean solicitados por el Ayuntamiento, el Congreso del Estado o la Diputación Permanente y el Tribunal Electoral del Poder Judicial del Estado;
 
-Presentar a la Junta Municipal Electoral el proyecto de ubicación e integración de las mesas de casillas; y
+d) Presentar a la Junta Municipal Electoral el proyecto de ubicación e integración de las mesas de casillas; y
 
-Las demás que le sean conferidas por la Junta y esta Ley.
+e) Las demás que le sean conferidas por la Junta y esta Ley.
 
-El Secretario:
+II. El Secretario:
 
-Auxiliar a la Junta y su Presidente en el ejercicio de sus atribuciones;
+a) Auxiliar a la Junta y su Presidente en el ejercicio de sus atribuciones;
 
-Asistir a todas las reuniones de la Junta Municipal Electoral;
+b) Asistir a todas las reuniones de la Junta Municipal Electoral;
 
-Certificar las actuaciones de la propia Junta;
+c) Certificar las actuaciones de la propia Junta;
 
-Informar sobre el cumplimiento de los acuerdos de la Junta;
+d) Informar sobre el cumplimiento de los acuerdos de la Junta;
 
-Recibir las solicitudes de registro de candidatos que sean presentadas por los propios ciudadanos; y
+e) Recibir las solicitudes de registro de candidatos que sean presentadas por los propios ciudadanos; y
 
-Las demás que le sean conferidas por la Junta y esta Ley.
+f) Las demás que le sean conferidas por la Junta y esta Ley.
 
-El Vocal:
+III. El Vocal:
 
-Auxiliar a la Junta y al Presidente en el cumplimiento de sus atribuciones;
+a) Auxiliar a la Junta y al Presidente en el cumplimiento de sus atribuciones;
 
-Asistir a todas las reuniones de la Junta;
+b) Asistir a todas las reuniones de la Junta;
 
-(DEROGADO, G.O. 31 DE DICIEMBRE DE 2004)
+c) (DEROGADO, G.O. 31 DE DICIEMBRE DE 2004)
 
-(DEROGADO, G.O. 31 DE DICIEMBRE DE 2004)
+d) (DEROGADO, G.O. 31 DE DICIEMBRE DE 2004)
 
-Las demás que le sean conferidas por la Junta y esta Ley.
+e) Las demás que le sean conferidas por la Junta y esta Ley.
 
 ###### Artículo 177.
 
@@ -3471,9 +3502,9 @@ Cuando los procedimientos a aplicarse sean la auscultación o la consulta ciudad
 
 *REFORMADA, G.O. 4 DE AGOSTO DE 2011*
 
-En el caso de la auscultación y no habiendo oposición determinante, la Junta Municipal Electoral correspondiente levantará las actas circunstanciadas respectivas, así como el informe sobre la situación que prevalezca en la congregación o comunidad, enviándolo al Ayuntamiento para la calificación respectiva y la expedición de las constancias a quienes hayan resultado electos y, en su caso, al Tribunal Electoral del Poder Judicial del Estado para que se resuelva en definitiva; y
+I. En el caso de la auscultación y no habiendo oposición determinante, la Junta Municipal Electoral correspondiente levantará las actas circunstanciadas respectivas, así como el informe sobre la situación que prevalezca en la congregación o comunidad, enviándolo al Ayuntamiento para la calificación respectiva y la expedición de las constancias a quienes hayan resultado electos y, en su caso, al Tribunal Electoral del Poder Judicial del Estado para que se resuelva en definitiva; y
 
-Tratándose de la aplicación de la consulta ciudadana, en la misma convocatoria deberá señalarse fecha, hora y lugar en que habrá de realizarse la reunión de vecinos de la localidad que corresponda, debiéndose nombrar la representación o comisión de la Junta Municipal Electoral, que será la encargada de sancionar el procedimiento. Al término de la consulta ciudadana, se procederá conforme a la fracción anterior.
+II. Tratándose de la aplicación de la consulta ciudadana, en la misma convocatoria deberá señalarse fecha, hora y lugar en que habrá de realizarse la reunión de vecinos de la localidad que corresponda, debiéndose nombrar la representación o comisión de la Junta Municipal Electoral, que será la encargada de sancionar el procedimiento. Al término de la consulta ciudadana, se procederá conforme a la fracción anterior.
 
 ###### Artículo 178.
 
@@ -3535,13 +3566,13 @@ Expedidos los lineamientos a que se refiere el párrafo anterior, los ayuntamien
 
 El Comité de Entrega estará integrado por:
 
-El Presidente Municipal, quien lo presidirá;
+I. El Presidente Municipal, quien lo presidirá;
 
-El Síndico, quien fungirá como Vicepresidente;
+II. El Síndico, quien fungirá como Vicepresidente;
 
-El titular del órgano de control interno municipal, quien fungirá como Secretario Técnico;
+III. El titular del órgano de control interno municipal, quien fungirá como Secretario Técnico;
 
-Los Regidores y los titulares de las unidades administrativas del Ayuntamiento, quienes fungirán como Vocales.
+IV. Los Regidores y los titulares de las unidades administrativas del Ayuntamiento, quienes fungirán como Vocales.
 
 El Secretario Técnico será responsable de verificar los avances e informar de ello en las reuniones del Comité, levantar las actas correspondientes y dar seguimiento al cumplimiento de los acuerdos.
 
@@ -3555,37 +3586,37 @@ Declarado electo el nuevo Ayuntamiento por resolución inatacable de autoridad c
 
 Los documentos a que se refiere el artículo anterior serán:
 
-Los libros de actas de las sesiones de cabildo del Ayuntamiento saliente y la información sobre el lugar donde se encuentran los libros de las administraciones municipales anteriores;
+I. Los libros de actas de las sesiones de cabildo del Ayuntamiento saliente y la información sobre el lugar donde se encuentran los libros de las administraciones municipales anteriores;
 
-La documentación relativa a la situación financiera y estados contables que deberán contener los libros diario, mayor y de inventarios y balances, así como los registros auxiliares, correspondientes al Ayuntamiento saliente; y la documentación comprobatoria de los ingresos, patrimonio y gastos;
+II. La documentación relativa a la situación financiera y estados contables que deberán contener los libros diario, mayor y de inventarios y balances, así como los registros auxiliares, correspondientes al Ayuntamiento saliente; y la documentación comprobatoria de los ingresos, patrimonio y gastos;
 
-La documentación relativa al estado que guarda la cuenta pública del Municipio, la que incluirá los oficios de razonabilidad, las observaciones, requerimientos o apercibimientos emitidos por el Órgano de Fiscalización Superior o por el Congreso del Estado a los servidores o ex servidores públicos responsables, durante los ejercicios de la Administración Municipal saliente;
+III. La documentación relativa al estado que guarda la cuenta pública del Municipio, la que incluirá los oficios de razonabilidad, las observaciones, requerimientos o apercibimientos emitidos por el Órgano de Fiscalización Superior o por el Congreso del Estado a los servidores o ex servidores públicos responsables, durante los ejercicios de la Administración Municipal saliente;
 
-La situación de la deuda pública municipal y la documentación relativa a la misma;
+IV. La situación de la deuda pública municipal y la documentación relativa a la misma;
 
-El estado de la obra pública ejecutada, así como la que esté en proceso, y la documentación relativa a su planeación, programación, presupuestación y ejecución, señalando debidamente el carácter federal, estatal o municipal de los recursos utilizados;
+V. El estado de la obra pública ejecutada, así como la que esté en proceso, y la documentación relativa a su planeación, programación, presupuestación y ejecución, señalando debidamente el carácter federal, estatal o municipal de los recursos utilizados;
 
-La situación que guarda la aplicación del gasto público de los recursos federales y estatales, así como informes y comprobantes de los mismos;
+VI. La situación que guarda la aplicación del gasto público de los recursos federales y estatales, así como informes y comprobantes de los mismos;
 
-El Estado que guarda el cumplimiento de obligaciones fiscales, incluidas las de seguridad social, de carácter federal, estatal o municipal, según sea el caso;
+VII. El Estado que guarda el cumplimiento de obligaciones fiscales, incluidas las de seguridad social, de carácter federal, estatal o municipal, según sea el caso;
 
-La plantilla y los expedientes del personal al servicio del Municipio, antigüedad, prestaciones, catálogo de puestos y demás información conducente, debiendo observar respecto del personal de confianza lo dispuesto por la fracción XX, segundo párrafo, del Artículo 35 de esta Ley;
+VIII. La plantilla y los expedientes del personal al servicio del Municipio, antigüedad, prestaciones, catálogo de puestos y demás información conducente, debiendo observar respecto del personal de confianza lo dispuesto por la fracción XX, segundo párrafo, del Artículo 35 de esta Ley;
 
-La documentación relativa a convenios o contratos que el Municipio tenga con otros municipios, con el Estado, con la Federación o con particulares;
+IX. La documentación relativa a convenios o contratos que el Municipio tenga con otros municipios, con el Estado, con la Federación o con particulares;
 
-La documentación relativa a los programas municipales y proyectos aprobados y ejecutados, así como el estado que guarden los que estén en proceso de ejecución;
+X. La documentación relativa a los programas municipales y proyectos aprobados y ejecutados, así como el estado que guarden los que estén en proceso de ejecución;
 
-El registro, inventario, catálogo y resguardo de bienes muebles e inmuebles de propiedad municipal;
+XI. El registro, inventario, catálogo y resguardo de bienes muebles e inmuebles de propiedad municipal;
 
-El inventario de los programas informáticos con que se cuenta y el respaldo electrónico de la información y de las bases de datos;
+XII. El inventario de los programas informáticos con que se cuenta y el respaldo electrónico de la información y de las bases de datos;
 
-La documentación relativa al estado que guardan los asuntos tratados por las Comisiones del Ayuntamiento;
+XIII. La documentación relativa al estado que guardan los asuntos tratados por las Comisiones del Ayuntamiento;
 
-Los juicios en trámite, su estado procesal y el pasivo contingente en cantidad líquida o numeraria que representen;
+XIV. Los juicios en trámite, su estado procesal y el pasivo contingente en cantidad líquida o numeraria que representen;
 
-Los asuntos, contratos, convenios u obras pendientes de atención o trámite, conforme al ejercicio de atribuciones del Ayuntamiento, Ediles y servidores públicos municipales; y
+XV. Los asuntos, contratos, convenios u obras pendientes de atención o trámite, conforme al ejercicio de atribuciones del Ayuntamiento, Ediles y servidores públicos municipales; y
 
-Toda la información que se estime relevante para garantizar la continuidad de la Administración Pública Municipal.
+XVI. Toda la información que se estime relevante para garantizar la continuidad de la Administración Pública Municipal.
 
 Las entidades paramunicipales acompañarán a sus documentos para la rendición de cuentas todos los relativos a su creación.
 
@@ -3607,23 +3638,23 @@ En la primera quincena de diciembre, iniciarán la actualización e integración
 
 La información se clasificará conforme a lo siguiente:
 
-Organización: Toda documentación relativa a la conformación y operación del Ayuntamiento;
+I. Organización: Toda documentación relativa a la conformación y operación del Ayuntamiento;
 
-Planeación: Planes y programas municipales, así como estrategias y líneas de acción para el logro de objetivos y metas;
+II. Planeación: Planes y programas municipales, así como estrategias y líneas de acción para el logro de objetivos y metas;
 
-Marco regulatorio y situación legal: Disposiciones jurídicas que norman la actuación del Ayuntamiento, así como a los compromisos que debe atender, derivados de un instrumento o proceso jurídico;
+III. Marco regulatorio y situación legal: Disposiciones jurídicas que norman la actuación del Ayuntamiento, así como a los compromisos que debe atender, derivados de un instrumento o proceso jurídico;
 
-Financiera: Información presupuestaria y contable de las transacciones efectuadas por el Ayuntamiento, que expresan su situación económica, los resultados de su operación y los cambios en su patrimonio;
+IV. Financiera: Información presupuestaria y contable de las transacciones efectuadas por el Ayuntamiento, que expresan su situación económica, los resultados de su operación y los cambios en su patrimonio;
 
-Administrativa: Todo lo relacionado con los recursos humanos, materiales y técnicos del Ayuntamiento, así como la documentación y elementos utilizados en la operación del mismo;
+V. Administrativa: Todo lo relacionado con los recursos humanos, materiales y técnicos del Ayuntamiento, así como la documentación y elementos utilizados en la operación del mismo;
 
-Obra pública: Engloba todo lo relativo a obras terminadas o en proceso, de acuerdo con el tipo de recursos utilizados y la modalidad de ejecución;
+VI. Obra pública: Engloba todo lo relativo a obras terminadas o en proceso, de acuerdo con el tipo de recursos utilizados y la modalidad de ejecución;
 
-Transparencia: Comprende los asuntos pendientes de atender y el cumplimiento por parte de la autoridad municipal de sus obligaciones en esta materia;
+VII. Transparencia: Comprende los asuntos pendientes de atender y el cumplimiento por parte de la autoridad municipal de sus obligaciones en esta materia;
 
-Control y fiscalización: Observaciones en proceso de atención, resultantes de la fiscalización de las cuentas públicas y la revisión de la gestión municipal; y
+VIII. Control y fiscalización: Observaciones en proceso de atención, resultantes de la fiscalización de las cuentas públicas y la revisión de la gestión municipal; y
 
-Compromisos institucionales: Actividades de atención prioritaria durante los noventa días posteriores a la entrega y recepción.
+IX. Compromisos institucionales: Actividades de atención prioritaria durante los noventa días posteriores a la entrega y recepción.
 
 ###### Artículo 189.
 
@@ -3661,23 +3692,23 @@ El Consejo de Planeación para el Desarrollo Municipal es un órgano de Particip
 
 El Consejo de Planeación para el Desarrollo Municipal tendrá las atribuciones siguientes:
 
-Proponer al Ayuntamiento los mecanismos, instrumentos o acciones para la formulación, aplicación, control y evaluación del Plan Municipal de Desarrollo;
+I. Proponer al Ayuntamiento los mecanismos, instrumentos o acciones para la formulación, aplicación, control y evaluación del Plan Municipal de Desarrollo;
 
-Consolidar un proceso permanente y participativo de planeación, orientado a resolver los problemas municipales;
+II. Consolidar un proceso permanente y participativo de planeación, orientado a resolver los problemas municipales;
 
-Formular recomendaciones para mejorar la administración municipal y la prestación de los servicios públicos;
+III. Formular recomendaciones para mejorar la administración municipal y la prestación de los servicios públicos;
 
-Realizar estudios y recabar la información necesaria para cumplir lo dispuesto en las fracciones anteriores;
+IV. Realizar estudios y recabar la información necesaria para cumplir lo dispuesto en las fracciones anteriores;
 
-Comparecer ante el Cabildo cuando éste lo solicite;
+V. Comparecer ante el Cabildo cuando éste lo solicite;
 
-Proponer a las autoridades municipales, previo estudio, la realización de obras, la creación de nuevos servicios públicos o el mejoramiento de los ya existentes;
+VI. Proponer a las autoridades municipales, previo estudio, la realización de obras, la creación de nuevos servicios públicos o el mejoramiento de los ya existentes;
 
-Emitir opinión respecto de las consultas que en las materias relacionadas con la planeación municipal le formulen el Ayuntamiento, ciudadanos, instituciones u organizaciones del municipio; y
+VII. Emitir opinión respecto de las consultas que en las materias relacionadas con la planeación municipal le formulen el Ayuntamiento, ciudadanos, instituciones u organizaciones del municipio; y
 
 *REFORMADA, G.O. 19 DE DICIEMBRE DE 2014*
 
-Formar comisiones de estudio sobre asuntos determinados, relacionados con la planeación municipal y metropolitana, si fuera el caso.
+VIII. Formar comisiones de estudio sobre asuntos determinados, relacionados con la planeación municipal y metropolitana, si fuera el caso.
 
 ###### Artículo 193.
 
@@ -3699,19 +3730,19 @@ La formulación, aprobación, ejecución, control, evaluación y actualización 
 
 El Plan de Desarrollo Municipal tendrá los objetivos siguientes:
 
-Establecer una estrategia del desarrollo sustentable integral y continuo, a mediano y largo plazo con una vigencia de hasta veinte años;
+I. Establecer una estrategia del desarrollo sustentable integral y continuo, a mediano y largo plazo con una vigencia de hasta veinte años;
 
-Atender las demandas prioritarias de la población;
+II. Atender las demandas prioritarias de la población;
 
-Propiciar el desarrollo del municipio con base en una perspectiva regional;
+III. Propiciar el desarrollo del municipio con base en una perspectiva regional;
 
-Asegurar la participación de la ciudadanía en el proceso de planeación y en las acciones del gobierno municipal;
+IV. Asegurar la participación de la ciudadanía en el proceso de planeación y en las acciones del gobierno municipal;
 
-Vincular el Plan de Desarrollo Municipal con los planes de desarrollo federal y estatal;
+V. Vincular el Plan de Desarrollo Municipal con los planes de desarrollo federal y estatal;
 
-Aplicar de manera racional los recursos financieros para el cumplimiento del plan y sus programas de desarrollo; y,
+VI. Aplicar de manera racional los recursos financieros para el cumplimiento del plan y sus programas de desarrollo; y,
 
-Asegurar la institucionalización del proceso de planeación y la continuidad del Plan de Desarrollo Municipal y sus programas.
+VII. Asegurar la institucionalización del proceso de planeación y la continuidad del Plan de Desarrollo Municipal y sus programas.
 
 ###### Artículo 196.
 
@@ -3773,25 +3804,25 @@ Corresponderá a los Comités de Contraloría Social:
 
 *REFORMADA, G.O. 7 DE MARZO DE 2024*
 
-Vigilar que la obra pública se realice de acuerdo con el expediente técnico respectivo y en plena observancia a lo dispuesto en la normatividad aplicable y en las reglas de operación, de ser el caso;
+I. Vigilar que la obra pública se realice de acuerdo con el expediente técnico respectivo y en plena observancia a lo dispuesto en la normatividad aplicable y en las reglas de operación, de ser el caso;
 
-Participar como observadores en los procesos o actos administrativos relacionados con la adjudicación o concesión de la ejecución de la obra;
+II. Participar como observadores en los procesos o actos administrativos relacionados con la adjudicación o concesión de la ejecución de la obra;
 
-Hacer visitas de inspección y llevar registro de sus resultados;
+III. Hacer visitas de inspección y llevar registro de sus resultados;
 
 *REFORMADA, G.O. 7 DE MARZO DE 2024*
 
-Verificar la calidad con que se realiza la obra pública y que ésta se ejecute, concluya y entregue de acuerdo a los plazos previstos;
+IV. Verificar la calidad con que se realiza la obra pública y que ésta se ejecute, concluya y entregue de acuerdo a los plazos previstos;
 
-Hacer del conocimiento de las autoridades correspondientes las irregularidades que observen dentro del desempeño de sus funciones o las quejas que reciban de la ciudadanía, con motivo de las obras objeto de supervisión;
+V. Hacer del conocimiento de las autoridades correspondientes las irregularidades que observen dentro del desempeño de sus funciones o las quejas que reciban de la ciudadanía, con motivo de las obras objeto de supervisión;
 
-Integrar un archivo con la documentación que se derive de la supervisión de las obras;
+VI. Integrar un archivo con la documentación que se derive de la supervisión de las obras;
 
-Solicitar a las dependencias y entidades de la administración pública municipal las facilidades y la información necesaria para el desempeño de sus funciones;
+VII. Solicitar a las dependencias y entidades de la administración pública municipal las facilidades y la información necesaria para el desempeño de sus funciones;
 
-Intervenir en los actos de entrega-recepción de las obras y acciones, informando a los vecinos sobre el resultado del desempeño de sus funciones; y
+VIII. Intervenir en los actos de entrega-recepción de las obras y acciones, informando a los vecinos sobre el resultado del desempeño de sus funciones; y
 
-Promover el adecuado mantenimiento de la obra pública ante las autoridades municipales.
+IX. Promover el adecuado mantenimiento de la obra pública ante las autoridades municipales.
 
 ## TRANSITORIOS
 
@@ -5276,3 +5307,69 @@ El presente Decreto entrará en vigor al día siguiente de su publicación en la
 **Transitorio SEGUNDO.**
 
 Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al presente Decreto.
+
+DECRETO 559. G.O. 19 DE NOVIEMBRE DE 2026.
+
+Tomo CCXIV, Núm. 462 EXT.
+
+POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL MUNICIPIO LIBRE ARTÍCULO ÚNICO. Se reforman la fracción XLVIII Bis del artículo 35, así como la fracción XII del artículo 36, ambos de la Ley Orgánica del Municipio Libre, para quedar como sigue: …
+
+**Primero.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+**Segundo.**
+
+Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+DECRETO 560. G.O. 19 DE NOVIEMBRE DE 2026.
+
+Tomo CCXIV, Núm. 462 EXT. QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL MUNICIPIO LIBRE ARTÍCULO ÚNICO. Se reforman la fracción XIV del artículo 40; el encabezado y las fracciones VI, XII y XIII del artículo 58; y se adicionan las fracciones XIV, XV, XVI, XVII y XVIII del artículo 58, todos de la Ley Orgánica del Municipio Libre, para quedar como sigue: … Reforma TRANSITORIOS.
+
+**Primero.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+**Segundo.**
+
+Los Ayuntamientos de los 212 Municipios del Estado de Veracruz de Ignacio de la Llave contarán con un plazo de ciento ochenta días naturales, a partir de la entrada en vigor del presente Decreto, para realizar las adecuaciones necesarias a su normatividad y reglamentos internos, así como a los Bandos de Policía y Gobierno.
+
+**Tercero.**
+
+Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+DECRETO 563. G.O. 27 DE NOVIEMBRE DE 2026.
+
+Tomo CCXIV, Núm. 474 EXT.
+
+POR EL QUE SE REFORMA LA FRACCIÓN L, DEL ARTÍCULO 35 DE LA LEY ORGÁNICA DEL MUNICIPIO LIBRE ARTÍCULO ÚNICO. Se reforma la fracción L, del artículo 35 de la Ley Orgánica del Municipio Libre, para quedar como sigue:
+
+**Primero.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+**Segundo.**
+
+Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+**Tercero.**
+
+Los Ayuntamientos realizarán las adecuaciones administrativas necesarias para el cumplimiento del presente Decreto dentro de los noventa días naturales siguientes a su entrada en vigor.
+
+DECRETO 571. G.O. 10 DE NOVIEMBRE DE 2026.
+
+Tomo CCXIV, Núm. 492 EXT.
+
+POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL MUNICIPIO LIBRE ARTÍCULO ÚNICO. Se reforman el párrafo primero de la fracción IV del artículo 35 y la fracción VI del artículo 60 Bis, de la Ley Orgánica del Municipio Libre, para quedar como sigue:
+
+**Primero.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+
+**Segundo.**
+
+Los Ayuntamientos del Estado de Veracruz de Ignacio de la Llave deberán incorporar las disposiciones contenidas en el presente Decreto en la formulación, actualización o revisión de sus Planes Municipales de Desarrollo.
+
+**Tercero.**
+
+Se derogan todas las disposiciones que se opongan al presente Decreto 

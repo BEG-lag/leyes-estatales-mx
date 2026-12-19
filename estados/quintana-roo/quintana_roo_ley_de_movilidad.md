@@ -5,14 +5,17 @@ slug: quintana_roo_ley_de_movilidad
 kind: ley
 jurisdiction: Quintana Roo
 published: '2018-06-14'
-last_reform: '2026-03-05'
+last_reform: '2026-12-08'
 articles: 342
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=129124&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
-audit: atrasado
+publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
+captured: '2026-12-19'
+audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-12-08'
+congress_source: https://documentos.congresoqroo.gob.mx/leyes/L189-XVIII-20261208-L1820261208224-Ley-Movilidad.pdf
+updated_articles:
+- Artículo 113
+audit_note: El congreso no publica en ese documento los transitorios de la última reforma.
 ---
 
 # Ley de Movilidad del Estado de Quintana Roo
@@ -37,51 +40,51 @@ La presente Ley es de orden público e interés social y de observancia general 
 
 El derecho a la movilidad tendrá las siguientes finalidades:
 
-El efectivo desplazamiento de individuos y bienes mediante las diferentes modalidades de transporte;
+I. El efectivo desplazamiento de individuos y bienes mediante las diferentes modalidades de transporte;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Un sistema de movilidad sujeto a la jerarquía y principios establecidos en la presente Ley;
+II. Un sistema de movilidad sujeto a la jerarquía y principios establecidos en la presente Ley;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Que el objeto de la movilidad sea la persona usuaria;
+III. Que el objeto de la movilidad sea la persona usuaria;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-La integridad física y la prevención de lesiones de todas las personas usuarias de las calles y de los sistemas de transporte, en especial de las más vulnerables;
+IV. La integridad física y la prevención de lesiones de todas las personas usuarias de las calles y de los sistemas de transporte, en especial de las más vulnerables;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-La accesibilidad de todas las personas, en igualdad de condiciones, con dignidad y autonomía a las calles y a los sistemas de transporte, priorizando a los grupos en situación de vulnerabilidad;
+V. La accesibilidad de todas las personas, en igualdad de condiciones, con dignidad y autonomía a las calles y a los sistemas de transporte, priorizando a los grupos en situación de vulnerabilidad;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-La preservación y restauración del equilibrio ecológico ante los efectos del cambio climático;
+VI. La preservación y restauración del equilibrio ecológico ante los efectos del cambio climático;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-La calidad de los servicios de transporte y de la infraestructura vial;
+VII. La calidad de los servicios de transporte y de la infraestructura vial;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-La eliminación de factores de exclusión o discriminación al usar los sistemas de movilidad, para que todas las personas gocen y ejerzan sus derechos en igualdad de condiciones;
+VIII. La eliminación de factores de exclusión o discriminación al usar los sistemas de movilidad, para que todas las personas gocen y ejerzan sus derechos en igualdad de condiciones;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-La igualdad de oportunidades en el uso de los sistemas de movilidad;
+IX. La igualdad de oportunidades en el uso de los sistemas de movilidad;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-El acceso a todas las comunidades del Estado, impulsando que tengan las mejores condiciones de transitabilidad;
+X. El acceso a todas las comunidades del Estado, impulsando que tengan las mejores condiciones de transitabilidad;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-La promoción del máximo grado de autonomía de las personas en sus traslados y el uso de los servicios, y
+XI. La promoción del máximo grado de autonomía de las personas en sus traslados y el uso de los servicios, y
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-La promoción en aquellos Municipios con territorio insular, de los sistemas, rutas y modalidades que faciliten el acceso y la movilidad de las personas entre el territorio insular y continental.
+XII. La promoción en aquellos Municipios con territorio insular, de los sistemas, rutas y modalidades que faciliten el acceso y la movilidad de las personas entre el territorio insular y continental.
 
 ###### Artículo 3.
 
@@ -91,31 +94,31 @@ La presente Ley tiene por objeto:
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Establecer las bases y mecanismos para la promoción, el respeto, la protección y la garantía del derecho humano a la movilidad.
+I. Establecer las bases y mecanismos para la promoción, el respeto, la protección y la garantía del derecho humano a la movilidad.
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Establecer las bases y directrices para planificar, regular y gestionar la movilidad de las personas y libre tránsito del transporte de bienes;
+II. Establecer las bases y directrices para planificar, regular y gestionar la movilidad de las personas y libre tránsito del transporte de bienes;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Garantizar el poder de elección que permita el efectivo desplazamiento de las personas en condiciones de seguridad vial, accesibilidad, calidad, igualdad, inclusión, eficiencia y sostenibilidad, que satisfaga las necesidades de las personas y el desarrollo de la sociedad en su conjunto;
+III. Garantizar el poder de elección que permita el efectivo desplazamiento de las personas en condiciones de seguridad vial, accesibilidad, calidad, igualdad, inclusión, eficiencia y sostenibilidad, que satisfaga las necesidades de las personas y el desarrollo de la sociedad en su conjunto;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Establecer las bases para planear, regular, administrar y supervisar el servicio público y privado de transporte, conforme a la normatividad aplicable;
+IV. Establecer las bases para planear, regular, administrar y supervisar el servicio público y privado de transporte, conforme a la normatividad aplicable;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Establecer mecanismos de participación entre las autoridades competentes y la sociedad en materia de movilidad y seguridad vial;
+V. Establecer mecanismos de participación entre las autoridades competentes y la sociedad en materia de movilidad y seguridad vial;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Determinar las bases para planear, establecer, regular, administrar y supervisar las instalaciones, infraestructura, sistemas, servicios, componentes y equipamiento que se utilicen para la prestación del servicio de transporte, en términos de la legislación aplicable, y
+VI. Determinar las bases para planear, establecer, regular, administrar y supervisar las instalaciones, infraestructura, sistemas, servicios, componentes y equipamiento que se utilicen para la prestación del servicio de transporte, en términos de la legislación aplicable, y
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Establecer los mecanismos para integrar las bases de datos de movilidad y seguridad vial que integran el Sistema de Información Territorial y Urbano, de conformidad con las disposiciones de la Ley General de Movilidad y Seguridad Vial.
+VII. Establecer los mecanismos para integrar las bases de datos de movilidad y seguridad vial que integran el Sistema de Información Territorial y Urbano, de conformidad con las disposiciones de la Ley General de Movilidad y Seguridad Vial.
 
 *REFORMADO, P.O. 5 DE MARZO DE 2026*
 
@@ -139,311 +142,311 @@ Se considera de utilidad pública e interés general:
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-La prestación de los servicios públicos de transporte en el Estado de Quintana Roo, ya sea de manera directa por parte de la administración pública, o bien de forma indirecta, a través de personas físicas o morales, conforme a lo dispuesto en la presente Ley y demás normatividad aplicable;
+I. La prestación de los servicios públicos de transporte en el Estado de Quintana Roo, ya sea de manera directa por parte de la administración pública, o bien de forma indirecta, a través de personas físicas o morales, conforme a lo dispuesto en la presente Ley y demás normatividad aplicable;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-El establecimiento, mejoramiento y uso adecuado de la infraestructura para la movilidad, conforme a la jerarquía de movilidad;
+II. El establecimiento, mejoramiento y uso adecuado de la infraestructura para la movilidad, conforme a la jerarquía de movilidad;
 
-La señalización vial y nomenclatura;
+III. La señalización vial y nomenclatura;
 
-La utilización de infraestructura de movilidad, servicios y demás elementos inherentes o incorporados a la vialidad, y
+IV. La utilización de infraestructura de movilidad, servicios y demás elementos inherentes o incorporados a la vialidad, y
 
-La infraestructura de movilidad y equipamiento auxiliar de los Servicios Públicos de Transporte que garantice la eficiencia en la prestación de los mismos.
+V. La infraestructura de movilidad y equipamiento auxiliar de los Servicios Públicos de Transporte que garantice la eficiencia en la prestación de los mismos.
 
 ###### Artículo 5.
 
 Para efectos de la presente Ley y de su ejecución, se entenderá por:
 
-Área de transferencia para el transporte: Espacios destinados a la conexión entre los diversos modos de transporte que permiten un adecuado funcionamiento del tránsito peatonal y vehicular;
+I. Área de transferencia para el transporte: Espacios destinados a la conexión entre los diversos modos de transporte que permiten un adecuado funcionamiento del tránsito peatonal y vehicular;
 
-Auditoría de movilidad y seguridad vial: Procedimiento sistemático en el que se comprueban las condiciones de seguridad y diseño universal de un proyecto de vialidad nueva, existente o de cualquier proyecto que pueda afectar a la vía o a los usuarios, con objeto de garantizar desde la primera fase de planeamiento, que se diseñen con los criterios óptimos para todos sus usuarios y verificando que se mantengan dichos criterios durante las fases de proyecto, construcción y puesta en operación de la misma;
+II. Auditoría de movilidad y seguridad vial: Procedimiento sistemático en el que se comprueban las condiciones de seguridad y diseño universal de un proyecto de vialidad nueva, existente o de cualquier proyecto que pueda afectar a la vía o a los usuarios, con objeto de garantizar desde la primera fase de planeamiento, que se diseñen con los criterios óptimos para todos sus usuarios y verificando que se mantengan dichos criterios durante las fases de proyecto, construcción y puesta en operación de la misma;
 
-Autorregulación: Esquema voluntario que le permite a personas morales llevar a cabo la verificación técnica de los vehículos de carga, previa autorización de la autoridad competente para el cumplimiento de la normatividad vigente;
+III. Autorregulación: Esquema voluntario que le permite a personas morales llevar a cabo la verificación técnica de los vehículos de carga, previa autorización de la autoridad competente para el cumplimiento de la normatividad vigente;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Ayudas técnicas: Dispositivos tecnológicos, materiales y servicios que permiten habilitar, rehabilitar o compensar una o más limitaciones funcionales, motrices, sensoriales o intelectuales de las personas con discapacidad o impulsar la mejora del servicio para las personas en general;
+IV. Ayudas técnicas: Dispositivos tecnológicos, materiales y servicios que permiten habilitar, rehabilitar o compensar una o más limitaciones funcionales, motrices, sensoriales o intelectuales de las personas con discapacidad o impulsar la mejora del servicio para las personas en general;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Ayuntamientos: A los Ayuntamientos de los Municipios del Estado de Quintana Roo;
+IV Bis. Ayuntamientos: A los Ayuntamientos de los Municipios del Estado de Quintana Roo;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Banco de proyectos: Plataforma informática, estructura de datos o interfaz digital de información, que permite almacenar, actualizar y consultar documentos técnicos referentes a estudios y proyectos en materia de movilidad y seguridad vial;
+V. Banco de proyectos: Plataforma informática, estructura de datos o interfaz digital de información, que permite almacenar, actualizar y consultar documentos técnicos referentes a estudios y proyectos en materia de movilidad y seguridad vial;
 
-Base de Servicio: Espacio físico autorizado a los prestadores del servicio de transporte público de pasajeros o de carga, para el ascenso, descenso, transferencia de usuarios, carga y descarga de mercancía y, en su caso, contratación del servicio;
+VI. Base de Servicio: Espacio físico autorizado a los prestadores del servicio de transporte público de pasajeros o de carga, para el ascenso, descenso, transferencia de usuarios, carga y descarga de mercancía y, en su caso, contratación del servicio;
 
-Bicicleta: Vehículo no motorizado de propulsión humana a través de pedales;
+VII. Bicicleta: Vehículo no motorizado de propulsión humana a través de pedales;
 
-Biciestacionamiento: Espacio físico y/o mobiliario urbano utilizado para sujetar, resguardar y/o custodiar bicicletas por tiempo determinado;
+VIII. Biciestacionamiento: Espacio físico y/o mobiliario urbano utilizado para sujetar, resguardar y/o custodiar bicicletas por tiempo determinado;
 
-Carril Confinado: Superficie de rodadura con dispositivos de delimitación en su perímetro para el uso preferente o exclusivo de servicios de transporte;
+IX. Carril Confinado: Superficie de rodadura con dispositivos de delimitación en su perímetro para el uso preferente o exclusivo de servicios de transporte;
 
-Centro de Transferencia Modal: Espacio físico con infraestructura y equipamiento auxiliar de transporte, que sirve de conexión a los usuarios entre dos o más rutas o modos de transporte;
+X. Centro de Transferencia Modal: Espacio físico con infraestructura y equipamiento auxiliar de transporte, que sirve de conexión a los usuarios entre dos o más rutas o modos de transporte;
 
-Ciclista: Conductor de un vehículo de tracción humana a través de pedales. Se considera ciclista a aquellos que conducen bicicletas asistidas por motores eléctricos, siempre y cuando ésta desarrolle velocidades de hasta 25 kilómetros por hora. Los menores de doce años a bordo de un vehículo no motorizado serán considerados peatones;
+XI. Ciclista: Conductor de un vehículo de tracción humana a través de pedales. Se considera ciclista a aquellos que conducen bicicletas asistidas por motores eléctricos, siempre y cuando ésta desarrolle velocidades de hasta 25 kilómetros por hora. Los menores de doce años a bordo de un vehículo no motorizado serán considerados peatones;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Complementariedad: Característica del Sistema Integrado de Transporte de Quintana Roo, en el que los diversos servicios de transporte de personas pasajeras se estructuran para generar una sola red que permita a las personas usuarias tener diversas opciones para sus desplazamientos;
+XII. Complementariedad: Característica del Sistema Integrado de Transporte de Quintana Roo, en el que los diversos servicios de transporte de personas pasajeras se estructuran para generar una sola red que permita a las personas usuarias tener diversas opciones para sus desplazamientos;
 
-Conductor: Toda persona que maneje un vehículo en cualquiera de sus modalidades;
+XIII. Conductor: Toda persona que maneje un vehículo en cualquiera de sus modalidades;
 
-Congestionamiento vial: La condición de un flujo vehicular que se ve saturado debido al exceso de demanda de las vías comúnmente en las horas de máxima demanda, produciendo incrementos en los tiempos de viaje, recorridos y consumo excesivo de combustible;
+XIV. Congestionamiento vial: La condición de un flujo vehicular que se ve saturado debido al exceso de demanda de las vías comúnmente en las horas de máxima demanda, produciendo incrementos en los tiempos de viaje, recorridos y consumo excesivo de combustible;
 
-(DEROGADA, P.O. 5 DE MARZO DE 2026)
+XV. (DEROGADA, P.O. 5 DE MARZO DE 2026)
 
-Dictamen: Resultado de la evaluación técnico-jurídica emitida por la autoridad competente, respecto de un asunto sometido a su análisis;
+XVI. Dictamen: Resultado de la evaluación técnico-jurídica emitida por la autoridad competente, respecto de un asunto sometido a su análisis;
 
-Diseño universal: Diseño de productos, entornos, programas y servicios que pueda (sic) utilizar todas las personas en la mayor medida posible sin necesidad de adaptación ni diseño especializado, dicho diseño no excluirá las ayudas técnicas para grupos particulares de personas con discapacidad cuando se necesite. Esta condición será esencial para el diseño de las vialidades y los servicios de transporte público con el fin de permitir su fácil uso y aprovechamiento por parte de las personas, independientemente de sus condiciones;
-
-*ADICIONADA, P.O. 5 DE MARZO DE 2026*
-
-Educación vial: Conjunto de principios, valores, conductas y prácticas que contribuyen a la formación y conocimiento integral de una cultura de la movilidad por parte de personas peatonas, usuarias, ciclistas, conductoras y autoridades para garantizar la vida, la integridad física, la seguridad, la responsabilidad, el buen comportamiento y la observancia de los derechos humanos;
+XVII. Diseño universal: Diseño de productos, entornos, programas y servicios que pueda (sic) utilizar todas las personas en la mayor medida posible sin necesidad de adaptación ni diseño especializado, dicho diseño no excluirá las ayudas técnicas para grupos particulares de personas con discapacidad cuando se necesite. Esta condición será esencial para el diseño de las vialidades y los servicios de transporte público con el fin de permitir su fácil uso y aprovechamiento por parte de las personas, independientemente de sus condiciones;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Electrolinera: Estación de servicio abierta al público que cuenta con infraestructura de carga para vehículos eléctricos y vehículos eléctricos híbridos conectables, incluyendo las instalaciones ubicadas en espacios destinados exclusivamente a la carga de vehículos eléctricos y vehículos eléctricos híbridos conectables donde se realiza un cobro por la carga de estos vehículos;
+XVII Bis. Educación vial: Conjunto de principios, valores, conductas y prácticas que contribuyen a la formación y conocimiento integral de una cultura de la movilidad por parte de personas peatonas, usuarias, ciclistas, conductoras y autoridades para garantizar la vida, la integridad física, la seguridad, la responsabilidad, el buen comportamiento y la observancia de los derechos humanos;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Electromovilidad: Sistema de transporte terrestre basado en vehículos con un sistema de tracción eléctrica o sistema híbrido que toman energía de un sistema de suministro eléctrico y que se utilizan para transportar personas o bienes materiales;
+XVII Ter. Electrolinera: Estación de servicio abierta al público que cuenta con infraestructura de carga para vehículos eléctricos y vehículos eléctricos híbridos conectables, incluyendo las instalaciones ubicadas en espacios destinados exclusivamente a la carga de vehículos eléctricos y vehículos eléctricos híbridos conectables donde se realiza un cobro por la carga de estos vehículos;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Electroterminal: Instalaciones y equipos para la carga de vehículos eléctricos y vehículos eléctricos híbridos conectables destinados para el servicio de transporte público de personas pasajeras o carga y de servicio privado;
-
-Elementos incorporados a la vialidad: Conjunto de objetos adicionados a la vialidad que no forman parte intrínseca de la misma;
-
-Elementos inherentes a la vialidad: Conjunto de objetos que forman parte intrínseca de la vialidad;
-
-Equipamiento auxiliar de transporte: Los accesorios directos e indirectos que resulten complementarios a la prestación del servicio de transporte público de pasajeros y de carga, que sean susceptibles de permiso o autorización;
-
-Estacionamiento en vía pública: Espacio físico establecido en la vialidad, para detener y desocupar los vehículos, cuando así lo disponga la autoridad competente se realizará el pago de una tarifa;
-
-Estacionamiento Privado: Es aquel espacio físico para satisfacer las necesidades de individuos, instituciones o empresas para el resguardo de vehículos, siempre que el servicio sea gratuito;
-
-Estacionamiento Público: Espacio físico para satisfacer las necesidades del público en general para el resguardo al público en general, mediante el pago de una tarifa;
-
-Estacionamiento: Espacio físico o lugar utilizado para detener, custodiar y/o guardar un vehículo por tiempo determinado;
-
-Explotación y aprovechamiento de vías de servicios: Toda actividad lucrativa que, mediante concesión, permiso o autorización de autoridad competente, se permita realizar a particulares sobre estacionamientos, vías públicas del Estado y prestación de servicios públicos de transporte;
-
-Externalidades negativas: Efectos indirectos de los desplazamientos que reducen el bienestar de las personas que realizan los viajes y/o a la sociedad en su conjunto. Algunos de estos daños pueden ser: contaminación atmosférica y auditiva, congestionamiento vial, hechos de tránsito, sedentarismo, entre otros;
-
-Externalidades positivas: Efectos indirectos de los desplazamientos que generan bienestar a las personas que realizan los viajes y/o a la sociedad en su conjunto. Algunos de estos beneficios pueden ser: uso eficiente del espacio público, revitalización de la vía pública, reducción de hechos de tránsito, eliminación de emisiones al ambiente, entre otros;
-
-Externalidades: Efectos indirectos que generan los desplazamientos de personas y bienes y que no se reflejan en los costos de los mismos. Los impactos positivos o negativos pueden afectar tanto aquellos que realizan el viaje como a la sociedad en su conjunto;
-
-Funcionalidad de la vía pública: El uso adecuado y eficiente de la vía pública, generado a través de la interacción de los elementos que la conforman y de la dinámica propia que en ella se desarrolla, para la óptima prestación de los servicios públicos urbanos, la movilidad y la imagen urbana, procurando la seguridad, comodidad y disfrute de todos sus usuarios;
+XVII Quáter. Electromovilidad: Sistema de transporte terrestre basado en vehículos con un sistema de tracción eléctrica o sistema híbrido que toman energía de un sistema de suministro eléctrico y que se utilizan para transportar personas o bienes materiales;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Gestión de la demanda de movilidad: Conjunto de medidas, programas y estrategias que inciden en la conducta de las personas usuarias a fin de reducir viajes o cambiar el modo de transporte, con el fin de optimizar tiempos en los desplazamientos;
+XVII Quinquies. Electroterminal: Instalaciones y equipos para la carga de vehículos eléctricos y vehículos eléctricos híbridos conectables destinados para el servicio de transporte público de personas pasajeras o carga y de servicio privado;
+
+XVIII. Elementos incorporados a la vialidad: Conjunto de objetos adicionados a la vialidad que no forman parte intrínseca de la misma;
+
+XIX. Elementos inherentes a la vialidad: Conjunto de objetos que forman parte intrínseca de la vialidad;
+
+XX. Equipamiento auxiliar de transporte: Los accesorios directos e indirectos que resulten complementarios a la prestación del servicio de transporte público de pasajeros y de carga, que sean susceptibles de permiso o autorización;
+
+XXI. Estacionamiento en vía pública: Espacio físico establecido en la vialidad, para detener y desocupar los vehículos, cuando así lo disponga la autoridad competente se realizará el pago de una tarifa;
+
+XXII. Estacionamiento Privado: Es aquel espacio físico para satisfacer las necesidades de individuos, instituciones o empresas para el resguardo de vehículos, siempre que el servicio sea gratuito;
+
+XXIII. Estacionamiento Público: Espacio físico para satisfacer las necesidades del público en general para el resguardo al público en general, mediante el pago de una tarifa;
+
+XXIV. Estacionamiento: Espacio físico o lugar utilizado para detener, custodiar y/o guardar un vehículo por tiempo determinado;
+
+XXV. Explotación y aprovechamiento de vías de servicios: Toda actividad lucrativa que, mediante concesión, permiso o autorización de autoridad competente, se permita realizar a particulares sobre estacionamientos, vías públicas del Estado y prestación de servicios públicos de transporte;
+
+XXVI. Externalidades negativas: Efectos indirectos de los desplazamientos que reducen el bienestar de las personas que realizan los viajes y/o a la sociedad en su conjunto. Algunos de estos daños pueden ser: contaminación atmosférica y auditiva, congestionamiento vial, hechos de tránsito, sedentarismo, entre otros;
+
+XXVII. Externalidades positivas: Efectos indirectos de los desplazamientos que generan bienestar a las personas que realizan los viajes y/o a la sociedad en su conjunto. Algunos de estos beneficios pueden ser: uso eficiente del espacio público, revitalización de la vía pública, reducción de hechos de tránsito, eliminación de emisiones al ambiente, entre otros;
+
+XXVIII. Externalidades: Efectos indirectos que generan los desplazamientos de personas y bienes y que no se reflejan en los costos de los mismos. Los impactos positivos o negativos pueden afectar tanto aquellos que realizan el viaje como a la sociedad en su conjunto;
+
+XXIX. Funcionalidad de la vía pública: El uso adecuado y eficiente de la vía pública, generado a través de la interacción de los elementos que la conforman y de la dinámica propia que en ella se desarrolla, para la óptima prestación de los servicios públicos urbanos, la movilidad y la imagen urbana, procurando la seguridad, comodidad y disfrute de todos sus usuarios;
+
+*ADICIONADA, P.O. 5 DE MARZO DE 2026*
+
+XXIX Bis. Gestión de la demanda de movilidad: Conjunto de medidas, programas y estrategias que inciden en la conducta de las personas usuarias a fin de reducir viajes o cambiar el modo de transporte, con el fin de optimizar tiempos en los desplazamientos;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Gobernadora o Gobernador: La persona Titular del Poder Ejecutivo del Estado;
+XXX. Gobernadora o Gobernador: La persona Titular del Poder Ejecutivo del Estado;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Grupo en Situación de Vulnerabilidad: Sector de la población que por cierta característica pueden encontrar barreras para ejercer su derecho a la movilidad, tales como población de menores ingresos, población indígena, personas con discapacidad, mujeres embarazadas y personas gestantes, personas adultas mayores, comunidad LGBTTTIQ, mujeres, niñas, niños y adolescentes y demás personas que por su condición particular enfrenten algún tipo de exclusión;
+XXXI. Grupo en Situación de Vulnerabilidad: Sector de la población que por cierta característica pueden encontrar barreras para ejercer su derecho a la movilidad, tales como población de menores ingresos, población indígena, personas con discapacidad, mujeres embarazadas y personas gestantes, personas adultas mayores, comunidad LGBTTTIQ, mujeres, niñas, niños y adolescentes y demás personas que por su condición particular enfrenten algún tipo de exclusión;
 
-Hecho de tránsito: Evento producido por el tránsito vehicular, en el que interviene por lo menos un vehículo, causando lesiones o muerte de personas y/o daños materiales;
+XXXII. Hecho de tránsito: Evento producido por el tránsito vehicular, en el que interviene por lo menos un vehículo, causando lesiones o muerte de personas y/o daños materiales;
 
-Impacto de movilidad: Influencia o alteración en los desplazamientos de personas y bienes que causa una obra privada en el entorno en el que se ubica;
-
-*REFORMADA, P.O. 5 DE MARZO DE 2026*
-
-Infraestructura para la Movilidad: Conjunto de elementos físicos y estructurales, tales como carreteras, autopistas, puentes, distribuidores, túneles, ciclovías, estaciones, banquetas, cruces peatonales, ciclopuertos, carriles confinados, zonas de transferencia modal, bajo puentes, pasos a desnivel, terminales, patios de maniobra, centros de consolidación, hubs logísticos, infraestructura de última milla y demás instalaciones que permiten el desplazamiento de personas y bienes, así como el funcionamiento de los sistemas de transporte público conforme a los ámbitos de competencia federal, estatal y municipal previstos en la Constitución, la Ley General de Movilidad y Seguridad Vial y en la presente Ley;
-
-Infraestructura: Conjunto de elementos con que cuenta la vialidad que tienen una finalidad de beneficio general, y que permiten su mejor funcionamiento e imagen urbana;
-
-Instituto: Instituto de Movilidad del Estado de Quintana Roo;
+XXXIII. Impacto de movilidad: Influencia o alteración en los desplazamientos de personas y bienes que causa una obra privada en el entorno en el que se ubica;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Itinerario: Recorrido o trayecto determinado que realizan las unidades de transporte público de personas pasajeras conforme a un horario programado;
+XXXIV. Infraestructura para la Movilidad: Conjunto de elementos físicos y estructurales, tales como carreteras, autopistas, puentes, distribuidores, túneles, ciclovías, estaciones, banquetas, cruces peatonales, ciclopuertos, carriles confinados, zonas de transferencia modal, bajo puentes, pasos a desnivel, terminales, patios de maniobra, centros de consolidación, hubs logísticos, infraestructura de última milla y demás instalaciones que permiten el desplazamiento de personas y bienes, así como el funcionamiento de los sistemas de transporte público conforme a los ámbitos de competencia federal, estatal y municipal previstos en la Constitución, la Ley General de Movilidad y Seguridad Vial y en la presente Ley;
 
-Lanzadera: Espacio físico para el estacionamiento momentáneo de unidades del transporte público, mientras se libera la zona de maniobras de ascenso y descenso en los centros de transferencia modal o bases de servicio;
+XXXV. Infraestructura: Conjunto de elementos con que cuenta la vialidad que tienen una finalidad de beneficio general, y que permiten su mejor funcionamiento e imagen urbana;
 
-Legislatura: La Legislatura del Estado de Quintana Roo;
-
-Ley: Ley de Movilidad del Estado de Quintana Roo;
+XXXVI. Instituto: Instituto de Movilidad del Estado de Quintana Roo;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Licencia de conducir: Documento que otorga el Instituto a una persona física y que lo autoriza para conducir un vehículo motorizado en la modalidad solicitada, previo cumplimiento de los requisitos establecidos en esta Ley y en los ordenamientos jurídicos y administrativos, y previa comprobación de pago de la tarifa o contribución correspondiente;
+XXXVII. Itinerario: Recorrido o trayecto determinado que realizan las unidades de transporte público de personas pasajeras conforme a un horario programado;
+
+XXXVIII. Lanzadera: Espacio físico para el estacionamiento momentáneo de unidades del transporte público, mientras se libera la zona de maniobras de ascenso y descenso en los centros de transferencia modal o bases de servicio;
+
+XXXIX. Legislatura: La Legislatura del Estado de Quintana Roo;
+
+XL. Ley: Ley de Movilidad del Estado de Quintana Roo;
+
+*REFORMADA, P.O. 5 DE MARZO DE 2026*
+
+XLI. Licencia de conducir: Documento que otorga el Instituto a una persona física y que lo autoriza para conducir un vehículo motorizado en la modalidad solicitada, previo cumplimiento de los requisitos establecidos en esta Ley y en los ordenamientos jurídicos y administrativos, y previa comprobación de pago de la tarifa o contribución correspondiente;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Micromovilidad: Modalidad de transporte que usa vehículos ligeros personales de transporte tanto en sus versiones mecánicas, eléctricas o de propulsión humana, amigables con el medio ambiente, y con velocidades máximas de 50 kilómetros por hora;
+XLII. Micromovilidad: Modalidad de transporte que usa vehículos ligeros personales de transporte tanto en sus versiones mecánicas, eléctricas o de propulsión humana, amigables con el medio ambiente, y con velocidades máximas de 50 kilómetros por hora;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Motocarro y/o mototaxi: Vehículo construido de fábrica de tres ruedas cuya parte anterior deriva de la parte mecánica de una motocicleta y la parte posterior cuenta con capacidad para transportar pasajeros. Cuando sean destinados para prestar el servicio de transporte de pasajeros, podrán circular únicamente en las vialidades terciarias o locales autorizadas por el Instituto, de acuerdo con los instrumentos de planeación urbana de cada Ayuntamiento. Asimismo, ningún vehículo deberá experimentar modificaciones en su interior o exterior para incrementar la capacidad de pasajeros a bordo, por lo que deberán conservar sus condiciones físicas y mecánicas de fabricación de origen;
+XLIII. Motocarro y/o mototaxi: Vehículo construido de fábrica de tres ruedas cuya parte anterior deriva de la parte mecánica de una motocicleta y la parte posterior cuenta con capacidad para transportar pasajeros. Cuando sean destinados para prestar el servicio de transporte de pasajeros, podrán circular únicamente en las vialidades terciarias o locales autorizadas por el Instituto, de acuerdo con los instrumentos de planeación urbana de cada Ayuntamiento. Asimismo, ningún vehículo deberá experimentar modificaciones en su interior o exterior para incrementar la capacidad de pasajeros a bordo, por lo que deberán conservar sus condiciones físicas y mecánicas de fabricación de origen;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Motocicleta: Vehículo motorizado que utiliza manubrio para su conducción, con dos o más ruedas, que está equipado con motor eléctrico o de combustión interna de cuatro tiempos con un cilindraje a partir de cuarenta y nueve centímetros cúbicos de desplazamiento, que es inclinado por su conductor hacia el interior de una curva para contrarrestar la fuerza centrífuga y que cumpla con las disposiciones estipuladas en la Norma Oficial Mexicana en materia de identificación vehicular;
+XLIV. Motocicleta: Vehículo motorizado que utiliza manubrio para su conducción, con dos o más ruedas, que está equipado con motor eléctrico o de combustión interna de cuatro tiempos con un cilindraje a partir de cuarenta y nueve centímetros cúbicos de desplazamiento, que es inclinado por su conductor hacia el interior de una curva para contrarrestar la fuerza centrífuga y que cumpla con las disposiciones estipuladas en la Norma Oficial Mexicana en materia de identificación vehicular;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Motociclista: Persona que conduce una motocicleta;
+XLV. Motociclista: Persona que conduce una motocicleta;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Movilidad: El conjunto de desplazamientos de personas, bienes y mercancías, a través de diversos modos, orientado a satisfacer las necesidades de las personas;
+XLVI. Movilidad: El conjunto de desplazamientos de personas, bienes y mercancías, a través de diversos modos, orientado a satisfacer las necesidades de las personas;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Movilidad activa o no motorizada: Desplazamientos realizados a pie o mediante vehículos no motorizados.
+XLVII. Movilidad activa o no motorizada: Desplazamientos realizados a pie o mediante vehículos no motorizados.
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Municipio: Los Municipios del Estado de Quintana Roo;
+XLVIII. Municipio: Los Municipios del Estado de Quintana Roo;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Movilidad limitada: La condición temporal o permanente que presenta una persona derivada de su edad, desarrollo intelectual, discapacidad, impedimento físico o sus especiales circunstancias de marginación que la colocan en una situación de vulnerabilidad para ejercer el derecho a la movilidad;
+XLVIII Bis. Movilidad limitada: La condición temporal o permanente que presenta una persona derivada de su edad, desarrollo intelectual, discapacidad, impedimento físico o sus especiales circunstancias de marginación que la colocan en una situación de vulnerabilidad para ejercer el derecho a la movilidad;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Nomenclatura: Conjunto de elementos y objetos visuales que se colocan en la vialidad para indicar los nombres de las colonias, pueblos, barrios, vías y espacios públicos del Estado, con el propósito de su identificación por parte de las personas;
+XLIX. Nomenclatura: Conjunto de elementos y objetos visuales que se colocan en la vialidad para indicar los nombres de las colonias, pueblos, barrios, vías y espacios públicos del Estado, con el propósito de su identificación por parte de las personas;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Parque vehicular: Conjunto de unidades vehiculares destinados a la prestación de servicios de transporte;
+L. Parque vehicular: Conjunto de unidades vehiculares destinados a la prestación de servicios de transporte;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Persona peatona: Persona que transita por la vía a pie o que por su condición de discapacidad o de movilidad limitada utilizan ayudas técnicas para desplazarse; incluye menores de doce años a bordo de un vehículo no motorizado;
+LI. Persona peatona: Persona que transita por la vía a pie o que por su condición de discapacidad o de movilidad limitada utilizan ayudas técnicas para desplazarse; incluye menores de doce años a bordo de un vehículo no motorizado;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Permisionario: Persona física o moral que, al amparo de un permiso otorgado por el Instituto, realiza la prestación del servicio público, privado o mercantil, de transporte de pasajeros y carga, sujetándose a las disposiciones de la presente Ley;
+LII. Permisionario: Persona física o moral que, al amparo de un permiso otorgado por el Instituto, realiza la prestación del servicio público, privado o mercantil, de transporte de pasajeros y carga, sujetándose a las disposiciones de la presente Ley;
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2023*
 
-Permiso para conducir: Documento que otorga el Instituto a una persona mayor de quince y menor de dieciocho años de edad y que lo autoriza para conducir un vehículo motorizado, previo cumplimiento de los requisitos establecidos en esta Ley, en los ordenamientos jurídicos y administrativos, y previa comprobación del pago de la tarifa o contribución correspondiente;
+LIII. Permiso para conducir: Documento que otorga el Instituto a una persona mayor de quince y menor de dieciocho años de edad y que lo autoriza para conducir un vehículo motorizado, previo cumplimiento de los requisitos establecidos en esta Ley, en los ordenamientos jurídicos y administrativos, y previa comprobación del pago de la tarifa o contribución correspondiente;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Personas con movilidad limitada: Personas que, de forma temporal o permanentemente, debido a edad, desarrollo intelectual, impedimento físico, accidente o circunstancias especiales de marginación o alguna otra condición, realizan un desplazamiento lento, difícil o desequilibrado. Incluye a niñas, niños, mujeres embarazadas y personas gestantes, personas adultas mayores, personas adultas que transitan con niñas o niños pequeños, personas con discapacidad, personas con equipaje o paquetes;
+LIV. Personas con movilidad limitada: Personas que, de forma temporal o permanentemente, debido a edad, desarrollo intelectual, impedimento físico, accidente o circunstancias especiales de marginación o alguna otra condición, realizan un desplazamiento lento, difícil o desequilibrado. Incluye a niñas, niños, mujeres embarazadas y personas gestantes, personas adultas mayores, personas adultas que transitan con niñas o niños pequeños, personas con discapacidad, personas con equipaje o paquetes;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Plataformas tecnológicas o digitales: Programas descargables en teléfonos móviles o instrumentos electrónicos a través de las cuales se puedan descargar o recibir datos o comunicaciones de voz a través de la telefonía celular o internet;
+LV. Plataformas tecnológicas o digitales: Programas descargables en teléfonos móviles o instrumentos electrónicos a través de las cuales se puedan descargar o recibir datos o comunicaciones de voz a través de la telefonía celular o internet;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Promovente: Persona física o moral, con personalidad jurídica, que solicita autorización del impacto de movilidad, y que somete a consideración del Instituto las solicitudes de factibilidad de movilidad, informe preventivo y las manifestaciones de impacto de movilidad que correspondan;
+LVI. Promovente: Persona física o moral, con personalidad jurídica, que solicita autorización del impacto de movilidad, y que somete a consideración del Instituto las solicitudes de factibilidad de movilidad, informe preventivo y las manifestaciones de impacto de movilidad que correspondan;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Reglamento: Reglamento de la Ley de Movilidad del Estado de Quintana Roo;
+LVII. Reglamento: Reglamento de la Ley de Movilidad del Estado de Quintana Roo;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Reincidencia: La comisión de dos o más infracciones establecidas en la presente Ley o sus Reglamentos, en un periodo no mayor de seis meses;
+LVIII. Reincidencia: La comisión de dos o más infracciones establecidas en la presente Ley o sus Reglamentos, en un periodo no mayor de seis meses;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Remolque: Vehículo no dotado de medios de propulsión y destinado a ser llevado por otro vehículo. Para efectos de esta Ley los remolques y casas rodantes que dependan de un vehículo motorizado serán registrados como vehículos independientes;
+LIX. Remolque: Vehículo no dotado de medios de propulsión y destinado a ser llevado por otro vehículo. Para efectos de esta Ley los remolques y casas rodantes que dependan de un vehículo motorizado serán registrados como vehículos independientes;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Revista vehicular: Es la revisión documental y la inspección física y mecánica de las unidades, equipamiento auxiliar de las unidades de transporte de pasajeros y carga, a fin de comprobar el cumplimiento de las disposiciones en materia de seguridad, equipo, aditamentos, sistemas y en general, las condiciones de operación y especificaciones técnicas para la óptima prestación del servicio;
+LX. Revista vehicular: Es la revisión documental y la inspección física y mecánica de las unidades, equipamiento auxiliar de las unidades de transporte de pasajeros y carga, a fin de comprobar el cumplimiento de las disposiciones en materia de seguridad, equipo, aditamentos, sistemas y en general, las condiciones de operación y especificaciones técnicas para la óptima prestación del servicio;
 
 *ADICIONADA, P.O. 28 DE ABRIL DE 2023*
 
-Rótulo de Identificación vehicular: Al conjunto de letras, números y/o códigos en los vehículos que presten el servicio público o privado de transporte de pasajeros para su identificación, conforme a las características que el instituto determine.
+LX Bis. Rótulo de Identificación vehicular: Al conjunto de letras, números y/o códigos en los vehículos que presten el servicio público o privado de transporte de pasajeros para su identificación, conforme a las características que el instituto determine.
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Seguridad Vial: Conjunto de políticas y sistemas orientados a establecer las normas de circulación de transporte de personas y objetos; el estacionamiento y tránsito de vehículos en las vías de comunicación Estatal y Municipal; y la prevención de hechos de tránsito, conforme al Reglamento de Tránsito correspondiente y demás normas legales aplicables;
+LXI. Seguridad Vial: Conjunto de políticas y sistemas orientados a establecer las normas de circulación de transporte de personas y objetos; el estacionamiento y tránsito de vehículos en las vías de comunicación Estatal y Municipal; y la prevención de hechos de tránsito, conforme al Reglamento de Tránsito correspondiente y demás normas legales aplicables;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Señalización Vial: Conjunto de elementos y objetos visuales de contenido informativo, indicativo, restrictivo, preventivo, prohibitivo o de cualquier otro carácter, que se colocan en la vialidad;
+LXII. Señalización Vial: Conjunto de elementos y objetos visuales de contenido informativo, indicativo, restrictivo, preventivo, prohibitivo o de cualquier otro carácter, que se colocan en la vialidad;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Servicios Públicos de Transporte: El servicio de transporte de personas pasajeras en general, de carga, de renta de toda clase de vehículos, incluyendo los de micromovilidad, especializado, de estacionamiento, sitios y terminales, que presta el Estado de Quintana Roo por sí o a través de personas físicas o morales mediante el régimen de concesión o de permiso, a excepción del urbano de personas pasajeras en autobuses en ruta establecida que corresponde a los Municipios, de conformidad con lo dispuesto en la Ley de los Municipios del Estado de Quintana Roo, cuya prestación, regulación, operación y otorgamiento de concesiones podrá ser asumido por el Poder Ejecutivo del Estado a través del Instituto, mediante convenios suscritos por sus gobiernos municipales, con la aprobación de sus Ayuntamientos, en los que expresamente se establezca la transferencia de facultades necesarias para su operación;
+LXIII. Servicios Públicos de Transporte: El servicio de transporte de personas pasajeras en general, de carga, de renta de toda clase de vehículos, incluyendo los de micromovilidad, especializado, de estacionamiento, sitios y terminales, que presta el Estado de Quintana Roo por sí o a través de personas físicas o morales mediante el régimen de concesión o de permiso, a excepción del urbano de personas pasajeras en autobuses en ruta establecida que corresponde a los Municipios, de conformidad con lo dispuesto en la Ley de los Municipios del Estado de Quintana Roo, cuya prestación, regulación, operación y otorgamiento de concesiones podrá ser asumido por el Poder Ejecutivo del Estado a través del Instituto, mediante convenios suscritos por sus gobiernos municipales, con la aprobación de sus Ayuntamientos, en los que expresamente se establezca la transferencia de facultades necesarias para su operación;
 
 *ADICIONADA, P.O. 28 DE ABRIL DE 2023*
 
-Servicio Privado de Transporte: Son todos aquellos servicios de naturaleza privada, los cuales no están sujetas (sic) a una concesión, requiriendo necesariamente un permiso por parte del Instituto para realizar sus actividades conforme a lo establecido en la presente Ley y su Reglamento.
+LXIII Bis. Servicio Privado de Transporte: Son todos aquellos servicios de naturaleza privada, los cuales no están sujetas (sic) a una concesión, requiriendo necesariamente un permiso por parte del Instituto para realizar sus actividades conforme a lo establecido en la presente Ley y su Reglamento.
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Siniestro de tránsito: Cualquier suceso, hecho, accidente o evento en la vía pública derivado del tránsito vehicular y de personas, en el que interviene por lo menos un vehículo y en el cual se causan la muerte, lesiones, incluidas en las que se adquiere alguna discapacidad, o daños materiales, que puede prevenirse y sus efectos adversos atenuarse;
+LXIII Ter. Siniestro de tránsito: Cualquier suceso, hecho, accidente o evento en la vía pública derivado del tránsito vehicular y de personas, en el que interviene por lo menos un vehículo y en el cual se causan la muerte, lesiones, incluidas en las que se adquiere alguna discapacidad, o daños materiales, que puede prevenirse y sus efectos adversos atenuarse;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Sistema de Movilidad: Conjunto de elementos y recursos relacionados, cuya estructura e interacción permiten el desplazamiento de personas y bienes; y todos aquellos que se relacionen directa o indirectamente con la movilidad;
+LXIV. Sistema de Movilidad: Conjunto de elementos y recursos relacionados, cuya estructura e interacción permiten el desplazamiento de personas y bienes; y todos aquellos que se relacionen directa o indirectamente con la movilidad;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Supervisión: Acto de autoridad mediante el cual el Instituto, sujetándose a las reglas esenciales del procedimiento, comprueba el cumplimiento de las disposiciones legales, reglamentarias y administrativas aplicables en materia de movilidad;
+LXV. Supervisión: Acto de autoridad mediante el cual el Instituto, sujetándose a las reglas esenciales del procedimiento, comprueba el cumplimiento de las disposiciones legales, reglamentarias y administrativas aplicables en materia de movilidad;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Taxi: Vehículo destinado al servicio de transporte público individual de pasajeros;
+LXVI. Taxi: Vehículo destinado al servicio de transporte público individual de pasajeros;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Tecnologías sustentables: Tecnologías que incluyen productos, dispositivos, servicios y procesos amigables con el medio ambiente que reducen o eliminan el impacto al entorno a través del incremento de la eficiencia en el uso de recursos, mejoras en el desempeño y reducción de emisiones contaminantes;
+LXVII. Tecnologías sustentables: Tecnologías que incluyen productos, dispositivos, servicios y procesos amigables con el medio ambiente que reducen o eliminan el impacto al entorno a través del incremento de la eficiencia en el uso de recursos, mejoras en el desempeño y reducción de emisiones contaminantes;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Transferencia modal: Cambio de un modo de transporte a otro que realiza una persona para continuar con un desplazamiento;
+LXVIII. Transferencia modal: Cambio de un modo de transporte a otro que realiza una persona para continuar con un desplazamiento;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Unidad: Todo vehículo autorizado para prestar el servicio de transporte en los términos de esta Ley y sus Reglamentos;
+LXIX. Unidad: Todo vehículo autorizado para prestar el servicio de transporte en los términos de esta Ley y sus Reglamentos;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Persona usuaria: Todas las personas que realizan desplazamientos haciendo uso del sistema de movilidad;
+LXX. Persona usuaria: Todas las personas que realizan desplazamientos haciendo uso del sistema de movilidad;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Vehículo: Todo medio autopropulsado que se usa para transportar personas o bienes;
+LXXI. Vehículo: Todo medio autopropulsado que se usa para transportar personas o bienes;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Vehículos de micromovilidad: Se consideran los vehículos ligeros personales tanto en sus versiones mecánicas como eléctricas o de propulsión humana, como son bicicletas, motonetas eléctricas, autos eléctricos de pequeña escala y los demás que señale el Instituto en su reglamento.
+LXXII. Vehículos de micromovilidad: Se consideran los vehículos ligeros personales tanto en sus versiones mecánicas como eléctricas o de propulsión humana, como son bicicletas, motonetas eléctricas, autos eléctricos de pequeña escala y los demás que señale el Instituto en su reglamento.
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Vehículo motorizado: Aquellos vehículos de transporte terrestre de pasajeros o carga, que para su tracción dependen de una máquina de combustión interna o eléctrica;
+LXXIII. Vehículo motorizado: Aquellos vehículos de transporte terrestre de pasajeros o carga, que para su tracción dependen de una máquina de combustión interna o eléctrica;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Vehículo no motorizado: Aquellos vehículos que utilizan tracción humana o animal para su desplazamiento;
+LXXIV. Vehículo no motorizado: Aquellos vehículos que utilizan tracción humana o animal para su desplazamiento;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Vía pública: Todo espacio de uso común destinado al tránsito de peatones y vehículos; así como a la prestación de servicios públicos y la instalación de infraestructura y mobiliario urbano; y en general todo terreno del dominio público y de uso común que se encuentre o ubique dentro de los límites del Estado de Quintana Roo;
+LXXV. Vía pública: Todo espacio de uso común destinado al tránsito de peatones y vehículos; así como a la prestación de servicios públicos y la instalación de infraestructura y mobiliario urbano; y en general todo terreno del dominio público y de uso común que se encuentre o ubique dentro de los límites del Estado de Quintana Roo;
 
 *ADICIONADA, P.O. 26 DE ABRIL DE 2023*
 
-Vialidad: Conjunto integrado de vías de uso común que conforman la traza urbana del Estado de Quintana Roo, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos;
+LXXVI. Vialidad: Conjunto integrado de vías de uso común que conforman la traza urbana del Estado de Quintana Roo, cuya función es facilitar el tránsito eficiente y seguro de personas y vehículos;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Violencia de género: Cualquier acción u omisión, dirigido a una persona o grupo de personas en razón de su género, que les cause daño o sufrimiento psicológico, físico, patrimonial, económico, sexual o la muerte, tanto en el ámbito privado como en el público, constituye una violación grave a los derechos humanos que puede tener como resultado amenazas, agravios, maltrato, lesiones y daños asociados a la exclusión, la subordinación, la discriminación y la explotación de las personas y en específico de las niñas, adolescentes y mujeres, y que es consubstancial a la opresión de género en todas sus modalidades;
+LXXVI Bis. Violencia de género: Cualquier acción u omisión, dirigido a una persona o grupo de personas en razón de su género, que les cause daño o sufrimiento psicológico, físico, patrimonial, económico, sexual o la muerte, tanto en el ámbito privado como en el público, constituye una violación grave a los derechos humanos que puede tener como resultado amenazas, agravios, maltrato, lesiones y daños asociados a la exclusión, la subordinación, la discriminación y la explotación de las personas y en específico de las niñas, adolescentes y mujeres, y que es consubstancial a la opresión de género en todas sus modalidades;
 
 *ADICIONADA, P.O. 26 DE ABRIL DE 2023*
 
-Operador de Taxi: Persona que conduce manualmente los vehículos automotores destinados al servicio de taxi, y
+LXXVII. Operador de Taxi: Persona que conduce manualmente los vehículos automotores destinados al servicio de taxi, y
 
 *ADICIONADA, P.O. 26 DE ABRIL DE 2023*
 
-Registro Estatal de Operadores de Taxi: Padrón elaborado por el Instituto con los datos de los operadores de taxi en el Estado, por municipio y antigüedad.
+LXXVIII. Registro Estatal de Operadores de Taxi: Padrón elaborado por el Instituto con los datos de los operadores de taxi en el Estado, por municipio y antigüedad.
 
 ###### Artículo 5 Bis.
 
@@ -465,15 +468,15 @@ El Gobierno del Estado y los municipios, atendiendo a la normatividad aplicable,
 
 La administración pública proporcionará los medios necesarios para que las personas puedan elegir libremente la forma de trasladarse a fin de acceder a los bienes, servicios y oportunidades que ofrece el Estado de Quintana Roo. Para el diseño y la ejecución de las políticas y acciones en materia de movilidad, se considerará el nivel de vulnerabilidad de las personas usuarias, las externalidades que genera cada modo de transporte y su contribución a la productividad. Se otorgará prioridad en la utilización del espacio vial y se valorará la distribución de recursos presupuestales de acuerdo a la siguiente jerarquía de movilidad:
 
-Personas peatonas, con un enfoque equitativo y diferenciado en razón de género, personas con discapacidad y movilidad limitada;
+I. Personas peatonas, con un enfoque equitativo y diferenciado en razón de género, personas con discapacidad y movilidad limitada;
 
-Personas ciclistas y usuarias de vehículos no motorizados;
+II. Personas ciclistas y usuarias de vehículos no motorizados;
 
-Personas usuarias y prestadoras del servicio de transporte público de personas pasajeras;
+III. Personas usuarias y prestadoras del servicio de transporte público de personas pasajeras;
 
-Personas prestadoras de servicios de transporte de carga y distribución de mercancías, y
+IV. Personas prestadoras de servicios de transporte de carga y distribución de mercancías, y
 
-Personas usuarias de vehículos motorizados particulares.
+V. Personas usuarias de vehículos motorizados particulares.
 
 El Instituto y las dependencias y entidades de la administración pública del Estado, así como los municipios, conducirán sus políticas y acciones conforme a lo dispuesto por la jerarquía de movilidad, procurando en todo momento su cumplimiento y protección.
 
@@ -491,95 +494,95 @@ Las políticas y acciones derivadas de la presente Ley, se realizarán conforme 
 
 *REFORMADA Y REUBICADA, P.O. 5 DE MARZO DE 2026*
 
-Accesibilidad: Garantizar el acceso pleno en igualdad de condiciones, con dignidad y autonomía a todas las personas al espacio público, infraestructura, servicios, vehículos, transporte público y los sistemas de movilidad tanto en zonas urbanas como rurales e insulares mediante la identificación y eliminación de obstáculos y barreras de acceso, discriminación, exclusiones, restricciones físicas, culturales, económicas, así como el uso de ayudas técnicas y perros de asistencia, con especial atención a personas con discapacidad, movilidad limitada y grupos en situación de vulnerabilidad;
+I. Accesibilidad: Garantizar el acceso pleno en igualdad de condiciones, con dignidad y autonomía a todas las personas al espacio público, infraestructura, servicios, vehículos, transporte público y los sistemas de movilidad tanto en zonas urbanas como rurales e insulares mediante la identificación y eliminación de obstáculos y barreras de acceso, discriminación, exclusiones, restricciones físicas, culturales, económicas, así como el uso de ayudas técnicas y perros de asistencia, con especial atención a personas con discapacidad, movilidad limitada y grupos en situación de vulnerabilidad;
 
 *REFORMADA Y REUBICADA, P.O. 5 DE MARZO DE 2026*
 
-Calidad: Garantizar que los sistemas de movilidad, infraestructura, servicios, vehículos y transporte público cuenten con los requerimientos y las condiciones para su óptimo funcionamiento con propiedades aceptables para satisfacer las necesidades de las personas;
+II. Calidad: Garantizar que los sistemas de movilidad, infraestructura, servicios, vehículos y transporte público cuenten con los requerimientos y las condiciones para su óptimo funcionamiento con propiedades aceptables para satisfacer las necesidades de las personas;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Confiabilidad: Brindar a las personas usuarias de los servicios de transporte la certeza de que los tiempos de recorrido, los horarios de operación y los puntos de abordaje y descenso son predefinidos y seguros, de manera que se puedan planear los recorridos de mejor forma;
+III. Confiabilidad: Brindar a las personas usuarias de los servicios de transporte la certeza de que los tiempos de recorrido, los horarios de operación y los puntos de abordaje y descenso son predefinidos y seguros, de manera que se puedan planear los recorridos de mejor forma;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Diseño universal: Garantizar que todos los componentes de los sistemas de movilidad sigan los criterios de diseño universal, a fin de incluir a todas las personas independientemente de su condición y en igualdad de oportunidades, a las calles y los servicios de movilidad, de acuerdo con las condiciones de cada centro de población; así como otorgarles las condiciones mínimas de infraestructura necesarias para ejercer el derecho a la movilidad;
+IV. Diseño universal: Garantizar que todos los componentes de los sistemas de movilidad sigan los criterios de diseño universal, a fin de incluir a todas las personas independientemente de su condición y en igualdad de oportunidades, a las calles y los servicios de movilidad, de acuerdo con las condiciones de cada centro de población; así como otorgarles las condiciones mínimas de infraestructura necesarias para ejercer el derecho a la movilidad;
 
 *REFORMADA Y REUBICADA, P.O. 5 DE MARZO DE 2026*
 
-Eficiencia: Maximizar los desplazamientos ágiles y asequibles, tanto de personas usuarias como de bienes y mercancías, optimizando los recursos ambientales y económicos disponibles;
+V. Eficiencia: Maximizar los desplazamientos ágiles y asequibles, tanto de personas usuarias como de bienes y mercancías, optimizando los recursos ambientales y económicos disponibles;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Equidad: Reconocer condiciones y aspiraciones diferenciadas para lograr el ejercicio de iguales derechos y oportunidades, tanto para mujeres y hombres, así como otros grupos en situación de vulnerabilidad;
+VI. Equidad: Reconocer condiciones y aspiraciones diferenciadas para lograr el ejercicio de iguales derechos y oportunidades, tanto para mujeres y hombres, así como otros grupos en situación de vulnerabilidad;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Habitabilidad: Generar condiciones para que las vías cumplan con las funciones de movilidad y creación de espacio público de calidad, a través de la interacción social, la diversidad de actividades y la articulación de servicios, equipamientos e infraestructura;
+VII. Habitabilidad: Generar condiciones para que las vías cumplan con las funciones de movilidad y creación de espacio público de calidad, a través de la interacción social, la diversidad de actividades y la articulación de servicios, equipamientos e infraestructura;
 
 *REFORMADA Y REUBICADA, P.O. 5 DE MARZO DE 2026*
 
-Inclusión e Igualdad: Atender de forma incluyente, igualitaria y sin discriminación las necesidades de todas las personas en sus desplazamientos en el espacio público, infraestructura, servicios, vehículos, transporte público y los sistemas de movilidad;
+VIII. Inclusión e Igualdad: Atender de forma incluyente, igualitaria y sin discriminación las necesidades de todas las personas en sus desplazamientos en el espacio público, infraestructura, servicios, vehículos, transporte público y los sistemas de movilidad;
 
 *REFORMADA Y REUBICADA, P.O. 5 DE MARZO DE 2026*
 
-Innovación tecnológica: Emplear soluciones apoyadas en tecnología de punta, para almacenar, procesar y distribuir información que permita contar con nuevos sistemas, aplicaciones y servicios que contribuyan a una gestión eficiente, tendiente a la automatización y eliminación del error subjetivo, así como a la reducción de las externalidades negativas de los desplazamientos;
+IX. Innovación tecnológica: Emplear soluciones apoyadas en tecnología de punta, para almacenar, procesar y distribuir información que permita contar con nuevos sistemas, aplicaciones y servicios que contribuyan a una gestión eficiente, tendiente a la automatización y eliminación del error subjetivo, así como a la reducción de las externalidades negativas de los desplazamientos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Movilidad activa: Promover ciudades caminables, así como el uso de la bicicleta y otros modos de transporte no motorizados, como alternativas que fomenten la salud pública, la proximidad y la disminución de emisiones contaminantes;
+X. Movilidad activa: Promover ciudades caminables, así como el uso de la bicicleta y otros modos de transporte no motorizados, como alternativas que fomenten la salud pública, la proximidad y la disminución de emisiones contaminantes;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Movilidad Inteligente: La aplicación de tecnologías digitales, sistemas de información y soluciones innovadoras y adopción de modelos tecnológicos como marco referencial, en la planeación, gestión y operación del transporte y la movilidad, con el fin de optimizar la eficiencia, seguridad, accesibilidad y sostenibilidad de los desplazamientos en beneficio de la sociedad;
+XI. Movilidad Inteligente: La aplicación de tecnologías digitales, sistemas de información y soluciones innovadoras y adopción de modelos tecnológicos como marco referencial, en la planeación, gestión y operación del transporte y la movilidad, con el fin de optimizar la eficiencia, seguridad, accesibilidad y sostenibilidad de los desplazamientos en beneficio de la sociedad;
 
 *ADICIONADA [N. DE E. REFORMADA Y REUBICADA], P.O. 5 DE MARZO DE 2026*
 
-Multimodalidad: Ofrecer múltiples modos y servicios de transporte para todas las personas usuarias, los cuales deben articularse e integrarse entre sí y con la estructura urbana, para reducir la dependencia del vehículo particular motorizado;
+XII. Multimodalidad: Ofrecer múltiples modos y servicios de transporte para todas las personas usuarias, los cuales deben articularse e integrarse entre sí y con la estructura urbana, para reducir la dependencia del vehículo particular motorizado;
 
 *ADICIONADA [N. DE E. REFORMADA Y REUBICADA], P.O. 5 DE MARZO DE 2026*
 
-Participación: Establecer mecanismos para que la sociedad se involucre activamente en cada etapa del ciclo de la política pública, en un esquema basado en la implementación de metodologías de cocreación enfocadas en resolver las necesidades de las personas;
+XIII. Participación: Establecer mecanismos para que la sociedad se involucre activamente en cada etapa del ciclo de la política pública, en un esquema basado en la implementación de metodologías de cocreación enfocadas en resolver las necesidades de las personas;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Perspectiva de género: Visión científica, analítica y política que busca eliminar las causas de la desigualdad, la injusticia y la jerarquización de las personas basada en el género y que promueve la igualdad entre mujeres y hombres;
+XIV. Perspectiva de género: Visión científica, analítica y política que busca eliminar las causas de la desigualdad, la injusticia y la jerarquización de las personas basada en el género y que promueve la igualdad entre mujeres y hombres;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Progresividad: Garantizar que el derecho a la movilidad y sus derechos relacionados, estén en constante evolución, promoviéndolos de manera progresiva y gradual e incrementando constantemente el grado de su tutela, respeto, protección y garantía;
+XV. Progresividad: Garantizar que el derecho a la movilidad y sus derechos relacionados, estén en constante evolución, promoviéndolos de manera progresiva y gradual e incrementando constantemente el grado de su tutela, respeto, protección y garantía;
 
 *ADICIONADA [N. DE E. REFORMADA Y REUBICADA], P.O. 5 DE MARZO DE 2026*
 
-Resiliencia: Lograr que el sistema de movilidad tenga capacidad para soportar situaciones fortuitas o de fuerza mayor, con una recuperación breve y de bajo costo, tanto para la sociedad como para el medio ambiente;
+XVI. Resiliencia: Lograr que el sistema de movilidad tenga capacidad para soportar situaciones fortuitas o de fuerza mayor, con una recuperación breve y de bajo costo, tanto para la sociedad como para el medio ambiente;
 
 *ADICIONADA [N. DE E. REFORMADA Y REUBICADA], P.O. 5 DE MARZO DE 2026*
 
-Seguridad: Proteger la vida y la integridad física de las personas en sus desplazamientos bajo el principio de que toda muerte o lesión por siniestros de tránsito es prevenible;
+XVII. Seguridad: Proteger la vida y la integridad física de las personas en sus desplazamientos bajo el principio de que toda muerte o lesión por siniestros de tránsito es prevenible;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Seguridad vehicular: Procurar el desempeño de protección que brinda un vehículo de motor a las personas pasajeras y usuarias vulnerables, y demás usuarias de la vía, contra el riesgo de muerte o lesiones graves en caso de siniestro;
+XVIII. Seguridad vehicular: Procurar el desempeño de protección que brinda un vehículo de motor a las personas pasajeras y usuarias vulnerables, y demás usuarias de la vía, contra el riesgo de muerte o lesiones graves en caso de siniestro;
 
 *ADICIONADA [N. DE E. REFORMADA Y REUBICADA], P.O. 5 DE MARZO DE 2026*
 
-Sostenibilidad: Satisfacer las necesidades de movilidad procurando los menores impactos negativos en el medio ambiente y la calidad de vida de las personas, garantizando un beneficio continuo para las generaciones actuales y futuras;
+XIX. Sostenibilidad: Satisfacer las necesidades de movilidad procurando los menores impactos negativos en el medio ambiente y la calidad de vida de las personas, garantizando un beneficio continuo para las generaciones actuales y futuras;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Transparencia y rendición de cuentas: Garantizar la máxima publicidad y acceso a la información pública relacionada con la movilidad y la seguridad vial, así como sobre el ejercicio presupuestal y cumplimiento de la normativa, de conformidad con lo establecido en la Ley General de Transparencia y Acceso a la Información Pública;
+XX. Transparencia y rendición de cuentas: Garantizar la máxima publicidad y acceso a la información pública relacionada con la movilidad y la seguridad vial, así como sobre el ejercicio presupuestal y cumplimiento de la normativa, de conformidad con lo establecido en la Ley General de Transparencia y Acceso a la Información Pública;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Transversalidad: Instrumentar e integrar las políticas, programas y acciones en materia de movilidad y seguridad vial, desarrolladas por las distintas dependencias y entidades de la administración pública, que proveen bienes y servicios a la población, poniendo especial atención a los grupos en situación de vulnerabilidad;
+XXI. Transversalidad: Instrumentar e integrar las políticas, programas y acciones en materia de movilidad y seguridad vial, desarrolladas por las distintas dependencias y entidades de la administración pública, que proveen bienes y servicios a la población, poniendo especial atención a los grupos en situación de vulnerabilidad;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Transformación Digital: Proceso mediante el cual se integran de manera estratégica las tecnologías de la información, los procesos relacionados con planeación, gestión, operación y supervisión del transporte y la movilidad, y el habilitamiento y sensibilización de las personas, con el fin de garantizar mayor eficiencia, transparencia, accesibilidad, seguridad y sostenibilidad en los servicios públicos y privados relacionados con la movilidad, y
+XXII. Transformación Digital: Proceso mediante el cual se integran de manera estratégica las tecnologías de la información, los procesos relacionados con planeación, gestión, operación y supervisión del transporte y la movilidad, y el habilitamiento y sensibilización de las personas, con el fin de garantizar mayor eficiencia, transparencia, accesibilidad, seguridad y sostenibilidad en los servicios públicos y privados relacionados con la movilidad, y
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Uso prioritario de la vía o del servicio: Concientizar a personas usuarias de la vía y transporte público sobre la necesidad que tienen las personas con discapacidad, las personas con movilidad limitada y quien les acompaña, de usar en determinadas circunstancias, las vías de manera preferencial con el fin de garantizar su seguridad.
+XXIII. Uso prioritario de la vía o del servicio: Concientizar a personas usuarias de la vía y transporte público sobre la necesidad que tienen las personas con discapacidad, las personas con movilidad limitada y quien les acompaña, de usar en determinadas circunstancias, las vías de manera preferencial con el fin de garantizar su seguridad.
 
 #### Capítulo TERCERO · Del Derecho y Cultura de la Movilidad
 
@@ -667,21 +670,21 @@ Las autoridades del Estado competentes en la materia de movilidad son, en los t�
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-La Gobernadora o Gobernador del Estado;
+I. La Gobernadora o Gobernador del Estado;
 
-El Instituto;
-
-*REFORMADA, P.O. 5 DE MARZO DE 2026*
-
-La Secretaría de Seguridad Ciudadana;
+II. El Instituto;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Los Ayuntamientos, y
+III. La Secretaría de Seguridad Ciudadana;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Las personas Inspectoras del Instituto.
+IV. Los Ayuntamientos, y
+
+*REFORMADA, P.O. 5 DE MARZO DE 2026*
+
+V. Las personas Inspectoras del Instituto.
 
 ###### Artículo 16 Bis.
 
@@ -689,19 +692,19 @@ Las personas Inspectoras del Instituto.
 
 En el ámbito de sus respectivas competencias y de conformidad con lo previsto en la presente Ley, estarán facultadas para su aplicación, las siguientes autoridades:
 
-La Secretaría de Desarrollo Territorial Urbano Sustentable;
+I. La Secretaría de Desarrollo Territorial Urbano Sustentable;
 
-La Secretaría de Finanzas y Planeación;
+II. La Secretaría de Finanzas y Planeación;
 
-La Secretaría de Obras Públicas;
+III. La Secretaría de Obras Públicas;
 
-La Secretaría de Ecología y Medio Ambiente;
+IV. La Secretaría de Ecología y Medio Ambiente;
 
-La Secretaría de Educación;
+V. La Secretaría de Educación;
 
-La Secretaría de las Mujeres, y
+VI. La Secretaría de las Mujeres, y
 
-La Secretaría de Salud.
+VII. La Secretaría de Salud.
 
 ###### Artículo 17.
 
@@ -709,41 +712,41 @@ La Secretaría de Salud.
 
 Son facultades de la Gobernadora o Gobernador del Estado de Quintana Roo:
 
-Autorizar y, en su caso, ordenar temporal o permanentemente el enlace, combinación y enrolamiento de servicios de diferentes concesionarios, cuando sea necesario para la mayor satisfacción de la seguridad y de los intereses públicos, en el ámbito de sus competencias;
+I. Autorizar y, en su caso, ordenar temporal o permanentemente el enlace, combinación y enrolamiento de servicios de diferentes concesionarios, cuando sea necesario para la mayor satisfacción de la seguridad y de los intereses públicos, en el ámbito de sus competencias;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Celebrar convenios o acuerdos de coordinación y concertación con otros órdenes de gobierno, así como con los sectores privado, académico y social, a efecto de promover la planeación y desarrollo de proyectos en materia de seguridad vial, transporte público y movilidad;
+II. Celebrar convenios o acuerdos de coordinación y concertación con otros órdenes de gobierno, así como con los sectores privado, académico y social, a efecto de promover la planeación y desarrollo de proyectos en materia de seguridad vial, transporte público y movilidad;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Conducir y aprobar la política estatal en materia de movilidad, seguridad vial y transporte, formulada por el Instituto atendiendo a lo señalado en el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial el respeto a los derechos humanos, la seguridad, el medio ambiente, la calidad del entorno urbano, y conforme a las políticas en materia de planificación, desarrollo y ordenamiento territorial;
+III. Conducir y aprobar la política estatal en materia de movilidad, seguridad vial y transporte, formulada por el Instituto atendiendo a lo señalado en el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial el respeto a los derechos humanos, la seguridad, el medio ambiente, la calidad del entorno urbano, y conforme a las políticas en materia de planificación, desarrollo y ordenamiento territorial;
 
-En coordinación con las Entidades Federativas colindantes, establecer e implementar un programa interestatal de movilidad, mismo que deberá ser complementario y congruente con directrices que señale el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial;
+IV. En coordinación con las Entidades Federativas colindantes, establecer e implementar un programa interestatal de movilidad, mismo que deberá ser complementario y congruente con directrices que señale el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial;
 
-Establecer canales de comunicación abierta que impulsen a los diversos sectores de la población a presentar propuestas que ayuden a mejorar la calidad y eficiencia del transporte, la preservación y ampliación de la infraestructura para la movilidad, conforme a criterios de Gobierno Abierto;
+V. Establecer canales de comunicación abierta que impulsen a los diversos sectores de la población a presentar propuestas que ayuden a mejorar la calidad y eficiencia del transporte, la preservación y ampliación de la infraestructura para la movilidad, conforme a criterios de Gobierno Abierto;
 
-(DEROGADA, P.O. 5 DE MARZO DE 2026)
+VI. (DEROGADA, P.O. 5 DE MARZO DE 2026)
 
-Fomentar en la sociedad, las condiciones generales para la implementación y desarrollo sistematizado de la Cultura de la Movilidad;
+VII. Fomentar en la sociedad, las condiciones generales para la implementación y desarrollo sistematizado de la Cultura de la Movilidad;
 
-Proponer en el Presupuesto de Egresos los recursos para el correcto funcionamiento y aplicación de la presente Ley;
+VIII. Proponer en el Presupuesto de Egresos los recursos para el correcto funcionamiento y aplicación de la presente Ley;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Resolver los recursos de reconsideración en los casos que señale el Reglamento;
+IX. Resolver los recursos de reconsideración en los casos que señale el Reglamento;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Aprobar el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial;
+X. Aprobar el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Designar a la persona que integrará el Sistema Nacional de Movilidad y Seguridad Vial por parte del Estado de Quintana Roo, y
+XI. Designar a la persona que integrará el Sistema Nacional de Movilidad y Seguridad Vial por parte del Estado de Quintana Roo, y
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 5 DE MARZO DE 2026*
 
-Las demás que señale esta Ley y otras disposiciones jurídicas aplicables.
+XII. Las demás que señale esta Ley y otras disposiciones jurídicas aplicables.
 
 ###### Artículo 17 Bis.
 
@@ -751,121 +754,121 @@ Las demás que señale esta Ley y otras disposiciones jurídicas aplicables.
 
 Corresponde a las dependencias de la Administración Pública del Estado:
 
-A la Secretaría de Desarrollo Territorial Urbano Sustentable:
+I. A la Secretaría de Desarrollo Territorial Urbano Sustentable:
 
-Vigilar con la intervención que corresponda a otras autoridades en el cumplimiento de esta Ley, de los demás ordenamientos que de ella se deriven y de las disposiciones legales en materia de movilidad, seguridad vial, transporte, infraestructura vial primaria y de comunicaciones de jurisdicción local, incluyendo el cumplimiento de las Normas Oficiales Mexicanas en materia de movilidad y seguridad vial, simplificación de trámites, en términos de la presente Ley y demás disposiciones jurídicas aplicables;
+a) Vigilar con la intervención que corresponda a otras autoridades en el cumplimiento de esta Ley, de los demás ordenamientos que de ella se deriven y de las disposiciones legales en materia de movilidad, seguridad vial, transporte, infraestructura vial primaria y de comunicaciones de jurisdicción local, incluyendo el cumplimiento de las Normas Oficiales Mexicanas en materia de movilidad y seguridad vial, simplificación de trámites, en términos de la presente Ley y demás disposiciones jurídicas aplicables;
 
-Proponer a la Gobernadora o Gobernador del Estado, iniciativas en materia de movilidad, seguridad vial y transporte, a través del Instituto;
+b) Proponer a la Gobernadora o Gobernador del Estado, iniciativas en materia de movilidad, seguridad vial y transporte, a través del Instituto;
 
-Proponer a la Gobernadora o Gobernador del Estado las políticas en materia de movilidad, seguridad vial y transporte, así como implementar, vigilar y evaluar su aplicación, a través del Instituto, en términos de la presente Ley y demás disposiciones jurídicas aplicables;
+c) Proponer a la Gobernadora o Gobernador del Estado las políticas en materia de movilidad, seguridad vial y transporte, así como implementar, vigilar y evaluar su aplicación, a través del Instituto, en términos de la presente Ley y demás disposiciones jurídicas aplicables;
 
-Someter a la aprobación de la Gobernadora o Gobernador del Estado, el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial, y posteriormente llevar a cabo su implementación a través del Instituto, en términos de la presente Ley y demás disposiciones jurídicas aplicables, y
+d) Someter a la aprobación de la Gobernadora o Gobernador del Estado, el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial, y posteriormente llevar a cabo su implementación a través del Instituto, en términos de la presente Ley y demás disposiciones jurídicas aplicables, y
 
-Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
+e) Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
 
-A la Secretaría de Finanzas y Planeación:
+II. A la Secretaría de Finanzas y Planeación:
 
-Asesorar al Instituto para implementar instrumentos fiscales, regulatorios y tarifarios que tengan por objeto reducir, controlar y compensar los costos sociales y ambientales de la movilidad y la seguridad vial, en términos de la presente Ley y demás disposiciones jurídicas aplicables;
+a) Asesorar al Instituto para implementar instrumentos fiscales, regulatorios y tarifarios que tengan por objeto reducir, controlar y compensar los costos sociales y ambientales de la movilidad y la seguridad vial, en términos de la presente Ley y demás disposiciones jurídicas aplicables;
 
-Promover y apoyar mecanismos de financiamiento para el transporte público de personas pasajeras, la micromovilidad y la seguridad vial a través de fondos o esquemas financieros;
+b) Promover y apoyar mecanismos de financiamiento para el transporte público de personas pasajeras, la micromovilidad y la seguridad vial a través de fondos o esquemas financieros;
 
-Otorgar apoyos económicos para realizar proyectos de infraestructura de seguridad vial, que sean consistentes con los distintos planes y programas en la materia, en cofinanciamiento con las autoridades locales y propiciando la participación de la inversión privada, en términos de la presente Ley y demás disposiciones jurídicas aplicables;
+c) Otorgar apoyos económicos para realizar proyectos de infraestructura de seguridad vial, que sean consistentes con los distintos planes y programas en la materia, en cofinanciamiento con las autoridades locales y propiciando la participación de la inversión privada, en términos de la presente Ley y demás disposiciones jurídicas aplicables;
 
-Verificar que en los presupuestos que presente la Secretaría de Desarrollo Territorial Urbano Sustentable, sus organismos auxiliares y desconcentrados, se prioricen las acciones en materia de movilidad y seguridad vial de conformidad con la garantía efectiva del derecho a la movilidad, las metas de los Objetivos de Desarrollo Sostenible y la jerarquía de movilidad, en términos de la presente Ley y demás disposiciones jurídicas aplicables;
+d) Verificar que en los presupuestos que presente la Secretaría de Desarrollo Territorial Urbano Sustentable, sus organismos auxiliares y desconcentrados, se prioricen las acciones en materia de movilidad y seguridad vial de conformidad con la garantía efectiva del derecho a la movilidad, las metas de los Objetivos de Desarrollo Sostenible y la jerarquía de movilidad, en términos de la presente Ley y demás disposiciones jurídicas aplicables;
 
-Evaluar y programar los recursos destinados a programas y proyectos de inversión relacionados con la movilidad, teniendo como base los efectos económicos, financieros, sociales y ambientales del proyecto;
+e) Evaluar y programar los recursos destinados a programas y proyectos de inversión relacionados con la movilidad, teniendo como base los efectos económicos, financieros, sociales y ambientales del proyecto;
 
-Integrar el Registro Estatal Vehicular y facilitar al Instituto la consulta del mismo en términos de la presente Ley y demás disposiciones jurídicas aplicables, y
+f) Integrar el Registro Estatal Vehicular y facilitar al Instituto la consulta del mismo en términos de la presente Ley y demás disposiciones jurídicas aplicables, y
 
-Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
+g) Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
 
-A la Secretaría de Obras Públicas:
+III. A la Secretaría de Obras Públicas:
 
-Brindar asistencia técnica a los municipios, para diseñar e instrumentar programas de habilitación de espacios para el desplazamiento peatonal, espacios para el desplazamiento de personas con discapacidad y la construcción y mantenimiento de obras de infraestructura y equipamiento urbano;
+a) Brindar asistencia técnica a los municipios, para diseñar e instrumentar programas de habilitación de espacios para el desplazamiento peatonal, espacios para el desplazamiento de personas con discapacidad y la construcción y mantenimiento de obras de infraestructura y equipamiento urbano;
 
-Proporcionar la información necesaria para integrar la base de datos de los Registros Estatales de Movilidad que correspondan dentro del ámbito de sus atribuciones;
+b) Proporcionar la información necesaria para integrar la base de datos de los Registros Estatales de Movilidad que correspondan dentro del ámbito de sus atribuciones;
 
-Impulsar y participar, en su respectivo ámbito de competencia, en la planificación, construcción, mejoramiento y conservación de caminos, puentes y vías férreas estatales que se adentren en los centros de población, con la Federación y los municipios, para el cumplimiento de lo establecido en esta Ley, y
+c) Impulsar y participar, en su respectivo ámbito de competencia, en la planificación, construcción, mejoramiento y conservación de caminos, puentes y vías férreas estatales que se adentren en los centros de población, con la Federación y los municipios, para el cumplimiento de lo establecido en esta Ley, y
 
-Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
+d) Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
 
-A la Secretaría de Ecología y Medio Ambiente:
+IV. A la Secretaría de Ecología y Medio Ambiente:
 
-Promover, fomentar e impulsar, en coordinación con las autoridades competentes, en el ámbito de sus respectivas atribuciones, el uso de vehículos no motorizados y de bajas emisiones contaminantes; vehículos con control de emisiones avanzados y alta eficiencia energética con tecnologías sostenibles, así como el uso de otros medios de transporte público de personas pasajeras y de carga amigables con el medio ambiente, utilizando los avances científicos y tecnológicos;
+a) Promover, fomentar e impulsar, en coordinación con las autoridades competentes, en el ámbito de sus respectivas atribuciones, el uso de vehículos no motorizados y de bajas emisiones contaminantes; vehículos con control de emisiones avanzados y alta eficiencia energética con tecnologías sostenibles, así como el uso de otros medios de transporte público de personas pasajeras y de carga amigables con el medio ambiente, utilizando los avances científicos y tecnológicos;
 
-Incluir en las disposiciones conforme a las cuales se efectuará la evaluación del impacto ambiental de las obras o proyectos que generen efectos significativos en el territorio del Estado, criterios de movilidad y seguridad vial necesarios para cumplir con el objeto de la presente Ley;
+b) Incluir en las disposiciones conforme a las cuales se efectuará la evaluación del impacto ambiental de las obras o proyectos que generen efectos significativos en el territorio del Estado, criterios de movilidad y seguridad vial necesarios para cumplir con el objeto de la presente Ley;
 
-Proporcionar la información necesaria para integrar la base de datos de los Registros Estatales de Movilidad que corresponda dentro del ámbito de sus atribuciones, y
+c) Proporcionar la información necesaria para integrar la base de datos de los Registros Estatales de Movilidad que corresponda dentro del ámbito de sus atribuciones, y
 
-Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
+d) Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
 
-A la Secretaría de Educación:
+V. A la Secretaría de Educación:
 
-Promover que se incluya en los contenidos regionales de los planes y programas de estudio y educación básica, temas de movilidad, seguridad vial con perspectiva de género y principios de igualdad;
+a) Promover que se incluya en los contenidos regionales de los planes y programas de estudio y educación básica, temas de movilidad, seguridad vial con perspectiva de género y principios de igualdad;
 
-Coadyuvar con las autoridades competentes para implementar programas y campañas para promover la educación vial y la cultura de movilidad con el objeto de reducir índices de siniestros de tránsito, con perspectiva de género e igualdad con atención especial a los grupos vulnerables;
+b) Coadyuvar con las autoridades competentes para implementar programas y campañas para promover la educación vial y la cultura de movilidad con el objeto de reducir índices de siniestros de tránsito, con perspectiva de género e igualdad con atención especial a los grupos vulnerables;
 
-Coadyuvar con las demás autoridades competentes, para desarrollar los programas de estudios relativos a la capacitación y certificación de las personas prestadoras del servicio público de transporte, con especial énfasis en la educación vial, la cultura de la movilidad, la seguridad vial, inclusión, lenguaje de señas mexicanas y perspectiva de género;
+c) Coadyuvar con las demás autoridades competentes, para desarrollar los programas de estudios relativos a la capacitación y certificación de las personas prestadoras del servicio público de transporte, con especial énfasis en la educación vial, la cultura de la movilidad, la seguridad vial, inclusión, lenguaje de señas mexicanas y perspectiva de género;
 
-Promover e impulsar en coordinación con las demás autoridades competentes el uso del transporte escolar;
+d) Promover e impulsar en coordinación con las demás autoridades competentes el uso del transporte escolar;
 
-Proporcionar la información necesaria para integrar la base de datos de los Registros Estatales de Movilidad que correspondan dentro del ámbito de sus atribuciones, y
+e) Proporcionar la información necesaria para integrar la base de datos de los Registros Estatales de Movilidad que correspondan dentro del ámbito de sus atribuciones, y
 
-Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
+f) Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
 
-A la Secretaría de Salud:
+VI. A la Secretaría de Salud:
 
-Proporcionar a las autoridades estatales y municipales competentes, los datos que coadyuven en la consecución de los principios previstos en la presente Ley;
+a) Proporcionar a las autoridades estatales y municipales competentes, los datos que coadyuven en la consecución de los principios previstos en la presente Ley;
 
-Elaborar e implementar guías de práctica clínica y protocolos que permitan mejorar la calidad de la atención médica prehospitalaria por siniestros de tránsito;
+b) Elaborar e implementar guías de práctica clínica y protocolos que permitan mejorar la calidad de la atención médica prehospitalaria por siniestros de tránsito;
 
-Elaborar e implementar programas de capacitación para el personal de salud responsable de la atención médica prehospitalaria por siniestros de tránsito;
+c) Elaborar e implementar programas de capacitación para el personal de salud responsable de la atención médica prehospitalaria por siniestros de tránsito;
 
-Proponer esquemas que permitan facilitar el financiamiento de la atención, rehabilitación e integración de las víctimas de siniestros de tránsito;
+d) Proponer esquemas que permitan facilitar el financiamiento de la atención, rehabilitación e integración de las víctimas de siniestros de tránsito;
 
-Realizar campañas de prevención de la salud, dirigida a las personas usuarias de la vía pública en materia de siniestros de tránsito;
+e) Realizar campañas de prevención de la salud, dirigida a las personas usuarias de la vía pública en materia de siniestros de tránsito;
 
-Coadyuvar con las autoridades estatales y municipales competentes para que se realicen los respectivos controles de alcoholimetría mediante el método aprobado por la Secretaría de Salud Federal;
+f) Coadyuvar con las autoridades estatales y municipales competentes para que se realicen los respectivos controles de alcoholimetría mediante el método aprobado por la Secretaría de Salud Federal;
 
-Proporcionar la información necesaria para integrar las bases de datos de los Registros Estatales de Movilidad que correspondan dentro del ámbito de sus atribuciones, y
+g) Proporcionar la información necesaria para integrar las bases de datos de los Registros Estatales de Movilidad que correspondan dentro del ámbito de sus atribuciones, y
 
-Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
+h) Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
 
-A la Secretaría de las Mujeres:
+VII. A la Secretaría de las Mujeres:
 
-Establecer medidas para el uso de una metodología con base en la perspectiva de género, que garantice el diseño de soluciones a través de acciones afirmativas, prioritariamente con el objetivo de prevenir las violencias de género en la vía pública;
+a) Establecer medidas para el uso de una metodología con base en la perspectiva de género, que garantice el diseño de soluciones a través de acciones afirmativas, prioritariamente con el objetivo de prevenir las violencias de género en la vía pública;
 
-Implementar acciones y mecanismos dentro de los sistemas de movilidad y seguridad vial, así como de las autoridades responsables del territorio, para fortalecer la información disponible y los diagnósticos, que promuevan la implementación de acciones afirmativas y con perspectiva de género que mejoren y hagan más segura, incluyente y eficiente la experiencia de la movilidad de las mujeres, niñas, niños, adolescentes y de la movilidad de cuidado;
+b) Implementar acciones y mecanismos dentro de los sistemas de movilidad y seguridad vial, así como de las autoridades responsables del territorio, para fortalecer la información disponible y los diagnósticos, que promuevan la implementación de acciones afirmativas y con perspectiva de género que mejoren y hagan más segura, incluyente y eficiente la experiencia de la movilidad de las mujeres, niñas, niños, adolescentes y de la movilidad de cuidado;
 
-Fomentar y garantizar que las estrategias e instrumentos de movilidad y seguridad vial, a nivel estatal y municipal, contengan acciones afirmativas y con perspectiva de género para prevenir las violencias de género. Dichas acciones serán implementadas bajo el principio de transversalidad con las autoridades competentes en los ámbitos de seguridad ciudadana y derechos humanos, entre otras;
+c) Fomentar y garantizar que las estrategias e instrumentos de movilidad y seguridad vial, a nivel estatal y municipal, contengan acciones afirmativas y con perspectiva de género para prevenir las violencias de género. Dichas acciones serán implementadas bajo el principio de transversalidad con las autoridades competentes en los ámbitos de seguridad ciudadana y derechos humanos, entre otras;
 
-Promover la capacitación en la materia y sensibilización de género de las personas responsables de diseñar, operar y evaluar el sistema de movilidad;
+d) Promover la capacitación en la materia y sensibilización de género de las personas responsables de diseñar, operar y evaluar el sistema de movilidad;
 
-Establecer de manera conjunta con las autoridades competentes, la reglamentación para los estudios de impacto de movilidad y seguridad vial con perspectiva de género y de la movilidad de cuidado;
+e) Establecer de manera conjunta con las autoridades competentes, la reglamentación para los estudios de impacto de movilidad y seguridad vial con perspectiva de género y de la movilidad de cuidado;
 
-Proporcionar la información necesaria para integrar la base de datos del Registro Estatal de Movilidad Seguridad Vial y Transporte que corresponda dentro del ámbito de sus atribuciones, y
+f) Proporcionar la información necesaria para integrar la base de datos del Registro Estatal de Movilidad Seguridad Vial y Transporte que corresponda dentro del ámbito de sus atribuciones, y
 
-Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
+g) Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
 
-A la Secretaría de Seguridad Ciudadana:
+VIII. A la Secretaría de Seguridad Ciudadana:
 
-Garantizar, en el ámbito de sus atribuciones, que la infraestructura, servicios y elementos inherentes o incorporados a ellos, se utilicen en forma adecuada conforme a su naturaleza, con base en las políticas de movilidad y seguridad vial que emitan las autoridades competentes, coordinándose, en su caso, con las áreas correspondientes para lograr este objetivo;
+a) Garantizar, en el ámbito de sus atribuciones, que la infraestructura, servicios y elementos inherentes o incorporados a ellos, se utilicen en forma adecuada conforme a su naturaleza, con base en las políticas de movilidad y seguridad vial que emitan las autoridades competentes, coordinándose, en su caso, con las áreas correspondientes para lograr este objetivo;
 
-Orientar, participar y colaborar con la población en general, en materia de prevención de siniestros de tránsito y de infracciones a las normas de tránsito y seguridad vial;
+b) Orientar, participar y colaborar con la población en general, en materia de prevención de siniestros de tránsito y de infracciones a las normas de tránsito y seguridad vial;
 
-Cuidar de la seguridad e integridad de las personas usuarias integrantes de grupos en situación de vulnerabilidad en las vías públicas, garantizando siempre su preferencia, sobre los vehículos motorizados;
+c) Cuidar de la seguridad e integridad de las personas usuarias integrantes de grupos en situación de vulnerabilidad en las vías públicas, garantizando siempre su preferencia, sobre los vehículos motorizados;
 
-Promover, en el ámbito de sus atribuciones, que la infraestructura ciclista, banquetas, cruces y rampas peatonales, y accesos destinados a las personas con discapacidad, personas con movilidad limitada y movilidad no motorizada permanezcan libres de obstáculos y elementos que impidan, dificulten u obstruyan el tránsito vehicular y peatonal, excepto en aquellos casos debidamente autorizados, en cumplimiento con las Normas Oficiales Mexicanas aplicables;
+d) Promover, en el ámbito de sus atribuciones, que la infraestructura ciclista, banquetas, cruces y rampas peatonales, y accesos destinados a las personas con discapacidad, personas con movilidad limitada y movilidad no motorizada permanezcan libres de obstáculos y elementos que impidan, dificulten u obstruyan el tránsito vehicular y peatonal, excepto en aquellos casos debidamente autorizados, en cumplimiento con las Normas Oficiales Mexicanas aplicables;
 
-Coadyuvar en los operativos de alcoholimetría en el ámbito de su competencia, bajo el protocolo correspondiente;
+e) Coadyuvar en los operativos de alcoholimetría en el ámbito de su competencia, bajo el protocolo correspondiente;
 
-Aplicar las sanciones procedentes a las personas conductoras de vehículos en todas sus modalidades, en su respectivo ámbito de competencia, por violaciones a las normas de tránsito, bajo los principios de accesibilidad, movilidad asistida o de cuidado, así como de respeto a las personas con discapacidad;
+f) Aplicar las sanciones procedentes a las personas conductoras de vehículos en todas sus modalidades, en su respectivo ámbito de competencia, por violaciones a las normas de tránsito, bajo los principios de accesibilidad, movilidad asistida o de cuidado, así como de respeto a las personas con discapacidad;
 
-Compartir las bases de datos e información de que disponga en materia delictiva derivada de siniestros de tránsito para la consolidación de la información contenida en el Registro Estatal de Movilidad, Seguridad Vial y Transporte, así como de información preventiva en materia de seguridad vial y la investigación de los delitos;
+g) Compartir las bases de datos e información de que disponga en materia delictiva derivada de siniestros de tránsito para la consolidación de la información contenida en el Registro Estatal de Movilidad, Seguridad Vial y Transporte, así como de información preventiva en materia de seguridad vial y la investigación de los delitos;
 
-Coordinar y prestar los servicios de seguridad pública, vigilancia y protección regional en caminos y carreteras estatales o vías primarias, carriles confinados, terminales y estaciones del sistema de transporte público, zonas rurales, áreas de recreo y turísticas de competencia estatal, y
+h) Coordinar y prestar los servicios de seguridad pública, vigilancia y protección regional en caminos y carreteras estatales o vías primarias, carriles confinados, terminales y estaciones del sistema de transporte público, zonas rurales, áreas de recreo y turísticas de competencia estatal, y
 
-Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
+i) Las demás previstas en la presente Ley y las disposiciones jurídicas aplicables.
 
 #### Capítulo TERCERO · Del Instituto
 
@@ -899,27 +902,27 @@ Las personas aspirantes al nombramiento de persona Titular de la Dirección Gene
 
 *REFORMADA, P.O. 22 DE ENERO DE 2025*
 
-Ser persona ciudadana mexicana, en pleno goce de sus derechos políticos;
+I. Ser persona ciudadana mexicana, en pleno goce de sus derechos políticos;
 
-Haber desempeñado cargos de alto nivel decisorio, cuyo ejercicio requiera conocimientos y experiencia en materia administrativa;
+II. Haber desempeñado cargos de alto nivel decisorio, cuyo ejercicio requiera conocimientos y experiencia en materia administrativa;
 
-Tener, por lo menos, treinta años cumplidos el día de la designación;
-
-*REFORMADA, P.O. 22 DE ENERO DE 2025*
-
-No haber sido persona Titular de alguna Secretaría de Estado, persona Fiscal General de la República o de alguna de las entidades federativas, persona Oficial Mayor de un ente público, persona Senadora, persona Diputada Federal, persona Titular del Poder Ejecutivo de algún Estado o persona Titular de la Jefatura de Gobierno de la Ciudad de México, persona dirigente, integrante de órgano rector, alta ejecutiva o responsable del manejo de los recursos públicos de algún partido político, ni haber sido postulada para cargo de elección popular en los cuatro años anteriores a la propia designación;
+III. Tener, por lo menos, treinta años cumplidos el día de la designación;
 
 *REFORMADA, P.O. 22 DE ENERO DE 2025*
 
-No haber sido persona sentenciada de manera firme por la comisión de algún delito;
+IV. No haber sido persona Titular de alguna Secretaría de Estado, persona Fiscal General de la República o de alguna de las entidades federativas, persona Oficial Mayor de un ente público, persona Senadora, persona Diputada Federal, persona Titular del Poder Ejecutivo de algún Estado o persona Titular de la Jefatura de Gobierno de la Ciudad de México, persona dirigente, integrante de órgano rector, alta ejecutiva o responsable del manejo de los recursos públicos de algún partido político, ni haber sido postulada para cargo de elección popular en los cuatro años anteriores a la propia designación;
+
+*REFORMADA, P.O. 22 DE ENERO DE 2025*
+
+V. No haber sido persona sentenciada de manera firme por la comisión de algún delito;
 
 *REFORMADA, P.O. 12 DE JULIO DE 2018*
 
-Contar con una experiencia de al menos tres años en materia de movilidad; y
+VI. Contar con una experiencia de al menos tres años en materia de movilidad; y
 
 *REFORMADA, P.O. 12 DE JULIO DE 2018*
 
-Contar con antigüedad mínima de cinco años, con título profesional con aspectos relacionados con los objetos del Instituto.
+VII. Contar con antigüedad mínima de cinco años, con título profesional con aspectos relacionados con los objetos del Instituto.
 
 *ADICIONADO, P.O. 22 DE ENERO DE 2025*
 
@@ -931,33 +934,33 @@ El Instituto contará con patrimonio propio. El gobierno estatal deberá proporc
 
 El patrimonio del Instituto se integrará con:
 
-Las donaciones, herencias o legados otorgados a su favor, así como los fondos y fideicomisos en los que tenga el carácter de fideicomisario;
+I. Las donaciones, herencias o legados otorgados a su favor, así como los fondos y fideicomisos en los que tenga el carácter de fideicomisario;
 
-Lo establecido en la Ley de las Entidades de la Administración Pública Paraestatal del Estado de Quintana Roo;
-
-*REFORMADA, P.O. 5 DE MARZO DE 2026*
-
-Los bienes muebles, inmuebles y demás recursos que adquiera con base en cualquier título legal;
+II. Lo establecido en la Ley de las Entidades de la Administración Pública Paraestatal del Estado de Quintana Roo;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Los ingresos, derechos, bienes o productos que obtenga por cualquier título legal, convenio, transferencia, programa y/o servicio;
+III. Los bienes muebles, inmuebles y demás recursos que adquiera con base en cualquier título legal;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Los recursos que se le asignen en el Presupuesto de Egresos, los transferidos por el Gobierno Federal, los Municipios o por organismos nacionales e internacionales;
+IV. Los ingresos, derechos, bienes o productos que obtenga por cualquier título legal, convenio, transferencia, programa y/o servicio;
+
+*REFORMADA, P.O. 5 DE MARZO DE 2026*
+
+V. Los recursos que se le asignen en el Presupuesto de Egresos, los transferidos por el Gobierno Federal, los Municipios o por organismos nacionales e internacionales;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Los ingresos que perciba por la prestación de sus servicios y operación;
+VI. Los ingresos que perciba por la prestación de sus servicios y operación;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Las utilidades, intereses, dividendos y rendimientos de sus bienes y derechos, y
+VII. Las utilidades, intereses, dividendos y rendimientos de sus bienes y derechos, y
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Los demás recursos, bienes o ingresos que obtenga por cualquier medio, en términos de la presente Ley y demás disposiciones jurídicas aplicables.
+VIII. Los demás recursos, bienes o ingresos que obtenga por cualquier medio, en términos de la presente Ley y demás disposiciones jurídicas aplicables.
 
 ###### Artículo 22 Bis.
 
@@ -983,341 +986,341 @@ El Instituto contará con las siguientes facultades en materia de movilidad y se
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Elaborar y expedir el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial, conforme a lo previsto en esta Ley, y someterlo a la aprobación de la Gobernadora o Gobernador del Estado, por conducto de la persona titular de la Secretaría de Desarrollo Territorial Urbano Sustentable, en los términos del Reglamento de la presente Ley;
+I. Elaborar y expedir el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial, conforme a lo previsto en esta Ley, y someterlo a la aprobación de la Gobernadora o Gobernador del Estado, por conducto de la persona titular de la Secretaría de Desarrollo Territorial Urbano Sustentable, en los términos del Reglamento de la presente Ley;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Emitir las tarifas a que deba sujetarse la prestación del servicio público de transporte, incluyendo el del transporte urbano de personas pasajeras en autobuses en ruta establecida en términos del o los convenios que al efecto celebre con el Municipio de que se trate. El Instituto emitirá las tarifas correspondientes y, en su caso, su actualización, mismas que contemplarán las del servicio de carga especializada de arrastre, salvamento y depósito de vehículos;
+II. Emitir las tarifas a que deba sujetarse la prestación del servicio público de transporte, incluyendo el del transporte urbano de personas pasajeras en autobuses en ruta establecida en términos del o los convenios que al efecto celebre con el Municipio de que se trate. El Instituto emitirá las tarifas correspondientes y, en su caso, su actualización, mismas que contemplarán las del servicio de carga especializada de arrastre, salvamento y depósito de vehículos;
 
-Actualizar permanentemente el Registro Público del Transporte, conforme a lo establecido por el Reglamento;
+III. Actualizar permanentemente el Registro Público del Transporte, conforme a lo establecido por el Reglamento;
 
-Autorizar cambios de unidades y fijar frecuencias y horarios de las unidades de transporte de carga y pasajeros;
+IV. Autorizar cambios de unidades y fijar frecuencias y horarios de las unidades de transporte de carga y pasajeros;
 
-Coadyuvar con las instancias gubernamentales competentes para utilizar los servicios públicos de transporte de personas y de carga en caso de emergencia, desastres naturales y seguridad nacional;
-
-*REFORMADA, P.O. 5 DE MARZO DE 2026*
-
-Coordinar las acciones de las autoridades auxiliares de tránsito, seguridad vial y transporte público, en términos de la presente Ley y demás disposiciones jurídicas aplicables;
-
-Crear, redistribuir, modificar y adecuar las vialidades, de acuerdo con los estudios realizados y las necesidades y condiciones impuestas por la planeación del Estado de Quintana Roo, conforme a la Jerarquía de Movilidad y los objetivos de la presente Ley;
+V. Coadyuvar con las instancias gubernamentales competentes para utilizar los servicios públicos de transporte de personas y de carga en caso de emergencia, desastres naturales y seguridad nacional;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Planear, desarrollar, explotar, administrar, concesionar, regular, aprovechar y expedir las políticas para el control y operación de los Centros de Transferencia Modal y, en general de la infraestructura para la movilidad, seguridad vial y transporte, en el ámbito de su competencia, así como de los Servicios Auxiliares y Conexos a que se refiere esta Ley;
+VI. Coordinar las acciones de las autoridades auxiliares de tránsito, seguridad vial y transporte público, en términos de la presente Ley y demás disposiciones jurídicas aplicables;
 
-Determinar las alternativas en la selección del equipamiento que deban adquirir las áreas dedicadas al Servicio Público de Transporte, incluyendo los servicios concesionados;
-
-*REFORMADA, P.O. 5 DE MARZO DE 2026*
-
-Emitir las disposiciones relativas al funcionamiento del servicio de transporte público terrestre en términos de la presente Ley y demás disposiciones jurídicas aplicables, así como de los convenios existentes, en su caso;
+VII. Crear, redistribuir, modificar y adecuar las vialidades, de acuerdo con los estudios realizados y las necesidades y condiciones impuestas por la planeación del Estado de Quintana Roo, conforme a la Jerarquía de Movilidad y los objetivos de la presente Ley;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Determinar, en coordinación con las autoridades competentes, y en el marco de sus atribuciones, las rutas de penetración urbana, suburbana y rural de los vehículos del servicio público de transporte, así como establecer y regular las políticas para la ubicación, operación y diseño de los paradores de transporte de personas pasajeras, sitios, terminales, electroterminales, paraderos, paradas, parabuses, estaciones, bahías y centros de transferencia modal, en términos de la presente Ley y demás disposiciones jurídicas aplicables, así como de los convenios existentes, en su caso;
+VIII. Planear, desarrollar, explotar, administrar, concesionar, regular, aprovechar y expedir las políticas para el control y operación de los Centros de Transferencia Modal y, en general de la infraestructura para la movilidad, seguridad vial y transporte, en el ámbito de su competencia, así como de los Servicios Auxiliares y Conexos a que se refiere esta Ley;
+
+IX. Determinar las alternativas en la selección del equipamiento que deban adquirir las áreas dedicadas al Servicio Público de Transporte, incluyendo los servicios concesionados;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Emitir lineamientos, aplicables en el ámbito de su competencia, que determinen las características y especificaciones técnicas de los vehículos, parque vehicular e infraestructura de los servicios de transporte público de personas pasajeras, que asuma el Estado mediante convenio, así como las disposiciones necesarias para su mantenimiento, conservación, renovación e implementación y operación del sistema;
-
-Diseñar y determinar los dispositivos de información, señalización vial y nomenclatura que deban ser utilizados en la vialidad, coadyuvando en la disminución de los índices de contaminación ambiental, la jerarquía, categoría y sentido de las vías de circulación, así como determinar las zonas de establecimiento, ubicación de señalamientos y demás modalidades que conduzcan a satisfacer el interés social, la prevención de hechos de tránsito y condiciones de movilidad;
+X. Emitir las disposiciones relativas al funcionamiento del servicio de transporte público terrestre en términos de la presente Ley y demás disposiciones jurídicas aplicables, así como de los convenios existentes, en su caso;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Ejecutar los lineamientos, mecanismos y parámetros para la conformación y desarrollo de las políticas y acciones destinadas a la integración del Servicio Público de Transporte;
+XI. Determinar, en coordinación con las autoridades competentes, y en el marco de sus atribuciones, las rutas de penetración urbana, suburbana y rural de los vehículos del servicio público de transporte, así como establecer y regular las políticas para la ubicación, operación y diseño de los paradores de transporte de personas pasajeras, sitios, terminales, electroterminales, paraderos, paradas, parabuses, estaciones, bahías y centros de transferencia modal, en términos de la presente Ley y demás disposiciones jurídicas aplicables, así como de los convenios existentes, en su caso;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Establecer políticas, acciones y alternativas que permitan una mejor utilización de vialidades, fomenten el uso racional del automóvil particular, impulsen opciones de transporte de mayor capacidad, no motorizadas, escolares y empresariales, promuevan zonas de movilidad sustentable garantizando el aprovechamiento adecuado de la infraestructura, equipamiento auxiliar, servicios y demás elementos que integran a fin de reducir las externalidades negativas;
+XII. Emitir lineamientos, aplicables en el ámbito de su competencia, que determinen las características y especificaciones técnicas de los vehículos, parque vehicular e infraestructura de los servicios de transporte público de personas pasajeras, que asuma el Estado mediante convenio, así como las disposiciones necesarias para su mantenimiento, conservación, renovación e implementación y operación del sistema;
 
-(DEROGADA, P.O. 5 DE MARZO DE 2026)
-
-(DEROGADA, P.O. 5 DE MARZO DE 2026)
+XIII. Diseñar y determinar los dispositivos de información, señalización vial y nomenclatura que deban ser utilizados en la vialidad, coadyuvando en la disminución de los índices de contaminación ambiental, la jerarquía, categoría y sentido de las vías de circulación, así como determinar las zonas de establecimiento, ubicación de señalamientos y demás modalidades que conduzcan a satisfacer el interés social, la prevención de hechos de tránsito y condiciones de movilidad;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Incentivar la circulación de uso de vehículos eléctricos, de bajas emisiones, no motorizados y/o eficientes con las adecuaciones de la infraestructura vial y el equipamiento auxiliar que esto implique, con base en los estudios elaborados para el diseño y ejecución de un programa y sistema normativo de operación;
-
-Promover e impulsar el transporte escolar y programas que fomenten el uso racional del automóvil particular para el traslado de los estudiantes;
+XIV. Ejecutar los lineamientos, mecanismos y parámetros para la conformación y desarrollo de las políticas y acciones destinadas a la integración del Servicio Público de Transporte;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Promover, en las vialidades existentes y en los nuevos desarrollos, la construcción de vías peatonales accesibles para personas con discapacidad, así como de infraestructura ciclista, con base en los estudios que al efecto se realicen;
+XV. Establecer políticas, acciones y alternativas que permitan una mejor utilización de vialidades, fomenten el uso racional del automóvil particular, impulsen opciones de transporte de mayor capacidad, no motorizadas, escolares y empresariales, promuevan zonas de movilidad sustentable garantizando el aprovechamiento adecuado de la infraestructura, equipamiento auxiliar, servicios y demás elementos que integran a fin de reducir las externalidades negativas;
+
+XVI. (DEROGADA, P.O. 5 DE MARZO DE 2026)
+
+XVII. (DEROGADA, P.O. 5 DE MARZO DE 2026)
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Satisfacer, eficientar y regular el transporte de personas pasajeras y de carga y, en su caso, coordinarse con las autoridades competentes para tal fin;
+XVIII. Incentivar la circulación de uso de vehículos eléctricos, de bajas emisiones, no motorizados y/o eficientes con las adecuaciones de la infraestructura vial y el equipamiento auxiliar que esto implique, con base en los estudios elaborados para el diseño y ejecución de un programa y sistema normativo de operación;
+
+XIX. Promover e impulsar el transporte escolar y programas que fomenten el uso racional del automóvil particular para el traslado de los estudiantes;
+
+*REFORMADA, P.O. 5 DE MARZO DE 2026*
+
+XX. Promover, en las vialidades existentes y en los nuevos desarrollos, la construcción de vías peatonales accesibles para personas con discapacidad, así como de infraestructura ciclista, con base en los estudios que al efecto se realicen;
+
+*REFORMADA, P.O. 5 DE MARZO DE 2026*
+
+XXI. Satisfacer, eficientar y regular el transporte de personas pasajeras y de carga y, en su caso, coordinarse con las autoridades competentes para tal fin;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Expedir la declaratoria de sostenibilidad y ordenamiento vial, en coordinación con las dependencias del Ejecutivo, conforme a lo dispuesto en esta Ley y su Reglamento;
+XXII. Expedir la declaratoria de sostenibilidad y ordenamiento vial, en coordinación con las dependencias del Ejecutivo, conforme a lo dispuesto en esta Ley y su Reglamento;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-De conformidad con las atribuciones que correspondan al Instituto y, en su caso, con los convenios de coordinación o asunción de facultades que se suscriban, respecto del servicio público de transporte, podrá expedir, otorgar, modificar, anular, suspender, revocar, extinguir, rescatar o reasignar concesiones, permisos y autorizaciones, así como expedir y otorgar licencias y permisos de conducir en todas sus modalidades, en los términos previstos en esta Ley y su Reglamento;
+XXIII. De conformidad con las atribuciones que correspondan al Instituto y, en su caso, con los convenios de coordinación o asunción de facultades que se suscriban, respecto del servicio público de transporte, podrá expedir, otorgar, modificar, anular, suspender, revocar, extinguir, rescatar o reasignar concesiones, permisos y autorizaciones, así como expedir y otorgar licencias y permisos de conducir en todas sus modalidades, en los términos previstos en esta Ley y su Reglamento;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Expedir la convocatoria para el otorgamiento de concesiones de Servicios de Transporte Público, que le correspondan, de acuerdo con los convenios al efecto suscritos, en los tipos y modalidades que se requieran en atención al interés público, conforme a lo dispuesto en esta Ley y su Reglamento;
+XXIV. Expedir la convocatoria para el otorgamiento de concesiones de Servicios de Transporte Público, que le correspondan, de acuerdo con los convenios al efecto suscritos, en los tipos y modalidades que se requieran en atención al interés público, conforme a lo dispuesto en esta Ley y su Reglamento;
 
-(DEROGADA, P.O. 5 DE MARZO DE 2026)
+XXIV Bis. (DEROGADA, P.O. 5 DE MARZO DE 2026)
 
-Declarar el abandono del trámite o la improcedencia de la solicitud de concesiones, permisos o autorizaciones;
-
-*REFORMADA, P.O. 5 DE MARZO DE 2026*
-
-Iniciar, sustanciar, resolver y ejecutar todos los procedimientos administrativos relacionados con la movilidad, seguridad vial y transporte público, incluyendo aquellos derivados de posibles incumplimientos a las resoluciones administrativas emitidas en la materia, de conformidad con la presente Ley, su Reglamento y la normatividad aplicable;
-
-(DEROGADA, P.O. 5 DE MARZO DE 2026)
+XXV. Declarar el abandono del trámite o la improcedencia de la solicitud de concesiones, permisos o autorizaciones;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Determinar las infracciones a la presente Ley, su Reglamento y demás disposiciones derivadas, e imponer a las personas infractoras las sanciones administrativas correspondientes;
+XXVI. Iniciar, sustanciar, resolver y ejecutar todos los procedimientos administrativos relacionados con la movilidad, seguridad vial y transporte público, incluyendo aquellos derivados de posibles incumplimientos a las resoluciones administrativas emitidas en la materia, de conformidad con la presente Ley, su Reglamento y la normatividad aplicable;
 
-(DEROGADA, P.O. 5 DE MARZO DE 2026)
+XXVII. (DEROGADA, P.O. 5 DE MARZO DE 2026)
+
+*REFORMADA, P.O. 5 DE MARZO DE 2026*
+
+XXVIII. Determinar las infracciones a la presente Ley, su Reglamento y demás disposiciones derivadas, e imponer a las personas infractoras las sanciones administrativas correspondientes;
+
+XXIX. (DEROGADA, P.O. 5 DE MARZO DE 2026)
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 15 DE DICIEMBRE DE 2023*
 
-En coordinación con la Secretaría de Seguridad Ciudadana del Estado en materia de seguridad:
+XXX. En coordinación con la Secretaría de Seguridad Ciudadana del Estado en materia de seguridad:
 
-(DEROGADO, P.O. 15 DE DICIEMBRE DE 2023)
+a) (DEROGADO, P.O. 15 DE DICIEMBRE DE 2023)
 
-Contar con acceso a la información generada de los movimientos al padrón vehicular a cargo de la Secretaría de Finanzas y Planeación del Estado;
-
-*REFORMADO, P.O. 5 DE MARZO DE 2026*
-
-Integrar el Registro Público del Transporte, y
+b) Contar con acceso a la información generada de los movimientos al padrón vehicular a cargo de la Secretaría de Finanzas y Planeación del Estado;
 
 *REFORMADO, P.O. 5 DE MARZO DE 2026*
 
-Expedir la documentación que permita la circulación de los vehículos conforme a las leyes y reglamentos vigentes, dentro del ámbito de su competencia;
+c) Integrar el Registro Público del Transporte, y
+
+*REFORMADO, P.O. 5 DE MARZO DE 2026*
+
+d) Expedir la documentación que permita la circulación de los vehículos conforme a las leyes y reglamentos vigentes, dentro del ámbito de su competencia;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Regular, autorizar, supervisar y, en su caso, sancionar administrativamente a las personas físicas y morales que presten servicios de transporte público, privado o especializado, en el ámbito de su competencia, o a las que operen infraestructura, equipos o sistemas relacionados con la movilidad, que incumplan las disposiciones de esta Ley, su Reglamento y demás normatividad aplicable;
+XXXI. Regular, autorizar, supervisar y, en su caso, sancionar administrativamente a las personas físicas y morales que presten servicios de transporte público, privado o especializado, en el ámbito de su competencia, o a las que operen infraestructura, equipos o sistemas relacionados con la movilidad, que incumplan las disposiciones de esta Ley, su Reglamento y demás normatividad aplicable;
 
-(DEROGADA, P.O. 12 DE JULIO DE 2018)
+XXXII. (DEROGADA, P.O. 12 DE JULIO DE 2018)
 
-Otorgar permisos temporales para la prestación del servicio de transporte público, a personas físicas y morales, aún y cuando no sean concesionarias, en casos de suspensión total o parcial del servicio, por causas de caso fortuito, fuerza mayor o por necesidades de interés público.
+XXXIII. Otorgar permisos temporales para la prestación del servicio de transporte público, a personas físicas y morales, aún y cuando no sean concesionarias, en casos de suspensión total o parcial del servicio, por causas de caso fortuito, fuerza mayor o por necesidades de interés público.
 
 *DEROGADO, P.O. 28 DE ABRIL DE 2023*
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Integrar, administrar y mantener permanentemente actualizados el Registro Estatal de Licencias y Permisos de Conducir y el Registro Estatal de Infracciones, en términos de la presente Ley y demás disposiciones jurídicas aplicables.
+XXXIV. Integrar, administrar y mantener permanentemente actualizados el Registro Estatal de Licencias y Permisos de Conducir y el Registro Estatal de Infracciones, en términos de la presente Ley y demás disposiciones jurídicas aplicables.
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE ABRIL DE 2023*
 
-Incorporar nuevas tecnologías de información en el desarrollo de los trámites, servicios, comunicaciones, procedimientos administrativos y demás actos relativos al cumplimiento de sus facultades para que puedan realizarse de manera digital;
+XXXV. Incorporar nuevas tecnologías de información en el desarrollo de los trámites, servicios, comunicaciones, procedimientos administrativos y demás actos relativos al cumplimiento de sus facultades para que puedan realizarse de manera digital;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Realizar los estudios necesarios y, en su caso, ejecutar las acciones y obras de construcción en materia de movilidad, de conformidad con sus facultades y competencias, en coordinación con las autoridades municipales; así como participar y apoyar en la realización de estudios, proyectos, investigaciones y desarrollo de infraestructura en materia de transporte en el Estado;
+XXXVI. Realizar los estudios necesarios y, en su caso, ejecutar las acciones y obras de construcción en materia de movilidad, de conformidad con sus facultades y competencias, en coordinación con las autoridades municipales; así como participar y apoyar en la realización de estudios, proyectos, investigaciones y desarrollo de infraestructura en materia de transporte en el Estado;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Integrar un registro de personas morales que medien o promuevan la contratación de servicios públicos o privados de transporte a través de plataformas tecnológicas o digitales;
+XXXVII. Integrar un registro de personas morales que medien o promuevan la contratación de servicios públicos o privados de transporte a través de plataformas tecnológicas o digitales;
 
 *ADICIONADA, P.O. 28 DE ABRIL DE 2023*
 
-Emitir las reglas de carácter general con la finalidad de generar equidad entre los prestadores de servicio público y privado de transporte;
+XXXVIII. Emitir las reglas de carácter general con la finalidad de generar equidad entre los prestadores de servicio público y privado de transporte;
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2023*
 
-Impulsar en el ámbito de su competencia, cursos obligatorios a los prestadores de servicios del transporte público y privado, con un enfoque de prevención y erradicación del acoso sexual y todas las formas de violencia de género en el transporte;
+XXXIX. Impulsar en el ámbito de su competencia, cursos obligatorios a los prestadores de servicios del transporte público y privado, con un enfoque de prevención y erradicación del acoso sexual y todas las formas de violencia de género en el transporte;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 15 DE DICIEMBRE DE 2023*
 
-Coadyuvar con los Ayuntamientos y demás autoridades competentes en operativos de alcoholimetría;
+XL. Coadyuvar con los Ayuntamientos y demás autoridades competentes en operativos de alcoholimetría;
 
 *ADICIONADA, P.O. 15 DICIEMBRE DE 2023*
 
-Implementar acciones para revisar y vigilar el cumplimiento de las disposiciones relativas al otorgamiento de licencias, permisos, concesiones y autorizaciones;
+XLI. Implementar acciones para revisar y vigilar el cumplimiento de las disposiciones relativas al otorgamiento de licencias, permisos, concesiones y autorizaciones;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Recaudar las tarifas por el otorgamiento de licencias y permisos de conducir, así como los demás conceptos relacionados, de conformidad con esta Ley y su Reglamento;
+XLII. Recaudar las tarifas por el otorgamiento de licencias y permisos de conducir, así como los demás conceptos relacionados, de conformidad con esta Ley y su Reglamento;
 
 *ADICIONADA, P.O. 15 DICIEMBRE DE 2023*
 
-Acreditar a las personas físicas o morales que pretendan dedicarse a impartir cursos y clases de manejo y a las direcciones de tránsito municipales que tengan la capacidad técnica y operativa de realizar los exámenes teóricos y prácticos de manejo;
+XLIII. Acreditar a las personas físicas o morales que pretendan dedicarse a impartir cursos y clases de manejo y a las direcciones de tránsito municipales que tengan la capacidad técnica y operativa de realizar los exámenes teóricos y prácticos de manejo;
 
 *ADICIONADA, P.O. 15 DICIEMBRE DE 2023*
 
-Definir los protocolos para realizar los exámenes de valoración integral, así como su evaluación, tomando en cuenta un apartado específico con los requisitos que garanticen que las personas con discapacidad puedan obtener su licencia o permiso de conducir en igualdad de condiciones;
+XLIV. Definir los protocolos para realizar los exámenes de valoración integral, así como su evaluación, tomando en cuenta un apartado específico con los requisitos que garanticen que las personas con discapacidad puedan obtener su licencia o permiso de conducir en igualdad de condiciones;
 
-(DEROGADA, P.O. 5 DE MARZO DE 2026)
+XLIV Bis. (DEROGADA, P.O. 5 DE MARZO DE 2026)
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Celebrar acuerdos, contratos, convenios o pactar cualquier instrumento con las dependencias y entidades de la Administración Pública Federal, Estatal y Municipal, con las dependencias y órganos correspondientes a los Poderes Legislativo, Ejecutivo y Judicial del Estado, así como organismos no gubernamentales, públicos, nacionales o extranjeros y los sectores social y privado, para el cumplimiento de su objeto;
+XLV. Celebrar acuerdos, contratos, convenios o pactar cualquier instrumento con las dependencias y entidades de la Administración Pública Federal, Estatal y Municipal, con las dependencias y órganos correspondientes a los Poderes Legislativo, Ejecutivo y Judicial del Estado, así como organismos no gubernamentales, públicos, nacionales o extranjeros y los sectores social y privado, para el cumplimiento de su objeto;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Emitir los acuerdos, lineamientos y demás instrumentos necesarios para el correcto funcionamiento y operatividad del Instituto, así como del servicio de transporte en general, en términos de la presente Ley y demás disposiciones jurídicas aplicables, así como de los convenios existentes, en su caso;
+XLVI. Emitir los acuerdos, lineamientos y demás instrumentos necesarios para el correcto funcionamiento y operatividad del Instituto, así como del servicio de transporte en general, en términos de la presente Ley y demás disposiciones jurídicas aplicables, así como de los convenios existentes, en su caso;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Determinar el diseño, desarrollo, establecimiento y modificación de las etapas para la implementación del Sistema Integrado de Transporte de Quintana Roo, así como la articulación de la red del Servicio Público de Transporte de Personas pasajeras en el Estado;
+XLVII. Determinar el diseño, desarrollo, establecimiento y modificación de las etapas para la implementación del Sistema Integrado de Transporte de Quintana Roo, así como la articulación de la red del Servicio Público de Transporte de Personas pasajeras en el Estado;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Realizar las acciones necesarias para la implementación, coordinación y operación del Sistema Integrado de Transporte de Quintana Roo y el cumplimiento de sus objetivos y principios;
+XLVIII. Realizar las acciones necesarias para la implementación, coordinación y operación del Sistema Integrado de Transporte de Quintana Roo y el cumplimiento de sus objetivos y principios;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Supervisar y vigilar, en términos de los convenios al efecto suscritos, que el servicio de transporte sea regular, confiable, eficaz, eficiente, cómodo, seguro y de bajas emisiones contaminantes; y que se preste con altos estándares de calidad, accesibilidad y cobertura, con tecnologías limpias y con vehículos eficientes;
+XLIX. Supervisar y vigilar, en términos de los convenios al efecto suscritos, que el servicio de transporte sea regular, confiable, eficaz, eficiente, cómodo, seguro y de bajas emisiones contaminantes; y que se preste con altos estándares de calidad, accesibilidad y cobertura, con tecnologías limpias y con vehículos eficientes;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Formular políticas y programas que tiendan a favorecer la construcción de infraestructura y obras, el equipo, los servicios y los demás elementos que complementen el servicio de transporte;
+L. Formular políticas y programas que tiendan a favorecer la construcción de infraestructura y obras, el equipo, los servicios y los demás elementos que complementen el servicio de transporte;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Regular y autorizar nuevos tipos o modalidades de servicio de transporte, de acuerdo con las necesidades que dicte el interés público;
+LI. Regular y autorizar nuevos tipos o modalidades de servicio de transporte, de acuerdo con las necesidades que dicte el interés público;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Proponer, implementar y evaluar políticas, programas, estrategias y acciones para mejorar la organización, funcionamiento y desarrollo del servicio del transporte en el Estado, participando en la evaluación, estructuración y ejecución de proyectos, y coordinando obras e infraestructura, así como el aprovechamiento de la tecnología con base en la información pública disponible y los informes generados por el Instituto, considerando en todo momento sus efectos en el medio ambiente;
+LII. Proponer, implementar y evaluar políticas, programas, estrategias y acciones para mejorar la organización, funcionamiento y desarrollo del servicio del transporte en el Estado, participando en la evaluación, estructuración y ejecución de proyectos, y coordinando obras e infraestructura, así como el aprovechamiento de la tecnología con base en la información pública disponible y los informes generados por el Instituto, considerando en todo momento sus efectos en el medio ambiente;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Procurar la integración progresiva de los diferentes servicios de transporte, para ampliar su cobertura en beneficio de la población y su integración al Sistema Integrado de Transporte de Quintana Roo;
+LIII. Procurar la integración progresiva de los diferentes servicios de transporte, para ampliar su cobertura en beneficio de la población y su integración al Sistema Integrado de Transporte de Quintana Roo;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Determinar y autorizar, en el ámbito de su competencia, la ubicación de los sitios, terminales, paraderos, paradas, parabuses, estaciones, bahías, centros de transferencia modal y electroterminales para la prestación del servicio de transporte, así como su reubicación;
+LIV. Determinar y autorizar, en el ámbito de su competencia, la ubicación de los sitios, terminales, paraderos, paradas, parabuses, estaciones, bahías, centros de transferencia modal y electroterminales para la prestación del servicio de transporte, así como su reubicación;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Establecer, desarrollar e impulsar mecanismos alternativos de solución de controversias mediante mediación y conciliación para los conflictos que se susciten entre las personas prestadoras y operadoras del servicio de transporte o entre estas y las personas usuarias del servicio, en el ámbito de su competencia;
+LV. Establecer, desarrollar e impulsar mecanismos alternativos de solución de controversias mediante mediación y conciliación para los conflictos que se susciten entre las personas prestadoras y operadoras del servicio de transporte o entre estas y las personas usuarias del servicio, en el ámbito de su competencia;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Procurar la innovación, la transformación digital y aplicación del desarrollo tecnológico en los servicios de transporte en el Estado para generar las bases de una movilidad inteligente;
+LVI. Procurar la innovación, la transformación digital y aplicación del desarrollo tecnológico en los servicios de transporte en el Estado para generar las bases de una movilidad inteligente;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Promover la adopción de acciones para la eficiencia energética, la reducción de emisiones y la gestión de la velocidad de los vehículos;
+LVII. Promover la adopción de acciones para la eficiencia energética, la reducción de emisiones y la gestión de la velocidad de los vehículos;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Solicitar a las personas concesionarias y permisionarias, la información que se requiera para la verificación del cumplimiento de las disposiciones que establece esta Ley, su reglamento, y demás disposiciones que emita el Instituto;
+LVIII. Solicitar a las personas concesionarias y permisionarias, la información que se requiera para la verificación del cumplimiento de las disposiciones que establece esta Ley, su reglamento, y demás disposiciones que emita el Instituto;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Constituir y participar en la operación y administración de los fideicomisos en materia de transporte, seguridad vial y movilidad, de conformidad con la normativa aplicable;
+LIX. Constituir y participar en la operación y administración de los fideicomisos en materia de transporte, seguridad vial y movilidad, de conformidad con la normativa aplicable;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Autorizar, regular, comercializar, administrar y supervisar los espacios publicitarios pertenecientes al Sistema Integrado de Transporte de Quintana Roo, de conformidad con lo previsto en la presente Ley y su Reglamento;
+LX. Autorizar, regular, comercializar, administrar y supervisar los espacios publicitarios pertenecientes al Sistema Integrado de Transporte de Quintana Roo, de conformidad con lo previsto en la presente Ley y su Reglamento;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Establecer restricciones al servicio de transporte público cuando las condiciones socioeconómicas, de seguridad, de salud y ambientales en el Estado así lo requieran y dictar las medidas necesarias para evitar prácticas monopólicas o usurarias en la prestación del servicio de transporte en términos de la presente Ley y demás disposiciones jurídicas aplicables, así como de los convenios existentes en su caso;
+LXI. Establecer restricciones al servicio de transporte público cuando las condiciones socioeconómicas, de seguridad, de salud y ambientales en el Estado así lo requieran y dictar las medidas necesarias para evitar prácticas monopólicas o usurarias en la prestación del servicio de transporte en términos de la presente Ley y demás disposiciones jurídicas aplicables, así como de los convenios existentes en su caso;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Disponer del servicio de transporte público, en caso de cualquier problema grave, de fuerza mayor o caso fortuito, que afecte a los Municipios en donde presten su servicio o en cualquier otro punto del territorio del Estado;
+LXII. Disponer del servicio de transporte público, en caso de cualquier problema grave, de fuerza mayor o caso fortuito, que afecte a los Municipios en donde presten su servicio o en cualquier otro punto del territorio del Estado;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Promover y determinar mecanismos para incentivar la inversión en el servicio de transporte público, en el ámbito de su competencia;
+LXIII. Promover y determinar mecanismos para incentivar la inversión en el servicio de transporte público, en el ámbito de su competencia;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Establecer mecanismos de colaboración y coordinación con las autoridades federales, estatales y municipales en materia de transporte o en materias afines a la operación del Instituto;
+LXIV. Establecer mecanismos de colaboración y coordinación con las autoridades federales, estatales y municipales en materia de transporte o en materias afines a la operación del Instituto;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Adquirir, arrendar, explotar, construir, administrar, operar, mantener, rehabilitar o ampliar todos aquellos bienes muebles e inmuebles que requiera para el cumplimiento de sus fines, objeto y atribuciones;
+LXV. Adquirir, arrendar, explotar, construir, administrar, operar, mantener, rehabilitar o ampliar todos aquellos bienes muebles e inmuebles que requiera para el cumplimiento de sus fines, objeto y atribuciones;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Administrar y distribuir los recursos financieros que se le asignen, así como disponer de los bienes, activos y derechos con los que cuente en su patrimonio, en términos de la legislación aplicable;
+LXVI. Administrar y distribuir los recursos financieros que se le asignen, así como disponer de los bienes, activos y derechos con los que cuente en su patrimonio, en términos de la legislación aplicable;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Implementar esquemas y acciones para el diseño, construcción, financiamiento, apoyo, operación y transferencia de infraestructura, en concurrencia con los sectores público, privado y social;
+LXVII. Implementar esquemas y acciones para el diseño, construcción, financiamiento, apoyo, operación y transferencia de infraestructura, en concurrencia con los sectores público, privado y social;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Disponer, mediante la emisión de lineamientos, la implementación de las medidas necesarias para evitar que, en la prestación del servicio de transporte público, se realicen prácticas discriminatorias contra las personas usuarias, que atenten contra la generalidad, regularidad, seguridad, eficiencia e igualdad;
+LXVIII. Disponer, mediante la emisión de lineamientos, la implementación de las medidas necesarias para evitar que, en la prestación del servicio de transporte público, se realicen prácticas discriminatorias contra las personas usuarias, que atenten contra la generalidad, regularidad, seguridad, eficiencia e igualdad;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Suscribir, emitir, adquirir, administrar y enajenar toda clase de instrumentos jurídicos asociados a los proyectos de transporte, seguridad vial y movilidad, para el cumplimiento de los objetivos y fines del Instituto, en términos de las disposiciones aplicables;
+LXIX. Suscribir, emitir, adquirir, administrar y enajenar toda clase de instrumentos jurídicos asociados a los proyectos de transporte, seguridad vial y movilidad, para el cumplimiento de los objetivos y fines del Instituto, en términos de las disposiciones aplicables;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Realizar y ejecutar verificaciones técnicas a los vehículos destinados al servicio de transporte de personas pasajeras en términos de los convenios que al efecto se suscriban;
+LXX. Realizar y ejecutar verificaciones técnicas a los vehículos destinados al servicio de transporte de personas pasajeras en términos de los convenios que al efecto se suscriban;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Establecer, en términos de la legislación aplicable en la materia, medidas para asegurar que los bienes muebles e inmuebles, infraestructura, accesorios físicos, tecnológicos y materiales destinados a la prestación del servicio de transporte o que apoyan su funcionalidad y lo complementan, así como aquellas medidas destinadas a garantizar la seguridad de las personas y los bienes, se mantengan en buen estado;
+LXXI. Establecer, en términos de la legislación aplicable en la materia, medidas para asegurar que los bienes muebles e inmuebles, infraestructura, accesorios físicos, tecnológicos y materiales destinados a la prestación del servicio de transporte o que apoyan su funcionalidad y lo complementan, así como aquellas medidas destinadas a garantizar la seguridad de las personas y los bienes, se mantengan en buen estado;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Planear, presupuestar, administrar y ejecutar, por sí o a través de terceras personas, los proyectos y obras necesarias de infraestructura para la operación del transporte público en sus diversos tipos o modalidades, de conformidad con el ámbito de su competencia y en términos de los convenios que al efecto se suscriban;
+LXXII. Planear, presupuestar, administrar y ejecutar, por sí o a través de terceras personas, los proyectos y obras necesarias de infraestructura para la operación del transporte público en sus diversos tipos o modalidades, de conformidad con el ámbito de su competencia y en términos de los convenios que al efecto se suscriban;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Autorizar mediante el instrumento jurídico correspondiente en su caso, el uso y explotación o aprovechamiento de los bienes muebles e inmuebles que integran el SITQROO;
+LXXIII. Autorizar mediante el instrumento jurídico correspondiente en su caso, el uso y explotación o aprovechamiento de los bienes muebles e inmuebles que integran el SITQROO;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Emitir los acuerdos y lineamientos que contengan los requisitos y documentación necesaria que deberán contener los Registros Estatales de Movilidad previstos en esta Ley;
+LXXIV. Emitir los acuerdos y lineamientos que contengan los requisitos y documentación necesaria que deberán contener los Registros Estatales de Movilidad previstos en esta Ley;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Autorizar el uso de los carriles exclusivos, preferentes, mecanismos y elementos de confinamiento en materia de transporte público de personas pasajeras, de conformidad con el ámbito de su competencia y en términos de los convenios que al efecto se suscriban;
+LXXV. Autorizar el uso de los carriles exclusivos, preferentes, mecanismos y elementos de confinamiento en materia de transporte público de personas pasajeras, de conformidad con el ámbito de su competencia y en términos de los convenios que al efecto se suscriban;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Autorizar con base al dictamen del área competente, el crecimiento, expansión y desarrollo de los diferentes servicios de transporte de personas para su integración al sistema;
+LXXVI. Autorizar con base al dictamen del área competente, el crecimiento, expansión y desarrollo de los diferentes servicios de transporte de personas para su integración al sistema;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Constituir fideicomisos y fungir como fideicomitente de conformidad con la normatividad aplicable para el cumplimiento del objeto del Instituto;
+LXXVII. Constituir fideicomisos y fungir como fideicomitente de conformidad con la normatividad aplicable para el cumplimiento del objeto del Instituto;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Desarrollar, explotar, administrar, aprovechar y expedir, las políticas y lineamientos para las electroterminales y electrolineras que presten servicio al transporte público de personas pasajeras, en términos de la presente Ley y demás disposiciones jurídicas aplicables, así como de los convenios existentes, en su caso;
+LXXVIII. Desarrollar, explotar, administrar, aprovechar y expedir, las políticas y lineamientos para las electroterminales y electrolineras que presten servicio al transporte público de personas pasajeras, en términos de la presente Ley y demás disposiciones jurídicas aplicables, así como de los convenios existentes, en su caso;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Construir y colocar de manera directa o por conducto de terceras personas, parabuses, paraderos o paradas, de conformidad con el ámbito de su competencia y en términos de los convenios que al efecto se suscriban y lo dispuesto por esta Ley y su Reglamento;
+LXXIX. Construir y colocar de manera directa o por conducto de terceras personas, parabuses, paraderos o paradas, de conformidad con el ámbito de su competencia y en términos de los convenios que al efecto se suscriban y lo dispuesto por esta Ley y su Reglamento;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Expedir las reglas de operación a las que estará sujeta la ejecución de los programas de subsidios o ayudas que otorgue el Instituto a los diferentes sectores de la sociedad para fomentar el desarrollo de actividades sociales o económicas de interés general relacionadas con la movilidad, el transporte público y la seguridad vial de conformidad con la normativa aplicable, y
+LXXX. Expedir las reglas de operación a las que estará sujeta la ejecución de los programas de subsidios o ayudas que otorgue el Instituto a los diferentes sectores de la sociedad para fomentar el desarrollo de actividades sociales o económicas de interés general relacionadas con la movilidad, el transporte público y la seguridad vial de conformidad con la normativa aplicable, y
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 5 DE MARZO DE 2026*
 
-Las demás que establezcan la presente Ley y la normativa aplicable.
+LXXXI. Las demás que establezcan la presente Ley y la normativa aplicable.
 
 ###### Artículo 26.
 
 El Instituto contará con las siguientes facultades en materia de infraestructura:
 
-Emitir manuales y lineamientos técnicos para el diseño de la infraestructura y equipamiento para la movilidad;
+I. Emitir manuales y lineamientos técnicos para el diseño de la infraestructura y equipamiento para la movilidad;
 
-Emitir, sin perjuicio de las competencias de los Municipios, los estudios que contribuyan a determinar la ubicación, construcción y el funcionamiento de los estacionamientos públicos;
+II. Emitir, sin perjuicio de las competencias de los Municipios, los estudios que contribuyan a determinar la ubicación, construcción y el funcionamiento de los estacionamientos públicos;
 
-vigilar el cumplimiento de la normatividad en la materia;
+III. vigilar el cumplimiento de la normatividad en la materia;
 
-Establecer y coordinar las normas técnicas y administrativas a las que deben sujetarse la construcción y operación de las obras y programas para la prestación del Servicio Público de Transporte en el ámbito estatal, y
+IV. Establecer y coordinar las normas técnicas y administrativas a las que deben sujetarse la construcción y operación de las obras y programas para la prestación del Servicio Público de Transporte en el ámbito estatal, y
 
-Las demás que establezcan la presente Ley y la normatividad aplicable.
+V. Las demás que establezcan la presente Ley y la normatividad aplicable.
 
 ###### Artículo 27.
 
 El Instituto deberá diseñar y ejecutar programas de capacitación permanente para quienes participan en las distintas modalidades de transporte, conforme a lo siguiente:
 
-Capacitaciones en materia de Cultura de Movilidad, igualdad estructural de género, inclusión de personas con discapacidad y/o movilidad limitada, comunidades indígenas, grupos en situación de vulnerabilidad y transporte público escolar, entre otros. Para lo anterior, el Instituto emitirá los protocolos de actuación correspondientes;
+I. Capacitaciones en materia de Cultura de Movilidad, igualdad estructural de género, inclusión de personas con discapacidad y/o movilidad limitada, comunidades indígenas, grupos en situación de vulnerabilidad y transporte público escolar, entre otros. Para lo anterior, el Instituto emitirá los protocolos de actuación correspondientes;
 
-Realizar todas las acciones necesarias para que los servicios públicos y privados de transporte de pasajeros y de carga, además de ser eficientes y eficaces, garanticen la seguridad de los usuarios, los derechos de los permisionarios y concesionarios y el cumplimiento de sus obligaciones, y
+II. Realizar todas las acciones necesarias para que los servicios públicos y privados de transporte de pasajeros y de carga, además de ser eficientes y eficaces, garanticen la seguridad de los usuarios, los derechos de los permisionarios y concesionarios y el cumplimiento de sus obligaciones, y
 
-Lo demás que se establezca en la presente Ley y la normatividad aplicable.
+III. Lo demás que se establezca en la presente Ley y la normatividad aplicable.
 
 El Instituto deberá llevar registro de las capacitaciones que imparta y deberá publicar la información correspondiente en su sitio electrónico, de conformidad con la normatividad en materia de transparencia.
 
@@ -1325,23 +1328,23 @@ El Instituto deberá llevar registro de las capacitaciones que imparta y deberá
 
 Además de lo establecido en el Estatuto Orgánico, el Instituto deberá:
 
-Constituir comités técnicos en materias relativas al desarrollo integral de la movilidad, el transporte, la planeación de vialidades e infraestructura, las capacitaciones y las demás materias relacionadas con sus atribuciones y obligaciones;
+I. Constituir comités técnicos en materias relativas al desarrollo integral de la movilidad, el transporte, la planeación de vialidades e infraestructura, las capacitaciones y las demás materias relacionadas con sus atribuciones y obligaciones;
 
-Disponer un centro de atención al usuario para la recepción de denuncias y solicitudes de información;
+II. Disponer un centro de atención al usuario para la recepción de denuncias y solicitudes de información;
 
-Emitir lineamientos, actos y políticas que atiendan a las necesidades de las diferentes modalidades de transporte y movilidad no contempladas en la presente Ley;
+III. Emitir lineamientos, actos y políticas que atiendan a las necesidades de las diferentes modalidades de transporte y movilidad no contempladas en la presente Ley;
 
-Generar las condiciones para el desarrollo integral e igualitario de la infraestructura y la prestación de servicios en el Estado;
+IV. Generar las condiciones para el desarrollo integral e igualitario de la infraestructura y la prestación de servicios en el Estado;
 
-Planear y ejecutar los recorridos de las líneas y el establecimiento de terminales;
+V. Planear y ejecutar los recorridos de las líneas y el establecimiento de terminales;
 
-Presentar al Gobernador del Estado, los programas de inversiones en materia de movilidad, transporte y vialidad;
+VI. Presentar al Gobernador del Estado, los programas de inversiones en materia de movilidad, transporte y vialidad;
 
-Proceder a la revalidación o resello de los permisos otorgados por el Ejecutivo del Estado;
+VII. Proceder a la revalidación o resello de los permisos otorgados por el Ejecutivo del Estado;
 
-Promover la implementación de esquemas de autorregulación para el transporte de carga, con la finalidad de facilitar que las empresas lleven a cabo la verificación técnica de sus vehículos, para el cumplimiento de la presente Ley y su Reglamento, y
+VIII. Promover la implementación de esquemas de autorregulación para el transporte de carga, con la finalidad de facilitar que las empresas lleven a cabo la verificación técnica de sus vehículos, para el cumplimiento de la presente Ley y su Reglamento, y
 
-Lo demás que se establezca en la presente Ley y la normatividad aplicable.
+IX. Lo demás que se establezca en la presente Ley y la normatividad aplicable.
 
 ###### Artículo 29.
 
@@ -1365,123 +1368,123 @@ Se exceptúa del cumplimiento de la presente disposición a las personas menores
 
 El titular de la Dirección General deberá, conforme a lo establecido por el Estatuto Orgánico, cumplir con las atribuciones del Instituto, así como con lo siguiente:
 
-Calificar y determinar, en los casos en que exista controversia, respecto a la representatividad de los concesionarios y/o permisionarios y la titularidad de los derechos derivados de las concesiones, permisos y autorizaciones, en el ámbito de sus competencias;
+I. Calificar y determinar, en los casos en que exista controversia, respecto a la representatividad de los concesionarios y/o permisionarios y la titularidad de los derechos derivados de las concesiones, permisos y autorizaciones, en el ámbito de sus competencias;
 
-Determinar las características y especificaciones técnicas necesarias para el funcionamiento de los servicios de transporte, en el ámbito de sus competencias;
+II. Determinar las características y especificaciones técnicas necesarias para el funcionamiento de los servicios de transporte, en el ámbito de sus competencias;
 
-Elaborar y someter a la aprobación de la Junta de Gobierno los proyectos de Programa Integral de Movilidad y el Programa Integral de Seguridad Vial, los cuales deberán guardar congruencia con los objetivos, políticas, metas y previsiones establecidas en los Programas y Planes Generales;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 2023*
-
-Emitir los dictámenes previos respecto a las concesiones, permisos o autorizaciones para la prestación de servicios de transporte en materia de movilidad;
-
-Emitir los manuales y lineamientos técnicos correspondientes a los instrumentos aprobados por la Junta de Gobierno;
-
-Evaluar los estudios de impacto de movilidad de su competencia y, emitir opiniones técnicas o dictámenes para la realización de proyectos, obra y actividades por parte de particulares;
-
-Llevar los Libros de Registro que determine la normatividad aplicable;
-
-Promover, en coordinación con las autoridades locales y federales, los mecanismos necesarios para regular, asignar rutas, reubicar terminales y, en su caso, ampliar o restringir el tránsito en el Estado de Quintana Roo del transporte de pasajeros y de carga del servicio público federal y estatal, tomando en cuenta el impacto de movilidad, el impacto ambiental, el uso del suelo, las condiciones de operación de los modos de transporte del Estado de Quintana Roo, el orden público y el interés general;
-
-Proponer al Gobernador del Estado, conforme a lo determinado por su Junta de Gobierno, la reglamentación en materia de transporte público, privado y particular, uso de la vialidad y tránsito, así como la política integral de estacionamientos públicos en el Estado de Quintana Roo, de conformidad a la presente Ley y su Reglamento;
-
-Realizar estudios sobre oferta y demanda de Servicio Público de Transporte, así como los estudios de origen - destino dentro del periodo que determine la normatividad aplicable;
-
-Realizar estudios y recomendaciones que tengan por objeto determinar el impacto de las acciones, programas y políticas públicas en materia de movilidad, así como de las externalidades generadas por las mismas;
-
-Realizar la supervisión, vigilancia y control de los servicios de transporte de pasajeros y de carga en el Estado de Quintana Roo;
-
-Redistribuir, modificar y adecuar itinerarios o rutas de acuerdo con las necesidades de la población y las condiciones impuestas por la planeación del transporte;
-
-Registrar peritos en materia de transporte, tránsito y vialidad, acreditados ante las instancias correspondientes;
-
-*REFORMADA, P.O. 5 DE MARZO DE 2026*
-
-Regular y autorizar la publicidad, en el ámbito de sus competencias, en los vehículos de transporte público, privado, de personas pasajeras y de carga, así como en toda la infraestructura relacionada con el Sistema Integrado de Transporte de Quintana Roo, de conformidad con la presente Ley y su Reglamento, así como de los convenios existentes, en su caso;
-
-*REFORMADA, P.O. 5 DE MARZO DE 2026*
-
-Administrar y dictar las medidas para el funcionamiento de fideicomisos en materia de transporte público y movilidad y del Fondo para la Movilidad del Estado de Quintana Roo;
+III. Elaborar y someter a la aprobación de la Junta de Gobierno los proyectos de Programa Integral de Movilidad y el Programa Integral de Seguridad Vial, los cuales deberán guardar congruencia con los objetivos, políticas, metas y previsiones establecidas en los Programas y Planes Generales;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Expedir la declaratoria de sostenibilidad y ordenamiento vial conforme a lo dispuesto en esta Ley y su Reglamento;
+IV. Emitir los dictámenes previos respecto a las concesiones, permisos o autorizaciones para la prestación de servicios de transporte en materia de movilidad;
 
-Expedir concesiones, permisos y autorizaciones en los términos previstos en esta Ley y su Reglamento;
+V. Emitir los manuales y lineamientos técnicos correspondientes a los instrumentos aprobados por la Junta de Gobierno;
+
+VI. Evaluar los estudios de impacto de movilidad de su competencia y, emitir opiniones técnicas o dictámenes para la realización de proyectos, obra y actividades por parte de particulares;
+
+VII. Llevar los Libros de Registro que determine la normatividad aplicable;
+
+VIII. Promover, en coordinación con las autoridades locales y federales, los mecanismos necesarios para regular, asignar rutas, reubicar terminales y, en su caso, ampliar o restringir el tránsito en el Estado de Quintana Roo del transporte de pasajeros y de carga del servicio público federal y estatal, tomando en cuenta el impacto de movilidad, el impacto ambiental, el uso del suelo, las condiciones de operación de los modos de transporte del Estado de Quintana Roo, el orden público y el interés general;
+
+IX. Proponer al Gobernador del Estado, conforme a lo determinado por su Junta de Gobierno, la reglamentación en materia de transporte público, privado y particular, uso de la vialidad y tránsito, así como la política integral de estacionamientos públicos en el Estado de Quintana Roo, de conformidad a la presente Ley y su Reglamento;
+
+X. Realizar estudios sobre oferta y demanda de Servicio Público de Transporte, así como los estudios de origen - destino dentro del periodo que determine la normatividad aplicable;
+
+XI. Realizar estudios y recomendaciones que tengan por objeto determinar el impacto de las acciones, programas y políticas públicas en materia de movilidad, así como de las externalidades generadas por las mismas;
+
+XII. Realizar la supervisión, vigilancia y control de los servicios de transporte de pasajeros y de carga en el Estado de Quintana Roo;
+
+XIII. Redistribuir, modificar y adecuar itinerarios o rutas de acuerdo con las necesidades de la población y las condiciones impuestas por la planeación del transporte;
+
+XIV. Registrar peritos en materia de transporte, tránsito y vialidad, acreditados ante las instancias correspondientes;
+
+*REFORMADA, P.O. 5 DE MARZO DE 2026*
+
+XV. Regular y autorizar la publicidad, en el ámbito de sus competencias, en los vehículos de transporte público, privado, de personas pasajeras y de carga, así como en toda la infraestructura relacionada con el Sistema Integrado de Transporte de Quintana Roo, de conformidad con la presente Ley y su Reglamento, así como de los convenios existentes, en su caso;
+
+*REFORMADA, P.O. 5 DE MARZO DE 2026*
+
+XVI. Administrar y dictar las medidas para el funcionamiento de fideicomisos en materia de transporte público y movilidad y del Fondo para la Movilidad del Estado de Quintana Roo;
+
+*REFORMADA, P.O. 28 DE ABRIL DE 2023*
+
+XVII. Expedir la declaratoria de sostenibilidad y ordenamiento vial conforme a lo dispuesto en esta Ley y su Reglamento;
+
+XVIII. Expedir concesiones, permisos y autorizaciones en los términos previstos en esta Ley y su Reglamento;
 
 *REFORMADA, P.O. 24 DE JULIO DE 2024*
 
-Modificar, anular, suspender, revocar, extinguir, rescatar y reasignar las concesiones, en los términos previstos en esta Ley y su Reglamento;
+XIX. Modificar, anular, suspender, revocar, extinguir, rescatar y reasignar las concesiones, en los términos previstos en esta Ley y su Reglamento;
 
 *ADICIONADA, P.O. 24 DE JULIO DE 2024*
 
-Modificar, extinguir, suspender y revocar los permisos y autorizaciones de los servicios de transporte, en los términos previstos en esta Ley y su Reglamento;
+XIX Bis. Modificar, extinguir, suspender y revocar los permisos y autorizaciones de los servicios de transporte, en los términos previstos en esta Ley y su Reglamento;
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2023*
 
-Otorgar las licencias y permisos de conducir;
+XX. Otorgar las licencias y permisos de conducir;
 
-Ordenar la realización de actos de supervisión y resolver los expedientes administrativos correspondientes;
+XXI. Ordenar la realización de actos de supervisión y resolver los expedientes administrativos correspondientes;
 
 *REFORMADA, P.O. 24 DE JULIO DE 2024*
 
-Determinar las infracciones a la presente Ley, su Reglamento y demás disposiciones que de ella deriven, así como imponer las sanciones administrativas que resulten aplicables;
+XXII. Determinar las infracciones a la presente Ley, su Reglamento y demás disposiciones que de ella deriven, así como imponer las sanciones administrativas que resulten aplicables;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Administrar y representar legalmente al Instituto;
+XXIII. Administrar y representar legalmente al Instituto;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Realizar y emitir los trámites, servicios, comunicaciones, procedimientos administrativos y demás actos relativos al cumplimiento de sus facultades de manera digital;
+XXIV. Realizar y emitir los trámites, servicios, comunicaciones, procedimientos administrativos y demás actos relativos al cumplimiento de sus facultades de manera digital;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Expedir las disposiciones generales para el funcionamiento y operación de taxímetros y tarifas que deberán observarse y aplicarse en cuanto a la Prestación del Servicio Público de Transporte en el Estado de Quintana Roo conforme a la presente Ley y su Reglamento, y
+XXV. Expedir las disposiciones generales para el funcionamiento y operación de taxímetros y tarifas que deberán observarse y aplicarse en cuanto a la Prestación del Servicio Público de Transporte en el Estado de Quintana Roo conforme a la presente Ley y su Reglamento, y
 
 *ADICIONADA, P.O. 24 DE JULIO DE 2024*
 
-Suscribir, en representación del Instituto, acuerdos, contratos, convenios o pactar cualquier instrumento con las dependencias y entidades de la Administración Pública Federal, Estatal y Municipal, con las dependencias y órganos correspondientes a los Poderes Legislativo, Ejecutivo y Judicial del Estado, así como organismos no gubernamentales, públicos, nacionales o extranjeros;
+XXV Bis. Suscribir, en representación del Instituto, acuerdos, contratos, convenios o pactar cualquier instrumento con las dependencias y entidades de la Administración Pública Federal, Estatal y Municipal, con las dependencias y órganos correspondientes a los Poderes Legislativo, Ejecutivo y Judicial del Estado, así como organismos no gubernamentales, públicos, nacionales o extranjeros;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Emitir los lineamientos, reglas, acuerdos y demás normativa necesaria para la aplicación de esta Ley y la relacionada con el servicio de transporte;
+XXVI. Emitir los lineamientos, reglas, acuerdos y demás normativa necesaria para la aplicación de esta Ley y la relacionada con el servicio de transporte;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Autorizar con base al dictamen del área competente, el crecimiento, expansión y desarrollo de los diferentes servicios de transporte de personas para su integración al sistema;
+XXVII. Autorizar con base al dictamen del área competente, el crecimiento, expansión y desarrollo de los diferentes servicios de transporte de personas para su integración al sistema;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Reconocer y autorizar mediante acuerdo un nuevo tipo o modalidad de servicio de transporte;
+XXVIII. Reconocer y autorizar mediante acuerdo un nuevo tipo o modalidad de servicio de transporte;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Autorizar la ubicación de los sitios, terminales, electroterminales, paraderos, paradas, parabuses, estaciones, bahías y centros de transferencia modal para la prestación del servicio de transporte, así como su reubicación, de conformidad con el ámbito de su competencia y en términos de los convenios que al efecto se suscriban;
+XXIX. Autorizar la ubicación de los sitios, terminales, electroterminales, paraderos, paradas, parabuses, estaciones, bahías y centros de transferencia modal para la prestación del servicio de transporte, así como su reubicación, de conformidad con el ámbito de su competencia y en términos de los convenios que al efecto se suscriban;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-De conformidad con el ámbito de su competencia y en términos de los convenios que al efecto se suscriban, podrá otorgar o autorizar mediante el instrumento legal adecuado el manejo, explotación, concesión, o administración de los centros de transferencia modal o la operación de los sistemas informáticos establecidos en esta Ley o demás normativa aplicable, así como de la Infraestructura en materia de transporte, movilidad y seguridad vial, así como los Servicios Auxiliares y Conexos establecidos en esta Ley;
+XXX. De conformidad con el ámbito de su competencia y en términos de los convenios que al efecto se suscriban, podrá otorgar o autorizar mediante el instrumento legal adecuado el manejo, explotación, concesión, o administración de los centros de transferencia modal o la operación de los sistemas informáticos establecidos en esta Ley o demás normativa aplicable, así como de la Infraestructura en materia de transporte, movilidad y seguridad vial, así como los Servicios Auxiliares y Conexos establecidos en esta Ley;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Autorizar, mediante el instrumento jurídico correspondiente, en su caso, el uso, explotación o aprovechamiento de los bienes muebles e inmuebles que integren el SITQROO;
+XXXI. Autorizar, mediante el instrumento jurídico correspondiente, en su caso, el uso, explotación o aprovechamiento de los bienes muebles e inmuebles que integren el SITQROO;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Ejecutar por sí o por quien disponga la normativa aplicable, las facultades previstas en esta Ley y su reglamento para el Instituto, que no se encuentren reservadas para la Junta de Gobierno;
+XXXII. Ejecutar por sí o por quien disponga la normativa aplicable, las facultades previstas en esta Ley y su reglamento para el Instituto, que no se encuentren reservadas para la Junta de Gobierno;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Celebrar, constituir, suscribir y realizar todos los actos administrativos y legales para que el Instituto constituya Fideicomisos relacionados con su objeto y sea Fideicomitente único de estos;
+XXXIII. Celebrar, constituir, suscribir y realizar todos los actos administrativos y legales para que el Instituto constituya Fideicomisos relacionados con su objeto y sea Fideicomitente único de estos;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Emitir las directrices, reglas, acuerdos y autorizaciones para la definición de estrategias que impulsen la transformación digital y la movilidad inteligente en el Estado, y
+XXXIV. Emitir las directrices, reglas, acuerdos y autorizaciones para la definición de estrategias que impulsen la transformación digital y la movilidad inteligente en el Estado, y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 5 DE MARZO DE 2026*
 
-Las demás que se establezca (sic) en la presente Ley y la normatividad aplicable.
+XXXV. Las demás que se establezca (sic) en la presente Ley y la normatividad aplicable.
 
 ###### Artículo 31.
 
@@ -1501,27 +1504,27 @@ Para la celebración de cualquier clase de acuerdo, convenio, contrato o cualqui
 
 La Junta de Gobierno del Instituto se integrará por las personas titulares de las siguientes Dependencias:
 
-Secretaría de Desarrollo Territorial Urbano Sustentable, quien lo presidirá;
+I. Secretaría de Desarrollo Territorial Urbano Sustentable, quien lo presidirá;
 
-Secretaría de Gobierno;
+II. Secretaría de Gobierno;
 
-Secretaría de Ecología y Medio Ambiente;
+III. Secretaría de Ecología y Medio Ambiente;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Secretaría de Seguridad Ciudadana;
+IV. Secretaría de Seguridad Ciudadana;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2019*
 
-Secretaría de Finanzas y Planeación;
+V. Secretaría de Finanzas y Planeación;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2019*
 
-Secretaría de Turismo, y
+VI. Secretaría de Turismo, y
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Secretaría de Obras Públicas.
+VII. Secretaría de Obras Públicas.
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 16 DE JULIO DE 2021*
 
@@ -1535,57 +1538,57 @@ La Presidencia de la Junta de Gobierno podrá convocar a las personas titulares 
 
 Son facultades administrativas de la Junta de Gobierno del Instituto, las siguientes:
 
-Analizar y, en su caso, aprobar los informes periódicos que rinda la Dirección General, con la intervención que corresponda al órgano de control;
+I. Analizar y, en su caso, aprobar los informes periódicos que rinda la Dirección General, con la intervención que corresponda al órgano de control;
 
-Aprobar cada año los estados financieros del Instituto y autorizar su publicación, conforme a los lineamientos que emita;
+II. Aprobar cada año los estados financieros del Instituto y autorizar su publicación, conforme a los lineamientos que emita;
 
-Aprobar el Estatuto Orgánico del Instituto, el proyecto de estructura orgánica, así como los manuales necesarios para el funcionamiento administrativo;
+III. Aprobar el Estatuto Orgánico del Instituto, el proyecto de estructura orgánica, así como los manuales necesarios para el funcionamiento administrativo;
 
-(DEROGADA, P.O. 16 DE ENERO DE 2019)
+IV. (DEROGADA, P.O. 16 DE ENERO DE 2019)
 
-Aprobar, de acuerdo con la normatividad aplicable, la elaboración de las políticas, bases y programas generales que regulen los convenios, contratos, pedidos o acuerdos que deba celebrar el Instituto con terceros en materia de contrataciones públicas y servicios relacionados con las mismas;
+V. Aprobar, de acuerdo con la normatividad aplicable, la elaboración de las políticas, bases y programas generales que regulen los convenios, contratos, pedidos o acuerdos que deba celebrar el Instituto con terceros en materia de contrataciones públicas y servicios relacionados con las mismas;
 
-Autorizar los presupuestos del Instituto, así como sus modificaciones, en los términos de la legislación aplicable;
+VI. Autorizar los presupuestos del Instituto, así como sus modificaciones, en los términos de la legislación aplicable;
 
-Constituir comités de apoyo y determinar sus bases de funcionamiento;
+VII. Constituir comités de apoyo y determinar sus bases de funcionamiento;
 
-Establecer, conforme a la normatividad aplicable, las normas necesarias para la adquisición, arrendamiento y enajenación de bienes y servicios que el Instituto requiera;
+VIII. Establecer, conforme a la normatividad aplicable, las normas necesarias para la adquisición, arrendamiento y enajenación de bienes y servicios que el Instituto requiera;
 
-Expedir las normas generales para que la Dirección General pueda disponer, cuando fuere necesario, de los activos fijos del Instituto que no correspondan al objeto del mismo;
+IX. Expedir las normas generales para que la Dirección General pueda disponer, cuando fuere necesario, de los activos fijos del Instituto que no correspondan al objeto del mismo;
 
-Fijar las bases, así como los montos mínimos, máximos y actualizaciones de las cuotas de recuperación por los servicios que preste el Instituto;
+X. Fijar las bases, así como los montos mínimos, máximos y actualizaciones de las cuotas de recuperación por los servicios que preste el Instituto;
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 15 DE DICIEMBRE DE 2023*
 
-Aprobar las reglas de operación del Fondo para la Movilidad del Estado de Quintana Roo;
+XI. Aprobar las reglas de operación del Fondo para la Movilidad del Estado de Quintana Roo;
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2023*
 
-Emitir las tarifas respecto a la expedición o renovación de las licencias o permisos para conducir vehículos motorizados, así como las demás contribuciones relacionadas con la expedición de los mismos;
+XI Bis. Emitir las tarifas respecto a la expedición o renovación de las licencias o permisos para conducir vehículos motorizados, así como las demás contribuciones relacionadas con la expedición de los mismos;
 
 *ADICIONADA, P.O. 15 DICIEMBRE DE 2023*
 
-Emitir las tarifas respecto al permiso de la impartición de cursos y clases de manejo impartidos por las personas físicas o morales.
+XI Ter. Emitir las tarifas respecto al permiso de la impartición de cursos y clases de manejo impartidos por las personas físicas o morales.
 
-Las demás que establezca la Ley de las Entidades de la Administración Pública Paraestatal del Estado de Quintana Roo y la normatividad aplicable.
+XII. Las demás que establezca la Ley de las Entidades de la Administración Pública Paraestatal del Estado de Quintana Roo y la normatividad aplicable.
 
 ###### Artículo 35.
 
 Son facultades sustantivas de la Junta de Gobierno del Instituto, las siguientes:
 
-Aprobar los lineamientos para que el Instituto emita los dictámenes previos a la expedición de concesiones, permisos o autorizaciones. Así como para que proponga ante el Gobernador del Estado la reglamentación en materia de transporte público, privado y particular, uso de la vialidad y tránsito, así como la política integral de estacionamientos públicos en el Estado de Quintana Roo;
+I. Aprobar los lineamientos para que el Instituto emita los dictámenes previos a la expedición de concesiones, permisos o autorizaciones. Así como para que proponga ante el Gobernador del Estado la reglamentación en materia de transporte público, privado y particular, uso de la vialidad y tránsito, así como la política integral de estacionamientos públicos en el Estado de Quintana Roo;
 
-Aprobar las políticas y acciones que garanticen la correcta instrumentación y ejecución de la Política Estatal de Movilidad;
+II. Aprobar las políticas y acciones que garanticen la correcta instrumentación y ejecución de la Política Estatal de Movilidad;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Aprobar el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial, a propuesta de la Dirección General, y someterlo a la consideración de la Gobernadora o Gobernador para su expedición;
+III. Aprobar el Programa Integral de Movilidad y el Programa Integral de Seguridad Vial, a propuesta de la Dirección General, y someterlo a la consideración de la Gobernadora o Gobernador para su expedición;
 
-Emitir los lineamientos para el registro de los avisos de inscripción para la incorporación de infraestructura, servicios o elementos a las vialidades por parte de las dependencias, instituciones y entidades de la Administración Pública, así como para la coordinación del mismo por parte del Instituto;
+IV. Emitir los lineamientos para el registro de los avisos de inscripción para la incorporación de infraestructura, servicios o elementos a las vialidades por parte de las dependencias, instituciones y entidades de la Administración Pública, así como para la coordinación del mismo por parte del Instituto;
 
-Establecer, en congruencia con los planes y programas aplicables, las políticas generales y prioridades a las que deberá sujetarse el Instituto, y
+V. Establecer, en congruencia con los planes y programas aplicables, las políticas generales y prioridades a las que deberá sujetarse el Instituto, y
 
-Las demás que establezca la Ley de las Entidades de la Administración Pública Paraestatal del Estado de Quintana Roo y la normatividad aplicable.
+VI. Las demás que establezca la Ley de las Entidades de la Administración Pública Paraestatal del Estado de Quintana Roo y la normatividad aplicable.
 
 ###### Artículo 36.
 
@@ -1607,29 +1610,29 @@ Los Municipios, dentro de su ámbito territorial, tendrán las atribuciones prev
 
 Son facultades en materia de movilidad de los Ayuntamientos:
 
-Administrar y controlar el corralón de tránsito y la pensión Municipal de vehículos, de acuerdo a lo prescrito en la presente Ley, su Reglamento, los convenios y las Normas Administrativas que al efecto dicte el Ayuntamiento respectivo;
+I. Administrar y controlar el corralón de tránsito y la pensión Municipal de vehículos, de acuerdo a lo prescrito en la presente Ley, su Reglamento, los convenios y las Normas Administrativas que al efecto dicte el Ayuntamiento respectivo;
 
-Asistir a las sesiones de la Junta de Gobierno del Instituto, en los términos de la presente Ley;
+II. Asistir a las sesiones de la Junta de Gobierno del Instituto, en los términos de la presente Ley;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Auxiliar al Instituto y a la Secretaría de Seguridad Ciudadana, según corresponda, en el desempeño de sus funciones;
+III. Auxiliar al Instituto y a la Secretaría de Seguridad Ciudadana, según corresponda, en el desempeño de sus funciones;
 
-Calificar las infracciones que se hayan cometido dentro de su jurisdicción, conforme a lo establecido por la normatividad en la materia;
+IV. Calificar las infracciones que se hayan cometido dentro de su jurisdicción, conforme a lo establecido por la normatividad en la materia;
 
-Determinar las políticas en materia de estacionamientos públicos establecidos en las vías de circulación, en el ámbito de sus competencias;
+V. Determinar las políticas en materia de estacionamientos públicos establecidos en las vías de circulación, en el ámbito de sus competencias;
 
-Regular, aplicar y resolver todo lo relativo a las concesiones, tarifas, inspección y vigilancia y sanciones, en el ámbito de sus competencias, para la prestación de Servicio Público de Transporte Urbano de Pasajeros en Autobuses en ruta establecida, así como autorizar el uso de los carriles exclusivos, mecanismos y elementos de confinamiento, emitiendo dictamen que motive mediante Acuerdo del Ayuntamiento correspondiente, y
+VI. Regular, aplicar y resolver todo lo relativo a las concesiones, tarifas, inspección y vigilancia y sanciones, en el ámbito de sus competencias, para la prestación de Servicio Público de Transporte Urbano de Pasajeros en Autobuses en ruta establecida, así como autorizar el uso de los carriles exclusivos, mecanismos y elementos de confinamiento, emitiendo dictamen que motive mediante Acuerdo del Ayuntamiento correspondiente, y
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2023*
 
-Realizar los exámenes teóricos y prácticos de manejo, previa acreditación ante el Instituto;
+VII. Realizar los exámenes teóricos y prácticos de manejo, previa acreditación ante el Instituto;
 
-(DEROGADA, P.O. 15 DE DICIEMBRE DE 2023)
+VIII. (DEROGADA, P.O. 15 DE DICIEMBRE DE 2023)
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 16 DE ENERO DE 2019*
 
-Las demás que se establezcan en la presente Ley y la normatividad aplicable.
+IX. Las demás que se establezcan en la presente Ley y la normatividad aplicable.
 
 #### Capítulo QUINTO · De los Esquemas de Coordinación entre el Instituto y los Municipios
 
@@ -1639,21 +1642,21 @@ Las demás que se establezcan en la presente Ley y la normatividad aplicable.
 
 El Poder Ejecutivo del Estado, a través del Instituto, en coordinación con la Secretaría de Finanzas y Planeación, podrá suscribir acuerdos o convenios de coordinación con los Ayuntamientos Municipales con el objeto de que estos últimos asuman las siguientes facultades, en el ámbito de su jurisdicción territorial:
 
-(DEROGADA, P.O. 16 DE ENERO DE 2019)
+I. (DEROGADA, P.O. 16 DE ENERO DE 2019)
 
-Autorizar los colores que deban llevar los vehículos destinados al servicio público, de conformidad con el Reglamento;
+II. Autorizar los colores que deban llevar los vehículos destinados al servicio público, de conformidad con el Reglamento;
 
-Determinar, la verificación periódica de las revistas o cuando las circunstancias lo ameriten de los vehículos destinados al servicio público;
+III. Determinar, la verificación periódica de las revistas o cuando las circunstancias lo ameriten de los vehículos destinados al servicio público;
 
-(DEROGADA, P.O. 16 DE ENERO DE 2019)
+IV. (DEROGADA, P.O. 16 DE ENERO DE 2019)
 
-Ordenar la verificación de las revistas y las condiciones en que se encuentren los motores de toda clase de vehículos, en forma periódica o cuando las circunstancias lo exijan, a efecto del retiro de circulación de aquellos vehículos que de forma manifiesta incumplen con las disposiciones contenidas en la presente Ley o su Reglamento;
+V. Ordenar la verificación de las revistas y las condiciones en que se encuentren los motores de toda clase de vehículos, en forma periódica o cuando las circunstancias lo exijan, a efecto del retiro de circulación de aquellos vehículos que de forma manifiesta incumplen con las disposiciones contenidas en la presente Ley o su Reglamento;
 
-La supervisión del cumplimiento de esta Ley y demás disposiciones que de ella deriven;
+VI. La supervisión del cumplimiento de esta Ley y demás disposiciones que de ella deriven;
 
-(DEROGADA, P.O. 16 DE ENERO DE 2019)
+VII. (DEROGADA, P.O. 16 DE ENERO DE 2019)
 
-Las demás que ésta y otras disposiciones legales expresamente le confieran.
+VIII. Las demás que ésta y otras disposiciones legales expresamente le confieran.
 
 Para el caso de los convenios o acuerdos a que se refiere este artículo, se deberán publicar en el Periódico Oficial del Estado, así como en el medio de difusión oficial del municipio correspondiente, para que surtan plenos efectos jurídicos.
 
@@ -1693,37 +1696,37 @@ La planeación en materia de movilidad deberá tener objetivos, indicadores con 
 
 La planeación de la movilidad y de la seguridad vial en el Estado de Quintana Roo, observará los siguientes criterios:
 
-Procurar la integración física, operativa, informativa, de imagen y de modo de pago para garantizar que los horarios, transferencias modales, frecuencias de paso y demás infraestructura y condiciones en las que se proporciona el Servicio Público de Transporte sean de calidad para el usuario y que busque la conexión de rutas urbanas;
+I. Procurar la integración física, operativa, informativa, de imagen y de modo de pago para garantizar que los horarios, transferencias modales, frecuencias de paso y demás infraestructura y condiciones en las que se proporciona el Servicio Público de Transporte sean de calidad para el usuario y que busque la conexión de rutas urbanas;
 
-Adoptar medidas para garantizar la protección de la vida y de la integridad física, especialmente de las personas con discapacidad y/o movilidad limitada;
+II. Adoptar medidas para garantizar la protección de la vida y de la integridad física, especialmente de las personas con discapacidad y/o movilidad limitada;
 
-Establecer criterios y acciones de diseño universal en la infraestructura para la movilidad con especial atención a los requerimientos de personas con discapacidad y/o movilidad limitada;
+III. Establecer criterios y acciones de diseño universal en la infraestructura para la movilidad con especial atención a los requerimientos de personas con discapacidad y/o movilidad limitada;
 
-Establecer las medidas que incentiven y fomenten el uso del transporte público y el uso racional del automóvil particular;
+IV. Establecer las medidas que incentiven y fomenten el uso del transporte público y el uso racional del automóvil particular;
 
-Promover la participación ciudadana y el uso de las nuevas tecnologías de la información en la toma de decisiones que incidan en la movilidad;
+V. Promover la participación ciudadana y el uso de las nuevas tecnologías de la información en la toma de decisiones que incidan en la movilidad;
 
-Garantizar que la movilidad fomente el desarrollo urbano sustentable y la funcionalidad de la vía pública, en observancia a las disposiciones relativas al uso del suelo y la imagen urbana con relación a la oferta de transporte público, a través de medidas coordinadas con las instancias correspondientes del Gobierno del Estado de Quintana Roo y los Municipios;
+VI. Garantizar que la movilidad fomente el desarrollo urbano sustentable y la funcionalidad de la vía pública, en observancia a las disposiciones relativas al uso del suelo y la imagen urbana con relación a la oferta de transporte público, a través de medidas coordinadas con las instancias correspondientes del Gobierno del Estado de Quintana Roo y los Municipios;
 
-Impulsar políticas y acciones que permitan la aproximación entre la vivienda, el trabajo y servicios educativos, de salud o culturales y complementarios que eviten y reduzcan las externalidades negativas de la movilidad;
+VII. Impulsar políticas y acciones que permitan la aproximación entre la vivienda, el trabajo y servicios educativos, de salud o culturales y complementarios que eviten y reduzcan las externalidades negativas de la movilidad;
 
-Priorizar la planeación de los sistemas de transporte público y de la movilidad no motorizada;
+VIII. Priorizar la planeación de los sistemas de transporte público y de la movilidad no motorizada;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Incrementar la resiliencia de las políticas y acciones de movilidad, fomentando diversas opciones de transporte y procurando la autonomía, eficiencia, la transición a tecnologías de bajas emisiones, evaluación continua y fortaleza en los elementos cruciales;
+IX. Incrementar la resiliencia de las políticas y acciones de movilidad, fomentando diversas opciones de transporte y procurando la autonomía, eficiencia, la transición a tecnologías de bajas emisiones, evaluación continua y fortaleza en los elementos cruciales;
 
-Promover acciones para hacer más eficiente la distribución de mercancías con objeto de aumentar la productividad del Estado, y reducir los impactos de los vehículos de carga en los demás usuarios del sistema de movilidad, y
+X. Promover acciones para hacer más eficiente la distribución de mercancías con objeto de aumentar la productividad del Estado, y reducir los impactos de los vehículos de carga en los demás usuarios del sistema de movilidad, y
 
-Tomar decisiones con base en diagnósticos, pronósticos y criterios técnicos que garanticen el uso eficiente de los recursos públicos.
-
-*ADICIONADA, P.O. 5 DE MARZO DE 2026*
-
-Reducir los efectos negativos del transporte motorizado en la sociedad y en el medio ambiente, en particular la congestión vehicular, la contaminación del aire y acústica, y la emisión de gases de efecto invernadero y demás externalidades previstas en esta Ley, en la Ley General de Cambio Climático y otras disposiciones aplicables en materia ambiental, y
+XI. Tomar decisiones con base en diagnósticos, pronósticos y criterios técnicos que garanticen el uso eficiente de los recursos públicos.
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Considerar estrategias que mejoren y faciliten el acceso e inclusión de las mujeres y personas que pertenezcan a grupos en situación de vulnerabilidad conforme a sus necesidades, en un marco de seguridad, así como en los diferentes sistemas de movilidad y en la toma de decisiones.
+XII. Reducir los efectos negativos del transporte motorizado en la sociedad y en el medio ambiente, en particular la congestión vehicular, la contaminación del aire y acústica, y la emisión de gases de efecto invernadero y demás externalidades previstas en esta Ley, en la Ley General de Cambio Climático y otras disposiciones aplicables en materia ambiental, y
+
+*ADICIONADA, P.O. 5 DE MARZO DE 2026*
+
+XIII. Considerar estrategias que mejoren y faciliten el acceso e inclusión de las mujeres y personas que pertenezcan a grupos en situación de vulnerabilidad conforme a sus necesidades, en un marco de seguridad, así como en los diferentes sistemas de movilidad y en la toma de decisiones.
 
 ###### Artículo 44.
 
@@ -1733,11 +1736,11 @@ Los servicios públicos referentes a movilidad, transporte y vialidad, en todas 
 
 La planeación de la movilidad y de la seguridad vial se ejecutará a través de los siguientes instrumentos:
 
-Programa Integral de Movilidad;
+I. Programa Integral de Movilidad;
 
-Programa Integral de Seguridad Vial, y
+II. Programa Integral de Seguridad Vial, y
 
-Programas específicos.
+III. Programas específicos.
 
 Los programas y sus modificaciones serán formulados con base en los resultados que arrojen los sistemas de información, evaluación y seguimiento de movilidad y de seguridad vial, a fin de verificar su congruencia con otros instrumentos de planeación y determinar si los factores de aprobación de un programa persisten y, en su caso, modificarlo o formular uno nuevo.
 
@@ -1745,71 +1748,71 @@ Los programas y sus modificaciones serán formulados con base en los resultados 
 
 El Programa Integral de Movilidad deberá contener, como mínimo, lo siguiente:
 
-El diagnóstico;
+I. El diagnóstico;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Los objetivos específicos en función de las prioridades establecidas en el Plan Estatal de Desarrollo; y para cada objetivo al menos un indicador con línea base y meta;
+II. Los objetivos específicos en función de las prioridades establecidas en el Plan Estatal de Desarrollo; y para cada objetivo al menos un indicador con línea base y meta;
 
-Los subprogramas, líneas programáticas y acciones que especifiquen la forma en que contribuirán a la conducción del desarrollo sustentable del Estado; como mínimo deben incluirse temas referentes a:
+III. Los subprogramas, líneas programáticas y acciones que especifiquen la forma en que contribuirán a la conducción del desarrollo sustentable del Estado; como mínimo deben incluirse temas referentes a:
 
-Ordenación del tránsito de vehículos;
+a) Ordenación del tránsito de vehículos;
 
-Promoción e integración del transporte público de pasajeros;
+b) Promoción e integración del transporte público de pasajeros;
 
-Fomento del uso de la bicicleta y de los desplazamientos a pie, así como la accesibilidad para el desplazamiento de personas con discapacidad;
+c) Fomento del uso de la bicicleta y de los desplazamientos a pie, así como la accesibilidad para el desplazamiento de personas con discapacidad;
 
-Ordenación y aprovechamiento de la red vial primaria;
+d) Ordenación y aprovechamiento de la red vial primaria;
 
-Mejoramiento y eficiencia del transporte público de pasajeros, con énfasis en la accesibilidad para las personas con discapacidad y/o movilidad limitada;
+e) Mejoramiento y eficiencia del transporte público de pasajeros, con énfasis en la accesibilidad para las personas con discapacidad y/o movilidad limitada;
 
-Infraestructura para la movilidad;
+f) Infraestructura para la movilidad;
 
-Gestión del estacionamiento;
+g) Gestión del estacionamiento;
 
-Transporte y distribución de mercancías;
+h) Transporte y distribución de mercancías;
 
-Medidas para promover la circulación de personas y vehículos con prudencia y cortesía, así como la promoción de un cambio de hábitos en la forma en que se realizan los desplazamientos diarios que suscite una movilidad más sustentable; y
+i) Medidas para promover la circulación de personas y vehículos con prudencia y cortesía, así como la promoción de un cambio de hábitos en la forma en que se realizan los desplazamientos diarios que suscite una movilidad más sustentable; y
 
-Acciones encaminadas a reducir hechos de tránsito.
+j) Acciones encaminadas a reducir hechos de tránsito.
 
-Las relaciones con otros instrumentos de planeación;
+IV. Las relaciones con otros instrumentos de planeación;
 
-Las responsabilidades que rigen el desempeño de su ejecución;
+V. Las responsabilidades que rigen el desempeño de su ejecución;
 
-Las acciones de coordinación con dependencias federales, entidades federativas y municipios, y
+VI. Las acciones de coordinación con dependencias federales, entidades federativas y municipios, y
 
-Los mecanismos específicos para la evaluación, seguimiento, actualización y, en su caso, corrección del programa.
+VII. Los mecanismos específicos para la evaluación, seguimiento, actualización y, en su caso, corrección del programa.
 
 ###### Artículo 47.
 
 El Programa Integral de Seguridad Vial debe incluir, como mínimo, lo siguiente:
 
-El diagnóstico;
+I. El diagnóstico;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Los objetivos específicos en función de las prioridades establecidas en el Plan Estatal de Desarrollo; y para cada objetivo al menos un indicador con línea base y meta;
+II. Los objetivos específicos en función de las prioridades establecidas en el Plan Estatal de Desarrollo; y para cada objetivo al menos un indicador con línea base y meta;
 
-Los subprogramas, líneas programáticas y acciones, que especifiquen la forma en que contribuirán a la conducción del desarrollo del Estado; como mínimo deben incluirse temas referentes a:
+III. Los subprogramas, líneas programáticas y acciones, que especifiquen la forma en que contribuirán a la conducción del desarrollo del Estado; como mínimo deben incluirse temas referentes a:
 
-Patrón de ocurrencia de hechos de tránsito;
+a) Patrón de ocurrencia de hechos de tránsito;
 
-Condiciones de la infraestructura y de los elementos incorporados a la vía;
+b) Condiciones de la infraestructura y de los elementos incorporados a la vía;
 
-Intersecciones y corredores con mayor índice de hechos de tránsito en vías primarias;
+c) Intersecciones y corredores con mayor índice de hechos de tránsito en vías primarias;
 
-Actividades de prevención de hechos de tránsito;
+d) Actividades de prevención de hechos de tránsito;
 
-Ordenamiento y regulación del uso de la motocicleta;
+e) Ordenamiento y regulación del uso de la motocicleta;
 
-Las relaciones con otros instrumentos de planeación;
+f) Las relaciones con otros instrumentos de planeación;
 
-Las responsabilidades que regirán el desempeño en su ejecución;
+g) Las responsabilidades que regirán el desempeño en su ejecución;
 
-Las acciones de coordinación con dependencias federales, Entidades Federativas y Municipios; y
+h) Las acciones de coordinación con dependencias federales, Entidades Federativas y Municipios; y
 
-Los mecanismos específicos para la evaluación, actualización y, en su caso, corrección del programa.
+i) Los mecanismos específicos para la evaluación, actualización y, en su caso, corrección del programa.
 
 ###### Artículo 48.
 
@@ -1843,9 +1846,9 @@ El Instituto pondrá a disposición de la ciudadanía un informe anual de los av
 
 Las auditorías de movilidad y seguridad vial se llevarán a cabo por el Instituto, en coordinación con la Secretaría de Seguridad Ciudadana, y se podrán aplicar a todos los proyectos viales y de transporte:
 
-Como instrumentos preventivos y correctivos que analicen la operación de la infraestructura de movilidad e identifiquen las medidas necesarias que se deben emprender para que se cumplan los criterios de movilidad y seguridad vial enunciados en esta Ley, y
+I. Como instrumentos preventivos y correctivos que analicen la operación de la infraestructura de movilidad e identifiquen las medidas necesarias que se deben emprender para que se cumplan los criterios de movilidad y seguridad vial enunciados en esta Ley, y
 
-Como instrumentos para evaluar proyectos y obras relacionadas con movilidad, transporte y vialidad. Dichos proyectos y obras deberán ajustarse a los objetivos de los Programas Integrales de Movilidad y de Seguridad Vial.
+II. Como instrumentos para evaluar proyectos y obras relacionadas con movilidad, transporte y vialidad. Dichos proyectos y obras deberán ajustarse a los objetivos de los Programas Integrales de Movilidad y de Seguridad Vial.
 
 Para la aplicación de estas auditorías, el Instituto se ajustará a lo establecido en el Reglamento y a los lineamientos técnicos que se publiquen para este objetivo.
 
@@ -1861,15 +1864,15 @@ El Instituto expedirá el Estudio de Impacto de Movilidad, por iniciativa propia
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-La determinación de expedición de declaratorias de sostenibilidad y ordenamiento vial;
+I. La determinación de expedición de declaratorias de sostenibilidad y ordenamiento vial;
 
-La actualización de los Programas Integrales de Movilidad y de Seguridad Vial;
+II. La actualización de los Programas Integrales de Movilidad y de Seguridad Vial;
 
-La emisión o actualización de tarifas aplicables al Servicio Público de Transporte de competencia estatal;
+III. La emisión o actualización de tarifas aplicables al Servicio Público de Transporte de competencia estatal;
 
-A la determinación o modificación de rutas e itinerarios para el Servicio Público de Transporte de competencia estatal, y
+IV. A la determinación o modificación de rutas e itinerarios para el Servicio Público de Transporte de competencia estatal, y
 
-A la determinación de infraestructura, estructura, servicios y medidas necesarias para mejorar la movilidad en el Estado.
+V. A la determinación de infraestructura, estructura, servicios y medidas necesarias para mejorar la movilidad en el Estado.
 
 *REFORMADO, P.O. 28 DE ABRIL DE 2023*
 
@@ -1887,21 +1890,21 @@ En respuesta a la solicitud presentada por el promovente respecto a la evaluaci�
 
 Los promoventes deberán presentar ante el Instituto un informe preventivo, conforme a los lineamientos técnicos que se establezcan, con el objetivo de que el Instituto defina, conforme al Reglamento, el tipo de manifestación de impacto de movilidad a que estarán sujetos, en las siguientes modalidades:
 
-Manifestación de impacto de movilidad general, y
+I. Manifestación de impacto de movilidad general, y
 
-Manifestación de impacto de movilidad específica.
+II. Manifestación de impacto de movilidad específica.
 
 ###### Artículo 56.
 
 Con la finalidad de contribuir con la simplificación administrativa, no estarán sujetos a la presentación del Estudio de Impacto de Movilidad, en cualquiera de sus modalidades, las siguientes acciones:
 
-La construcción y/o ampliación de vivienda unifamiliar, así como la vivienda plurifamiliar no mayor a diez viviendas siempre y cuando éstas no cuenten con frente a una vialidad primaria;
+I. La construcción y/o ampliación de vivienda unifamiliar, así como la vivienda plurifamiliar no mayor a diez viviendas siempre y cuando éstas no cuenten con frente a una vialidad primaria;
 
-Los establecimientos mercantiles de bajo impacto, nuevos y en funcionamiento;
+II. Los establecimientos mercantiles de bajo impacto, nuevos y en funcionamiento;
 
-Las modificaciones a los programas de desarrollo urbano en predios particulares destinados a usos comerciales y servicios de bajo impacto urbano; así como a la micro y pequeña industria, y
+III. Las modificaciones a los programas de desarrollo urbano en predios particulares destinados a usos comerciales y servicios de bajo impacto urbano; así como a la micro y pequeña industria, y
 
-Las demás que establezca el Reglamento.
+IV. Las demás que establezca el Reglamento.
 
 ###### Artículo 57.
 
@@ -1941,15 +1944,15 @@ El Reglamento de esta Ley contendrá los mecanismos para que las personas usuari
 
 La infraestructura para la movilidad, sus servicios y los usos de estos espacios en el Estado de Quintana Roo, se sujetará a lo previsto en la presente Ley y su Reglamento, así como a las políticas establecidas en el Programa Integral de Movilidad, de acuerdo con los siguientes criterios:
 
-La infraestructura para la movilidad y sus servicios deberán promover el respeto a los derechos humanos, así como la salvaguarda del orden público y serán planeados, diseñados y regulados bajo los principios establecidos en la presente Ley;
+I. La infraestructura para la movilidad y sus servicios deberán promover el respeto a los derechos humanos, así como la salvaguarda del orden público y serán planeados, diseñados y regulados bajo los principios establecidos en la presente Ley;
 
-Establecer políticas y mecanismos que eviten actividades que interfieran en la seguridad de los usuarios, especialmente en los sistemas de transporte público de vía exclusiva o que utilizan carriles preferenciales, así como el retiro de los vehículos y objetos que limiten o impidan su uso adecuado;
+II. Establecer políticas y mecanismos que eviten actividades que interfieran en la seguridad de los usuarios, especialmente en los sistemas de transporte público de vía exclusiva o que utilizan carriles preferenciales, así como el retiro de los vehículos y objetos que limiten o impidan su uso adecuado;
 
-Promover un diseño vial que procure un uso equitativo, del espacio público por parte de todos los usuarios y que regule la circulación de vehículos motorizados para que se fomente la realización de otras actividades diferentes a la circulación;
+III. Promover un diseño vial que procure un uso equitativo, del espacio público por parte de todos los usuarios y que regule la circulación de vehículos motorizados para que se fomente la realización de otras actividades diferentes a la circulación;
 
-Establecer lineamientos para regular el estacionamiento de vehículos en la vía pública y definir políticas de estacionamiento fuera de la vía pública de acuerdo con el uso de suelo autorizado y las disposiciones aplicables en materia de construcción y funcionamiento, y
+IV. Establecer lineamientos para regular el estacionamiento de vehículos en la vía pública y definir políticas de estacionamiento fuera de la vía pública de acuerdo con el uso de suelo autorizado y las disposiciones aplicables en materia de construcción y funcionamiento, y
 
-Instaurar las medidas de protección civil y emergencia que se adopten en relación con el desplazamiento de personas y sus bienes en situaciones de caso fortuito, fuerza mayor o alteración del orden público. Para esto, el Instituto deberá preservar, bajo su control, una red vial estratégica que garantice la movilidad en dichas situaciones.
+V. Instaurar las medidas de protección civil y emergencia que se adopten en relación con el desplazamiento de personas y sus bienes en situaciones de caso fortuito, fuerza mayor o alteración del orden público. Para esto, el Instituto deberá preservar, bajo su control, una red vial estratégica que garantice la movilidad en dichas situaciones.
 
 ###### Artículo 63.
 
@@ -1957,15 +1960,15 @@ Las vialidades están integradas por elementos inherentes e incorporados, los cu
 
 La incorporación de infraestructura, servicios y demás elementos a la vialidad se sujetará a lo determinado por el Instituto y a las siguientes prioridades:
 
-Los necesarios para proporcionar servicios públicos a la población;
+I. Los necesarios para proporcionar servicios públicos a la población;
 
-Los relacionados con la señalización vial y la nomenclatura;
+II. Los relacionados con la señalización vial y la nomenclatura;
 
-Los que menos afecten, obstaculicen u obstruyan su uso adecuado;
+III. Los que menos afecten, obstaculicen u obstruyan su uso adecuado;
 
-Los relacionados con la publicidad y la preservación del entorno, y
+IV. Los relacionados con la publicidad y la preservación del entorno, y
 
-Los demás elementos susceptibles legal y materialmente de incorporación.
+V. Los demás elementos susceptibles legal y materialmente de incorporación.
 
 ###### Artículo 64.
 
@@ -1977,27 +1980,27 @@ Las vialidades se clasifican en:
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Vialidades primarias: Espacio físico cuya función es facilitar el flujo del tránsito vehicular continuo o controlado e integrar las distintas zonas de un centro de población, con la posibilidad de reserva para carriles exclusivos; de acuerdo con los instrumentos de planeación urbana vigentes de cada Municipio.
+I. Vialidades primarias: Espacio físico cuya función es facilitar el flujo del tránsito vehicular continuo o controlado e integrar las distintas zonas de un centro de población, con la posibilidad de reserva para carriles exclusivos; de acuerdo con los instrumentos de planeación urbana vigentes de cada Municipio.
 
-Acceso controlado: Vías primarias cuyas intersecciones generalmente son a desnivel; cuentan con carriles centrales y laterales separados por camellones. La incorporación y desincorporación al cuerpo de flujo continuo deberá realizarse a través de carriles de aceleración y desaceleración en puntos específicos, y
+II. Acceso controlado: Vías primarias cuyas intersecciones generalmente son a desnivel; cuentan con carriles centrales y laterales separados por camellones. La incorporación y desincorporación al cuerpo de flujo continuo deberá realizarse a través de carriles de aceleración y desaceleración en puntos específicos, y
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Vialidades secundarias: Espacio físico cuya función es comunicar las vialidades primarias con las vialidades terciarias o locales, permitiendo el flujo del tránsito vehicular no continuo. Sus intersecciones pueden estar controladas por semáforos, de acuerdo con los instrumentos de planeación urbana vigentes de cada Municipio.
+III. Vialidades secundarias: Espacio físico cuya función es comunicar las vialidades primarias con las vialidades terciarias o locales, permitiendo el flujo del tránsito vehicular no continuo. Sus intersecciones pueden estar controladas por semáforos, de acuerdo con los instrumentos de planeación urbana vigentes de cada Municipio.
 
 *ADICIONADA, P.O. 26 DE ABRIL DE 2023*
 
-Vialidades terciarias o locales: Espacio físico cuya función es permitir el acceso a los predios y facultar el flujo del tránsito vehicular hacia las vialidades secundarias y primarias de acuerdo con los instrumentos de planeación urbana vigentes de cada Municipio.
+IV. Vialidades terciarias o locales: Espacio físico cuya función es permitir el acceso a los predios y facultar el flujo del tránsito vehicular hacia las vialidades secundarias y primarias de acuerdo con los instrumentos de planeación urbana vigentes de cada Municipio.
 
 ###### Artículo 66.
 
 Conforme a las capacidades presupuestales, técnicas y operativas de la Administración Pública, las vialidades primarias deberán contar con:
 
-Vías peatonales: Conjunto de espacios destinados al tránsito exclusivo o prioritario de peatones, accesibles para personas con discapacidad y con diseño universal, y al alojamiento de instalaciones o mobiliario urbano;
+I. Vías peatonales: Conjunto de espacios destinados al tránsito exclusivo o prioritario de peatones, accesibles para personas con discapacidad y con diseño universal, y al alojamiento de instalaciones o mobiliario urbano;
 
-Vías ciclistas: Conjunto de espacios destinados al tránsito exclusivo o prioritario de vehículos no motorizados. Estos pueden ser parte del espacio de rodadura de las vías o tener un trazo independiente, y
+II. Vías ciclistas: Conjunto de espacios destinados al tránsito exclusivo o prioritario de vehículos no motorizados. Estos pueden ser parte del espacio de rodadura de las vías o tener un trazo independiente, y
 
-Superficie de rodadura: Espacio destinado a la circulación de vehículos, incluyendo la circulación de vehículos no motorizados.
+III. Superficie de rodadura: Espacio destinado a la circulación de vehículos, incluyendo la circulación de vehículos no motorizados.
 
 Las vialidades secundarías deberán contar con los mismos componentes mínimos, excepto cuando sean vías exclusivas peatonales o ciclistas.
 
@@ -2023,19 +2026,19 @@ Se privilegiará que la infraestructura para la movilidad cuente con áreas de t
 
 Las áreas de transferencia para el transporte deberán garantizar:
 
-Condiciones de diseño universal y accesibles para personas con discapacidad;
+I. Condiciones de diseño universal y accesibles para personas con discapacidad;
 
-Niveles de servicio óptimos para todos los modos en los accesos y salidas, así como las áreas circundantes para todos los modos de transporte;
+II. Niveles de servicio óptimos para todos los modos en los accesos y salidas, así como las áreas circundantes para todos los modos de transporte;
 
-Áreas de tránsito que faciliten a los vehículos de transporte público movimientos de ascenso y descenso de pasajeros, incluidos aquellos con discapacidad con diferentes ayudas técnicas, de forma segura y eficiente;
+III. Áreas de tránsito que faciliten a los vehículos de transporte público movimientos de ascenso y descenso de pasajeros, incluidos aquellos con discapacidad con diferentes ayudas técnicas, de forma segura y eficiente;
 
-Áreas que permitan la intermodalidad del transporte público con modos no motorizados;
+IV. Áreas que permitan la intermodalidad del transporte público con modos no motorizados;
 
-Disponibilidad de información oportuna al usuario y señalización que oriente sus movimientos;
+V. Disponibilidad de información oportuna al usuario y señalización que oriente sus movimientos;
 
-Servicios básicos para que la conexión se efectúe con seguridad y comodidad, y
+VI. Servicios básicos para que la conexión se efectúe con seguridad y comodidad, y
 
-Tiempos de transferencia mínimos.
+VII. Tiempos de transferencia mínimos.
 
 ###### Artículo 72.
 
@@ -2097,13 +2100,13 @@ La Secretaría de Seguridad Ciudadana del Estado de Quintana Roo, en coordinaci�
 
 El Transporte se dividirá de la siguiente manera:
 
-Transporte de uso particular.
+I. Transporte de uso particular.
 
-Servicio de transporte, el cual se clasificará de la siguiente manera:
+II. Servicio de transporte, el cual se clasificará de la siguiente manera:
 
-Servicio Privado de Transporte, y
+a) Servicio Privado de Transporte, y
 
-Servicio Público de Transporte.
+b) Servicio Público de Transporte.
 
 El Servicio de Transporte, en todas sus modalidades, se ajustará a los principios, prioridades, programas y políticas previstas en esta Ley y su Reglamento.
 
@@ -2113,19 +2116,19 @@ El Servicio de Transporte, en todas sus modalidades, se ajustará a los principi
 
 El Servicio Privado de Transporte se clasifica en:
 
-Servicio Privado de Transporte Personal;
+I. Servicio Privado de Transporte Personal;
 
-Servicio Privado de Transporte Escolar;
+II. Servicio Privado de Transporte Escolar;
 
-Servicio Privado de Transporte Turístico;
+III. Servicio Privado de Transporte Turístico;
 
-Servicio Privado de Transporte de Repartición y Diligencias;
+IV. Servicio Privado de Transporte de Repartición y Diligencias;
 
-Servicio Privado de Transporte de ambulancia;
+V. Servicio Privado de Transporte de ambulancia;
 
-Servicio Mercantil de Transporte, y
+VI. Servicio Mercantil de Transporte, y
 
-Servicio Privado de Transporte de Pasajeros contratado a través de Plataformas Tecnológicas o Digitales.
+VII. Servicio Privado de Transporte de Pasajeros contratado a través de Plataformas Tecnológicas o Digitales.
 
 ###### Artículo 83.
 
@@ -2173,19 +2176,19 @@ El Servicio Público de Transporte requerirá concesión o permiso otorgado por 
 
 El Servicio Público de Transporte se clasifica en:
 
-Servicio Público de Transporte de Pasajeros.
+I. Servicio Público de Transporte de Pasajeros.
 
-Servicio Público de Transporte de Carga.
+II. Servicio Público de Transporte de Carga.
 
-Servicio Público de Transporte de Renta de toda clase de Vehículos.
+III. Servicio Público de Transporte de Renta de toda clase de Vehículos.
 
-Servicio Público de Transporte Especializado.
+IV. Servicio Público de Transporte Especializado.
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Servicio Público de Transporte de Micromovilidad, cuyos vehículos tengan una velocidad máxima que sea mayor a 25 kilómetros por hora.
+V. Servicio Público de Transporte de Micromovilidad, cuyos vehículos tengan una velocidad máxima que sea mayor a 25 kilómetros por hora.
 
-(DEROGADA, P.O. 28 DE ABRIL DE 2023)
+VI. (DEROGADA, P.O. 28 DE ABRIL DE 2023)
 
 ###### Artículo 86 Bis.
 
@@ -2201,37 +2204,37 @@ El Servicio Público de Transporte de Personas pasajeras es aquél que se presta
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Sistema Integrado de Transporte de Quintana Roo: Se presta a través de los vehículos autorizados por el Instituto mediante concesión específica y cuyas personas concesionarias estén adheridas al referido sistema, de conformidad con los convenios que al efecto se suscriban con los Ayuntamientos;
+I. Sistema Integrado de Transporte de Quintana Roo: Se presta a través de los vehículos autorizados por el Instituto mediante concesión específica y cuyas personas concesionarias estén adheridas al referido sistema, de conformidad con los convenios que al efecto se suscriban con los Ayuntamientos;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Autobús Convencional: Se presta de manera regular en autobuses que circulan de un lugar a otro, con ascenso y descenso de personas pasajeras en puntos intermedios, y a su vez se divide en:
+II. Autobús Convencional: Se presta de manera regular en autobuses que circulan de un lugar a otro, con ascenso y descenso de personas pasajeras en puntos intermedios, y a su vez se divide en:
 
-En Autobuses Urbanos: es aquél que se presta de manera regular, sujeto a horarios y en una ruta establecida en autobús dentro de los límites de un municipio, y
+a) En Autobuses Urbanos: es aquél que se presta de manera regular, sujeto a horarios y en una ruta establecida en autobús dentro de los límites de un municipio, y
 
-En Autobuses Foráneos: es aquél que se presta entre puntos situados dentro de los caminos que unen varias poblaciones del Estado, con itinerario regular y permanente, y
+b) En Autobuses Foráneos: es aquél que se presta entre puntos situados dentro de los caminos que unen varias poblaciones del Estado, con itinerario regular y permanente, y
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE JULIO DE 2024*
 
-En Automóviles de Alquiler: Es aquél que se presta con vehículos cerrados, con la capacidad de pasajeros que en cada caso se fijen, en las condiciones que la presente Ley y los reglamentos exijan, mediante tarifa aprobada por el Instituto, de acuerdo con las siguientes modalidades:
+III. En Automóviles de Alquiler: Es aquél que se presta con vehículos cerrados, con la capacidad de pasajeros que en cada caso se fijen, en las condiciones que la presente Ley y los reglamentos exijan, mediante tarifa aprobada por el Instituto, de acuerdo con las siguientes modalidades:
 
-Sitio específico: Es aquél que obliga a mantener la unidad en el lugar específico en que señale la concesión. Con capacidad de 4 a 8 pasajeros, más el conductor;
+a) Sitio específico: Es aquél que obliga a mantener la unidad en el lugar específico en que señale la concesión. Con capacidad de 4 a 8 pasajeros, más el conductor;
 
-Ruletero: es aquél que se prestan (sic) en vehículos cuyo concesionario no se encuentra obligado a mantener la unidad en un lugar específico. Con capacidad de 4 a 8 pasajeros, más el conductor;
+b) Ruletero: es aquél que se prestan (sic) en vehículos cuyo concesionario no se encuentra obligado a mantener la unidad en un lugar específico. Con capacidad de 4 a 8 pasajeros, más el conductor;
 
 *REFORMADO, P.O. 26 DE ABRIL DE 2023*
 
-Taxi Ruletero Económico: es aquél vehículo ligero de pequeña escala, tanto en sus versiones mecánicas como eléctricas con capacidad hasta para 4 pasajeros incluyendo el conductor, cuyo concesionario está obligado a mantener la unidad en un lugar específico, polígonos, distritos, cuadrantes y/o circuitos permitidos por el Instituto, quedando prohibido para este tipo de vehículo la circulación en avenidas primarias y secundarias, zonas catalogadas como hoteleras o turísticas, así como zonas insulares;
+c) Taxi Ruletero Económico: es aquél vehículo ligero de pequeña escala, tanto en sus versiones mecánicas como eléctricas con capacidad hasta para 4 pasajeros incluyendo el conductor, cuyo concesionario está obligado a mantener la unidad en un lugar específico, polígonos, distritos, cuadrantes y/o circuitos permitidos por el Instituto, quedando prohibido para este tipo de vehículo la circulación en avenidas primarias y secundarias, zonas catalogadas como hoteleras o turísticas, así como zonas insulares;
 
 *ADICIONADO, P.O. 26 DE ABRIL DE 2023*
 
-Taxi colectivo: es aquél que se presta en ruta establecida y tarifa personal, autorizado para subir y bajar pasaje durante su itinerario, saliendo de un punto de origen fijo y con retorno al mismo. Con capacidad de 8 a 14 pasajeros, más el conductor.
+d) Taxi colectivo: es aquél que se presta en ruta establecida y tarifa personal, autorizado para subir y bajar pasaje durante su itinerario, saliendo de un punto de origen fijo y con retorno al mismo. Con capacidad de 8 a 14 pasajeros, más el conductor.
 
 La capacidad de este tipo de vehículos, se determinará de acuerdo al contenido de la factura original de la propia unidad que exhiba el solicitante. No se pueden realizar modificaciones en relación con el incremento de su capacidad de pasajeros.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE JULIO DE 2024*
 
-Motocarros y/o mototaxi: Es aquel que se presta en vehículos con capacidad de 1 a 3 pasajeros, incluyendo al conductor, cuya circulación se limitará a los lugares específicos, distritos, polígonos, cuadrantes y/o circuitos que establezca el permiso otorgado por el Instituto, exceptuando avenidas primarias y las catalogadas como hoteleras o turísticas.
+e) Motocarros y/o mototaxi: Es aquel que se presta en vehículos con capacidad de 1 a 3 pasajeros, incluyendo al conductor, cuya circulación se limitará a los lugares específicos, distritos, polígonos, cuadrantes y/o circuitos que establezca el permiso otorgado por el Instituto, exceptuando avenidas primarias y las catalogadas como hoteleras o turísticas.
 
 *ADICIONADO, P.O. 26 DE ABRIL DE 2023*
 
@@ -2253,11 +2256,11 @@ El Servicio Público de Transporte de Carga es el destinado a la transportación
 
 Las concesiones del Servicio Público de Carga, se otorgarán para operar vehículos cuya capacidad rebase los 750 Kilogramos y que reúnan las características y condiciones que fije el Instituto para la prestación del servicio en las siguientes modalidades:
 
-De Carga Regular: es el transporte de productos de materiales que no necesitan de vehículos especiales para efectuar su transportación.
+I. De Carga Regular: es el transporte de productos de materiales que no necesitan de vehículos especiales para efectuar su transportación.
 
 *REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 25 DE AGOSTO DE 2023*
 
-De Carga Especializada: es el transporte de productos y materiales que requieren de mayor especialización del conductor y del vehículo, tales como pipas, grúas, plataformas, maquinaria, tolvas y remolques especializados, incluyendo el servicio de arrastre, salvamento y/o depósito de vehículos.
+II. De Carga Especializada: es el transporte de productos y materiales que requieren de mayor especialización del conductor y del vehículo, tales como pipas, grúas, plataformas, maquinaria, tolvas y remolques especializados, incluyendo el servicio de arrastre, salvamento y/o depósito de vehículos.
 
 *REFORMADO, P.O. 25 DE AGOSTO DE 2023*
 
@@ -2269,9 +2272,9 @@ El servicio de salvamento, consiste en el conjunto de maniobras mecánicas o man
 
 El servicio de depósito de vehículos consiste en la guarda y custodia en locales comisionados o permisionados por el Ejecutivo del Estado, de vehículos infraccionados, abandonados, retenidos, accidentados o descompuestos en caminos o carreteras de jurisdicción estatal y/o en su caso, remitidos por la autoridad competente.
 
-De Transporte Express: es el que se realiza en vehículos cerrados, respecto a bultos y paquetes de mercancía en general, con mayor celeridad que el Servicio de Carga.
+III. De Transporte Express: es el que se realiza en vehículos cerrados, respecto a bultos y paquetes de mercancía en general, con mayor celeridad que el Servicio de Carga.
 
-De Carga para la Construcción: es el transporte de productos y materiales tales como gravas, arenas, piedras, bloques, tabiques y cemento, desde los centros de producción o distribución, hasta los depósitos o lugares donde se esté llevando a cabo alguna obra.
+IV. De Carga para la Construcción: es el transporte de productos y materiales tales como gravas, arenas, piedras, bloques, tabiques y cemento, desde los centros de producción o distribución, hasta los depósitos o lugares donde se esté llevando a cabo alguna obra.
 
 *ADICIONADO, P.O. 24 DE JULIO DE 2024*
 
@@ -2295,19 +2298,19 @@ En el caso de la fracción II del presente artículo, cuando se trate del servic
 
 Se exceptúa de lo dispuesto en el párrafo anterior, cuando los vehículos se vean detenidos por autoridad competente Estatal o Municipal y que estén involucrados en:
 
-Un hecho de tránsito;
+a) Un hecho de tránsito;
 
-En una operación de revisión y/o falta administrativa de tránsito y/o vialidad y/o de alcoholímetro;
+b) En una operación de revisión y/o falta administrativa de tránsito y/o vialidad y/o de alcoholímetro;
 
-La aplicación de bienes de una persona cuando sea decretada para el pago de multas o impuestos;
+c) La aplicación de bienes de una persona cuando sea decretada para el pago de multas o impuestos;
 
-Cuando la decrete una autoridad judicial para el pago de responsabilidad civil derivada de la comisión de un delito;
+d) Cuando la decrete una autoridad judicial para el pago de responsabilidad civil derivada de la comisión de un delito;
 
-El decomiso que ordene la autoridad judicial de los bienes;
+e) El decomiso que ordene la autoridad judicial de los bienes;
 
-La aplicación a favor del Estado de bienes asegurados que causen abandono en los términos de las disposiciones aplicables, ni la de aquellos bienes cuyo dominio se declare extinto en sentencia, y
+f) La aplicación a favor del Estado de bienes asegurados que causen abandono en los términos de las disposiciones aplicables, ni la de aquellos bienes cuyo dominio se declare extinto en sentencia, y
 
-En el caso de extinción de dominio, en tanto se lleva a cabo el debido proceso ante autoridad jurisdiccional competente.
+g) En el caso de extinción de dominio, en tanto se lleva a cabo el debido proceso ante autoridad jurisdiccional competente.
 
 *REFORMADO, P.O. 25 DE AGOSTO DE 2023*
 
@@ -2365,19 +2368,19 @@ El tránsito de vehículos en el Estado de Quintana Roo, se condiciona al cumpli
 
 *REFORMADA, P.O. 16 DE ENERO DE 2019*
 
-Que estén matriculados y registrados ante las oficinas autorizadas por la Secretaría de Finanzas y Planeación del Estado en coordinación con el Instituto, o bien, ante otras autoridades de tránsito de cualquier entidad federativa o del extranjero;
+I. Que estén matriculados y registrados ante las oficinas autorizadas por la Secretaría de Finanzas y Planeación del Estado en coordinación con el Instituto, o bien, ante otras autoridades de tránsito de cualquier entidad federativa o del extranjero;
 
-Que reúnan los requisitos de seguridad y salubridad exigidas por la normatividad aplicable;
+II. Que reúnan los requisitos de seguridad y salubridad exigidas por la normatividad aplicable;
 
-Que tengan el equipo y accesorios necesarios que señale la normatividad aplicable, de acuerdo con el tipo de vehículos de que se trate, el destino, su operación o fin a que se dedique;
+III. Que tengan el equipo y accesorios necesarios que señale la normatividad aplicable, de acuerdo con el tipo de vehículos de que se trate, el destino, su operación o fin a que se dedique;
 
-Que estén provistos de placas y permisos para circular que expidan los servidores públicos competentes, conforme a la normatividad aplicable;
+IV. Que estén provistos de placas y permisos para circular que expidan los servidores públicos competentes, conforme a la normatividad aplicable;
 
-Que tengan un documento que sustituya los anteriores, y en su caso, permiso provisional;
+V. Que tengan un documento que sustituya los anteriores, y en su caso, permiso provisional;
 
-El documento que acredite el acto administrativo que autoriza a realizar el servicio de transporte correspondiente, y
+VI. El documento que acredite el acto administrativo que autoriza a realizar el servicio de transporte correspondiente, y
 
-Que cumplan con los demás requisitos y documentos de orden fiscal previstos por la normatividad en materia fiscal.
+VII. Que cumplan con los demás requisitos y documentos de orden fiscal previstos por la normatividad en materia fiscal.
 
 #### Capítulo CUARTO · De las Tarifas del Transporte Público de Pasajeros.
 
@@ -2403,13 +2406,13 @@ Para la determinación de las tarifas, el Instituto o los Ayuntamientos deberán
 
 Las tarifas del transporte público de personas pasajeras se clasificarán de la siguiente manera:
 
-Tarifa convencional, para aquellos tipos de servicio que corresponda según sus características y modalidad;
+I. Tarifa convencional, para aquellos tipos de servicio que corresponda según sus características y modalidad;
 
-Tarifa del Sistema Integrado de Transporte de Quintana Roo;
+II. Tarifa del Sistema Integrado de Transporte de Quintana Roo;
 
-Tarifa social, y
+III. Tarifa social, y
 
-Tarifas especiales.
+IV. Tarifas especiales.
 
 Las tarifas especiales se establecerán, conforme a criterios de horarios o para un servicio específico. Asimismo, se podrán establecer diferentes criterios por cada tipo de tarifa, viajes iniciales y transbordos.
 
@@ -2443,9 +2446,9 @@ Las tarifas de todos los tipos o modalidades deberán revisarse durante el terce
 
 Podrán ser beneficiarias de la tarifa social, por lo menos, las siguientes personas:
 
-Personas adultas mayores de sesenta años, y
+I. Personas adultas mayores de sesenta años, y
 
-Estudiantes de 6 años en adelante.
+II. Estudiantes de 6 años en adelante.
 
 Quedan exentas del pago de la tarifa aplicable, las personas con discapacidad.
 
@@ -2471,27 +2474,27 @@ Requieren concesión del Instituto:
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-El Servicio Público de Transporte de Pasajeros, en cualquiera de sus modalidades previstas en este ordenamiento, a excepción de aquellas que solamente requieran permiso, según lo dispuesto en la presente Ley;
+I. El Servicio Público de Transporte de Pasajeros, en cualquiera de sus modalidades previstas en este ordenamiento, a excepción de aquellas que solamente requieran permiso, según lo dispuesto en la presente Ley;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-El Servicio Público de Transporte de Carga;
+II. El Servicio Público de Transporte de Carga;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE ABRIL DE 2023*
 
-El Servicio Público de Transporte de Renta de toda clase de vehículos;
+III. El Servicio Público de Transporte de Renta de toda clase de vehículos;
 
 *ADICIONADA, P.O. 26 DE ABRIL DE 2023*
 
-Servicio Público de Transporte Especializado, y
+IV. Servicio Público de Transporte Especializado, y
 
 *ADICIONADA [N. DE E. REPUBLICADA Y REUBICADA ANTES FRACCIÓN III], P.O. 26 DE ABRIL DE 2023*
 
-Los Servicios Auxiliares relacionados con lo dispuesto en las fracciones anteriores.
+V. Los Servicios Auxiliares relacionados con lo dispuesto en las fracciones anteriores.
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Las demás que determine el Instituto.
+VI. Las demás que determine el Instituto.
 
 En ejercicio de las facultades conferidas en esta Ley, el Instituto otorgará concesiones para la prestación de los Servicios Públicos de Transporte.
 
@@ -2515,27 +2518,27 @@ El otorgamiento de actos administrativos en materia del presente Capítulo se li
 
 Requieren Permiso del Instituto:
 
-Servicio Público de Transporte de Pasajeros en vehículos tipo motocarros y/o mototaxis;
+I. Servicio Público de Transporte de Pasajeros en vehículos tipo motocarros y/o mototaxis;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Servicio Público de Transporte de Micromovilidad en vehículos cuya velocidad máxima sea mayor a 25 kilómetros por hora;
+II. Servicio Público de Transporte de Micromovilidad en vehículos cuya velocidad máxima sea mayor a 25 kilómetros por hora;
 
-Servicio Privado de Transporte de Personal;
+III. Servicio Privado de Transporte de Personal;
 
-Servicio Privado de Transporte Escolar;
+IV. Servicio Privado de Transporte Escolar;
 
-Servicio Privado de Transporte Turístico;
+V. Servicio Privado de Transporte Turístico;
 
-Servicio privado de transporte de ambulancia;
+VI. Servicio privado de transporte de ambulancia;
 
-Servicio Mercantil de Transporte;
+VII. Servicio Mercantil de Transporte;
 
-Servicio Privado de Transporte de Repartición y Diligencias;
+VIII. Servicio Privado de Transporte de Repartición y Diligencias;
 
-Servicio Privado de Transporte de Pasajeros contratado a través de Plataformas Tecnológicas o Digitales, y
+IX. Servicio Privado de Transporte de Pasajeros contratado a través de Plataformas Tecnológicas o Digitales, y
 
-Las demás que establezca el reglamento de la presente Ley.
+X. Las demás que establezca el reglamento de la presente Ley.
 
 ###### Artículo 103.
 
@@ -2561,63 +2564,63 @@ Cuando de su manifestación o pruebas no se subsane el error que originó el pro
 
 El otorgamiento de concesiones se realizará únicamente cuando se reúnan los siguientes requisitos:
 
-Acreditar su capacidad técnica administrativa y financiera para la prestación del servicio;
+I. Acreditar su capacidad técnica administrativa y financiera para la prestación del servicio;
 
-Contar con una edad mayor de dieciocho años y ser de nacionalidad mexicana;
+II. Contar con una edad mayor de dieciocho años y ser de nacionalidad mexicana;
 
-Declarar bajo protesta de decir verdad, acerca de si el solicitante tiene algún servicio de transporte establecido, y en caso afirmativo, sobre el número de concesiones o permisos que posea y de los vehículos que ampare;
+III. Declarar bajo protesta de decir verdad, acerca de si el solicitante tiene algún servicio de transporte establecido, y en caso afirmativo, sobre el número de concesiones o permisos que posea y de los vehículos que ampare;
 
-Presentar carta de no antecedentes penales;
+IV. Presentar carta de no antecedentes penales;
 
-Presentar carta de objetivos y plan de trabajo, que ponga de manifiesto la forma en que se prestará el Servicio Público de Transporte, con base a los preceptos enmarcados en esta Ley;
+V. Presentar carta de objetivos y plan de trabajo, que ponga de manifiesto la forma en que se prestará el Servicio Público de Transporte, con base a los preceptos enmarcados en esta Ley;
 
-Presentar declaración y programa sobre la adquisición de la tecnología requerida que le permita participar de las concesiones;
+VI. Presentar declaración y programa sobre la adquisición de la tecnología requerida que le permita participar de las concesiones;
 
 *REFORMADA, P.O. 12 DE JULIO DE 2018*
 
-Presentar documento de autorización para la verificación de la debida observancia de las prestaciones de seguridad social, durante la vigencia de la concesión, cuando corresponda;
+VII. Presentar documento de autorización para la verificación de la debida observancia de las prestaciones de seguridad social, durante la vigencia de la concesión, cuando corresponda;
 
-Presentar el programa anual de mantenimiento de la unidad o parque vehicular objeto del transporte;
+VIII. Presentar el programa anual de mantenimiento de la unidad o parque vehicular objeto del transporte;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Presentar el programa para la sustitución, cambio o renovación de la unidad o parque vehicular;
+IX. Presentar el programa para la sustitución, cambio o renovación de la unidad o parque vehicular;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-No ser persona deudora alimentaria morosa;
+X. No ser persona deudora alimentaria morosa;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-No haber sido sancionada la persona solicitante con la revocación de una concesión en los tres años anteriores a la solicitud en términos de lo previsto en el párrafo segundo del artículo 123 de esta Ley, y
+XI. No haber sido sancionada la persona solicitante con la revocación de una concesión en los tres años anteriores a la solicitud en términos de lo previsto en el párrafo segundo del artículo 123 de esta Ley, y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 5 DE MARZO DE 2026*
 
-Cumplir con los requisitos exigidos por la presente Ley y su Reglamento, y los que, en su caso, disponga el Instituto en lineamientos generales y/o en las declaratorias de sostenibilidad y ordenamiento vial.
+XII. Cumplir con los requisitos exigidos por la presente Ley y su Reglamento, y los que, en su caso, disponga el Instituto en lineamientos generales y/o en las declaratorias de sostenibilidad y ordenamiento vial.
 
 Adicionalmente, las personas morales tendrán que reunir los siguientes requisitos:
 
-Acreditar su existencia legal, la coincidencia de su objeto social con el Servicio Público de Transporte correspondiente y la personalidad jurídica vigente de su representante o apoderado, así como presentar sus estatutos en términos de la Ley de Inversión Extranjera;
+I. Acreditar su existencia legal, la coincidencia de su objeto social con el Servicio Público de Transporte correspondiente y la personalidad jurídica vigente de su representante o apoderado, así como presentar sus estatutos en términos de la Ley de Inversión Extranjera;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Garantizar su experiencia y solvencia económica;
+II. Garantizar su experiencia y solvencia económica;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Presentar el programa general de capacitación que se aplicará anualmente a sus personas trabajadoras, en coincidencia con los programas de capacitaciones y lineamientos que emita el Instituto, así como acreditar el cumplimiento de sus obligaciones fiscales y en materia de seguridad social;
+III. Presentar el programa general de capacitación que se aplicará anualmente a sus personas trabajadoras, en coincidencia con los programas de capacitaciones y lineamientos que emita el Instituto, así como acreditar el cumplimiento de sus obligaciones fiscales y en materia de seguridad social;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Presentar el documento que garantice el cumplimiento de sus obligaciones fiscales y en materia de seguridad social;
+IV. Presentar el documento que garantice el cumplimiento de sus obligaciones fiscales y en materia de seguridad social;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-No encontrarse en el supuesto previsto en el párrafo segundo del artículo 123 de esta Ley, y
+V. No encontrarse en el supuesto previsto en el párrafo segundo del artículo 123 de esta Ley, y
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Acreditar que los vehículos destinados al servicio son de su propiedad o dispone legalmente de ellos por un tiempo igual al de la duración máxima de la concesión. Si la persona solicitante no se encontrare en condiciones de acreditar lo anteriormente señalado, por tratarse de vehículos en proceso de compra, se podrá acreditar mediante el comprobante fiscal o el instrumento jurídico correspondiente para acreditar que dispondrá de los vehículos por un tiempo igual al de la duración máxima de la concesión.
+VI. Acreditar que los vehículos destinados al servicio son de su propiedad o dispone legalmente de ellos por un tiempo igual al de la duración máxima de la concesión. Si la persona solicitante no se encontrare en condiciones de acreditar lo anteriormente señalado, por tratarse de vehículos en proceso de compra, se podrá acreditar mediante el comprobante fiscal o el instrumento jurídico correspondiente para acreditar que dispondrá de los vehículos por un tiempo igual al de la duración máxima de la concesión.
 
 ###### Artículo 105 Bis.
 
@@ -2625,11 +2628,11 @@ Acreditar que los vehículos destinados al servicio son de su propiedad o dispon
 
 En el caso de que varias de las personas interesadas se encuentren en igualdad de condiciones, el fallo correspondiente deberá considerar los siguientes criterios:
 
-La calidad del servicio y las condiciones de seguridad que prestan las personas interesadas;
+I. La calidad del servicio y las condiciones de seguridad que prestan las personas interesadas;
 
-La capacidad técnica y económica de las personas interesadas, y
+II. La capacidad técnica y económica de las personas interesadas, y
 
-La experiencia con la que cuenta en la prestación del servicio de transporte por sí mismo o por medio de sus socios, accionistas o personas del mismo grupo económico.
+III. La experiencia con la que cuenta en la prestación del servicio de transporte por sí mismo o por medio de sus socios, accionistas o personas del mismo grupo económico.
 
 ###### Artículo 105 Ter.
 
@@ -2637,11 +2640,11 @@ La experiencia con la que cuenta en la prestación del servicio de transporte po
 
 La vigencia de las concesiones para autobuses estará determinada por el tipo de vehículos con los cuales se preste el servicio de transporte y tendrán los siguientes plazos máximos:
 
-Hasta diez años para vehículos propulsados por gasolina, diésel o híbridos;
+I. Hasta diez años para vehículos propulsados por gasolina, diésel o híbridos;
 
-Hasta quince años para el caso de concesiones otorgadas para vehículos eléctricos, y
+II. Hasta quince años para el caso de concesiones otorgadas para vehículos eléctricos, y
 
-Hasta treinta años para concesiones otorgadas para operar vehículos cuyo funcionamiento e implementación incluya la inversión en infraestructura y su mantenimiento conforme a los montos de su inversión en atención a los estudios técnicos y financieros que realice el Instituto para tal efecto.
+III. Hasta treinta años para concesiones otorgadas para operar vehículos cuyo funcionamiento e implementación incluya la inversión en infraestructura y su mantenimiento conforme a los montos de su inversión en atención a los estudios técnicos y financieros que realice el Instituto para tal efecto.
 
 La vigencia de la concesión se contará a partir del inicio de la prestación del servicio del primer kilómetro en ruta conforme al acta correspondiente que emita el Instituto. Para tales efectos, el acta deberá contener, cuando menos, la ruta, fecha, hora y placas del vehículo o vehículos que inician operaciones, así como la firma de la autoridad correspondiente y de las personas concesionarias.
 
@@ -2657,19 +2660,19 @@ Los Ayuntamientos o, en su caso el Instituto, de conformidad con los convenios s
 
 El otorgamiento de concesiones estará sujeto a la formulación de una Declaratoria de sostenibilidad y ordenamiento vial que expedirá el Instituto la cual deberá contener:
 
-Datos estadísticos obtenidos por el Instituto en relación a la oferta y demanda del servicio, a efecto de robustecer la necesidad de incrementar el número de concesionarios;
+I. Datos estadísticos obtenidos por el Instituto en relación a la oferta y demanda del servicio, a efecto de robustecer la necesidad de incrementar el número de concesionarios;
 
-El tipo y características de los vehículos que se requerirán;
+II. El tipo y características de los vehículos que se requerirán;
 
-Exposición de las circunstancias que sustenten el incremento de concesiones, así como los resultados de los estudios técnicos que justifiquen su otorgamiento;
+III. Exposición de las circunstancias que sustenten el incremento de concesiones, así como los resultados de los estudios técnicos que justifiquen su otorgamiento;
 
-La modalidad y número de concesiones a expedir;
+IV. La modalidad y número de concesiones a expedir;
 
-La periodicidad con que serán publicados en el Periódico Oficial del Estado, los balances generales respecto del número de concesiones otorgadas al amparo de la declaratoria respectiva;
+V. La periodicidad con que serán publicados en el Periódico Oficial del Estado, los balances generales respecto del número de concesiones otorgadas al amparo de la declaratoria respectiva;
 
-Las condiciones generales para la prestación del servicio y los criterios para el otorgamiento de concesiones, y
+VI. Las condiciones generales para la prestación del servicio y los criterios para el otorgamiento de concesiones, y
 
-Las demás que el Instituto estime pertinentes para la mejor prestación del servicio, así como las que se prevean en el Reglamento.
+VII. Las demás que el Instituto estime pertinentes para la mejor prestación del servicio, así como las que se prevean en el Reglamento.
 
 El Instituto, con aprobación de la Junta de Gobierno, tomando como base los resultados del último balance realizado, determinará si subsiste la necesidad de otorgar más concesiones, o bien, si la vigencia de la declaratoria emitida ha concluido.
 
@@ -2689,27 +2692,27 @@ La Declaratoria de sostenibilidad y ordenamiento vial deberá contener lo siguie
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Datos estadísticos obtenidos por el Instituto en relación a la oferta y demanda del servicio, a efecto de robustecer la necesidad de incrementar el número de permisionarios;
+I. Datos estadísticos obtenidos por el Instituto en relación a la oferta y demanda del servicio, a efecto de robustecer la necesidad de incrementar el número de permisionarios;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-El tipo y características de los vehículos que se requerirán;
+II. El tipo y características de los vehículos que se requerirán;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Exposición de las circunstancias que sustenten el incremento de permisos, así como los resultados de los estudios técnicos que justifiquen su otorgamiento;
+III. Exposición de las circunstancias que sustenten el incremento de permisos, así como los resultados de los estudios técnicos que justifiquen su otorgamiento;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-La modalidad y número de permisos a expedir;
+IV. La modalidad y número de permisos a expedir;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Las condiciones generales para la prestación del servicio y los criterios para el otorgamiento de los permisos, y
+V. Las condiciones generales para la prestación del servicio y los criterios para el otorgamiento de los permisos, y
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Las demás que el Instituto estime pertinentes para la mejor prestación del servicio, así como las que se prevean en el Reglamento.
+VI. Las demás que el Instituto estime pertinentes para la mejor prestación del servicio, así como las que se prevean en el Reglamento.
 
 ###### Artículo 107.
 
@@ -2717,17 +2720,17 @@ El Instituto llevará a cabo el control, atención y tratamiento de los concesio
 
 Para los efectos de este artículo, los estudios de factibilidad deberán contemplar los siguientes requisitos:
 
-El número de unidades necesarias para prestar el servicio;
+I. El número de unidades necesarias para prestar el servicio;
 
-El tipo y características de los vehículos que se requerirán;
+II. El tipo y características de los vehículos que se requerirán;
 
-Las afectaciones que tendrá la prestación del servicio de transporte;
+III. Las afectaciones que tendrá la prestación del servicio de transporte;
 
-Los resultados de los estudios técnicos que justifiquen el servicio;
+IV. Los resultados de los estudios técnicos que justifiquen el servicio;
 
-Que la prestación de este Servicio de Transporte no genere una competencia ruinosa a los concesionarios, y
+V. Que la prestación de este Servicio de Transporte no genere una competencia ruinosa a los concesionarios, y
 
-Los establecidos por el Instituto y en el Reglamento.
+VI. Los establecidos por el Instituto y en el Reglamento.
 
 ###### Artículo 107 Bis.
 
@@ -2753,25 +2756,25 @@ Las concesiones otorgadas podrán ser las siguientes:
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Servicio Público de Transporte de Pasajeros, exceptuando al Servicio Público de Transporte en vehículos tipo motocarros y/o mototaxis, el cual solamente requerirá permiso por parte del Instituto.
+I. Servicio Público de Transporte de Pasajeros, exceptuando al Servicio Público de Transporte en vehículos tipo motocarros y/o mototaxis, el cual solamente requerirá permiso por parte del Instituto.
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Servicio Público de Transporte de Carga;
+II. Servicio Público de Transporte de Carga;
 
-Servicio Público de Renta de toda clase Vehículos;
+III. Servicio Público de Renta de toda clase Vehículos;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 26 DE ABRIL DE 2023*
 
-Servicio Público de Transporte Especializado.
+IV. Servicio Público de Transporte Especializado.
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Los Servicios Auxiliares y Conexos relacionados con los servicios públicos a que se refiere el presente artículo, y
+V. Los Servicios Auxiliares y Conexos relacionados con los servicios públicos a que se refiere el presente artículo, y
 
 *ADICIONADA [N. DE E. REPUBLICADA Y REUBICADA ANTES FRACCIÓN V], P.O. 26 DE ABRIL DE 2023*
 
-Servicio Público de Estacionamiento, Sitios y Terminales.
+VI. Servicio Público de Estacionamiento, Sitios y Terminales.
 
 *REFORMADO, P.O. 5 DE MARZO DE 2026*
 
@@ -2809,11 +2812,11 @@ Los requisitos para la cesión o transmisión de una concesión para la prestaci
 
 La persona física titular de una concesión podrá nombrar libremente hasta tres personas beneficiarias para que, en caso de muerte de la persona titular de la concesión, puedan sustituirla en riguroso orden de prelación señalado por la persona concesionaria en el entendido de que solo en ausencia definitiva del primero se aplicará dicho orden en los derechos y obligaciones derivados de la concesión, a fin de que el Instituto proceda en cualquiera de dichos supuestos a designar a la persona beneficiaria como titular de la concesión.
 
-*REFORMADO, P.O. 24 DE JULIO DE 2024*
+*Párrafo reformado POE 05-03-2026*
 
 El Instituto deberá inscribir en el Registro Público del Transporte, previo pago de la tarifa correspondiente por parte de la persona interesada, la designación de los beneficiarios a que hace mención el párrafo anterior, para los efectos legales señalados en este artículo.
 
-*REFORMADO, P.O. 2 DE JUNIO DE 2021*
+*Párrafo reformado POE 24-07-2024*
 
 El Instituto podrá celebrar con las personas morales concesionarias los convenios de colaboración que considere necesarios para cualquier trámite administrativo.
 
@@ -2821,13 +2824,15 @@ El Instituto podrá celebrar con las personas morales concesionarias los conveni
 
 En caso de que se haya dado inicio al trámite de designación de beneficiarios y se actualice alguna de las causales de procedencia establecidas en el párrafo primero de este artículo, el Instituto deberá concluir el mismo prevaleciendo la voluntad del concesionario. En caso de no haberse iniciado dicho trámite, se procederá a la extinción de la concesión en los términos de lo dispuesto en el artículo 120 de esta Ley.
 
-*REFORMADO, P.O. 5 DE MARZO DE 2026*
+Para hacer valer su derecho la persona beneficiaria deberá presentar la solicitud correspondiente ante el Instituto, en un plazo que no deberá exceder de trescientos sesenta y cinco días naturales, a partir de la fecha en que se declare la ausencia declarada judicialmente y/o muerte de la persona titular de la concesión que dé origen a esta transmisión de derechos.
 
-Para hacer valer su derecho la persona beneficiaria deberá presentar la solicitud correspondiente ante el Instituto, en un plazo que no deberá exceder de ciento veinte días hábiles, a partir de la fecha en que se declare la ausencia declarada judicialmente y/o muerte del titular de la concesión que dé origen a esta transmisión de derechos.
+*Párrafo reformado POE 05-03-2026, 08-12-2026*
 
-*REFORMADO, P.O. 5 DE MARZO DE 2026*
+Cuando se haya iniciado un procedimiento judicial de declaración de ausencia, el término de trescientos sesenta y cinco días naturales empezará a correr después de la emisión de la sentencia que haya causado ejecutoria.
 
-Cuando se haya iniciado un procedimiento judicial de declaración de ausencia, el término de ciento veinte días empezará a correr después de la emisión de la sentencia que haya causado ejecutoria.
+*Párrafo reformado POE 05-03-2026, 08-12-2026*
+
+*Artículo reformado POE 16-01-2019, 13-11-2020, 02-06-2021*
 
 ###### Artículo 114.
 
@@ -2849,137 +2854,137 @@ Son obligaciones de los concesionarios:
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Prestar el servicio exclusivamente en los términos establecidos en su concesión y conforme a las disposiciones de esta Ley, las condiciones generales de operación y demás disposiciones aplicables;
+I. Prestar el servicio exclusivamente en los términos establecidos en su concesión y conforme a las disposiciones de esta Ley, las condiciones generales de operación y demás disposiciones aplicables;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-No interrumpir de manera injustificada la prestación del servicio, salvo por las causas establecidas en esta Ley y su Reglamento.
+II. No interrumpir de manera injustificada la prestación del servicio, salvo por las causas establecidas en esta Ley y su Reglamento.
 
 Las personas concesionarias deberán Informar mediante escrito motivado, al Instituto o al Ayuntamiento correspondiente, cuando vayan a dejar de operar o suspender el servicio público de transporte en las rutas o zonas otorgadas, con anticipación no menor de treinta días a que esto ocurra, o noventa días, si son las únicas personas prestadoras;
 
-Asegurarse de que los conductores de los vehículos no conduzcan en estado de ebriedad o bajo los efectos de sustancias estupefacientes o de cualquier tipo de intoxicación;
+III. Asegurarse de que los conductores de los vehículos no conduzcan en estado de ebriedad o bajo los efectos de sustancias estupefacientes o de cualquier tipo de intoxicación;
 
-Cumplir con toda la normatividad en materia de movilidad, así como con las políticas, programas y planes en materia de movilidad;
+IV. Cumplir con toda la normatividad en materia de movilidad, así como con las políticas, programas y planes en materia de movilidad;
 
-Construir, ampliar y adecuar, con sus propios recursos, el equipamiento auxiliar de transporte, para la debida prestación del Servicio Público de Transporte;
+V. Construir, ampliar y adecuar, con sus propios recursos, el equipamiento auxiliar de transporte, para la debida prestación del Servicio Público de Transporte;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Proporcionar a la Administración Pública, cuando lo requiera, todos los informes, datos y documentos necesarios, así como los reportes de operación, constancia de no adeudo de las obligaciones obrero-patronales, estados financieros de acuerdo a la periodicidad que establezca el Reglamento, para conocer y evaluar la prestación del servicio público encomendado.
+VI. Proporcionar a la Administración Pública, cuando lo requiera, todos los informes, datos y documentos necesarios, así como los reportes de operación, constancia de no adeudo de las obligaciones obrero-patronales, estados financieros de acuerdo a la periodicidad que establezca el Reglamento, para conocer y evaluar la prestación del servicio público encomendado.
 
 Para el caso de concesiones adheridas al SITQROO, será obligación de las personas concesionarias remitir al Instituto, los estados financieros anuales auditados dentro de los cuatro meses siguientes al cierre de cada ejercicio fiscal;
 
-Prestar el Servicio Público de Transporte de manera gratuita, de conformidad con lo que disponga el Reglamento de esta Ley, cuando por causas de caso fortuito, fuerza mayor, movimientos sociales, cuestiones de seguridad pública o seguridad nacional así lo requieran y en cuyas situaciones el Instituto informará a los concesionarios;
+VII. Prestar el Servicio Público de Transporte de manera gratuita, de conformidad con lo que disponga el Reglamento de esta Ley, cuando por causas de caso fortuito, fuerza mayor, movimientos sociales, cuestiones de seguridad pública o seguridad nacional así lo requieran y en cuyas situaciones el Instituto informará a los concesionarios;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Cumplir con los horarios, rutas, itinerarios, territorios de operación y respeto a las tarifas aprobadas, así como exhibir en forma permanente y en lugares visibles, las tarifas aprobadas por el Instituto o los Ayuntamientos, y exhibirlas de forma permanente en lugares visibles, de acuerdo al servicio de que se trate;
+VIII. Cumplir con los horarios, rutas, itinerarios, territorios de operación y respeto a las tarifas aprobadas, así como exhibir en forma permanente y en lugares visibles, las tarifas aprobadas por el Instituto o los Ayuntamientos, y exhibirlas de forma permanente en lugares visibles, de acuerdo al servicio de que se trate;
 
-En caso de personas morales, presentar a más tardar el diez de noviembre de cada año, el programa anual de capacitación para su aprobación ante el Instituto, la cual antes del treinta de noviembre, emitirá su respuesta, comentarios y/o modificaciones;
+IX. En caso de personas morales, presentar a más tardar el diez de noviembre de cada año, el programa anual de capacitación para su aprobación ante el Instituto, la cual antes del treinta de noviembre, emitirá su respuesta, comentarios y/o modificaciones;
 
-En caso de personas morales, capacitar a sus operadores y demás personas que tengan relación con el servicio proporcionado, de acuerdo a los lineamientos de contenidos mínimos que establezca el Instituto y en los términos de esta Ley y su Reglamento;
+X. En caso de personas morales, capacitar a sus operadores y demás personas que tengan relación con el servicio proporcionado, de acuerdo a los lineamientos de contenidos mínimos que establezca el Instituto y en los términos de esta Ley y su Reglamento;
 
-Cumplir con las disposiciones jurídicas y administrativas aplicables en materia ambiental y a las prioridades que determine el Instituto;
+XI. Cumplir con las disposiciones jurídicas y administrativas aplicables en materia ambiental y a las prioridades que determine el Instituto;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2019*
 
-Vigilar que los conductores de sus vehículos, cuenten con la licencia de conducir del tipo servicio público exigida por las disposiciones jurídicas y administrativas aplicables para operar unidades de transporte público y con los requisitos y documentos necesarios para desempeñar esta actividad e informar por escrito al Instituto y a cualquier otra dependencia o entidad de la Administración Pública del Estado que lo requiera, los datos de identificación y localización de sus conductores;
+XII. Vigilar que los conductores de sus vehículos, cuenten con la licencia de conducir del tipo servicio público exigida por las disposiciones jurídicas y administrativas aplicables para operar unidades de transporte público y con los requisitos y documentos necesarios para desempeñar esta actividad e informar por escrito al Instituto y a cualquier otra dependencia o entidad de la Administración Pública del Estado que lo requiera, los datos de identificación y localización de sus conductores;
 
 *REFORMADA, P.O. 9 DE AGOSTO DE 2019*
 
-Contar con póliza de seguro vigente que garantice a los usuarios y a terceros de los daños que se les pudiera causar con motivo de la prestación del servicio, conforme a lo dispuesto en el reglamento;
+XIII. Contar con póliza de seguro vigente que garantice a los usuarios y a terceros de los daños que se les pudiera causar con motivo de la prestación del servicio, conforme a lo dispuesto en el reglamento;
 
-Acatar los protocolos de comportamiento y actuación que emita el Instituto;
+XIV. Acatar los protocolos de comportamiento y actuación que emita el Instituto;
 
-Contar con unidades acondicionadas con ayudas técnicas, conforme a la normatividad aplicable, que permitan el óptimo servicio para que las personas con discapacidad puedan hacer uso del Servicio Público de Transporte en condiciones de seguridad, comodidad, higiene y eficiencia.
+XV. Contar con unidades acondicionadas con ayudas técnicas, conforme a la normatividad aplicable, que permitan el óptimo servicio para que las personas con discapacidad puedan hacer uso del Servicio Público de Transporte en condiciones de seguridad, comodidad, higiene y eficiencia.
 
 *REFORMADA, P.O. 16 DE ENERO DE 2019*
 
-Asegurarse que las unidades de nueva adquisición destinadas a la prestación del servicio público de transporte colectivo y el servicio de transporte público individual de pasajeros se ajusten a las condiciones que se establezcan en la concesión correspondiente, así como al (sic) normas oficiales mexicanas para vehículos del servicio público de transporte de pasajeros, con especial atención a las condiciones de diseño universal que permitan satisfacer las necesidades de movilidad de las personas con movilidad limitada;
+XVI. Asegurarse que las unidades de nueva adquisición destinadas a la prestación del servicio público de transporte colectivo y el servicio de transporte público individual de pasajeros se ajusten a las condiciones que se establezcan en la concesión correspondiente, así como al (sic) normas oficiales mexicanas para vehículos del servicio público de transporte de pasajeros, con especial atención a las condiciones de diseño universal que permitan satisfacer las necesidades de movilidad de las personas con movilidad limitada;
 
 Las personas morales concesionarias o las que lleguen a formar personas físicas titulares de concesión, son responsables solidariamente con los socios y asociados, del cumplimiento de las obligaciones que impone esta Ley y su Reglamento.
 
-Mantener actualizados sus registros, respecto a su representatividad y personalidad jurídica, parque vehicular existente y en operación, conductores, y demás datos relacionados con la concesión otorgada, debiendo utilizar los lineamientos que al efecto autorice la Administración Pública;
+XVII. Mantener actualizados sus registros, respecto a su representatividad y personalidad jurídica, parque vehicular existente y en operación, conductores, y demás datos relacionados con la concesión otorgada, debiendo utilizar los lineamientos que al efecto autorice la Administración Pública;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Realizar el pago de los derechos correspondientes a todos y cada uno de los trámites administrativos, los requeridos en el cumplimiento de sus obligaciones y demás disposiciones, así como los recargos y actualizaciones correspondientes por el incumplimiento de las mismas conforme a la tasa que se señala en las Leyes vigentes en el Estado;
+XVIII. Realizar el pago de los derechos correspondientes a todos y cada uno de los trámites administrativos, los requeridos en el cumplimiento de sus obligaciones y demás disposiciones, así como los recargos y actualizaciones correspondientes por el incumplimiento de las mismas conforme a la tasa que se señala en las Leyes vigentes en el Estado;
 
-Ejercer el control, guarda, custodia y responsabilidad de los documentos e infraestructura para la prestación del servicio concesionado;
+XIX. Ejercer el control, guarda, custodia y responsabilidad de los documentos e infraestructura para la prestación del servicio concesionado;
 
-No encomendar la realización de trámites, gestiones o procedimientos relacionados con la concesión y equipamiento auxiliar de transporte, a personas que no estén debidamente acreditadas y reconocidas ante el Instituto;
-
-*REFORMADA, P.O. 5 DE MARZO DE 2026*
-
-Constituir, en tiempo y forma, las garantías que, de acuerdo con la naturaleza de la concesión y el término de vigencia de la misma, se determinen, con excepción de las concesiones del SITQROO y de autobuses convencionales;
+XX. No encomendar la realización de trámites, gestiones o procedimientos relacionados con la concesión y equipamiento auxiliar de transporte, a personas que no estén debidamente acreditadas y reconocidas ante el Instituto;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Garantizar que las bases, lanzaderas, centros de transferencia modal y demás lugares destinados a la prestación del servicio, se conserven permanentemente en condiciones higiénicas y con la calidad que el servicio requiere;
+XXI. Constituir, en tiempo y forma, las garantías que, de acuerdo con la naturaleza de la concesión y el término de vigencia de la misma, se determinen, con excepción de las concesiones del SITQROO y de autobuses convencionales;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Realizar mantenimiento al parque vehicular y demás equipos e instalaciones afectos a la prestación del servicio, para lo cual deberán contar con un programa anual de mantenimiento de acuerdo con las especificaciones de las personas fabricantes, que deberá presentar anualmente al Instituto para conocimiento y supervisión, a fin de mantener los vehículos en buen estado de funcionamiento y operación, de calidad, y seguridad e higiene;
-
-Contar con un sistema de localización vía satelital que pueda ser monitoreado en cada uno de los vehículos sujetos a la concesión. El Instituto establecerá los lineamientos que deben cubrir dichos dispositivos;
+XXII. Garantizar que las bases, lanzaderas, centros de transferencia modal y demás lugares destinados a la prestación del servicio, se conserven permanentemente en condiciones higiénicas y con la calidad que el servicio requiere;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Instalar en las unidades destinadas al Servicio Público de Transporte un equipo de radiocomunicación y georreferencia tipo GPS o cualquier tecnología alineada a las estrategias definidas por el Instituto, que permita informar al Centro de Control y Monitoreo la ruta, destino y ubicación en tiempo real del vehículo concesionado, así como para poder ser asistido en caso de que ocurra un hecho de tránsito o la probable comisión de algún delito;
+XXIII. Realizar mantenimiento al parque vehicular y demás equipos e instalaciones afectos a la prestación del servicio, para lo cual deberán contar con un programa anual de mantenimiento de acuerdo con las especificaciones de las personas fabricantes, que deberá presentar anualmente al Instituto para conocimiento y supervisión, a fin de mantener los vehículos en buen estado de funcionamiento y operación, de calidad, y seguridad e higiene;
+
+XXIV. Contar con un sistema de localización vía satelital que pueda ser monitoreado en cada uno de los vehículos sujetos a la concesión. El Instituto establecerá los lineamientos que deben cubrir dichos dispositivos;
+
+*REFORMADA, P.O. 5 DE MARZO DE 2026*
+
+XXV. Instalar en las unidades destinadas al Servicio Público de Transporte un equipo de radiocomunicación y georreferencia tipo GPS o cualquier tecnología alineada a las estrategias definidas por el Instituto, que permita informar al Centro de Control y Monitoreo la ruta, destino y ubicación en tiempo real del vehículo concesionado, así como para poder ser asistido en caso de que ocurra un hecho de tránsito o la probable comisión de algún delito;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Respetar los derechos de las personas usuarias establecidos en esta ley y demás disposiciones aplicables;
+XXVI. Respetar los derechos de las personas usuarias establecidos en esta ley y demás disposiciones aplicables;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Solicitar la autorización del Ayuntamiento o, en su caso del Instituto para llevar a cabo la cesión, enajenación o transferencia de la concesión conforme al procedimiento señalado en el Reglamento de esta Ley, o en las disposiciones jurídicas que emita el Instituto para tal efecto;
+XXVII. Solicitar la autorización del Ayuntamiento o, en su caso del Instituto para llevar a cabo la cesión, enajenación o transferencia de la concesión conforme al procedimiento señalado en el Reglamento de esta Ley, o en las disposiciones jurídicas que emita el Instituto para tal efecto;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Utilizar los medios de pago físicos o electrónicos que determine el Instituto;
+XXVIII. Utilizar los medios de pago físicos o electrónicos que determine el Instituto;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Rotular los vehículos destinados al servicio concesionado con los datos de identificación del servicio prestado, con excepción de los vehículos que operen adheridos al Sistema Integrado de Transporte de Quintana Roo, los cuales deberán cumplir con lo señalado en esta Ley;
+XXIX. Rotular los vehículos destinados al servicio concesionado con los datos de identificación del servicio prestado, con excepción de los vehículos que operen adheridos al Sistema Integrado de Transporte de Quintana Roo, los cuales deberán cumplir con lo señalado en esta Ley;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Inscribir los vehículos que se destinen a la prestación del servicio concesionado, en el Registro Público Vehicular;
+XXX. Inscribir los vehículos que se destinen a la prestación del servicio concesionado, en el Registro Público Vehicular;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Vigilar que el manejo y control efectivo de los vehículos destinados a la prestación del servicio, quede encomendado únicamente a las personas operadoras que cuenten con la licencia de conducir correspondiente al tipo de servicio que preste y demás requisitos administrativos correspondientes para circular, transitar y prestar el servicio, y todos ellos se encuentren vigentes; así como cumplir con todos los requisitos que establezcan esta Ley y demás normativa aplicable;
+XXXI. Vigilar que el manejo y control efectivo de los vehículos destinados a la prestación del servicio, quede encomendado únicamente a las personas operadoras que cuenten con la licencia de conducir correspondiente al tipo de servicio que preste y demás requisitos administrativos correspondientes para circular, transitar y prestar el servicio, y todos ellos se encuentren vigentes; así como cumplir con todos los requisitos que establezcan esta Ley y demás normativa aplicable;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Usar correctamente los vehículos destinados a la prestación del servicio, así como de los equipos y sistemas;
+XXXII. Usar correctamente los vehículos destinados a la prestación del servicio, así como de los equipos y sistemas;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Someter los vehículos destinados a la prestación del servicio de transporte a verificación periódica, a efecto de controlar la emisión de contaminantes a la atmósfera y gases de efecto invernadero, así como emprender medidas para la reducción de estos.
+XXXIII. Someter los vehículos destinados a la prestación del servicio de transporte a verificación periódica, a efecto de controlar la emisión de contaminantes a la atmósfera y gases de efecto invernadero, así como emprender medidas para la reducción de estos.
 
 En el caso de vehículos eléctricos para el servicio de transporte público, deberán someter anualmente las baterías a un diagnóstico para evaluar su desempeño en cuanto a degradación, autonomía y el rendimiento de kilovatio por hora consumido en cada kilómetro;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-No portar o exhibir rótulos o anuncios con contenidos discriminatorios o sexuales que hagan apología al delito, que inciten a la violencia o que tiendan a fomentar el consumo de productos que puedan causar daños a la salud;
+XXXIV. No portar o exhibir rótulos o anuncios con contenidos discriminatorios o sexuales que hagan apología al delito, que inciten a la violencia o que tiendan a fomentar el consumo de productos que puedan causar daños a la salud;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-No permitir el estacionamiento o la realización de reparaciones de los vehículos destinados al servicio de transporte concesionado en la vía pública, con excepción de aquellas que sean motivadas por una emergencia o recargas electrónicas de los vehículos, cuando corresponda;
+XXXV. No permitir el estacionamiento o la realización de reparaciones de los vehículos destinados al servicio de transporte concesionado en la vía pública, con excepción de aquellas que sean motivadas por una emergencia o recargas electrónicas de los vehículos, cuando corresponda;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Integrar y poner a disposición del Instituto o los Ayuntamientos, cuando les sean requeridos, los expedientes individuales de sus personas operadoras, los cuales deberán contener la documentación y registros relativos a los hechos de tránsito en que cada uno de ellos haya participado derivado de la prestación del servicio y el resultado de los exámenes médicos a que se hayan sometido, así como las anotaciones pertinentes derivadas de la observación y vigilancia de la conducta y eficacia;
+XXXVI. Integrar y poner a disposición del Instituto o los Ayuntamientos, cuando les sean requeridos, los expedientes individuales de sus personas operadoras, los cuales deberán contener la documentación y registros relativos a los hechos de tránsito en que cada uno de ellos haya participado derivado de la prestación del servicio y el resultado de los exámenes médicos a que se hayan sometido, así como las anotaciones pertinentes derivadas de la observación y vigilancia de la conducta y eficacia;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Remitir cada tres meses a las personas operadoras, a su costa, para practicarse los exámenes médicos-toxicológicos para la integración de su expediente individual, y
+XXXVII. Remitir cada tres meses a las personas operadoras, a su costa, para practicarse los exámenes médicos-toxicológicos para la integración de su expediente individual, y
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 5 DE MARZO DE 2026*
 
-Las demás que se establezcan en la presente Ley y su Reglamento, la concesión de que se trate, su renovación y anexos, así como las demás disposiciones legales y normativas aplicables.
+XXXVIII. Las demás que se establezcan en la presente Ley y su Reglamento, la concesión de que se trate, su renovación y anexos, así como las demás disposiciones legales y normativas aplicables.
 
 Las sociedades concesionarias o las que lleguen a formar personas físicas titulares de concesión, son responsables solidariamente con los socios, del cumplimiento de las obligaciones que impone esta Ley y su Reglamento.
 
@@ -2989,33 +2994,33 @@ Las sociedades concesionarias o las que lleguen a formar personas físicas titul
 
 Las personas operadoras del servicio de transporte en todos sus tipos o modalidades y características deberán de cumplir con las siguientes obligaciones durante el servicio:
 
-Estar uniformados, para el caso de aquellas modalidades o tipos de servicio de transporte que se determine, conforme a la normativa o lineamientos que para tal efecto emita el Instituto;
+I. Estar uniformados, para el caso de aquellas modalidades o tipos de servicio de transporte que se determine, conforme a la normativa o lineamientos que para tal efecto emita el Instituto;
 
-Portar y tener vigente su licencia de conducir correspondiente al tipo de servicio que preste, así como demás requisitos administrativos correspondientes para circular, transitar y prestar el servicio;
+II. Portar y tener vigente su licencia de conducir correspondiente al tipo de servicio que preste, así como demás requisitos administrativos correspondientes para circular, transitar y prestar el servicio;
 
-Atender con amabilidad y cortesía las peticiones de ayuda e información que les sea solicitada por las personas usuarias del servicio de transporte de que se trate;
+III. Atender con amabilidad y cortesía las peticiones de ayuda e información que les sea solicitada por las personas usuarias del servicio de transporte de que se trate;
 
-No prestar el servicio bajo la influencia de alcohol o sustancias psicotrópicas, estupefacientes o que produzcan efectos similares;
+IV. No prestar el servicio bajo la influencia de alcohol o sustancias psicotrópicas, estupefacientes o que produzcan efectos similares;
 
-Realizar paradas de ascenso o descenso en los paraderos o en la vía pública en los lugares autorizados por el Instituto, para el caso de aquellas modalidades o tipos de servicio de transporte que así lo requieran;
+V. Realizar paradas de ascenso o descenso en los paraderos o en la vía pública en los lugares autorizados por el Instituto, para el caso de aquellas modalidades o tipos de servicio de transporte que así lo requieran;
 
-Cumplir, en su caso, estrictamente con la ruta y horarios establecidos por la autoridad competente o por la persona particular que contrató el servicio de transporte correspondiente;
+VI. Cumplir, en su caso, estrictamente con la ruta y horarios establecidos por la autoridad competente o por la persona particular que contrató el servicio de transporte correspondiente;
 
-Proporcionar la información que le soliciten las personas inspectoras de transporte y demás autoridades de transporte y sus auxiliares, así como cumplir con lo que éstos le señalen, con base en las disposiciones legales y normativas aplicables;
+VII. Proporcionar la información que le soliciten las personas inspectoras de transporte y demás autoridades de transporte y sus auxiliares, así como cumplir con lo que éstos le señalen, con base en las disposiciones legales y normativas aplicables;
 
-Prohibir el acceso al vehículo a su cargo, a personas bajo el efecto visible de alcohol, droga o aquellas sustancias que puedan poner en peligro a las demás personas usuarias o, en su caso, proceder a retirarlos de la unidad;
+VIII. Prohibir el acceso al vehículo a su cargo, a personas bajo el efecto visible de alcohol, droga o aquellas sustancias que puedan poner en peligro a las demás personas usuarias o, en su caso, proceder a retirarlos de la unidad;
 
-Transportar en el vehículo a su cargo, sólo al número de personas pasajeras autorizado por las autoridades de transporte;
+IX. Transportar en el vehículo a su cargo, sólo al número de personas pasajeras autorizado por las autoridades de transporte;
 
-Prestar, sin discriminación alguna, el servicio de transporte que corresponda;
+X. Prestar, sin discriminación alguna, el servicio de transporte que corresponda;
 
-Evitar hacer cargas de combustible con personas pasajeras a bordo, salvo en el caso de vehículos híbridos o eléctricos;
+XI. Evitar hacer cargas de combustible con personas pasajeras a bordo, salvo en el caso de vehículos híbridos o eléctricos;
 
-Mantener los vehículos en buen estado, de tal forma que su utilización se produzca en las debidas condiciones de seguridad e higiene;
+XII. Mantener los vehículos en buen estado, de tal forma que su utilización se produzca en las debidas condiciones de seguridad e higiene;
 
-Solicitar el auxilio del Instituto o la Secretaría de Seguridad Ciudadana en los casos en que sea necesario garantizar el cumplimiento de esta Ley, su Reglamento y demás normativa aplicable, y
+XIII. Solicitar el auxilio del Instituto o la Secretaría de Seguridad Ciudadana en los casos en que sea necesario garantizar el cumplimiento de esta Ley, su Reglamento y demás normativa aplicable, y
 
-Las demás que se establezcan en las diferentes normativas o lineamientos que expida el Instituto.
+XIV. Las demás que se establezcan en las diferentes normativas o lineamientos que expida el Instituto.
 
 ###### Artículo 117 Ter.
 
@@ -3035,13 +3040,13 @@ El trámite de renovación deberá solicitarse dentro de los 30 días previos al
 
 El tarjetón único de persona operadora será suspendido por el Instituto:
 
-Por imposibilidad física o mental acreditada por la autoridad competente y facultada para ello, la cual le impida la operación del vehículo, incluso con el apoyo de adaptaciones o ayudas técnicas;
+I. Por imposibilidad física o mental acreditada por la autoridad competente y facultada para ello, la cual le impida la operación del vehículo, incluso con el apoyo de adaptaciones o ayudas técnicas;
 
-Cuando, en un período de seis meses, se presenten más de dos quejas de las personas usuarias respecto de la prestación del servicio de la persona operadora, y éstas sean calificadas como procedentes por el Instituto;
+II. Cuando, en un período de seis meses, se presenten más de dos quejas de las personas usuarias respecto de la prestación del servicio de la persona operadora, y éstas sean calificadas como procedentes por el Instituto;
 
-Por reincidencia de infracciones no graves señaladas en esta Ley, y su Reglamento, y
+III. Por reincidencia de infracciones no graves señaladas en esta Ley, y su Reglamento, y
 
-Las demás que se señalen en esta Ley, su Reglamento y demás normativa aplicable.
+IV. Las demás que se señalen en esta Ley, su Reglamento y demás normativa aplicable.
 
 Se entenderá como reincidencia la comisión de tres o más infracciones en un periodo de seis meses. La suspensión podrá ser de hasta cuarenta y cinco días hábiles, salvo que sea por resolución judicial ejecutoriada, esta suspensión será durante el tiempo que la resolución señale.
 
@@ -3051,15 +3056,15 @@ Se entenderá como reincidencia la comisión de tres o más infracciones en un p
 
 El Instituto determinará la revocación del tarjetón único de persona operadora cuando:
 
-La persona operadora conduzca bajo los influjos del alcohol, drogas, psicotrópicos, estupefacientes, u otras sustancias análogas;
+I. La persona operadora conduzca bajo los influjos del alcohol, drogas, psicotrópicos, estupefacientes, u otras sustancias análogas;
 
-Por sentencia que cause ejecutoria de delitos dolosos relacionados con la conducción de vehículos de transporte público;
+II. Por sentencia que cause ejecutoria de delitos dolosos relacionados con la conducción de vehículos de transporte público;
 
-Cuando se acredite su responsabilidad en una agresión física, verbal o de maltrato, acoso sexual o violencia de género de cualquier naturaleza a alguna persona usuaria;
+III. Cuando se acredite su responsabilidad en una agresión física, verbal o de maltrato, acoso sexual o violencia de género de cualquier naturaleza a alguna persona usuaria;
 
-Por incurrir en una infracción grave a esta Ley o su Reglamento, y
+IV. Por incurrir en una infracción grave a esta Ley o su Reglamento, y
 
-Por haberse reiterado una suspensión en un periodo de un año, respecto a la prestación del servicio.
+V. Por haberse reiterado una suspensión en un periodo de un año, respecto a la prestación del servicio.
 
 ###### Artículo 117 Sexies.
 
@@ -3085,15 +3090,15 @@ Si las circunstancias que producen la suspensión se prolongan por más de cuare
 
 Las personas concesionarias que, por razones justificadas, requieran suspender de manera temporal o permanente su operación en el servicio de transporte público de personas pasajeras, deberán informar por escrito al Instituto o al Ayuntamiento correspondiente, con una anticipación no menor a treinta días hábiles a que inicie la suspensión. La referida solicitud de suspensión deberá contener las siguientes formalidades:
 
-El nombre, denominación o razón social de la persona concesionaria y, en su caso, de quien la represente legalmente, agregándose los documentos que acrediten su personalidad;
+I. El nombre, denominación o razón social de la persona concesionaria y, en su caso, de quien la represente legalmente, agregándose los documentos que acrediten su personalidad;
 
-Número y datos de identificación de la concesión;
+II. Número y datos de identificación de la concesión;
 
-Señalar domicilio para recibir notificaciones;
+III. Señalar domicilio para recibir notificaciones;
 
-La petición que se formula y las razones en las que se apoya la petición, y
+IV. La petición que se formula y las razones en las que se apoya la petición, y
 
-Especificación de la duración de la suspensión del servicio.
+V. Especificación de la duración de la suspensión del servicio.
 
 *ADICIONADO, P.O. 5 DE MARZO DE 2026*
 
@@ -3115,31 +3120,31 @@ El rescate que se declare conforme a esta disposición, otorgará el derecho al 
 
 Se consideran causas de extinción de las concesiones:
 
-(DEROGADA, P.O. 26 DE ABRIL DE 2023)
+I. (DEROGADA, P.O. 26 DE ABRIL DE 2023)
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-La falta de renovación de la vigencia de la concesión, cuando resulte aplicable.
+I Bis. La falta de renovación de la vigencia de la concesión, cuando resulte aplicable.
 
-La caducidad, revocación o nulidad;
+II. La caducidad, revocación o nulidad;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-La renuncia de la persona titular de la concesión.
+III. La renuncia de la persona titular de la concesión.
 
-La desaparición del objeto de la concesión;
+IV. La desaparición del objeto de la concesión;
 
-La quiebra, liquidación o disolución, en caso de personas morales;
+V. La quiebra, liquidación o disolución, en caso de personas morales;
 
 *REFORMADA, P.O. 13 DE NOVIEMBRE DE 2020*
 
-La muerte del titular de la concesión, salvo que haya nombrado a sus beneficiarios de acuerdo con el artículo 113 de la presente ley.
+VI. La muerte del titular de la concesión, salvo que haya nombrado a sus beneficiarios de acuerdo con el artículo 113 de la presente ley.
 
-Declaratoria de rescate;
+VII. Declaratoria de rescate;
 
-Que el concesionario cambie su nacionalidad mexicana, y
+VIII. Que el concesionario cambie su nacionalidad mexicana, y
 
-Las demás que se establezcan en la presente Ley y su Reglamento.
+IX. Las demás que se establezcan en la presente Ley y su Reglamento.
 
 *REFORMADO, P.O. 5 DE MARZO DE 2026*
 
@@ -3151,15 +3156,15 @@ Opera la caducidad de las concesiones cuando:
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-No se inicie la prestación del Servicio Público de Transporte dentro del plazo señalado en la concesión, salvo prórroga autorizada por parte del Instituto, caso fortuito o fuerza mayor;
+I. No se inicie la prestación del Servicio Público de Transporte dentro del plazo señalado en la concesión, salvo prórroga autorizada por parte del Instituto, caso fortuito o fuerza mayor;
 
-Se suspenda la prestación del Servicio Público de Transporte durante un plazo mayor de quince días, por causas imputables al concesionario;
+II. Se suspenda la prestación del Servicio Público de Transporte durante un plazo mayor de quince días, por causas imputables al concesionario;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-No se otorgue la garantía para la prestación del Servicio Público de Transporte, en la forma y los términos establecidos o señalados por el Instituto y la Gobernadora o el Gobernador del Estado, en caso de que dicha garantía sea obligatoria en términos de esta Ley, y
+III. No se otorgue la garantía para la prestación del Servicio Público de Transporte, en la forma y los términos establecidos o señalados por el Instituto y la Gobernadora o el Gobernador del Estado, en caso de que dicha garantía sea obligatoria en términos de esta Ley, y
 
-Las demás que se establezcan en la presente Ley y su Reglamento.
+IV. Las demás que se establezcan en la presente Ley y su Reglamento.
 
 ###### Artículo 122.
 
@@ -3167,59 +3172,59 @@ Son causas de revocación de las concesiones cuando se tenga conocimiento por cu
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Ceder, enajenar, arrendar, transferir, afectar o gravar la concesión correspondiente o alguno de los derechos en ella establecidos o los bienes afectos o relacionados con el Servicio Público de Transporte, sin autorización previa del Instituto o del Ayuntamiento correspondiente;
+I. Ceder, enajenar, arrendar, transferir, afectar o gravar la concesión correspondiente o alguno de los derechos en ella establecidos o los bienes afectos o relacionados con el Servicio Público de Transporte, sin autorización previa del Instituto o del Ayuntamiento correspondiente;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Cuando la garantía exhibida por la persona concesionaria para el otorgamiento de la concesión en caso de que su exhibición sea obligatoria en términos esta Ley, deje de ser satisfactoria y suficiente, previa notificación que le realice el Instituto;
+II. Cuando la garantía exhibida por la persona concesionaria para el otorgamiento de la concesión en caso de que su exhibición sea obligatoria en términos esta Ley, deje de ser satisfactoria y suficiente, previa notificación que le realice el Instituto;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-La omisión de pago de tarifas, derechos, productos o aprovechamientos relacionados con las concesiones, permisos, licencias y demás actos administrativos relacionados con el Servicio Público de Transporte;
+III. La omisión de pago de tarifas, derechos, productos o aprovechamientos relacionados con las concesiones, permisos, licencias y demás actos administrativos relacionados con el Servicio Público de Transporte;
 
-No contar con póliza de seguro vigente de cobertura amplia, en los términos previstos en la presente Ley;
+IV. No contar con póliza de seguro vigente de cobertura amplia, en los términos previstos en la presente Ley;
 
-No cubrir las indemnizaciones por daños que se originen a la Administración Pública, a los usuarios o terceros, con motivo de la prestación del Servicio Público de Transporte;
+V. No cubrir las indemnizaciones por daños que se originen a la Administración Pública, a los usuarios o terceros, con motivo de la prestación del Servicio Público de Transporte;
 
-La alteración del orden público o la vialidad, en forma tal, que se deje de prestar el Servicio Público de Transporte de manera regular, permanente, continua, uniforme;
+VI. La alteración del orden público o la vialidad, en forma tal, que se deje de prestar el Servicio Público de Transporte de manera regular, permanente, continua, uniforme;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-La suspensión de la prestación del Servicio Público de Transporte, sin causa que lo justifique y aprobada por el Instituto o el Ayuntamiento correspondiente;
+VII. La suspensión de la prestación del Servicio Público de Transporte, sin causa que lo justifique y aprobada por el Instituto o el Ayuntamiento correspondiente;
 
-Que el concesionario por sí mismo o a través de sus operadores, empleados o personas relacionadas con la prestación del servicio público encomendado, se haga acreedor a infracciones calificadas como graves, en términos de la presente Ley y su Reglamento;
+VIII. Que el concesionario por sí mismo o a través de sus operadores, empleados o personas relacionadas con la prestación del servicio público encomendado, se haga acreedor a infracciones calificadas como graves, en términos de la presente Ley y su Reglamento;
 
 *REFORMADA, P.O. 29 DE ENERO DE 2025*
 
-Cuando se compruebe, por la autoridad competente y en última instancia, que el concesionario por sí mismo o a través de sus operadores o empleados ha cometido algún delito doloso estando en el ejercicio de sus labores relacionadas con la prestación del servicio público;
+IX. Cuando se compruebe, por la autoridad competente y en última instancia, que el concesionario por sí mismo o a través de sus operadores o empleados ha cometido algún delito doloso estando en el ejercicio de sus labores relacionadas con la prestación del servicio público;
 
-Modificar o alterar las tarifas, horarios y demás condiciones en que fue originalmente entregada la concesión o permiso, sin aprobación previa y por escrito, en lo que se aplique a cada tipo de servicio;
+X. Modificar o alterar las tarifas, horarios y demás condiciones en que fue originalmente entregada la concesión o permiso, sin aprobación previa y por escrito, en lo que se aplique a cada tipo de servicio;
 
-No acatar, en tiempo y forma, las disposiciones relacionadas con la renovación, mantenimiento o reacondicionamiento del parque vehicular y demás disposiciones relacionadas con las especificaciones, condiciones y modalidades del servicio;
+XI. No acatar, en tiempo y forma, las disposiciones relacionadas con la renovación, mantenimiento o reacondicionamiento del parque vehicular y demás disposiciones relacionadas con las especificaciones, condiciones y modalidades del servicio;
 
-Alterar o modificar en cualquier forma sin aprobación expresa y por escrito el diseño, estructura o construcción original de las unidades afectas al servicio;
+XII. Alterar o modificar en cualquier forma sin aprobación expresa y por escrito el diseño, estructura o construcción original de las unidades afectas al servicio;
 
-Exhibir documentación apócrifa, alterada o proporcionar informes o datos falsos al Instituto y a la autoridad que así lo solicite;
+XIII. Exhibir documentación apócrifa, alterada o proporcionar informes o datos falsos al Instituto y a la autoridad que así lo solicite;
 
-Cuando se compruebe por la autoridad competente y en última instancia, que el vehículo sujeto a concesión ha sido instrumento para la comisión de algún delito, por el concesionario, algún miembro operador o partícipe de la concesión y que el concesionario tenga conocimiento;
+XIV. Cuando se compruebe por la autoridad competente y en última instancia, que el vehículo sujeto a concesión ha sido instrumento para la comisión de algún delito, por el concesionario, algún miembro operador o partícipe de la concesión y que el concesionario tenga conocimiento;
 
-Cuando se compruebe por la autoridad competente y en última instancia que el concesionario, por sí mismo o a través de sus operadores, empleados o personas relacionadas con la prestación del servicio público encomendado, ejerza violencia física a los ocupantes o a terceros;
+XV. Cuando se compruebe por la autoridad competente y en última instancia que el concesionario, por sí mismo o a través de sus operadores, empleados o personas relacionadas con la prestación del servicio público encomendado, ejerza violencia física a los ocupantes o a terceros;
 
 *REFORMADA, P.O. 16 DE ENERO DE 2019*
 
-Cuando se compruebe por la autoridad competente y en última instancia que el concesionario, por sí mismo o a través de sus operadores, empleados o personas relacionadas con la prestación del servicio público, al momento de conducir el vehículo haciendo uso o explotación de la concesión, haya consumido sustancias psicotrópicas, estupefacientes o enervantes incluyendo medicamento que produzca los mismos efectos que los anteriores o se encuentre en estado de ebriedad, y
+XVI. Cuando se compruebe por la autoridad competente y en última instancia que el concesionario, por sí mismo o a través de sus operadores, empleados o personas relacionadas con la prestación del servicio público, al momento de conducir el vehículo haciendo uso o explotación de la concesión, haya consumido sustancias psicotrópicas, estupefacientes o enervantes incluyendo medicamento que produzca los mismos efectos que los anteriores o se encuentre en estado de ebriedad, y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-No acatar las disposiciones legales y la normativa que emita el Instituto relativas a las autorizaciones del servicio de transporte correspondientes, así como sus modificaciones;
+XVII. No acatar las disposiciones legales y la normativa que emita el Instituto relativas a las autorizaciones del servicio de transporte correspondientes, así como sus modificaciones;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-No adherirse al Sistema Integrado de Transporte de Quintana Roo cuando el Instituto así se lo requiera, de conformidad con lo establecido en esta Ley, y
+XVIII. No adherirse al Sistema Integrado de Transporte de Quintana Roo cuando el Instituto así se lo requiera, de conformidad con lo establecido en esta Ley, y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 5 DE MARZO DE 2026*
 
-Las demás que se establezcan en la presente Ley y su Reglamento.
+XIX. Las demás que se establezcan en la presente Ley y su Reglamento.
 
 En los casos previstos en las fracciones XIV, XV y XVI del presente artículo, el Instituto podrá declarar la suspensión de la autorización o permiso, o de ambos, a solicitud de la autoridad investigadora, hasta en tanto se deslindan las responsabilidades por la autoridad competente.
 
@@ -3263,21 +3268,21 @@ Los permisos para la prestación de los Servicios Públicos de Transporte, que n
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Presentar solicitud al Instituto, por las vías oficiales, especificando la modalidad para la cual solicita el permiso;
+I. Presentar solicitud al Instituto, por las vías oficiales, especificando la modalidad para la cual solicita el permiso;
 
-En caso de las personas morales, acreditar su existencia legal y personalidad jurídica vigente del representante o apoderado;
+II. En caso de las personas morales, acreditar su existencia legal y personalidad jurídica vigente del representante o apoderado;
 
-Presentar un padrón de las unidades materia del permiso, que deberá contener todos los datos de identificación de los vehículos;
+III. Presentar un padrón de las unidades materia del permiso, que deberá contener todos los datos de identificación de los vehículos;
 
-Presentar un padrón de conductores que deberá señalar la unidad a la cual estarán asignados, nombre, domicilio, número de licencia que lo autoriza a conducir este tipo de vehículo y demás datos necesarios para su identificación y ubicación;
+IV. Presentar un padrón de conductores que deberá señalar la unidad a la cual estarán asignados, nombre, domicilio, número de licencia que lo autoriza a conducir este tipo de vehículo y demás datos necesarios para su identificación y ubicación;
 
-Indicar el lugar de encierro de las unidades;
+V. Indicar el lugar de encierro de las unidades;
 
-Acreditar el pago de derechos correspondientes;
+VI. Acreditar el pago de derechos correspondientes;
 
-Demostrar el cumplimiento de los demás requisitos establecidos en las disposiciones jurídicas y administrativas aplicables, y
+VII. Demostrar el cumplimiento de los demás requisitos establecidos en las disposiciones jurídicas y administrativas aplicables, y
 
-Las demás que se establezcan en la presente Ley y su Reglamento.
+VIII. Las demás que se establezcan en la presente Ley y su Reglamento.
 
 *DEROGADO ÚLTIMO PÁRRAFO, P.O. 26 DE ABRIL DE 2023*
 
@@ -3285,11 +3290,11 @@ Las demás que se establezcan en la presente Ley y su Reglamento.
 
 Las personas físicas y morales podrán proporcionar el Servicio de Transporte Público de carga, siempre y cuando, además de cumplir con los requisitos señalados en el artículo anterior, se satisfaga lo siguiente:
 
-Tratándose de personas físicas, deberán acreditar haberse registrado ante las autoridades fiscales administrativas correspondientes, como prestadores de servicio de transporte público de carga;
+I. Tratándose de personas físicas, deberán acreditar haberse registrado ante las autoridades fiscales administrativas correspondientes, como prestadores de servicio de transporte público de carga;
 
-En el caso de personas morales, deberán tener como objeto la prestación de servicio de transporte público de carga y cumplir con el requisito señalado en la fracción anterior, y
+II. En el caso de personas morales, deberán tener como objeto la prestación de servicio de transporte público de carga y cumplir con el requisito señalado en la fracción anterior, y
 
-Las demás que se establezcan en la presente Ley y su Reglamento.
+III. Las demás que se establezcan en la presente Ley y su Reglamento.
 
 El Instituto podrá otorgar permisos ocasionales a los particulares en caso de que el transporte de carga sea ocasional, para cuya expedición sólo se deberá presentar solicitud por escrito ante el Instituto, conforme a lo establecido por el Reglamento.
 
@@ -3309,43 +3314,43 @@ Se consideran causas de extinción de los permisos las siguientes:
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Vencimiento del plazo que en su caso, se haya otorgado;
+I. Vencimiento del plazo que en su caso, se haya otorgado;
 
-Renuncia del beneficiario;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 2023*
-
-Desaparición de su finalidad, del bien u objeto del permiso;
-
-Revocación;
+II. Renuncia del beneficiario;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Las que se especifiquen en el documento que materialice el permiso, y
+III. Desaparición de su finalidad, del bien u objeto del permiso;
 
-Las demás que se establezcan en la presente Ley y su Reglamento.
+IV. Revocación;
+
+*REFORMADA, P.O. 28 DE ABRIL DE 2023*
+
+V. Las que se especifiquen en el documento que materialice el permiso, y
+
+VI. Las demás que se establezcan en la presente Ley y su Reglamento.
 
 ###### Artículo 130.
 
 Son causas de revocación de los permisos:
 
-El incumplimiento por parte del beneficiario de cualquiera de las obligaciones que se establezcan en el mismo;
+I. El incumplimiento por parte del beneficiario de cualquiera de las obligaciones que se establezcan en el mismo;
 
-Enajenar en cualquier forma los derechos en ellos conferidos;
+II. Enajenar en cualquier forma los derechos en ellos conferidos;
 
-No contar con póliza de seguro vigente de conformidad con lo dispuesto en la presente Ley y su Reglamento;
+III. No contar con póliza de seguro vigente de conformidad con lo dispuesto en la presente Ley y su Reglamento;
 
-No cubrir las indemnizaciones por daños causados a usuarios y terceros, con motivo de la prestación del servicio;
+IV. No cubrir las indemnizaciones por daños causados a usuarios y terceros, con motivo de la prestación del servicio;
 
-Cuando se exhiba documentación apócrifa, alterada o se proporcionen informes o datos falsos a la Administración Pública;
+V. Cuando se exhiba documentación apócrifa, alterada o se proporcionen informes o datos falsos a la Administración Pública;
 
-Hacerse acreedor a infracciones calificadas como graves, en los términos del Reglamento;
+VI. Hacerse acreedor a infracciones calificadas como graves, en los términos del Reglamento;
 
 *REFORMADA, P.O. 29 DE ENERO DE 2025*
 
-Cuando se compruebe por la autoridad competente y en última instancia que el permisionario por sí mismo o a través de sus operadores o empleados ha cometido algún delito doloso estando en el ejercicio de sus labores relacionadas con la prestación del servicio público o privado de transporte en cualquiera de las modalidades previstas en la presente Ley. El Instituto podrá declarar la suspensión de la autorización o permiso, o de ambos, a solicitud de la autoridad investigadora, hasta en tanto se deslindan las responsabilidades por la autoridad competente, y
+VII. Cuando se compruebe por la autoridad competente y en última instancia que el permisionario por sí mismo o a través de sus operadores o empleados ha cometido algún delito doloso estando en el ejercicio de sus labores relacionadas con la prestación del servicio público o privado de transporte en cualquiera de las modalidades previstas en la presente Ley. El Instituto podrá declarar la suspensión de la autorización o permiso, o de ambos, a solicitud de la autoridad investigadora, hasta en tanto se deslindan las responsabilidades por la autoridad competente, y
 
-Las demás que se establezcan en la presente Ley y su Reglamento.
+VIII. Las demás que se establezcan en la presente Ley y su Reglamento.
 
 ###### Artículo 130 Bis.
 
@@ -3361,15 +3366,15 @@ Cualquier acto realizado en contravención a lo dispuesto en el párrafo anterio
 
 Quedarán desechadas las solicitudes de las personas interesadas para obtener alguna autorización del servicio de transporte cuando incurran en alguno de los siguientes supuestos:
 
-Cuando no cumplan con todos los requisitos establecidos en esta Ley, la convocatoria o la solicitud correspondiente para participar;
+I. Cuando no cumplan con todos los requisitos establecidos en esta Ley, la convocatoria o la solicitud correspondiente para participar;
 
-Cuando presenten documentación falsa o alterada o proporcione información falsa en la solicitud correspondiente;
+II. Cuando presenten documentación falsa o alterada o proporcione información falsa en la solicitud correspondiente;
 
-Cuando lo ordene una autoridad judicial o administrativa;
+III. Cuando lo ordene una autoridad judicial o administrativa;
 
-Cuando derivado del estudio y dictamen en el procedimiento del otorgamiento de la autorización del servicio de transporte correspondiente, se determine la improcedencia del otorgamiento, y
+IV. Cuando derivado del estudio y dictamen en el procedimiento del otorgamiento de la autorización del servicio de transporte correspondiente, se determine la improcedencia del otorgamiento, y
 
-Cuando pudiera derivarse un conflicto de interés.
+V. Cuando pudiera derivarse un conflicto de interés.
 
 ###### Artículo 130 Quáter.
 
@@ -3387,17 +3392,17 @@ La renovación no constituye derecho preexistente a favor de las personas conces
 
 Para que el Instituto esté en condiciones de renovar las autorizaciones del servicio de transporte, las personas titulares deberán cumplir con lo siguiente:
 
-Obtener una determinación positiva del Instituto, basada en un estudio técnico realizado por éste, que determine que se cumplieron las disposiciones establecidas en esta Ley, su Reglamento y demás disposiciones aplicables;
+I. Obtener una determinación positiva del Instituto, basada en un estudio técnico realizado por éste, que determine que se cumplieron las disposiciones establecidas en esta Ley, su Reglamento y demás disposiciones aplicables;
 
-Que la autorización del servicio de transporte se encuentre vigente;
+II. Que la autorización del servicio de transporte se encuentre vigente;
 
-Estar al corriente en el cumplimiento de sus obligaciones fiscales correspondientes conforme a la normativa aplicable;
+III. Estar al corriente en el cumplimiento de sus obligaciones fiscales correspondientes conforme a la normativa aplicable;
 
-Que se requiera la continuidad del servicio específico a determinación del Instituto;
+IV. Que se requiera la continuidad del servicio específico a determinación del Instituto;
 
-Que la persona concesionaria acepte expresamente las modificaciones de la autorización del servicio de transporte que se pretenda renovar, y
+V. Que la persona concesionaria acepte expresamente las modificaciones de la autorización del servicio de transporte que se pretenda renovar, y
 
-Para el caso de las concesiones se solicite dentro del plazo comprendido de seis meses antes de la fecha de su vencimiento y para el resto de las autorizaciones del servicio de transporte se solicite dentro del plazo comprendido de treinta días hábiles antes de su vencimiento.
+VI. Para el caso de las concesiones se solicite dentro del plazo comprendido de seis meses antes de la fecha de su vencimiento y para el resto de las autorizaciones del servicio de transporte se solicite dentro del plazo comprendido de treinta días hábiles antes de su vencimiento.
 
 #### Capítulo SEXTO · Del Funcionamiento del Sistema Integrado de Transporte de Quintana Roo
 
@@ -3437,67 +3442,67 @@ El Instituto realizará las acciones legales, administrativas, de fomento y de o
 
 Adicionalmente a las definiciones previstas en el artículo 5 de esta Ley, para efectos de este capítulo, se entenderá por:
 
-Autorizaciones del servicio de transporte del SITQROO: las concesiones, permisos, constancias, certificados y demás autorizaciones emitidas por el Instituto para la prestación del servicio de transporte de personas pasajeras en la modalidad SITQROO;
+I. Autorizaciones del servicio de transporte del SITQROO: las concesiones, permisos, constancias, certificados y demás autorizaciones emitidas por el Instituto para la prestación del servicio de transporte de personas pasajeras en la modalidad SITQROO;
 
-Carril preferente: Es la superficie de rodamiento delimitada físicamente y con señalización especifica, reservada únicamente a la circulación de vehículos destinados al transporte público de personas pasajeras o de servicios autorizados, quedando prohibida la circulación de vehículos particulares y de carga, salvo en los casos expresamente permitidos por la autoridad competente;
+II. Carril preferente: Es la superficie de rodamiento delimitada físicamente y con señalización especifica, reservada únicamente a la circulación de vehículos destinados al transporte público de personas pasajeras o de servicios autorizados, quedando prohibida la circulación de vehículos particulares y de carga, salvo en los casos expresamente permitidos por la autoridad competente;
 
-CECOM: Es la unidad administrativa denominada Centro de Control y Monitoreo que forma parte del Instituto y que permite el adecuado control, monitoreo y gestión de las unidades destinadas al servicio de transporte público de personas pasajeras y coadyuva a mantener la regularidad en el servicio, así como en las actividades de supervisión a cargo de las personas inspectoras del Instituto;
+III. CECOM: Es la unidad administrativa denominada Centro de Control y Monitoreo que forma parte del Instituto y que permite el adecuado control, monitoreo y gestión de las unidades destinadas al servicio de transporte público de personas pasajeras y coadyuva a mantener la regularidad en el servicio, así como en las actividades de supervisión a cargo de las personas inspectoras del Instituto;
 
-Centro de Población: Las áreas constituidas por las zonas urbanas y las que se reserven para su expansión;
+IV. Centro de Población: Las áreas constituidas por las zonas urbanas y las que se reserven para su expansión;
 
-Centro de Transferencia Modal: Espacio físico con infraestructura y equipamiento auxiliar de transporte, a cargo del Instituto, que sirve como punto para la conexión de las personas usuarias entre dos o más modos de transporte o dos o más rutas;
+V. Centro de Transferencia Modal: Espacio físico con infraestructura y equipamiento auxiliar de transporte, a cargo del Instituto, que sirve como punto para la conexión de las personas usuarias entre dos o más modos de transporte o dos o más rutas;
 
-Concesión del SITQROO: Acto administrativo que expide el Instituto, en virtud del cual una persona física o moral, previo cumplimiento de los trámites, requisitos y condiciones previstos en el presente Capítulo y/o el Reglamento de esta Ley, presta el Servicio Público de Transporte de Personas pasajeras, o un servicio auxiliar a aquél, como parte del Sistema Integrado de Transporte de Quintana Roo;
+VI. Concesión del SITQROO: Acto administrativo que expide el Instituto, en virtud del cual una persona física o moral, previo cumplimiento de los trámites, requisitos y condiciones previstos en el presente Capítulo y/o el Reglamento de esta Ley, presta el Servicio Público de Transporte de Personas pasajeras, o un servicio auxiliar a aquél, como parte del Sistema Integrado de Transporte de Quintana Roo;
 
-Persona concesionaria del SITQROO: Es la persona física o moral que cuenta con una concesión para prestar el Servicio Público de Transporte de Personas pasajeras o un Servicio Auxiliar y Conexo del Sistema Integrado de Transporte de Quintana Roo, en los términos y condiciones establecidos en el presente Capítulo, el Reglamento de la presente Ley, las demás disposiciones jurídicas aplicables y el propio título de concesión;
+VII. Persona concesionaria del SITQROO: Es la persona física o moral que cuenta con una concesión para prestar el Servicio Público de Transporte de Personas pasajeras o un Servicio Auxiliar y Conexo del Sistema Integrado de Transporte de Quintana Roo, en los términos y condiciones establecidos en el presente Capítulo, el Reglamento de la presente Ley, las demás disposiciones jurídicas aplicables y el propio título de concesión;
 
-Derrotero: La descripción de la ruta que especifica las vialidades por las cuales deberán circular los vehículos del servicio de transporte público de personas pasajeras, a excepción de la clasificación de taxi;
+VIII. Derrotero: La descripción de la ruta que especifica las vialidades por las cuales deberán circular los vehículos del servicio de transporte público de personas pasajeras, a excepción de la clasificación de taxi;
 
-Dispositivos electrónicos: La tecnología utilizada para el funcionamiento del sistema de control de acceso y la operatividad del vehículo, así como los sistemas de posicionamiento global, contadores de personas pasajeras y validadores, o los demás que se establezcan en la normativa correspondiente;
+IX. Dispositivos electrónicos: La tecnología utilizada para el funcionamiento del sistema de control de acceso y la operatividad del vehículo, así como los sistemas de posicionamiento global, contadores de personas pasajeras y validadores, o los demás que se establezcan en la normativa correspondiente;
 
-Especificaciones técnicas: Los parámetros a los que se encuentra sujeto el diseño, funcionalidad y uso, tanto de las vías como de los modos de transporte, con el objeto de garantizar la seguridad, salud e integridad de las personas usuarias y la prevención del riesgo, considerando las necesidades diferenciadas de los grupos en situación de vulnerabilidad;
+X. Especificaciones técnicas: Los parámetros a los que se encuentra sujeto el diseño, funcionalidad y uso, tanto de las vías como de los modos de transporte, con el objeto de garantizar la seguridad, salud e integridad de las personas usuarias y la prevención del riesgo, considerando las necesidades diferenciadas de los grupos en situación de vulnerabilidad;
 
-Ejes, rutas o cuencas: Vía pública, o conjunto de ellas, establecidas como tales por el Instituto, que fungen como infraestructura base del SITQROO, para la operación de redes integradas de transporte y que puede contar, según el caso, con carriles exclusivos o preferentes;
+XI. Ejes, rutas o cuencas: Vía pública, o conjunto de ellas, establecidas como tales por el Instituto, que fungen como infraestructura base del SITQROO, para la operación de redes integradas de transporte y que puede contar, según el caso, con carriles exclusivos o preferentes;
 
-Expediente individual: El registro de la información, datos y actos realizados por las personas operadoras del servicio de transporte, identificado con un número específico;
+XII. Expediente individual: El registro de la información, datos y actos realizados por las personas operadoras del servicio de transporte, identificado con un número específico;
 
-Kilometraje programado: La cantidad de kilómetros que determinará el Instituto semanalmente por ruta y vehículo, donde se prestará el servicio conforme a la concesión adherida al sistema;
+XIII. Kilometraje programado: La cantidad de kilómetros que determinará el Instituto semanalmente por ruta y vehículo, donde se prestará el servicio conforme a la concesión adherida al sistema;
 
-Kilómetros en ruta: La distancia recorrida por un vehículo de transporte público de personas pasajeras, adherido al sistema, durante su operación diaria dentro del derrotero, sin incluir las paradas o salidas desde o hacia el patio de encierro;
+XIV. Kilómetros en ruta: La distancia recorrida por un vehículo de transporte público de personas pasajeras, adherido al sistema, durante su operación diaria dentro del derrotero, sin incluir las paradas o salidas desde o hacia el patio de encierro;
 
-Kilómetros en vacío: La distancia recorrida por un vehículo de transporte público adherido al sistema, cuando está fuera de su ruta planificada o del derrotero, o no está prestando el servicio de transporte de personas pasajeras. Estos desplazamientos incluyen maniobras, salidas del patio de encierro, electrolinera, electroterminal y traslados que no forman parte de la ruta regular del vehículo;
+XV. Kilómetros en vacío: La distancia recorrida por un vehículo de transporte público adherido al sistema, cuando está fuera de su ruta planificada o del derrotero, o no está prestando el servicio de transporte de personas pasajeras. Estos desplazamientos incluyen maniobras, salidas del patio de encierro, electrolinera, electroterminal y traslados que no forman parte de la ruta regular del vehículo;
 
-Lineamientos operativos del SITQROO: Documento administrativo general técnico, que expide el Instituto, para regular la operación y funcionamiento de los componentes y elementos que integran el SITQROO;
+XVI. Lineamientos operativos del SITQROO: Documento administrativo general técnico, que expide el Instituto, para regular la operación y funcionamiento de los componentes y elementos que integran el SITQROO;
 
-Pago electrónico del servicio: Es aquel que se realiza como medio de acceso a las unidades del SITQROO, y se basa en el uso de medios y dispositivos electrónicos, emitidos u operados a través del Instituto, o por una persona concesionaria, y permiten la validación de acceso de las personas usuarias al vehículo del servicio público mediante el pago de la tarifa por el uso de los servicios de transporte;
+XVII. Pago electrónico del servicio: Es aquel que se realiza como medio de acceso a las unidades del SITQROO, y se basa en el uso de medios y dispositivos electrónicos, emitidos u operados a través del Instituto, o por una persona concesionaria, y permiten la validación de acceso de las personas usuarias al vehículo del servicio público mediante el pago de la tarifa por el uso de los servicios de transporte;
 
-Parque vehicular: El conjunto de vehículos destinados a prestar el servicio de transporte de personas pasajeras;
+XVIII. Parque vehicular: El conjunto de vehículos destinados a prestar el servicio de transporte de personas pasajeras;
 
-Patio de encierro: El espacio físico destinado al resguardo y mantenimiento de los vehículos para prestar el servicio de transporte;
+XIX. Patio de encierro: El espacio físico destinado al resguardo y mantenimiento de los vehículos para prestar el servicio de transporte;
 
-Permiso provisional: La autorización que emite la persona titular del Instituto a las personas concesionarias y prestadoras del servicio de transporte, para prestar el servicio de transporte público de personas pasajeras en forma temporal para satisfacer una necesidad de transporte eventual, emergente o extraordinaria;
+XX. Permiso provisional: La autorización que emite la persona titular del Instituto a las personas concesionarias y prestadoras del servicio de transporte, para prestar el servicio de transporte público de personas pasajeras en forma temporal para satisfacer una necesidad de transporte eventual, emergente o extraordinaria;
 
-Persona operadora: La persona física que conduce un vehículo que presta un servicio de transporte, y es responsable del vehículo y lo que ocurra en relación con él, desde el momento en que inicia la conducción hasta que concluye, en términos de lo establecido en esta Ley y demás legislación aplicable;
+XXI. Persona operadora: La persona física que conduce un vehículo que presta un servicio de transporte, y es responsable del vehículo y lo que ocurra en relación con él, desde el momento en que inicia la conducción hasta que concluye, en términos de lo establecido en esta Ley y demás legislación aplicable;
 
-Persona prestadora: La persona física o moral que cuenta con una autorización del servicio de transporte;
+XXII. Persona prestadora: La persona física o moral que cuenta con una autorización del servicio de transporte;
 
-Plan de operación: Documento administrativo de carácter general que expide el Instituto, en el que se establecen los horarios, orígenes, destinos, paradas, rutas, y, en su caso, traslados y estancias a las electrolineras o electroterminales, que deben cumplirse por las personas concesionarias y sus personas operadoras respecto de los vehículos autorizados en una concesión, para realizar la prestación del Servicio Público de Transporte de personas pasajeras en el SITQROO;
+XXIII. Plan de operación: Documento administrativo de carácter general que expide el Instituto, en el que se establecen los horarios, orígenes, destinos, paradas, rutas, y, en su caso, traslados y estancias a las electrolineras o electroterminales, que deben cumplirse por las personas concesionarias y sus personas operadoras respecto de los vehículos autorizados en una concesión, para realizar la prestación del Servicio Público de Transporte de personas pasajeras en el SITQROO;
 
-Ruta: El trayecto establecido del punto de salida al punto de llegada para el servicio de transporte público de personas pasajeras, a excepción de la clasificación de taxi;
+XXIV. Ruta: El trayecto establecido del punto de salida al punto de llegada para el servicio de transporte público de personas pasajeras, a excepción de la clasificación de taxi;
 
-SITQROO: Sistema Integrado de Transporte de Quintana Roo;
+XXV. SITQROO: Sistema Integrado de Transporte de Quintana Roo;
 
-Terminal: El lugar donde las empresas que prestan el servicio público de transporte de personas pasajeras, sujetas o no a itinerarios previamente establecidos, estacionan sus vehículos antes de iniciar o al terminar el recorrido de las rutas autorizadas;
+XXVI. Terminal: El lugar donde las empresas que prestan el servicio público de transporte de personas pasajeras, sujetas o no a itinerarios previamente establecidos, estacionan sus vehículos antes de iniciar o al terminar el recorrido de las rutas autorizadas;
 
-Transbordo: La acción de la persona usuaria, mediante la cual cambia de un vehículo de transporte a otro para llegar a su destino;
+XXVII. Transbordo: La acción de la persona usuaria, mediante la cual cambia de un vehículo de transporte a otro para llegar a su destino;
 
-Transporte: El medio físico a través del cual se realiza el traslado de personas;
+XXVIII. Transporte: El medio físico a través del cual se realiza el traslado de personas;
 
-Transporte público de personas pasajeras: El medio de traslado que se ofrece a una persona o para el público en general de forma continua, uniforme, regular, permanente e ininterrumpida y sujeto a horarios establecidos o criterios y herramientas de optimización, prestado mediante el otorgamiento de concesiones o excepcionalmente con permisos provisionales;
+XXIX. Transporte público de personas pasajeras: El medio de traslado que se ofrece a una persona o para el público en general de forma continua, uniforme, regular, permanente e ininterrumpida y sujeto a horarios establecidos o criterios y herramientas de optimización, prestado mediante el otorgamiento de concesiones o excepcionalmente con permisos provisionales;
 
-Vehículos: El medio de transporte terrestre utilizado para prestar el servicio de traslado de personas, y
+XXX. Vehículos: El medio de transporte terrestre utilizado para prestar el servicio de traslado de personas, y
 
-Validadores: Los dispositivos instalados en los vehículos de transporte público para el cobro de las tarifas a través de medios electrónicos.
+XXXI. Validadores: Los dispositivos instalados en los vehículos de transporte público para el cobro de las tarifas a través de medios electrónicos.
 
 ###### Artículo 133 Bis.
 
@@ -3505,13 +3510,13 @@ Validadores: Los dispositivos instalados en los vehículos de transporte públic
 
 El sistema operará, además de los principios de movilidad y seguridad vial previstos en el artículo 4 de la Ley General de Movilidad y Seguridad Vial, bajo los siguientes principios:
 
-Continuidad: el servicio de transporte público de personas pasajeras no puede ser interrumpido ni suspendido;
+I. Continuidad: el servicio de transporte público de personas pasajeras no puede ser interrumpido ni suspendido;
 
-Regularidad: debe garantizarse que el servicio de transporte público de personas pasajeras sea prestado en todo momento conforme a las disposiciones de esta Ley, los programas de operación que al efecto emita el Instituto y demás normativa aplicable;
+II. Regularidad: debe garantizarse que el servicio de transporte público de personas pasajeras sea prestado en todo momento conforme a las disposiciones de esta Ley, los programas de operación que al efecto emita el Instituto y demás normativa aplicable;
 
-Integración del servicio: se debe promover la integración de las diversas divisiones, subdivisiones y clasificaciones del servicio de transporte público de personas pasajeras, mediante la implementación de sistemas de transporte eficientes y potenciando la intermodalidad y conectividad entre ellos, física y tarifariamente, y
+III. Integración del servicio: se debe promover la integración de las diversas divisiones, subdivisiones y clasificaciones del servicio de transporte público de personas pasajeras, mediante la implementación de sistemas de transporte eficientes y potenciando la intermodalidad y conectividad entre ellos, física y tarifariamente, y
 
-Asequibilidad: procurar que el servicio de transporte público de personas pasajeras sea adecuado a las necesidades sociales y se reduzcan los costos y tiempos de traslado de las personas;
+IV. Asequibilidad: procurar que el servicio de transporte público de personas pasajeras sea adecuado a las necesidades sociales y se reduzcan los costos y tiempos de traslado de las personas;
 
 ###### Artículo 133 Ter.
 
@@ -3531,21 +3536,21 @@ En el supuesto de no aceptar la modificación a la ruta a que se refiere el pár
 
 Además de las obligaciones previstas en el artículo 117 de esta Ley, son obligaciones específicas de las personas concesionarias del servicio de transporte público de personas pasajeras adheridas al SITQROO, las siguientes:
 
-Realizar los trámites administrativos necesarios para darse de alta como fideicomisarios y adherirse al fideicomiso público para la operación financiera del sistema y permanecer en él hasta el término de la concesión;
+I. Realizar los trámites administrativos necesarios para darse de alta como fideicomisarios y adherirse al fideicomiso público para la operación financiera del sistema y permanecer en él hasta el término de la concesión;
 
-Permitir en el fideicomiso público para la operación financiera del sistema, la afectación de los bienes y derechos inherentes a la concesión, previa autorización por escrito del Instituto;
+II. Permitir en el fideicomiso público para la operación financiera del sistema, la afectación de los bienes y derechos inherentes a la concesión, previa autorización por escrito del Instituto;
 
-Aceptar las deducciones que aplique el Instituto derivado del incumplimiento de la Ley, de lo estipulado en la concesión, su renovación, modificación y anexos, el programa de operación y demás disposiciones legales y lineamientos aplicables;
+III. Aceptar las deducciones que aplique el Instituto derivado del incumplimiento de la Ley, de lo estipulado en la concesión, su renovación, modificación y anexos, el programa de operación y demás disposiciones legales y lineamientos aplicables;
 
-Utilizar en los vehículos destinados al servicio de transporte, la imagen institucional que determine el Instituto. La persona concesionaria será responsable de la alteración de la imagen institucional cuando por su culpa o negligencia haya sido alterada;
+IV. Utilizar en los vehículos destinados al servicio de transporte, la imagen institucional que determine el Instituto. La persona concesionaria será responsable de la alteración de la imagen institucional cuando por su culpa o negligencia haya sido alterada;
 
-Mantener los vehículos destinados al servicio concesionado, en los patios de encierro autorizados por el Instituto, cuando no se encuentren prestando el servicio;
+V. Mantener los vehículos destinados al servicio concesionado, en los patios de encierro autorizados por el Instituto, cuando no se encuentren prestando el servicio;
 
-Contar con patios de encierro y talleres, que estarán equipados con áreas administrativas para las personas operadoras, estacionamiento, limpieza de los vehículos y talleres de mantenimiento. El espacio de estos locales será proporcional al número de vehículos que se pretenda introducir a éstos, conforme a las disposiciones que el Instituto emita para tal efecto;
+VI. Contar con patios de encierro y talleres, que estarán equipados con áreas administrativas para las personas operadoras, estacionamiento, limpieza de los vehículos y talleres de mantenimiento. El espacio de estos locales será proporcional al número de vehículos que se pretenda introducir a éstos, conforme a las disposiciones que el Instituto emita para tal efecto;
 
-Cubrir en tiempo y forma las rutas que determine su concesión, en el entendido de que éstas podrán variar en función de la demanda de las personas usuarias, con base en la evaluación que realice el Instituto, y
+VII. Cubrir en tiempo y forma las rutas que determine su concesión, en el entendido de que éstas podrán variar en función de la demanda de las personas usuarias, con base en la evaluación que realice el Instituto, y
 
-Las demás que señalen esta Ley, la propia concesión, su renovación, modificación, anexos, el programa de operación y demás disposiciones legales y lineamientos aplicables.
+VIII. Las demás que señalen esta Ley, la propia concesión, su renovación, modificación, anexos, el programa de operación y demás disposiciones legales y lineamientos aplicables.
 
 ###### Artículo 133 Quinquies.
 
@@ -3553,15 +3558,15 @@ Las demás que señalen esta Ley, la propia concesión, su renovación, modifica
 
 Las personas operadoras del servicio de transporte público de personas pasajeras adheridas al SITQROO tendrán, además de las previstas en el artículo 117 Bis de esta Ley, las obligaciones siguientes:
 
-Tener en correcto funcionamiento los instrumentos, los componentes tecnológicos e informáticos que determine el Instituto;
+I. Tener en correcto funcionamiento los instrumentos, los componentes tecnológicos e informáticos que determine el Instituto;
 
-Respetar y hacer cumplir las tarifas respecto a las condiciones establecidas por el Instituto;
+II. Respetar y hacer cumplir las tarifas respecto a las condiciones establecidas por el Instituto;
 
-Cursar y acreditar las capacitaciones en los plazos establecidos que se les solicite;
+III. Cursar y acreditar las capacitaciones en los plazos establecidos que se les solicite;
 
-Cumplir con el Programa de Operación correspondiente, y
+IV. Cumplir con el Programa de Operación correspondiente, y
 
-Realizar la apertura y cierre de jornada laboral utilizando su identificación oficial emitida por el Instituto a través del validador en su vehículo asignado según la programación correspondiente.
+V. Realizar la apertura y cierre de jornada laboral utilizando su identificación oficial emitida por el Instituto a través del validador en su vehículo asignado según la programación correspondiente.
 
 ###### Artículo 133 Sexies.
 
@@ -3603,23 +3608,23 @@ Los Centros de Transferencia Modal deberán ser instalaciones planeadas y desarr
 
 El SITQROO deberá garantizar que los centros de transferencia modal cumplan con los siguientes criterios:
 
-Diseño universal, incluyente y accesible para todas las personas en igualdad de condiciones, bajo los criterios de pluriculturalidad y multilingüismo, con perspectiva de género;
+I. Diseño universal, incluyente y accesible para todas las personas en igualdad de condiciones, bajo los criterios de pluriculturalidad y multilingüismo, con perspectiva de género;
 
-Accesos en zonas seguras y áreas circundantes de calidad para los diferentes modos de transporte;
+II. Accesos en zonas seguras y áreas circundantes de calidad para los diferentes modos de transporte;
 
-Áreas de tránsito que faciliten a los vehículos de servicio de transporte público de personas pasajeras, el ascenso y descenso de todas las personas pasajeras de forma segura y eficiente, en igualdad de condiciones;
+III. Áreas de tránsito que faciliten a los vehículos de servicio de transporte público de personas pasajeras, el ascenso y descenso de todas las personas pasajeras de forma segura y eficiente, en igualdad de condiciones;
 
-Áreas que permitan la intermodalidad del servicio de transporte público de personas pasajeras con modos de transporte no motorizados;
+IV. Áreas que permitan la intermodalidad del servicio de transporte público de personas pasajeras con modos de transporte no motorizados;
 
-Servicios en red con nodos de cambio de servicio, a través de los cuales las personas usuarias puedan completar su ruta desde su origen hasta su destino, con coordinación tanto física como horaria de los servicios;
+V. Servicios en red con nodos de cambio de servicio, a través de los cuales las personas usuarias puedan completar su ruta desde su origen hasta su destino, con coordinación tanto física como horaria de los servicios;
 
-Intermodalidad y uso combinado de la bicicleta en trayectos urbanos e interurbanos;
+VI. Intermodalidad y uso combinado de la bicicleta en trayectos urbanos e interurbanos;
 
-Soluciones tecnológicas de información, como dispositivos móviles, que sirvan para transmitir a las personas usuarias información pertinente respecto del servicio;
+VII. Soluciones tecnológicas de información, como dispositivos móviles, que sirvan para transmitir a las personas usuarias información pertinente respecto del servicio;
 
-Información oportuna y señalización que oriente los movimientos de las personas usuarias, y
+VIII. Información oportuna y señalización que oriente los movimientos de las personas usuarias, y
 
-Servicios básicos para que la conexión se efectúe con seguridad y comodidad.
+IX. Servicios básicos para que la conexión se efectúe con seguridad y comodidad.
 
 ###### Artículo 133 Undecies.
 
@@ -3637,17 +3642,17 @@ Las personas prestadoras del servicio del ámbito público federal, los provenie
 
 Las personas que pretendan obtener concesiones para operar alguna ruta, eje o cuenca del SITQROO, deberán demostrar como mínimo:
 
-Contar con oficinas administrativas, áreas de taller, mantenimiento, estacionamiento y guarda de los vehículos, así como de servicios múltiples para los conductores;
+I. Contar con oficinas administrativas, áreas de taller, mantenimiento, estacionamiento y guarda de los vehículos, así como de servicios múltiples para los conductores;
 
-Tener una estructura organizacional con descripción de perfiles y puestos; los procedimientos de selección, capacitación de personal y supervisión del desempeño, soportados en el manual respectivo; programas de certificación de calidad conforme a las normas vigentes;
-
-*REFORMADA, P.O. 5 DE MARZO DE 2026*
-
-Contar con personas conductoras contratadas para prestar el servicio en las jornadas establecidas por la Ley Federal del Trabajo; en caso de que la modalidad amerite contar con los mismos;
+II. Tener una estructura organizacional con descripción de perfiles y puestos; los procedimientos de selección, capacitación de personal y supervisión del desempeño, soportados en el manual respectivo; programas de certificación de calidad conforme a las normas vigentes;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Que las personas conductoras cuenten con entrenamiento teórico-práctico para la conducción de vehículos en las rutas del SITQROO, y que cuenten con el tarjetón de persona conductora respectivo, en caso de que la modalidad amerite contar con los mismos.
+III. Contar con personas conductoras contratadas para prestar el servicio en las jornadas establecidas por la Ley Federal del Trabajo; en caso de que la modalidad amerite contar con los mismos;
+
+*REFORMADA, P.O. 5 DE MARZO DE 2026*
+
+IV. Que las personas conductoras cuenten con entrenamiento teórico-práctico para la conducción de vehículos en las rutas del SITQROO, y que cuenten con el tarjetón de persona conductora respectivo, en caso de que la modalidad amerite contar con los mismos.
 
 El cumplimiento de los requisitos anteriores, deberán ser acreditados y sometidos a aprobación del Instituto.
 
@@ -3669,13 +3674,13 @@ Las concesiones SITQROO serán otorgadas por el Instituto, de acuerdo con lo que
 
 El Instituto, de conformidad con lo previsto en esta Ley y su Reglamento, tendrá la facultad exclusiva de modificar las concesiones del SITQROO, otorgadas para la prestación del servicio de transporte conforme a lo siguiente:
 
-Podrá modificar cualquier punto, características o especificación de la concesión, renovación o anexos, incluidas las Condiciones Generales de Operación cuando las condiciones del servicio de transporte así lo requieran;
+I. Podrá modificar cualquier punto, características o especificación de la concesión, renovación o anexos, incluidas las Condiciones Generales de Operación cuando las condiciones del servicio de transporte así lo requieran;
 
-Podrán aumentar las rutas otorgadas en una concesión cuando se tenga aparejado un proceso de renovación de flota o cuando se aumenten como consecuencia de la disminución de rutas en otra concesión;
+II. Podrán aumentar las rutas otorgadas en una concesión cuando se tenga aparejado un proceso de renovación de flota o cuando se aumenten como consecuencia de la disminución de rutas en otra concesión;
 
-El monto determinado en la concesión para el pago por kilómetro podrá ser modificado en el caso de que se lleve un proceso de renovación de flota o ajustarse conforme a las condiciones y características particulares de cada persona concesionaria, con base en las variables que conforman el pago por kilómetro, y
+III. El monto determinado en la concesión para el pago por kilómetro podrá ser modificado en el caso de que se lleve un proceso de renovación de flota o ajustarse conforme a las condiciones y características particulares de cada persona concesionaria, con base en las variables que conforman el pago por kilómetro, y
 
-Las demás que establezcan esta Ley, la concesión y demás disposiciones legales y normativas aplicables.
+IV. Las demás que establezcan esta Ley, la concesión y demás disposiciones legales y normativas aplicables.
 
 ###### Artículo 136 Ter.
 
@@ -3683,11 +3688,11 @@ Las demás que establezcan esta Ley, la concesión y demás disposiciones legale
 
 Las concesiones podrán ser otorgadas de manera directa:
 
-Cuando la persona solicitante tenga una concesión, permiso o autorización que no forme parte del SITQROO y se le requiera adherirse a éste;
+I. Cuando la persona solicitante tenga una concesión, permiso o autorización que no forme parte del SITQROO y se le requiera adherirse a éste;
 
-Cuando, por las especificaciones técnicas, bienes y características del servicio, sólo pueda ser prestado por una persona, previo estudio de mercado en el que el Instituto determine que no existe otra persona que lo pueda obtener bajo las mismas determinaciones, y
+II. Cuando, por las especificaciones técnicas, bienes y características del servicio, sólo pueda ser prestado por una persona, previo estudio de mercado en el que el Instituto determine que no existe otra persona que lo pueda obtener bajo las mismas determinaciones, y
 
-Cuando la convocatoria sea declarada desierta por falta de personas interesadas en participar o estas no hayan cumplido con los requisitos establecidos en la convocatoria, las cuales serán consideradas como causa de desechamiento.
+III. Cuando la convocatoria sea declarada desierta por falta de personas interesadas en participar o estas no hayan cumplido con los requisitos establecidos en la convocatoria, las cuales serán consideradas como causa de desechamiento.
 
 ###### Artículo 137.
 
@@ -3775,13 +3780,13 @@ En caso de no cumplir con las obligaciones contenidas en la concesión adherida 
 
 El Instituto, determinará los conceptos mediante los cuales se aplicarán las deducciones, que podrán ser los siguientes:
 
-Condiciones del vehículo antes de la prestación del servicio;
+I. Condiciones del vehículo antes de la prestación del servicio;
 
-Contabilizando los incumplimientos o faltas por vehículo conforme a la gravedad de las faltas y a las deducciones correspondientes;
+II. Contabilizando los incumplimientos o faltas por vehículo conforme a la gravedad de las faltas y a las deducciones correspondientes;
 
-Incumplimiento a los indicadores de calidad en el servicio, y
+III. Incumplimiento a los indicadores de calidad en el servicio, y
 
-Incumplimiento a las obligaciones para prestar el servicio.
+IV. Incumplimiento a las obligaciones para prestar el servicio.
 
 ###### Artículo 140 Bis.
 
@@ -3789,9 +3794,9 @@ Incumplimiento a las obligaciones para prestar el servicio.
 
 La deducción por motivo de los incumplimientos o faltas de la persona concesionaria se realizará conforme a lo siguiente:
 
-Ajustando el monto del pago por kilómetro, según el costo asociado al incumplimiento del servicio concesionado, y
+I. Ajustando el monto del pago por kilómetro, según el costo asociado al incumplimiento del servicio concesionado, y
 
-Contabilizando los incumplimientos o faltas por vehículo conforme a la gravedad de las faltas y a las deducciones correspondientes.
+II. Contabilizando los incumplimientos o faltas por vehículo conforme a la gravedad de las faltas y a las deducciones correspondientes.
 
 Se establecerán criterios y costos unitarios aplicables por cada concepto de incumplimiento a los indicadores de calidad en los lineamientos del sistema y demás normatividad que resulte aplicable.
 
@@ -3817,11 +3822,11 @@ En caso de que la persona concesionaria comprobara de manera fehaciente algún e
 
 Las concesiones o permisos del SITQROO podrán renovarse por la vigencia que determine el Instituto, siempre y cuando no exceda del plazo por el que se otorgó la primera concesión, y se cumplan con los requisitos establecidos en esta Ley y demás disposiciones legales aplicables.
 
-(DEROGADA, P.O. 5 DE MARZO DE 2026)
+I. (DEROGADA, P.O. 5 DE MARZO DE 2026)
 
-(DEROGADA, P.O. 5 DE MARZO DE 2026)
+II. (DEROGADA, P.O. 5 DE MARZO DE 2026)
 
-(DEROGADA, P.O. 5 DE MARZO DE 2026)
+III. (DEROGADA, P.O. 5 DE MARZO DE 2026)
 
 ###### Artículo 141 Bis.
 
@@ -3829,13 +3834,13 @@ Las concesiones o permisos del SITQROO podrán renovarse por la vigencia que det
 
 El Instituto podrá solicitar a las personas concesionarias del servicio de transporte público de personas pasajeras su adhesión al sistema, en los Municipios con los que cuente con convenio de asunción de funciones, en los siguientes casos:
 
-Cuando del plan de expansión o cobertura del sistema se observe que la ruta, derrotero o territorio de operación de la concesión en el que se presta el servicio de transporte, en determinado espacio geográfico, deberá articularse a la red de transporte del Estado a través de cuencas o el método que el Instituto determine mediante acuerdo, para tales efectos;
+I. Cuando del plan de expansión o cobertura del sistema se observe que la ruta, derrotero o territorio de operación de la concesión en el que se presta el servicio de transporte, en determinado espacio geográfico, deberá articularse a la red de transporte del Estado a través de cuencas o el método que el Instituto determine mediante acuerdo, para tales efectos;
 
-Cuando a consideración del Instituto sea necesaria la adhesión al sistema para beneficio de las personas usuarias y la correcta prestación del servicio de transporte público de personas pasajeras en el Estado;
+II. Cuando a consideración del Instituto sea necesaria la adhesión al sistema para beneficio de las personas usuarias y la correcta prestación del servicio de transporte público de personas pasajeras en el Estado;
 
-Como condicionante para la renovación o cesión de derechos de la concesión, cuando el espacio geográfico donde se brinde el servicio pase a formar parte del sistema, y
+III. Como condicionante para la renovación o cesión de derechos de la concesión, cuando el espacio geográfico donde se brinde el servicio pase a formar parte del sistema, y
 
-Los demás casos que, conforme a las atribuciones del Instituto y a lo previsto en el Reglamento de la presente Ley, correspondan.
+IV. Los demás casos que, conforme a las atribuciones del Instituto y a lo previsto en el Reglamento de la presente Ley, correspondan.
 
 Para los casos de adhesión al sistema y atendiendo a la eficiencia del servicio de transporte público, previo a la adhesión, las personas concesionarias que se agrupen podrán ceder sus derechos de cada una de sus concesiones a una sola persona, acumulándose todos los derechos y obligaciones de las concesiones que formen parte de la agrupación en un solo y nuevo título de concesión adherido al sistema.
 
@@ -3845,15 +3850,15 @@ Para los casos de adhesión al sistema y atendiendo a la eficiencia del servicio
 
 Las concesiones adheridas al sistema contendrán cuando menos lo siguiente:
 
-El pago por kilómetro que el Instituto pagará a las personas concesionarias por cada kilómetro en ruta;
+I. El pago por kilómetro que el Instituto pagará a las personas concesionarias por cada kilómetro en ruta;
 
-Los conceptos que se consideraron para calcular el pago por kilómetro;
+II. Los conceptos que se consideraron para calcular el pago por kilómetro;
 
-El número máximo de kilómetros en vacío;
+III. El número máximo de kilómetros en vacío;
 
-Las deducciones por las cuales se restará en el pago por kilómetro en ruta, y
+IV. Las deducciones por las cuales se restará en el pago por kilómetro en ruta, y
 
-Las condiciones generales de operación que regirán la prestación del servicio.
+V. Las condiciones generales de operación que regirán la prestación del servicio.
 
 ###### Artículo 141 Quáter.
 
@@ -3905,31 +3910,31 @@ El CECOM deberá contar con un sistema de geolocalización, una plataforma de co
 
 Los datos mínimos que recabará y generará son:
 
-Los kilómetros recorridos por vehículo para realizar el pago a las personas concesionarias adheridas al sistema por kilómetros en ruta;
+I. Los kilómetros recorridos por vehículo para realizar el pago a las personas concesionarias adheridas al sistema por kilómetros en ruta;
 
-El recorrido de los vehículos;
+II. El recorrido de los vehículos;
 
-Los horarios de salida y llegada a los puntos de control;
+III. Los horarios de salida y llegada a los puntos de control;
 
-El ascenso y descenso de personas pasajeras por vehículo;
+IV. El ascenso y descenso de personas pasajeras por vehículo;
 
-Los retrasos o irregularidades en el servicio;
+V. Los retrasos o irregularidades en el servicio;
 
-Las omisiones en las obligaciones por parte de las personas operadoras, incluyendo certificaciones de rutas y derroteros;
+VI. Las omisiones en las obligaciones por parte de las personas operadoras, incluyendo certificaciones de rutas y derroteros;
 
-La oferta y la demanda en los diferentes modos de transporte que estén adheridos al SITQROO;
+VII. La oferta y la demanda en los diferentes modos de transporte que estén adheridos al SITQROO;
 
-Los costos sobre la prestación de los servicios de todos los modos de transporte público de personas pasajeras adheridas al SITQROO, con la finalidad de que el Instituto obtenga una visión integrada que permita su análisis, facilite la gestión de la movilidad, mejore el diseño de soluciones de movilidad sostenibles y eficientes, y aporte transparencia para el diseño de las políticas públicas en materia de transportes y movilidad;
+VIII. Los costos sobre la prestación de los servicios de todos los modos de transporte público de personas pasajeras adheridas al SITQROO, con la finalidad de que el Instituto obtenga una visión integrada que permita su análisis, facilite la gestión de la movilidad, mejore el diseño de soluciones de movilidad sostenibles y eficientes, y aporte transparencia para el diseño de las políticas públicas en materia de transportes y movilidad;
 
-La información adicional que requiera el Instituto para la operación del CECOM;
+IX. La información adicional que requiera el Instituto para la operación del CECOM;
 
-El estado de la carga y de la salud de la batería en el caso de vehículos eléctricos;
+X. El estado de la carga y de la salud de la batería en el caso de vehículos eléctricos;
 
-El estado de disponibilidad y funcionamiento de las electrolineras o electroterminales;
+XI. El estado de disponibilidad y funcionamiento de las electrolineras o electroterminales;
 
-El registro de incidencias o alertas generadas por la plataforma de gestión de flota, y
+XII. El registro de incidencias o alertas generadas por la plataforma de gestión de flota, y
 
-Los demás datos que se puedan obtener en combinación de los anteriores.
+XIII. Los demás datos que se puedan obtener en combinación de los anteriores.
 
 En caso de detectar alguna incidencia, el CECOM deberá seguir los procedimientos establecidos por el Instituto para tal efecto.
 
@@ -3951,47 +3956,47 @@ El Instituto podrá, asimismo, operar directamente los servicios auxiliares y co
 
 Los servicios auxiliares y conexos del SITQROO son:
 
-El sistema operativo para el cobro y recaudo;
+I. El sistema operativo para el cobro y recaudo;
 
-El sistema para el pago electrónico del servicio;
+II. El sistema para el pago electrónico del servicio;
 
-El centro de gestión y control de unidades;
+III. El centro de gestión y control de unidades;
 
-Los centros de transferencia modal;
+IV. Los centros de transferencia modal;
 
-Los centros de integración modal;
-
-*REFORMADA, P.O. 5 DE MARZO DE 2026*
-
-Los sitios, paraderos, patios de encierro, talleres, terminales, estaciones;
+V. Los centros de integración modal;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Los estacionamientos anexos a terminales;
+VI. Los sitios, paraderos, patios de encierro, talleres, terminales, estaciones;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Los centros de inspección vehicular;
+VII. Los estacionamientos anexos a terminales;
+
+*REFORMADA, P.O. 5 DE MARZO DE 2026*
+
+VIII. Los centros de inspección vehicular;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Los servicios de seguridad y mantenimiento de las instalaciones destinadas al servicio de transporte;
+IX. Los servicios de seguridad y mantenimiento de las instalaciones destinadas al servicio de transporte;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-El servicio de elaboración y comercialización de tarjetas electrónicas, boletos multimodales o multiviajes de transporte;
+X. El servicio de elaboración y comercialización de tarjetas electrónicas, boletos multimodales o multiviajes de transporte;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Las electrolineras o electroterminales;
+XI. Las electrolineras o electroterminales;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-La construcción, operación o administración de infraestructura para la movilidad, seguridad vial o transporte, y
+XII. La construcción, operación o administración de infraestructura para la movilidad, seguridad vial o transporte, y
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 5 DE MARZO DE 2026*
 
-Los demás que determine el Instituto o que señale el Reglamento de esta Ley.
+XIII. Los demás que determine el Instituto o que señale el Reglamento de esta Ley.
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 5 DE MARZO DE 2026*
 
@@ -4059,27 +4064,27 @@ El Consejo para la Movilidad, el Transporte y la Seguridad Vial de Quintana Roo 
 
 El Consejo tendrá las siguientes facultades y atribuciones:
 
-Opinar sobre los proyectos relacionados con la movilidad, seguridad vial y transporte público que el Instituto someta a su consideración;
+I. Opinar sobre los proyectos relacionados con la movilidad, seguridad vial y transporte público que el Instituto someta a su consideración;
 
-Emitir opiniones y formular propuestas y recomendaciones sobre la orientación, aplicación, seguimiento y evaluación de la política de movilidad, transporte y seguridad vial en el Estado y de sus programas;
+II. Emitir opiniones y formular propuestas y recomendaciones sobre la orientación, aplicación, seguimiento y evaluación de la política de movilidad, transporte y seguridad vial en el Estado y de sus programas;
 
-Realizar recomendaciones respecto al proyecto de presupuesto del Instituto del ejercicio fiscal que corresponda;
+III. Realizar recomendaciones respecto al proyecto de presupuesto del Instituto del ejercicio fiscal que corresponda;
 
-Conocer, analizar y emitir opiniones respecto del ejercicio del presupuesto del Instituto del año que corresponda;
+IV. Conocer, analizar y emitir opiniones respecto del ejercicio del presupuesto del Instituto del año que corresponda;
 
-Proponer los temas, estudios e indicadores de interés para el transporte de personas pasajeras en el Estado;
+V. Proponer los temas, estudios e indicadores de interés para el transporte de personas pasajeras en el Estado;
 
-Identificar las áreas de necesidad y proponer la creación de medios de transporte para estas;
+VI. Identificar las áreas de necesidad y proponer la creación de medios de transporte para estas;
 
-Opinar sobre los asuntos que la persona titular del Instituto o alguna de las personas integrantes someta a su consideración;
+VII. Opinar sobre los asuntos que la persona titular del Instituto o alguna de las personas integrantes someta a su consideración;
 
-Proponer la implementación de políticas, programas, estrategias y acciones para mejorar la organización y el funcionamiento del servicio de transporte de personas en todos sus ámbitos, aprovechando el desarrollo tecnológico y tomando en cuenta sus efectos en el medio ambiente;
+VIII. Proponer la implementación de políticas, programas, estrategias y acciones para mejorar la organización y el funcionamiento del servicio de transporte de personas en todos sus ámbitos, aprovechando el desarrollo tecnológico y tomando en cuenta sus efectos en el medio ambiente;
 
-Opinar sobre las tarifas del transporte público de personas pasajeras y formular propuestas o recomendaciones;
+IX. Opinar sobre las tarifas del transporte público de personas pasajeras y formular propuestas o recomendaciones;
 
-Generar estudios, dictámenes e instrumentos, que tengan como objeto mejorar la movilidad, el transporte y la seguridad vial en el Estado de Quintana Roo, y
+X. Generar estudios, dictámenes e instrumentos, que tengan como objeto mejorar la movilidad, el transporte y la seguridad vial en el Estado de Quintana Roo, y
 
-Las demás que establezcan esta Ley y las demás disposiciones aplicables.
+XI. Las demás que establezcan esta Ley y las demás disposiciones aplicables.
 
 Las facultades previstas en las fracciones anteriores no tendrán efectos vinculantes, sin embargo, la persona titular del Instituto podrá implementar todas aquellas acciones provenientes del ejercicio de las facultades del Consejo con el objeto de mejorar la movilidad, el transporte y la seguridad vial.
 
@@ -4089,21 +4094,21 @@ Las facultades previstas en las fracciones anteriores no tendrán efectos vincul
 
 El Consejo estará integrado por:
 
-La persona titular del Instituto, quien lo presidirá;
+I. La persona titular del Instituto, quien lo presidirá;
 
-La persona titular de la Secretaría de Finanzas y Planeación;
+II. La persona titular de la Secretaría de Finanzas y Planeación;
 
-Una persona representante de las personas concesionarias del SITQROO;
+III. Una persona representante de las personas concesionarias del SITQROO;
 
-Una persona representante del Gobierno Federal, en materia de movilidad;
+IV. Una persona representante del Gobierno Federal, en materia de movilidad;
 
-Una persona representante de la sociedad civil;
+V. Una persona representante de la sociedad civil;
 
-Una persona representante del sector estudiantil en el Estado de Quintana Roo;
+VI. Una persona representante del sector estudiantil en el Estado de Quintana Roo;
 
-Una persona representante de la Confederación Patronal de la República Mexicana con sede en el Estado de Quintana Roo, y
+VII. Una persona representante de la Confederación Patronal de la República Mexicana con sede en el Estado de Quintana Roo, y
 
-Una persona representante del sector financiero del Estado de Quintana Roo.
+VIII. Una persona representante del sector financiero del Estado de Quintana Roo.
 
 También formarán parte del Consejo las personas representantes de los gobiernos municipales que en términos del artículo 39 Bis de esta ley, hayan suscrito los convenios de coordinación con el Estado en términos de esta ley, en calidad (sic) invitados permanentes únicamente con voz.
 
@@ -4135,19 +4140,19 @@ Los sistemas informáticos o plataformas digitales deben considerarse en cualqui
 
 Entre los sistemas informáticos con los que contará el Instituto se encuentran:
 
-Sistema de control de personas pasajeras;
+I. Sistema de control de personas pasajeras;
 
-Plataforma de control y gestión de flota;
+II. Plataforma de control y gestión de flota;
 
-Sistema de recaudo de la tarifa;
+III. Sistema de recaudo de la tarifa;
 
-Sistema de geolocalización;
+IV. Sistema de geolocalización;
 
-Sistema de gestión de la batería, en el caso de vehículos eléctricos;
+V. Sistema de gestión de la batería, en el caso de vehículos eléctricos;
 
-Sistema de gestión de la infraestructura de carga, y
+VI. Sistema de gestión de la infraestructura de carga, y
 
-Las demás que determine el Instituto conforme a las necesidades y avances tecnológicos cuyo objeto sea fortalecer el SITQROO.
+VII. Las demás que determine el Instituto conforme a las necesidades y avances tecnológicos cuyo objeto sea fortalecer el SITQROO.
 
 ###### Artículo 147 Sexies.
 
@@ -4267,29 +4272,29 @@ Las solicitudes de autorización presentadas deberán acompañarse de la siguien
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Acta constitutiva de la persona moral que medie la contratación del servicio público o privado de transporte a través de plataformas tecnológicas o digitales;
+I. Acta constitutiva de la persona moral que medie la contratación del servicio público o privado de transporte a través de plataformas tecnológicas o digitales;
 
-Nombre e identificación del representante legal, así como poder donde consten sus facultades de representación;
+II. Nombre e identificación del representante legal, así como poder donde consten sus facultades de representación;
 
-Domicilio, teléfono y correo electrónico del representante legal;
+III. Domicilio, teléfono y correo electrónico del representante legal;
 
-Copia del Registro Federal de Contribuyentes;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 2023*
-
-Nombre y abreviatura de la plataforma tecnológica o digital operada o promovida por la persona moral que medie o difunda la contratación del servicio de transporte a través de plataformas digitales;
+IV. Copia del Registro Federal de Contribuyentes;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Contar con un domicilio legal en el Estado de Quintana Roo;
+V. Nombre y abreviatura de la plataforma tecnológica o digital operada o promovida por la persona moral que medie o difunda la contratación del servicio de transporte a través de plataformas digitales;
+
+*REFORMADA, P.O. 28 DE ABRIL DE 2023*
+
+VI. Contar con un domicilio legal en el Estado de Quintana Roo;
 
 *ADICIONADA, P.O. 28 DE ABRIL DE 2023*
 
-Haber cumplido con las obligaciones conforme a las leyes fiscales del Estado, y
+VII. Haber cumplido con las obligaciones conforme a las leyes fiscales del Estado, y
 
 *ADICIONADA, P.O. 28 DE ABRIL DE 2023*
 
-Las demás que señale el Reglamento.
+VIII. Las demás que señale el Reglamento.
 
 *REFORMADO, P.O. 28 DE ABRIL DE 2023*
 
@@ -4321,11 +4326,11 @@ Los vehículos que presten el servicio de transporte Privado de pasajeros median
 
 Las personas morales que medien o promuevan la contratación del Servicio de Transporte de Pasajeros a través de Plataformas Tecnológicas o Digitales deberán contar con al menos una de las siguientes autorizaciones expedidas por el Instituto:
 
-Pública.
+I. Pública.
 
-Privada.
+II. Privada.
 
-Pública y Privada.
+III. Pública y Privada.
 
 ###### Artículo 151.
 
@@ -4335,29 +4340,29 @@ Las personas morales que medien la contratación del servicio público o privado
 
 Las solicitudes de acreditación presentadas deberán contar con la documentación que compruebe que la persona conductora cumpla con los siguientes requisitos:
 
-Ser mayor de edad;
+I. Ser mayor de edad;
 
-No consumir sustancias psicotrópicas, estupefaciente u otras que produzcan efectos similares, conforme a lo establecido por el Reglamento;
+II. No consumir sustancias psicotrópicas, estupefaciente u otras que produzcan efectos similares, conforme a lo establecido por el Reglamento;
 
-Estar inscrito en los registros estatal y federal de contribuyentes;
+III. Estar inscrito en los registros estatal y federal de contribuyentes;
 
-Contar con licencia de conducir emitida por el Instituto de Movilidad del Estado para la persona conductora del vehículo mediante el cual se preste el servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales;
+IV. Contar con licencia de conducir emitida por el Instituto de Movilidad del Estado para la persona conductora del vehículo mediante el cual se preste el servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales;
 
-Estar registrado ante una persona moral que medie o promueva la contratación del servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales;
+V. Estar registrado ante una persona moral que medie o promueva la contratación del servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales;
 
-Ser propietario o poseedor legal del vehículo mediante el que se prestará el servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales, hecho que podrá comprobarse conforme a lo establecido por el Reglamento;
+VI. Ser propietario o poseedor legal del vehículo mediante el que se prestará el servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales, hecho que podrá comprobarse conforme a lo establecido por el Reglamento;
 
 El Instituto otorgará un solo permiso por persona propietaria o legítima poseedora del vehículo. Ninguna persona podrá tener más de un permiso por vehículo;
 
-Que el vehículo cumpla con los requisitos establecidos en la presente Ley y su reglamento;
+VII. Que el vehículo cumpla con los requisitos establecidos en la presente Ley y su reglamento;
 
-Contar con póliza de seguro vehicular de cobertura amplía en favor del pasajero y contra daños a terceros, conforme a lo establecido en el Reglamento de la presente ley;
+VIII. Contar con póliza de seguro vehicular de cobertura amplía en favor del pasajero y contra daños a terceros, conforme a lo establecido en el Reglamento de la presente ley;
 
 *NOTA: EL 16 DE MAYO DE 2024, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 111/2023, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN IX DEL PÁRRAFO SEGUNDO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 17 DE MAYO DE 2024 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
-PRESENTAR CARTA DE NO ANTECEDENTES PENALES, Y
+IX. PRESENTAR CARTA DE NO ANTECEDENTES PENALES, Y
 
-No estar inscrito Registro Público de Personas Agresoras Sexuales del Estado de Quintana Roo.
+X. No estar inscrito Registro Público de Personas Agresoras Sexuales del Estado de Quintana Roo.
 
 En caso de que el Instituto acredite en cualquier momento que una persona conductora no cumple o ha dejado de cumplir con los requisitos anteriores, podrá solicitar a la persona moral que medie la prestación del servicio de transporte público o privado de pasajeros contratado a través de plataformas Tecnológicas o Digitales que corresponda, que promueva en la plataforma en la que esté registrada que desactive la cuenta de la persona conductora hasta en tanto no cumpla con los requisitos establecidos en el presente artículo.
 
@@ -4367,11 +4372,11 @@ En caso de que el Instituto acredite en cualquier momento que una persona conduc
 
 Los procedimientos para la solicitud de autorizaciones o permisos previstas en el presente capítulo se sujetarán a lo previsto en esta Ley y su reglamento, y a lo siguiente:
 
-Los solicitantes contarán con cinco días hábiles siguientes a la presentación de la solicitud de registro para entregar la documentación correspondiente ante el Instituto;
+I. Los solicitantes contarán con cinco días hábiles siguientes a la presentación de la solicitud de registro para entregar la documentación correspondiente ante el Instituto;
 
-En caso de que el Instituto observe irregularidades en la entrega de la documentación, prevendrá a los solicitantes para que subsanen las irregularidades durante los cinco días hábiles siguientes a la fecha de notificación, y
+II. En caso de que el Instituto observe irregularidades en la entrega de la documentación, prevendrá a los solicitantes para que subsanen las irregularidades durante los cinco días hábiles siguientes a la fecha de notificación, y
 
-Lo demás que establezca el Reglamento.
+III. Lo demás que establezca el Reglamento.
 
 El Instituto verificará la veracidad de los documentos entregados y determinará la viabilidad de la solicitud.
 
@@ -4401,51 +4406,51 @@ El otorgamiento de las autorizaciones y permisos, así como la realización de l
 
 Las personas morales que medien o promuevan la contratación del servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales tendrán las siguientes obligaciones:
 
-Tener una política clara de no discriminación de usuarios y conductores que utilicen el servicio;
+I. Tener una política clara de no discriminación de usuarios y conductores que utilicen el servicio;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Entregar al Instituto, de manera trimestral, dentro de los quince días hábiles siguientes a la terminación del respectivo trimestre, una lista que contenga el nombre de los conductores registrados durante ese periodo, así como una lista de los vehículos utilizados para prestar el servicio público o privado de transporte de pasajeros a través de las plataformas tecnológicas o digitales conforme a lo que disponga el Instituto en la autorización correspondiente;
+II. Entregar al Instituto, de manera trimestral, dentro de los quince días hábiles siguientes a la terminación del respectivo trimestre, una lista que contenga el nombre de los conductores registrados durante ese periodo, así como una lista de los vehículos utilizados para prestar el servicio público o privado de transporte de pasajeros a través de las plataformas tecnológicas o digitales conforme a lo que disponga el Instituto en la autorización correspondiente;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Acreditar que los conductores inscritos cuenten con la capacitación correspondiente en materia de protocolos de actuación y seguridad que el Instituto señale, conforme a lo establecido en la presente Ley, especialmente en materia de igualdad de género;
+III. Acreditar que los conductores inscritos cuenten con la capacitación correspondiente en materia de protocolos de actuación y seguridad que el Instituto señale, conforme a lo establecido en la presente Ley, especialmente en materia de igualdad de género;
 
-Coadyuvar con las autoridades de seguridad pública y otras competentes para la detención de probables responsables de la comisión de hechos delictivos, y proporcionar oportunamente la información que le sea solicitada conforme a la normatividad aplicable;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 2023*
-
-Determinar las pruebas y estudios que deban realizar los conductores para poder ofrecer servicios públicos y privados de transporte a través de plataformas tecnológicas o digitales;
+IV. Coadyuvar con las autoridades de seguridad pública y otras competentes para la detención de probables responsables de la comisión de hechos delictivos, y proporcionar oportunamente la información que le sea solicitada conforme a la normatividad aplicable;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Colocar equipos de geolocalización tipo GPS fijos en cada vehículo que preste el servicio, botones de pánico físicos o digitales y cámaras de video y grabación de voz en las unidades registradas, por razones de seguridad. Lo anterior, con apego a la normatividad en materia de Protección de Datos Personales;
-
-Fungir como responsable subsidiario ante la comisión de infracciones por parte de los permisionarios, y
+V. Determinar las pruebas y estudios que deban realizar los conductores para poder ofrecer servicios públicos y privados de transporte a través de plataformas tecnológicas o digitales;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Garantizar que las personas conductoras que usen sus plataformas tecnológicas o digitales cuenten con el permiso o concesión emitido a su nombre por el instituto;
+VI. Colocar equipos de geolocalización tipo GPS fijos en cada vehículo que preste el servicio, botones de pánico físicos o digitales y cámaras de video y grabación de voz en las unidades registradas, por razones de seguridad. Lo anterior, con apego a la normatividad en materia de Protección de Datos Personales;
+
+VII. Fungir como responsable subsidiario ante la comisión de infracciones por parte de los permisionarios, y
+
+*REFORMADA, P.O. 28 DE ABRIL DE 2023*
+
+VIII. Garantizar que las personas conductoras que usen sus plataformas tecnológicas o digitales cuenten con el permiso o concesión emitido a su nombre por el instituto;
 
 *ADICIONADA, P.O. 28 DE ABRIL DE 2023*
 
-Entregar mensualmente al Instituto la data en materia de movilidad generada por la prestación del servicio en términos del reglamento de la presente Ley;
+IX. Entregar mensualmente al Instituto la data en materia de movilidad generada por la prestación del servicio en términos del reglamento de la presente Ley;
 
 *ADICIONADA, P.O. 28 DE ABRIL DE 2023*
 
-Cerciorarse de que los vehículos mediante los cuales opere la plataforma tecnológica o digital tengan código QR, equipos de geolocalización tipo GPS, botones de pánico físicos o digitales y cámaras de video y grabación de voz en las unidades registradas, sin perjuicio de ofrecer estas medidas de seguridad en la plataforma tecnológica o digital, por razones de seguridad del usuario del servicio. Lo anterior, con apego a la normatividad en materia de Protección de Datos Personales;
+X. Cerciorarse de que los vehículos mediante los cuales opere la plataforma tecnológica o digital tengan código QR, equipos de geolocalización tipo GPS, botones de pánico físicos o digitales y cámaras de video y grabación de voz en las unidades registradas, sin perjuicio de ofrecer estas medidas de seguridad en la plataforma tecnológica o digital, por razones de seguridad del usuario del servicio. Lo anterior, con apego a la normatividad en materia de Protección de Datos Personales;
 
 *ADICIONADA, P.O. 28 DE ABRIL DE 2023*
 
-Colaborar con el Instituto para la capacitación de los conductores que presten el servicio público o privado transporte a través de plataformas tecnológicas o digitales, respecto a la prevención y erradicación del acoso sexual y todas las formas de violencia de género en el servicio de traslado que prestan;
+XI. Colaborar con el Instituto para la capacitación de los conductores que presten el servicio público o privado transporte a través de plataformas tecnológicas o digitales, respecto a la prevención y erradicación del acoso sexual y todas las formas de violencia de género en el servicio de traslado que prestan;
 
 *ADICIONADA, P.O. 28 DE ABRIL DE 2023*
 
-Promover el registro de usuarias y vehículos ante el Instituto para el uso exclusivo de mujeres, y
+XII. Promover el registro de usuarias y vehículos ante el Instituto para el uso exclusivo de mujeres, y
 
 *ADICIONADA [N. DE E. REUBICADA ANTES FRACCIÓN VIII], P.O. 28 DE ABRIL DE 2023*
 
-Cumplir con las disposiciones fiscales y demás normatividad aplicable.
+XIII. Cumplir con las disposiciones fiscales y demás normatividad aplicable.
 
 ###### Artículo 157.
 
@@ -4455,43 +4460,43 @@ Los conductores de vehículos mediante los que se preste el servicio público o 
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Contar y portar durante la prestación del servicio, el documento permiso o en su caso la revista vehicular vigente expedido por el Instituto;
+I. Contar y portar durante la prestación del servicio, el documento permiso o en su caso la revista vehicular vigente expedido por el Instituto;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Portar, durante la prestación del servicio, la licencia de conducir expedida por el Instituto, así como la tarjeta de circulación y el código QR, que le proporcione la persona moral que medie la prestación del servicio a través de plataformas tecnológicas o digitales;
+II. Portar, durante la prestación del servicio, la licencia de conducir expedida por el Instituto, así como la tarjeta de circulación y el código QR, que le proporcione la persona moral que medie la prestación del servicio a través de plataformas tecnológicas o digitales;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Portar documento físico expedido por la persona moral autorizada para prestar servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales;
+III. Portar documento físico expedido por la persona moral autorizada para prestar servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-No prestar el servicio bajo la influencia de alcohol o sustancias psicotrópicas, estupefacientes o que produzcan efectos similares, conforme a lo establecido por el Reglamento;
+IV. No prestar el servicio bajo la influencia de alcohol o sustancias psicotrópicas, estupefacientes o que produzcan efectos similares, conforme a lo establecido por el Reglamento;
 
-Prestar el servicio de conformidad con la tarifa, la ruta y demás términos y condiciones del contrato, así como las demás disposiciones contenidas en la presente Ley;
+V. Prestar el servicio de conformidad con la tarifa, la ruta y demás términos y condiciones del contrato, así como las demás disposiciones contenidas en la presente Ley;
 
-Someterse a los exámenes e inspecciones que requiera el Instituto para verificar el cumplimiento de la presente Ley y la normatividad aplicable;
-
-*REFORMADA, P.O. 28 DE ABRIL DE 2023*
-
-Realizar el cobro del servicio a través de los medios de pago que al efecto se establezcan en la plataforma tecnológica o digital;
+VI. Someterse a los exámenes e inspecciones que requiera el Instituto para verificar el cumplimiento de la presente Ley y la normatividad aplicable;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-No integrar base, sitio o similares, ni subarrendar el vehículo;
+VII. Realizar el cobro del servicio a través de los medios de pago que al efecto se establezcan en la plataforma tecnológica o digital;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Portar copia de la póliza del seguro vehicular vigente de cobertura amplia a favor del pasajero y contra daños a terceros, conforme a lo establecido por el Reglamento.
+VIII. No integrar base, sitio o similares, ni subarrendar el vehículo;
+
+*REFORMADA, P.O. 28 DE ABRIL DE 2023*
+
+IX. Portar copia de la póliza del seguro vehicular vigente de cobertura amplia a favor del pasajero y contra daños a terceros, conforme a lo establecido por el Reglamento.
 
 En caso de incumplir con lo establecido en el párrafo anterior, la persona moral que medie o promueva la contratación del servicio público o privado de transporte de pasajeros mediante plataformas tecnológicas o digitales será responsable solidario respecto a la falta de vigencia de la póliza de seguro de cobertura amplia;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Acreditar la relación legal con la persona moral que medie o promueva la contratación a través de plataformas tecnológicas o digitales, y
+X. Acreditar la relación legal con la persona moral que medie o promueva la contratación a través de plataformas tecnológicas o digitales, y
 
-Las demás que se establezcan en el Reglamento de la presente Ley.
+XI. Las demás que se establezcan en el Reglamento de la presente Ley.
 
 ###### Artículo 158.
 
@@ -4529,15 +4534,15 @@ Para efectos de la presente Ley, se considerarán plataformas tecnológicas o di
 
 Las plataformas tecnológicas o digitales permitirán al usuario conocer la siguiente información:
 
-Nombre del conductor;
+I. Nombre del conductor;
 
-Imagen digital que permita visualizar claramente el rostro del conductor;
+II. Imagen digital que permita visualizar claramente el rostro del conductor;
 
-Modelo, placas y color del vehículo, y
+III. Modelo, placas y color del vehículo, y
 
 *REFORMADA, P.O. 12 DE JULIO DE 2018*
 
-Tarifa estimada para el trayecto seleccionado. En caso de que la plataforma tecnológica o digital cuente con variaciones de la tarifa sujetas a la oferta y demanda, se deberá especificar claramente el valor por el que se multiplicará la tarifa ordinaria, así como el tiempo estimado para que la plataforma tecnológica o digital ofrezca precios ordinarios.
+IV. Tarifa estimada para el trayecto seleccionado. En caso de que la plataforma tecnológica o digital cuente con variaciones de la tarifa sujetas a la oferta y demanda, se deberá especificar claramente el valor por el que se multiplicará la tarifa ordinaria, así como el tiempo estimado para que la plataforma tecnológica o digital ofrezca precios ordinarios.
 
 *REFORMADO, P.O. 28 DE ABRIL DE 2023*
 
@@ -4567,13 +4572,13 @@ Las plataformas tecnológicas o digitales únicamente podrán generar cargos a l
 
 El vehículo que se utilice para prestar el servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales deberá cumplir con los siguientes requisitos:
 
-Que su año modelo o de fabricación o ejercicio automotriz no sea anterior a cinco años. En caso de vehículos que utilicen energías eléctricas o energías limpias, este terminó será de diez años;
+I. Que su año modelo o de fabricación o ejercicio automotriz no sea anterior a cinco años. En caso de vehículos que utilicen energías eléctricas o energías limpias, este terminó será de diez años;
 
-Que desde su fabricación tenga un máximo de ocho plazas, incluyendo al conductor, mínimo cuatro puertas, cinturones de seguridad en condiciones de uso para todos los pasajeros, bolsas de aire delanteras, aire acondicionado y equipo de sonido;
+II. Que desde su fabricación tenga un máximo de ocho plazas, incluyendo al conductor, mínimo cuatro puertas, cinturones de seguridad en condiciones de uso para todos los pasajeros, bolsas de aire delanteras, aire acondicionado y equipo de sonido;
 
-Estar al corriente en el pago de sus obligaciones fiscales y cumplir con las demás disposiciones de carácter legal o administrativo que le resulten aplicables, y
+III. Estar al corriente en el pago de sus obligaciones fiscales y cumplir con las demás disposiciones de carácter legal o administrativo que le resulten aplicables, y
 
-Cumplir con las condiciones físicas y mecánicas idóneas para la prestación del servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales de conformidad con lo establecido por la presente Ley y su Reglamento.
+IV. Cumplir con las condiciones físicas y mecánicas idóneas para la prestación del servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales de conformidad con lo establecido por la presente Ley y su Reglamento.
 
 El vehículo que se utilice para prestar el Servicio Privado de Transporte de pasajeros a través de plataformas tecnológicas o digitales no podrá ser subarrendado.
 
@@ -4593,21 +4598,21 @@ Las personas morales autorizadas que medien o promuevan la contratación del ser
 
 Las autorizaciones y los permisos otorgados conforme al presente capítulo se extinguen por las siguientes causas:
 
-La expiración del plazo o de la prórroga que en su caso se hubiere otorgado;
+I. La expiración del plazo o de la prórroga que en su caso se hubiere otorgado;
 
-Extinción, disolución, liquidación, quiebra o concurso de la persona moral titular de la autorización o muerte del titular del permiso;
+II. Extinción, disolución, liquidación, quiebra o concurso de la persona moral titular de la autorización o muerte del titular del permiso;
 
-Renuncia del titular, admitida por el Instituto;
+III. Renuncia del titular, admitida por el Instituto;
 
-Transmisión del derecho, sin autorización del Instituto;
+IV. Transmisión del derecho, sin autorización del Instituto;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-La omisión del pago de las contribuciones relacionadas con las autorizaciones y permisos;
+V. La omisión del pago de las contribuciones relacionadas con las autorizaciones y permisos;
 
-Revocación, y
+VI. Revocación, y
 
-Las demás que se deriven de la presente Ley y/o que se establezcan en su Reglamento.
+VII. Las demás que se deriven de la presente Ley y/o que se establezcan en su Reglamento.
 
 ###### Artículo 166.
 
@@ -4617,15 +4622,15 @@ Son causas de revocación de las autorizaciones y permisos:
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Que el titular de la autorización o el permiso se haga acreedor a cualquier infracción calificada como grave, de conformidad con la presente Ley y su Reglamento;
+I. Que el titular de la autorización o el permiso se haga acreedor a cualquier infracción calificada como grave, de conformidad con la presente Ley y su Reglamento;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-Cuando se compruebe por la autoridad competente y en última instancia que la plataforma tecnológica o digital o el vehículo que se utilice para prestar el servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales, ha sido instrumento para la comisión de algún delito, por el titular de la autorización, concesión o permiso, algún miembro operador, conductor o participe de la autorización o permiso;
+II. Cuando se compruebe por la autoridad competente y en última instancia que la plataforma tecnológica o digital o el vehículo que se utilice para prestar el servicio público o privado de transporte de pasajeros a través de plataformas tecnológicas o digitales, ha sido instrumento para la comisión de algún delito, por el titular de la autorización, concesión o permiso, algún miembro operador, conductor o participe de la autorización o permiso;
 
-Por utilidad pública, y
+III. Por utilidad pública, y
 
-Las demás que establezca la presente Ley y su Reglamento.
+IV. Las demás que establezca la presente Ley y su Reglamento.
 
 *REFORMADO, P.O. 28 DE ABRIL DE 2023*
 
@@ -4709,11 +4714,11 @@ Asimismo, el Instituto acreditará a las instituciones públicas y/o personas f�
 
 Las licencias o permisos para conducir se extinguen por las siguientes causas:
 
-Suspensión o cancelación;
+I. Suspensión o cancelación;
 
-Expiración del plazo por el que fue otorgada, y
+II. Expiración del plazo por el que fue otorgada, y
 
-Las demás previstas en la presente Ley y su Reglamento.
+III. Las demás previstas en la presente Ley y su Reglamento.
 
 ###### Artículo 175.
 
@@ -4723,43 +4728,43 @@ El Instituto está facultado para cancelar de forma definitiva las licencias o p
 
 *REFORMADO, P.O. 15 DE DICIEMBRE DE 2023*
 
-Cuando sea de uso particular y el titular sea sancionado por cuarta ocasión por conducir un vehículo en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas, lo cual podrá ser verificado a través de la Plataforma Estatal de Infracciones que para el efecto disponga el Instituto;
+I. Cuando sea de uso particular y el titular sea sancionado por cuarta ocasión por conducir un vehículo en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas, lo cual podrá ser verificado a través de la Plataforma Estatal de Infracciones que para el efecto disponga el Instituto;
 
-(DEROGADA, P.O. 15 DE DICIEMBRE DE 2023).
+II. (DEROGADA, P.O. 15 DE DICIEMBRE DE 2023).
 
-(DEROGADA, P.O. 15 DE DICIEMBRE DE 2023)
-
-*REFORMADO, P.O. 15 DE DICIEMBRE DE 2023*
-
-Cuando al titular se le sancione en dos ocasiones con la suspensión del permiso o la licencia de conducir, en cuyo caso la tercera suspensión devendrá en cancelación;
+III. (DEROGADA, P.O. 15 DE DICIEMBRE DE 2023)
 
 *REFORMADO, P.O. 15 DE DICIEMBRE DE 2023*
 
-Cuando se compruebe que la información proporcionada para su otorgamiento sea falsa, o bien que alguno de los documentos presentados es falso o alterado, en cuyo caso se dará vista a la autoridad competente;
+IV. Cuando al titular se le sancione en dos ocasiones con la suspensión del permiso o la licencia de conducir, en cuyo caso la tercera suspensión devendrá en cancelación;
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2023*
+
+V. Cuando se compruebe que la información proporcionada para su otorgamiento sea falsa, o bien que alguno de los documentos presentados es falso o alterado, en cuyo caso se dará vista a la autoridad competente;
 
 *ADICIONADA, P.O. 15 DICIEMBRE DE 2023*
 
-Por resolución administrativa o judicial;
+VI. Por resolución administrativa o judicial;
 
 *ADICIONADA, P.O. 29 DE ENERO DE 2025*
 
-Cuando se compruebe por la autoridad competente y en última instancia que la persona titular ha cometido algún delito doloso estando en el ejercicio de sus labores relacionadas con la prestación del servicio público o privado de transporte en cualquiera de las modalidades previstas en la presente Ley;
+VI Bis. Cuando se compruebe por la autoridad competente y en última instancia que la persona titular ha cometido algún delito doloso estando en el ejercicio de sus labores relacionadas con la prestación del servicio público o privado de transporte en cualquiera de las modalidades previstas en la presente Ley;
 
 *ADICIONADA, P.O. 15 DICIEMBRE DE 2023*
 
-Cuando el titular sea permisionario o concesionario, operador, empleado o persona relacionada con la prestación del servicio público de transporte e incurran en la alteración de la tarifa autorizada por el Instituto;
+VII. Cuando el titular sea permisionario o concesionario, operador, empleado o persona relacionada con la prestación del servicio público de transporte e incurran en la alteración de la tarifa autorizada por el Instituto;
 
 *ADICIONADA, P.O. 15 DICIEMBRE DE 2023*
 
-Cuando cualquier conductor preste el servicio público o privado de transporte sin contar con la concesión o permiso correspondiente;
+VIII. Cuando cualquier conductor preste el servicio público o privado de transporte sin contar con la concesión o permiso correspondiente;
 
 *ADICIONADA, P.O. 15 DICIEMBRE DE 2023*
 
-Cuando el titular sea permisionario o concesionario, operador, empleado o persona relacionada con la prestación del servicio público o privado de transporte que, al estar en servicio, conduzca, por segunda ocasión, en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas, y
+IX. Cuando el titular sea permisionario o concesionario, operador, empleado o persona relacionada con la prestación del servicio público o privado de transporte que, al estar en servicio, conduzca, por segunda ocasión, en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas, y
 
 *ADICIONADA, P.O. 15 DICIEMBRE DE 2023*
 
-Cuando se compruebe por autoridad competente y en última instancia que la persona titular abandonó injustificadamente el lugar de un hecho de tránsito en el que esté involucrado.
+X. Cuando se compruebe por autoridad competente y en última instancia que la persona titular abandonó injustificadamente el lugar de un hecho de tránsito en el que esté involucrado.
 
 ###### Artículo 176.
 
@@ -4767,25 +4772,25 @@ Cuando se compruebe por autoridad competente y en última instancia que la perso
 
 El Instituto podrá suspender en forma temporal las licencias o permisos para conducir, por un término de un año a cinco años, en los siguientes casos:
 
-Por un año, cuando sea de uso particular y el titular sea sancionado por primera ocasión por conducir un vehículo en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas, quedando obligado el infractor a someterse a un tratamiento de combate a las adicciones que determine su rehabilitación en una institución especializada pública o privada que al efecto el Instituto señale;
+I. Por un año, cuando sea de uso particular y el titular sea sancionado por primera ocasión por conducir un vehículo en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas, quedando obligado el infractor a someterse a un tratamiento de combate a las adicciones que determine su rehabilitación en una institución especializada pública o privada que al efecto el Instituto señale;
 
-Por un año, si en un periodo de un año el conductor acumula tres infracciones a la presente Ley o sus reglamentos, así como a los reglamentos de tránsito municipales que correspondan;
+II. Por un año, si en un periodo de un año el conductor acumula tres infracciones a la presente Ley o sus reglamentos, así como a los reglamentos de tránsito municipales que correspondan;
 
-Por un año, cuando el titular sea permisionario o concesionario, operador, empleado o persona relacionada con la prestación del servicio público o privado de transporte que, al estar en servicio, conduzca por primera ocasión, en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas, quedando obligado el infractor a someterse a un tratamiento de combate a las adicciones que determine su rehabilitación en una institución especializada pública o privada, que al efecto el Instituto señale;
+III. Por un año, cuando el titular sea permisionario o concesionario, operador, empleado o persona relacionada con la prestación del servicio público o privado de transporte que, al estar en servicio, conduzca por primera ocasión, en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas, quedando obligado el infractor a someterse a un tratamiento de combate a las adicciones que determine su rehabilitación en una institución especializada pública o privada, que al efecto el Instituto señale;
 
-Por dos años, cuando sea de uso particular y el titular sea sancionado por segunda ocasión por conducir un vehículo en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas, lo cual podrá ser verificado a través de la Plataforma Estatal de Infracciones que para el efecto disponga el Instituto; quedando obligado el infractor a someterse a un tratamiento de combate a las adicciones que determine su rehabilitación en una institución especializada pública o privada, que al efecto el Instituto señale;
+IV. Por dos años, cuando sea de uso particular y el titular sea sancionado por segunda ocasión por conducir un vehículo en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas, lo cual podrá ser verificado a través de la Plataforma Estatal de Infracciones que para el efecto disponga el Instituto; quedando obligado el infractor a someterse a un tratamiento de combate a las adicciones que determine su rehabilitación en una institución especializada pública o privada, que al efecto el Instituto señale;
 
-Por dos años, cuando por resolución que haya causado estado, dictada por autoridad competente, se determine que el titular de la misma, al conducir un vehículo, haya causado algún daño a terceros o a sus bienes sin resarcirlo;
-
-*ADICIONADA, P.O. 29 DE ENERO DE 2025*
-
-Por tres años cuando se compruebe por resolución que haya causado estado, dictada por la autoridad competente, que la persona titular, estando en el ejercicio de sus labores relacionadas con la prestación del servicio público o privado de transporte en cualquiera de las modalidades previstas en esta Ley, dolosamente destruya o deteriore una cosa ajena o propia, en perjuicio de otro;
+V. Por dos años, cuando por resolución que haya causado estado, dictada por autoridad competente, se determine que el titular de la misma, al conducir un vehículo, haya causado algún daño a terceros o a sus bienes sin resarcirlo;
 
 *ADICIONADA, P.O. 29 DE ENERO DE 2025*
 
-Por tres años cuando se compruebe por resolución que haya causado estado, dictada por la autoridad competente, que la persona titular, de cualquier modo, dañe, altere o destruya algún medio de transporte del servicio público o privado en cualquiera de las modalidades previstas en esta Ley, y
+V Bis. Por tres años cuando se compruebe por resolución que haya causado estado, dictada por la autoridad competente, que la persona titular, estando en el ejercicio de sus labores relacionadas con la prestación del servicio público o privado de transporte en cualquiera de las modalidades previstas en esta Ley, dolosamente destruya o deteriore una cosa ajena o propia, en perjuicio de otro;
 
-Por cinco años, cuando sea de uso particular y el titular sea sancionado por tercera ocasión por conducir un vehículo en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas, lo cual podrá ser verificado a través de la Plataforma Estatal de Infracciones que para el efecto disponga el Instituto; quedando obligado el infractor a someterse a un tratamiento de combate a las adicciones que determine su rehabilitación en una institución especializada pública o privada.
+*ADICIONADA, P.O. 29 DE ENERO DE 2025*
+
+V Ter. Por tres años cuando se compruebe por resolución que haya causado estado, dictada por la autoridad competente, que la persona titular, de cualquier modo, dañe, altere o destruya algún medio de transporte del servicio público o privado en cualquiera de las modalidades previstas en esta Ley, y
+
+VI. Por cinco años, cuando sea de uso particular y el titular sea sancionado por tercera ocasión por conducir un vehículo en estado de ebriedad o bajo la influencia de estupefacientes, psicotrópicos u otras sustancias tóxicas, lo cual podrá ser verificado a través de la Plataforma Estatal de Infracciones que para el efecto disponga el Instituto; quedando obligado el infractor a someterse a un tratamiento de combate a las adicciones que determine su rehabilitación en una institución especializada pública o privada.
 
 El titular de la licencia o permiso de conducir suspendido o cancelado, quedará impedido para conducir vehículos motorizados en la modalidad en que se haya otorgado la misma, en el territorio del Estado de Quintana Roo con licencia o permiso para conducir expedido en otra Entidad Federativa o país.
 
@@ -4797,25 +4802,25 @@ Las personas que conduzcan sin licencia o permiso de conducir, o estos se encuen
 
 A ninguna persona se le reexpedirá un permiso o licencia para conducir en los siguientes casos:
 
-Si el permiso o licencia para conducir está suspendida o cancelada;
+I. Si el permiso o licencia para conducir está suspendida o cancelada;
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2023*
 
-Cuando se compruebe que la persona solicitante hubiera sufrido alguna discapacidad mental, intelectual o física que le impida conducir vehículos motorizados y no compruebe mediante certificado médico haberse rehabilitado. Entendiendo que, en caso de discapacidad física, la movilidad en vehículos motorizados podría superarse con adaptaciones de diversa índole que permitan conducirles de forma segura y eficiente. La discapacidad intelectual o mental sólo podrá avalarse por autoridad facultada para ello;
+II. Cuando se compruebe que la persona solicitante hubiera sufrido alguna discapacidad mental, intelectual o física que le impida conducir vehículos motorizados y no compruebe mediante certificado médico haberse rehabilitado. Entendiendo que, en caso de discapacidad física, la movilidad en vehículos motorizados podría superarse con adaptaciones de diversa índole que permitan conducirles de forma segura y eficiente. La discapacidad intelectual o mental sólo podrá avalarse por autoridad facultada para ello;
 
-Cuando presente documentación falsa o alterada o proporcione informes falsos, en la solicitud correspondiente;
-
-*REFORMADA, P.O. 15 DE DICIEMBRE DE 2023*
-
-Para los operadores del servicio público o privado de transporte, cuando le haya sido revocado un permiso o concesión por causas imputables a su persona;
+III. Cuando presente documentación falsa o alterada o proporcione informes falsos, en la solicitud correspondiente;
 
 *REFORMADA, P.O. 15 DE DICIEMBRE DE 2023*
 
-Cuando así lo ordene la autoridad judicial o administrativa, y
+IV. Para los operadores del servicio público o privado de transporte, cuando le haya sido revocado un permiso o concesión por causas imputables a su persona;
+
+*REFORMADA, P.O. 15 DE DICIEMBRE DE 2023*
+
+V. Cuando así lo ordene la autoridad judicial o administrativa, y
 
 *ADICIONADA, P.O. 15 DICIEMBRE DE 2023*
 
-Cuando tenga una licencia o permiso de conducir que cuente con una infracción pendiente de pago o exista duplicidad de los mismos.
+VI. Cuando tenga una licencia o permiso de conducir que cuente con una infracción pendiente de pago o exista duplicidad de los mismos.
 
 ###### Artículo 178.
 
@@ -4855,13 +4860,13 @@ Esta información se compartirá de acuerdo con los protocolos que con este fin 
 
 El otorgamiento de las licencias y permisos de conducir se compone por las siguientes etapas:
 
-Tramitación: El procedimiento mediante el cual la persona interesada se presenta ante la autoridad competente, cumpliendo los requisitos establecidos en la normatividad aplicable y el pago de la (sic) tarifas o contribuciones correspondientes, a efecto de solicitar su licencia o permiso de conducir.
+I. Tramitación: El procedimiento mediante el cual la persona interesada se presenta ante la autoridad competente, cumpliendo los requisitos establecidos en la normatividad aplicable y el pago de la (sic) tarifas o contribuciones correspondientes, a efecto de solicitar su licencia o permiso de conducir.
 
-Expedición: Acto administrativo mediante el cual la autoridad competente, previo cumplimiento de los requisitos establecidos en la normatividad aplicable elabora el documento, en su versión física y/o digital, que acredita que la persona interesada está autorizada para la conducción de un vehículo motorizado.
+II. Expedición: Acto administrativo mediante el cual la autoridad competente, previo cumplimiento de los requisitos establecidos en la normatividad aplicable elabora el documento, en su versión física y/o digital, que acredita que la persona interesada está autorizada para la conducción de un vehículo motorizado.
 
-Administración de datos: El proceso de recopilación, almacenamiento, protección y uso de los datos.
+III. Administración de datos: El proceso de recopilación, almacenamiento, protección y uso de los datos.
 
-Supervisión: Facultad exclusiva del Instituto a través de la cual vigila el cumplimiento de las obligaciones de las disposiciones relativas a las licencias o permisos de conducir establecidas en la Ley y su Reglamento.
+IV. Supervisión: Facultad exclusiva del Instituto a través de la cual vigila el cumplimiento de las obligaciones de las disposiciones relativas a las licencias o permisos de conducir establecidas en la Ley y su Reglamento.
 
 *ADICIONADO, P.O. 5 DE MARZO DE 2026*
 
@@ -4875,19 +4880,19 @@ Los excedentes de permisos, derechos y demás aprovechamientos establecidos en e
 
 El Instituto tendrá a su cargo los siguientes registros en materia de movilidad:
 
-Registro Público del Transporte;
+I. Registro Público del Transporte;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Registro Estatal de Licencias y Permisos de Conducir;
+II. Registro Estatal de Licencias y Permisos de Conducir;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Registro Estatal de Infracciones, y
+III. Registro Estatal de Infracciones, y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 5 DE MARZO DE 2026*
 
-Los demás que sean necesarios para el cumplimiento de la presente Ley.
+IV. Los demás que sean necesarios para el cumplimiento de la presente Ley.
 
 Asimismo, el Instituto pondrá a disposición de los Ayuntamientos la Plataforma Estatal de Infracciones para que, a su vez, estos puedan alimentar la base de datos con la información relativa a las infracciones impuestas dentro de su jurisdicción, apegándose a la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados para el Estado de Quintana Roo.
 
@@ -4925,49 +4930,49 @@ El Registro Público del Transporte se integrará por los siguientes registros:
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-De los títulos de concesión, así como las solicitudes de modificación y renovación;
+I. De los títulos de concesión, así como las solicitudes de modificación y renovación;
 
-De los gravámenes a los bienes muebles e inmuebles que amparan las concesiones, autorizados previamente por el Instituto;
+II. De los gravámenes a los bienes muebles e inmuebles que amparan las concesiones, autorizados previamente por el Instituto;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-De las personas titulares de los permisos de transporte en sus diversas modalidades, así como las solicitudes de modificación y renovación;
+III. De las personas titulares de los permisos de transporte en sus diversas modalidades, así como las solicitudes de modificación y renovación;
 
-(DEROGADA, P.O. 28 DE ABRIL DE 2023)
+IV. (DEROGADA, P.O. 28 DE ABRIL DE 2023)
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Los documentos por los cuales se adquiera, transmita, modifique, grave o extinga la propiedad, la posesión y los demás derechos reales sobre los vehículos y sus motores, así como el arrendamiento de estos;
+IV Bis. Los documentos por los cuales se adquiera, transmita, modifique, grave o extinga la propiedad, la posesión y los demás derechos reales sobre los vehículos y sus motores, así como el arrendamiento de estos;
 
-De representantes legales, mandatarios y apoderados de personas morales concesionarias y permisionarios del servicio de transporte, en sus diversas modalidades;
+V. De representantes legales, mandatarios y apoderados de personas morales concesionarias y permisionarios del servicio de transporte, en sus diversas modalidades;
 
-De personas físicas o morales que presten servicios profesionales relacionados con el transporte por motivo de su especialidad a particulares y a la Administración Pública;
+VI. De personas físicas o morales que presten servicios profesionales relacionados con el transporte por motivo de su especialidad a particulares y a la Administración Pública;
 
-De vehículos matriculados en el Estado de Quintana Roo;
+VII. De vehículos matriculados en el Estado de Quintana Roo;
 
-De vehículos de Transporte de Seguridad Privada;
+VIII. De vehículos de Transporte de Seguridad Privada;
 
 *REFORMADA, P.O. 28 DE ABRIL DE 2023*
 
-De las autorizaciones, concesiones y permisos en materia de servicio transporte de pasajeros contratado a través de plataformas tecnológicas o digitales;
+IX. De las autorizaciones, concesiones y permisos en materia de servicio transporte de pasajeros contratado a través de plataformas tecnológicas o digitales;
 
-De infracciones, sanciones y delitos relacionados con el transporte;
+X. De infracciones, sanciones y delitos relacionados con el transporte;
 
-De operadores no aptos y de aquellos solicitantes de permisos o licencias para conducir que se encuentren en la misma situación;
+XI. De operadores no aptos y de aquellos solicitantes de permisos o licencias para conducir que se encuentren en la misma situación;
 
-De operadores por concesión, y
+XII. De operadores por concesión, y
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Información respecto a las pólizas de seguro de cada vehículo de transporte;
+XIII. Información respecto a las pólizas de seguro de cada vehículo de transporte;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Datos de identificación de los vehículos para el servicio prestado, y
+XIV. Datos de identificación de los vehículos para el servicio prestado, y
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 5 DE MARZO DE 2026*
 
-Los demás que establezca el Instituto y el Reglamento de esta Ley.
+XV. Los demás que establezca el Instituto y el Reglamento de esta Ley.
 
 ###### Artículo 185.
 
@@ -5043,27 +5048,27 @@ El Registro Estatal de Licencias y Permisos de Conducir, se conformará por el c
 
 El Registro Estatal de Licencias y Permisos de Conducir se integrará por lo siguiente:
 
-Las fechas de expedición y de vigencia;
+I. Las fechas de expedición y de vigencia;
 
-El tipo de licencia o permiso de conducir;
+II. El tipo de licencia o permiso de conducir;
 
-El nombre y los datos de contacto del titular;
+III. El nombre y los datos de contacto del titular;
 
-El número de la licencia o permiso de conducir del titular;
+IV. El número de la licencia o permiso de conducir del titular;
 
-Los cursos y capacitaciones, autorizados por el Instituto, concluidos de forma satisfactoria por la persona titular;
+V. Los cursos y capacitaciones, autorizados por el Instituto, concluidos de forma satisfactoria por la persona titular;
 
 *REFORMADA [N. DE E. SU NUMERACIÓN], P.O. 5 DE MARZO DE 2026*
 
-Las sanciones y/o infracciones cometidas por la persona titular, así como su respectivo cumplimiento;
+VI. Las sanciones y/o infracciones cometidas por la persona titular, así como su respectivo cumplimiento;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Las personas operadoras inhabilitadas por tipo de servicio, y
+VII. Las personas operadoras inhabilitadas por tipo de servicio, y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 5 DE MARZO DE 2026*
 
-En su caso, la suspensión temporal o la cancelación definitiva.
+VIII. En su caso, la suspensión temporal o la cancelación definitiva.
 
 ###### Artículo 188 Quinquies.
 
@@ -5071,11 +5076,11 @@ En su caso, la suspensión temporal o la cancelación definitiva.
 
 Además de lo establecido en el artículo anterior, para el caso de Servicio Público o Privado de Transporte de Pasajeros o de Carga, el Registro Estatal de Licencias y Permisos de Conducir se podrá integrar por la siguiente información:
 
-La concesión, permiso o persona moral a la que está ligada la licencia de conducir para la prestación del servicio;
+I. La concesión, permiso o persona moral a la que está ligada la licencia de conducir para la prestación del servicio;
 
-El municipio donde el titular presta el servicio público o privado de transporte, y
+II. El municipio donde el titular presta el servicio público o privado de transporte, y
 
-La demás información que se establezca en el Reglamento o determine el Instituto.
+III. La demás información que se establezca en el Reglamento o determine el Instituto.
 
 ##### Sección Tercera · Registro Estatal de Infracciones
 
@@ -5091,29 +5096,29 @@ El Registro Estatal de Infracciones se conformará por el conjunto de datos, arc
 
 El Registro Estatal de Infracciones se integrará por la siguiente información:
 
-Persona conductora (nombre, RFC, CURP en su caso);
+I. Persona conductora (nombre, RFC, CURP en su caso);
 
-Domicilio fiscal registrado;
+II. Domicilio fiscal registrado;
 
-Placa utilizada;
+III. Placa utilizada;
 
-Marca, modelo, tipo, color, número de serie y número de motor (en su caso);
+IV. Marca, modelo, tipo, color, número de serie y número de motor (en su caso);
 
-Línea;
+V. Línea;
 
-Nombre de la persona propietaria;
+VI. Nombre de la persona propietaria;
 
-Número de licencia de conducir;
+VII. Número de licencia de conducir;
 
-Tipo de infracción;
+VIII. Tipo de infracción;
 
-Número de infracción;
+IX. Número de infracción;
 
-Fecha de la infracción;
+X. Fecha de la infracción;
 
-Expedientes de infracciones digitales, y
+XI. Expedientes de infracciones digitales, y
 
-Los demás que se establezcan en el Reglamento de esta Ley o que ordene el Instituto.
+XII. Los demás que se establezcan en el Reglamento de esta Ley o que ordene el Instituto.
 
 ### Título QUINTO · De la Supervisión
 
@@ -5133,27 +5138,27 @@ El Instituto contará con inspectores, quienes tendrán las atribuciones de supe
 
 Son atribuciones de los Inspectores adscritos al Instituto, las siguientes:
 
-Supervisar el cumplimiento de las disposiciones establecidas en esta Ley, sus Reglamentos y demás ordenamientos jurídicos aplicables;
+I. Supervisar el cumplimiento de las disposiciones establecidas en esta Ley, sus Reglamentos y demás ordenamientos jurídicos aplicables;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Determinar de manera fundada y motivada la comisión de infracciones y violaciones a esta Ley, su Reglamento y a las demás disposiciones jurídicas aplicables y establecer las multas que correspondan conforme al Reglamento de esta Ley;
+II. Determinar de manera fundada y motivada la comisión de infracciones y violaciones a esta Ley, su Reglamento y a las demás disposiciones jurídicas aplicables y establecer las multas que correspondan conforme al Reglamento de esta Ley;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Solicitar el auxilio de los agentes de la Secretaría de Seguridad Ciudadana del Estado y de los cuerpos de seguridad municipales, cuando así lo requieran, para hacer cumplir las disposiciones de esta Ley, su Reglamento y demás disposiciones jurídicas aplicables;
+III. Solicitar el auxilio de los agentes de la Secretaría de Seguridad Ciudadana del Estado y de los cuerpos de seguridad municipales, cuando así lo requieran, para hacer cumplir las disposiciones de esta Ley, su Reglamento y demás disposiciones jurídicas aplicables;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Practicar visitas de inspección, supervisión y verificación en las terminales, sitios, establecimientos, patios de encierro, paraderos, vehículos y demás infraestructura relacionada con servicio de transporte público o privado en todas sus modalidades;
+IV. Practicar visitas de inspección, supervisión y verificación en las terminales, sitios, establecimientos, patios de encierro, paraderos, vehículos y demás infraestructura relacionada con servicio de transporte público o privado en todas sus modalidades;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-Verificar en las vialidades de competencia del Estado que los vehículos destinados al servicio de transporte público, privado, contratado a través de Plataformas Tecnológicas o Digitales o autotransporte federal cumplan con las disposiciones relativas a las características que les correspondan;
+V. Verificar en las vialidades de competencia del Estado que los vehículos destinados al servicio de transporte público, privado, contratado a través de Plataformas Tecnológicas o Digitales o autotransporte federal cumplan con las disposiciones relativas a las características que les correspondan;
 
-Requerir a los concesionarios, permisionarios o autorizados, previa orden del Director General del Instituto, datos técnicos y estadísticos acerca de la operación del servicio concesionado o permitido, así como los expedientes individuales de los concesionarios, permisionarios y operadores de los vehículos concesionados o sujetos a permiso o autorización, y
+VI. Requerir a los concesionarios, permisionarios o autorizados, previa orden del Director General del Instituto, datos técnicos y estadísticos acerca de la operación del servicio concesionado o permitido, así como los expedientes individuales de los concesionarios, permisionarios y operadores de los vehículos concesionados o sujetos a permiso o autorización, y
 
-Las demás que se establezcan en la presente Ley, su Reglamento y otras disposiciones jurídicas aplicables.
+VII. Las demás que se establezcan en la presente Ley, su Reglamento y otras disposiciones jurídicas aplicables.
 
 ###### Artículo 191.
 
@@ -5173,19 +5178,19 @@ En los actos de supervisión se aplicarán supletoriamente el Código de Procedi
 
 Las medidas de seguridad en materia de movilidad serán las siguientes:
 
-La suspensión total o parcial del servicio;
+I. La suspensión total o parcial del servicio;
 
 *REFORMADA, P.O. 26 DE ABRIL DE 2023*
 
-La clausura temporal, total o parcial de instalaciones o establecimientos donde se presten, se ofrezcan o se oferten los servicios;
+II. La clausura temporal, total o parcial de instalaciones o establecimientos donde se presten, se ofrezcan o se oferten los servicios;
 
-El retiro de instalaciones, materiales, mobiliario o equipo;
+III. El retiro de instalaciones, materiales, mobiliario o equipo;
 
-La prohibición de actos de utilización de inmuebles, maquinaria o equipo;
+IV. La prohibición de actos de utilización de inmuebles, maquinaria o equipo;
 
-La advertencia pública, mediante la cual se empleen los medios publicitarios, para prevenir sobre cualquier irregularidad en las actividades realizadas o por realizar por una persona física o moral, pública o privada, y
+V. La advertencia pública, mediante la cual se empleen los medios publicitarios, para prevenir sobre cualquier irregularidad en las actividades realizadas o por realizar por una persona física o moral, pública o privada, y
 
-Cualquier otra prevención que tienda a lograr los fines expresados en esta Ley y las demás disposiciones jurídicas aplicables.
+VI. Cualquier otra prevención que tienda a lograr los fines expresados en esta Ley y las demás disposiciones jurídicas aplicables.
 
 ###### Artículo 194.
 
@@ -5193,21 +5198,21 @@ Cualquier otra prevención que tienda a lograr los fines expresados en esta Ley 
 
 Tratándose de los servicios de transporte público o privado en cualquiera de sus modalidades, el Instituto podrá detener, asegurar y en su caso confinar, por sí mismo o con el auxilio de la fuerza pública, los vehículos que prestan dichos servicios, y en su caso retirar placas o documentos del vehículo que corresponda, en los casos siguientes:
 
-Cuando el vehículo circule sin placas y sin tarjeta de circulación, o sin placas y tarjeta de circulación provisionales, o cuando portando las placas éstas sean modificadas, alteradas o sustituidas, o se encuentren vencidas;
+I. Cuando el vehículo circule sin placas y sin tarjeta de circulación, o sin placas y tarjeta de circulación provisionales, o cuando portando las placas éstas sean modificadas, alteradas o sustituidas, o se encuentren vencidas;
 
-Por prestar un servicio distinto al concesionado, autorizado o permitido;
+II. Por prestar un servicio distinto al concesionado, autorizado o permitido;
 
-Por no tener concesión, autorización o permiso para prestar el servicio de transporte en las vías de comunicación estatal;
+III. Por no tener concesión, autorización o permiso para prestar el servicio de transporte en las vías de comunicación estatal;
 
-Cuando exista una orden de autoridad competente;
+IV. Cuando exista una orden de autoridad competente;
 
-Por prestar el servicio de transporte fuera de los horarios y rutas aprobadas, determinadas o asignadas por el Instituto;
+V. Por prestar el servicio de transporte fuera de los horarios y rutas aprobadas, determinadas o asignadas por el Instituto;
 
-Cuando el conductor circule bajo los efectos de bebidas embriagantes o cualquier tipo de drogas enervantes o psicotrópicos previstos en la Ley General de Salud;
+VI. Cuando el conductor circule bajo los efectos de bebidas embriagantes o cualquier tipo de drogas enervantes o psicotrópicos previstos en la Ley General de Salud;
 
-Cuando la unidad que preste el servicio se encuentre en mal estado, poniendo en peligro o riesgo la seguridad del usuario y peatones, y
+VII. Cuando la unidad que preste el servicio se encuentre en mal estado, poniendo en peligro o riesgo la seguridad del usuario y peatones, y
 
-Por no cumplir el concesionario, permisionario, autorizado u operador lo establecido en esta Ley, los ordenamientos que de ésta se desprendan y demás disposiciones legales aplicables.
+VIII. Por no cumplir el concesionario, permisionario, autorizado u operador lo establecido en esta Ley, los ordenamientos que de ésta se desprendan y demás disposiciones legales aplicables.
 
 ### Título SEXTO · De las Infracciones y Sanciones
 
@@ -5223,11 +5228,11 @@ La acción u omisión que contravenga esta Ley o su Reglamento, se considerará 
 
 Las infracciones a esta Ley o su Reglamento se clasificarán por su tipo en:
 
-Leves;
+I. Leves;
 
-Medias, y
+II. Medias, y
 
-Graves.
+III. Graves.
 
 ###### Artículo 196.
 
@@ -5263,17 +5268,17 @@ Las sanciones administrativas que resulten con motivo de infracciones y faltas a
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Amonestación o apercibimiento;
+I. Amonestación o apercibimiento;
 
-Multa, en los montos, términos y casos que fijen los Reglamentos de la presente Ley;
+II. Multa, en los montos, términos y casos que fijen los Reglamentos de la presente Ley;
 
-Suspensión de derechos o licencias para los conductores sin perjuicio de la sanción pecuniaria;
+III. Suspensión de derechos o licencias para los conductores sin perjuicio de la sanción pecuniaria;
 
-Cancelación de permiso con licencia para conducir;
+IV. Cancelación de permiso con licencia para conducir;
 
-Revocación o suspensión de concesiones, permisos, y autorizaciones, y
+V. Revocación o suspensión de concesiones, permisos, y autorizaciones, y
 
-Cualquier otra que establecida en la presente Ley o su Reglamento.
+VI. Cualquier otra que establecida en la presente Ley o su Reglamento.
 
 *ADICIONADO, P.O. 5 DE MARZO DE 2026*
 
@@ -5283,13 +5288,13 @@ El Reglamento de esta Ley establecerá los parámetros para la aplicación de la
 
 Para la imposición de las sanciones se tomará en cuenta:
 
-La magnitud de la falta;
+I. La magnitud de la falta;
 
-La reincidencia, si la hubiera;
+II. La reincidencia, si la hubiera;
 
-El dolo o culpa al cometerse la falta, y
+III. El dolo o culpa al cometerse la falta, y
 
-Las circunstancias externas que influyeron en la realización de la conducta, así como las condiciones económicas del infractor.
+IV. Las circunstancias externas que influyeron en la realización de la conducta, así como las condiciones económicas del infractor.
 
 ###### Artículo 203.
 
@@ -5297,11 +5302,11 @@ Las sanciones de naturaleza distinta a la administrativa se determinarán confor
 
 Con independencia de la aplicación de la sanción que corresponda, los vehículos destinados a la prestación del servicio público de pasajeros podrán ser retirados de la circulación en los siguientes casos:
 
-Por no contar con póliza de seguro vigente;
+I. Por no contar con póliza de seguro vigente;
 
-Por aplicar tarifas y reglas de operación no autorizadas por las autoridades en materia de movilidad, y
+II. Por aplicar tarifas y reglas de operación no autorizadas por las autoridades en materia de movilidad, y
 
-Por exceder la antigüedad máxima permitida establecida por el Instituto, o que se encuentren en malas condiciones mecánicas, físicas o de operación.
+III. Por exceder la antigüedad máxima permitida establecida por el Instituto, o que se encuentren en malas condiciones mecánicas, físicas o de operación.
 
 ###### Artículo 204.
 
@@ -5315,15 +5320,15 @@ Los montos de las multas se fijarán entre 1 (Una) y 700 (setecientas) veces el 
 
 *REFORMADA [N. DE E. REPUBLICADA], P.O. 9 DE AGOSTO DE 2019*
 
-Las infracciones leves se sancionarán con multa de 1 (una) a 25 (veinticinco) veces el valor diario de la Unidad de Medida y Actualización;
+I. Las infracciones leves se sancionarán con multa de 1 (una) a 25 (veinticinco) veces el valor diario de la Unidad de Medida y Actualización;
 
 *REFORMADA, P.O. 9 DE AGOSTO DE 2019*
 
-Las infracciones medias se sancionarán con multa de 26 (veintiséis) a 150 (ciento cincuenta) veces el valor diario de la Unidad de Medida y Actualización, y
+II. Las infracciones medias se sancionarán con multa de 26 (veintiséis) a 150 (ciento cincuenta) veces el valor diario de la Unidad de Medida y Actualización, y
 
 *REFORMADA, P.O. 9 DE AGOSTO DE 2019*
 
-Las infracciones graves se sancionarán con multa de 151 (ciento cincuenta y uno) a 700 (setecientas) veces el valor diario de la Unidad de Medida y Actualización.
+III. Las infracciones graves se sancionarán con multa de 151 (ciento cincuenta y uno) a 700 (setecientas) veces el valor diario de la Unidad de Medida y Actualización.
 
 *REFORMADO, P.O. 15 DICIEMBRE DE 2023*
 
@@ -5357,43 +5362,43 @@ Las autoridades del Estado competentes en la materia de tránsito y vialidad sin
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-La Gobernadora o Gobernador del Estado de Quintana Roo;
+I. La Gobernadora o Gobernador del Estado de Quintana Roo;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-La persona Titular de la Secretaría de Gobierno del Poder Ejecutivo;
+II. La persona Titular de la Secretaría de Gobierno del Poder Ejecutivo;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-La persona Titular de la Secretaría de Seguridad Ciudadana del Estado;
+III. La persona Titular de la Secretaría de Seguridad Ciudadana del Estado;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-La persona Titular de la Dirección de Policía Estatal de Tránsito de la Secretaría de Seguridad Ciudadana del Estado de Quintana Roo;
+IV. La persona Titular de la Dirección de Policía Estatal de Tránsito de la Secretaría de Seguridad Ciudadana del Estado de Quintana Roo;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-La Policía de Tránsito de la Secretaría de Seguridad Ciudadana del Estado de Quintana Roo y las Policías Preventivas Municipales y (sic) Tránsito, de cada Ayuntamiento;
+V. La Policía de Tránsito de la Secretaría de Seguridad Ciudadana del Estado de Quintana Roo y las Policías Preventivas Municipales y (sic) Tránsito, de cada Ayuntamiento;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Las Presidentas y los Presidentes Municipales, en su jurisdicción;
+VI. Las Presidentas y los Presidentes Municipales, en su jurisdicción;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Las oficinas autorizadas de la Secretaría de Finanzas y Planeación del Estado y con las facultades que expresamente le delegue la Gobernadora o Gobernador del Estado y las que expresamente señalen las leyes fiscales y convenios con la federación que son aplicables;
+VII. Las oficinas autorizadas de la Secretaría de Finanzas y Planeación del Estado y con las facultades que expresamente le delegue la Gobernadora o Gobernador del Estado y las que expresamente señalen las leyes fiscales y convenios con la federación que son aplicables;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Las personas servidoras públicas municipales a quienes de acuerdo a la normatividad aplicable se les atribuyan esas facultades en sus respectivos Municipios;
+VIII. Las personas servidoras públicas municipales a quienes de acuerdo a la normatividad aplicable se les atribuyan esas facultades en sus respectivos Municipios;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-La persona Titular del Instituto, y
+IX. La persona Titular del Instituto, y
 
 *ADICIONADA [N. DE E. REFORMADA], P.O. 5 DE MARZO DE 2026*
 
-Aquellos a quienes las leyes generales o estatales de seguridad pública señalen.
+X. Aquellos a quienes las leyes generales o estatales de seguridad pública señalen.
 
 Son autoridades auxiliares de tránsito y transporte el personal médico legista y del servicio médico de las Policía de Tránsito, y las fuerzas de Seguridad Pública del Estado y de los Ayuntamientos.
 
@@ -5409,49 +5414,49 @@ Son facultades de la persona titular de la Dirección de Policía Estatal de Tr�
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Ejercer la titularidad de la Dirección de Policía Estatal de Tránsito;
+I. Ejercer la titularidad de la Dirección de Policía Estatal de Tránsito;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Vigilar el exacto cumplimiento de las disposiciones de esta Ley en materia de tránsito, movilidad y seguridad vial, en el ámbito de su competencia;
+II. Vigilar el exacto cumplimiento de las disposiciones de esta Ley en materia de tránsito, movilidad y seguridad vial, en el ámbito de su competencia;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Ejercer el control administrativo de las oficinas de la Dirección de Policía Estatal de Tránsito, cuidar del buen funcionamiento de esta, vigilar la conducta del personal administrativo de las mismas, para asegurar al máximo un eficiente servicio al público;
+III. Ejercer el control administrativo de las oficinas de la Dirección de Policía Estatal de Tránsito, cuidar del buen funcionamiento de esta, vigilar la conducta del personal administrativo de las mismas, para asegurar al máximo un eficiente servicio al público;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Coordinar la realización de acciones operativas con las Direcciones de la Policía Preventiva Municipal y Tránsito;
+IV. Coordinar la realización de acciones operativas con las Direcciones de la Policía Preventiva Municipal y Tránsito;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Planificar y ordenar el tránsito Estatal, proponiendo a través de la persona titular de la Secretaría de Seguridad Ciudadana del Estado, los proyectos respectivos para su aprobación, cuando esta sea necesaria;
+V. Planificar y ordenar el tránsito Estatal, proponiendo a través de la persona titular de la Secretaría de Seguridad Ciudadana del Estado, los proyectos respectivos para su aprobación, cuando esta sea necesaria;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Ordenar la inspección y disponer las medidas de seguridad técnica adecuadas para una vigilancia, supervisión y control de vehículos automotores para preservar el ambiente y salvaguardar la seguridad de las personas;
+VI. Ordenar la inspección y disponer las medidas de seguridad técnica adecuadas para una vigilancia, supervisión y control de vehículos automotores para preservar el ambiente y salvaguardar la seguridad de las personas;
 
-(DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
+VII. (DEROGADA, P.O. 16 DE DICIEMBRE DE 2025)
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Mediante convenios con los Ayuntamientos respectivos, ejercer el control estadístico sobre actualización en hechos de tránsito;
+VIII. Mediante convenios con los Ayuntamientos respectivos, ejercer el control estadístico sobre actualización en hechos de tránsito;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Coordinar, en el ámbito de su competencia, a las autoridades auxiliares en materia de tránsito, seguridad vial, y transporte público;
+IX. Coordinar, en el ámbito de su competencia, a las autoridades auxiliares en materia de tránsito, seguridad vial, y transporte público;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Señalar en el ámbito de su jurisdicción y competencia el sentido de la circulación, así como determinar la zona de establecimiento, ubicación de señales de tránsito, límites de velocidad y demás modalidades que conduzcan a satisfacer el interés social, la prevención de accidentes y la mayor fluidez en el tránsito de personas y de vehículos;
+X. Señalar en el ámbito de su jurisdicción y competencia el sentido de la circulación, así como determinar la zona de establecimiento, ubicación de señales de tránsito, límites de velocidad y demás modalidades que conduzcan a satisfacer el interés social, la prevención de accidentes y la mayor fluidez en el tránsito de personas y de vehículos;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Imponer, calificar o cancelar las sanciones establecidas en la presente Ley y el Reglamento de Tránsito correspondiente en el ámbito de su competencia, y
+XI. Imponer, calificar o cancelar las sanciones establecidas en la presente Ley y el Reglamento de Tránsito correspondiente en el ámbito de su competencia, y
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Las demás que le confieran la presente Ley, el Reglamento, el Reglamento de Tránsito correspondiente, los convenios, acuerdos e instrucciones del titular del ejecutivo y demás leyes.
+XII. Las demás que le confieran la presente Ley, el Reglamento, el Reglamento de Tránsito correspondiente, los convenios, acuerdos e instrucciones del titular del ejecutivo y demás leyes.
 
 ###### Artículo 208.
 
@@ -5459,51 +5464,51 @@ Las demás que le confieran la presente Ley, el Reglamento, el Reglamento de Tr�
 
 Son facultades de:
 
-Los Directores de la Policía Preventiva Municipal y Tránsito:
+I. Los Directores de la Policía Preventiva Municipal y Tránsito:
 
-Ejercer la titularidad y mando de la Dirección de la Policía Preventiva Municipal y Tránsito en su respectiva jurisdicción;
+a) Ejercer la titularidad y mando de la Dirección de la Policía Preventiva Municipal y Tránsito en su respectiva jurisdicción;
 
-Vigilar el exacto cumplimiento de las disposiciones de esta Ley y el Reglamento de Tránsito correspondiente, así como las que, en materia de tránsito, estatal y municipal se emitan y se disponga su observancia y ejecución;
+b) Vigilar el exacto cumplimiento de las disposiciones de esta Ley y el Reglamento de Tránsito correspondiente, así como las que, en materia de tránsito, estatal y municipal se emitan y se disponga su observancia y ejecución;
 
-Ejercer dentro de su jurisdicción, el mando, el control y la vigilancia inmediatos de la Policía de Tránsito y demás personal adscrito a su Dirección, para ajustar su conducta a los mandatos de esta Ley y el Reglamento de Tránsito correspondiente;
+c) Ejercer dentro de su jurisdicción, el mando, el control y la vigilancia inmediatos de la Policía de Tránsito y demás personal adscrito a su Dirección, para ajustar su conducta a los mandatos de esta Ley y el Reglamento de Tránsito correspondiente;
 
-Dictar y hacer cumplir las disposiciones necesarias para la mejor organización del tránsito en su Municipio;
+d) Dictar y hacer cumplir las disposiciones necesarias para la mejor organización del tránsito en su Municipio;
 
-Coordinarse con la Dirección de Policía de Tránsito del Estado y otras autoridades Estatales y federales;
+e) Coordinarse con la Dirección de Policía de Tránsito del Estado y otras autoridades Estatales y federales;
 
-Disponer las medidas adecuadas para una vigilancia, supervisión y control de vehículos automotores para preservar el ambiente y salvaguardar la seguridad de las personas;
+f) Disponer las medidas adecuadas para una vigilancia, supervisión y control de vehículos automotores para preservar el ambiente y salvaguardar la seguridad de las personas;
 
-Planificar, coordinar y ordenar el tránsito municipal proponiendo al Presidente Municipal los proyectos respectivos para su aprobación, cuando esto sea necesario;
+g) Planificar, coordinar y ordenar el tránsito municipal proponiendo al Presidente Municipal los proyectos respectivos para su aprobación, cuando esto sea necesario;
 
-(DEROGADO, P.O. 28 DE ABRIL DE 2023)
+h) (DEROGADO, P.O. 28 DE ABRIL DE 2023)
 
-(DEROGADO, P.O. 16 DE DICIEMBRE DE 2025)
+i) (DEROGADO, P.O. 16 DE DICIEMBRE DE 2025)
 
-Implementar nuevas modalidades en el manejo del tránsito, mediante convenios de coordinación con autoridades federales, estatales y otros Ayuntamientos;
+j) Implementar nuevas modalidades en el manejo del tránsito, mediante convenios de coordinación con autoridades federales, estatales y otros Ayuntamientos;
 
-Señalar en el ámbito de su jurisdicción y competencia el sentido de la circulación, así como determinar la zona de estacionamiento, ubicación de señales de tránsito, límites de velocidad y demás modalidades que conduzcan a satisfacer el interés social, la prevención de accidentes y la mayor fluidez en el tránsito de personas y de vehículos;
+k) Señalar en el ámbito de su jurisdicción y competencia el sentido de la circulación, así como determinar la zona de estacionamiento, ubicación de señales de tránsito, límites de velocidad y demás modalidades que conduzcan a satisfacer el interés social, la prevención de accidentes y la mayor fluidez en el tránsito de personas y de vehículos;
 
-Imponer, calificar o cancelar las sanciones establecidas en la Ley y el Reglamento de Tránsito correspondiente en el ámbito de su jurisdicción y competencia;
+l) Imponer, calificar o cancelar las sanciones establecidas en la Ley y el Reglamento de Tránsito correspondiente en el ámbito de su jurisdicción y competencia;
 
-Las demás que se señalen en la presente Ley, el Reglamento de Tránsito correspondiente y las demás disposiciones y reglamentos aplicables.
+m) Las demás que se señalen en la presente Ley, el Reglamento de Tránsito correspondiente y las demás disposiciones y reglamentos aplicables.
 
-Son facultades y obligaciones de los Policías de Tránsito en el Estado y de los Municipios:
+II. Son facultades y obligaciones de los Policías de Tránsito en el Estado y de los Municipios:
 
-Cuidar que la circulación de las personas, el manejo y tránsito de vehículos, semovientes y los servicios de transporte de pasajeros o de carga, se realicen conforme a los mandatos de esta Ley y su Reglamento de Tránsito, de la cual emanan las disposiciones que con fundamentos en estos les dicten sus superiores para lograr al máximo el correcto desenvolvimiento de esas actividades;
+a) Cuidar que la circulación de las personas, el manejo y tránsito de vehículos, semovientes y los servicios de transporte de pasajeros o de carga, se realicen conforme a los mandatos de esta Ley y su Reglamento de Tránsito, de la cual emanan las disposiciones que con fundamentos en estos les dicten sus superiores para lograr al máximo el correcto desenvolvimiento de esas actividades;
 
-Sancionar las faltas que se comentan (sic) a esta Ley y el Reglamento del (sic) Tránsito correspondiente conforme al procedimiento que en cada uno de ellos esté establecido;
+b) Sancionar las faltas que se comentan (sic) a esta Ley y el Reglamento del (sic) Tránsito correspondiente conforme al procedimiento que en cada uno de ellos esté establecido;
 
-Procurar inmediato auxilio a las personas que resulten lesionadas con motivo de accidentes de tránsito;
+c) Procurar inmediato auxilio a las personas que resulten lesionadas con motivo de accidentes de tránsito;
 
-Intervenir en los hechos de tránsito, para prestar el auxilio indispensable y detener, en su caso, a los presuntos responsables de los mismos, poniéndolos de inmediato a disposición de la autoridad correspondiente y rendir el parte informativo a sus superiores jerárquicos.
+d) Intervenir en los hechos de tránsito, para prestar el auxilio indispensable y detener, en su caso, a los presuntos responsables de los mismos, poniéndolos de inmediato a disposición de la autoridad correspondiente y rendir el parte informativo a sus superiores jerárquicos.
 
-Cumplir con lo establecido por los Protocolos de actuación policial vigentes;
+e) Cumplir con lo establecido por los Protocolos de actuación policial vigentes;
 
-Cumplir y hacer cumplir las disposiciones de esta Ley y su Reglamento de Tránsito correspondiente y las que dicten sus superiores, y
+f) Cumplir y hacer cumplir las disposiciones de esta Ley y su Reglamento de Tránsito correspondiente y las que dicten sus superiores, y
 
 *REFORMADO [N. DE E. ADICIONADO], P.O. 15 DICIEMBRE DE 2023*
 
-Retener la licencia o permiso de conducir en los casos siguientes:
+g) Retener la licencia o permiso de conducir en los casos siguientes:
 
 1\. Si detecta que la persona titular se encuentra dentro de alguna de las causales de cancelación o suspensión de licencia o permiso de conducir;
 
@@ -5519,15 +5524,15 @@ Una vez retenida la licencia o permiso de conducir, mediante oficio dirigido al 
 
 (REFORMADO [REPUBLICADO Y REUBICADO ANTES INCISO G), P.O. 15 DICIEMBRE DE 2023)
 
-Las demás que se señalen en la presente Ley, el Reglamento de Tránsito correspondiente y las demás disposiciones y reglamentos aplicables.
+h) Las demás que se señalen en la presente Ley, el Reglamento de Tránsito correspondiente y las demás disposiciones y reglamentos aplicables.
 
-Corresponde a los integrantes del cuerpo médico de la Policía (sic) Tránsito Estatal o Municipal:
+III. Corresponde a los integrantes del cuerpo médico de la Policía (sic) Tránsito Estatal o Municipal:
 
-Realizar la certificación médica de las personas que deseen tramitar su licencia de conducir;
+a) Realizar la certificación médica de las personas que deseen tramitar su licencia de conducir;
 
-Realizar el examen de las personas cuando con motivo de infracciones o hechos de tránsito, sea necesario dictaminar sobre la posible ingestión de substancias embriagantes o psicotrópicas, y
+b) Realizar el examen de las personas cuando con motivo de infracciones o hechos de tránsito, sea necesario dictaminar sobre la posible ingestión de substancias embriagantes o psicotrópicas, y
 
-Realizar el examen de las personas que con motivo de la conducción y operación realicen jornadas dentro de las rutas concesionadas por el Estado o del Municipio, con la periodicidad que acuerde la Dirección de la Policía de Tránsito del Estado o Municipal y bajo las condiciones que establece el Reglamento de Tránsito correspondiente.
+c) Realizar el examen de las personas que con motivo de la conducción y operación realicen jornadas dentro de las rutas concesionadas por el Estado o del Municipio, con la periodicidad que acuerde la Dirección de la Policía de Tránsito del Estado o Municipal y bajo las condiciones que establece el Reglamento de Tránsito correspondiente.
 
 ###### Artículo 209.
 
@@ -5549,11 +5554,11 @@ El tránsito de vehículos con carga que circule en la vía pública deberá rea
 
 Todo vehículo que circule en la vía pública deberá tener como máximo las siguientes dimensiones:
 
-Altura 4.00 metros incluyendo la carga del vehículo.
+I. Altura 4.00 metros incluyendo la carga del vehículo.
 
-Anchura 2.50 metros incluyendo la carga del vehículo.
+II. Anchura 2.50 metros incluyendo la carga del vehículo.
 
-Longitud 12.00 metros.
+III. Longitud 12.00 metros.
 
 El vehículo que exceda estas dimensiones para circular dentro del Estado y los Municipios, deberá hacerlo previo permiso especial concedido por la Dirección de la Policía Preventiva Municipal y Tránsito o la Dirección de la Policía de Tránsito del Estado y únicamente por las calles que se autorice, pudiendo suspender la circulación de todo aquel que no reúna los requisitos antes señalados.
 
@@ -5609,63 +5614,63 @@ Las personas conductoras de vehículos están obligadas a:
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Mostrar a las autoridades de tránsito cuando se le solicite, la licencia o permiso para conducir, así como la documentación que faculte la circulación del vehículo;
+I. Mostrar a las autoridades de tránsito cuando se le solicite, la licencia o permiso para conducir, así como la documentación que faculte la circulación del vehículo;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Obedecer todas las disposiciones de esta Ley, Reglamento de Tránsito correspondiente y las indicaciones que emitan las autoridades de tránsito, movilidad y seguridad vial que deriven de ellas;
+II. Obedecer todas las disposiciones de esta Ley, Reglamento de Tránsito correspondiente y las indicaciones que emitan las autoridades de tránsito, movilidad y seguridad vial que deriven de ellas;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Respetar las reglas de circulación especialmente las que se refieren a preferencias, velocidad y uso restringido de las vías públicas como lo regule el Reglamento de Tránsito correspondiente;
+III. Respetar las reglas de circulación especialmente las que se refieren a preferencias, velocidad y uso restringido de las vías públicas como lo regule el Reglamento de Tránsito correspondiente;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Sujetarse a los exámenes médicos y de pericia exigidos por la Ley y el Reglamento de Tránsito correspondiente;
+IV. Sujetarse a los exámenes médicos y de pericia exigidos por la Ley y el Reglamento de Tránsito correspondiente;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-En el caso de los vehículos sujetos a concesión mostrar los documentos que lo acreditan o los permisos correspondientes y demás documentos establecidos en el Reglamento de Tránsito correspondiente;
+V. En el caso de los vehículos sujetos a concesión mostrar los documentos que lo acreditan o los permisos correspondientes y demás documentos establecidos en el Reglamento de Tránsito correspondiente;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Usar cinturón de seguridad, esta medida también la deberán atender todos los ocupantes de automóviles de uso público o privado;
+VI. Usar cinturón de seguridad, esta medida también la deberán atender todos los ocupantes de automóviles de uso público o privado;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Usar sillas porta infantes cuando a bordo del vehículo se encuentran uno o varios menores de cinco años de edad;
+VII. Usar sillas porta infantes cuando a bordo del vehículo se encuentran uno o varios menores de cinco años de edad;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Ubicar a los menores en el asiento posterior del vehículo;
+VIII. Ubicar a los menores en el asiento posterior del vehículo;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Abstenerse de conducir vehículos automotores cuando se encuentren bajo la influencia de bebidas alcohólicas, estupefacientes u otras sustancias tóxicas;
+IX. Abstenerse de conducir vehículos automotores cuando se encuentren bajo la influencia de bebidas alcohólicas, estupefacientes u otras sustancias tóxicas;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-Abstenerse el conductor o chofer de utilizar mientras se encuentra en circulación o transitando con un vehículo un dispositivo de comunicación móvil, tales como radios, teléfonos y otros, que disminuyan la habilidad y capacidad de reacción al conductor de un vehículo;
+X. Abstenerse el conductor o chofer de utilizar mientras se encuentra en circulación o transitando con un vehículo un dispositivo de comunicación móvil, tales como radios, teléfonos y otros, que disminuyan la habilidad y capacidad de reacción al conductor de un vehículo;
 
 *ADICIONADA, P.O. 16 DE ENERO DE 2019*
 
-No arrojar basura a la vía pública y evitar que los pasajeros o acompañantes del vehículo a su cargo lo hagan;
+XI. No arrojar basura a la vía pública y evitar que los pasajeros o acompañantes del vehículo a su cargo lo hagan;
 
 *REFORMADA, P.O. 5 DE MARZO DE 2026*
 
-Respetar las señales de tránsito restrictivas y dispositivos para el control de tránsito;
+XII. Respetar las señales de tránsito restrictivas y dispositivos para el control de tránsito;
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Abstenerse de instalar o utilizar anti-radares o detector de radares en los vehículos;
+XIII. Abstenerse de instalar o utilizar anti-radares o detector de radares en los vehículos;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Circular sin elementos que obstruyan la visibilidad de las placas de circulación, y portar tarjeta de circulación, calcomanías y hologramas autorizados por la autoridad competente, licencia de conducir vigente y seguro de responsabilidad civil por daños a terceras personas, y
+XIV. Circular sin elementos que obstruyan la visibilidad de las placas de circulación, y portar tarjeta de circulación, calcomanías y hologramas autorizados por la autoridad competente, licencia de conducir vigente y seguro de responsabilidad civil por daños a terceras personas, y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 5 DE MARZO DE 2026*
 
-Las obligaciones que se establezcan en la presente Ley y el Reglamento de Tránsito correspondiente.
+XV. Las obligaciones que se establezcan en la presente Ley y el Reglamento de Tránsito correspondiente.
 
 ###### Artículo 218 Bis.
 
@@ -5753,17 +5758,17 @@ Los gastos ocasionados por el traslado del vehículo al depósito vehicular corr
 
 La Dirección de la Policía Preventiva Municipal y Tránsito o la del Estado según sea la competencia, a fin de prevenir todo tipo de accidentes y evitar la pérdida de vidas y daños materiales a los usuarios de las vías públicas, implementará equipos y dispositivos tecnológicos siguientes:
 
-Cámaras electrónicas para detectar a los vehículos que infrinjan los artículos establecidos en el Reglamento de Tránsito correspondiente;
+I. Cámaras electrónicas para detectar a los vehículos que infrinjan los artículos establecidos en el Reglamento de Tránsito correspondiente;
 
-Dispositivos de radar y láser, mediante pizarras electrónicas o pistolas para detectar el exceso en los límites de velocidad permitidos por el Reglamento de Tránsito correspondiente;
+II. Dispositivos de radar y láser, mediante pizarras electrónicas o pistolas para detectar el exceso en los límites de velocidad permitidos por el Reglamento de Tránsito correspondiente;
 
-Radares detectores para identificar los vehículos y las placas de los mismos, que excedan los límites de velocidad establecidos en el Reglamento de Tránsito y en las vías públicas, a través de la toma de fotografías que reportarán el lugar, la fecha, la hora y la velocidad a la cual transita el vehículo;
+III. Radares detectores para identificar los vehículos y las placas de los mismos, que excedan los límites de velocidad establecidos en el Reglamento de Tránsito y en las vías públicas, a través de la toma de fotografías que reportarán el lugar, la fecha, la hora y la velocidad a la cual transita el vehículo;
 
-Sistemas electrónicos de video-vigilancia, fijos o móviles, para identificar a los vehículos infractores de los límites de velocidad, y de los Dispositivos para el Control del Tránsito y la Vialidad, de acuerdo a lo establecido en el Reglamento de Tránsito correspondiente;
+IV. Sistemas electrónicos de video-vigilancia, fijos o móviles, para identificar a los vehículos infractores de los límites de velocidad, y de los Dispositivos para el Control del Tránsito y la Vialidad, de acuerdo a lo establecido en el Reglamento de Tránsito correspondiente;
 
-Sistemas y equipos electrónicos instalados en cruces, que emitirán secuencias fotográficas de los vehículos que participen en un hecho o accidente de tránsito previsto en el Reglamento de Tránsito correspondiente; y,
+V. Sistemas y equipos electrónicos instalados en cruces, que emitirán secuencias fotográficas de los vehículos que participen en un hecho o accidente de tránsito previsto en el Reglamento de Tránsito correspondiente; y,
 
-Demás dispositivos afines a los programas viales.
+VI. Demás dispositivos afines a los programas viales.
 
 En las vialidades donde se encuentren dispositivos fijos o semifijos de equipos y sistemas tecnológicos se instalarán señalizaciones de los mismos, cerca del lugar en donde se encuentren.
 
@@ -5773,11 +5778,11 @@ En las vialidades donde se encuentren dispositivos fijos o semifijos de equipos 
 
 Las señales de Tránsito se clasificarán en:
 
-Preventivas: Aquéllas que tienen por objeto advertir la existencia y naturaleza de un peligro en el camino.
+I. Preventivas: Aquéllas que tienen por objeto advertir la existencia y naturaleza de un peligro en el camino.
 
-Restrictivas: Aquéllas que tienen por objeto indicar la existencia de ciertas limitaciones y prohibiciones que regulan el tránsito.
+II. Restrictivas: Aquéllas que tienen por objeto indicar la existencia de ciertas limitaciones y prohibiciones que regulan el tránsito.
 
-Informativas: Aquéllas que tienen por objeto guiar al usuario a lo largo de la ruta e informarle sobre las calles o caminos que se encuentren y los nombres de las poblaciones, lugares de interés y sus distancias.
+III. Informativas: Aquéllas que tienen por objeto guiar al usuario a lo largo de la ruta e informarle sobre las calles o caminos que se encuentren y los nombres de las poblaciones, lugares de interés y sus distancias.
 
 ###### Artículo 232.
 
@@ -5811,17 +5816,17 @@ Los conductores que cometan alguna infracción a esta Ley o su Reglamento de Tr�
 
 Sin perjuicio de lo establecido en el artículo 201 de esta Ley, las sanciones que se aplicarán por contravenir las disposiciones de este Título y del Reglamento de Tránsito correspondiente, serán las siguientes:
 
-Amonestación o apercibimiento;
+I. Amonestación o apercibimiento;
 
-Multa conforme lo señale el Reglamento de Tránsito correspondiente;
+II. Multa conforme lo señale el Reglamento de Tránsito correspondiente;
 
-Arresto hasta por treinta y seis horas;
+III. Arresto hasta por treinta y seis horas;
 
-Suspensión de licencia o permiso de conducir;
+IV. Suspensión de licencia o permiso de conducir;
 
-Revocación de licencia o permiso de conducir, y
+V. Revocación de licencia o permiso de conducir, y
 
-Retención de vehículos.
+VI. Retención de vehículos.
 
 El Reglamento de Tránsito correspondiente, establecerá los parámetros para la aplicación de las sanciones establecidas en las fracciones anteriores.
 
@@ -5855,11 +5860,11 @@ La Dirección de la Policía Preventiva Municipal y Tránsito o la del Estado pa
 
 Los propietarios de vehículos son responsables en los siguientes casos:
 
-Por todo género de infracciones a la presente Ley y Reglamento de Tránsito correspondiente cometidas por cualquier persona que maneje su vehículo;
+I. Por todo género de infracciones a la presente Ley y Reglamento de Tránsito correspondiente cometidas por cualquier persona que maneje su vehículo;
 
-Por los daños que ocasione su vehículo, directamente o por responsabilidad civil;
+II. Por los daños que ocasione su vehículo, directamente o por responsabilidad civil;
 
-Por las infracciones que resultarán si al cambiar de propietario, no se realizan las bajas y altas de acuerdo al Reglamento de Tránsito correspondiente.
+III. Por las infracciones que resultarán si al cambiar de propietario, no se realizan las bajas y altas de acuerdo al Reglamento de Tránsito correspondiente.
 
 ###### Artículo 242.
 
@@ -5899,23 +5904,23 @@ El Fondo tendrá por objeto captar, administrar y aportar recursos que contribuy
 
 El Fondo para la Movilidad privilegiará los programas, proyectos, estudios, instrumentos jurídicos o acciones destinadas a la mejora del servicio público de transporte, de manera enunciativa, más no limitativa, los recursos podrán destinarse a:
 
-Componentes físicos, estructurales o espaciales del SITQROO;
+I. Componentes físicos, estructurales o espaciales del SITQROO;
 
-Componentes operativos, funcionales o tecnológicos del SITQROO;
+II. Componentes operativos, funcionales o tecnológicos del SITQROO;
 
-Componentes normativos, administrativos o de soporte institucional del sector movilidad;
+III. Componentes normativos, administrativos o de soporte institucional del sector movilidad;
 
-Componentes sociales, culturales o educativos vinculados a la seguridad vial y la movilidad sustentable;
+IV. Componentes sociales, culturales o educativos vinculados a la seguridad vial y la movilidad sustentable;
 
-Planeación, implementación, desarrollo, equipamiento, financiamiento, operación y mantenimiento de infraestructura y sistemas necesarios para el transporte público y la movilidad, mediante instrumentos jurídicos o financieros que aseguren su viabilidad técnica, operativa y económica;
+V. Planeación, implementación, desarrollo, equipamiento, financiamiento, operación y mantenimiento de infraestructura y sistemas necesarios para el transporte público y la movilidad, mediante instrumentos jurídicos o financieros que aseguren su viabilidad técnica, operativa y económica;
 
-Mecanismos de gestión, administración o control de los recursos asociados a la prestación del servicio público de transporte masivo, incluyendo la transferencia de recursos al fideicomiso del SITQROO que, en su caso, se constituya para tal efecto;
+VI. Mecanismos de gestión, administración o control de los recursos asociados a la prestación del servicio público de transporte masivo, incluyendo la transferencia de recursos al fideicomiso del SITQROO que, en su caso, se constituya para tal efecto;
 
-Cualquier otro componente necesario para el cumplimiento de los fines del Fondo conforme a su marco jurídico aplicable;
+VII. Cualquier otro componente necesario para el cumplimiento de los fines del Fondo conforme a su marco jurídico aplicable;
 
-Proyectos relacionados con el objeto del Fideicomiso del SITQROO, y
+VIII. Proyectos relacionados con el objeto del Fideicomiso del SITQROO, y
 
-Las demás necesarias para la mejora continua de la movilidad en el Estado.
+IX. Las demás necesarias para la mejora continua de la movilidad en el Estado.
 
 ###### Artículo 247.
 
@@ -5923,33 +5928,33 @@ Las demás necesarias para la mejora continua de la movilidad en el Estado.
 
 Los recursos del Fondo para la Movilidad del Estado de Quintana Roo estarán integrados por:
 
-Los recursos destinados para ese efecto en el Presupuesto de Egresos;
+I. Los recursos destinados para ese efecto en el Presupuesto de Egresos;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Los que le asignen o transfieran los gobiernos federal, estatal o municipal, así como organismos e instituciones internacionales;
+I Bis. Los que le asignen o transfieran los gobiernos federal, estatal o municipal, así como organismos e instituciones internacionales;
 
-Los productos de sus operaciones y de la inversión de fondos;
+II. Los productos de sus operaciones y de la inversión de fondos;
 
-Los relativos al pago de derechos correspondientes a la resolución administrativa de impacto de movilidad y cualquier otro tipo de ingresos por la realización de acciones de compensación de los efectos negativos sobre la movilidad y la calidad de vida que, en su caso, le sean transferidos por la Secretaría de Finanzas y Planeación del Estado, en términos de los ordenamientos jurídicos aplicables y previa autorización de la persona titular del Poder Ejecutivo Estatal;
+III. Los relativos al pago de derechos correspondientes a la resolución administrativa de impacto de movilidad y cualquier otro tipo de ingresos por la realización de acciones de compensación de los efectos negativos sobre la movilidad y la calidad de vida que, en su caso, le sean transferidos por la Secretaría de Finanzas y Planeación del Estado, en términos de los ordenamientos jurídicos aplicables y previa autorización de la persona titular del Poder Ejecutivo Estatal;
 
-Lo relativo al pago de derechos correspondientes por acciones conjuntas y con acuerdos previos con los Ayuntamientos, en materia de tránsito y vialidad;
+IV. Lo relativo al pago de derechos correspondientes por acciones conjuntas y con acuerdos previos con los Ayuntamientos, en materia de tránsito y vialidad;
 
-Las herencias, legados y donaciones que reciba;
+V. Las herencias, legados y donaciones que reciba;
 
-(DEROGADA, P.O. 5 DE MARZO DE 2026)
+VI. (DEROGADA, P.O. 5 DE MARZO DE 2026)
 
 *REFORMADA [N. DE E. ADICIONADA], P.O. 5 DE MARZO DE 2026*
 
-Las utilidades, intereses, dividendos y rendimientos de sus bienes y derechos;
+VII. Las utilidades, intereses, dividendos y rendimientos de sus bienes y derechos;
 
 *ADICIONADA, P.O. 5 DE MARZO DE 2026*
 
-Los que le asignen o transfieran los gobiernos federal, estatal o municipal, así como organismos e instituciones internacionales, y
+VIII. Los que le asignen o transfieran los gobiernos federal, estatal o municipal, así como organismos e instituciones internacionales, y
 
 *ADICIONADA [N. DE E. REUBICADA], P.O. 5 DE MARZO DE 2026*
 
-Los demás recursos que se generen por cualquier otro concepto.
+IX. Los demás recursos que se generen por cualquier otro concepto.
 
 ###### Artículo 248.
 
@@ -5967,13 +5972,13 @@ La administración del Fondo para la Movilidad estará a cargo del Comité Técn
 
 Las fuentes de financiamiento para la movilidad, seguridad vial, infraestructura y otros servicios auxiliares son las siguientes:
 
-Los fondos, que podrán integrarse con recursos internacionales, federales, estatales y municipales, que financien acciones relacionadas con la movilidad, seguridad vial, infraestructura y servicios auxiliares;
+I. Los fondos, que podrán integrarse con recursos internacionales, federales, estatales y municipales, que financien acciones relacionadas con la movilidad, seguridad vial, infraestructura y servicios auxiliares;
 
-Los programas y proyectos de inversión relacionados con la movilidad, seguridad vial, infraestructura y servicios auxiliares, a inscribirse en la cartera de proyectos de la Secretaría de Hacienda y Crédito Público;
+II. Los programas y proyectos de inversión relacionados con la movilidad, seguridad vial, infraestructura y servicios auxiliares, a inscribirse en la cartera de proyectos de la Secretaría de Hacienda y Crédito Público;
 
-Las aportaciones de instancias privadas, educativas, culturales, así como organismos internacionales, de conformidad con las disposiciones aplicables, y
+III. Las aportaciones de instancias privadas, educativas, culturales, así como organismos internacionales, de conformidad con las disposiciones aplicables, y
 
-Cualquier otra aportación en relación con proyectos para la movilidad, seguridad vial, infraestructura y servicios auxiliares.
+IV. Cualquier otra aportación en relación con proyectos para la movilidad, seguridad vial, infraestructura y servicios auxiliares.
 
 ## TRANSITORIOS
 
@@ -6029,11 +6034,11 @@ Se derogan todas aquellas disposiciones que se opongan a la presente Ley.
 
 El Instituto expedirá, a más tardar, dentro de los seis meses siguientes a la entrada en vigor del presente ordenamiento:
 
-El Programa Integral de Movilidad;
+a) El Programa Integral de Movilidad;
 
-El Programa Integral de Seguridad Vial, y
+b) El Programa Integral de Seguridad Vial, y
 
-Los formatos de concesiones, permisos y autorizaciones a que se refiere esta Ley, los cuales deberán publicarse en el Periódico Oficial del Estado. Mientras tanto, los interesados seguirán presentando sus solicitudes en la forma y términos previos a la entrada en vigor de esta Ley.
+c) Los formatos de concesiones, permisos y autorizaciones a que se refiere esta Ley, los cuales deberán publicarse en el Periódico Oficial del Estado. Mientras tanto, los interesados seguirán presentando sus solicitudes en la forma y términos previos a la entrada en vigor de esta Ley.
 
 Los Ayuntamientos expedirán sus Programas Municipales de Movilidad dentro de los noventa días naturales, posteriores al vencimiento del plazo previsto en el primer párrafo de este artículo.
 
@@ -6063,7 +6068,7 @@ EL SECRETARIO DE GOBIERNO DEL ESTADO DE QUINTANA ROO.
 
 (RUBRICA)
 
-FRANCISCO XAVIER LÓPEZ MENA
+LIC. FRANCISCO XAVIER LÓPEZ MENA
 
 *[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
 

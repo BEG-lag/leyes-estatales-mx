@@ -2,9 +2,10 @@
  "revisado": "2026-12-19",
  "textos": {
   "aguascalientes_codigo_civil": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-11-02",
-   "congreso": "2026-11-30"
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-30",
+   "congreso": "2026-11-30",
+   "actualizado": "2026-12-19"
   },
   "aguascalientes_codigo_de_procedimientos_civiles": {
    "estado": "coincide",
@@ -17,9 +18,10 @@
    "congreso": "2025-12-26"
   },
   "aguascalientes_codigo_penal": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-10-12",
-   "congreso": "2026-12-07"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-07",
+   "congreso": "2026-12-07",
+   "actualizado": "2026-12-19"
   },
   "aguascalientes_constitucion": {
    "estado": "coincide",
@@ -42,9 +44,10 @@
    "congreso": "2026-01-12"
   },
   "aguascalientes_ley_municipal": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-07-03",
-   "congreso": "2026-11-30"
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-30",
+   "congreso": "2026-11-30",
+   "actualizado": "2026-12-19"
   },
   "baja_california_codigo_civil": {
    "estado": "sin_confirmar",
@@ -526,9 +529,10 @@
    "congreso": "2026-10-01"
   },
   "edomex_ley_organica_municipal": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-12-01",
-   "congreso": "2026-12-11"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-11",
+   "congreso": "2026-12-11",
+   "actualizado": "2026-12-19"
   },
   "guanajuato_codigo_civil": {
    "estado": "coincide",
@@ -587,9 +591,10 @@
    "congreso": "2025-12-23"
   },
   "guerrero_codigo_penal": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-05-22",
-   "congreso": "2026-10-23"
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-23",
+   "congreso": "2026-10-23",
+   "actualizado": "2026-12-19"
   },
   "guerrero_constitucion": {
    "estado": "sin_confirmar",
@@ -685,9 +690,10 @@
    "congreso": "2026-10-29"
   },
   "jalisco_codigo_de_procedimientos_civiles": {
-   "estado": "atrasado",
-   "ultima_reforma": "2021-07-06",
-   "congreso": "2023-09-05"
+   "estado": "coincide",
+   "ultima_reforma": "2023-09-05",
+   "congreso": "2023-09-05",
+   "actualizado": "2026-12-19"
   },
   "jalisco_codigo_fiscal": {
    "estado": "coincide",
@@ -700,9 +706,10 @@
    "congreso": "2026-10-30"
   },
   "jalisco_constitucion": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-10-29",
-   "congreso": "2026-12-04"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-04",
+   "congreso": "2026-12-04",
+   "actualizado": "2026-12-19"
   },
   "jalisco_ley_de_hacienda": {
    "estado": "coincide",
@@ -909,9 +916,10 @@
    "congreso": "2023-01-25"
   },
   "nl_ley_de_hacienda_municipal": {
-   "estado": "atrasado",
-   "ultima_reforma": "2023-01-25",
-   "congreso": "2026-12-03"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-03",
+   "congreso": "2026-12-03",
+   "actualizado": "2026-12-19"
   },
   "nl_ley_de_movilidad": {
    "estado": "coincide",
@@ -929,9 +937,10 @@
    "congreso": "2025-11-07"
   },
   "oaxaca_codigo_civil": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-08-01",
-   "congreso": "2026-09-05"
+   "estado": "coincide",
+   "ultima_reforma": "2026-09-05",
+   "congreso": "2026-09-05",
+   "actualizado": "2026-12-19"
   },
   "oaxaca_codigo_de_procedimientos_civiles": {
    "estado": "coincide",
@@ -939,9 +948,10 @@
    "congreso": "2021-03-13"
   },
   "oaxaca_codigo_familiar": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-08-01",
-   "congreso": "2026-09-26"
+   "estado": "coincide",
+   "ultima_reforma": "2026-09-26",
+   "congreso": "2026-09-26",
+   "actualizado": "2026-12-19"
   },
   "oaxaca_codigo_fiscal": {
    "estado": "coincide",
@@ -949,9 +959,10 @@
    "congreso": "2025-12-10"
   },
   "oaxaca_codigo_penal": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-07-25",
-   "congreso": "2026-10-10"
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-10",
+   "congreso": "2026-10-10",
+   "actualizado": "2026-12-19"
   },
   "oaxaca_constitucion": {
    "estado": "coincide",
@@ -987,9 +998,10 @@
    "ultima_reforma": "2025-12-31"
   },
   "oaxaca_ley_organica_municipal": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-08-01",
-   "congreso": "2026-10-17"
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-17",
+   "congreso": "2026-10-17",
+   "actualizado": "2026-12-19"
   },
   "puebla_codigo_civil": {
    "estado": "sin_confirmar",
@@ -1072,28 +1084,33 @@
    "ultima_reforma": "2026-08-07"
   },
   "quintana_roo_codigo_civil": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-07-23",
-   "congreso": "2026-12-08"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-08",
+   "congreso": "2026-12-08",
+   "actualizado": "2026-12-19"
   },
   "quintana_roo_codigo_de_procedimientos_civiles": {
    "estado": "abrogado",
    "ultima_reforma": "2026-05-28"
   },
   "quintana_roo_codigo_fiscal": {
-   "estado": "atrasado",
-   "ultima_reforma": "2025-12-16",
-   "congreso": "2026-12-16"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-16",
+   "congreso": "2026-12-16",
+   "actualizado": "2026-12-19",
+   "en_vigor": "2027-01-01"
   },
   "quintana_roo_codigo_penal": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-04-10",
-   "congreso": "2026-12-08"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-08",
+   "congreso": "2026-12-08",
+   "actualizado": "2026-12-19"
   },
   "quintana_roo_constitucion": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-06-22",
-   "congreso": "2026-12-08"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-08",
+   "congreso": "2026-12-08",
+   "actualizado": "2026-12-19"
   },
   "quintana_roo_ley_de_condominio": {
    "estado": "coincide",
@@ -1111,9 +1128,10 @@
    "congreso": "2024-06-05"
   },
   "quintana_roo_ley_de_movilidad": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-03-05",
-   "congreso": "2026-12-08"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-08",
+   "congreso": "2026-12-08",
+   "actualizado": "2026-12-19"
   },
   "quintana_roo_ley_de_transparencia": {
    "estado": "coincide",
@@ -1121,9 +1139,10 @@
    "congreso": "2025-11-25"
   },
   "quintana_roo_ley_municipal": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-05-29",
-   "congreso": "2026-12-07"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-07",
+   "congreso": "2026-12-07",
+   "actualizado": "2026-12-19"
   },
   "san_luis_potosi_codigo_civil": {
    "estado": "coincide",
@@ -1287,9 +1306,11 @@
    "ultima_reforma": "2019-10-16"
   },
   "tabasco_codigo_fiscal": {
-   "estado": "atrasado",
-   "ultima_reforma": "2025-12-24",
-   "congreso": "2026-12-12"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-12",
+   "congreso": "2026-12-12",
+   "actualizado": "2026-12-19",
+   "en_vigor": "2027-01-01"
   },
   "tabasco_codigo_penal": {
    "estado": "coincide",
@@ -1308,7 +1329,8 @@
   "tabasco_ley_de_hacienda": {
    "estado": "atrasado",
    "ultima_reforma": "2026-04-11",
-   "congreso": "2026-12-12"
+   "congreso": "2026-12-12",
+   "en_vigor": "2027-01-01"
   },
   "tabasco_ley_de_hacienda_municipal": {
    "estado": "sin_confirmar",
@@ -1363,9 +1385,10 @@
    "congreso": "2026-08-18"
   },
   "tamaulipas_ley_de_movilidad": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-03-30",
-   "congreso": "2026-12-07"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-07",
+   "congreso": "2026-12-07",
+   "actualizado": "2026-12-19"
   },
   "tamaulipas_ley_de_transito": {
    "estado": "coincide",
@@ -1388,9 +1411,10 @@
    "congreso": "2018-09-04"
   },
   "tlaxcala_codigo_financiero": {
-   "estado": "atrasado",
-   "ultima_reforma": "2025-11-28",
-   "congreso": "2026-12-07"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-07",
+   "congreso": "2026-12-07",
+   "actualizado": "2026-12-19"
   },
   "tlaxcala_codigo_penal": {
    "estado": "coincide",
@@ -1457,14 +1481,16 @@
    "congreso": "2021-03-22"
   },
   "veracruz_ley_de_transparencia": {
-   "estado": "atrasado",
-   "ultima_reforma": "2025-06-30",
-   "congreso": "2026-11-24"
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-24",
+   "congreso": "2026-11-24",
+   "actualizado": "2026-12-19"
   },
   "veracruz_ley_organica_municipal": {
-   "estado": "atrasado",
-   "ultima_reforma": "2026-10-29",
-   "congreso": "2026-12-10"
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-10",
+   "congreso": "2026-12-10",
+   "actualizado": "2026-12-19"
   },
   "yucatan_codigo_civil": {
    "estado": "sin_confirmar",

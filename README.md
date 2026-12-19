@@ -1,6 +1,6 @@
 # leyes-estatales-mx
 
-**349 ordenamientos de las 32 entidades de México, en Markdown:** constituciones, códigos civiles, penales, de procedimientos civiles y fiscales, y algunas leyes. Son 201,208 artículos, uno por encabezado.
+**349 ordenamientos de las 32 entidades de México, en Markdown:** constituciones, códigos civiles, penales, de procedimientos civiles y fiscales, y algunas leyes. Son 201,223 artículos, uno por encabezado.
 
 > [!IMPORTANT]
 > No oficial. No constituye opinión legal. Sólo el periódico oficial de cada entidad es fuente auténtica: antes de citar un artículo, confirma ahí que no haya reformas posteriores.
@@ -14,7 +14,8 @@ Las leyes federales no están aquí: viven en [leyes-mx](https://github.com/BEG-
 ## Qué no es
 
 - **No están todas las leyes de cada estado.** Hay entre 9 y 13 por entidad.
-- **No hay historial.** Sólo el texto a la fecha en que se consultó (`captured`, en el encabezado de cada archivo).
+- **Casi no hay historial.** Es el texto a la fecha en que se consultó (`captured`, en el encabezado). Sólo se guarda la versión anterior cuando la reforma publicada aún no rige.
+- **Faltan números de fracción e inciso en 325 textos.** El contenido está completo, pero sin las etiquetas «I.» o «a)». En los 24 revisados el 19-12-2026 ya están.
 - **No se cotejaron contra el periódico oficial.** La numeración de los artículos se revisó en los 349: en 26 falta algún número y en 41 hay alguno repetido.
 
 ## ¿Están vigentes?
@@ -23,10 +24,14 @@ El 19-12-2026 se comparó la fecha de última reforma de cada texto con la que p
 
 | Resultado | Textos | Qué significa |
 |:--|--:|:--|
-| Coincide | 148 | La fecha es la misma que publica el congreso |
-| Atrasado | 24 | El congreso ya publica una reforma posterior que este texto no incluye |
+| Coincide | 171 | La fecha es la misma que publica el congreso |
+| Atrasado | 1 | El congreso ya publica una reforma posterior que este texto no incluye |
 | Abrogado | 1 | La Suprema Corte lo marca como abrogado. Se conserva porque puede regir asuntos anteriores |
 | Sin confirmar | 176 | El congreso no publica la fecha, o su sitio no se pudo consultar |
+
+**23 textos se pusieron al día el 19-12-2026** con el documento que publica su congreso. Sólo se sustituyeron los artículos que reformó algún decreto posterior a nuestro corte; el encabezado los enumera (`updated_articles`) y enlaza al documento (`congress_source`).
+
+**Tres reformas fiscales rigen a partir del 1 de enero de 2027:** las de los códigos fiscales de Quintana Roo y Tabasco, y la de la Ley de Hacienda de Tabasco. De los dos códigos ya está aquí el texto nuevo, y el que rige hasta el 31 de diciembre de 2026 se conserva en [`historial/`](historial). La Ley de Hacienda de Tabasco todavía tiene el texto anterior.
 
 Que la fecha coincida no prueba que el texto sea idéntico, y los congresos también se atrasan.
 
@@ -38,15 +43,15 @@ Que la fecha coincida no prueba que el texto sea idéntico, y los congresos tamb
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Código Civil del Estado de Aguascalientes](estados/aguascalientes/aguascalientes_codigo_civil.md) | 2026-11-02 | 2,988 | **Atrasado** (2026-11-30) |
+| [Código Civil del Estado de Aguascalientes](estados/aguascalientes/aguascalientes_codigo_civil.md) | 2026-11-30 | 2,989 | Coincide |
 | [Código de Procedimientos Civiles del Estado de Aguascalientes](estados/aguascalientes/aguascalientes_codigo_de_procedimientos_civiles.md) | 2018-11-12 | 924 | Coincide |
 | [Código Fiscal del Estado de Aguascalientes](estados/aguascalientes/aguascalientes_codigo_fiscal.md) | 2025-12-26 | 310 | Coincide |
-| [Código Penal para el Estado de Aguascalientes](estados/aguascalientes/aguascalientes_codigo_penal.md) | 2026-10-12 | 242 | **Atrasado** (2026-12-07) |
+| [Código Penal para el Estado de Aguascalientes](estados/aguascalientes/aguascalientes_codigo_penal.md) | 2026-12-07 | 242 | Coincide |
 | [Constitución Política del Estado de Aguascalientes](estados/aguascalientes/aguascalientes_constitucion.md) | 2026-09-07 | 133 | Coincide |
 | [Ley de Hacienda del Estado de Aguascalientes](estados/aguascalientes/aguascalientes_ley_de_hacienda.md) | 2025-05-26 | 143 | Coincide |
 | [Ley de Movilidad y Seguridad Vial del Estado de Aguascalientes](estados/aguascalientes/aguascalientes_ley_de_movilidad.md) | 2026-05-22 | 393 | Coincide |
 | [Ley de Transparencia y Acceso a la Información Pública del Estado de Aguascalientes](estados/aguascalientes/aguascalientes_ley_de_transparencia.md) | 2026-01-12 | 104 | Coincide |
-| [Ley Municipal para el Estado de Aguascalientes](estados/aguascalientes/aguascalientes_ley_municipal.md) | 2026-07-03 | 193 | **Atrasado** (2026-11-30) |
+| [Ley Municipal para el Estado de Aguascalientes](estados/aguascalientes/aguascalientes_ley_municipal.md) | 2026-11-30 | 193 | Coincide |
 
 **Baja California**
 
@@ -201,7 +206,7 @@ Que la fecha coincida no prueba que el texto sea idéntico, y los congresos tamb
 | [Ley que Regula el Régimen de Propiedad en Condominio en el Estado de México](estados/estado-de-mexico/edomex_ley_de_condominio.md) | 2024-04-29 | 64 | Sin confirmar |
 | [Ley de Movilidad y Seguridad Vial del Estado de México y Sus Municipios](estados/estado-de-mexico/edomex_ley_de_movilidad.md) | 2026-11-24 | 110 | Sin confirmar |
 | [Ley de Transparencia y Acceso a la Información Pública del Estado de México y Municipios](estados/estado-de-mexico/edomex_ley_de_transparencia.md) | 2026-10-01 | 181 | Coincide |
-| [Ley Orgánica Municipal del Estado de México](estados/estado-de-mexico/edomex_ley_organica_municipal.md) | 2026-12-01 | 246 | **Atrasado** (2026-12-11) |
+| [Ley Orgánica Municipal del Estado de México](estados/estado-de-mexico/edomex_ley_organica_municipal.md) | 2026-12-11 | 246 | Coincide |
 
 **Guanajuato**
 
@@ -224,7 +229,7 @@ Que la fecha coincida no prueba que el texto sea idéntico, y los congresos tamb
 | [Código Civil del Estado Libre y Soberano de Guerrero, Número 358](estados/guerrero/guerrero_codigo_civil.md) | 2026-04-07 | 2,964 | Coincide |
 | [Código Procesal Civil del Estado Libre y Soberano de Guerrero Número 364](estados/guerrero/guerrero_codigo_de_procedimientos_civiles.md) | 2022-12-30 | 799 | Coincide |
 | [Código Fiscal del Estado de Guerrero Número 420](estados/guerrero/guerrero_codigo_fiscal.md) | 2025-12-23 | 237 | Coincide |
-| [Código Penal para el Estado Libre y Soberano de Guerrero, Número 499](estados/guerrero/guerrero_codigo_penal.md) | 2026-05-22 | 417 | **Atrasado** (2026-10-23) |
+| [Código Penal para el Estado Libre y Soberano de Guerrero, Número 499](estados/guerrero/guerrero_codigo_penal.md) | 2026-10-23 | 420 | Coincide |
 | [Constitución Política del Estado Libre y Soberano de Guerrero](estados/guerrero/guerrero_constitucion.md) | 2026-04-21 | 213 | Sin confirmar |
 | [Ley Número 240 de Propiedad en Condominio para el Estado de Guerrero](estados/guerrero/guerrero_ley_de_condominio.md) | 2025-05-27 | 102 | Coincide |
 | [Ley Número 419 de Hacienda del Estado de Guerrero](estados/guerrero/guerrero_ley_de_hacienda.md) | 2025-12-23 | 317 | Coincide |
@@ -257,10 +262,10 @@ Que la fecha coincida no prueba que el texto sea idéntico, y los congresos tamb
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
 | [Código Civil del Estado de Jalisco](estados/jalisco/jalisco_codigo_civil.md) | 2026-10-29 | 3,213 | Coincide |
-| [Código de Procedimientos Civiles del Estado de Jalisco](estados/jalisco/jalisco_codigo_de_procedimientos_civiles.md) | 2021-07-06 | 1,168 | **Atrasado** (2023-09-05) |
+| [Código de Procedimientos Civiles del Estado de Jalisco](estados/jalisco/jalisco_codigo_de_procedimientos_civiles.md) | 2023-09-05 | 1,168 | Coincide |
 | [Código Fiscal del Estado de Jalisco](estados/jalisco/jalisco_codigo_fiscal.md) | 2026-05-14 | 227 | Coincide |
 | [Código Penal para el Estado Libre y Soberano de Jalisco](estados/jalisco/jalisco_codigo_penal.md) | 2026-10-30 | 409 | Coincide |
-| [Constitución Política del Estado de Jalisco](estados/jalisco/jalisco_constitucion.md) | 2026-10-29 | 125 | **Atrasado** (2026-12-04) |
+| [Constitución Política del Estado de Jalisco](estados/jalisco/jalisco_constitucion.md) | 2026-12-04 | 125 | Coincide |
 | [Ley de Hacienda del Estado de Jalisco](estados/jalisco/jalisco_ley_de_hacienda.md) | 2024-02-24 | 94 | Coincide |
 | [Ley de Hacienda Municipal del Estado de Jalisco](estados/jalisco/jalisco_ley_de_hacienda_municipal.md) | 2025-10-16 | 336 | Coincide |
 | [Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco](estados/jalisco/jalisco_ley_de_movilidad.md) | 2026-10-29 | 430 | Coincide |
@@ -329,7 +334,7 @@ Que la fecha coincida no prueba que el texto sea idéntico, y los congresos tamb
 | [Constitución Política del Estado Libre y Soberano de Nuevo León](estados/nuevo-leon/nl_constitucion.md) | 2026-07-06 | 215 | Coincide |
 | [Ley de Propiedad en Condominio de Inmuebles para el Estado de Nuevo León](estados/nuevo-leon/nl_ley_de_condominio.md) | 2023-10-11 | 64 | Coincide |
 | [Ley de Hacienda del Estado, Nuevo Leon](estados/nuevo-leon/nl_ley_de_hacienda.md) | 2023-01-25 | 321 | Coincide |
-| [Ley de Hacienda para los Municipios del Estado de Nuevo León](estados/nuevo-leon/nl_ley_de_hacienda_municipal.md) | 2023-01-25 | 172 | **Atrasado** (2026-12-03) |
+| [Ley de Hacienda para los Municipios del Estado de Nuevo León](estados/nuevo-leon/nl_ley_de_hacienda_municipal.md) | 2026-12-03 | 172 | Coincide |
 | [Ley de Movilidad Sostenible, de Accesibilidad y Seguridad Vial para el Estado de Nuevo León](estados/nuevo-leon/nl_ley_de_movilidad.md) | 2026-10-30 | 294 | Coincide |
 | [Ley de Transparencia y Acceso a la Información Pública del Estado de Nuevo León](estados/nuevo-leon/nl_ley_de_transparencia.md) | 2022-04-15 | 210 | Coincide |
 | [Ley de Gobierno Municipal del Estado de Nuevo León](estados/nuevo-leon/nl_ley_municipal.md) | 2025-11-07 | 243 | Coincide |
@@ -338,11 +343,11 @@ Que la fecha coincida no prueba que el texto sea idéntico, y los congresos tamb
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Código Civil para el Estado de Oaxaca](estados/oaxaca/oaxaca_codigo_civil.md) | 2026-08-01 | 2,983 | **Atrasado** (2026-09-05) |
+| [Código Civil para el Estado de Oaxaca](estados/oaxaca/oaxaca_codigo_civil.md) | 2026-09-05 | 2,985 | Coincide |
 | [Código de Procedimientos Civiles para el Estado de Oaxaca](estados/oaxaca/oaxaca_codigo_de_procedimientos_civiles.md) | 2021-03-13 | 1,014 | Coincide |
-| [Código Familiar para el Estado de Oaxaca](estados/oaxaca/oaxaca_codigo_familiar.md) | 2026-08-01 | 1,077 | **Atrasado** (2026-09-26) |
+| [Código Familiar para el Estado de Oaxaca](estados/oaxaca/oaxaca_codigo_familiar.md) | 2026-09-26 | 1,077 | Coincide |
 | [Código Fiscal para el Estado de Oaxaca](estados/oaxaca/oaxaca_codigo_fiscal.md) | 2025-12-10 | 300 | Coincide |
-| [Código Penal para el Estado Libre y Soberano de Oaxaca](estados/oaxaca/oaxaca_codigo_penal.md) | 2026-07-25 | 575 | **Atrasado** (2026-10-10) |
+| [Código Penal para el Estado Libre y Soberano de Oaxaca](estados/oaxaca/oaxaca_codigo_penal.md) | 2026-10-10 | 577 | Coincide |
 | [Constitución Política del Estado Libre y Soberano de Oaxaca](estados/oaxaca/oaxaca_constitucion.md) | 2026-08-01 | 156 | Coincide |
 | [Ley que Regula el Régimen de Propiedad en Condominio de Inmuebles para el Estado de Oaxaca](estados/oaxaca/oaxaca_ley_de_condominio.md) | 2021-09-18 | 90 | Coincide |
 | [Ley Estatal de Hacienda del Estado de Oaxaca](estados/oaxaca/oaxaca_ley_de_hacienda.md) | 2025-12-10 | 91 | Coincide |
@@ -350,7 +355,7 @@ Que la fecha coincida no prueba que el texto sea idéntico, y los congresos tamb
 | [Ley de Movilidad para el Estado de Oaxaca](estados/oaxaca/oaxaca_ley_de_movilidad.md) | 2026-05-23 | 277 | Sin confirmar |
 | [Ley de Tránsito y Vialidad del Estado de Oaxaca](estados/oaxaca/oaxaca_ley_de_transito.md) | 2026-01-03 | 113 | Coincide |
 | [Ley de Transparencia, Acceso a la Información Pública con Sentido Social y Buen Gobierno del Estado de Oaxaca](estados/oaxaca/oaxaca_ley_de_transparencia.md) | 2025-12-31 | 215 | Sin confirmar |
-| [Ley Orgánica Municipal del Estado de Oaxaca](estados/oaxaca/oaxaca_ley_organica_municipal.md) | 2026-08-01 | 216 | **Atrasado** (2026-10-17) |
+| [Ley Orgánica Municipal del Estado de Oaxaca](estados/oaxaca/oaxaca_ley_organica_municipal.md) | 2026-10-17 | 216 | Coincide |
 
 **Puebla**
 
@@ -386,17 +391,17 @@ Que la fecha coincida no prueba que el texto sea idéntico, y los congresos tamb
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Código Civil para el Estado de Quintana Roo](estados/quintana-roo/quintana_roo_codigo_civil.md) | 2026-07-23 | 3,247 | **Atrasado** (2026-12-08) |
+| [Código Civil para el Estado de Quintana Roo](estados/quintana-roo/quintana_roo_codigo_civil.md) | 2026-12-08 | 3,252 | Coincide |
 | [Código de Procedimientos Civiles para el Estado Libre y Soberano de Quintana Roo](estados/quintana-roo/quintana_roo_codigo_de_procedimientos_civiles.md) | 2026-05-28 | 1,153 | **Abrogado** |
-| [Código Fiscal del Estado de Quintana Roo](estados/quintana-roo/quintana_roo_codigo_fiscal.md) | 2025-12-16 | 281 | **Atrasado** (2026-12-16) |
-| [Código Penal para el Estado Libre y Soberano de Quintana Roo](estados/quintana-roo/quintana_roo_codigo_penal.md) | 2026-04-10 | 388 | **Atrasado** (2026-12-08) |
-| [Constitución Política del Estado Libre y Soberano de Quintana Roo](estados/quintana-roo/quintana_roo_constitucion.md) | 2026-06-22 | 177 | **Atrasado** (2026-12-08) |
+| [Código Fiscal del Estado de Quintana Roo](estados/quintana-roo/quintana_roo_codigo_fiscal.md) | 2026-12-16 | 282 | Coincide (reforma en vigor el 2027-01-01) |
+| [Código Penal para el Estado Libre y Soberano de Quintana Roo](estados/quintana-roo/quintana_roo_codigo_penal.md) | 2026-12-08 | 389 | Coincide |
+| [Constitución Política del Estado Libre y Soberano de Quintana Roo](estados/quintana-roo/quintana_roo_constitucion.md) | 2026-12-08 | 177 | Coincide |
 | [Ley de Propiedad en Condominio de Inmuebles del Estado de Quintana Roo](estados/quintana-roo/quintana_roo_ley_de_condominio.md) | 2021-11-12 | 69 | Coincide |
 | [Ley de Hacienda del Estado de Quintana Roo](estados/quintana-roo/quintana_roo_ley_de_hacienda.md) | 2025-12-16 | 119 | Coincide |
 | [Ley de Hacienda de los Municipios del Estado de Quintana Roo](estados/quintana-roo/quintana_roo_ley_de_hacienda_municipal.md) | 2024-06-05 | 171 | Coincide |
-| [Ley de Movilidad del Estado de Quintana Roo](estados/quintana-roo/quintana_roo_ley_de_movilidad.md) | 2026-03-05 | 342 | **Atrasado** (2026-12-08) |
+| [Ley de Movilidad del Estado de Quintana Roo](estados/quintana-roo/quintana_roo_ley_de_movilidad.md) | 2026-12-08 | 342 | Coincide |
 | [Ley de Transparencia y Acceso a la Información Pública del Estado de Quintana Roo](estados/quintana-roo/quintana_roo_ley_de_transparencia.md) | 2025-11-25 | 197 | Coincide |
-| [Ley de los Municipios del Estado de Quintana Roo](estados/quintana-roo/quintana_roo_ley_municipal.md) | 2026-05-29 | 263 | **Atrasado** (2026-12-07) |
+| [Ley de los Municipios del Estado de Quintana Roo](estados/quintana-roo/quintana_roo_ley_municipal.md) | 2026-12-07 | 263 | Coincide |
 
 **San Luis Potosí**
 
@@ -454,11 +459,11 @@ Que la fecha coincida no prueba que el texto sea idéntico, y los congresos tamb
 |:--|:--|--:|:--|
 | [Código Civil para el Estado de Tabasco](estados/tabasco/tabasco_codigo_civil.md) | 2026-09-02 | 3,298 | Coincide |
 | [Código de Procedimientos Civiles para el Estado de Tabasco](estados/tabasco/tabasco_codigo_de_procedimientos_civiles.md) | 2019-10-16 | 769 | Sin confirmar |
-| [Código Fiscal del Estado de Tabasco](estados/tabasco/tabasco_codigo_fiscal.md) | 2025-12-24 | 232 | **Atrasado** (2026-12-12) |
+| [Código Fiscal del Estado de Tabasco](estados/tabasco/tabasco_codigo_fiscal.md) | 2026-12-12 | 232 | Coincide (reforma en vigor el 2027-01-01) |
 | [Código Penal para el Estado de Tabasco](estados/tabasco/tabasco_codigo_penal.md) | 2026-09-12 | 461 | Coincide |
 | [Constitución Política del Estado Libre y Soberano de Tabasco](estados/tabasco/tabasco_constitucion.md) | 2026-08-26 | 99 | Coincide |
 | [Ley de Condominios del Estado de Tabasco](estados/tabasco/tabasco_ley_de_condominio.md) | 2017-07-05 | 70 | Sin confirmar |
-| [Ley de Hacienda del Estado de Tabasco](estados/tabasco/tabasco_ley_de_hacienda.md) | 2026-04-11 | 181 | **Atrasado** (2026-12-12) |
+| [Ley de Hacienda del Estado de Tabasco](estados/tabasco/tabasco_ley_de_hacienda.md) | 2026-04-11 | 181 | **Atrasado** (2026-12-12, en vigor el 2027-01-01) |
 | [Ley de Hacienda Municipal del Estado de Tabasco](estados/tabasco/tabasco_ley_de_hacienda_municipal.md) | 2020-08-21 | 160 | Sin confirmar |
 | [Ley de Movilidad para el Estado de Tabasco](estados/tabasco/tabasco_ley_de_movilidad.md) | 2026-09-19 | 251 | Coincide |
 | [Ley de Transparencia y Acceso a la Información Pública del Estado de Tabasco](estados/tabasco/tabasco_ley_de_transparencia.md) | 2025-11-19 | 192 | Sin confirmar |
@@ -476,7 +481,7 @@ Que la fecha coincida no prueba que el texto sea idéntico, y los congresos tamb
 | [Constitución Política del Estado de Tamaulipas](estados/tamaulipas/tamaulipas_constitucion.md) | 2026-10-12 | 174 | Sin confirmar |
 | [Ley sobre el Régimen de Propiedad en Condominio de Bienes Inmuebles para el Estado de Tamaulipas](estados/tamaulipas/tamaulipas_ley_de_condominio.md) | 2021-12-21 | 77 | Coincide |
 | [Ley de Hacienda para el Estado de Tamaulipas](estados/tamaulipas/tamaulipas_ley_de_hacienda.md) | 2026-08-18 | 185 | Coincide |
-| [Ley de Movilidad del Estado de Tamaulipas](estados/tamaulipas/tamaulipas_ley_de_movilidad.md) | 2026-03-30 | 115 | **Atrasado** (2026-12-07) |
+| [Ley de Movilidad del Estado de Tamaulipas](estados/tamaulipas/tamaulipas_ley_de_movilidad.md) | 2026-12-07 | 115 | Coincide |
 | [Ley de Tránsito del Estado de Tamaulipas](estados/tamaulipas/tamaulipas_ley_de_transito.md) | 2026-11-20 | 79 | Coincide |
 | [Ley de Transparencia y Acceso a la Información Pública del Estado de Tamaulipas](estados/tamaulipas/tamaulipas_ley_de_transparencia.md) | 2026-08-18 | 176 | Coincide |
 
@@ -486,7 +491,7 @@ Que la fecha coincida no prueba que el texto sea idéntico, y los congresos tamb
 |:--|:--|--:|:--|
 | [Código Civil para el Estado Libre y Soberano de Tlaxcala](estados/tlaxcala/tlaxcala_codigo_civil.md) | 2024-06-18 | 3,139 | Coincide |
 | [Código de Procedimientos Civiles para el Estado Libre y Soberano de Tlaxcala](estados/tlaxcala/tlaxcala_codigo_de_procedimientos_civiles.md) | 2018-09-04 | 1,614 | Coincide |
-| [Código Financiero para el Estado de Tlaxcala y Sus Municipios](estados/tlaxcala/tlaxcala_codigo_financiero.md) | 2025-11-28 | 622 | **Atrasado** (2026-12-07) |
+| [Código Financiero para el Estado de Tlaxcala y Sus Municipios](estados/tlaxcala/tlaxcala_codigo_financiero.md) | 2026-12-07 | 622 | Coincide |
 | [Código Penal para el Estado Libre y Soberano de Tlaxcala](estados/tlaxcala/tlaxcala_codigo_penal.md) | 2026-06-05 | 483 | Coincide |
 | [Constitución Política del Estado Libre y Soberano de Tlaxcala](estados/tlaxcala/tlaxcala_constitucion.md) | 2026-09-01 | 141 | Coincide |
 | [Ley que Regula el Régimen de Propiedad en Condominio de Bienes Inmuebles para el Estado de Tlaxcala](estados/tlaxcala/tlaxcala_ley_de_condominio.md) | 2016-12-08 | 88 | Coincide |
@@ -506,8 +511,8 @@ Que la fecha coincida no prueba que el texto sea idéntico, y los congresos tamb
 | [Constitución Política del Estado de Veracruz de Ignacio de la Llave](estados/veracruz/veracruz_constitucion.md) | 2026-10-15 | 88 | Sin confirmar |
 | [Ley Número 541 que Regula el Régimen de Propiedad en Condominio en el Estado de Veracruz de Ignacio de la Llave](estados/veracruz/veracruz_ley_de_condominio.md) | 2009-04-15 | 77 | Coincide |
 | [Ley Número 561 de Tránsito y Seguridad Vial para el Estado de Veracruz de Ignacio de la Llave](estados/veracruz/veracruz_ley_de_transito.md) | 2021-03-22 | 166 | Coincide |
-| [Ley Número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave](estados/veracruz/veracruz_ley_de_transparencia.md) | 2025-06-30 | 169 | **Atrasado** (2026-11-24) |
-| [Ley Número 9 Orgánica del Municipio Libre, Veracruz](estados/veracruz/veracruz_ley_organica_municipal.md) | 2026-10-29 | 252 | **Atrasado** (2026-12-10) |
+| [Ley Número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave](estados/veracruz/veracruz_ley_de_transparencia.md) | 2026-11-24 | 169 | Coincide |
+| [Ley Número 9 Orgánica del Municipio Libre, Veracruz](estados/veracruz/veracruz_ley_organica_municipal.md) | 2026-12-10 | 252 | Coincide |
 
 **Yucatán**
 

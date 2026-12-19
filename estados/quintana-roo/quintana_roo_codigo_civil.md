@@ -5,14 +5,35 @@ slug: quintana_roo_codigo_civil
 kind: codigo
 jurisdiction: Quintana Roo
 published: '1980-10-08'
-last_reform: '2026-07-23'
-articles: 3247
+last_reform: '2026-12-08'
+articles: 3252
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8618&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
-audit: atrasado
+publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
+captured: '2026-12-19'
+audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-12-08'
+congress_source: https://documentos.congresoqroo.gob.mx/codigos/C2-XVIII-08122026-20261218T101723-C1820261208249.pdf
+updated_articles:
+- Artículo 215
+- Artículo 218
+- Artículo 220 Bis
+- Artículo 680
+- Artículo 994 Bis
+- Artículo 995
+- Artículo 1022
+- Artículo 1023
+- Artículo 3157
+- Artículo 3158
+- Artículo 3158 Bis
+- Artículo 3158 Ter
+- Artículo 3158 Quater
+- Artículo 3158 Quinquies
+- Artículo 3160
+- Artículo 3164
+- Artículo 3165
+- Artículo 3166
+- Artículo 3168
+- Artículo 3171
 ---
 
 # Código Civil para el Estado de Quintana Roo
@@ -141,23 +162,23 @@ Son también nulos los actos o negocios jurídicos que se convienen abusando de 
 
 La nulidad establecida en los dos artículos anteriores está sometida a las siguientes reglas:
 
-es imprescriptible;
+a) es imprescriptible;
 
-compete solamente al perjudicado y a sus herederos;
+b) compete solamente al perjudicado y a sus herederos;
 
-puede hacerse valer como acción o como excepción;
+c) puede hacerse valer como acción o como excepción;
 
-no desaparece ni por convalidación ni por el cumplimiento voluntario;
+d) no desaparece ni por convalidación ni por el cumplimiento voluntario;
 
-será tomada en consideración por los jueces o tribunales supliendo la deficiencia de demanda o contestación, en su caso, formuladas por la parte perjudicada;
+e) será tomada en consideración por los jueces o tribunales supliendo la deficiencia de demanda o contestación, en su caso, formuladas por la parte perjudicada;
 
-se presumirá el abuso salvo prueba en contrario, cuando la parte lesionada sea un indígena analfabeto, que no hable español;
+f) se presumirá el abuso salvo prueba en contrario, cuando la parte lesionada sea un indígena analfabeto, que no hable español;
 
-el demandado puede detener el curso de la acción de nulidad ofreciendo, un aumento equitativo de lo que él por su parte se ha obligado, o proponiendo, en su caso, una reducción, también equitativa, de la obligación del actor;
+g) el demandado puede detener el curso de la acción de nulidad ofreciendo, un aumento equitativo de lo que él por su parte se ha obligado, o proponiendo, en su caso, una reducción, también equitativa, de la obligación del actor;
 
-el juez, oyendo el parecer del Ministerio Público, aprobará el convenio a que lleguen los interesados, si no lesiona los intereses del que fue perjudicado;
+h) el juez, oyendo el parecer del Ministerio Público, aprobará el convenio a que lleguen los interesados, si no lesiona los intereses del que fue perjudicado;
 
-en todos los casos, la desproporción de prestaciones deberá referirse al momento de la celebración del negocio perjudicial y no al del ejercicio de la acción.
+i) en todos los casos, la desproporción de prestaciones deberá referirse al momento de la celebración del negocio perjudicial y no al del ejercicio de la acción.
 
 ###### Artículo 27.
 
@@ -213,9 +234,9 @@ Cuando el acto es lícito y se realiza con el propósito de producir cualquiera 
 
 Los actos que no constituyen negocios jurídicos, pueden ser:
 
-Lícitos; o
+I. Lícitos; o
 
-Ilícitos, pudiendo éstos ser, a su vez, ilícitos penales o delitos, o ilícitos civiles.
+II. Ilícitos, pudiendo éstos ser, a su vez, ilícitos penales o delitos, o ilícitos civiles.
 
 ###### Artículo 39.
 
@@ -245,11 +266,11 @@ No se considerará imposible el hecho que no pueda ejecutarse por el obligado, p
 
 El que oficiosamente, esto es, sin contrato previo y sin estar obligado a ello por la ley, se encarga de un asunto de otro, debe:
 
-Obrar conforme a los intereses del dueño del negocio;
+I. Obrar conforme a los intereses del dueño del negocio;
 
-Dar aviso de la gestión, tan pronto como sea posible, al dueño del negocio y esperar su decisión, a menos que haya peligro en la demora; pero si no fuese posible dar este aviso, el gestor debe continuar la gestión hasta que concluya el asunto;
+II. Dar aviso de la gestión, tan pronto como sea posible, al dueño del negocio y esperar su decisión, a menos que haya peligro en la demora; pero si no fuese posible dar este aviso, el gestor debe continuar la gestión hasta que concluya el asunto;
 
-Desempeñar la gestión con la diligencia que emplea en negocios propios.
+III. Desempeñar la gestión con la diligencia que emplea en negocios propios.
 
 ###### Artículo 45.
 
@@ -379,11 +400,11 @@ En el caso de la prestación a que se refiere el artículo anterior, si quien la
 
 Quien de mala fe reciba un pago indebido deberá:
 
-Si la prestación pagada es de hacer, pagar a elección del acreedor, el precio que la prestación tenía al tiempo que se realizó o el que tenga al tiempo que se restituya, con sus respectivos intereses;
+I. Si la prestación pagada es de hacer, pagar a elección del acreedor, el precio que la prestación tenía al tiempo que se realizó o el que tenga al tiempo que se restituya, con sus respectivos intereses;
 
-Si se trata de capitales, deberá restituir lo recibido, más los intereses legales;
+II. Si se trata de capitales, deberá restituir lo recibido, más los intereses legales;
 
-Si el bien pagado produce frutos, deberá abonar los percibidos y los dejados de percibir.
+III. Si el bien pagado produce frutos, deberá abonar los percibidos y los dejados de percibir.
 
 ###### Artículo 76.
 
@@ -545,13 +566,13 @@ En la misma forma establecida en el artículo anterior, responderán los jefes d
 
 El dueño de un animal pagará el daño causado por éste, si no probare alguna de estas circunstancias:
 
-Que lo guardaba y vigilaba con el cuidado necesario;
+I. Que lo guardaba y vigilaba con el cuidado necesario;
 
-Que el animal fue provocado;
+II. Que el animal fue provocado;
 
-Que hubo imprudencia por parte del ofendido; y
+III. Que hubo imprudencia por parte del ofendido; y
 
-Que el hecho resulte de caso fortuito o de fuerza mayor.
+IV. Que el hecho resulte de caso fortuito o de fuerza mayor.
 
 ###### Artículo 114.
 
@@ -581,21 +602,21 @@ Habrá también responsabilidad, en los términos del artículo 115, si el daño
 
 Habrá asimismo responsabilidad en los términos de este capítulo, por los daños que se causen:
 
-Por la radioactividad en perjuicio de personas o de bienes, producida por el uso de la energía nuclear;
+I. Por la radioactividad en perjuicio de personas o de bienes, producida por el uso de la energía nuclear;
 
-Por los efectos molestos o peligrosos para la salud de las personas, originados por ruidos o sonidos estridentes, con infracción de los reglamentos correspondientes;
+II. Por los efectos molestos o peligrosos para la salud de las personas, originados por ruidos o sonidos estridentes, con infracción de los reglamentos correspondientes;
 
-Por el humo o gases que sean nocivos a las personas o a los bienes;
+III. Por el humo o gases que sean nocivos a las personas o a los bienes;
 
-Por las emanaciones de cloacas o depósitos de materias infectantes;
+IV. Por las emanaciones de cloacas o depósitos de materias infectantes;
 
-Por los depósitos de agua que humedezcan la pared del vecino o se derramen sobre la propiedad de éste;
+V. Por los depósitos de agua que humedezcan la pared del vecino o se derramen sobre la propiedad de éste;
 
-Por el peso o movimiento de las máquinas;
+VI. Por el peso o movimiento de las máquinas;
 
-Por las aglomeraciones de materias o animales nocivos a la salud; y
+VII. Por las aglomeraciones de materias o animales nocivos a la salud; y
 
-Por cualquiera (sic) causa producida, aun sin culpa o negligencia del poseedor originario o derivado del bien que la origina, que dañe a las personas o a los bienes.
+VIII. Por cualquiera (sic) causa producida, aun sin culpa o negligencia del poseedor originario o derivado del bien que la origina, que dañe a las personas o a los bienes.
 
 ###### Artículo 120.
 
@@ -691,13 +712,13 @@ La acción para exigir la responsabilidad civil, prescribe en dos años contados
 
 Son elementos esenciales del negocio jurídico:
 
-La voluntad;
+I. La voluntad;
 
-El objeto;
+II. El objeto;
 
-La licitud; y
+III. La licitud; y
 
-La solemnidad.
+IV. La solemnidad.
 
 ###### Artículo 136.
 
@@ -715,13 +736,13 @@ La solemnidad es elemento esencial cuando expresamente la requiera la ley.
 
 Son elementos de validez del negocio jurídico:
 
-La capacidad de ejercicio del autor o de las partes;
+I. La capacidad de ejercicio del autor o de las partes;
 
-La voluntad no viciada;
+II. La voluntad no viciada;
 
-La licitud en el objeto indirecto, en el motivo o fin o en la condición del negocio; y
+III. La licitud en el objeto indirecto, en el motivo o fin o en la condición del negocio; y
 
-La forma.
+IV. La forma.
 
 ###### Artículo 140.
 
@@ -779,9 +800,9 @@ Los negocios jurídicos que no estén especialmente reglamentados en este Códig
 
 Para que la voluntad obligue debe:
 
-Ser expresada por persona capaz; y
+I. Ser expresada por persona capaz; y
 
-No estar viciada.
+II. No estar viciada.
 
 ###### Artículo 153.
 
@@ -897,19 +918,19 @@ El dolo o la mala fe del destinatario de la declaración impide el nacimiento de
 
 Son objeto indirecto de los negocios jurídicos:
 
-El bien que el obligado debe prestar; y
+I. El bien que el obligado debe prestar; y
 
-El hecho que el obligado debe hacer o no hacer.
+II. El hecho que el obligado debe hacer o no hacer.
 
 ###### Artículo 180.
 
 El bien objeto del negocio debe:
 
-Existir en la naturaleza;
+I. Existir en la naturaleza;
 
-Ser determinado o determinable en cuanto a su especie; y
+II. Ser determinado o determinable en cuanto a su especie; y
 
-Estar en el comercio.
+III. Estar en el comercio.
 
 ###### Artículo 181.
 
@@ -919,9 +940,9 @@ Los bienes futuros pueden ser objeto de un negocio jurídico. Sin embargo, no pu
 
 El hecho positivo o negativo, objeto del negocio, debe ser:
 
-Posible; y
+I. Posible; y
 
-Lícito.
+II. Lícito.
 
 ##### Sección TERCERA · De la ilicitud de los negocios jurídicos considerados en sí mismos
 
@@ -1073,6 +1094,14 @@ Para los efectos legales se entiende por causa del negocio jurídico, el motivo 
 
 En los negocios civiles cada uno se obliga en la forma y términos que aparezca que quiso obligarse, sin que para la validez de aquéllos se requieran formalidades determinadas, fuera de los casos expresamente designados por la ley.
 
+Cuando la ley exija determinada forma para un negocio jurídico, ésta podrá cumplirse mediante medios electrónicos, ópticos o cualquier otra tecnología, a través de la firma electrónica avanzada, siempre que se compruebe de manera fehaciente la identidad de las partes, el consentimiento expreso y la integridad del contenido, conforme a la legislación aplicable.
+
+*Párrafo adicionado POE 08-12-2026*
+
+El reconocimiento de medios electrónicos y de la firma electrónica avanzada no resulta aplicable a aquellos actos jurídicos cuya naturaleza requiera solemnidad, intervención notarial, fe pública o el cumplimiento de formalidades reforzadas que, conforme a las disposiciones legales aplicables, no puedan ser sustituidas mediante el uso de medios tecnológicos.
+
+*Párrafo adicionado POE 08-12-2026*
+
 ###### Artículo 216.
 
 Cuando la ley exija determinada forma para un negocio jurídico, mientras que éste no revista esa forma no será válido, salvo disposición legal en contrario; pero si la voluntad de las partes para celebrarlo consta de manera fehaciente, cualquiera de ellas puede exigir que se dé al negocio la forma legal omitida.
@@ -1083,7 +1112,11 @@ No será necesario el requisito de la forma cuando medie cumplimiento voluntario
 
 ###### Artículo 218.
 
-Cuando se exija la forma escrita para el negocio jurídico, los documentos relativos deben ser firmados por todas las personas a las cuales se imponga esa obligación.
+Cuando se exija la forma escrita para el negocio jurídico, los documentos relativos deben ser firmados mediante firma autógrafa o mediante firma electrónica avanzada, por todas las personas a las cuales se imponga esa obligación.
+
+En caso de utilizarse firma electrónica, se estará a lo dispuesto en el artículo 220 Bis de este Código, comprobando siempre la identidad de la persona firmante, el consentimiento expreso y la integridad del documento.
+
+*Artículo reformado POE 08-12-2026*
 
 ###### Artículo 219.
 
@@ -1092,6 +1125,12 @@ Si alguna de las personas que deban firmar el documento no puede o no sabe firma
 ###### Artículo 220.
 
 Siempre que por requerirlo la ley o por voluntad de los interesados, un documento privado sea ratificado ante Notario, Registrador, Juez de Primera Instancia, Menor, de Paz o autoridad administrativa, éstos, en sus respectivos casos, deben cerciorarse de la identidad de las partes, de su capacidad y de la autenticidad de las firmas.
+
+###### Artículo 220 Bis.
+
+La firma electrónica avanzada, cuando cumpla con los requisitos establecidos por la legislación federal o estatal aplicable, produce los mismos efectos jurídicos que la firma autógrafa, tendrá el mismo valor probatorio y se presumirá válida salvo prueba en contrario.
+
+*Artículo adicionado POE 08-12-2026*
 
 #### Capítulo CUARTO · De la clasificación de los negocios jurídicos
 
@@ -1223,11 +1262,11 @@ Si se hubiere señalado plazo para el desempeño del servicio o para llenar la c
 
 Si la condición fuere satisfecha o el servicio señalado por el promitente fuere realizado por más de un individuo, tendrán derecho a la recompensa:
 
-El que primero ejecutare el servicio o cumpliere la condición;
+I. El que primero ejecutare el servicio o cumpliere la condición;
 
-Si la ejecución fuere simultánea o varios llenaren al mismo tiempo la condición, se repartirá la recompensa por partes iguales; y
+II. Si la ejecución fuere simultánea o varios llenaren al mismo tiempo la condición, se repartirá la recompensa por partes iguales; y
 
-Si la recompensa no fuere divisible se sorteará entre los interesados.
+III. Si la recompensa no fuere divisible se sorteará entre los interesados.
 
 ##### Sección CUARTA · Del concurso con promesa de recompensa
 
@@ -1371,9 +1410,9 @@ El autor y el beneficiario podrán impedir el curso de la actividad procesal de 
 
 El autor o las partes de un negocio jurídico, pueden establecer las cláusulas que crean convenientes y no sean contrarias a las buenas costumbres, a la moral o al orden público; pero se tendrán por puestas, aunque no se expresen:
 
-Las que se refieran a los requisitos esenciales del negocio y sin las cuales éste no puede existir; y
+I. Las que se refieran a los requisitos esenciales del negocio y sin las cuales éste no puede existir; y
 
-Las que no siendo de la esencia del negocio, pero sí consecuencia de su naturaleza ordinaria, se sobreentienden en éste, salvo que el autor o las partes las renuncien en los casos y términos permitidos por la ley.
+II. Las que no siendo de la esencia del negocio, pero sí consecuencia de su naturaleza ordinaria, se sobreentienden en éste, salvo que el autor o las partes las renuncien en los casos y términos permitidos por la ley.
 
 ###### Artículo 284.
 
@@ -1427,11 +1466,11 @@ No podrá hacerse efectiva la pena cuando el obligado a ella no haya podido cump
 
 Se puede pactar en un contrato la entrega de una suma de dinero, a título de arras, confirmatorias, y en este caso se observarán las reglas siguientes:
 
-Si el contrato se cumple, las arras deberán ser restituidas o imputadas, en su caso, a la prestación debida;
+I. Si el contrato se cumple, las arras deberán ser restituidas o imputadas, en su caso, a la prestación debida;
 
-Si la parte que hubiere dado las arras no cumpliere, la contraparte, mediante aviso dado por escrito a aquélla, podrá por sí y ante sí dar por rescindido el contrato y conservar las arras;
+II. Si la parte que hubiere dado las arras no cumpliere, la contraparte, mediante aviso dado por escrito a aquélla, podrá por sí y ante sí dar por rescindido el contrato y conservar las arras;
 
-Si la parte que recibió las arras es la que no cumple, la otra podrá demandar, a la vez, la rescisión o el cumplimiento del contrato y la devolución de las arras más otro tanto, y además el pago de los daños y perjuicios correspondientes.
+III. Si la parte que recibió las arras es la que no cumple, la otra podrá demandar, a la vez, la rescisión o el cumplimiento del contrato y la devolución de las arras más otro tanto, y además el pago de los daños y perjuicios correspondientes.
 
 ###### Artículo 297.
 
@@ -1459,15 +1498,15 @@ Hay insolvencia cuando la suma de los bienes y créditos cobrables del deudor, e
 
 Se presume fraudulento el negocio que después de contraída una deuda celebra el deudor:
 
-Enajenando sus bienes;
+I. Enajenando sus bienes;
 
-Renunciando derechos constituidos a su favor, que no sean de exclusivo goce personal;
+II. Renunciando derechos constituidos a su favor, que no sean de exclusivo goce personal;
 
-Renunciando facultades por cuyo ejercicio pudiere mejorar el estado de su fortuna;
+III. Renunciando facultades por cuyo ejercicio pudiere mejorar el estado de su fortuna;
 
-Pagando deudas antes del vencimiento del plazo; y
+IV. Pagando deudas antes del vencimiento del plazo; y
 
-Celebrando, dentro de los treinta días anteriores a la declaración judicial de concurso, convenios que tuvieren por objeto dar a un crédito ya existente una preferencia que no tiene.
+V. Celebrando, dentro de los treinta días anteriores a la declaración judicial de concurso, convenios que tuvieren por objeto dar a un crédito ya existente una preferencia que no tiene.
 
 ###### Artículo 303.
 
@@ -1569,9 +1608,9 @@ Cualesquiera que sean las expresiones empleadas en un negocio jurídico, se ente
 
 Salvo que la ley disponga otra cosa, el plazo se contará de acuerdo con las reglas siguientes:
 
-Los días se entenderán de veinticuatro horas naturales contadas de las cero a las veinticuatro horas, en tanto que los meses y los años se computarán por el número de días que les correspondan según el calendario común; y
+I. Los días se entenderán de veinticuatro horas naturales contadas de las cero a las veinticuatro horas, en tanto que los meses y los años se computarán por el número de días que les correspondan según el calendario común; y
 
-El día en que comienza el plazo se contará siempre entero aunque no lo sea, pero aquél en que termina debe ser completo; y si este último es inhábil, con suspensión de labores, el plazo no se tendrá por vencido sino hasta el primer día hábil que siga.
+II. El día en que comienza el plazo se contará siempre entero aunque no lo sea, pero aquél en que termina debe ser completo; y si este último es inhábil, con suspensión de labores, el plazo no se tendrá por vencido sino hasta el primer día hábil que siga.
 
 ###### Artículo 326.
 
@@ -1593,11 +1632,11 @@ El plazo se presume establecido en favor del deudor, a menos que resulte de la e
 
 Perderá el deudor todo derecho a utilizar el plazo:
 
-Cuando después de celebrado el negocio jurídico resultare en estado de insolvencia o estuviere en peligro de quedar insolvente, salvo que garantice la deuda;
+I. Cuando después de celebrado el negocio jurídico resultare en estado de insolvencia o estuviere en peligro de quedar insolvente, salvo que garantice la deuda;
 
-Cuando no otorgue al acreedor las garantías a que estuviese comprometido;
+II. Cuando no otorgue al acreedor las garantías a que estuviese comprometido;
 
-Cuando por actos propios hubiese disminuido las garantías después de establecidas, y cuando por caso fortuito desaparecieren, a menos que sean inmediatamente substituidas por otras igualmente seguras.
+III. Cuando por actos propios hubiese disminuido las garantías después de establecidas, y cuando por caso fortuito desaparecieren, a menos que sean inmediatamente substituidas por otras igualmente seguras.
 
 ###### Artículo 331.
 
@@ -1619,11 +1658,11 @@ Se entiende por plazo esencial el que se fija a una de las partes, para que cump
 
 Los negocios jurídicos que consten en documentos privados no producirán efectos contra terceros sino desde que su fecha deba tenerse por cierta, conforme a las reglas siguientes:
 
-Desde la fecha de su inscripción en el Registro Público de la Propiedad;
+I. Desde la fecha de su inscripción en el Registro Público de la Propiedad;
 
-Desde la fecha que se entregue a un funcionario público por razón de su oficio y éste haga constar la entrega;
+II. Desde la fecha que se entregue a un funcionario público por razón de su oficio y éste haga constar la entrega;
 
-Desde la muerte de cualquiera de quienes lo firmaron como otorgantes o testigos.
+III. Desde la muerte de cualquiera de quienes lo firmaron como otorgantes o testigos.
 
 ##### Sección SEGUNDA · De la condición
 
@@ -1699,29 +1738,29 @@ Cuando la condición resolutoria a la que se sujetó la vigencia de un negocio j
 
 Cuando las obligaciones se hayan contraído bajo condición suspensiva y pendiente ésta, se perdiere, deteriorare o se mejorare el bien que fue objeto del contrato, se observarán las disposiciones siguientes:
 
-Si el bien se pierde sin culpa del deudor, por caso fortuito o fuerza mayor, o por culpa del acreedor, quedará extinguida la obligación;
+I. Si el bien se pierde sin culpa del deudor, por caso fortuito o fuerza mayor, o por culpa del acreedor, quedará extinguida la obligación;
 
-Si el bien se pierde por culpa del deudor, éste queda obligado al resarcimiento de los daños y perjuicios;
+II. Si el bien se pierde por culpa del deudor, éste queda obligado al resarcimiento de los daños y perjuicios;
 
-Cuando el bien se deteriore sin culpa del deudor, éste cumple su obligación entregándolo al acreedor en el estado en que se encuentre al cumplirse la condición;
+III. Cuando el bien se deteriore sin culpa del deudor, éste cumple su obligación entregándolo al acreedor en el estado en que se encuentre al cumplirse la condición;
 
-Deteriorándose por culpa del deudor, el acreedor podrá optar entre la resolución de la obligación o su cumplimiento, con el resarcimiento de daños y perjuicios en ambos casos;
+IV. Deteriorándose por culpa del deudor, el acreedor podrá optar entre la resolución de la obligación o su cumplimiento, con el resarcimiento de daños y perjuicios en ambos casos;
 
-Si el bien se mejora por su naturaleza o por el tiempo, las mejoras quedarán en favor del acreedor;
+V. Si el bien se mejora por su naturaleza o por el tiempo, las mejoras quedarán en favor del acreedor;
 
-Si el bien se mejora a expensas del deudor, no tendrá éste otro derecho que el concedido al usufructuario.
+VI. Si el bien se mejora a expensas del deudor, no tendrá éste otro derecho que el concedido al usufructuario.
 
 ###### Artículo 354.
 
 El bien se pierde:
 
-Cuando perece o se destruye totalmente;
+I. Cuando perece o se destruye totalmente;
 
-Cuando queda fuera del comercio;
+II. Cuando queda fuera del comercio;
 
-Cuando desaparece de manera que no se tenga noticia de él; o
+III. Cuando desaparece de manera que no se tenga noticia de él; o
 
-Cuando aunque se tengan noticias de él no pueda recobrarse física o legalmente.
+IV. Cuando aunque se tengan noticias de él no pueda recobrarse física o legalmente.
 
 ###### Artículo 355.
 
@@ -1781,13 +1820,13 @@ No pueden rescindirse más que los negocios jurídicos que en sí mismos son vá
 
 Hay rescisión:
 
-Por mutuo consentimiento;
+I. Por mutuo consentimiento;
 
-Por incumplimiento imputable a alguna de las partes;
+II. Por incumplimiento imputable a alguna de las partes;
 
-Por la realización de la condición resolutoria a que esté sujeto el negocio; y
+III. Por la realización de la condición resolutoria a que esté sujeto el negocio; y
 
-En todos los demás casos establecidos expresamente por la ley.
+IV. En todos los demás casos establecidos expresamente por la ley.
 
 ###### Artículo 368.
 
@@ -1865,15 +1904,15 @@ La manifestación de la voluntad no existe si quien la emite es:
 
 *REFORMADO, P.O. 21 DE DICIEMBRE DE 2023*
 
-Una niña o niño menor de siete años de edad;
+a) Una niña o niño menor de siete años de edad;
 
 *REFORMADO, P.O. 23 DE JULIO DE 2026*
 
-Una persona mayor de edad, cuya voluntad no pueda ser manifestada y/o conocida por ningún medio, aun después de haber realizado esfuerzos reales, considerables y pertinentes y de haberle prestado las medidas de accesibilidad y ajustes razonables, conforme a las disposiciones en la materia.
+b) Una persona mayor de edad, cuya voluntad no pueda ser manifestada y/o conocida por ningún medio, aun después de haber realizado esfuerzos reales, considerables y pertinentes y de haberle prestado las medidas de accesibilidad y ajustes razonables, conforme a las disposiciones en la materia.
 
-(DEROGADO, P.O. 23 DE JULIO DE 2026)
+c) (DEROGADO, P.O. 23 DE JULIO DE 2026)
 
-Las personas que no sepan leer ni escribir, ni conozcan el idioma en que pudiera aparecer (sic) haber contratado.
+d) Las personas que no sepan leer ni escribir, ni conozcan el idioma en que pudiera aparecer (sic) haber contratado.
 
 ###### Artículo 384.
 
@@ -1891,13 +1930,13 @@ La ilicitud en el objeto, en el motivo o fin o en la condición del negocio jur�
 
 La nulidad relativa del negocio jurídico también se produce:
 
-Por incapacidad legal del autor o de una de las partes, siempre que no se trate de las personas enumeradas en el artículo 383;
+I. Por incapacidad legal del autor o de una de las partes, siempre que no se trate de las personas enumeradas en el artículo 383;
 
-Por vicios de la voluntad;
+II. Por vicios de la voluntad;
 
-Porque ésta no se haya manifestado en la forma que la ley establece; y
+III. Porque ésta no se haya manifestado en la forma que la ley establece; y
 
-Por lesión.
+IV. Por lesión.
 
 ###### Artículo 388.
 
@@ -2025,11 +2064,11 @@ La nulidad de un negocio jurídico por falta de forma establecida por la ley, se
 
 La convalidación puede ser expresa o tácita y el documento en que conste la expresa debe contener, bajo pena de nulidad:
 
-La especificación del negocio que se quiera confirmar;
+I. La especificación del negocio que se quiera confirmar;
 
-La expresión del vicio de que adolecía; y
+II. La expresión del vicio de que adolecía; y
 
-La manifestación de la intención de convalidarlo.
+III. La manifestación de la intención de convalidarlo.
 
 La convalidación debe hacerse con las mismas formalidades y requisitos que señala la ley para el negocio que se confirma.
 
@@ -2051,9 +2090,9 @@ La convalidación se retrotrae al día en que se celebró el negocio nulo; pero 
 
 Por la conversión un negocio jurídico nulo podrá producir efectos de otro distinto, pero válido, si concurren los siguientes requisitos:
 
-Que el negocio jurídico nulo reúna los elementos legales de fondo y de forma para ser considerado como otro diverso; pero válido; y
+I. Que el negocio jurídico nulo reúna los elementos legales de fondo y de forma para ser considerado como otro diverso; pero válido; y
 
-Que fundadamente pueda admitirse que el autor o las partes, de haber conocido la invalidez del negocio que después resultó nulo, no lo habrían celebrado, sino que optarían por el que les permitiera lograr el propósito práctico perseguido y no logrado con el negocio nulo.
+II. Que fundadamente pueda admitirse que el autor o las partes, de haber conocido la invalidez del negocio que después resultó nulo, no lo habrían celebrado, sino que optarían por el que les permitiera lograr el propósito práctico perseguido y no logrado con el negocio nulo.
 
 ###### Artículo 423.
 
@@ -2093,25 +2132,25 @@ La persona física es protegida por la ley desde que es concebida y puede, desde
 
 Son personas jurídicas o morales:
 
-El Estado de Quintana Roo;
+I. El Estado de Quintana Roo;
 
-Los Municipios del Estado de Quintana Roo;
+II. Los Municipios del Estado de Quintana Roo;
 
-Los organismos descentralizados y las demás entidades de carácter público creadas o reconocidas por las leyes del Estado;
+III. Los organismos descentralizados y las demás entidades de carácter público creadas o reconocidas por las leyes del Estado;
 
-Los partidos políticos constituidos, reconocidos y registrados legalmente, conforme a las leyes del Estado;
+IV. Los partidos políticos constituidos, reconocidos y registrados legalmente, conforme a las leyes del Estado;
 
-Las sociedades civiles;
+V. Las sociedades civiles;
 
-Las asociaciones civiles;
+VI. Las asociaciones civiles;
 
-Las fundaciones;
+VII. Las fundaciones;
 
-Las entidades de carácter privado a las que la ley atribuya o reconozca expresamente personalidad.
+VIII. Las entidades de carácter privado a las que la ley atribuya o reconozca expresamente personalidad.
 
 *ADICIONADA, P.O. 12 DE NOVIEMBRE DE 2021*
 
-El Régimen de Propiedad en Condominio.
+IX. El Régimen de Propiedad en Condominio.
 
 ###### Artículo 430.
 
@@ -2163,15 +2202,15 @@ Si la directiva no cita a asamblea, cuando deba hacerlo, en su lugar lo hará el
 
 La asamblea general resolverá:
 
-Sobre la admisión y exclusión de los asociados;
+I. Sobre la admisión y exclusión de los asociados;
 
-Sobre la disolución anticipada de la asociación, o sobre su prórroga por más tiempo del fijado en los estatutos;
+II. Sobre la disolución anticipada de la asociación, o sobre su prórroga por más tiempo del fijado en los estatutos;
 
-Sobre el nombramiento de los miembros de la mesa directiva cuando no hayan sido designados en la escritura constitutiva;
+III. Sobre el nombramiento de los miembros de la mesa directiva cuando no hayan sido designados en la escritura constitutiva;
 
-Sobre la revocación de los nombramientos hechos;
+IV. Sobre la revocación de los nombramientos hechos;
 
-Sobre los demás asuntos que le encomienden los estatutos.
+V. Sobre los demás asuntos que le encomienden los estatutos.
 
 ###### Artículo 442.
 
@@ -2201,13 +2240,13 @@ La calidad de asociado es intransferible.
 
 Las asociaciones, además de las causas previstas en los estatutos, se extinguen:
 
-Por acuerdo de la asamblea general;
+I. Por acuerdo de la asamblea general;
 
-Por haber concluido el término fijado para su duración o por haber conseguido totalmente el objeto de su constitución;
+II. Por haber concluido el término fijado para su duración o por haber conseguido totalmente el objeto de su constitución;
 
-Por haberse vuelto incapaces de realizar el fin para el que fueron fundadas;
+III. Por haberse vuelto incapaces de realizar el fin para el que fueron fundadas;
 
-Por resolución dictada por autoridad competente.
+IV. Por resolución dictada por autoridad competente.
 
 ###### Artículo 449.
 
@@ -2257,13 +2296,13 @@ Las utilidades se destinarán a los establecimientos de beneficencia pública de
 
 El instrumento en que se haga constar el acto constitutivo de la sociedad debe contener:
 
-Los nombres y apellidos de los otorgantes, que no podrán serlo si no son capaces de obligarse;
+I. Los nombres y apellidos de los otorgantes, que no podrán serlo si no son capaces de obligarse;
 
-La razón social, después de la cual se agregarán las palabras Sociedad Civil o las iniciales S.C.;
+II. La razón social, después de la cual se agregarán las palabras Sociedad Civil o las iniciales S.C.;
 
-El objeto de la sociedad; y
+III. El objeto de la sociedad; y
 
-El importe del capital social y la aportación con que cada socio debe contribuir.
+IV. El importe del capital social y la aportación con que cada socio debe contribuir.
 
 Si falta alguno de estos requisitos se estará a lo dispuesto en el artículo 456.
 
@@ -2335,11 +2374,11 @@ El nombramiento de administradores hecho después de constituida la sociedad, es
 
 Los socios administradores ejercerán las facultades que fueren necesarias al giro y desarrollo de los negocios que forman el objeto de la sociedad; pero salvo convenio en contrario, necesitan autorización expresa de todos los otros socios:
 
-Para enajenar los bienes de la sociedad, si ésta no se ha constituido con ese objeto;
+I. Para enajenar los bienes de la sociedad, si ésta no se ha constituido con ese objeto;
 
-Para empeñarlos, hipotecarlos o gravarlos con cualquier otro derecho real;
+II. Para empeñarlos, hipotecarlos o gravarlos con cualquier otro derecho real;
 
-Para tomar capitales prestados.
+III. Para tomar capitales prestados.
 
 ###### Artículo 475.
 
@@ -2375,19 +2414,19 @@ Cuando no se haya nombrado socios administradores, todos tendrán derecho de con
 
 La sociedad se disuelve:
 
-Por consentimiento unánime de los socios;
+I. Por consentimiento unánime de los socios;
 
-Por haberse cumplido el plazo prefijado en el contrato de sociedad;
+II. Por haberse cumplido el plazo prefijado en el contrato de sociedad;
 
-Por la realización completa del fin social, o por haberse vuelto imposible la consecución del objeto de la sociedad;
+III. Por la realización completa del fin social, o por haberse vuelto imposible la consecución del objeto de la sociedad;
 
-Por la muerte o incapacidad de uno de los socios que tenga responsabilidad ilimitada por los compromisos sociales, salvo que en la escritura constitutiva se haya pactado que la sociedad continúe con los sobrevivientes o con los herederos de aquél;
+IV. Por la muerte o incapacidad de uno de los socios que tenga responsabilidad ilimitada por los compromisos sociales, salvo que en la escritura constitutiva se haya pactado que la sociedad continúe con los sobrevivientes o con los herederos de aquél;
 
-Por la muerte del socio industrial, siempre que su industria haya dado nacimiento a la sociedad;
+V. Por la muerte del socio industrial, siempre que su industria haya dado nacimiento a la sociedad;
 
-Por la renuncia de uno de los socios, cuando se trate de sociedades de duración indeterminada y los otros socios no deseen continuar asociados, siempre que esa renuncia no sea maliciosa ni extemporánea;
+VI. Por la renuncia de uno de los socios, cuando se trate de sociedades de duración indeterminada y los otros socios no deseen continuar asociados, siempre que esa renuncia no sea maliciosa ni extemporánea;
 
-Por resolución judicial.
+VII. Por resolución judicial.
 
 Para que la disolución de la sociedad surta efectos, es necesario que se haga constar en el Registro Público.
 
@@ -2441,13 +2480,13 @@ Si sólo se hubiere pactado lo que debe corresponder a los socios por utilidades
 
 Si alguno de los socios contribuye sólo con su industria, sin que ésta se hubiere estimado, ni se hubiere designado cuota que por ella debiera recibir, se observarán las reglas siguientes:
 
-Si el trabajo del industrial pudiera hacerse por otro, su cuota será la que corresponda por razón de sueldos u honorarios. Lo mismo se observará si son varios los socios industriales;
+I. Si el trabajo del industrial pudiera hacerse por otro, su cuota será la que corresponda por razón de sueldos u honorarios. Lo mismo se observará si son varios los socios industriales;
 
-Si el trabajo no pudiere ser hecho por otro, su cuota será igual a la del socio capitalista que tenga más;
+II. Si el trabajo no pudiere ser hecho por otro, su cuota será igual a la del socio capitalista que tenga más;
 
-Si sólo hubiere un socio industrial y otro capitalista, se dividirán entre sí por partes iguales las ganancias;
+III. Si sólo hubiere un socio industrial y otro capitalista, se dividirán entre sí por partes iguales las ganancias;
 
-Si son varios los socios industriales y están en el caso de la fracción II, llevarán entre todos la mitad de las ganancias y la dividirán entre sí por convenio y, a falta de éste, por decisión arbitral.
+IV. Si son varios los socios industriales y están en el caso de la fracción II, llevarán entre todos la mitad de las ganancias y la dividirán entre sí por convenio y, a falta de éste, por decisión arbitral.
 
 ###### Artículo 495.
 
@@ -2525,21 +2564,21 @@ Mientras el fundador viva, está facultado para nombrar y remover a los miembros
 
 La junta directiva tendrá las siguientes facultades:
 
-Cumplir y hacer que se cumpla la voluntad del fundador;
+I. Cumplir y hacer que se cumpla la voluntad del fundador;
 
-Conservar y mejorar los bienes de la fundación;
+II. Conservar y mejorar los bienes de la fundación;
 
-Ejercitar, por conducto de su presidente, las acciones y defensas que correspondan a la fundación;
+III. Ejercitar, por conducto de su presidente, las acciones y defensas que correspondan a la fundación;
 
-Acatar la voluntad del fundador en lo relativo al nombramiento de empleados y funcionarios de la fundación;
+IV. Acatar la voluntad del fundador en lo relativo al nombramiento de empleados y funcionarios de la fundación;
 
-Exigir garantía a los funcionarios y empleados de la fundación que manejen fondos, quienes no podrán entrar al ejercicio de sus cargos si previamente no otorgan aquélla;
+V. Exigir garantía a los funcionarios y empleados de la fundación que manejen fondos, quienes no podrán entrar al ejercicio de sus cargos si previamente no otorgan aquélla;
 
-Enajenar o gravar los bienes de la fundación cuando esto sea de evidente utilidad o absoluta necesidad y previa la autorización del órgano administrativo estatal correspondiente;
+VI. Enajenar o gravar los bienes de la fundación cuando esto sea de evidente utilidad o absoluta necesidad y previa la autorización del órgano administrativo estatal correspondiente;
 
-Arrendar los inmuebles de la institución, pero necesita la autorización del órgano administrativo estatal correspondiente para arrendar esos bienes por más de cinco años o recibir rentas anticipadas por más de dos; y
+VII. Arrendar los inmuebles de la institución, pero necesita la autorización del órgano administrativo estatal correspondiente para arrendar esos bienes por más de cinco años o recibir rentas anticipadas por más de dos; y
 
-Las demás que establezca la ley.
+VIII. Las demás que establezca la ley.
 
 ###### Artículo 513.
 
@@ -2571,13 +2610,13 @@ Tienen capacidad de ejercicio:
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Las personas mayores de edad no sujetas a interdicción;
+I. Las personas mayores de edad no sujetas a interdicción;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Las o los adolescentes emancipados, y
+II. Las o los adolescentes emancipados, y
 
-Las personas jurídicas.
+III. Las personas jurídicas.
 
 ###### Artículo 519.
 
@@ -2631,13 +2670,13 @@ Son nulos los negocios jurídicos celebrados por los menores emancipados con inf
 
 Son incapaces:
 
-Las niñas, niños y adolescentes;
+I. Las niñas, niños y adolescentes;
 
 *REFORMADA, P.O. 23 DE JULIO DE 2026*
 
-Una persona mayor de edad, cuya voluntad no pueda ser manifestada y/o conocida por ningún medio, aun después de haber realizado esfuerzos reales, considerables y pertinentes y de haberle prestado las medidas de accesibilidad y ajustes razonables, conforme a las disposiciones en la materia, y
+II. Una persona mayor de edad, cuya voluntad no pueda ser manifestada y/o conocida por ningún medio, aun después de haber realizado esfuerzos reales, considerables y pertinentes y de haberle prestado las medidas de accesibilidad y ajustes razonables, conforme a las disposiciones en la materia, y
 
-Las personas ebrias consuetudinarias y las que habitualmente hacen uso no terapéutico de enervantes, estupefacientes, psicotrópicos o de cualquiera otra sustancia que altere la conducta y produzca farmacodependencia.
+III. Las personas ebrias consuetudinarias y las que habitualmente hacen uso no terapéutico de enervantes, estupefacientes, psicotrópicos o de cualquiera otra sustancia que altere la conducta y produzca farmacodependencia.
 
 ###### Artículo 530.
 
@@ -2663,9 +2702,9 @@ Después del nombramiento de persona tutora de la niña, niño o adolescente no 
 
 No son nulos los actos o negocios jurídicos realizados por la niña, niño o adolescente sujeto a patria potestad o a tutela, antes o después del nombramiento de la persona tutora:
 
-Cuando la niña, niño o adolescente es perita en la clase de negocios o actos de que se trate, y
+I. Cuando la niña, niño o adolescente es perita en la clase de negocios o actos de que se trate, y
 
-Cuando la niña, niño o adolescente se hizo aparecer dolosamente como mayor o presentó certificados falsos del Registro Civil.
+II. Cuando la niña, niño o adolescente se hizo aparecer dolosamente como mayor o presentó certificados falsos del Registro Civil.
 
 ###### Artículo 534.
 
@@ -2681,11 +2720,11 @@ La nulidad de los actos o negocios jurídicos de los incapaces solo puede ser pe
 
 La acción de nulidad por incapacidad de una de las partes prescribe en dos años contados en la siguiente forma:
 
-Desde el día en que el incapaz llegue a ser mayor de edad, cuando al realizar el acto o negocio jurídico, no estuviese sujeto a patria potestad ni tuviese tutor;
+I. Desde el día en que el incapaz llegue a ser mayor de edad, cuando al realizar el acto o negocio jurídico, no estuviese sujeto a patria potestad ni tuviese tutor;
 
-Desde el día que el mayor incapaz que no tuviese tutor recobre la capacidad;
+II. Desde el día que el mayor incapaz que no tuviese tutor recobre la capacidad;
 
-Desde el día en que llegue al conocimiento del representante legal del incapaz, el acto o negocio impugnado, cuando al realizar éste el incapaz tuviese ya ese representante.
+III. Desde el día en que llegue al conocimiento del representante legal del incapaz, el acto o negocio impugnado, cuando al realizar éste el incapaz tuviese ya ese representante.
 
 #### Capítulo CUARTO · Del nombre
 
@@ -2737,11 +2776,11 @@ El derecho de controvertir judicialmente el uso indebido por otra persona de un 
 
 Procede la modificación y en su caso el cambio del nombre con que una persona física está inscrita en el Registro Civil:
 
-Cuando se demuestre fehacientemente, con documentos indubitables e inobjetables, adminiculados en su caso con cualquiera otra prueba, que en forma invariable y constante una persona ha usado en su vida social y jurídica otro nombre distinto al de su registro;
+I. Cuando se demuestre fehacientemente, con documentos indubitables e inobjetables, adminiculados en su caso con cualquiera otra prueba, que en forma invariable y constante una persona ha usado en su vida social y jurídica otro nombre distinto al de su registro;
 
-Cuando el nombre registrado expone a la persona al ridículo; y
+II. Cuando el nombre registrado expone a la persona al ridículo; y
 
-En el caso de homonimia, si el solicitante demuestra que el uso del homónimo le causa perjuicio moral o económico.
+III. En el caso de homonimia, si el solicitante demuestra que el uso del homónimo le causa perjuicio moral o económico.
 
 ###### Artículo 547.
 
@@ -2791,15 +2830,15 @@ El domicilio legal de una persona es el lugar donde la ley le fija su residencia
 
 Se reputa domicilio legal:
 
-Del menor de edad no emancipado, el de la persona a cuya patria potestad está sujeto;
+I. Del menor de edad no emancipado, el de la persona a cuya patria potestad está sujeto;
 
-Del menor de edad que no esté bajo la patria potestad y del mayor incapacitado, el de su tutor;
+II. Del menor de edad que no esté bajo la patria potestad y del mayor incapacitado, el de su tutor;
 
-De los militares en servicio activo, el lugar en que están destinados;
+III. De los militares en servicio activo, el lugar en que están destinados;
 
-De los empleados públicos, el lugar donde desempeñan sus funciones por más de seis meses. Los que por tiempo menor desempeñen alguna comisión no adquirirán domicilio en el lugar donde la cumplen, sino que conservarán su domicilio anterior; y
+IV. De los empleados públicos, el lugar donde desempeñan sus funciones por más de seis meses. Los que por tiempo menor desempeñen alguna comisión no adquirirán domicilio en el lugar donde la cumplen, sino que conservarán su domicilio anterior; y
 
-De los sentenciados a sufrir una pena privativa de la libertad por más de seis meses, la población en que la extingan, por lo que toca a las relaciones jurídicas posteriores a la condena. En cuanto a las relaciones anteriores, los sentenciados conservarán el último domicilio que hayan tenido.
+V. De los sentenciados a sufrir una pena privativa de la libertad por más de seis meses, la población en que la extingan, por lo que toca a las relaciones jurídicas posteriores a la condena. En cuanto a las relaciones anteriores, los sentenciados conservarán el último domicilio que hayan tenido.
 
 ###### Artículo 557.
 
@@ -2907,9 +2946,9 @@ Mientras no se dé la expresada garantía, no cesará la administración del rep
 
 No están obligados a dar garantía:
 
-El cónyuge, o quien vivía con el ausente como si fuese su cónyuge, los descendientes y los ascendientes que como herederos entren en la posesión de los bienes del ausente, por la parte que en ellos les corresponda;
+I. El cónyuge, o quien vivía con el ausente como si fuese su cónyuge, los descendientes y los ascendientes que como herederos entren en la posesión de los bienes del ausente, por la parte que en ellos les corresponda;
 
-El ascendiente que en ejercicio de la patria potestad administre bienes que como herederos del ausente correspondan a sus descendientes.
+II. El ascendiente que en ejercicio de la patria potestad administre bienes que como herederos del ausente correspondan a sus descendientes.
 
 Si hubiere legatarios, el cónyuge, o quien vivía como tal con el ausente, los descendientes y ascendientes darán la garantía legal por la parte de bienes que corresponda a los legatarios, si no hubiere división, ni administrador general.
 
@@ -2939,11 +2978,11 @@ Pasados tres años de la declaración de ausencia, el Juez, a petición de parte
 
 La sentencia ejecutoria que declare la presunción de muerte produce los siguientes efectos:
 
-Disuelve de pleno derecho el matrimonio del ausente;
+I. Disuelve de pleno derecho el matrimonio del ausente;
 
-Abre la sucesión del ausente;
+II. Abre la sucesión del ausente;
 
-Termina con las funciones del representante.
+III. Termina con las funciones del representante.
 
 ###### Artículo 588.
 
@@ -3097,17 +3136,17 @@ En la Capital del Estado tendrá su asiento la Oficina Central del Registro Civi
 
 Corresponde a la Oficina Central del Registro Civil:
 
-Vigilar que los Oficiales, Delegados y Subdelegados del Registro Civil desempeñen sus funciones cumpliendo con lo establecido por la Ley y sus Reglamentos;
+I. Vigilar que los Oficiales, Delegados y Subdelegados del Registro Civil desempeñen sus funciones cumpliendo con lo establecido por la Ley y sus Reglamentos;
 
-Emitir, previo acuerdo de la Secretaría de Gobierno, las formas especiales de actas del Registro Civil que deban ser utilizadas en el Estado;
+II. Emitir, previo acuerdo de la Secretaría de Gobierno, las formas especiales de actas del Registro Civil que deban ser utilizadas en el Estado;
 
-Llevar el archivo general del Registro Civil en el Estado.;
+III. Llevar el archivo general del Registro Civil en el Estado.;
 
-Expedir copias certificadas de las constancias del Registro Civil que obren en su archivo general.
+IV. Expedir copias certificadas de las constancias del Registro Civil que obren en su archivo general.
 
 *ADICIONADA, P.O. 9 DE AGOSTO DE 2019*
 
-Llevar el Registro de Deudores Alimentarios Morosos del Estado de Quintana Roo, en el cual se inscribirá a las personas que hayan dejado de cumplir injustificadamente por más de sesenta días sus obligaciones alimenticias, ordenadas por los jueces y tribunales o establecidas por convenio judicial.
+V. Llevar el Registro de Deudores Alimentarios Morosos del Estado de Quintana Roo, en el cual se inscribirá a las personas que hayan dejado de cumplir injustificadamente por más de sesenta días sus obligaciones alimenticias, ordenadas por los jueces y tribunales o establecidas por convenio judicial.
 
 El Registro Civil expedirá un Certificado que informe si un deudor alimentario se encuentra inscrito en el Registro de Deudores Alimentarios Morosos del Estado de Quintana Roo.
 
@@ -3243,31 +3282,31 @@ El Registro de cualquier acto del estado civil, es absolutamente gratuito, salvo
 
 El acta de nacimiento se levantará con asistencia de dos personas testigas (sic) y contendrá:
 
-Día, lugar y hora del nacimiento.
+I. Día, lugar y hora del nacimiento.
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Sexo de la niña o niño presentada o presentado;
+II. Sexo de la niña o niño presentada o presentado;
 
-Nombre y apellidos que le correspondan.
-
-*REFORMADA, P.O. 31 DE MAYO DE 2023*
-
-Si se presenta con o sin vida la niña o niño;
-
-La impresión digital.
+III. Nombre y apellidos que le correspondan.
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-El nombre y nacionalidad de las personas progenitoras. Para el caso del ejercicio de comaternidad o copaternidad por inexistencia de vínculo jurídico filiatorio, se asentará el nombre y nacionalidad de la persona que expresa su voluntad procreacional.
+IV. Si se presenta con o sin vida la niña o niño;
+
+V. La impresión digital.
+
+*REFORMADA, P.O. 31 DE MAYO DE 2023*
+
+VI. El nombre y nacionalidad de las personas progenitoras. Para el caso del ejercicio de comaternidad o copaternidad por inexistencia de vínculo jurídico filiatorio, se asentará el nombre y nacionalidad de la persona que expresa su voluntad procreacional.
 
 *REFORMADA, P.O. 31 DE ENERO DE 1982*
 
-El nombre de los abuelos paternos y maternos, y
+VII. El nombre de los abuelos paternos y maternos, y
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-El domicilio de las personas progenitoras.
+VIII. El domicilio de las personas progenitoras.
 
 ##### Sección TERCERA · De las actas de matrimonio
 
@@ -3277,27 +3316,27 @@ El acta de matrimonio se extenderá haciéndose constar:
 
 *REFORMADA, P.O. 31 DE ENERO DE 1982*
 
-Los nombres, apellidos, edad, ocupación, domicilio, nacionalidad y lugar del nacimiento de los contrayentes;
+I. Los nombres, apellidos, edad, ocupación, domicilio, nacionalidad y lugar del nacimiento de los contrayentes;
 
 *REFORMADA, P.O. 31 DE ENERO DE 1982*
 
-Los nombres, apellidos, nacionalidad y domicilio de los padres;
+II. Los nombres, apellidos, nacionalidad y domicilio de los padres;
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2014*
 
-El consentimiento de los contrayentes;
+III. El consentimiento de los contrayentes;
 
-Que no hubo impedimento para el matrimonio o que éste se dispensó;
+IV. Que no hubo impedimento para el matrimonio o que éste se dispensó;
 
-La declaración de los pretendientes de ser su voluntad unirse en matrimonio, y la de haber quedado unidos que hará el oficial en nombre de la ley y de la sociedad;
+V. La declaración de los pretendientes de ser su voluntad unirse en matrimonio, y la de haber quedado unidos que hará el oficial en nombre de la ley y de la sociedad;
 
-La manifestación de los cónyuges de que contraen matrimonio bajo el rígimen (sic) de comunidad de bienes o de separación de éstos;
+VI. La manifestación de los cónyuges de que contraen matrimonio bajo el rígimen (sic) de comunidad de bienes o de separación de éstos;
 
 *REFORMADA, P.O. 31 DE ENERO DE 1982*
 
-Los nombres, apellidos, edad y domicilio de los testigos, y
+VII. Los nombres, apellidos, edad y domicilio de los testigos, y
 
-Que se satisficieron los trámites señalados al respecto por la ley.
+VIII. Que se satisficieron los trámites señalados al respecto por la ley.
 
 El acta será firmada por el oficial del Registro Civil, los contrayentes si supieren y pudieren hacerlo, y los testigos. Las demás personas que asistieren al acto pueden también firmar, si así lo desean.
 
@@ -3311,23 +3350,23 @@ El acta de divorcio administrativo expresará:
 
 *REFORMADA, P.O. 31 DE ENERO DE 1982*
 
-Nombre, apellidos, edad y domicilio de los solicitantes;
+I. Nombre, apellidos, edad y domicilio de los solicitantes;
 
-Fecha y lugar de la oficina en que celebraron su matrimonio;
+II. Fecha y lugar de la oficina en que celebraron su matrimonio;
 
-Número de la partida correspondiente;
+III. Número de la partida correspondiente;
 
-Manifestación, bajo protesta de decir verdad, de no tener hijos o de que éstos son mayores de edad;
+IV. Manifestación, bajo protesta de decir verdad, de no tener hijos o de que éstos son mayores de edad;
 
-Manifestación terminante y explícita de su voluntad de divorciarse;
+V. Manifestación terminante y explícita de su voluntad de divorciarse;
 
-Ratificación de la manifestación anterior;
+VI. Ratificación de la manifestación anterior;
 
 *REFORMADA, P.O. 31 DE ENERO DE 1982*
 
-Nombre, apellidos, edad y nacionalidad de los testigos;
+VII. Nombre, apellidos, edad y nacionalidad de los testigos;
 
-Declaración de la disolución del vínculo matrimonial.
+VIII. Declaración de la disolución del vínculo matrimonial.
 
 ##### Sección QUINTA · De las actas de defunción
 
@@ -3337,21 +3376,21 @@ En el acta de fallecimiento, que será firmada por dos testigos, de preferencia 
 
 *REFORMADA, P.O. 31 DE ENERO DE 1982*
 
-El nombre, apellidos, edad y domicilio que tuvo el difunto;
+I. El nombre, apellidos, edad y domicilio que tuvo el difunto;
 
-El estado civil de éste, y, si era casado o viudo, el nombre y apellido de su cónyuge;
+II. El estado civil de éste, y, si era casado o viudo, el nombre y apellido de su cónyuge;
 
 *REFORMADA, P.O. 31 DE ENERO DE 1982*
 
-Los nombres, apellidos, edad y nacionalidad de los testigos, si fueren parientes del difunto, el grado en que lo hayan sido;
+III. Los nombres, apellidos, edad y nacionalidad de los testigos, si fueren parientes del difunto, el grado en que lo hayan sido;
 
-Los nombres de los padres del difunto si se supieren;
+IV. Los nombres de los padres del difunto si se supieren;
 
 *REFORMADA, P.O. 4 DE JULIO DE 2017*
 
-La clase de enfermedad o causa que determinó la muerte; todos los informes que se tengan en caso de muerte violenta, anotando si se trata de violencia familiar o feminicidio, previa valoración judicial; el día y hora del fallecimiento si se supiere, y
+V. La clase de enfermedad o causa que determinó la muerte; todos los informes que se tengan en caso de muerte violenta, anotando si se trata de violencia familiar o feminicidio, previa valoración judicial; el día y hora del fallecimiento si se supiere, y
 
-El panteón en que se sepultará el cadáver.
+VI. El panteón en que se sepultará el cadáver.
 
 ###### Artículo 643.
 
@@ -3413,13 +3452,13 @@ Las inscripciones del Registro Civil solo podrán ser anuladas o en su caso, rec
 
 Pueden pedir la nulidad o rectificación:
 
-Las personas de cuyo estado se trata;
+I. Las personas de cuyo estado se trata;
 
-Las que se mencionan en el acta como relacionadas con el estado civil de alguno;
+II. Las que se mencionan en el acta como relacionadas con el estado civil de alguno;
 
-Los herederos de las personas comprendidas en las dos anteriores fracciones;
+III. Los herederos de las personas comprendidas en las dos anteriores fracciones;
 
-Las personas a quienes expresamente conceda la ley ese derecho.
+IV. Las personas a quienes expresamente conceda la ley ese derecho.
 
 ###### Artículo 656.
 
@@ -3429,9 +3468,9 @@ El Ministerio Público puede pedir la nulidad de un acta.
 
 Ha lugar a la nulidad de las actas del Registro Civil:
 
-Cuando éstas se asienten en hojas separadas de los libros del Registro; y
+I. Cuando éstas se asienten en hojas separadas de los libros del Registro; y
 
-Cuando el suceso registrado no haya ocurrido.
+II. Cuando el suceso registrado no haya ocurrido.
 
 ###### Artículo 658.
 
@@ -3463,11 +3502,11 @@ El juicio de reposición puede ser promovido por quien tenga interés en el acta
 
 Ha lugar a la rectificación del acta:
 
-Cuando errónea o ilegalmente se haya asentado u omitido en ella algún dato o circunstancia esencial o accidental;
+I. Cuando errónea o ilegalmente se haya asentado u omitido en ella algún dato o circunstancia esencial o accidental;
 
-En los casos de cambio o variación de nombre a que se refieren los artículos 546 y 547; y
+II. En los casos de cambio o variación de nombre a que se refieren los artículos 546 y 547; y
 
-En los casos de cambio de régimen patrimonial del matrimonio.
+III. En los casos de cambio de régimen patrimonial del matrimonio.
 
 ###### Artículo 664 BIS.
 
@@ -3477,15 +3516,15 @@ El procedimiento administrativo mediante el cual, la Dirección General del Regi
 
 El procedimiento administrativo ante la Dirección General del Registro Civil, se sujetará a las siguientes reglas:
 
-Se iniciará con la sola comparecencia del interesado de manera verbal o por escrito, la cual se hará constar ante la Dirección General del Registro Civil o, ante la Oficialía de Partes del Registro Civil que corresponda, para lo cual será necesario exhibir el acta del estado civil respectiva, así como cualquier documental pública que se encuentre vinculada al acta del estado civil que se presume estar revestida de errores y que auxilié en la rectificación de sus datos; las documentales públicas se presentarán en original y copia simple, para su compulsa, devolviéndose las originales al interesado en la misma fecha de su presentación; se hará constar la concurrencia del interesado;
+I. Se iniciará con la sola comparecencia del interesado de manera verbal o por escrito, la cual se hará constar ante la Dirección General del Registro Civil o, ante la Oficialía de Partes del Registro Civil que corresponda, para lo cual será necesario exhibir el acta del estado civil respectiva, así como cualquier documental pública que se encuentre vinculada al acta del estado civil que se presume estar revestida de errores y que auxilié en la rectificación de sus datos; las documentales públicas se presentarán en original y copia simple, para su compulsa, devolviéndose las originales al interesado en la misma fecha de su presentación; se hará constar la concurrencia del interesado;
 
-Encaso dé que el interesado comparezca ante la Oficialía, a que se refiere la fracción anterior, ésta sin más trámite remitirá a la Dirección General del Registro Civil, a la mayor brevedad posible dependiendo de la facilidad de las comunicaciones, la constancia de comparecencia del interesado junto con el acta cuya rectificación, se solicita;
+II. Encaso dé que el interesado comparezca ante la Oficialía, a que se refiere la fracción anterior, ésta sin más trámite remitirá a la Dirección General del Registro Civil, a la mayor brevedad posible dependiendo de la facilidad de las comunicaciones, la constancia de comparecencia del interesado junto con el acta cuya rectificación, se solicita;
 
-Recibida la solicitud, la Dirección General del Registro Civil resolverá lo que proceda dentro de un plazo de diez días hábiles, comunicándola de inmediato al Oficial del Registro Civil que corresponda para que realice las anotaciones marginales a qué haya lugar dentro de los tres días hábiles siguientes y notifique al interesado;
+III. Recibida la solicitud, la Dirección General del Registro Civil resolverá lo que proceda dentro de un plazo de diez días hábiles, comunicándola de inmediato al Oficial del Registro Civil que corresponda para que realice las anotaciones marginales a qué haya lugar dentro de los tres días hábiles siguientes y notifique al interesado;
 
-Si la resolución es negativa, el interesado deberá demandar la rectificación mediante juicio que se instaure ante el Juez competente;
+IV. Si la resolución es negativa, el interesado deberá demandar la rectificación mediante juicio que se instaure ante el Juez competente;
 
-Las demás que le confiera este Código y el Reglamento respectivo.
+V. Las demás que le confiera este Código y el Reglamento respectivo.
 
 ###### Artículo 665.
 
@@ -3513,23 +3552,23 @@ El reconocimiento se llevará ante el Oficial del Registro Civil del Estado de Q
 
 Para el levantamiento del acta correspondiente, se deberá cumplir con los siguientes requisitos:
 
-Solicitud en la que se haga constar:
+I. Solicitud en la que se haga constar:
 
-Ser de nacionalidad mexicana;
+a) Ser de nacionalidad mexicana;
 
-Tener 18 años de edad cumplidos;
+b) Tener 18 años de edad cumplidos;
 
-Señalar el nombre completo y los datos registrales asentados en el acta original, y
+c) Señalar el nombre completo y los datos registrales asentados en el acta original, y
 
-Señalar el género solicitado y, en su caso, el nombre sin apellidos.
+d) Señalar el género solicitado y, en su caso, el nombre sin apellidos.
 
-Copia certificada del acta de nacimiento original para efecto de que se haga la reserva correspondiente;
+II. Copia certificada del acta de nacimiento original para efecto de que se haga la reserva correspondiente;
 
-Copia fotostática de su identificación oficial con fotografía, y la original para cotejo;
+III. Copia fotostática de su identificación oficial con fotografía, y la original para cotejo;
 
-Comprobante de domicilio, y
+IV. Comprobante de domicilio, y
 
-La Cave Única de Registro de Población.
+V. La Cave Única de Registro de Población.
 
 ###### Artículo 665 Quáter.
 
@@ -3539,11 +3578,11 @@ El procedimiento para expedir la nueva acta por identidad de género se realizar
 
 El Reglamento del Registro Civil para el Estado Libre y Soberano de Quintana Roo, deberá garantizar que:
 
-El procedimiento para el reconocimiento de la identidad de género, se base únicamente en el consentimiento libre e informado de la persona solicitante, sin que se exijan requisitos como las certificaciones médicas o psicológicas, acreditar intervención quirúrgica alguna, terapias u otro diagnóstico y/o procedimiento, o cualquier modificación corporal, u otros que puedan resultar irrazonables o patologizantes;
+I. El procedimiento para el reconocimiento de la identidad de género, se base únicamente en el consentimiento libre e informado de la persona solicitante, sin que se exijan requisitos como las certificaciones médicas o psicológicas, acreditar intervención quirúrgica alguna, terapias u otro diagnóstico y/o procedimiento, o cualquier modificación corporal, u otros que puedan resultar irrazonables o patologizantes;
 
-El cambio de nombre y género, no libera ni exime de las obligaciones o responsabilidades contraídas con la identidad anterior; por lo que tal protección se debe garantizar por medio de distintos mecanismos legales que no impliquen, permitan o tengan como consecuencia el menoscabo, la lesión o el sacrificio de los derechos fundamentales de las personas que solicitan la adecuación de la identidad de género, y
+II. El cambio de nombre y género, no libera ni exime de las obligaciones o responsabilidades contraídas con la identidad anterior; por lo que tal protección se debe garantizar por medio de distintos mecanismos legales que no impliquen, permitan o tengan como consecuencia el menoscabo, la lesión o el sacrificio de los derechos fundamentales de las personas que solicitan la adecuación de la identidad de género, y
 
-Los trámites relacionados con el proceso registral deben tender a ser lo menos gravosos posible, sobre todo si la persona que lo solicita se encuentra en situación de pobreza y/o vulnerabilidad.
+III. Los trámites relacionados con el proceso registral deben tender a ser lo menos gravosos posible, sobre todo si la persona que lo solicita se encuentra en situación de pobreza y/o vulnerabilidad.
 
 #### Capítulo DECIMO · Derechos de la personalidad
 
@@ -3601,13 +3640,13 @@ Cuando la imagen de una persona o de su cónyuge, o persona que viva con ella co
 
 Los habitantes del Estado tienen derecho a que las autoridades y los demás habitantes de la comunidad que habiten, respeten los derechos de convivencia por medio de los cuales se protege las relaciones interpersonales. Enunciativamente se consideran derechos de convivencia, protegidos por la ley, los siguientes:
 
-Derecho de asistencia o ayuda en caso de accidente, sin perjuicio de lo que disponga el Código Penal;
+a) Derecho de asistencia o ayuda en caso de accidente, sin perjuicio de lo que disponga el Código Penal;
 
-Derecho al libre acceso a su casa habitación, sin que se lo impidan vehículos u objetos estacionados o colocados a la entrada de la misma aunque no haya anuncio de prohibición en ese sentido;
+b) Derecho al libre acceso a su casa habitación, sin que se lo impidan vehículos u objetos estacionados o colocados a la entrada de la misma aunque no haya anuncio de prohibición en ese sentido;
 
-Derecho a que no se deposite basura o desperdicios en el frente, o a los lados de su casa-habitación, aunque no haya señal o prohibición en este sentido;
+c) Derecho a que no se deposite basura o desperdicios en el frente, o a los lados de su casa-habitación, aunque no haya señal o prohibición en este sentido;
 
-Derecho a no ser perturbado por los vecinos con sonidos estridentes o estruendos o por la luz temporal de lámparas que moleste su reposo.
+d) Derecho a no ser perturbado por los vecinos con sonidos estridentes o estruendos o por la luz temporal de lámparas que moleste su reposo.
 
 ###### Artículo 676.
 
@@ -3633,21 +3672,29 @@ Puede ocurrirse a los tribunales para que decreten las medidas que procedan, seg
 
 ###### Artículo 680.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE MAYO DE 2023*
+Matrimonio es la unión libre y voluntaria de dos personas para realizar la comunidad de vida, en la que las personas contrayentes se procuran respeto, igualdad y ayuda mutua. Debe celebrarse ante la persona Oficial del Registro Civil y con las formalidades que estipule el presente Código.
+
+*Párrafo adicionado POE 08-12-2026*
 
 Las personas que pretendan contraer matrimonio presentarán un escrito a la persona Oficial del Registro Civil, ante la cual celebrarán el contrato respectivo, que exprese:
 
-*REFORMADA, P.O. 31 DE MAYO DE 2023*
+*Párrafo reformado POE 31-05-2023. Recorrido (antes primero) POE 08-12-2026*
 
-Los nombres, apellidos, edad, ocupación, nacionalidad y domicilio, tanto de las personas pretendientes como de sus personas progenitoras, si éstas fueren conocidas. Cuando alguna de las personas pretendientes o ambas hayan sido casadas, se expresará también el nombre de la persona con quien se celebró el anterior matrimonio, la causa de su disolución y la fecha de ésta;
+I. Los nombres, apellidos, edad, ocupación, nacionalidad y domicilio, tanto de las personas pretendientes como de sus personas progenitoras, si éstas fueren conocidas. Cuando alguna de las personas pretendientes o ambas hayan sido casadas, se expresará también el nombre de la persona con quien se celebró el anterior matrimonio, la causa de su disolución y la fecha de ésta;
 
-Que no tienen impedimento legal para casarse; y
+*Fracción reformada POE 31-05-2023*
 
-Que es su voluntad unirse en matrimonio.
+II. Que no tienen impedimento legal para casarse; y
+
+III. Que es su voluntad unirse en matrimonio.
 
 *REFORMADO, P.O. 31 DE MAYO DE 2023*
 
 Presentado el escrito señalado en el primer párrafo de este artículo, la persona Juzgadora del Registro Civil hará la búsqueda de quienes lo suscriben en el Registro de Deudores Alimentarios Morosos del Estado de Quintana Roo, e informará a las personas pretendientes de inmediato y por escrito, si alguna de ellas se encuentra inscrita en dicho registro.
+
+*Párrafo adicionado POE 09-08-2019. Reformado POE 31-05-2023. Recorrido (antes segundo) POE 08-12-2026*
+
+*Artículo reformado POE 14-11-2008*
 
 ###### Artículo 681.
 
@@ -3661,11 +3708,11 @@ Al escrito a que se refiere el artículo anterior se acompañará:
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-El acta de nacimiento, identificación oficial o pasaporte de cada una de las personas contrayentes, así como la cédula única de registro poblacional;
+I. El acta de nacimiento, identificación oficial o pasaporte de cada una de las personas contrayentes, así como la cédula única de registro poblacional;
 
-(DEROGADA, P.O. 23 DE JULIO DE 2026)
+II. (DEROGADA, P.O. 23 DE JULIO DE 2026)
 
-Copia de la dispensa de impedimentos, si los hubo.
+III. Copia de la dispensa de impedimentos, si los hubo.
 
 *ADICIONADO, P.O. 23 DE JULIO DE 2026*
 
@@ -3763,29 +3810,29 @@ Son impedimentos para celebrar el contrato de matrimonio:
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2023*
 
-El parentesco de consanguinidad sin limitación de grado en la línea recta. En la línea colateral igual, el impedimento se extiende a las personas hermanas y medias hermanas. En la colateral desigual, el impedimento se extiende solamente a las personas tías y sobrinas, siempre que estén en el tercer grado y no hayan obtenido dispensa;
+I. El parentesco de consanguinidad sin limitación de grado en la línea recta. En la línea colateral igual, el impedimento se extiende a las personas hermanas y medias hermanas. En la colateral desigual, el impedimento se extiende solamente a las personas tías y sobrinas, siempre que estén en el tercer grado y no hayan obtenido dispensa;
 
-El parentesco de afinidad en línea recta, sin limitación alguna;
-
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2023*
-
-El atentado contra la vida de alguna de las personas casadas, para contraer matrimonio con quien quede libre;
+II. El parentesco de afinidad en línea recta, sin limitación alguna;
 
 *REFORMADA, P.O. 21 DE DICIEMBRE DE 2023*
 
-El miedo grave. En caso de violencia en razón de género, subsistirá el impedimento entre la víctima y la persona generadora de violencia.
+III. El atentado contra la vida de alguna de las personas casadas, para contraer matrimonio con quien quede libre;
 
-(DEROGADA, P.O. 23 DE JULIO DE 2026)
+*REFORMADA, P.O. 21 DE DICIEMBRE DE 2023*
 
-(DEROGADA, P.O. 23 DE JULIO DE 2026)
+IV. El miedo grave. En caso de violencia en razón de género, subsistirá el impedimento entre la víctima y la persona generadora de violencia.
 
-(DEROGADA, P.O. 23 DE JULIO DE 2026)
+V. (DEROGADA, P.O. 23 DE JULIO DE 2026)
 
-(DEROGADA, P.O. 23 DE JULIO DE 2026)
+VI. (DEROGADA, P.O. 23 DE JULIO DE 2026)
 
-(DEROGADA, P.O. 23 DE JULIO DE 2026)
+VII. (DEROGADA, P.O. 23 DE JULIO DE 2026)
 
-El matrimonio subsistente con persona distinta de aquélla con quien se pretenda contraer, o subsistente con ésta.
+VIII. (DEROGADA, P.O. 23 DE JULIO DE 2026)
+
+IX. (DEROGADA, P.O. 23 DE JULIO DE 2026)
+
+X. El matrimonio subsistente con persona distinta de aquélla con quien se pretenda contraer, o subsistente con ésta.
 
 *DEROGADO SEGUNDO PÁRRAFO, P.O. 23 DE JULIO DE 2026*
 
@@ -4125,9 +4172,9 @@ Las donaciones antenupciales no podrán ser revocadas por sobrevenir hijos al do
 
 Las donaciones antenupciales son revocables:
 
-Por el adulterio o el abandono injustificado del domicilio conyugal por parte del donatario, cuando el donante fuere el otro cónyuge; y
+I. Por el adulterio o el abandono injustificado del domicilio conyugal por parte del donatario, cuando el donante fuere el otro cónyuge; y
 
-Porque el matrimonio dejase de efectuarse.
+II. Porque el matrimonio dejase de efectuarse.
 
 ###### Artículo 765.
 
@@ -4153,29 +4200,29 @@ Las donaciones entre consortes pueden ser revocadas libremente y en todo tiempo 
 
 Habrá nulidad absoluta del matrimonio:
 
-Cuando el matrimonio no se celebre ante el oficial del Registro Civil;
+I. Cuando el matrimonio no se celebre ante el oficial del Registro Civil;
 
-Cuando el acta se extienda en hojas sueltas;
+II. Cuando el acta se extienda en hojas sueltas;
 
-Cuando se celebre entre parientes consanguíneos sin limitación de grado en la línea recta, o hasta el segundo grado en la colateral;
+III. Cuando se celebre entre parientes consanguíneos sin limitación de grado en la línea recta, o hasta el segundo grado en la colateral;
 
-Cuando se celebre entre parientes por afinidad en la línea recta sin limitación de grado;
+IV. Cuando se celebre entre parientes por afinidad en la línea recta sin limitación de grado;
 
-Cuando se celebre entre parientes por adopción en la línea recta sin limitación de grado y en la colateral en el segundo grado.
+V. Cuando se celebre entre parientes por adopción en la línea recta sin limitación de grado y en la colateral en el segundo grado.
 
-Cuando se celebre subsistiendo el matrimonio anterior, no disuelto de uno de los contrayentes.
+VI. Cuando se celebre subsistiendo el matrimonio anterior, no disuelto de uno de los contrayentes.
 
 ###### Artículo 770.
 
 Habrá nulidad relativa del matrimonio:
 
-Por error cuando entendiendo un cónyuge celebrar su matrimonio con determinada persona lo contrae con otra;
+I. Por error cuando entendiendo un cónyuge celebrar su matrimonio con determinada persona lo contrae con otra;
 
 *REFORMADA, P.O. 23 DE JULIO DE 2026*
 
-Cuando se haya celebrado concurriendo alguno de los impedimentos enumerados en las fracciones III y IV del artículo 700;
+II. Cuando se haya celebrado concurriendo alguno de los impedimentos enumerados en las fracciones III y IV del artículo 700;
 
-Cuando se haya celebrado sin observar las formalidades señaladas en los artículos 685 y 688.
+III. Cuando se haya celebrado sin observar las formalidades señaladas en los artículos 685 y 688.
 
 ###### Artículo 771.
 
@@ -4213,13 +4260,13 @@ El miedo y la violencia física o moral serán causa de nulidad del matrimonió 
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-Que la violencia física o moral productora del miedo importe peligro de perder la vida, la honra, la libertad, la salud o una parte considerable de los bienes;
+I. Que la violencia física o moral productora del miedo importe peligro de perder la vida, la honra, la libertad, la salud o una parte considerable de los bienes;
 
 *REFORMADA, P.O. 19 DE DICIEMBRE DE 2014*
 
-Que el miedo haya sido causado por violencia física o moral hecha al contrayente o a la persona o personas que lo tienen bajo su tutela al celebrarse el matrimonio; a sus demás ascendientes, a sus descendientes, hermanos o colaterales hasta el cuarto grado, y
+II. Que el miedo haya sido causado por violencia física o moral hecha al contrayente o a la persona o personas que lo tienen bajo su tutela al celebrarse el matrimonio; a sus demás ascendientes, a sus descendientes, hermanos o colaterales hasta el cuarto grado, y
 
-Que uno u otra hayan subsistido al tiempo de celebrarse el matrimonio.
+III. Que uno u otra hayan subsistido al tiempo de celebrarse el matrimonio.
 
 La acción que nace de esta causa de nulidad sólo puede deducirse por el cónyuge agraviado, dentro de los sesenta días contados a partir de la fecha en que cesó la violencia o intimidación.
 
@@ -4287,17 +4334,17 @@ Declarada la nulidad del matrimonio, se procederá a la liquidación de la comun
 
 Declarada la nulidad del matrimonio, se observarán respecto de las donaciones antenupciales, las reglas siguientes:
 
-Las hechas por un tercero a los cónyuges podrán ser revocadas;
+I. Las hechas por un tercero a los cónyuges podrán ser revocadas;
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-Lasque hizo el cónyuge que obró de buena fe al que obró de mala fe, quedarán sin efecto y las cosas que fueron objeto de ellas, se devolverán al donante con todos sus productos;
+II. Lasque hizo el cónyuge que obró de buena fe al que obró de mala fe, quedarán sin efecto y las cosas que fueron objeto de ellas, se devolverán al donante con todos sus productos;
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-Las hechas al cónyuge que obró de buena fe por el cónyuge que obró de mala fe, quedarán subsistentes;
+III. Las hechas al cónyuge que obró de buena fe por el cónyuge que obró de mala fe, quedarán subsistentes;
 
-Si los dos cónyuges procedieron de mala fe, las donaciones que se hayan hecho quedarán en favor de sus hijos y si no los tienen, no podrán hacer los donantes reclamación alguna con motivo de la liberalidad.
+IV. Si los dos cónyuges procedieron de mala fe, las donaciones que se hayan hecho quedarán en favor de sus hijos y si no los tienen, no podrán hacer los donantes reclamación alguna con motivo de la liberalidad.
 
 ###### Artículo 795.
 
@@ -4309,11 +4356,11 @@ Si al declararse la nulidad del matrimonio la mujer estuviere embarazada, se tom
 
 Es ilícito, pero no nulo, el matrimonio:
 
-Cuando se ha contraído estando pendiente la decisión de un impedimento que sea susceptible de dispensa;
+I. Cuando se ha contraído estando pendiente la decisión de un impedimento que sea susceptible de dispensa;
 
-Cuando no se ha otorgado la previa dispensa que requiere el artículo 703;
+II. Cuando no se ha otorgado la previa dispensa que requiere el artículo 703;
 
-(DEROGADA, P.O. 29 DE FEBRERO DE 2016)
+III. (DEROGADA, P.O. 29 DE FEBRERO DE 2016)
 
 ###### Artículo 797.
 
@@ -4329,9 +4376,9 @@ Los que infrinjan el artículo anterior, y los que con conocimiento de causa, au
 
 El divorcio disuelve el vínculo del matrimonio y deja a los cónyuges en aptitud de contraer otro. Podrá ser promovido de cualquiera de las siguientes formas:
 
-Podrá demandarse por uno de los cónyuges cuando cualquiera de ellos lo reclame de manera unilateral ante la autoridad judicial, manifestando su voluntad de no querer continuar con el matrimonio, sin que se requiera señalar el motivo por el que se solicita;
+I. Podrá demandarse por uno de los cónyuges cuando cualquiera de ellos lo reclame de manera unilateral ante la autoridad judicial, manifestando su voluntad de no querer continuar con el matrimonio, sin que se requiera señalar el motivo por el que se solicita;
 
-Podrá solicitarse por mutuo consentimiento por los cónyuges, bajo los términos establecidos en este Código.
+II. Podrá solicitarse por mutuo consentimiento por los cónyuges, bajo los términos establecidos en este Código.
 
 La demanda o solicitud de divorcio se presentará siempre, junto con una copia certificada del acta de matrimonio y una copia certificada de las actas de nacimiento de los hijos menores de edad o mayores incapaces, si los hay.
 
@@ -4353,31 +4400,31 @@ Tanto la propuesta de convenio, como en su caso el convenio, deberá contener lo
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-La designación de la persona que tendrá la guarda y custodia de las niñas, niños, adolescentes o incapaces;
+I. La designación de la persona que tendrá la guarda y custodia de las niñas, niños, adolescentes o incapaces;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Las modalidades bajo las cuales la persona progenitora, que no tenga la guarda y custodia, ejercerá el derecho de visitas, respetando los horarios de comidas, descanso y estudio de las niñas, niños y adolescentes, lo anterior tanto mientras dure el procedimiento como después de ejecutoriado. En su caso, deberá establecerse dicho derecho, en favor de los demás parientes de la niña, niño o adolescente, así como de aquellas personas que, sin encontrarse vinculadas familiarmente, resulten significativas para la niña, niño o adolescente;
+II. Las modalidades bajo las cuales la persona progenitora, que no tenga la guarda y custodia, ejercerá el derecho de visitas, respetando los horarios de comidas, descanso y estudio de las niñas, niños y adolescentes, lo anterior tanto mientras dure el procedimiento como después de ejecutoriado. En su caso, deberá establecerse dicho derecho, en favor de los demás parientes de la niña, niño o adolescente, así como de aquellas personas que, sin encontrarse vinculadas familiarmente, resulten significativas para la niña, niño o adolescente;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-El modo de atender las necesidades de las niñas, niños y adolescentes y, en su caso, del cónyuge a quien deba darse alimentos, especificando la forma, lugar y fecha de pago de la obligación alimentaria, así como la garantía para asegurar su debido cumplimiento;
+III. El modo de atender las necesidades de las niñas, niños y adolescentes y, en su caso, del cónyuge a quien deba darse alimentos, especificando la forma, lugar y fecha de pago de la obligación alimentaria, así como la garantía para asegurar su debido cumplimiento;
 
 *REFORMADA, P.O. 4 DE JULIO DE 2017*
 
-Designación del cónyuge al que corresponderá el uso del domicilio conyugal, en caso de que se hubiese establecido dicho domicilio, y del menaje;
+IV. Designación del cónyuge al que corresponderá el uso del domicilio conyugal, en caso de que se hubiese establecido dicho domicilio, y del menaje;
 
 *REFORMADA, P.O. 4 DE JULIO DE 2017*
 
-La designación de los domicilios donde habitarán los cónyuges, tanto durante como después de ejecutoriado el divorcio;
+V. La designación de los domicilios donde habitarán los cónyuges, tanto durante como después de ejecutoriado el divorcio;
 
 *REFORMADA, P.O. 4 DE JULIO DE 2017*
 
-La manera de administrar los bienes de la sociedad conyugal durante el procedimiento y hasta que se liquide, así como la forma de liquidarla, exhibiendo para ese efecto, en su caso, las capitulaciones matrimoniales, el inventario, avalúo y el proyecto de partición, y
+VI. La manera de administrar los bienes de la sociedad conyugal durante el procedimiento y hasta que se liquide, así como la forma de liquidarla, exhibiendo para ese efecto, en su caso, las capitulaciones matrimoniales, el inventario, avalúo y el proyecto de partición, y
 
 *REFORMADA, P.O. 4 DE JULIO DE 2017*
 
-En el caso de que los cónyuges hayan celebrado el matrimonio bajo el régimen de separación de bienes, deberá señalarse la compensación, en los términos del artículo 822 de este Código.
+VII. En el caso de que los cónyuges hayan celebrado el matrimonio bajo el régimen de separación de bienes, deberá señalarse la compensación, en los términos del artículo 822 de este Código.
 
 ###### Artículo 800.
 
@@ -4433,9 +4480,9 @@ Los cónyuges que hayan solicitado el divorcio por mutuo consentimiento, podrán
 
 El cónyuge que no quiera pedir el divorcio podrá, sin embargo, solicitar que se suspenda su obligación de cohabitar con el otro cónyuge, cuando éste se encuentre en alguno de los siguientes casos:
 
-Padezca cualquier enfermedad incurable que sea, además, contagiosa o hereditaria, o
+I. Padezca cualquier enfermedad incurable que sea, además, contagiosa o hereditaria, o
 
-Padezca trastorno mental incurable, previa declaración de interdicción que se haga respecto del cónyuge enfermo.
+II. Padezca trastorno mental incurable, previa declaración de interdicción que se haga respecto del cónyuge enfermo.
 
 En estos casos, el Juez, con conocimiento de causa, podrá decretar esa suspensión; quedando subsistentes las demás obligaciones creadas por el matrimonio.
 
@@ -4471,31 +4518,31 @@ El cónyuge que haya recibido violencia familiar y/o violencia vicaria, podrá a
 
 Al admitirse la demanda de divorcio, se dictarán, sin necesidad de audiencia previa o vista a las partes, las medidas provisionales pertinentes, mismas que subsistirán sólo mientras dure el juicio, conforme a las disposiciones siguientes:
 
-Separar a las personas cónyuges en todo caso. Para este efecto, la persona juzgadora tendrá en cuenta el interés familiar, la posible existencia de violencia familiar y/o violencia vicaria y lo que más convenga a los hijos o hijas, cuál de las personas cónyuges continuará en el uso de la vivienda familiar y asimismo, previo inventario, de los bienes y enseres que continúen en ésta y ordenará se le entregue su ropa y los bienes que sean necesarios para el ejercicio de la profesión, arte u oficio a que está dedicada. Deberá la persona cónyuge informar a la persona juzgadora el lugar de su residencia. Si sobre esto se suscitare controversia la persona juzgadora decidirá sumariamente oyendo a ambas personas cónyuges;
+I. Separar a las personas cónyuges en todo caso. Para este efecto, la persona juzgadora tendrá en cuenta el interés familiar, la posible existencia de violencia familiar y/o violencia vicaria y lo que más convenga a los hijos o hijas, cuál de las personas cónyuges continuará en el uso de la vivienda familiar y asimismo, previo inventario, de los bienes y enseres que continúen en ésta y ordenará se le entregue su ropa y los bienes que sean necesarios para el ejercicio de la profesión, arte u oficio a que está dedicada. Deberá la persona cónyuge informar a la persona juzgadora el lugar de su residencia. Si sobre esto se suscitare controversia la persona juzgadora decidirá sumariamente oyendo a ambas personas cónyuges;
 
-Cuando una de las personas cónyuges, alegue ser víctima de cualquier tipo de violencia ejercida por su conyugue, se le autorizará separarse del hogar conyugal, debiendo informar a la persona juzgadora del lugar de su residencia, quien ordenará se le entreguen su ropa y los bienes que sean necesarios para el ejercicio de la profesión, arte u oficio a que esté dedicada;
+II. Cuando una de las personas cónyuges, alegue ser víctima de cualquier tipo de violencia ejercida por su conyugue, se le autorizará separarse del hogar conyugal, debiendo informar a la persona juzgadora del lugar de su residencia, quien ordenará se le entreguen su ropa y los bienes que sean necesarios para el ejercicio de la profesión, arte u oficio a que esté dedicada;
 
-Prevenir a ambas personas cónyuges que no se molesten una a la otra en ninguna forma;
+III. Prevenir a ambas personas cónyuges que no se molesten una a la otra en ninguna forma;
 
-Señalar y asegurar los alimentos que debe dar la persona deudora alimentaria a la persona cónyuge acreedora y a las niñas, niños y adolescentes;
+IV. Señalar y asegurar los alimentos que debe dar la persona deudora alimentaria a la persona cónyuge acreedora y a las niñas, niños y adolescentes;
 
-Dictar las medidas que se estimen convenientes para que las personas cónyuges no se causen perjuicios en sus respectivos bienes ni en los de la comunidad conyugal, en su caso, asimismo se decretará la prohibición a las personas cónyuges de enajenar o hipotecar bienes de su propiedad cuando se trate del domicilio conyugal y en cualquier caso cuando se trate de bienes de la sociedad conyugal. Asimismo, ordenar cuando existan bienes que puedan pertenecer a ambas personas cónyuges, la anotación preventiva de la demanda en el Registro Público de la Propiedad y el Comercio del Estado de Quintana Roo y de aquellos lugares en que se conozca que tienen bienes;
+V. Dictar las medidas que se estimen convenientes para que las personas cónyuges no se causen perjuicios en sus respectivos bienes ni en los de la comunidad conyugal, en su caso, asimismo se decretará la prohibición a las personas cónyuges de enajenar o hipotecar bienes de su propiedad cuando se trate del domicilio conyugal y en cualquier caso cuando se trate de bienes de la sociedad conyugal. Asimismo, ordenar cuando existan bienes que puedan pertenecer a ambas personas cónyuges, la anotación preventiva de la demanda en el Registro Público de la Propiedad y el Comercio del Estado de Quintana Roo y de aquellos lugares en que se conozca que tienen bienes;
 
-Dictar, en su caso, las medidas precautorias que la ley establece respecto a la mujer que quede embarazada;
+VI. Dictar, en su caso, las medidas precautorias que la ley establece respecto a la mujer que quede embarazada;
 
-Poner a las niñas, niños y adolescentes, al cuidado de la persona que de común acuerdo designen las personas cónyuges, debiendo ser una de éstas y pudiéndose compartir la custodia, respetando en todo momento las disposiciones de este Código al respecto. A falta de acuerdo, la persona Juzgadora de lo familiar resolverá lo conducente, atendiendo a los elementos de prueba que obren en el sumario y considerando las necesidades de las niñas, niños y adolescentes a la luz del interés superior de la niñez y del principio de igualdad; además de establecer las modalidades del derecho de visita o convivencia con sus personas progenitoras y, en su caso, con sus demás personas parientes, así como de aquellas personas que, sin encontrarse vinculadas familiarmente, resulten significativas para las niñas, niños y adolescentes, de conformidad con los artículos 997-bis y 1024 Bis de este Código, el cumplimiento de las obligaciones de crianza, tomando en cuenta la opinión de la niña, niño o adolescente, quien podrá ser asistida por la persona representante en suplencia, adscrita a la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia del Estado de Quintana Roo o a las Delegaciones de las Procuradurías de Protección de Niñas, Niños, Adolescentes y la Familia de los Sistemas para el Desarrollo Integral de la Familia Municipales. La persona Juzgadora, en cualquier tiempo y antes que termine ejecutoriadamente el juicio, podrá prudentemente modificar sus determinaciones, estableciendo las modalidades y medidas que estime necesarias en beneficio de las niñas, niños y adolescentes y de los bienes de éstas, sin más limitación que este mismo beneficio, pudiendo confiar la custodia de las niñas, niños y adolescentes a una persona tercera o institución educativa y confiar la administración de los bienes a una institución fiduciaria;
+VII. Poner a las niñas, niños y adolescentes, al cuidado de la persona que de común acuerdo designen las personas cónyuges, debiendo ser una de éstas y pudiéndose compartir la custodia, respetando en todo momento las disposiciones de este Código al respecto. A falta de acuerdo, la persona Juzgadora de lo familiar resolverá lo conducente, atendiendo a los elementos de prueba que obren en el sumario y considerando las necesidades de las niñas, niños y adolescentes a la luz del interés superior de la niñez y del principio de igualdad; además de establecer las modalidades del derecho de visita o convivencia con sus personas progenitoras y, en su caso, con sus demás personas parientes, así como de aquellas personas que, sin encontrarse vinculadas familiarmente, resulten significativas para las niñas, niños y adolescentes, de conformidad con los artículos 997-bis y 1024 Bis de este Código, el cumplimiento de las obligaciones de crianza, tomando en cuenta la opinión de la niña, niño o adolescente, quien podrá ser asistida por la persona representante en suplencia, adscrita a la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia del Estado de Quintana Roo o a las Delegaciones de las Procuradurías de Protección de Niñas, Niños, Adolescentes y la Familia de los Sistemas para el Desarrollo Integral de la Familia Municipales. La persona Juzgadora, en cualquier tiempo y antes que termine ejecutoriadamente el juicio, podrá prudentemente modificar sus determinaciones, estableciendo las modalidades y medidas que estime necesarias en beneficio de las niñas, niños y adolescentes y de los bienes de éstas, sin más limitación que este mismo beneficio, pudiendo confiar la custodia de las niñas, niños y adolescentes a una persona tercera o institución educativa y confiar la administración de los bienes a una institución fiduciaria;
 
-En los casos en que se alegue la violencia familiar y/o violencia vicaria, la persona juzgadora podrá decretar, atendiendo a las evidencias y con el fin de salvaguardar la integridad y seguridad de las personas interesadas, las medidas precautorias siguientes:
+VIII. En los casos en que se alegue la violencia familiar y/o violencia vicaria, la persona juzgadora podrá decretar, atendiendo a las evidencias y con el fin de salvaguardar la integridad y seguridad de las personas interesadas, las medidas precautorias siguientes:
 
-Ordenar la salida de la persona cónyuge demandada de la vivienda donde habita el grupo familiar.
+a) Ordenar la salida de la persona cónyuge demandada de la vivienda donde habita el grupo familiar.
 
-Prohibición a la persona cónyuge demandada de ir a lugar determinado, tales como el domicilio o el lugar donde trabajan o estudian las personas agraviadas.
+b) Prohibición a la persona cónyuge demandada de ir a lugar determinado, tales como el domicilio o el lugar donde trabajan o estudian las personas agraviadas.
 
-Suspender la custodia y la patria potestad a la persona cónyuge presuntamente agresora y prohibir que ésta se acerque a las personas agraviadas a la distancia que la propia persona Juzgadora considere pertinente, dejando a salvo los derechos de convivencia del resto de sus personas parientes, así como de aquellas personas que, sin encontrarse vinculadas familiarmente, resulten significativas para las niñas, niños y adolescentes, salvo en los casos que estas, hubieren participado en los presuntos actos de violencia. Esta suspensión será independiente del cumplimiento de la persona presunta agresora de las obligaciones referidas a la pensión alimenticia;
+c) Suspender la custodia y la patria potestad a la persona cónyuge presuntamente agresora y prohibir que ésta se acerque a las personas agraviadas a la distancia que la propia persona Juzgadora considere pertinente, dejando a salvo los derechos de convivencia del resto de sus personas parientes, así como de aquellas personas que, sin encontrarse vinculadas familiarmente, resulten significativas para las niñas, niños y adolescentes, salvo en los casos que estas, hubieren participado en los presuntos actos de violencia. Esta suspensión será independiente del cumplimiento de la persona presunta agresora de las obligaciones referidas a la pensión alimenticia;
 
-Requerirá a ambas personas cónyuges para que le exhiban, bajo protesta de decir verdad, un inventario de sus bienes y derechos, así como de los que se encuentren bajo el régimen de comunidad conyugal, en su caso, especificando además el título bajo el cual se adquirieron o poseen, el valor que estime que tienen, las capitulaciones matrimoniales y un proyecto de partición, y
+IX. Requerirá a ambas personas cónyuges para que le exhiban, bajo protesta de decir verdad, un inventario de sus bienes y derechos, así como de los que se encuentren bajo el régimen de comunidad conyugal, en su caso, especificando además el título bajo el cual se adquirieron o poseen, el valor que estime que tienen, las capitulaciones matrimoniales y un proyecto de partición, y
 
-Las demás que considere necesarias.
+X. Las demás que considere necesarias.
 
 Durante el procedimiento, la persona Juzgadora recabará la información complementaria y comprobación de datos que en su caso precise, pudiéndolo hacer incluso de oficio.
 
@@ -4511,13 +4558,13 @@ La sentencia de divorcio que se pronuncie en definitiva, fijará la situación d
 
 Asimismo, la sentencia deberá contener:
 
-Todas las medidas necesarias para proteger a las niñas, niños o adolescentes de actos de violencia familiar, violencia vicaria, o cualquier otra circunstancia que lastime u obstaculice su desarrollo armónico y pleno;
+I. Todas las medidas necesarias para proteger a las niñas, niños o adolescentes de actos de violencia familiar, violencia vicaria, o cualquier otra circunstancia que lastime u obstaculice su desarrollo armónico y pleno;
 
-Las medidas necesarias para garantizar la convivencia de las niñas, niños y adolescentes con sus progenitores y, en su caso, con sus demás parientes, así como de aquellas personas que, sin encontrarse vinculadas familiarmente, resulten significativas para las niñas, niños o adolescentes, misma que solo deberá ser limitada o suspendida cuando exista cualquier posibilidad de riesgo para las niñas, niños o adolescentes;
+II. Las medidas necesarias para garantizar la convivencia de las niñas, niños y adolescentes con sus progenitores y, en su caso, con sus demás parientes, así como de aquellas personas que, sin encontrarse vinculadas familiarmente, resulten significativas para las niñas, niños o adolescentes, misma que solo deberá ser limitada o suspendida cuando exista cualquier posibilidad de riesgo para las niñas, niños o adolescentes;
 
-Para el caso de las niñas, niños o adolescentes, incapaces, sujetos a la tutela de alguno de los excónyuges, en la sentencia de divorcio deberán establecerse las medidas a que se refiere este artículo para su protección, y
+III. Para el caso de las niñas, niños o adolescentes, incapaces, sujetos a la tutela de alguno de los excónyuges, en la sentencia de divorcio deberán establecerse las medidas a que se refiere este artículo para su protección, y
 
-Las demás que sean necesarias para garantizar el bienestar, el desarrollo, la protección y el interés superior de las niñas, niños y adolescentes, de conformidad a lo establecido en la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Quintana Roo, sin menoscabo de lo establecido en otras disposiciones normativas aplicables, así como en los tratados internacionales vigentes en la materia.
+IV. Las demás que sean necesarias para garantizar el bienestar, el desarrollo, la protección y el interés superior de las niñas, niños y adolescentes, de conformidad a lo establecido en la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Quintana Roo, sin menoscabo de lo establecido en otras disposiciones normativas aplicables, así como en los tratados internacionales vigentes en la materia.
 
 Las medidas de protección para las niñas, niños y adolescentes podrán incluir también las medidas de seguridad, seguimiento para el demandado y su asistencia a terapias reeducativas dirigidas a evitar y corregir los actos de violencia familiar, las cuales podrán ser suspendidas o modificadas, según se trate el caso y de conformidad con lo dispuesto por el Código de Procedimientos Civiles para el Estado Libre y Soberano de Quintana Roo.
 
@@ -4529,11 +4576,11 @@ Una vez ejecutoriado el divorcio, la persona Juzgadora, podrá modificar sus det
 
 Para cumplir con lo dispuesto en el artículo anterior, la persona Juzgadora durante el procedimiento deberá de oficio o a petición de parte interesada, allegarse de los elementos necesarios y tendrá que:
 
-Oír al Ministerio Público, a un tutor que la persona Juzgadora nombre a las niñas, niños y adolescentes, a los parientes, y en general a las personas que, por cualquier motivo, razón o circunstancia, puedan informar a la persona Juzgadora respecto a la forma mejor (sic) de la custodia de las niñas, niños o adolescentes, así como el régimen de convivencia aplicable, o cualquier otra cuestión relacionada con el caso del que se trate;
+I. Oír al Ministerio Público, a un tutor que la persona Juzgadora nombre a las niñas, niños y adolescentes, a los parientes, y en general a las personas que, por cualquier motivo, razón o circunstancia, puedan informar a la persona Juzgadora respecto a la forma mejor (sic) de la custodia de las niñas, niños o adolescentes, así como el régimen de convivencia aplicable, o cualquier otra cuestión relacionada con el caso del que se trate;
 
-Oír a las niñas, niños o adolescentes si éstos pueden expresarse, debidamente asistidos por la persona Oficial de niñas, niños y adolescentes, adscrito a Procuraduría de Protección de Niñas Niños, Adolescentes y la Familia del Estado de Quintana Roo o a la Delegación de las Procuradurías de Protección de Niñas, Niños, Adolescentes y la Familia de los Sistema para el Desarrollo Integral de la Familia Municipales, y
+II. Oír a las niñas, niños o adolescentes si éstos pueden expresarse, debidamente asistidos por la persona Oficial de niñas, niños y adolescentes, adscrito a Procuraduría de Protección de Niñas Niños, Adolescentes y la Familia del Estado de Quintana Roo o a la Delegación de las Procuradurías de Protección de Niñas, Niños, Adolescentes y la Familia de los Sistema para el Desarrollo Integral de la Familia Municipales, y
 
-Asegurar a las niñas, niños y adolescentes los alimentos y en todo momento pueden ser modificadas por la persona Juzgadora las resoluciones que a este respecto dicte, mientras las niñas, niños y adolescentes no lleguen a la mayoridad.
+III. Asegurar a las niñas, niños y adolescentes los alimentos y en todo momento pueden ser modificadas por la persona Juzgadora las resoluciones que a este respecto dicte, mientras las niñas, niños y adolescentes no lleguen a la mayoridad.
 
 Para efectos del presente artículo, se entenderá por parte interesada, no solo a las personas progenitoras de las niñas, niños o adolescentes, sino también, a las personas a las que se refiere la fracción I de éste numeral.
 
@@ -4563,17 +4610,17 @@ Ejecutoriado el divorcio, se procederá desde luego a la división de los bienes
 
 En caso de divorcio, el Juez resolverá en sentencia definitiva sobre el pago de alimentos a favor del cónyuge que, teniendo la necesidad de recibirlos, durante el matrimonio se haya dedicado preponderantemente a las labores del hogar, al cuidado de los hijos, esté imposibilitado para trabajar, o carezca de bienes, tomando en cuenta las siguientes circunstancias:
 
-La edad y el estado de salud de los cónyuges;
+I. La edad y el estado de salud de los cónyuges;
 
-Su calificación profesional y posibilidad de acceso a un empleo;
+II. Su calificación profesional y posibilidad de acceso a un empleo;
 
-Duración del matrimonio y dedicación pasada;
+III. Duración del matrimonio y dedicación pasada;
 
-El apoyo con las actividades propias del hogar y el cuidado de los hijos, que hayan permitido al otro cónyuge, el desarrollo de actividades económicas en beneficio de la familia conformada desde el matrimonio;
+IV. El apoyo con las actividades propias del hogar y el cuidado de los hijos, que hayan permitido al otro cónyuge, el desarrollo de actividades económicas en beneficio de la familia conformada desde el matrimonio;
 
-Medios económicos de uno y otro cónyuge, así como de sus necesidades, y
+V. Medios económicos de uno y otro cónyuge, así como de sus necesidades, y
 
-Las demás obligaciones que tenga el cónyuge deudor.
+VI. Las demás obligaciones que tenga el cónyuge deudor.
 
 En la resolución se fijarán las bases para actualizar la pensión y las garantías para su efectividad.
 
@@ -4685,11 +4732,11 @@ Se asimila al parentesco por afinidad el que se contrae entre los concubinos y l
 
 *REFORMADA, P.O. 22 DE OCTUBRE DE 2021*
 
-Cuando entre los concubinos hay la posesión de estado de casados sin serlo y no exista ningún impedimento para contraer matrimonio;
+I. Cuando entre los concubinos hay la posesión de estado de casados sin serlo y no exista ningún impedimento para contraer matrimonio;
 
-Cuando la unión sexual sea accidental, no exista entre ellos impedimento para el matrimonio y por virtud de ella tenga la mujer un hijo; y
+II. Cuando la unión sexual sea accidental, no exista entre ellos impedimento para el matrimonio y por virtud de ella tenga la mujer un hijo; y
 
-Cuando siendo accidental la unión sexual, tenga la mujer por virtud de ella un hijo y exista entre ésta y el varón algún impedimento para contraer matrimonio.
+III. Cuando siendo accidental la unión sexual, tenga la mujer por virtud de ella un hijo y exista entre ésta y el varón algún impedimento para contraer matrimonio.
 
 ###### Artículo 830.
 
@@ -4779,15 +4826,15 @@ La obligación alimentaria consiste en la efectivización del derecho fundamenta
 
 *REFORMADA, P.O. 10 DE JULIO DE 2024*
 
-La alimentación, el vestido, el sano esparcimiento, la habitación de acuerdo con la edad, la asistencia médica y psicológica preventiva, así como lo requerido para la conservación de la integridad y la salud física y mental que permita el desarrollo biopsicosocial de la persona acreedora alimentaria, y en caso de enfermedad, todo lo requerido, incluida la asistencia médica y hospitalaria para la recuperación de la salud de éste; y en caso de fallecimiento del acreedor alimentario, los gastos funerarios.
+I. La alimentación, el vestido, el sano esparcimiento, la habitación de acuerdo con la edad, la asistencia médica y psicológica preventiva, así como lo requerido para la conservación de la integridad y la salud física y mental que permita el desarrollo biopsicosocial de la persona acreedora alimentaria, y en caso de enfermedad, todo lo requerido, incluida la asistencia médica y hospitalaria para la recuperación de la salud de éste; y en caso de fallecimiento del acreedor alimentario, los gastos funerarios.
 
 *REFORMADA, P.O. 10 DE JULIO DE 2024*
 
-En el caso de la mujer o persona gestante, comprenderán los gastos que se generen durante el embarazo, en el parto y después de este hasta la total recuperación de la persona acreedora alimentaria.
+II. En el caso de la mujer o persona gestante, comprenderán los gastos que se generen durante el embarazo, en el parto y después de este hasta la total recuperación de la persona acreedora alimentaria.
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2023*
 
-En el caso de las niñas, niños y adolescentes, comprenderá además los gastos necesarios para su preparación académica y para proporcionarle algún oficio, arte o profesión y adecuada a sus circunstancias personales.
+III. En el caso de las niñas, niños y adolescentes, comprenderá además los gastos necesarios para su preparación académica y para proporcionarle algún oficio, arte o profesión y adecuada a sus circunstancias personales.
 
 Para el caso que las personas acreedoras alimentarias adquieran la mayoría de edad, se estará a lo dispuesto en el artículo 839 segundo párrafo, sin que ello, implique la obligación de suministrar recurso económico adicional alguno orientado al establecimiento y desarrollo de su oficio, arte o profesión.
 
@@ -4797,7 +4844,7 @@ Tratándose de las personas adultas mayores, aún y cuando estén pensionadas, s
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2023*
 
-Lo que se requiera para la atención, habilitación, rehabilitación o permita el desarrollo de la persona acreedora alimentaria que se encuentra o le haya sobrevenido alguna discapacidad o se le ha declarado en estado de interdicción.
+IV. Lo que se requiera para la atención, habilitación, rehabilitación o permita el desarrollo de la persona acreedora alimentaria que se encuentra o le haya sobrevenido alguna discapacidad o se le ha declarado en estado de interdicción.
 
 ###### Artículo 845 BIS.
 
@@ -4859,19 +4906,19 @@ Si sólo algunos tuvieren esa posibilidad, entre ellos se repartirán el importe
 
 Tienen acción para pedir los alimentos, así como su aseguramiento:
 
-El acreedor alimentario;
+I. El acreedor alimentario;
 
-El ascendiente que lo tenga bajo su patria potestad;
+II. El ascendiente que lo tenga bajo su patria potestad;
 
-El tutor;
+III. El tutor;
 
-Los hermanos y demás parientes colaterales dentro del cuarto grado;
+IV. Los hermanos y demás parientes colaterales dentro del cuarto grado;
 
-El Ministerio Público.
+V. El Ministerio Público.
 
 *ADICIONADA, P.O. 30 DE OCTUBRE DE 2012*
 
-La Procuraduría adscrita al Sistema para el Desarrollo Integral de la Familia, de acuerdo a las facultades establecidas en la Ley Orgánica del Sistema para el Desarrollo Integral de la Familia del Estado de Quintana Roo.
+VI. La Procuraduría adscrita al Sistema para el Desarrollo Integral de la Familia, de acuerdo a las facultades establecidas en la Ley Orgánica del Sistema para el Desarrollo Integral de la Familia del Estado de Quintana Roo.
 
 ###### Artículo 853.
 
@@ -4887,25 +4934,25 @@ Cesa la obligación de dar alimentos:
 
 *REFORMADA, P.O. 30 DE OCTUBRE DE 2012*
 
-Cuando el que la tiene le sobrevenga alguna incapacidad física o mental que le impida cumplir con la obligación alimentaria o carezca de medios para cumplirla;
+I. Cuando el que la tiene le sobrevenga alguna incapacidad física o mental que le impida cumplir con la obligación alimentaria o carezca de medios para cumplirla;
 
-Cuando el alimentista deja de necesitar los alimentos;
+II. Cuando el alimentista deja de necesitar los alimentos;
 
 *REFORMADA, P.O. 7 DE SEPTIEMBRE DE 2022*
 
-En caso de violencia familiar, violencia vicaria, injuria, falta o daños graves inferidos intencionalmente por el alimentista contra quien debe prestarlos;
+III. En caso de violencia familiar, violencia vicaria, injuria, falta o daños graves inferidos intencionalmente por el alimentista contra quien debe prestarlos;
 
 *REFORMADA, P.O. 4 DE JULIO DE 2017*
 
-Cuando la necesidad de los alimentos dependa de la conducta viciosa o de la falta de aplicación al trabajo del alimentista, mientras subsisten estas causas;
+IV. Cuando la necesidad de los alimentos dependa de la conducta viciosa o de la falta de aplicación al trabajo del alimentista, mientras subsisten estas causas;
 
 *REFORMADA, P.O. 4 DE JULIO DE 2017*
 
-Cuando el alimentista mayor de edad, sin consentimiento del que debe dar los alimentos, abandona la casa de éste por causas injustificables, y
+V. Cuando el alimentista mayor de edad, sin consentimiento del que debe dar los alimentos, abandona la casa de éste por causas injustificables, y
 
 *REFORMADA, P.O. 4 DE JULIO DE 2017*
 
-Cuando el alimentista mayor de edad se encuentra cursando estudios acordes a su edad, pero no vive honestamente, contrae matrimonio, vive en concubinato o le sobreviene un hijo producto de una relación.
+VI. Cuando el alimentista mayor de edad se encuentra cursando estudios acordes a su edad, pero no vive honestamente, contrae matrimonio, vive en concubinato o le sobreviene un hijo producto de una relación.
 
 ###### Artículo 856.
 
@@ -4983,29 +5030,29 @@ La filiación es la relación que se establece por su origen biológico, volunta
 
 La filiación se establece:
 
-Por nacimiento; cuando así lo acrediten las personas progenitoras con el documento indubitable expedido por la institución médica en donde nació el producto de la concepción y, en su caso, con el ADN filiatorio de identidad expedido por institución oficial o perito certificado;
+I. Por nacimiento; cuando así lo acrediten las personas progenitoras con el documento indubitable expedido por la institución médica en donde nació el producto de la concepción y, en su caso, con el ADN filiatorio de identidad expedido por institución oficial o perito certificado;
 
-Por reconocimiento; la manifestación de la voluntad procreacional de quien desea ejercer junto a quien tenga probada la maternidad o la paternidad biológica;
+II. Por reconocimiento; la manifestación de la voluntad procreacional de quien desea ejercer junto a quien tenga probada la maternidad o la paternidad biológica;
 
 Esta voluntad se ha de manifestar ante la persona Juzgadora del Registro Civil al momento de registrar el nacimiento de la niña o el niño o por vía judicial con posterioridad a este.
 
-Por presunción legal, en los términos dispuestos por el artículo 867;
+III. Por presunción legal, en los términos dispuestos por el artículo 867;
 
-Por adopción, y
+IV. Por adopción, y
 
-Por sentencia que la declare.
+V. Por sentencia que la declare.
 
 ###### Artículo 867.
 
 Se presumen hijos de los cónyuges:
 
-Los hijos nacidos dentro de los ciento ochenta días, contados desde la celebración del matrimonio;
+I. Los hijos nacidos dentro de los ciento ochenta días, contados desde la celebración del matrimonio;
 
-Los hijos nacidos después de ciento ochenta días, contados desde la celebración del matrimonio;
+II. Los hijos nacidos después de ciento ochenta días, contados desde la celebración del matrimonio;
 
-Los hijos nacidos dentro de los trescientos días siguientes a la disolución del matrimonio.
+III. Los hijos nacidos dentro de los trescientos días siguientes a la disolución del matrimonio.
 
-Los hijos nacidos después de los trescientos días de disuelto el matrimonio.
+IV. Los hijos nacidos después de los trescientos días de disuelto el matrimonio.
 
 ###### Artículo 867 BIS.
 
@@ -5013,19 +5060,19 @@ Los hijos nacidos después de los trescientos días de disuelto el matrimonio.
 
 Se presumen hijos del concubinario y de la concubina:
 
-Los nacidos dentro del concubinato; y
+I. Los nacidos dentro del concubinato; y
 
-Los nacidos dentro de los trescientos días siguientes en que cesó la vida común entre el concubinario y la concubina.
+II. Los nacidos dentro de los trescientos días siguientes en que cesó la vida común entre el concubinario y la concubina.
 
 ###### Artículo 868.
 
 El marido no puede desconocer a los hijos comprendidos en la fracción I del artículo anterior:
 
-Si se probare que supo antes de casarse el embarazo de su futura consorte;
+I. Si se probare que supo antes de casarse el embarazo de su futura consorte;
 
-Si asistió al acta de nacimiento y si ésta fue firmada por él, o contiene su declaración de no saber firmar;
+II. Si asistió al acta de nacimiento y si ésta fue firmada por él, o contiene su declaración de no saber firmar;
 
-Si ha reconocido expresamente por suyo al hijo de su mujer.
+III. Si ha reconocido expresamente por suyo al hijo de su mujer.
 
 ###### Artículo 869.
 
@@ -5067,11 +5114,11 @@ Las cuestiones relativas a la paternidad del hijo nacido después de trescientos
 
 Si la viuda, la divorciada o la señora cuyo matrimonio fuere declarado nulo, contrajera segundas nupcias dentro de los trescientos días siguientes de la disolución de su anterior matrimonio, la filiación del hijo que naciere, celebrado el segundo matrimonio, se establecerá conforme a las reglas siguientes:
 
-Se presume que el hijo es del primer marido, si nace dentro de los trescientos días siguientes a la disolución del primer matrimonio, y antes de ciento ochenta días de la celebración del segundo;
+I. Se presume que el hijo es del primer marido, si nace dentro de los trescientos días siguientes a la disolución del primer matrimonio, y antes de ciento ochenta días de la celebración del segundo;
 
-Se presume que es hijo del segundo marido, si nació después de ciento ochenta días de la celebración del segundo matrimonio, aunque el nacimiento acaezca dentro de los trescientos posteriores a la disolución del primer matrimonio;
+II. Se presume que es hijo del segundo marido, si nació después de ciento ochenta días de la celebración del segundo matrimonio, aunque el nacimiento acaezca dentro de los trescientos posteriores a la disolución del primer matrimonio;
 
-Si nace después de los trescientos días siguientes a la disolución del primer matrimonio y antes de los ciento ochenta días contados desde la celebración del segundo matrimonio, la ley no establece presunción alguna de paternidad.
+III. Si nace después de los trescientos días siguientes a la disolución del primer matrimonio y antes de los ciento ochenta días contados desde la celebración del segundo matrimonio, la ley no establece presunción alguna de paternidad.
 
 ###### Artículo 877.
 
@@ -5101,11 +5148,11 @@ En el juicio de contradicción de la paternidad serán oídos, la madre, la niñ
 
 Se presumen hijos del hombre y de la mujer que viven juntos como si fueran casados y sin haber algún impedimento para contraer matrimonio:
 
-Los nacidos dentro de los ciento ochenta días de haberse iniciado la vida común;
+I. Los nacidos dentro de los ciento ochenta días de haberse iniciado la vida común;
 
-Los nacidos después de ciento ochenta días contados desde que empezó la vida común;
+II. Los nacidos después de ciento ochenta días contados desde que empezó la vida común;
 
-Los nacidos dentro de los trescientos días siguientes a la terminación de la vida común.
+III. Los nacidos dentro de los trescientos días siguientes a la terminación de la vida común.
 
 ###### Artículo 883.
 
@@ -5187,17 +5234,17 @@ El reconocimiento no es revocable por el que lo hizo; y si se ha hecho testament
 
 El reconocimiento de un hijo deberá hacerse de alguno de los modos siguientes:
 
-En la partida de nacimiento, ante el Oficial, Delegado o Subdelegado del Registro Civil;
+I. En la partida de nacimiento, ante el Oficial, Delegado o Subdelegado del Registro Civil;
 
-En el acta especial ante el mismo Oficial, Delegado o Subdelegado;
+II. En el acta especial ante el mismo Oficial, Delegado o Subdelegado;
 
-En el acta de matrimonio de los padres; en este caso los padres tienen el deber de hacer el reconocimiento. Este deber subsiste aunque el hijo haya fallecido ya al celebrarse el matrimonio, si dejó descendientes;
+III. En el acta de matrimonio de los padres; en este caso los padres tienen el deber de hacer el reconocimiento. Este deber subsiste aunque el hijo haya fallecido ya al celebrarse el matrimonio, si dejó descendientes;
 
-En escritura pública;
+IV. En escritura pública;
 
-En testamento;
+V. En testamento;
 
-Por confesión judicial.
+VI. Por confesión judicial.
 
 ###### Artículo 898.
 
@@ -5271,13 +5318,13 @@ Si la madre ha cuidado de la lactancia del hijo, le ha dado su apellido o permit
 
 La persona descendiente reconocida por alguna de las personas progenitoras o por quien así lo manifestare en términos la fracción II del artículo 866 Bis, tiene derecho:
 
-A llevar el apellido de quien le reconoce;
+I. A llevar el apellido de quien le reconoce;
 
-A ser alimentado por ésta;
+II. A ser alimentado por ésta;
 
-A percibir la porción hereditaria que fija la ley en caso de intestado o los alimentos correspondientes si no fuere instituido heredero en el caso de sucesión testamentaria, y
+III. A percibir la porción hereditaria que fija la ley en caso de intestado o los alimentos correspondientes si no fuere instituido heredero en el caso de sucesión testamentaria, y
 
-A ejercer los derechos que este Código concede a las hijas o hijos póstumos.
+IV. A ejercer los derechos que este Código concede a las hijas o hijos póstumos.
 
 ###### Artículo 914.
 
@@ -5315,27 +5362,27 @@ La investigación de la paternidad está permitida:
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-En los casos de privación de la libertad con fines sexuales, estupro o violación, cuando la época del delito coincida con la de la concepción;
+I. En los casos de privación de la libertad con fines sexuales, estupro o violación, cuando la época del delito coincida con la de la concepción;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Cuando la niña, niño o adolescente tiene o tuvo la posesión de estado de hija o hijo del presunto padre;
+II. Cuando la niña, niño o adolescente tiene o tuvo la posesión de estado de hija o hijo del presunto padre;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Cuando la niña, niño o adolescente haya sido concebido durante el tiempo en que la madre hacía vida marital con el presunto padre;
+III. Cuando la niña, niño o adolescente haya sido concebido durante el tiempo en que la madre hacía vida marital con el presunto padre;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Cuando durante la gestación, o el nacimiento de la niña, niño o adolescente, o después del nacimiento, la madre haya habitado con el presunto padre, bajo el mismo techo, viviendo maritalmente; y con ellos la niña, niño o adolescente, en el último supuesto, cualquiera que sea el tiempo que haya durado la vida familiar;
+IV. Cuando durante la gestación, o el nacimiento de la niña, niño o adolescente, o después del nacimiento, la madre haya habitado con el presunto padre, bajo el mismo techo, viviendo maritalmente; y con ellos la niña, niño o adolescente, en el último supuesto, cualquiera que sea el tiempo que haya durado la vida familiar;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Cuando la niña, niño o adolescente tenga a su favor un principio de prueba contra el pretendido padre, y
+V. Cuando la niña, niño o adolescente tenga a su favor un principio de prueba contra el pretendido padre, y
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-A solicitud expresa de la madre de la niña, niño o adolescente, del Ministerio Público o del Representante en Suplencia adscrito a la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia del Sistema para el Desarrollo Integral de la Familia Estatal o de la Delegación de las Procuradurías de Protección de Niñas, Niños, Adolescentes y la Familia de los Sistemas para el Desarrollo Integral de la Familia Municipales.
+VI. A solicitud expresa de la madre de la niña, niño o adolescente, del Ministerio Público o del Representante en Suplencia adscrito a la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia del Sistema para el Desarrollo Integral de la Familia Estatal o de la Delegación de las Procuradurías de Protección de Niñas, Niños, Adolescentes y la Familia de los Sistemas para el Desarrollo Integral de la Familia Municipales.
 
 ###### Artículo 920.
 
@@ -5565,9 +5612,9 @@ Si los padres del hijo tuvieren impedimento para contraer matrimonio entre sí, 
 
 Cuando el hijo nazca de una mujer casada se observarán las siguientes disposiciones:
 
-Si la madre vive con su marido, en ningún caso ni a petición de persona alguna podrá el Oficial, Delegado o Subdelegado del Registro asentar como padre a otro que no sea el marido;
+I. Si la madre vive con su marido, en ningún caso ni a petición de persona alguna podrá el Oficial, Delegado o Subdelegado del Registro asentar como padre a otro que no sea el marido;
 
-Si la madre no vive con su marido, puede el Oficial, Delegado o Subdelegado del Registro Civil asentar como padre a otro distinto del marido, a petición de aquél si la madre consiente en ello; pero no se hará constar que ésta está casada con distinta persona.
+II. Si la madre no vive con su marido, puede el Oficial, Delegado o Subdelegado del Registro Civil asentar como padre a otro distinto del marido, a petición de aquél si la madre consiente en ello; pero no se hará constar que ésta está casada con distinta persona.
 
 ###### Artículo 974.
 
@@ -5671,17 +5718,17 @@ Las personas integrantes de la familia que incurran en violencia familiar y/o vi
 
 En el Registro de Deudores Alimentarios Morosos del Estado de Quintana Roo, se harán las inscripciones a que se refiere la fracción V del artículo 618 del presente código. Dicho registro contendrá:
 
-Nombre, apellidos y Clave Única del Registro de Población del deudor alimentario moroso;
+I. Nombre, apellidos y Clave Única del Registro de Población del deudor alimentario moroso;
 
-Nombre del acreedor o acreedores alimentarios;
+II. Nombre del acreedor o acreedores alimentarios;
 
-Datos del acta que acrediten el vínculo entre deudor y acreedor alimentario, en su caso;
+III. Datos del acta que acrediten el vínculo entre deudor y acreedor alimentario, en su caso;
 
-Número del expediente del que derive la obligación alimenticia incumplida;
+IV. Número del expediente del que derive la obligación alimenticia incumplida;
 
-Número de pagos incumplidos y monto del adeudo alimentario, y
+V. Número de pagos incumplidos y monto del adeudo alimentario, y
 
-Órgano jurisdiccional que ordena el registro.
+VI. Órgano jurisdiccional que ordena el registro.
 
 ###### Artículo 983 SEPTIES.
 
@@ -5689,15 +5736,15 @@ Número de pagos incumplidos y monto del adeudo alimentario, y
 
 El certificado a que se refiere la fracción V del artículo 618 de este código, contendrá lo siguiente:
 
-Nombre, apellidos y Clave Única de Registro de Población del deudor alimentario moroso;
+I. Nombre, apellidos y Clave Única de Registro de Población del deudor alimentario moroso;
 
-Número de acreedores alimentarios;
+II. Número de acreedores alimentarios;
 
-Monto de la obligación adeudada;
+III. Monto de la obligación adeudada;
 
-Órgano jurisdiccional que ordeno el registro, y
+IV. Órgano jurisdiccional que ordeno el registro, y
 
-Datos del expediente o causa jurisdiccional de la que deriva su inscripción.
+V. Datos del expediente o causa jurisdiccional de la que deriva su inscripción.
 
 El Certificado a que se refiere el presente artículo, será expedido dentro de los tres días hábiles siguientes contados a partir de su solicitud.
 
@@ -5747,21 +5794,21 @@ Las providencias protectoras de las niñas, niños y adolescentes que este Códi
 
 Para los efectos del presente Código se considerará como interés superior de la niñez, la prioridad que ha de otorgarse a los derechos de las niñas, niños y adolescentes respecto de los derechos de cualquier otra persona, con el fin de garantizar, entre otros, los siguientes aspectos:
 
-El acceso a la salud física y mental, alimentación y educación que fomente su desarrollo personal, sin estereotipos ni condicionamientos de género;
+I. El acceso a la salud física y mental, alimentación y educación que fomente su desarrollo personal, sin estereotipos ni condicionamientos de género;
 
 *REFORMADA, P.O. 7 DE SEPTIEMBRE DE 2022*
 
-Un ambiente de respeto, aceptación y afecto, libre de cualquier tipo de violencia familiar y/o violencia vicaria;
+II. Un ambiente de respeto, aceptación y afecto, libre de cualquier tipo de violencia familiar y/o violencia vicaria;
 
-El desarrollo de la estructura de la personalidad, con una adecuada autoestima, libre de sobreprotección y excesos punitivos;
-
-*REFORMADA, P.O. 23 DE MARZO DE 2022*
-
-El fomento de la responsabilidad personal y social, así como la toma de decisiones de las niñas, los niños y los adolescentes, de acuerdo a su edad y madurez psicoemocional, y
+III. El desarrollo de la estructura de la personalidad, con una adecuada autoestima, libre de sobreprotección y excesos punitivos;
 
 *REFORMADA, P.O. 23 DE MARZO DE 2022*
 
-Los demás derechos que, a favor de las niñas, los niños y los adolescentes, reconozcan otras leyes y tratados aplicables, debidamente suscritos y ratificados por México.
+IV. El fomento de la responsabilidad personal y social, así como la toma de decisiones de las niñas, los niños y los adolescentes, de acuerdo a su edad y madurez psicoemocional, y
+
+*REFORMADA, P.O. 23 DE MARZO DE 2022*
+
+V. Los demás derechos que, a favor de las niñas, los niños y los adolescentes, reconozcan otras leyes y tratados aplicables, debidamente suscritos y ratificados por México.
 
 ### Título CUARTO · De la patria potestad (F. DE E., P.O. 8 DE OCTUBRE DE 1980)
 
@@ -5791,61 +5838,63 @@ La patria potestad es irrenunciable y no puede privarse de ella a quienes la eje
 
 Ejercerán la patria potestad el padre y la madre conjuntamente, y sólo uno de ellos si el otro ha muerto o está impedido legalmente; pero si los dos han muerto o están impedidos, la ejercerán:
 
-El abuelo y la abuela paternos; y
+I. El abuelo y la abuela paternos; y
 
-El abuelo y la abuela maternos.
+II. El abuelo y la abuela maternos.
 
 ###### Artículo 994 Bis.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2022*
+Los padres o a falta de éstos, aquellos que ejerzan la patria potestad o la guarda y custodia provisional o definitiva de una niña, niño o adolescente, independientemente de que vivan o no en el mismo domicilio, deben dar cumplimiento a las siguientes obligaciones de crianza:
 
-Los padres o a falta de éstos, aquellos que ejerzan la patria potestad o la guarda y custodia provisional o definitiva de las niñas, los niños y los adolescentes, independientemente de que vivan o no en el mismo domicilio, deben dar cumplimiento, entre otras, a las siguientes obligaciones de crianza:
+*Párrafo reformado POE 14-10-2026*
 
-*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2010*
+I. Proporcionarles alimentos en los términos del Título Segundo, Capítulo II del Libro Tercero de este ordenamiento;
 
-Proporcionarles alimentos en los términos del Título Segundo, Capítulo II del Libro Tercero de este ordenamiento;
+II.- Ofrecerles un ambiente familiar y social, en los términos del artículo 983 BIS de este ordenamiento, procurando su seguridad física, sexual, y psicoemocional; induciendo su auto cuidado personal y asertividad;
 
-*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2010*
+*Fracción reformada POE 14-10-2026*
 
-Ofrecerles un ambiente familiar y social, en los términos del artículo 983 BIS de este ordenamiento, procurando su seguridad física, psicológica y sexual; induciendo su auto cuidado personal y asertividad;
-
-*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2010*
-
-Fomentar hábitos adecuados de alimentación, de higiene personal y desarrollo físico;
+III. Fomentar hábitos adecuados de alimentación, de higiene personal y desarrollo físico;
 
 *ADICIONADO, P.O. 10 DE DICIEMBRE DE 2010*
 
-Proporcionarles educación, formal e informal impulsando sus habilidades escolares y desarrollo intelectual;
+IV. Proporcionarles educación, formal e informal impulsando sus habilidades escolares y desarrollo intelectual;
 
-*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2010*
+V.- Realizar demostraciones afectivas, con respeto y aceptación de éstas por parte de la niña, niño o adolescente; informando de acuerdo a su edad y desarrollo de los diversos tipos de violencia física y sexual;
 
-Realizar demostraciones afectivas, con respeto y aceptación de éstas por parte de la persona menor de edad; informando de acuerdo a su edad y desarrollo de los diversos tipos de violencia física y sexual;
+*Fracción reformada POE 14-10-2026*
 
-*REFORMADA, P.O. 23 DE MARZO DE 2022*
+VI. Impulsar la toma de decisiones y el respeto a su opinión;
 
-Impulsar la toma de decisiones y el respeto a su opinión;
+*Fracción reformada POE 23-03-2022*
 
-*REFORMADA, P.O. 23 DE MARZO DE 2022*
+VII. Determinar los límites y normas de conducta preservando el interés superior de la niñez, y
 
-Determinar los límites y normas de conducta preservando el interés superior de la niñez, y
+*Fracción reformada POE 23-03-2022*
 
-*ADICIONADA, P.O. 23 DE MARZO DE 2022*
+VIII. Las demás obligaciones que, a favor de las niñas, los niños y los adolescentes, reconozcan otras leyes, tanto locales como federales, así como tratados internacionales aplicables, debidamente suscritos y ratificados por México.
 
-Las demás obligaciones que, a favor de las niñas, los niños y los adolescentes, reconozcan otras leyes, tanto locales como federales, así como tratados internacionales aplicables, debidamente suscritos y ratificados por México.
+*Fracción adicionada POE 23-03-2022*
 
-*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2010*
+*Párrafo reformado POE 17-11-2015*
 
-Se considerará incumplimiento de las obligaciones de crianza, el que sin justificación y de manera permanente y sistemática no se realicen las actividades señaladas; lo que el Juez valorará en los casos de suspensión de la patria potestad, de la determinación de la guarda y custodia provisional y definitiva, y del régimen de convivencias y visitas.
+Se considerará incumplimiento de las obligaciones de crianza, el que sin justificación y de manera permanente y sistemática no se realicen las actividades señaladas; lo que la persona Juzgadora valorará en los casos de suspensión de la patria potestad, de la determinación de la guarda y custodia provisional y definitiva, y del régimen de convivencias y visitas.
 
-*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2010*
+*Párrafo reformado POE 14-10-2026*
 
 No se considera incumplimiento de éstas obligaciones el que cualquiera de los progenitores tenga jornadas laborales extensas.
 
+*Artículo adicionado POE 10-12-2010*
+
+En los procedimientos judiciales relacionados con guarda y custodia, convivencia, patria potestad o cualquier medida que involucre a niñas, niños y adolescentes, la autoridad jurisdiccional podrá ordenar valoraciones integrales de idoneidad parental, psicológicas, sociofamiliares o interdisciplinarias, cuando existan elementos que permitan advertir posibles afectaciones a su desarrollo integral o a su seguridad física, sexual o psicoemocional.
+
+*Párrafo adicionado POE 14-10-2026*
+
 ###### Artículo 995.
 
-*REFORMADO, P.O. 31 DE MAYO DE 2023*
+El orden de preferencia lo establecerán en cada caso las personas ascendientes que sobrevivan o no estén impedidos, y la persona Juzgadora, oyendo a aquéllos y a las personas cuyo parecer estime conveniente conocer, así como a la propia niña, niño o adolescente a quien deberá garantizarse el derecho a ser escuchado y tomado en cuenta conforme a su edad, desarrollo evolutivo, cognoscitivo y madurez, incluyendo medios de expresión verbales o no verbales que resulten adecuados a sus condiciones particulares, y en observancia al principio de autonomía progresiva y del interés superior de la niñez, resolverá lo que más convenga a éste y esa resolución puede ser modificada en todo tiempo, siempre que la modificación sea benéfica para la niña, niño o adolescente.
 
-El orden de preferencia lo establecerán en cada caso las personas ascendientes por acuerdo unánime de los que sobrevivan o no estén impedidos, y solo que dicho acuerdo no se logre, la persona Juzgadora, oyendo a aquéllos y a las personas cuyo parecer estime conveniente conocer, así como a la propia niña, niño o adolescente si sabe expresarse, resolverá lo que más convenga a éste y esa resolución puede ser modificada en todo tiempo, siempre que la modificación sea benéfica para la niña, niño o adolescente.
+*Artículo reformado POE 31-05-2023, 07-12-2026*
 
 ###### Artículo 996.
 
@@ -5929,9 +5978,9 @@ Uno solo de los titulares de la patria potestad podrá representar a los hijos e
 
 Los bienes del hijo, mientras subsista la patria potestad, se dividen en dos clases:
 
-Bienes que adquiere por su trabajo; y
+I. Bienes que adquiere por su trabajo; y
 
-Bienes que adquiere por cualquier otro título.
+II. Bienes que adquiere por cualquier otro título.
 
 ###### Artículo 1006.
 
@@ -5991,17 +6040,17 @@ Las personas que desempeñen la patria potestad deben entregar a sus hijos, lueg
 
 La patria potestad se acaba:
 
-Con la muerte del que la ejerce, si no hay otra persona en quien recaiga;
+I. Con la muerte del que la ejerce, si no hay otra persona en quien recaiga;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Con la emancipación de la o el adolescente;
+II. Con la emancipación de la o el adolescente;
 
-Por la mayor edad de éste;
+III. Por la mayor edad de éste;
 
 *ADICIONADA, P.O. 27 DE NOVIEMBRE DE 2007*
 
-Por resolución judicial que determine su pérdida.
+IV. Por resolución judicial que determine su pérdida.
 
 ###### Artículo 1018 Bis.
 
@@ -6009,15 +6058,15 @@ Por resolución judicial que determine su pérdida.
 
 La patria potestad se pierde únicamente mediante resolución judicial, si decretada su suspensión por la causal prevista en la fracción III del artículo 1019 de éste Código, se cometiere alguno de los supuestos siguientes:
 
-En el caso de violencia familiar reiterada en contra de la persona menor de edad así como del cónyuge, por parte de quienes ejercen la patria potestad o con su conocimiento y tolerancia, debiéndose señalar para tal efecto las circunstancias de tiempo, modo y lugar;
+I. En el caso de violencia familiar reiterada en contra de la persona menor de edad así como del cónyuge, por parte de quienes ejercen la patria potestad o con su conocimiento y tolerancia, debiéndose señalar para tal efecto las circunstancias de tiempo, modo y lugar;
 
-Cuando el que la ejerza hubiera cometido en contra de la integridad física, sexual emocional o psicológica de los hijos, un delito doloso, por el cual haya sido condenado por sentencia ejecutoriada;
+II. Cuando el que la ejerza hubiera cometido en contra de la integridad física, sexual emocional o psicológica de los hijos, un delito doloso, por el cual haya sido condenado por sentencia ejecutoriada;
 
-Cuando el que la ejerza abandone a su hijo y/o hija menor de edad dejándolo a su suerte con un tercero o terceros, o en un lugar público o privado, con la finalidad de deshacerse de sus obligaciones de patria potestad y de crianza; y
+III. Cuando el que la ejerza abandone a su hijo y/o hija menor de edad dejándolo a su suerte con un tercero o terceros, o en un lugar público o privado, con la finalidad de deshacerse de sus obligaciones de patria potestad y de crianza; y
 
 *REFORMADA, P.O. 17 DE NOVIEMBRE DE 2015*
 
-Cuando habiendo dejado a su hijo o hija menor de edad a cargo de una persona o institución, el que ejerza la patria potestad deje de atender sin causa justificada y por más de tres meses, las necesidades de crianza y afecto de su hijo y/o hija.
+IV. Cuando habiendo dejado a su hijo o hija menor de edad a cargo de una persona o institución, el que ejerza la patria potestad deje de atender sin causa justificada y por más de tres meses, las necesidades de crianza y afecto de su hijo y/o hija.
 
 *ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2022*
 
@@ -6025,15 +6074,15 @@ Las visitas ocasionales o intermitentes, no interrumpen el término de tres mese
 
 *ADICIONADA, P.O. 7 DE SEPTIEMBRE DE 2022*
 
-Cuando sus hijos o hijas menores de edad han sido o están siendo utilizados como medio para cometer violencia vicaria.
+V. Cuando sus hijos o hijas menores de edad han sido o están siendo utilizados como medio para cometer violencia vicaria.
 
 *ADICIONADA, P.O. 9 DE OCTUBRE DE 2024*
 
-En caso de que la persona progenitora haya sido sentenciada por algún delito del Título Cuarto "Delitos Contra la Libertad y Seguridad Sexual" del Código Penal para el Estado Libre y Soberano de Quintana Roo, a petición de la otra persona progenitora, si la persona juzgadora considera perjudicial para las niñas, niños o adolescentes, mantener una relación con tal persona.
+VI. En caso de que la persona progenitora haya sido sentenciada por algún delito del Título Cuarto "Delitos Contra la Libertad y Seguridad Sexual" del Código Penal para el Estado Libre y Soberano de Quintana Roo, a petición de la otra persona progenitora, si la persona juzgadora considera perjudicial para las niñas, niños o adolescentes, mantener una relación con tal persona.
 
 *ADICIONADA, P.O. 9 DE OCTUBRE DE 2024*
 
-Cuando quien la ejerza sea condenada por el delito de feminicidio u homicidio en contra de la madre o el padre de las niños (sic), niños y adolescentes sujetos a patria potestad.
+VII. Cuando quien la ejerza sea condenada por el delito de feminicidio u homicidio en contra de la madre o el padre de las niños (sic), niños y adolescentes sujetos a patria potestad.
 
 *ADICIONADO, P.O. 30 DE JUNIO DE 2009*
 
@@ -6043,29 +6092,29 @@ En todos los casos, se aceptará como prueba plena una copia certificada de la s
 
 La patria potestad se suspende:
 
-Por incapacidad declarada judicialmente;
+I. Por incapacidad declarada judicialmente;
 
-Por la ausencia declarada en forma; y
+II. Por la ausencia declarada en forma; y
 
-Por sentencia condenatoria que imponga como pena la suspensión;
+III. Por sentencia condenatoria que imponga como pena la suspensión;
 
 *ADICIONADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-Por no permitir que se lleven a cabo las convivencias decretadas por autoridad competente o en convenio aprobado judicialmente.
+IV. Por no permitir que se lleven a cabo las convivencias decretadas por autoridad competente o en convenio aprobado judicialmente.
 
 *ADICIONADA, P.O. 9 DE OCTUBRE DE 2024*
 
-Por incumplimiento parcial o total de la obligación alimentaria provisional, por cualquiera de las partes, por más de sesenta días sin causa justificada a consideración de la persona juzgadora.
+V. Por incumplimiento parcial o total de la obligación alimentaria provisional, por cualquiera de las partes, por más de sesenta días sin causa justificada a consideración de la persona juzgadora.
 
 Quien haya sido suspendido en el goce de la patria potestad por el abandono de sus deberes alimentarios, la podrá recuperar, siempre y cuando compruebe ante la autoridad que ha cumplido con esta obligación, quedando a consideración de la persona juzgadora, el otorgamiento de una garantía anual.
 
 *ADICIONADA, P.O. 9 DE OCTUBRE DE 2024*
 
-Por auto de vinculación a proceso dictado por delito de feminicidio u homicidio en contra de la madre o el padre de las niñas, niños y adolescentes sujetos a patria potestad.
+VI. Por auto de vinculación a proceso dictado por delito de feminicidio u homicidio en contra de la madre o el padre de las niñas, niños y adolescentes sujetos a patria potestad.
 
 *ADICIONADA, P.O. 9 DE OCTUBRE DE 2024*
 
-Por auto de vinculación a proceso dictado por algún delito del Título Cuarto "Delitos contra la libertad y seguridad Sexual" del Código Penal para el Estado Libre y Soberano de Quintana Roo, a petición de la otra persona progenitora, si la persona juzgadora considera perjudicial para las niñas, niños o adolescentes, mantener una relación con tal persona.
+VII. Por auto de vinculación a proceso dictado por algún delito del Título Cuarto "Delitos contra la libertad y seguridad Sexual" del Código Penal para el Estado Libre y Soberano de Quintana Roo, a petición de la otra persona progenitora, si la persona juzgadora considera perjudicial para las niñas, niños o adolescentes, mantener una relación con tal persona.
 
 ###### Artículo 1019 BIS.
 
@@ -6101,11 +6150,11 @@ La custodia no es renunciable; pero aquéllos a quienes corresponde tenerla, pue
 
 La custodia se suspende:
 
-Por incapacidad declarada judicialmente;
+I. Por incapacidad declarada judicialmente;
 
-Por resolución judicial que decrete como medida precautoria la suspensión; y
+II. Por resolución judicial que decrete como medida precautoria la suspensión; y
 
-Por sentencia definitiva ejecutoriada que decrete la suspensión.
+III. Por sentencia definitiva ejecutoriada que decrete la suspensión.
 
 La custodia se recobrará cuando cese el motivo que originó la suspensión y sea declarada por la autoridad judicial competente.
 
@@ -6115,23 +6164,31 @@ La custodia se recobrará cuando cese el motivo que originó la suspensión y se
 
 Puede privarse de la custodia a la persona titular de la patria potestad:
 
-Cuando cometa algún delito grave en contra de la niña, niño o adolescente;
+I. Cuando cometa algún delito grave en contra de la niña, niño o adolescente;
 
-Cuando haya sido condenada ejecutoria mente más de dos veces por delitos cometidos en contra de otras personas;
+II. Cuando haya sido condenada ejecutoria mente más de dos veces por delitos cometidos en contra de otras personas;
 
-Por causarle daños físicos o emocionales, o por explotación, se pueda comprometer su salud, la seguridad o la moralidad de la niña, niño o adolescente, aunque esos hechos sean penalmente punibles en términos de la legislación respectiva en la entidad;
+III. Por causarle daños físicos o emocionales, o por explotación, se pueda comprometer su salud, la seguridad o la moralidad de la niña, niño o adolescente, aunque esos hechos sean penalmente punibles en términos de la legislación respectiva en la entidad;
 
-Cuando abandone o exponga a la niña, niño o adolescente;
+IV. Cuando abandone o exponga a la niña, niño o adolescente;
 
-En los casos de divorcio, y
+V. En los casos de divorcio;
 
-Cuando por sentencia ejecutoriada, haya sido condenada a la pérdida de la patria potestad.
+*Fracción reformada POE 14-10-2026*
+
+VI. Cuando por sentencia ejecutoriada, haya sido condenada a la pérdida de la patria potestad, y
+
+*Fracción adicionada POE 27-11-2007. Reformado POE 10-12-2010, 31-05-2023, 14-10-2026*
+
+VII. Cuando existan conductas reiteradas que afecten gravemente la estabilidad emocional, psicológica, integridad física o el desarrollo integral de la niña, niño y/o adolescente, conforme a los medios de prueba y valoraciones que determine la autoridad judicial, atendiendo al interés superior de la niñez.
+
+*Fracción adicionada POE 14-10-2026*
 
 ###### Artículo 1023.
 
-*REFORMADO, P.O. 27 DE NOVIEMBRE DE 2007*
+En el caso de la fracción I del artículo anterior, la pérdida de la custodia se decretará en la sentencia que ponga fin al proceso penal respectivo, mandándose suspender entre tanto la custodia desde el auto de formal prisión; en los casos de las fracciones II, III, IV, VI y VII, la pérdida se decretará en la sentencia del juicio civil que se siga especialmente al efecto, en tanto que en el caso de la fracción V, la pérdida será decretada en la sentencia de divorcio, contra el cónyuge que haya dado causa a éste.
 
-En el caso de la fracción I del artículo anterior, la pérdida de la custodia se decretará en la sentencia que ponga fin al proceso penal respectivo, mandándose suspender entre tanto la custodia desde el auto de formal prisión; en los casos de las fracciones II, III, IV y VI, la pérdida se decretará en la sentencia del juicio civil que se siga especialmente al efecto, en tanto que en el caso de la fracción V, la pérdida será decretada en la sentencia de divorcio, contra el cónyuge que haya dado causa a éste.
+*Artículo reformado POE 27-11-2007, 14-10-2026*
 
 ###### Artículo 1024.
 
@@ -6163,13 +6220,13 @@ Estarán sujetos a tutela:
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-La niña, niño o adolescente que no tenga quien ejerza sobre él la patria potestad, y en este caso, la tutela, reemplaza por completo a la patria potestad;
+I. La niña, niño o adolescente que no tenga quien ejerza sobre él la patria potestad, y en este caso, la tutela, reemplaza por completo a la patria potestad;
 
-El mayor de edad sujeto a interdicción; y
+II. El mayor de edad sujeto a interdicción; y
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-La o el adolescente emancipado, solo para negocios judiciales.
+III. La o el adolescente emancipado, solo para negocios judiciales.
 
 ###### Artículo 1026.
 
@@ -6291,13 +6348,13 @@ Podrá también el Juez, en beneficio del tutoreado encargar la administración 
 
 En los casos a que se refieren los dos artículos anteriores, cualquiera que sea la clase de la tutela, continuará el tutor en funciones y deberá:
 
-Vigilar la educación, readaptación o curación en su caso que se procure al incapaz;
+I. Vigilar la educación, readaptación o curación en su caso que se procure al incapaz;
 
-Informar quincenal o mensualmente al Juez según disponga éste, de la forma en que se estén realizando la educación, readaptación o curación;
+II. Informar quincenal o mensualmente al Juez según disponga éste, de la forma en que se estén realizando la educación, readaptación o curación;
 
-Informar al Juez, inmediatamente que advierta la comisión de una irregularidad por parte del establecimiento; y el Juez en este caso dictará las medidas que procedan; y
+III. Informar al Juez, inmediatamente que advierta la comisión de una irregularidad por parte del establecimiento; y el Juez en este caso dictará las medidas que procedan; y
 
-Revisar las cuentas de administración que rinda la institución fiduciaria en su caso.
+IV. Revisar las cuentas de administración que rinda la institución fiduciaria en su caso.
 
 ###### Artículo 1054.
 
@@ -6479,25 +6536,25 @@ En el caso del artículo anterior, tienen obligación de desempeñar la tutela, 
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-La persona titular de la Presidencia Municipal del domicilio de la niña, niño o adolescente;
+I. La persona titular de la Presidencia Municipal del domicilio de la niña, niño o adolescente;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Las personas regidoras y síndicas del Ayuntamiento;
+II. Las personas regidoras y síndicas del Ayuntamiento;
 
-Las personas que desempeñan la autoridad administrativa en los lugares en donde no hubiere ayuntamiento;
-
-*REFORMADA, P.O. 31 DE MAYO DE 2023*
-
-Las personas profesoras oficiales de instrucción primaria, secundaria o profesional del lugar donde vive la niña, niño o adolescente;
+III. Las personas que desempeñan la autoridad administrativa en los lugares en donde no hubiere ayuntamiento;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Las personas integrantes de las juntas de beneficencia pública o privada que disfruten sueldo del erario, y,
+IV. Las personas profesoras oficiales de instrucción primaria, secundaria o profesional del lugar donde vive la niña, niño o adolescente;
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Las personas directoras de establecimientos de asistencia pública.
+V. Las personas integrantes de las juntas de beneficencia pública o privada que disfruten sueldo del erario, y,
+
+*REFORMADA, P.O. 31 DE MAYO DE 2023*
+
+VI. Las personas directoras de establecimientos de asistencia pública.
 
 ###### Artículo 1088.
 
@@ -6517,37 +6574,37 @@ No pueden ser tutores, aunque estén anuentes en recibir el cargo:
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-Los mayores de edad que se encuentren bajo tutela;
+I. Los mayores de edad que se encuentren bajo tutela;
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-Los que hayan sido removidos de otra tutela por haber ejercido conductas de violencia respecto de la persona, o bien por haberse conducido incorrectamente respecto de la administración de los bienes del incapacitado;
+II. Los que hayan sido removidos de otra tutela por haber ejercido conductas de violencia respecto de la persona, o bien por haberse conducido incorrectamente respecto de la administración de los bienes del incapacitado;
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-Los que, por sentencia que cause ejecutoria, hayan sido condenados a la privación de este cargo o a la inhabilitación para obtenerlo;
+III. Los que, por sentencia que cause ejecutoria, hayan sido condenados a la privación de este cargo o a la inhabilitación para obtenerlo;
 
 *REFORMADA, P.O. 7 DE SEPTIEMBRE DE 2022*
 
-Quienes hayan sido condenados por robo, abuso de confianza, fraude o por delitos contra la moral pública, o bien porque hayan sido sancionados administrativa o penalmente por conductas de violencia familiar y/o violencia vicaria;
+IV. Quienes hayan sido condenados por robo, abuso de confianza, fraude o por delitos contra la moral pública, o bien porque hayan sido sancionados administrativa o penalmente por conductas de violencia familiar y/o violencia vicaria;
 
-Los que hayan sido condenados por robo, abuso de confianza, fraude o por delitos contra la moral pública;
+V. Los que hayan sido condenados por robo, abuso de confianza, fraude o por delitos contra la moral pública;
 
-Los que no tengan oficio o modo de vivir conocido o sean notoriamente de mala conducta;
+VI. Los que no tengan oficio o modo de vivir conocido o sean notoriamente de mala conducta;
 
-Los que al deferirse la tutela, tengan pleito pendiente con el incapacitado;
+VII. Los que al deferirse la tutela, tengan pleito pendiente con el incapacitado;
 
-Los deudores del incapacitado, en cantidad considerable, a juicio del Juez, a no ser que quien lo nombró tutor testamentario lo haya hecho con conocimiento de la deuda, declarándolo así expresamente al hacer el nombramiento.
+VIII. Los deudores del incapacitado, en cantidad considerable, a juicio del Juez, a no ser que quien lo nombró tutor testamentario lo haya hecho con conocimiento de la deuda, declarándolo así expresamente al hacer el nombramiento.
 
-Los jueces, magistrados y demás funcionarios o empleados de la administración de justicia;
+IX. Los jueces, magistrados y demás funcionarios o empleados de la administración de justicia;
 
-Los que no estén domiciliados en el lugar en que deba ejercerse la tutela;
+X. Los que no estén domiciliados en el lugar en que deba ejercerse la tutela;
 
-Los empleados fiscales que, por razón de su destino, tengan la responsabilidad pecuniaria actual o la hayan tenido y no la hubieren cubierto;
+XI. Los empleados fiscales que, por razón de su destino, tengan la responsabilidad pecuniaria actual o la hayan tenido y no la hubieren cubierto;
 
-Los que padezcan enfermedad crónica contagiosa;
+XII. Los que padezcan enfermedad crónica contagiosa;
 
-Los demás a quienes lo prohiba la ley.
+XIII. Los demás a quienes lo prohiba la ley.
 
 ###### Artículo 1091.
 
@@ -6555,17 +6612,17 @@ Los demás a quienes lo prohiba la ley.
 
 Serán separadas de la tutela:
 
-Las personas comprendidas en el artículo anterior, desde que sobrevenga o se advierta su incapacidad;
+I. Las personas comprendidas en el artículo anterior, desde que sobrevenga o se advierta su incapacidad;
 
-Las que sin haber caucionado su manejo conforme a la ley, ejerzan la administración de la tutela;
+II. Las que sin haber caucionado su manejo conforme a la ley, ejerzan la administración de la tutela;
 
-Quienes ejerzan conductas de violencia familiar y/o violencia vicaria o se dirijan con negligencia, se conduzcan incorrectamente en el desempeño de la tutela, ya sea respecto de la persona o respecto de la administración de los bienes de la persona incapacitada;
+III. Quienes ejerzan conductas de violencia familiar y/o violencia vicaria o se dirijan con negligencia, se conduzcan incorrectamente en el desempeño de la tutela, ya sea respecto de la persona o respecto de la administración de los bienes de la persona incapacitada;
 
-Las personas tutoras que no rindan sus cuentas dentro del término fijado al respecto por este Código;
+IV. Las personas tutoras que no rindan sus cuentas dentro del término fijado al respecto por este Código;
 
-La persona tutora que contraiga nupcias con la persona que esté bajo su guardia, salvo lo establecido por el artículo 703 mediante determinación judicial, y previendo lo establecido por el artículo 1077 de este ordenamiento, y
+V. La persona tutora que contraiga nupcias con la persona que esté bajo su guardia, salvo lo establecido por el artículo 703 mediante determinación judicial, y previendo lo establecido por el artículo 1077 de este ordenamiento, y
 
-La persona tutora que permanezca ausente por más de seis meses del lugar en que debe desempeñar la tutela.
+VI. La persona tutora que permanezca ausente por más de seis meses del lugar en que debe desempeñar la tutela.
 
 ###### Artículo 1092.
 
@@ -6595,19 +6652,19 @@ Absuelto el tutor, volverá a desempeñar su encargo. Si es condenado a una pena
 
 Pueden excusarse de ser tutores:
 
-Los empleados y funcionarios públicos;
+I. Los empleados y funcionarios públicos;
 
-Los militares en servicio activo;
+II. Los militares en servicio activo;
 
-Los que tengan bajo su patria potestad tres o más descendientes;
+III. Los que tengan bajo su patria potestad tres o más descendientes;
 
-Los que fueren tan pobres, que no puedan atender a la tutela sin menoscabo de su subsistencia;
+IV. Los que fueren tan pobres, que no puedan atender a la tutela sin menoscabo de su subsistencia;
 
-Los que por el mal estado habitual de su salud, o por su rudeza e ignorancia, no puedan atender debidamente a la tutela;
+V. Los que por el mal estado habitual de su salud, o por su rudeza e ignorancia, no puedan atender debidamente a la tutela;
 
-Los que tengan a su cargo otra tutela;
+VI. Los que tengan a su cargo otra tutela;
 
-Los que por su inexperiencia en los negocios o por causa grave, a juicio del Juez, no estén en aptitud de desempeñar convenientemente la tutela.
+VII. Los que por su inexperiencia en los negocios o por causa grave, a juicio del Juez, no estén en aptitud de desempeñar convenientemente la tutela.
 
 ###### Artículo 1098.
 
@@ -6627,11 +6684,11 @@ Muerto el tutor que esté desempeñando la tutela, sus herederos o ejecutores te
 
 El tutor, antes de que se le discierna el cargo, prestará caución para asegurar su manejo. Esta caución consistirá:
 
-En depósito de dinero o de alhajas;
+I. En depósito de dinero o de alhajas;
 
-En hipoteca o prenda;
+II. En hipoteca o prenda;
 
-En fianza.
+III. En fianza.
 
 ###### Artículo 1102.
 
@@ -6643,13 +6700,13 @@ La garantía prendaria que preste el tutor se constituirá depositando los biene
 
 Están exceptuados de la obligación de dar garantía:
 
-Las personas tutoras testamentarias, cuando expresamente las haya relevado de esta obligación la persona testadora;
+I. Las personas tutoras testamentarias, cuando expresamente las haya relevado de esta obligación la persona testadora;
 
-La persona tutora que no administre bienes;
+II. La persona tutora que no administre bienes;
 
-Las personas ascendientes en los casos en que, conforme a la ley, son llamadas a desempeñar la tutela de sus descendientes, y el cónyuge y los descendientes de la persona con incapacidad legal, en su caso, salvo que la persona Juzgadora, con audiencia del Ministerio Público, estime conveniente la caución, y
+III. Las personas ascendientes en los casos en que, conforme a la ley, son llamadas a desempeñar la tutela de sus descendientes, y el cónyuge y los descendientes de la persona con incapacidad legal, en su caso, salvo que la persona Juzgadora, con audiencia del Ministerio Público, estime conveniente la caución, y
 
-Las personas que acojan a una niña, niño o adolescente en situación de abandono, lo alimenten y eduquen convenientemente por más de diez años, a no ser que hayan recibido pensión para cuidar de los mismos.
+IV. Las personas que acojan a una niña, niño o adolescente en situación de abandono, lo alimenten y eduquen convenientemente por más de diez años, a no ser que hayan recibido pensión para cuidar de los mismos.
 
 ###### Artículo 1104.
 
@@ -6669,13 +6726,13 @@ Siempre que el tutor sea también coheredero del incapaz, y éste no tenga más 
 
 El depósito, la hipoteca o la prenda y, en su caso, la fianza, se constituirán:
 
-Por el importe de las rentas de los bienes raíces en los dos últimos años, y por los réditos de los capitales impuestos durante ese mismo tiempo;
+I. Por el importe de las rentas de los bienes raíces en los dos últimos años, y por los réditos de los capitales impuestos durante ese mismo tiempo;
 
-Por el valor de los bienes muebles;
+II. Por el valor de los bienes muebles;
 
-Por el de los productos de las fincas rústicas en dos años calculados por peritos, o por el término medio en un quinquenio, a elección del Juez.
+III. Por el de los productos de las fincas rústicas en dos años calculados por peritos, o por el término medio en un quinquenio, a elección del Juez.
 
-En las negociaciones mercantiles e industriales, por el veinte por ciento del importe de las mercancías y demás efectos muebles, calculado por los libros, si están llevados en debida forma, o a juicio de peritos.
+IV. En las negociaciones mercantiles e industriales, por el veinte por ciento del importe de las mercancías y demás efectos muebles, calculado por los libros, si están llevados en debida forma, o a juicio de peritos.
 
 ###### Artículo 1108.
 
@@ -6721,17 +6778,17 @@ El tutor está obligado:
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-A alimentar y educar y procurar en todo momento el desarrollo y bienestar del incapacitado, a cargo del patrimonio de éste así como procurarlo en un ambiente de respeto en su integridad física, psicoemocional y sexual;
+I. A alimentar y educar y procurar en todo momento el desarrollo y bienestar del incapacitado, a cargo del patrimonio de éste así como procurarlo en un ambiente de respeto en su integridad física, psicoemocional y sexual;
 
-A destinar, de preferencia, los recursos del incapacitado a la curación de sus enfermedades o a su regeneración si es un ebrio consuetudinario o abusa habitualmente de las drogas enervantes, estupefacientes, psicotrópicos o de cualquiera otra sustancia que altere la conducta y produzca dependencia;
+II. A destinar, de preferencia, los recursos del incapacitado a la curación de sus enfermedades o a su regeneración si es un ebrio consuetudinario o abusa habitualmente de las drogas enervantes, estupefacientes, psicotrópicos o de cualquiera otra sustancia que altere la conducta y produzca dependencia;
 
-A formar inventario solemne y circunstanciado de cuanto constituya el patrimonio del incapacitado, dentro del término que el Juez designe, con intervención del Ministerio Público y del mismo incapacitado si goza de discernimiento y ha cumplido catorce años de edad.
+III. A formar inventario solemne y circunstanciado de cuanto constituya el patrimonio del incapacitado, dentro del término que el Juez designe, con intervención del Ministerio Público y del mismo incapacitado si goza de discernimiento y ha cumplido catorce años de edad.
 
-A administrar el caudal del incapacitado. El pupilo será consultado para los actos importantes de la administración cuando es capaz de discernimiento y mayor de catorce años. La administración de los bienes que el pupilo ha adquirido con su trabajo le corresponde a él y no al tutor;
+IV. A administrar el caudal del incapacitado. El pupilo será consultado para los actos importantes de la administración cuando es capaz de discernimiento y mayor de catorce años. La administración de los bienes que el pupilo ha adquirido con su trabajo le corresponde a él y no al tutor;
 
-A representar al incapacitado en juicio y fuera de él en todos los actos civiles, con excepción del matrimonio, el reconocimiento de hijos, del testamento y de otros estrictamente personales;
+V. A representar al incapacitado en juicio y fuera de él en todos los actos civiles, con excepción del matrimonio, el reconocimiento de hijos, del testamento y de otros estrictamente personales;
 
-A solicitar oportunamente la autorización judicial para todo lo que legalmente no pueda hacer sin ella.
+VI. A solicitar oportunamente la autorización judicial para todo lo que legalmente no pueda hacer sin ella.
 
 ###### Artículo 1118.
 
@@ -6895,9 +6952,9 @@ El tutor tiene obligación de admitir las donaciones simples, legados y herencia
 
 Cuando el tutor de un incapaz sea el cónyuge, se observarán, en sus respectivos casos, las siguientes reglas:
 
-En los casos en que conforme a derecho se requiera el consentimiento del cónyuge, se suplirá éste por el Juez con audiencia del Ministerio Público;
+I. En los casos en que conforme a derecho se requiera el consentimiento del cónyuge, se suplirá éste por el Juez con audiencia del Ministerio Público;
 
-En los casos en que el cónyuge incapaz pueda querellarse contra el otro o demandarlo para asegurar sus derechos violados o amenazados, será representado por un tutor especial que el Juez le nombrará y es obligación del Ministerio Público promover este nombramiento; y si no la cumple, será responsable de los daños y perjuicios que se causen al incapacitado.
+II. En los casos en que el cónyuge incapaz pueda querellarse contra el otro o demandarlo para asegurar sus derechos violados o amenazados, será representado por un tutor especial que el Juez le nombrará y es obligación del Ministerio Público promover este nombramiento; y si no la cumple, será responsable de los daños y perjuicios que se causen al incapacitado.
 
 ###### Artículo 1156.
 
@@ -6987,9 +7044,9 @@ Hasta pasado un mes de la rendición de cuentas, es nulo todo convenio entre el 
 
 La tutela se extingue:
 
-Por la muerte del pupilo o porque desaparezca su incapacidad; y
+I. Por la muerte del pupilo o porque desaparezca su incapacidad; y
 
-Cuando el incapacitado sujeto a tutela entre a la patria potestad, por el reconocimiento o por adopción.
+II. Cuando el incapacitado sujeto a tutela entre a la patria potestad, por el reconocimiento o por adopción.
 
 #### Capítulo DECIMO PRIMERO · De la entrega de los bienes
 
@@ -7115,17 +7172,17 @@ Quien desee constituir el patrimonio de familia, lo manifestará por escrito al 
 
 Comprobará el constituyente del patrimonio, lo siguiente:
 
-Que es mayor de edad o que está emancipado;
+I. Que es mayor de edad o que está emancipado;
 
-Que está domiciliado en el lugar donde se quiere constituir el patrimonio;
+II. Que está domiciliado en el lugar donde se quiere constituir el patrimonio;
 
-La existencia de la familia a cuyo favor se va a constituir el patrimonio. La comprobación de los vínculos familiares se hará con las copias certificadas de las actas del Registro Civil;
+III. La existencia de la familia a cuyo favor se va a constituir el patrimonio. La comprobación de los vínculos familiares se hará con las copias certificadas de las actas del Registro Civil;
 
-Que son propiedad del constituyente los bienes destinados al patrimonio de familia; y que no reportan gravámenes fuera de las servidumbres;
+IV. Que son propiedad del constituyente los bienes destinados al patrimonio de familia; y que no reportan gravámenes fuera de las servidumbres;
 
 Si reportan gravámenes, podrá constituirse con esos bienes el patrimonio, aunque el acreedor no dé su consentimiento para ello; pero, en todo caso, el inmueble responderá del pago del adeudo a que se refiere el gravamen, en los términos que se hubiere convenido. Para fijar el máximo del valor del patrimonio, no se tomará en cuenta el valor del adeudo.
 
-Que el valor de los bienes que van a constituir el patrimonio no exceda del fijado en el artículo 1202. Este valor se probará con el que tengan los bienes en las Oficinas del Catastro o el que ésta le fije en caso de que no estuvieren registrados en ella esos bienes.
+V. Que el valor de los bienes que van a constituir el patrimonio no exceda del fijado en el artículo 1202. Este valor se probará con el que tengan los bienes en las Oficinas del Catastro o el que ésta le fije en caso de que no estuvieren registrados en ella esos bienes.
 
 ###### Artículo 1205.
 
@@ -7157,11 +7214,11 @@ Cuando haya peligro de que quien tiene la obligación de dar alimentos pierda su
 
 Con objeto de favorecer la formación del patrimonio de la familia, se venderán a las personas que tengan capacidad legal para constituirlo y que quieran hacerlo, las propiedades raíces que a continuación se expresan:
 
-Los terrenos pertenecientes al Gobierno del Estado o a los municipios del mismo, que no estén destinados a un servicio público, ni sean de uso común.
+I. Los terrenos pertenecientes al Gobierno del Estado o a los municipios del mismo, que no estén destinados a un servicio público, ni sean de uso común.
 
 Para la adquisición de tales terrenos tiene preferencia sobre cualquier otro, excepto su poseedor, la persona que desee constituir un patrimonio de familia.
 
-Los terrenos que el Gobierno adquiera para dedicarlos a la formación del patrimonio de las familias que cuenten con pocos recursos.
+II. Los terrenos que el Gobierno adquiera para dedicarlos a la formación del patrimonio de las familias que cuenten con pocos recursos.
 
 ###### Artículo 1212.
 
@@ -7173,15 +7230,15 @@ En los casos previstos en la fracción I del artículo que precede, la autoridad
 
 El que desee constituir el patrimonio de la familia con la clase de bienes que menciona el artículo 1211, además de cumplir los requisitos exigidos por las fracciones I, II y III del artículo 1204 comprobará:
 
-Que es mexicano;
+I. Que es mexicano;
 
-Su aptitud o la de sus familiares para desempeñar algún oficio, profesión, industria o comercio;
+II. Su aptitud o la de sus familiares para desempeñar algún oficio, profesión, industria o comercio;
 
-Que él o sus familiares poseen los instrumentos y demás objetos indispensables para ejercer la ocupación a que se dediquen;
+III. Que él o sus familiares poseen los instrumentos y demás objetos indispensables para ejercer la ocupación a que se dediquen;
 
-El promedio de sus ingresos, a fin de que se pueda calcular, con probabilidades de acierto, la posibilidad de pagar el precio del terreno que se le venda;
+IV. El promedio de sus ingresos, a fin de que se pueda calcular, con probabilidades de acierto, la posibilidad de pagar el precio del terreno que se le venda;
 
-Que carece de bienes inmuebles. Si el que tenga interés jurídico demuestra que quien constituyó el patrimonio era propietario de bienes raíces al constituirlo, se declarará nula la venta y la constitución del patrimonio.
+V. Que carece de bienes inmuebles. Si el que tenga interés jurídico demuestra que quien constituyó el patrimonio era propietario de bienes raíces al constituirlo, se declarará nula la venta y la constitución del patrimonio.
 
 ###### Artículo 1214.
 
@@ -7199,15 +7256,15 @@ Constituido el patrimonio de la familia, ésta tiene el deber de habitar la casa
 
 El patrimonio de la familia se extingue, en cualquiera de los casos siguientes:
 
-Cuando todos los beneficiarios cesen de tener derecho de percibir alimentos;
+I. Cuando todos los beneficiarios cesen de tener derecho de percibir alimentos;
 
-Cuando sin causa justificada la familia deje de habitar por un año la casa que debe servirle de morada, o de cultivar por su cuenta y por dos años consecutivos la parcela que forma parte del patrimonio;
+II. Cuando sin causa justificada la familia deje de habitar por un año la casa que debe servirle de morada, o de cultivar por su cuenta y por dos años consecutivos la parcela que forma parte del patrimonio;
 
-Cuando se demuestre que hay gran necesidad o notoria utilidad para la familia, de que el patrimonio quede extinguido;
+III. Cuando se demuestre que hay gran necesidad o notoria utilidad para la familia, de que el patrimonio quede extinguido;
 
-Cuando por causa de utilidad pública se expropien los bienes que lo forman;
+IV. Cuando por causa de utilidad pública se expropien los bienes que lo forman;
 
-Cuando tratándose del patrimonio formado con los bienes vendidos conforme al artículo 1211, se declare judicialmente nula o rescindida la venta de esos bienes.
+V. Cuando tratándose del patrimonio formado con los bienes vendidos conforme al artículo 1211, se declare judicialmente nula o rescindida la venta de esos bienes.
 
 ###### Artículo 1218.
 
@@ -7361,11 +7418,11 @@ Están incapacitados para testar:
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Las niñas, niños y adolescentes que no hayan cumplido catorce años de edad, y
+I. Las niñas, niños y adolescentes que no hayan cumplido catorce años de edad, y
 
 *REFORMADA, P.O. 31 DE MAYO DE 2023*
 
-Las personas que habitual o accidentalmente no disfruten de su cabal juicio.
+II. Las personas que habitual o accidentalmente no disfruten de su cabal juicio.
 
 ###### Artículo 1253.
 
@@ -7397,15 +7454,15 @@ Firmarán el acta, además del notario y de los testigos, el Juez, el secretario
 
 Todos los habitantes del Estado, cualquiera que sea su edad, tienen capacidad para heredar, y no pueden ser privados de ella de un modo absoluto; pero con relación a ciertas personas y a determinados bienes, pueden perderla por alguna de las causas siguientes:
 
-Falta de personalidad;
+I. Falta de personalidad;
 
-Delito;
+II. Delito;
 
-Presunción de influencia contraria a la libertad del testador o a la verdad o integridad del testamento;
+III. Presunción de influencia contraria a la libertad del testador o a la verdad o integridad del testamento;
 
-Orden público; y
+IV. Orden público; y
 
-Renuncia o remoción de algún cargo conferido en el testamento.
+V. Renuncia o remoción de algún cargo conferido en el testamento.
 
 ###### Artículo 1260.
 
@@ -7419,37 +7476,37 @@ Será válida no obstante la disposición hecha en favor de los hijos que nacier
 
 Por razón de delito son incapaces de adquirir por testamento o por intestado:
 
-El que haya sido condenado por haber dado, mandado o intentado dar muerte a la persona de cuya sucesión se trate, o al cónyuge, o persona con quien el testador hubiere vivido maritalmente o a los padres, hijos o hermanos de ella;
+I. El que haya sido condenado por haber dado, mandado o intentado dar muerte a la persona de cuya sucesión se trate, o al cónyuge, o persona con quien el testador hubiere vivido maritalmente o a los padres, hijos o hermanos de ella;
 
-El que haya hecho contra el autor de la sucesión o contra alguna de las otras personas mencionadas en la fracción anterior, denuncia o acusación por delito que merezca pena de prisión, aun cuando aquélla sea fundada, si el acusador o denunciante fuere descendiente, ascendiente, cónyuge o hermano del testador, a no ser que ese acto haya sido preciso para que el acusador salvara su vida, su honra o la de sus descendientes, ascendientes, hermanos, medios hermanos o cónyuge o persona con la que haga vida marital;
-
-*REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
-
-El cónyuge que mediante juicio ha sido declarado adúltero, si se trata de suceder al otro cónyuge;
+II. El que haya hecho contra el autor de la sucesión o contra alguna de las otras personas mencionadas en la fracción anterior, denuncia o acusación por delito que merezca pena de prisión, aun cuando aquélla sea fundada, si el acusador o denunciante fuere descendiente, ascendiente, cónyuge o hermano del testador, a no ser que ese acto haya sido preciso para que el acusador salvara su vida, su honra o la de sus descendientes, ascendientes, hermanos, medios hermanos o cónyuge o persona con la que haga vida marital;
 
 *REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
 
-El coautor del cónyuge adúltero, ya sea que se trate de la sucesión de éste o de la del otro cónyuge;
+III. El cónyuge que mediante juicio ha sido declarado adúltero, si se trata de suceder al otro cónyuge;
+
+*REFORMADA, P.O. 10 DE DICIEMBRE DE 2010*
+
+IV. El coautor del cónyuge adúltero, ya sea que se trate de la sucesión de éste o de la del otro cónyuge;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2019*
 
-El que haya sido condenado por un delito cometido contra el autor de la herencia, de sus descendientes, de su cónyuge o persona con quien hizo vida marital;
+V. El que haya sido condenado por un delito cometido contra el autor de la herencia, de sus descendientes, de su cónyuge o persona con quien hizo vida marital;
 
-El padre y la madre respecto del hijo abandonado por ellos;
+VI. El padre y la madre respecto del hijo abandonado por ellos;
 
-Los padres que prostituyan a sus hijos y atentaren a su pudor, respecto de los ofendidos;
+VII. Los padres que prostituyan a sus hijos y atentaren a su pudor, respecto de los ofendidos;
 
-Los parientes del autor de la herencia que, teniendo obligación de darle alimentos, no la hubieren cumplido;
+VIII. Los parientes del autor de la herencia que, teniendo obligación de darle alimentos, no la hubieren cumplido;
 
-Los parientes del autor de la herencia que, hallándose éste imposibilitado para trabajar y sin recursos, no lo protegieron o por lo menos no lo hicieron recoger en establecimientos de beneficencia;
+IX. Los parientes del autor de la herencia que, hallándose éste imposibilitado para trabajar y sin recursos, no lo protegieron o por lo menos no lo hicieron recoger en establecimientos de beneficencia;
 
-El que usare de violencia, dolo o fraude con una persona para que haga, deje de hacer o revoque su testamento;
+X. El que usare de violencia, dolo o fraude con una persona para que haga, deje de hacer o revoque su testamento;
 
-El que, conforme al Código Penal, fuere culpable de supresión, substitución o suposición de infante, siempre que se trate de la herencia que debió corresponder a éste o a las personas a quienes se haya perjudicado o intentado perjudicar con esos actos;
+XI. El que, conforme al Código Penal, fuere culpable de supresión, substitución o suposición de infante, siempre que se trate de la herencia que debió corresponder a éste o a las personas a quienes se haya perjudicado o intentado perjudicar con esos actos;
 
 *REFORMADA, P.O. 7 DE SEPTIEMBRE DE 2022*
 
-Quienes hayan sido condenados por el delito de violencia familiar y/o violencia vicaria cometida en contra de la persona testadora.
+XII. Quienes hayan sido condenados por el delito de violencia familiar y/o violencia vicaria cometida en contra de la persona testadora.
 
 ###### Artículo 1263.
 
@@ -7597,11 +7654,11 @@ Cuando la condición fuere casual o mixta, bastará que se realice en cualquier 
 
 Será nula de pleno derecho y, por tanto se tendrá por no puesta sin necesidad de declaración judicial alguna, la condición que sea:
 
-De no dar o no hacer;
+I. De no dar o no hacer;
 
-De no impugnar el testamento o alguna de sus disposiciones so pena de perder el carácter de heredero o legatario; y
+II. De no impugnar el testamento o alguna de sus disposiciones so pena de perder el carácter de heredero o legatario; y
 
-De tomar o dejar de tomar estado. Podrá, sin embargo, dejarse a alguien el uso, la habitación, el usufructo o una pensión alimenticia periódica por el tiempo que permanezca soltero o viudo, en la inteligencia de que si el testador no determina el monto de esa pensión o el que fija excede las posibilidades económicas de la masa hereditaria, su cuantía será fijada de acuerdo con las reglas generales en materia de alimentos.
+III. De tomar o dejar de tomar estado. Podrá, sin embargo, dejarse a alguien el uso, la habitación, el usufructo o una pensión alimenticia periódica por el tiempo que permanezca soltero o viudo, en la inteligencia de que si el testador no determina el monto de esa pensión o el que fija excede las posibilidades económicas de la masa hereditaria, su cuantía será fijada de acuerdo con las reglas generales en materia de alimentos.
 
 ###### Artículo 1299.
 
@@ -7641,15 +7698,15 @@ Si el legado consistiere en prestación periódica el legatario hará suyas toda
 
 El testador debe dejar alimentos a las personas que se mencionan en las fracciones siguientes:
 
-A sus ascendientes;
+I. A sus ascendientes;
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2007*
 
-A su cónyuge, concubina o concubinario, si está imposibilitada para trabajar y carece de bienes productivos suficientes. Salvo disposición expresa del testador, este derecho subsistirá mientras su cónyuge, concubina o concubinario no forme un nuevo hogar por matrimonio o por concubinato. Esto mismo aplicará para lo dispuesto en el segundo párrafo del artículo 1534 de este Código;
+II. A su cónyuge, concubina o concubinario, si está imposibilitada para trabajar y carece de bienes productivos suficientes. Salvo disposición expresa del testador, este derecho subsistirá mientras su cónyuge, concubina o concubinario no forme un nuevo hogar por matrimonio o por concubinato. Esto mismo aplicará para lo dispuesto en el segundo párrafo del artículo 1534 de este Código;
 
-A sus descendientes; y
+III. A sus descendientes; y
 
-A sus hermanos carentes de medios de subsistencia y que no hayan cumplido dieciocho años, o que habiéndolos cumplido carezcan de dichos medios y estén sujetos a interdicción.
+IV. A sus hermanos carentes de medios de subsistencia y que no hayan cumplido dieciocho años, o que habiéndolos cumplido carezcan de dichos medios y estén sujetos a interdicción.
 
 ###### Artículo 1308.
 
@@ -7669,9 +7726,9 @@ Cuando el caudal hereditario no fuere suficiente para dar alimentos a todas las 
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2007*
 
-Se ministrarán a prorrata a los descendientes, ascendientes y cónyuge supérstite, concubina o concubinario, o la persona a que se refiere el segundo párrafo del artículo 1534 de este Código;
+I. Se ministrarán a prorrata a los descendientes, ascendientes y cónyuge supérstite, concubina o concubinario, o la persona a que se refiere el segundo párrafo del artículo 1534 de este Código;
 
-Cubiertas las pensiones a que se refiere la fracción anterior, se ministrarán, también a prorrata, a los hermanos.
+II. Cubiertas las pensiones a que se refiere la fracción anterior, se ministrarán, también a prorrata, a los hermanos.
 
 ###### Artículo 1312.
 
@@ -7751,9 +7808,9 @@ Será nula toda disposición en favor de persona incierta o sobre bien que no pu
 
 A falta de disposición legal expresa, los legados se regirán:
 
-Por las normas de las herencias; y
+I. Por las normas de las herencias; y
 
-Por las que este Código establece para regir las relaciones entre el acreedor y el deudor, en cuanto a los derechos y obligaciones que surgen entre los legatarios y los obligados a pagar el legado.
+II. Por las que este Código establece para regir las relaciones entre el acreedor y el deudor, en cuanto a los derechos y obligaciones que surgen entre los legatarios y los obligados a pagar el legado.
 
 ###### Artículo 1330.
 
@@ -7827,27 +7884,27 @@ Si toda la herencia se distribuye en legados, se prorratearán las deudas y grav
 
 El legado queda sin efecto:
 
-Si por hechos propios u orden del testador el bien legado pierde la forma y denominación que la determinaban;
+I. Si por hechos propios u orden del testador el bien legado pierde la forma y denominación que la determinaban;
 
-Si el bien se pierde por evicción, salvo que el mismo fuere indeterminado y se señalare solamente por género o especie, en cuyo caso responderá de la evicción el obligado a pagar el legado;
+II. Si el bien se pierde por evicción, salvo que el mismo fuere indeterminado y se señalare solamente por género o especie, en cuyo caso responderá de la evicción el obligado a pagar el legado;
 
-Si el bien perece viviendo el testador, o si después de la muerte de éste, perece sin culpa del heredero; y
+III. Si el bien perece viviendo el testador, o si después de la muerte de éste, perece sin culpa del heredero; y
 
-Si el testador enajena el bien legado, pero vale si lo recobra por cualquier título legal.
+IV. Si el testador enajena el bien legado, pero vale si lo recobra por cualquier título legal.
 
 ###### Artículo 1348.
 
 Si los bienes de la herencia no alcanzan para cubrir los legados, el pago se hará en el siguiente orden:
 
-Legados remuneratorios;
+I. Legados remuneratorios;
 
-Legados que el testador o la ley haya declarado preferentes;
+II. Legados que el testador o la ley haya declarado preferentes;
 
-Legados de bien cierto y determinado;
+III. Legados de bien cierto y determinado;
 
-Legados de alimentos o de educación;
+IV. Legados de alimentos o de educación;
 
-Los demás a prorrata.
+V. Los demás a prorrata.
 
 ###### Artículo 1349.
 
@@ -8159,13 +8216,13 @@ Quedan prohibidas las substituciones no reglamentadas en este Capítulo.
 
 Estarán afectados de nulidad absoluta:
 
-El testamento contrario a las leyes de orden público o a las buenas costumbres;
+I. El testamento contrario a las leyes de orden público o a las buenas costumbres;
 
-El testamento en el que su autor no exprese cumplida y claramente su voluntad, sino sólo por señales o monosílabos en respuesta a preguntas que se le hagan;
+II. El testamento en el que su autor no exprese cumplida y claramente su voluntad, sino sólo por señales o monosílabos en respuesta a preguntas que se le hagan;
 
-Los codicilos, comunicados epistolares o memorias secretas que contengan disposiciones testamentarias; y
+III. Los codicilos, comunicados epistolares o memorias secretas que contengan disposiciones testamentarias; y
 
-Los demás testamentos expresamente afectados de nulidad absoluta por la ley.
+IV. Los demás testamentos expresamente afectados de nulidad absoluta por la ley.
 
 ###### Artículo 1417.
 
@@ -8175,9 +8232,9 @@ En el caso de la fracción I del artículo anterior, si la ilicitud no afecta í
 
 Estarán también afectadas de nulidad absoluta, salvo que en vida del testador se hayan subsanado las causas originadoras de su invalidez:
 
-Los testamentos otorgados en contravención del artículo 1251; y
+I. Los testamentos otorgados en contravención del artículo 1251; y
 
-Los casos previstos en los artículos 1256, 1451, 1464, 1477 y 1494.
+II. Los casos previstos en los artículos 1256, 1451, 1464, 1477 y 1494.
 
 ###### Artículo 1419.
 
@@ -8195,11 +8252,11 @@ El testador que al otorgar testamento sea incapaz, no haya observado la forma ex
 
 Son nulas sin necesidad de declaración judicial y se tendrán por no hechas:
 
-La renuncia del derecho de testar o de revocar el testamento;
+I. La renuncia del derecho de testar o de revocar el testamento;
 
-La cláusula en que alguno se obligue a no testar sino bajo ciertas condiciones, sean éstas de la clase que fueren; y
+II. La cláusula en que alguno se obligue a no testar sino bajo ciertas condiciones, sean éstas de la clase que fueren; y
 
-La prohibición hecha por el testador de no impugnar el testamento en los casos en que éste debe ser nulo conforme a la ley.
+III. La prohibición hecha por el testador de no impugnar el testamento en los casos en que éste debe ser nulo conforme a la ley.
 
 ###### Artículo 1423.
 
@@ -8225,13 +8282,13 @@ El testamento anterior recobrará, no obstante, su fuerza, si el testador, revoc
 
 Las disposiciones testamentarias caducan, en el sentido de quedar sin efecto, en lo relativo a los herederos o legatarios:
 
-Si éstos mueren antes que el testador o antes de que se cumpla la condición de que dependa la herencia o el legado;
+I. Si éstos mueren antes que el testador o antes de que se cumpla la condición de que dependa la herencia o el legado;
 
-Si el heredero o el legatario devienen incapaces de recibir la herencia o el legado;
+II. Si el heredero o el legatario devienen incapaces de recibir la herencia o el legado;
 
-Si renuncian a sus respectivos derechos; y
+III. Si renuncian a sus respectivos derechos; y
 
-Si no llega a cumplirse, dentro del plazo fijado, la condición suspensiva que afecte a la herencia o al legado, o si el heredero o el legatario mueren antes de su realización.
+IV. Si no llega a cumplirse, dentro del plazo fijado, la condición suspensiva que afecte a la herencia o al legado, o si el heredero o el legatario mueren antes de su realización.
 
 ### Título TERCERO · De la forma de los testamentos
 
@@ -8245,41 +8302,41 @@ El testamento, en cuanto a su forma, es ordinario o especial.
 
 El testamento ordinario puede ser:
 
-Público abierto;
+I. Público abierto;
 
-Público cerrado; y
+II. Público cerrado; y
 
-Ológrafo.
+III. Ológrafo.
 
 ###### Artículo 1430.
 
 El testamento especial puede ser:
 
-Privado;
+I. Privado;
 
-Militar;
+II. Militar;
 
-Marítimo; y
+III. Marítimo; y
 
-Hecho fuera del Estado.
+IV. Hecho fuera del Estado.
 
 ###### Artículo 1431.
 
 No pueden ser testigos del testamento:
 
-Los empleados del notario que los autoricen;
+I. Los empleados del notario que los autoricen;
 
-Los menores de catorce años de edad;
+II. Los menores de catorce años de edad;
 
-Los que no estén en su sano juicio;
+III. Los que no estén en su sano juicio;
 
-Los ciegos, sordos o mudos;
+IV. Los ciegos, sordos o mudos;
 
-Los que no entiendan el idioma del testador;
+V. Los que no entiendan el idioma del testador;
 
-Los herederos o legatarios, sus descendientes, ascendientes, cónyuge, o persona que viva maritalmente con el heredero o legatario, y sus hermanos. El concurso como testigo de alguna de las personas a que se refiere esta fracción, sólo produce como efecto la nulidad de la disposición que beneficie a esa persona, y a las que menciona esta misma fracción.
+VI. Los herederos o legatarios, sus descendientes, ascendientes, cónyuge, o persona que viva maritalmente con el heredero o legatario, y sus hermanos. El concurso como testigo de alguna de las personas a que se refiere esta fracción, sólo produce como efecto la nulidad de la disposición que beneficie a esa persona, y a las que menciona esta misma fracción.
 
-Los que hayan sido condenados por el delito de falsedad.
+VII. Los que hayan sido condenados por el delito de falsedad.
 
 ###### Artículo 1432.
 
@@ -8619,19 +8676,19 @@ La declaración a que se refiere el artículo anterior será pedida por los inte
 
 Los testigos que concurran a un testamento privado deberán declarar circunstanciadamente ante el Juez:
 
-El lugar, la hora, el día, el mes y el año en que se otorgó el testamento;
+I. El lugar, la hora, el día, el mes y el año en que se otorgó el testamento;
 
-Si conocieron, vieron y oyeron claramente al testador;
+II. Si conocieron, vieron y oyeron claramente al testador;
 
-El tenor de la disposición;
+III. El tenor de la disposición;
 
-Si el testador estaba en su cabal juicio y libre de toda coacción;
+IV. Si el testador estaba en su cabal juicio y libre de toda coacción;
 
-El motivo por el que se otorgó el testamento privado;
+V. El motivo por el que se otorgó el testamento privado;
 
-Si saben que el testador falleció o no de la enfermedad o en el peligro en que se hallaba; y
+VI. Si saben que el testador falleció o no de la enfermedad o en el peligro en que se hallaba; y
 
-Quién fue, en su caso, el testigo que escribió el testamento.
+VII. Quién fue, en su caso, el testigo que escribió el testamento.
 
 ###### Artículo 1504.
 
@@ -8653,13 +8710,13 @@ Lo dispuesto en el artículo anterior se observará también en el caso de que a
 
 La herencia legítima se abre:
 
-Cuando no hay testamento, o el que se otorgó es nulo o perdió su validez;
+I. Cuando no hay testamento, o el que se otorgó es nulo o perdió su validez;
 
-Cuando el testador no dispuso de todos sus bienes;
+II. Cuando el testador no dispuso de todos sus bienes;
 
-Cuando no se cumpla la condición impuesta al heredero;
+III. Cuando no se cumpla la condición impuesta al heredero;
 
-Cuando sin haberse nombrado substituto, el heredero muere antes que el testador, repudia la herencia o resulta incapaz de heredar, si no se ha nombrado sustituto.
+IV. Cuando sin haberse nombrado substituto, el heredero muere antes que el testador, repudia la herencia o resulta incapaz de heredar, si no se ha nombrado sustituto.
 
 ###### Artículo 1508.
 
@@ -8673,7 +8730,7 @@ Tienen derecho a heredar por sucesión legítima:
 
 l.- Los descendientes; ascendientes; cónyuge, concubinario o concubina; y los hermanos;
 
-A falta de los anteriores, heredará la Beneficencia Pública del Estado.
+II. A falta de los anteriores, heredará la Beneficencia Pública del Estado.
 
 ###### Artículo 1510.
 
@@ -8791,35 +8848,35 @@ Si la vida en común de la persona que haya vivido de manera continua e ininterr
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2023*
 
-La existencia de una relación estable de carácter sentimental entre las partes;
+I. La existencia de una relación estable de carácter sentimental entre las partes;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2023*
 
-La existencia de un domicilio común, su naturaleza y alcance;
+II. La existencia de un domicilio común, su naturaleza y alcance;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2023*
 
-Las relaciones de dependencia económica que puedan existir entre las partes;
+III. Las relaciones de dependencia económica que puedan existir entre las partes;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2023*
 
-La conformación de un patrimonio común;
+IV. La conformación de un patrimonio común;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2023*
 
-Los aspectos públicos de la relación;
+V. Los aspectos públicos de la relación;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2023*
 
-Las contribuciones pecuniarias o de otro tipo realizadas por las partes;
+VI. Las contribuciones pecuniarias o de otro tipo realizadas por las partes;
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2023*
 
-El posible perjuicio de las partes en caso de negarse la declaratoria, y
+VII. El posible perjuicio de las partes en caso de negarse la declaratoria, y
 
 *ADICIONADA, P.O. 31 DE MAYO DE 2023*
 
-Cualquier otro elemento que permita al tribunal discernir la existencia de elementos de solidaridad, afectividad y ayuda mutua entre ambos.
+VIII. Cualquier otro elemento que permita al tribunal discernir la existencia de elementos de solidaridad, afectividad y ayuda mutua entre ambos.
 
 #### Capítulo QUINTO · De la sucesión de los colaterales
 
@@ -8921,9 +8978,9 @@ Derecho de acrecer es el que la ley concede a algunos herederos y a algunos lega
 
 Para que en las herencias por testamento se tenga el derecho de acrecer, se requiere:
 
-Que dos o más sean llamados a una misma herencia o a una misma porción de ella, sin especial designación de partes; y
+I. Que dos o más sean llamados a una misma herencia o a una misma porción de ella, sin especial designación de partes; y
 
-Que uno de los llamados muera antes que el testador, renuncie la herencia o sea incapaz de recibirla.
+II. Que uno de los llamados muera antes que el testador, renuncie la herencia o sea incapaz de recibirla.
 
 ###### Artículo 1556.
 
@@ -8975,13 +9032,13 @@ Puede también el autor de la herencia ordenar la erección de su sepulcro para 
 
 Habiendo o no testamento, si se carece de disposiciones expresas del autor de la herencia, se observarán las reglas siguientes:
 
-Es carga de la masa hereditaria la sepultura del causante en la tumba de su familia, y en defecto de ésta, en el sepulcro que se construirá según las circunstancias y las capacidades de la herencia, determinando el Juez lo conducente cuando no haya acuerdo entre los herederos y legatarios;
+I. Es carga de la masa hereditaria la sepultura del causante en la tumba de su familia, y en defecto de ésta, en el sepulcro que se construirá según las circunstancias y las capacidades de la herencia, determinando el Juez lo conducente cuando no haya acuerdo entre los herederos y legatarios;
 
-El sepulcro no podrá ser objeto de enajenación o cesión;
+II. El sepulcro no podrá ser objeto de enajenación o cesión;
 
-Los herederos no podrán oponerse a que se sepulte en la tumba de la familia a las personas que en vida fueren herederos del autor de la sucesión;
+III. Los herederos no podrán oponerse a que se sepulte en la tumba de la familia a las personas que en vida fueren herederos del autor de la sucesión;
 
-Los sepulcros no pueden ser divididos entre herederos o legatarios, ni son embargables.
+IV. Los sepulcros no pueden ser divididos entre herederos o legatarios, ni son embargables.
 
 ###### Artículo 1568.
 
@@ -9161,13 +9218,13 @@ Pueden ser albaceas todas las personas con capacidad de ejercicio.
 
 No pueden ser albaceas, salvo que sean herederos únicos:
 
-Los magistrados y jueces que estén ejerciendo jurisdicción en el lugar en que se abre la sucesión.
+I. Los magistrados y jueces que estén ejerciendo jurisdicción en el lugar en que se abre la sucesión.
 
-Los que por sentencia hubieren sido removidos otra vez del cargo de albacea;
+II. Los que por sentencia hubieren sido removidos otra vez del cargo de albacea;
 
-Los que hayan sido condenados por delitos contra la propiedad;
+III. Los que hayan sido condenados por delitos contra la propiedad;
 
-Los que no tengan un modo honesto de vivir.
+IV. Los que no tengan un modo honesto de vivir.
 
 ###### Artículo 1610.
 
@@ -9245,17 +9302,17 @@ El albacea que presentare excusas deberá hacerlo dentro de los seis días sigui
 
 Pueden excusarse de ser albaceas:
 
-Los empleados y funcionarios públicos;
+I. Los empleados y funcionarios públicos;
 
-Los militares en servicio activo;
+II. Los militares en servicio activo;
 
-Los que fueren tan pobres que no puedan atender el albaceazgo sin menoscabo de su subsistencia;
+III. Los que fueren tan pobres que no puedan atender el albaceazgo sin menoscabo de su subsistencia;
 
-Los que por el mal estado habitual de salud, o por no saber leer ni escribir, no puedan atender debidamente el albaceazgo;
+IV. Los que por el mal estado habitual de salud, o por no saber leer ni escribir, no puedan atender debidamente el albaceazgo;
 
-Los que tengan setenta años cumplidos; y
+V. Los que tengan setenta años cumplidos; y
 
-Los que tengan a su cargo otro albaceazgo.
+VI. Los que tengan a su cargo otro albaceazgo.
 
 ###### Artículo 1629.
 
@@ -9285,23 +9342,23 @@ El albacea debe deducir todas las acciones que pertenezcan a la herencia.
 
 Son obligaciones del albacea general:
 
-La presentación del testamento;
+I. La presentación del testamento;
 
-El aseguramiento de los bienes de la herencia;
+II. El aseguramiento de los bienes de la herencia;
 
-La formación de inventarios;
+III. La formación de inventarios;
 
-La administración de los bienes y la rendición de las cuentas del albaceazgo;
+IV. La administración de los bienes y la rendición de las cuentas del albaceazgo;
 
-El pago de las deudas mortuorias, hereditarias y testamentarias;
+V. El pago de las deudas mortuorias, hereditarias y testamentarias;
 
-La formulación del proyecto de partición y adjudicación de los bienes entre los herederos y legatarios;
+VI. La formulación del proyecto de partición y adjudicación de los bienes entre los herederos y legatarios;
 
-La defensa, en juicio y fuera de él, así de la herencia como de la validez del testamento;
+VII. La defensa, en juicio y fuera de él, así de la herencia como de la validez del testamento;
 
-La de representar a la sucesión en todos los juicios que hubieren de promoverse en su nombre o que se promovieren en contra de ella;
+VIII. La de representar a la sucesión en todos los juicios que hubieren de promoverse en su nombre o que se promovieren en contra de ella;
 
-Las demás que le imponga la ley.
+IX. Las demás que le imponga la ley.
 
 ###### Artículo 1636.
 
@@ -9315,13 +9372,13 @@ El albacea que no presente la proposición de que se trata o que durante dos bim
 
 El albacea también está obligado, dentro de los tres meses contados desde que acepte su nombramiento, a garantizar su manejo, con depósito, fianza, hipoteca o prenda, a su elección, conforme a las bases siguientes:
 
-Por el importe de la renta de los bienes raíces en el último año, y por los réditos de los capitales impuestos durante ese mismo tiempo;
+I. Por el importe de la renta de los bienes raíces en el último año, y por los réditos de los capitales impuestos durante ese mismo tiempo;
 
-Por el valor de los bienes muebles;
+II. Por el valor de los bienes muebles;
 
-Por el de los productos de las fincas rústicas en un año, calculados por peritos, o por el término medio en un quinquenio, a elección del Juez;
+III. Por el de los productos de las fincas rústicas en un año, calculados por peritos, o por el término medio en un quinquenio, a elección del Juez;
 
-En las negociaciones mercantiles e industriales, por el veinte por ciento del importe de las mercancías y demás efectos muebles, calculado por los libros si están llevados en debida forma, o a juicio de peritos.
+IV. En las negociaciones mercantiles e industriales, por el veinte por ciento del importe de las mercancías y demás efectos muebles, calculado por los libros si están llevados en debida forma, o a juicio de peritos.
 
 ###### Artículo 1639.
 
@@ -9439,21 +9496,21 @@ Si el testador legó conjuntamente a tales albaceas algún bien por el desempeñ
 
 El cargo de albacea se acaba:
 
-Por la terminación natural del encargo;
+I. Por la terminación natural del encargo;
 
-Por muerte;
+II. Por muerte;
 
-Por incapacidad legal, declarada en forma;
+III. Por incapacidad legal, declarada en forma;
 
-Por excusa que el Juez califique de legítima, con audiencia de los interesados, y del Ministerio Público cuando se interesen menores o el Estado;
+IV. Por excusa que el Juez califique de legítima, con audiencia de los interesados, y del Ministerio Público cuando se interesen menores o el Estado;
 
-Por terminar el plazo señalado por la ley y las prórrogas concedidas para desempeñar el cargo;
+V. Por terminar el plazo señalado por la ley y las prórrogas concedidas para desempeñar el cargo;
 
 (F. DE E., P.O. 8 DE OCTUBRE DE 1980)
 
-Por revocación de sus nombramientos, hecho por los herederos; y
+VI. Por revocación de sus nombramientos, hecho por los herederos; y
 
-Por remoción.
+VII. Por remoción.
 
 ###### Artículo 1668.
 
@@ -9493,11 +9550,11 @@ El interventor no puede tener la posesión ni aun interina de los bienes.
 
 Debe nombrarse precisamente un interventor:
 
-Siempre que el heredero esté ausente o no sea conocido;
+I. Siempre que el heredero esté ausente o no sea conocido;
 
-Cuando la cuantía de los legados iguale o exceda a la porción del heredero albacea; y
+II. Cuando la cuantía de los legados iguale o exceda a la porción del heredero albacea; y
 
-Cuando se hagan legados para objetos o establecimientos del Estado.
+III. Cuando se hagan legados para objetos o establecimientos del Estado.
 
 ###### Artículo 1677.
 
@@ -9693,11 +9750,11 @@ La porción que deberá pagarse al que sufra la evicción no será la que repres
 
 La obligación del saneamiento para el caso de evicción, sólo cesará en los casos siguientes:
 
-Cuando se hubieren dejado al heredero bienes individualmente determinados, de los cuales es privado;
+I. Cuando se hubieren dejado al heredero bienes individualmente determinados, de los cuales es privado;
 
-Cuando al hacerse la partición los coherederos renuncien expresamente al derecho de ser indemnizados; y
+II. Cuando al hacerse la partición los coherederos renuncien expresamente al derecho de ser indemnizados; y
 
-Cuando la pérdida fuere ocasionada por culpa del heredero que la sufre.
+III. Cuando la pérdida fuere ocasionada por culpa del heredero que la sufre.
 
 ###### Artículo 1724.
 
@@ -9801,11 +9858,11 @@ Cuando por la redacción de un testamento o de un negocio jurídico se descubra 
 
 Son bienes inmuebles por su naturaleza:
 
-El suelo y las construcciones adheridas a él;
+I. El suelo y las construcciones adheridas a él;
 
-Las plantas y los árboles, mientras estuvieren unidos a la tierra; y
+II. Las plantas y los árboles, mientras estuvieren unidos a la tierra; y
 
-Los muebles por anticipación.
+III. Los muebles por anticipación.
 
 ###### Artículo 1745.
 
@@ -9829,21 +9886,21 @@ Son pertenencias los bienes incorporados o destinados por su dueño, de un modo 
 
 Específicamente, son pertenencias de un inmueble:
 
-Todo lo que el dueño le incorpore de una manera fija, de modo que no pueda separarse sin deterioro del inmueble o del objeto incorporado;
+I. Todo lo que el dueño le incorpore de una manera fija, de modo que no pueda separarse sin deterioro del inmueble o del objeto incorporado;
 
-Los palomares, colmenas, estanques de peces o criaderos análogos, cuando el propietario los conserve con el propósito de mantenerlos unidos a la finca y formando parte de ella de un modo permanente;
+II. Los palomares, colmenas, estanques de peces o criaderos análogos, cuando el propietario los conserve con el propósito de mantenerlos unidos a la finca y formando parte de ella de un modo permanente;
 
-Las máquinas, vasos, instrumentos y utensilios destinados por el propietario de la finca, directa y exclusivamente, a la industria o explotación de la misma;
+III. Las máquinas, vasos, instrumentos y utensilios destinados por el propietario de la finca, directa y exclusivamente, a la industria o explotación de la misma;
 
-Los abonos destinados al cultivo de una heredad, que estén en las tierras donde hayan de utilizarse, y las semillas necesarias para el cultivo de la finca, que estén dentro de ésta;
+IV. Los abonos destinados al cultivo de una heredad, que estén en las tierras donde hayan de utilizarse, y las semillas necesarias para el cultivo de la finca, que estén dentro de ésta;
 
-Los aparatos eléctricos y accesorios adheridos al suelo o a los edificios por el dueño de éstos;
+V. Los aparatos eléctricos y accesorios adheridos al suelo o a los edificios por el dueño de éstos;
 
-Los manantiales, estanques, aljibes y corrientes de agua, así como los acueductos y las cañerías de cualquiera especie que sirvan para conducir los líquidos o gases a una finca o para extraerlos de ella;
+VI. Los manantiales, estanques, aljibes y corrientes de agua, así como los acueductos y las cañerías de cualquiera especie que sirvan para conducir los líquidos o gases a una finca o para extraerlos de ella;
 
-Los animales que formen el pie de cría en los predios rústicos destinados total o parcialmente al ramo de la ganadería, así como las bestias de trabajo indispensables para el cultivo de la finca, mientras estén destinadas a ese objeto;
+VII. Los animales que formen el pie de cría en los predios rústicos destinados total o parcialmente al ramo de la ganadería, así como las bestias de trabajo indispensables para el cultivo de la finca, mientras estén destinadas a ese objeto;
 
-Los diques y construcciones que, aun cuando sean flotantes, estén destinados por su objeto y condiciones a permanecer en un punto fijo de un río, lago o costa.
+VIII. Los diques y construcciones que, aun cuando sean flotantes, estén destinados por su objeto y condiciones a permanecer en un punto fijo de un río, lago o costa.
 
 ###### Artículo 1750.
 
@@ -10039,11 +10096,11 @@ La moneda y los títulos al portador no pueden ser reivindicados del adquirente 
 
 Se presume, salvo prueba en contrario:
 
-Que el poseedor de un bien mueble o inmueble lo es también de sus pertenencias, y que el de un inmueble lo es de los muebles que se hallen en él;
+I. Que el poseedor de un bien mueble o inmueble lo es también de sus pertenencias, y que el de un inmueble lo es de los muebles que se hallen en él;
 
-Que el poseedor actual que pruebe haber poseído en tiempo anterior, poseyó también en el intermedio;
+II. Que el poseedor actual que pruebe haber poseído en tiempo anterior, poseyó también en el intermedio;
 
-Que la posesión se sigue disfrutando en el mismo concepto en que se adquirió, a menos que se pruebe que ha cambiado el título o causa generadora de la posesión.
+III. Que la posesión se sigue disfrutando en el mismo concepto en que se adquirió, a menos que se pruebe que ha cambiado el título o causa generadora de la posesión.
 
 ###### Artículo 1793.
 
@@ -10069,9 +10126,9 @@ La posesión adquirida de buena fe no pierde ese carácter sino en el caso y des
 
 Tanto la posesión originaria como la derivada dan derecho:
 
-A la percepción de frutos; y
+I. A la percepción de frutos; y
 
-A las acciones interdictales de retener y recuperar la posesión.
+II. A las acciones interdictales de retener y recuperar la posesión.
 
 ###### Artículo 1799.
 
@@ -10087,23 +10144,23 @@ Para que el poseedor tenga derecho al interdicto de recuperar, se requiere que n
 
 La posesión originaria produce, además, los siguientes efectos:
 
-Permite usucapir;
+I. Permite usucapir;
 
-La presunción de propiedad a que se contrae el artículo 1789; y
+II. La presunción de propiedad a que se contrae el artículo 1789; y
 
-La acción plenaria de posesión.
+III. La acción plenaria de posesión.
 
 ###### Artículo 1802.
 
 El poseedor de buena fe que haya adquirido la posesión por título traslativo de dominio, tiene, cualquiera que sea el tiempo de su posesión, los derechos siguientes:
 
-El de hacer suyos los frutos percibidos, mientras su buena fe no sea interrumpida;
+I. El de hacer suyos los frutos percibidos, mientras su buena fe no sea interrumpida;
 
-El de que se le abonen todos los gastos necesarios, lo mismo que los útiles, teniendo derecho de retener el bien poseído hasta que se haga el pago;
+II. El de que se le abonen todos los gastos necesarios, lo mismo que los útiles, teniendo derecho de retener el bien poseído hasta que se haga el pago;
 
-El de retirar las mejoras voluntarias, si no se causa daño en el bien mejorado, o reparando el que se cause al retirarlas;
+III. El de retirar las mejoras voluntarias, si no se causa daño en el bien mejorado, o reparando el que se cause al retirarlas;
 
-El de que se le abonen los gastos hechos por él para la producción de los frutos naturales e industriales que no hace suyos por estar pendientes al tiempo de interrumpirse la posesión, teniendo derecho al interés legal sobre el importe de esos gastos desde el día en que los haya hecho.
+IV. El de que se le abonen los gastos hechos por él para la producción de los frutos naturales e industriales que no hace suyos por estar pendientes al tiempo de interrumpirse la posesión, teniendo derecho al interés legal sobre el importe de esos gastos desde el día en que los haya hecho.
 
 ###### Artículo 1803.
 
@@ -10113,9 +10170,9 @@ El poseedor a que se refiere el artículo anterior no responde del deterioro o p
 
 El que posee de mala fe por más de un año en concepto de dueño, pacífica, continua y públicamente, con tal que su posesión no sea delictuosa, tiene derecho:
 
-A las dos terceras partes de los frutos industriales que haga producir al bien poseído, perteneciendo la otra tercera parte al propietario, si reivindica el bien antes de que se prescriba;
+I. A las dos terceras partes de los frutos industriales que haga producir al bien poseído, perteneciendo la otra tercera parte al propietario, si reivindica el bien antes de que se prescriba;
 
-A que se le abonen los gastos necesarios y a retirar las mejoras útiles si es dable separarlas sin detrimento del bien mejorado.
+II. A que se le abonen los gastos necesarios y a retirar las mejoras útiles si es dable separarlas sin detrimento del bien mejorado.
 
 ###### Artículo 1805.
 
@@ -10125,9 +10182,9 @@ El poseedor a que se refiere el artículo anterior no tiene derecho a los frutos
 
 El que posee por menos de un año, a título traslativo de dominio y con mala fe, siempre que no haya obtenido la posesión por un medio delictuoso, está obligado:
 
-A restituir los frutos percibidos;
+I. A restituir los frutos percibidos;
 
-A responder de la pérdida o deterioro del bien sobrevenidos por su culpa o por caso fortuito o fuerza mayor, a no ser que pruebe que estos se habrían causado aunque el bien hubiere estado poseído por su dueño; pero no responde de la pérdida y del deterioro sobrevenidos natural e inevitablemente por el solo transcurso del tiempo.
+II. A responder de la pérdida o deterioro del bien sobrevenidos por su culpa o por caso fortuito o fuerza mayor, a no ser que pruebe que estos se habrían causado aunque el bien hubiere estado poseído por su dueño; pero no responde de la pérdida y del deterioro sobrevenidos natural e inevitablemente por el solo transcurso del tiempo.
 
 ###### Artículo 1807.
 
@@ -10189,19 +10246,19 @@ Posesión pública es la que se disfruta de manera que pueda ser conocida por to
 
 La posesión de los bienes se pierde:
 
-Por abandono;
+I. Por abandono;
 
-Por cesión a título oneroso o gratuito;
+II. Por cesión a título oneroso o gratuito;
 
-Por la destrucción o pérdida del bien o por quedar éste fuera del comercio;
+III. Por la destrucción o pérdida del bien o por quedar éste fuera del comercio;
 
-Por resolución judicial;
+IV. Por resolución judicial;
 
-Por despojo, si la posesión del despojado dura más de un año;
+V. Por despojo, si la posesión del despojado dura más de un año;
 
-Por reivindicación del propietario;
+VI. Por reivindicación del propietario;
 
-Por expropiación por causa de utilidad pública.
+VII. Por expropiación por causa de utilidad pública.
 
 ###### Artículo 1822.
 
@@ -10265,9 +10322,9 @@ Las personas jurídicas de orden público se considerarán como particulares tan
 
 La posesión apta para usucapir debe ser:
 
-En concepto de propietario; y
+I. En concepto de propietario; y
 
-Pacífica, continua y pública.
+II. Pacífica, continua y pública.
 
 ###### Artículo 1837.
 
@@ -10307,25 +10364,25 @@ Los incapacitados a que se refiere el artículo anterior tendrán derecho de exi
 
 La usucapión no puede comenzar ni correr:
 
-Entre ascendientes y descendientes, durante la patria potestad, respecto de los bienes a que los segundos tengan derecho conforme a la ley;
+I. Entre ascendientes y descendientes, durante la patria potestad, respecto de los bienes a que los segundos tengan derecho conforme a la ley;
 
-Entre las personas que vivan como marido y esposa sin estar casados y sin que exista algún impedimento que impida el matrimonio entre ellas (sic);
+II. Entre las personas que vivan como marido y esposa sin estar casados y sin que exista algún impedimento que impida el matrimonio entre ellas (sic);
 
-Entre los incapacitados y sus tutores mientras dure la tutela;
+III. Entre los incapacitados y sus tutores mientras dure la tutela;
 
-Entre copropietarios o coposeedores respecto del bien común;
-
-*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2019*
-
-Contra quienes se encuentren fuera del Estado en servicio público;
+IV. Entre copropietarios o coposeedores respecto del bien común;
 
 *REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2019*
 
-Contra los militares en servicio activo, en tiempo de guerra, y
+V. Contra quienes se encuentren fuera del Estado en servicio público;
+
+*REFORMADA, P.O. 13 DE SEPTIEMBRE DE 2019*
+
+VI. Contra los militares en servicio activo, en tiempo de guerra, y
 
 *ADICIONADA, P.O. 13 DE SEPTIEMBRE DE 2019*
 
-Contra bienes patrimoniales del Estado, ya sean de dominio público o privado en términos de la Ley del Patrimonio del Estado de Quintana Roo.
+VII. Contra bienes patrimoniales del Estado, ya sean de dominio público o privado en términos de la Ley del Patrimonio del Estado de Quintana Roo.
 
 ###### Artículo 1846.
 
@@ -10333,9 +10390,9 @@ La usucapión se interrumpe:
 
 II (sic).- Si el poseedor es privado de la posesión del bien o del goce del derecho por más de un año;
 
-Por demanda judicial presentada en tiempo o cualquier otro género de interpelación o de requerimiento legalmente hechos al poseedor. Se considerará la prescripción como no interrumpida si el actor desistiese del requerimiento, de la interpelación o de la demanda, o fuese ésta desestimada; y
+II. Por demanda judicial presentada en tiempo o cualquier otro género de interpelación o de requerimiento legalmente hechos al poseedor. Se considerará la prescripción como no interrumpida si el actor desistiese del requerimiento, de la interpelación o de la demanda, o fuese ésta desestimada; y
 
-Porque la persona a cuyo favor corre la usucapión reconozca expresamente, de palabra o por escrito, o tácitamente por hechos indubitables, el derecho de la persona contra quien prescribe.
+III. Porque la persona a cuyo favor corre la usucapión reconozca expresamente, de palabra o por escrito, o tácitamente por hechos indubitables, el derecho de la persona contra quien prescribe.
 
 ###### Artículo 1847.
 
@@ -10371,25 +10428,25 @@ La sentencia ejecutoria que declare procedente la acción a que se refiere el ar
 
 Quien haya poseído bienes inmuebles por el tiempo y con las condiciones exigidas para usucapirlos, y no tenga título de propiedad o teniéndolo no sea inscribible por defectuoso, si no está en el caso de deducir la acción que le concede el artículo anterior, por no estar inscrita en el Registro la propiedad de los bienes en favor de persona alguna, podrá demostrar ante el Juez competente que ha tenido esa posesión. El procedimiento se seguirá en la siguiente forma:
 
-El interesado acompañará a su solicitud el Certificado del Registro Público que demuestre que el bien o bienes de que se trata no están inscritos;
+I. El interesado acompañará a su solicitud el Certificado del Registro Público que demuestre que el bien o bienes de que se trata no están inscritos;
 
-En la solicitud se mencionará con toda especificación:
+II. En la solicitud se mencionará con toda especificación:
 
-El origen de la posesión;
+a) El origen de la posesión;
 
-El nombre de la persona de quien en su caso la obtuviere el peticionario y el del causahabiente de aquélla si fuere conocido;
+b) El nombre de la persona de quien en su caso la obtuviere el peticionario y el del causahabiente de aquélla si fuere conocido;
 
-El nombre y domicilio de cada uno de los colindantes; y
+c) El nombre y domicilio de cada uno de los colindantes; y
 
-La ubicación, medidas y colindancias del predio o predios de que se trate.
+d) La ubicación, medidas y colindancias del predio o predios de que se trate.
 
-Se convocará a las personas que puedan considerarse afectadas, mediante edictos que se publicarán por tres veces consecutivas, de siete en siete días en el Periódico Oficial del Estado, y en el de mayor circulación en la entidad, y los edictos se fijarán, además, en los lugares públicos de la ubicación de los bienes;
+III. Se convocará a las personas que puedan considerarse afectadas, mediante edictos que se publicarán por tres veces consecutivas, de siete en siete días en el Periódico Oficial del Estado, y en el de mayor circulación en la entidad, y los edictos se fijarán, además, en los lugares públicos de la ubicación de los bienes;
 
-A quienes comparezcan respondiendo a la convocatoria a que se refiere la fracción anterior, se les entregará sendas copias de la solicitud del peticionario y de los anexos presentados con ella, para que la contesten dentro del término de ley. Para el mismo fin, se correrá traslado, terminadas las publicaciones, al agente del Ministerio Público adscrito, al registrador de la propiedad y a los colindantes y, en su caso, a la persona de quien el interesado dijo haber obtenido la posesión o a su causahabiente si fuere conocido;
+IV. A quienes comparezcan respondiendo a la convocatoria a que se refiere la fracción anterior, se les entregará sendas copias de la solicitud del peticionario y de los anexos presentados con ella, para que la contesten dentro del término de ley. Para el mismo fin, se correrá traslado, terminadas las publicaciones, al agente del Ministerio Público adscrito, al registrador de la propiedad y a los colindantes y, en su caso, a la persona de quien el interesado dijo haber obtenido la posesión o a su causahabiente si fuere conocido;
 
-Los testigos que deben declarar en la información serán tres, que necesariamente tengan su domicilio en el lugar de ubicación del inmueble objeto del juicio; y
+V. Los testigos que deben declarar en la información serán tres, que necesariamente tengan su domicilio en el lugar de ubicación del inmueble objeto del juicio; y
 
-Los términos y recursos para este juicio serán los del juicio ordinario.
+VI. Los términos y recursos para este juicio serán los del juicio ordinario.
 
 ### Título CUARTO · De la propiedad
 
@@ -10495,19 +10552,19 @@ El propietario de un edificio está obligado a construir sus tejados y azoteas d
 
 Se reconocen, enunciativamente, como medios de adquirir la propiedad:
 
-La ocupación;
+I. La ocupación;
 
-La adquisición de frutos y productos;
+II. La adquisición de frutos y productos;
 
-La accesión;
+III. La accesión;
 
-La donación por acto unilateral de voluntad;
+IV. La donación por acto unilateral de voluntad;
 
-La herencia;
+V. La herencia;
 
-La usucapión; y
+VI. La usucapión; y
 
-Los contratos traslativos de dominio.
+VII. Los contratos traslativos de dominio.
 
 ###### Artículo 1879.
 
@@ -10681,9 +10738,9 @@ El propietario de un predio que sólo con muy costosos trabajos pueda proveerse 
 
 La propiedad de los bienes da derecho:
 
-A adquirir lo que a éstos se una o incorpore natural o artificialmente. Este derecho se llama de accesión.
+I. A adquirir lo que a éstos se una o incorpore natural o artificialmente. Este derecho se llama de accesión.
 
-A adquirir los frutos naturales, industriales o civiles producidos por tales bienes.
+II. A adquirir los frutos naturales, industriales o civiles producidos por tales bienes.
 
 ###### Artículo 1920.
 
@@ -10765,9 +10822,9 @@ Se entiende que hay mala fe por parte del dueño del terreno, cuando a su vista,
 
 Si los materiales, plantas o semillas pertenecen a un tercero que no ha procedido de mala fe, el dueño del terreno es responsable subsidiariamente frente al tercero por el valor de aquellos objetos, siempre que concurran las dos circunstancias siguientes:
 
-Que el que de mala fe empleó los materiales, plantas o semillas, no tenga bienes con que responder de su valor;
+I. Que el que de mala fe empleó los materiales, plantas o semillas, no tenga bienes con que responder de su valor;
 
-Que lo edificado, plantado o sembrado aproveche al dueño.
+II. Que lo edificado, plantado o sembrado aproveche al dueño.
 
 ###### Artículo 1940.
 
@@ -10939,11 +10996,11 @@ Cuando haya constancia que demuestre quién fabricó la pared que divide dos pre
 
 Se presume que hay copropiedad mientras no haya signo exterior que demuestre lo contrario:
 
-En las paredes divisorias de los edificios contiguos, hasta el punto de elevación;
+I. En las paredes divisorias de los edificios contiguos, hasta el punto de elevación;
 
-En las paredes divisorias de los jardines o corrales, situadas en poblado o en el campo;
+II. En las paredes divisorias de los jardines o corrales, situadas en poblado o en el campo;
 
-En las cercas, vallados y setos vivos que dividan los predios rústicos.
+III. En las cercas, vallados y setos vivos que dividan los predios rústicos.
 
 Si las construcciones no tienen una misma altura, sólo hay presunción de copropiedad hasta la altura de la construcción menos elevada.
 
@@ -10951,21 +11008,21 @@ Si las construcciones no tienen una misma altura, sólo hay presunción de copro
 
 Hay signo contrario a la copropiedad:
 
-Cuando hay ventanas o huecos abiertos en la pared divisoria de los edificios;
+I. Cuando hay ventanas o huecos abiertos en la pared divisoria de los edificios;
 
-Cuando conocidamente toda la pared, vallado, cerca o seto están construidos sobre el terreno de una de las fincas y no por mitad entre una y otra de las dos contiguas;
+II. Cuando conocidamente toda la pared, vallado, cerca o seto están construidos sobre el terreno de una de las fincas y no por mitad entre una y otra de las dos contiguas;
 
-Cuando la pared soporte las cargas y carreras, pasos y armaduras de una de las posesiones y no de la contigua;
+III. Cuando la pared soporte las cargas y carreras, pasos y armaduras de una de las posesiones y no de la contigua;
 
-Cuando la pared divisoria entre patios, jardines y otras heredades esté construida de modo que la albardilla caiga hacia una sola de las propiedades.
+IV. Cuando la pared divisoria entre patios, jardines y otras heredades esté construida de modo que la albardilla caiga hacia una sola de las propiedades.
 
-Cuando la pared divisoria construida de mampostería presenta piedras llamadas pasaderas, que de distancia en distancia salen fuera de la superficie sólo por un lado de la pared y no por el otro;
+V. Cuando la pared divisoria construida de mampostería presenta piedras llamadas pasaderas, que de distancia en distancia salen fuera de la superficie sólo por un lado de la pared y no por el otro;
 
-Cuando la pared fuere divisoria entre un edificio del cual forme parte, y un jardín, campo, corral o sitio sin edificio;
+VI. Cuando la pared fuere divisoria entre un edificio del cual forme parte, y un jardín, campo, corral o sitio sin edificio;
 
-Cuando una heredad se halle cerrada o defendida por vallados, cercas o setos vivos y las contiguas no lo estén;
+VII. Cuando una heredad se halle cerrada o defendida por vallados, cercas o setos vivos y las contiguas no lo estén;
 
-Cuando la cerca que encierra completamente una heredad es de distinta especie de la que tiene la vecina en sus lados contiguos a la primera.
+VIII. Cuando la cerca que encierra completamente una heredad es de distinta especie de la que tiene la vecina en sus lados contiguos a la primera.
 
 En general, se presume que en los casos señalados en este artículo la propiedad de las paredes, cercas, vallados o setos pertenecen exclusivamente al dueño de la finca o heredad que tiene a su favor dichos signos exteriores.
 
@@ -11045,13 +11102,13 @@ Si varios propietarios del bien indiviso quisieren hacer uso del derecho del tan
 
 La copropiedad cesa:
 
-Por división del bien común;
+I. Por división del bien común;
 
-Por destrucción o pérdida de él;
+II. Por destrucción o pérdida de él;
 
-Por su enajenación; y
+III. Por su enajenación; y
 
-Por la consolidación o reunión de todas las cuotas en un sólo copropietario.
+IV. Por la consolidación o reunión de todas las cuotas en un sólo copropietario.
 
 ###### Artículo 2002.
 
@@ -11425,9 +11482,9 @@ El usufructuario goza del derecho del tanto, tanto para la constitución de un n
 
 El usufructuario, antes de entrar en el goce de los bienes, está obligado:
 
-A formar a sus expensas, con citación del dueño, un inventario de todos ellos, haciendo tasar los muebles y constar el estado en que se hallen los inmuebles;
+I. A formar a sus expensas, con citación del dueño, un inventario de todos ellos, haciendo tasar los muebles y constar el estado en que se hallen los inmuebles;
 
-A garantizar, por cualquiera de los medios legales, que disfrutará de los bienes con moderación y que los restituirá al propietario con sus accesiones al extinguirse el usufructo, no empeorados ni deteriorados por su culpa o negligencia.
+II. A garantizar, por cualquiera de los medios legales, que disfrutará de los bienes con moderación y que los restituirá al propietario con sus accesiones al extinguirse el usufructo, no empeorados ni deteriorados por su culpa o negligencia.
 
 ###### Artículo 2087.
 
@@ -11585,23 +11642,23 @@ Si el usufructuario se negare a hacer la anticipación, el nudo propietario podr
 
 El usufructo se extingue:
 
-Por muerte del usufructuario;
+I. Por muerte del usufructuario;
 
-Por vencimiento del plazo por el cual se constituyó, a menos que el usufructuario muera antes, pues el derecho no se transmite a sus herederos;
+II. Por vencimiento del plazo por el cual se constituyó, a menos que el usufructuario muera antes, pues el derecho no se transmite a sus herederos;
 
-Por cumplirse la condición impuesta en el título constitutivo para la cesación de este derecho;
+III. Por cumplirse la condición impuesta en el título constitutivo para la cesación de este derecho;
 
-Por la reunión del usufructo y de la nuda propiedad en una misma persona; más si la reunión se verifica en un solo bien o parte de lo usufructuado, en lo demás subsistirá el usufructo;
+IV. Por la reunión del usufructo y de la nuda propiedad en una misma persona; más si la reunión se verifica en un solo bien o parte de lo usufructuado, en lo demás subsistirá el usufructo;
 
-Por prescripción, conforme a lo prevenido respecto de los derechos reales;
+V. Por prescripción, conforme a lo prevenido respecto de los derechos reales;
 
-Por la renuncia expresa del usufructuario, salvo lo dispuesto respecto de las renuncias hechas en fraude de los acreedores;
+VI. Por la renuncia expresa del usufructuario, salvo lo dispuesto respecto de las renuncias hechas en fraude de los acreedores;
 
-Por la pérdida total del bien que era objeto del usufructo. Si la destrucción no es total, el derecho continúa sobre lo que del bien haya quedado;
+VII. Por la pérdida total del bien que era objeto del usufructo. Si la destrucción no es total, el derecho continúa sobre lo que del bien haya quedado;
 
-Por la cesación del derecho del que constituyó el usufructo, cuando teniendo un dominio revocable, llega el caso de la revocación;
+VIII. Por la cesación del derecho del que constituyó el usufructo, cuando teniendo un dominio revocable, llega el caso de la revocación;
 
-Por no otorgar la garantía de ley el usufructuario a título gratuito, si el dueño no lo ha eximido de esa obligación.
+IX. Por no otorgar la garantía de ley el usufructuario a título gratuito, si el dueño no lo ha eximido de esa obligación.
 
 ###### Artículo 2120.
 
@@ -11797,15 +11854,15 @@ El que sin dicho permiso previo pasare el agua o la derramare sobre el camino, q
 
 El que pretenda usar el derecho consignado en el artículo 2157 debe previamente:
 
-Justificar que puede disponer del agua que pretende conducir;
+I. Justificar que puede disponer del agua que pretende conducir;
 
-Acreditar que el paso que solicita es el más conveniente para el uso a que destina el agua;
+II. Acreditar que el paso que solicita es el más conveniente para el uso a que destina el agua;
 
-Acreditar que dicho paso es el menos oneroso para los predios por donde debe pasar el agua;
+III. Acreditar que dicho paso es el menos oneroso para los predios por donde debe pasar el agua;
 
-Pagar el valor del terreno que ha de ocupar el canal, según estimación de peritos, y un diez por ciento más;
+IV. Pagar el valor del terreno que ha de ocupar el canal, según estimación de peritos, y un diez por ciento más;
 
-Resarcir los daños inmediatos, con inclusión del que resulte por dividirse en dos o más partes del predio sirviente, y de cualquier otro deterioro.
+V. Resarcir los daños inmediatos, con inclusión del que resulte por dividirse en dos o más partes del predio sirviente, y de cualquier otro deterioro.
 
 ###### Artículo 2164.
 
@@ -11979,31 +12036,31 @@ Cualquiera duda sobre el uso y extensión de la servidumbre se decidirá en el s
 
 Las servidumbres voluntarias se extinguen:
 
-Por reunirse en una misma persona la propiedad de ambos predios, el dominante y el sirviente, y no reviven por una nueva separación, salvo lo dispuesto en el artículo 2190; pero si el acto de reunión era resoluble por su naturaleza y llega el caso de la resolución, renacen las servidumbres como estaban antes de la reunión;
+I. Por reunirse en una misma persona la propiedad de ambos predios, el dominante y el sirviente, y no reviven por una nueva separación, salvo lo dispuesto en el artículo 2190; pero si el acto de reunión era resoluble por su naturaleza y llega el caso de la resolución, renacen las servidumbres como estaban antes de la reunión;
 
-Por vencimiento del plazo o la realización de la condición a que estén sujetas;
+II. Por vencimiento del plazo o la realización de la condición a que estén sujetas;
 
-Por el no uso.
+III. Por el no uso.
 
 Cuando la servidumbre fuere continua y aparente, por el no uso de tres años contados desde el día en que dejó de existir el signo aparente de la servidumbre.
 
 Cuando fuere discontinua o no aparente, por el no uso de cinco años contados desde el día en que dejó de usarse por haber ejecutado el dueño del fundo sirviente acto contrario a la servidumbre, o por haber prohibido que se usare de ella. Si no hubo acto contrario o prohibición, aunque no se haya usado de la servidumbre, o si hubo tales actos, pero continúa el uso, no corre el tiempo de la prescripción;
 
-Cuando los predios llegaran sin culpa del dueño del predio sirviente a tal estado que no pueda usarse de la servidumbre. Si en lo sucesivo los predios se restablecieren de manera que pueda usarse la servidumbre, revivirá ésta, a no ser que desde el día en que pudo volverse a usar haya transcurrido el tiempo suficiente para la prescripción;
+IV. Cuando los predios llegaran sin culpa del dueño del predio sirviente a tal estado que no pueda usarse de la servidumbre. Si en lo sucesivo los predios se restablecieren de manera que pueda usarse la servidumbre, revivirá ésta, a no ser que desde el día en que pudo volverse a usar haya transcurrido el tiempo suficiente para la prescripción;
 
-Por la remisión gratuita u onerosa hecha por el dueño del predio dominante;
+V. Por la remisión gratuita u onerosa hecha por el dueño del predio dominante;
 
-Cuando constituida en virtud de un derecho revocable, sobreviene la circunstancia que debe poner término a éste.
+VI. Cuando constituida en virtud de un derecho revocable, sobreviene la circunstancia que debe poner término a éste.
 
 ###### Artículo 2203.
 
 Las servidumbres legales se extinguen por las mismas causas que las voluntarias, pero con las siguientes limitaciones:
 
-El plazo para la extinción por el no uso será de cinco años, y siempre que quien la disfrutaba haya adquirido, por distinto lugar, otra servidumbre de la misma naturaleza;
+I. El plazo para la extinción por el no uso será de cinco años, y siempre que quien la disfrutaba haya adquirido, por distinto lugar, otra servidumbre de la misma naturaleza;
 
-La remisión de la servidumbre de desagüe sólo será válida cuando no se oponga a los reglamentos respectivos; y
+II. La remisión de la servidumbre de desagüe sólo será válida cuando no se oponga a los reglamentos respectivos; y
 
-Ni por convenio, que en todo caso será celebrado por el ayuntamiento en representación de la respectiva comunidad, ni por renuncia o remisión, podrá extinguirse ninguna servidumbre legal si su uso es público o comunal y no se le sustituye por otra que preste el mismo servicio.
+III. Ni por convenio, que en todo caso será celebrado por el ayuntamiento en representación de la respectiva comunidad, ni por renuncia o remisión, podrá extinguirse ninguna servidumbre legal si su uso es público o comunal y no se le sustituye por otra que preste el mismo servicio.
 
 ###### Artículo 2204.
 
@@ -12107,13 +12164,13 @@ La ley, por su simple ministerio, tampoco podrá producir consecuencias de derec
 
 La prestación de dar puede consistir:
 
-En la traslación del dominio del bien cierto;
+I. En la traslación del dominio del bien cierto;
 
-En la enajenación temporal del uso o goce de bien cierto;
+II. En la enajenación temporal del uso o goce de bien cierto;
 
-En la restitución de bien ajeno; o,
+III. En la restitución de bien ajeno; o,
 
-En el pago de bien debido.
+IV. En el pago de bien debido.
 
 ###### Artículo 2226.
 
@@ -12139,13 +12196,13 @@ En las enajenaciones de alguna especie indeterminada, la propiedad no se transfe
 
 En los casos en que la obligación de dar un bien cierto importe la traslación de la propiedad de ese bien, y se pierda o deteriore en poder del deudor, por culpa de éste o por culpa del acreedor, se observarán las reglas siguientes:
 
-Si la pérdida fue por culpa del deudor, éste responderá al acreedor por el valor del bien y por los daños y perjuicios;
+I. Si la pérdida fue por culpa del deudor, éste responderá al acreedor por el valor del bien y por los daños y perjuicios;
 
-Si el bien se deteriorare por culpa del deudor, el acreedor puede optar por la rescisión del contrato y el pago de daños y perjuicios, o por recibir el bien en el estado en que se encuentre y exigir la reducción del precio y el pago de daños y perjuicios.
+II. Si el bien se deteriorare por culpa del deudor, el acreedor puede optar por la rescisión del contrato y el pago de daños y perjuicios, o por recibir el bien en el estado en que se encuentre y exigir la reducción del precio y el pago de daños y perjuicios.
 
-Si el bien se perdiere por culpa del acreedor, el deudor queda libre de la obligación; y
+III. Si el bien se perdiere por culpa del acreedor, el deudor queda libre de la obligación; y
 
-Si se deteriorare por culpa del acreedor, éste tiene obligación de recibir el bien en el estado en que se halle.
+IV. Si se deteriorare por culpa del acreedor, éste tiene obligación de recibir el bien en el estado en que se halle.
 
 ###### Artículo 2231.
 
@@ -12163,9 +12220,9 @@ El deudor de un bien perdido o deteriorado sin culpa suya, está obligado a cede
 
 La pérdida del bien puede verificarse:
 
-Pereciendo el bien o quedando fuera del comercio;
+I. Pereciendo el bien o quedando fuera del comercio;
 
-Desapareciendo de modo que no se tengan noticias de él o aunque se tenga alguna, el bien no se pueda recobrar.
+II. Desapareciendo de modo que no se tengan noticias de él o aunque se tenga alguna, el bien no se pueda recobrar.
 
 ###### Artículo 2235.
 
@@ -12175,13 +12232,13 @@ Cuando la obligación de dar tenga por objeto un bien designado sólo por su gé
 
 En los casos de enajenación con reserva de la posesión, el uso o el goce del bien hasta cierto tiempo, se observarán las reglas siguientes:
 
-Si hay convenio expreso, se estará a lo estipulado;
+I. Si hay convenio expreso, se estará a lo estipulado;
 
-Si la pérdida fuere por culpa de alguno de los contratantes, el importe será de la responsabilidad de éste;
+II. Si la pérdida fuere por culpa de alguno de los contratantes, el importe será de la responsabilidad de éste;
 
-A falta de convenio o de culpa, cada interesado sufrirá la pérdida que le corresponda, en todo, si el bien perece totalmente, o en parte, si la pérdida fuere solamente parcial.
+III. A falta de convenio o de culpa, cada interesado sufrirá la pérdida que le corresponda, en todo, si el bien perece totalmente, o en parte, si la pérdida fuere solamente parcial.
 
-En el caso de la fracción que precede, si la pérdida fuere parcial y las partes no se convinieren en la disminución de sus respectivos derechos, se nombrarán peritos que la determinen.
+IV. En el caso de la fracción que precede, si la pérdida fuere parcial y las partes no se convinieren en la disminución de sus respectivos derechos, se nombrarán peritos que la determinen.
 
 ###### Artículo 2237.
 
@@ -12203,13 +12260,13 @@ Los jueces y tribunales tendrán en cuenta lo dispuesto en los dos artículos qu
 
 Si fueren varios los obligados a prestar el mismo bien, cada uno de ellos incurrirá en responsabilidad, proporcionalmente a sus porciones, salvo en los siguientes casos:
 
-Cuando cada uno de ellos se hubiere obligado solidariamente;
+I. Cuando cada uno de ellos se hubiere obligado solidariamente;
 
-Cuando la prestación consistiere en bien cierto y determinado que se encuentre en poder de uno de ellos, o cuando dependa de hecho que sólo uno de los obligados pueda prestar;
+II. Cuando la prestación consistiere en bien cierto y determinado que se encuentre en poder de uno de ellos, o cuando dependa de hecho que sólo uno de los obligados pueda prestar;
 
-Cuando la obligación sea indivisible; y
+III. Cuando la obligación sea indivisible; y
 
-Cuando por contrato se haya establecido otra regla.
+IV. Cuando por contrato se haya establecido otra regla.
 
 ##### Sección CUARTA · De la imputación del riesgo
 
@@ -12453,9 +12510,9 @@ Cuando se siga un juicio de rescisión de contrato por falta de pago de pensione
 
 El que incumple una obligación de hacer, bien dejando de prestar el hecho a que se obligó, bien no prestándolo conforme a lo convenido, será responsable de los daños y perjuicios que cause, en los términos siguientes:
 
-Si la obligación fuere a plazo, comenzará la responsabilidad al vencimiento de éste;
+I. Si la obligación fuere a plazo, comenzará la responsabilidad al vencimiento de éste;
 
-Si la obligación no dependiere de plazo cierto, se observará lo dispuesto en la parte final del párrafo segundo del artículo 2270.
+II. Si la obligación no dependiere de plazo cierto, se observará lo dispuesto en la parte final del párrafo segundo del artículo 2270.
 
 ###### Artículo 2294.
 
@@ -12487,13 +12544,13 @@ Daño material es el que se causa en los términos del artículo 123, y daño mo
 
 Estarán sujetos a la reparación del daño moral de acuerdo a lo establecido por este ordenamiento y, por lo tanto, las conductas descritas se considerarán como hechos ilícitos:
 
-El que comunique a una o más personas la imputación que se hace a otra persona física o moral, de un hecho cierto o falso, determinado o indeterminado, que pueda causarle deshonra, descrédito, perjuicio, o exponerlo al desprecio de alguien;
+I. El que comunique a una o más personas la imputación que se hace a otra persona física o moral, de un hecho cierto o falso, determinado o indeterminado, que pueda causarle deshonra, descrédito, perjuicio, o exponerlo al desprecio de alguien;
 
-El que impute a otro un hecho determinado y calificado como delito por la ley, si este hecho es falso, o es inocente la persona a quien se imputa;
+II. El que impute a otro un hecho determinado y calificado como delito por la ley, si este hecho es falso, o es inocente la persona a quien se imputa;
 
-El que presente denuncias o querellas calumniosas, entendiéndose por tales aquéllas en que su autor imputa un delito a una persona determinada, sabiendo que ésta es inocente o que aquél no se ha cometido; y
+III. El que presente denuncias o querellas calumniosas, entendiéndose por tales aquéllas en que su autor imputa un delito a una persona determinada, sabiendo que ésta es inocente o que aquél no se ha cometido; y
 
-Al que ofenda al honor, ataque la vida privada o la imagen propia de una persona.
+IV. Al que ofenda al honor, ataque la vida privada o la imagen propia de una persona.
 
 *ADICIONADO, P.O. 18 DE ABRIL DE 2007*
 
@@ -12597,23 +12654,23 @@ El fallo judicial impone al que enajena la obligación de indemnizar, en los té
 
 Si el que enajenó hubiere procedido de buena fe, estará obligado a entregar al que sufrió la evicción:
 
-El precio íntegro que recibió por el bien;
+I. El precio íntegro que recibió por el bien;
 
-Los gastos causados en el contrato, si fueren satisfechos por el adquirente;
+II. Los gastos causados en el contrato, si fueren satisfechos por el adquirente;
 
-Los causados en el pleito de evicción y en el de saneamiento;
+III. Los causados en el pleito de evicción y en el de saneamiento;
 
-El valor de las mejoras útiles y necesarias, siempre que en la sentencia no se determine que el vencedor satisfaga su importe.
+IV. El valor de las mejoras útiles y necesarias, siempre que en la sentencia no se determine que el vencedor satisfaga su importe.
 
 ###### Artículo 2320.
 
 Si el que enajena hubiere procedido de mala fe tendrá las obligaciones que expresa el artículo anterior, con las agravaciones siguientes:
 
-Devolverá, a elección del adquirente, el precio que el bien tenía al tiempo de la adquisición, o el que tenga al tiempo en que sufra la evicción;
+I. Devolverá, a elección del adquirente, el precio que el bien tenía al tiempo de la adquisición, o el que tenga al tiempo en que sufra la evicción;
 
-Satisfará el adquirente el importe de las mejoras voluntarias y de mero placer que haya hecho en el bien;
+II. Satisfará el adquirente el importe de las mejoras voluntarias y de mero placer que haya hecho en el bien;
 
-Pagará los daños y perjuicios.
+III. Pagará los daños y perjuicios.
 
 ###### Artículo 2321.
 
@@ -12661,19 +12718,19 @@ Las acciones de rescisión y de indemnización a que se refiere este artículo p
 
 El enajenante no responde por la evicción:
 
-Si así se hubiere convenido;
+I. Si así se hubiere convenido;
 
-En el caso de haberla renunciado el adquirente;
+II. En el caso de haberla renunciado el adquirente;
 
-Si conociendo el adquirente el derecho del que entabla la evicción, lo hubiere ocultado dolosamente al enajenante;
+III. Si conociendo el adquirente el derecho del que entabla la evicción, lo hubiere ocultado dolosamente al enajenante;
 
-Si la evicción procede de una causa posterior al acto de enajenación, no imputable al que enajena, o de hecho del que adquiere, ya sea anterior o posterior al mismo acto;
+IV. Si la evicción procede de una causa posterior al acto de enajenación, no imputable al que enajena, o de hecho del que adquiere, ya sea anterior o posterior al mismo acto;
 
-Si el adquirente no denuncia el pleito de evicción al enajenante;
+V. Si el adquirente no denuncia el pleito de evicción al enajenante;
 
-Si el adquirente y el que reclama transigen o comprometen el negocio en árbitros, sin consentimiento del que enajenó;
+VI. Si el adquirente y el que reclama transigen o comprometen el negocio en árbitros, sin consentimiento del que enajenó;
 
-Si la evicción tuvo lugar por culpa del adquirente.
+VII. Si la evicción tuvo lugar por culpa del adquirente.
 
 ###### Artículo 2331.
 
@@ -12851,17 +12908,17 @@ Son aplicables, en lo conducente, a las obligaciones sujetas a término, a condi
 
 La subrogación personal, que es la subrogación por autonomasia, se verifica por ministerio de la ley y sin necesidad de declaración alguna de los interesados:
 
-Cuando el que es acreedor paga a otro acreedor preferente, en la inteligencia de que si quien ha concertado hacer este pago no es el acreedor que se encuentra, en la progresión del rango, inmediatamente después del acreedor a quien se desea pagar, se le dará conocimiento al acreedor preferente en dicha progresión y en su caso y por su orden a todos los que figuren antes del que desea pagar, para que, si lo desean, hagan uso del derecho del tanto. Se aplicará al respecto y en lo conducente, el artículo 1999;
+I. Cuando el que es acreedor paga a otro acreedor preferente, en la inteligencia de que si quien ha concertado hacer este pago no es el acreedor que se encuentra, en la progresión del rango, inmediatamente después del acreedor a quien se desea pagar, se le dará conocimiento al acreedor preferente en dicha progresión y en su caso y por su orden a todos los que figuren antes del que desea pagar, para que, si lo desean, hagan uso del derecho del tanto. Se aplicará al respecto y en lo conducente, el artículo 1999;
 
-Cuando el que paga tiene interés jurídico en el cumplimiento de la obligación;
+II. Cuando el que paga tiene interés jurídico en el cumplimiento de la obligación;
 
-Cuando careciendo el que paga de dicho interés, el deudor no se opone a que aquél haga el pago porque lo consienta expresa o tácitamente o porque lo ignore. Si se opone, el caso quedará encuadrado dentro de lo dispuesto por el artículo 2261;
+III. Cuando careciendo el que paga de dicho interés, el deudor no se opone a que aquél haga el pago porque lo consienta expresa o tácitamente o porque lo ignore. Si se opone, el caso quedará encuadrado dentro de lo dispuesto por el artículo 2261;
 
-Cuando un heredero paga con sus bienes propios alguna deuda de la herencia;
+IV. Cuando un heredero paga con sus bienes propios alguna deuda de la herencia;
 
-Cuando el que adquiere un inmueble paga a un acreedor que tiene sobre él un crédito hipotecario anterior a la adquisición; y
+V. Cuando el que adquiere un inmueble paga a un acreedor que tiene sobre él un crédito hipotecario anterior a la adquisición; y
 
-En cualquier otro caso en que la ley expresamente establezca la subrogación.
+VI. En cualquier otro caso en que la ley expresamente establezca la subrogación.
 
 ###### Artículo 2369.
 
@@ -12929,11 +12986,11 @@ Los créditos civiles se transmiten por endoso, los que sean a la orden; por su 
 
 La cesión de créditos civiles que no sean a la orden o al portador, no producirá efectos contra tercero, sino desde que su fecha deba tenerse por cierta, conforme a las reglas siguientes:
 
-Si tiene por objeto un crédito que deba inscribirse, desde la fecha de su inscripción en el Registro Público de la Propiedad;
+I. Si tiene por objeto un crédito que deba inscribirse, desde la fecha de su inscripción en el Registro Público de la Propiedad;
 
-Si se hace en escritura pública, desde la fecha de su otorgamiento;
+II. Si se hace en escritura pública, desde la fecha de su otorgamiento;
 
-Si se trata de un documento privado, desde el día en que se incorpore o inscriba en un registro público; desde la muerte de cualquiera de los que lo firmaren, o desde la fecha en que se entregue a un funcionario público por razón de su oficio.
+III. Si se trata de un documento privado, desde el día en que se incorpore o inscriba en un registro público; desde la muerte de cualquiera de los que lo firmaren, o desde la fecha en que se entregue a un funcionario público por razón de su oficio.
 
 Estas mismas reglas se aplicarán a todo contrato o negocio jurídico acerca del cual haya necesidad de establecer en qué momento su fecha deba tenerse por cierta para que pueda producir efectos contra terceros.
 
@@ -13153,19 +13210,19 @@ Se llama deuda líquida aquella cuya cuantía se encuentra determinada o puede d
 
 La compensación no tendrá lugar:
 
-Si una de las partes la hubiere renunciado;
+I. Si una de las partes la hubiere renunciado;
 
-Si una de las deudas toma su origen en un fallo condenatorio por causa de despojo, pues entonces el que lo obtuvo a su favor deberá ser pagado, aunque el despojante le oponga la compensación;
+II. Si una de las deudas toma su origen en un fallo condenatorio por causa de despojo, pues entonces el que lo obtuvo a su favor deberá ser pagado, aunque el despojante le oponga la compensación;
 
-Si una de las deudas fuere por alimentos;
+III. Si una de las deudas fuere por alimentos;
 
-Si una de las deudas toma su origen de una renta vitalicia;
+IV. Si una de las deudas toma su origen de una renta vitalicia;
 
-Si una de las deudas procede de salario mínimo;
+V. Si una de las deudas procede de salario mínimo;
 
-Si la deuda fuere de bien que no puede ser compensado, ya sea por disposición de la ley o por el título de que procede, a no ser que ambas deudas fueren igualmente privilegiadas; y
+VI. Si la deuda fuere de bien que no puede ser compensado, ya sea por disposición de la ley o por el título de que procede, a no ser que ambas deudas fueren igualmente privilegiadas; y
 
-Si la deuda fuere de bien puesto en depósito.
+VII. Si la deuda fuere de bien puesto en depósito.
 
 ###### Artículo 2430.
 
@@ -13199,11 +13256,11 @@ El deudor solidario no puede exigir compensación con la deuda del acreedor y su
 
 Si el crédito materia de la compensación ha sido cedido, hay que distinguir los tres siguientes casos:
 
-Si el deudor hubiere consentido la cesión, no podrá oponer al cesionario la compensación que podría oponer al cedente;
+I. Si el deudor hubiere consentido la cesión, no podrá oponer al cesionario la compensación que podría oponer al cedente;
 
-Si el acreedor dio conocimiento de la cesión al deudor, y éste no consintió en ella, podrá oponer al cesionario la compensación de los créditos que tuviere contra el cedente y que fueren anteriores a la cesión.
+II. Si el acreedor dio conocimiento de la cesión al deudor, y éste no consintió en ella, podrá oponer al cesionario la compensación de los créditos que tuviere contra el cedente y que fueren anteriores a la cesión.
 
-Si la cesión se realizare sin conocimiento del deudor, podrá éste oponer la compensación de los créditos anteriores a ella, y la de los posteriores, hasta la fecha en que hubiere tenido conocimiento de la cesión.
+III. Si la cesión se realizare sin conocimiento del deudor, podrá éste oponer la compensación de los créditos anteriores a ella, y la de los posteriores, hasta la fecha en que hubiere tenido conocimiento de la cesión.
 
 ###### Artículo 2438.
 
@@ -13323,13 +13380,13 @@ La obligación de dar alimentos es imprescriptible.
 
 Prescriben en un año:
 
-Los honorarios profesionales u otras retribuciones por la prestación de cualquier servicio. La prescripción comienza a correr desde la fecha en que dejaron de prestarse los servicios;
+I. Los honorarios profesionales u otras retribuciones por la prestación de cualquier servicio. La prescripción comienza a correr desde la fecha en que dejaron de prestarse los servicios;
 
-La acción del comerciante para cobrar el precio de objetos vendidos a personas que no fueren revendedoras. La prescripción corre desde el día en que fueren entregados los objetos, si la venta no se hizo a plazos;
+II. La acción del comerciante para cobrar el precio de objetos vendidos a personas que no fueren revendedoras. La prescripción corre desde el día en que fueren entregados los objetos, si la venta no se hizo a plazos;
 
-La acción de los dueños de hoteles y casas de huéspedes para cobrar el importe del hospedaje, y la de éstos y la de los fondistas para cobrar el precio de los alimentos que ministren. La prescripción corre desde el día en que debió ser pagado el hospedaje, o desde aquél en que se ministraron los alimentos;
+III. La acción de los dueños de hoteles y casas de huéspedes para cobrar el importe del hospedaje, y la de éstos y la de los fondistas para cobrar el precio de los alimentos que ministren. La prescripción corre desde el día en que debió ser pagado el hospedaje, o desde aquél en que se ministraron los alimentos;
 
-La responsabilidad civil proveniente de actos ilícitos que no constituyan delitos. La prescripción corre desde el día en que se verificaron los actos.
+IV. La responsabilidad civil proveniente de actos ilícitos que no constituyan delitos. La prescripción corre desde el día en que se verificaron los actos.
 
 ###### Artículo 2464.
 
@@ -13347,41 +13404,41 @@ Prescribe en dos años la obligación de rendir cuentas. En igual término presc
 
 La prescripción se suspende y, por tanto, no puede comenzar ni correr:
 
-Entre ascendientes y descendientes, durante la patria potestad;
+I. Entre ascendientes y descendientes, durante la patria potestad;
 
-Entre los incapacitados y sus tutores mientras dura la tutela;
+II. Entre los incapacitados y sus tutores mientras dura la tutela;
 
-Entre consortes mientras subsista, legalmente su unión matrimonial;
+III. Entre consortes mientras subsista, legalmente su unión matrimonial;
 
-Entre personas que no estando casados y sin que haya impedimento no dispensable para contraer matrimonio entre ellas, vivan como si lo estuvieren, mientras dure el estado aparente matrimonial;
+IV. Entre personas que no estando casados y sin que haya impedimento no dispensable para contraer matrimonio entre ellas, vivan como si lo estuvieren, mientras dure el estado aparente matrimonial;
 
-Entre copropietarios o coposeedores, respecto del bien común;
+V. Entre copropietarios o coposeedores, respecto del bien común;
 
-Entre los coherederos por los derechos que entre sí y con relación a la herencia tengan que reclamarse, mientras no se haga la partición definitiva;
+VI. Entre los coherederos por los derechos que entre sí y con relación a la herencia tengan que reclamarse, mientras no se haga la partición definitiva;
 
-Entre las personas cuyos bienes estén sometidos por la ley o por providencia del juez a la administración de otros y éstos, respecto de los actos y responsabilidades inherentes a la administración, mientras no se haya presentado y aprobado definitivamente la cuenta;
+VII. Entre las personas cuyos bienes estén sometidos por la ley o por providencia del juez a la administración de otros y éstos, respecto de los actos y responsabilidades inherentes a la administración, mientras no se haya presentado y aprobado definitivamente la cuenta;
 
-Entre las personas jurídicas y sus administradores mientras éstos estén en el cargo, por las acciones de responsabilidad contra ellos; y
+VIII. Entre las personas jurídicas y sus administradores mientras éstos estén en el cargo, por las acciones de responsabilidad contra ellos; y
 
-Entre el deudor que ha ocultado dolosamente la existencia de la deuda y el acreedor, mientras el dolo no haya sido descubierto.
+IX. Entre el deudor que ha ocultado dolosamente la existencia de la deuda y el acreedor, mientras el dolo no haya sido descubierto.
 
 ###### Artículo 2468.
 
 La prescripción tampoco puede comenzar ni correr:
 
-Contra los menores y mayores incapacitados mientras no tengan representante legal y por seis meses más siguientes al nombramiento del mismo, o a la cesación de la incapacidad;
+I. Contra los menores y mayores incapacitados mientras no tengan representante legal y por seis meses más siguientes al nombramiento del mismo, o a la cesación de la incapacidad;
 
-Contra quienes se encuentran en servicio público fuera del territorio del Estado; y
+II. Contra quienes se encuentran en servicio público fuera del territorio del Estado; y
 
-Contra los militares en servicio activo y civiles al servicio de las fuerzas armadas, en tiempo de guerra, tanto fuera como dentro del Estado.
+III. Contra los militares en servicio activo y civiles al servicio de las fuerzas armadas, en tiempo de guerra, tanto fuera como dentro del Estado.
 
 ###### Artículo 2469.
 
 La prescripción se interrumpe:
 
-Por la presentación de la demanda o por cualquier género de requerimiento o de interpelación hecha al deudor. Se considerará la prescripción como no interrumpida si el actor desistiese del requerimiento, de la interpelación o de la demanda, o fuese ésta desestimada; y
+I. Por la presentación de la demanda o por cualquier género de requerimiento o de interpelación hecha al deudor. Se considerará la prescripción como no interrumpida si el actor desistiese del requerimiento, de la interpelación o de la demanda, o fuese ésta desestimada; y
 
-Porque la persona a cuyo favor corre la prescripción reconozca expresamente, de palabra o por escrito, o tácitamente por hechos indudables, el derecho de la persona contra quien prescribe.
+II. Porque la persona a cuyo favor corre la prescripción reconozca expresamente, de palabra o por escrito, o tácitamente por hechos indudables, el derecho de la persona contra quien prescribe.
 
 Empezará a contarse el nuevo término de la prescripción, en caso de reconocimiento de las obligaciones, desde el día en que se haga; si se renueva el documento, desde la fecha del nuevo título, y si se hubiere prorrogado el plazo del cumplimiento de la obligación, desde el vencimiento del nuevo plazo, mejor dicho, de la prórroga.
 
@@ -13419,17 +13476,17 @@ En este ordenamiento también se designa como caduca a la institución jurídica
 
 La caducidad, contrariamente a la prescripción:
 
-Extingue derechos sin necesidad de declaración judicial;
+I. Extingue derechos sin necesidad de declaración judicial;
 
-Debe ser tomada en cuenta de oficio por el Juez, ya que la no caducidad es condición necesaria e imprescindible para el ejercicio de la acción;
+II. Debe ser tomada en cuenta de oficio por el Juez, ya que la no caducidad es condición necesaria e imprescindible para el ejercicio de la acción;
 
-No admite la interrupción ni tampoco la suspensión, a menos que con relación a ésta última haya disposición legal o convencional expresa en contrario; y
+III. No admite la interrupción ni tampoco la suspensión, a menos que con relación a ésta última haya disposición legal o convencional expresa en contrario; y
 
-Puede ser convencional, pero será nulo el pacto:
+IV. Puede ser convencional, pero será nulo el pacto:
 
-Que pretenda cambiar o siquiera modificar el régimen legal de cualquiera de los casos de caducidad establecidos por la ley; y
+a) Que pretenda cambiar o siquiera modificar el régimen legal de cualquiera de los casos de caducidad establecidos por la ley; y
 
-Que señale términos tan largos o tan breves y hechos o condiciones tan fútiles o embrollados o de tan difícil o fácil realización, que hagan que la caducidad sea prácticamente imposible o, en su caso, prácticamente inevitable.
+b) Que señale términos tan largos o tan breves y hechos o condiciones tan fútiles o embrollados o de tan difícil o fácil realización, que hagan que la caducidad sea prácticamente imposible o, en su caso, prácticamente inevitable.
 
 ### Título OCTAVO · De la complejidad de las obligaciones
 
@@ -13597,9 +13654,9 @@ En cambio, cuando la renuncia es con respecto a todos los deudores solidarios, l
 
 La renuncia de la solidaridad es tácita:
 
-A favor de sólo alguno o algunos de los deudores solidarios, cuando el acreedor les ha exigido o les ha aceptado el pago de su parte o cuota en la deuda, expresándolo así en la demanda o en el recibo, sin hacer especial reserva de la solidaridad; y
+I. A favor de sólo alguno o algunos de los deudores solidarios, cuando el acreedor les ha exigido o les ha aceptado el pago de su parte o cuota en la deuda, expresándolo así en la demanda o en el recibo, sin hacer especial reserva de la solidaridad; y
 
-A favor de todos los deudores solidarios, cuando el acreedor consiente en la división total de la deuda;
+II. A favor de todos los deudores solidarios, cuando el acreedor consiente en la división total de la deuda;
 
 ###### Artículo 2508.
 
@@ -13647,9 +13704,9 @@ El heredero del deudor de bien indiviso, apremiado por la totalidad de la obliga
 
 Pierde la calidad de indivisible la obligación que por incumplimiento se resuelve en el pago de daños y perjuicios, en cuyo caso se observarán las reglas siguientes:
 
-Si para que se produzca esa conversión hubo culpa de parte de todos los deudores, todos responderán de los daños y perjuicios proporcionalmente al interés que representen en la obligación;
+I. Si para que se produzca esa conversión hubo culpa de parte de todos los deudores, todos responderán de los daños y perjuicios proporcionalmente al interés que representen en la obligación;
 
-Si sólo algunos fueron culpables, únicamente ellos responderán de los daños y perjuicios.
+II. Si sólo algunos fueron culpables, únicamente ellos responderán de los daños y perjuicios.
 
 ### Título NOVENO · De la concurrencia y prelación de los créditos
 
@@ -13731,13 +13788,13 @@ Para que el acreedor pignoraticio goce del derecho que le concede el artículo 2
 
 Del precio de los bienes hipotecados o dados en prenda se pagarán en el orden siguiente:
 
-Los gastos del juicio respectivo y los que cause la venta de esos bienes;
+I. Los gastos del juicio respectivo y los que cause la venta de esos bienes;
 
-Los gastos de conservación y administración de los mencionados bienes;
+II. Los gastos de conservación y administración de los mencionados bienes;
 
-La deuda de seguros de los propios bienes;
+III. La deuda de seguros de los propios bienes;
 
-Los créditos hipotecarios de acuerdo con lo dispuesto en el artículo 2530, comprendiendo en el pago los réditos de los últimos tres años, o los créditos pignoraticios, según su fecha, así como sus réditos durante los últimos seis meses.
+IV. Los créditos hipotecarios de acuerdo con lo dispuesto en el artículo 2530, comprendiendo en el pago los réditos de los últimos tres años, o los créditos pignoraticios, según su fecha, así como sus réditos durante los últimos seis meses.
 
 Para que se paguen con la preferencia señalada los créditos comprendidos en las fracciones II y III, son requisitos indispensables que los primeros hayan sido necesarios y que los segundos consten auténticamente.
 
@@ -13755,9 +13812,9 @@ Si entre los bienes del deudor se hallaren comprendidos bienes muebles o raíces
 
 El derecho reconocido en este artículo no tendrá lugar:
 
-Si la separación de los bienes no fuere pedida dentro de tres meses, contados desde que se inició el concurso o desde la aceptación de la herencia;
+I. Si la separación de los bienes no fuere pedida dentro de tres meses, contados desde que se inició el concurso o desde la aceptación de la herencia;
 
-Si los acreedores hubieren hecho novación de la deuda o de cualquier otro modo hubieren aceptado la responsabilidad personal del heredero.
+II. Si los acreedores hubieren hecho novación de la deuda o de cualquier otro modo hubieren aceptado la responsabilidad personal del heredero.
 
 Los acreedores que obtuvieren la separación de bienes no podrán entrar al concurso del heredero, aunque aquéllos no alcancen a cubrir sus créditos.
 
@@ -13767,27 +13824,27 @@ Los acreedores que obtuvieren la separación de bienes no podrán entrar al conc
 
 Con el valor de los bienes que se mencionan serán pagados preferentemente:
 
-Los adeudos fiscales provenientes de impuestos, con el valor de los bienes que los hayan causado;
+I. Los adeudos fiscales provenientes de impuestos, con el valor de los bienes que los hayan causado;
 
-La deuda por gastos de salvamento, con el valor de la cosa salvada;
+II. La deuda por gastos de salvamento, con el valor de la cosa salvada;
 
-La deuda contraída antes del concurso, expresamente para ejecutar obras de rigurosa conservación de algunos bienes, con el valor de éstos, siempre que se pruebe que la cantidad prestada se empleó en esas obras;
+III. La deuda contraída antes del concurso, expresamente para ejecutar obras de rigurosa conservación de algunos bienes, con el valor de éstos, siempre que se pruebe que la cantidad prestada se empleó en esas obras;
 
-Los créditos por fabricación de muebles, con el precio de éstos;
+IV. Los créditos por fabricación de muebles, con el precio de éstos;
 
-Los créditos por semillas, gastos de cultivo y recolección, con el precio de la cosecha para que sirvieron y que se halle en poder del deudor;
+V. Los créditos por semillas, gastos de cultivo y recolección, con el precio de la cosecha para que sirvieron y que se halle en poder del deudor;
 
-El crédito por fletes, con el precio de los efectos transportados, si se encuentran en poder del acreedor;
+VI. El crédito por fletes, con el precio de los efectos transportados, si se encuentran en poder del acreedor;
 
-El crédito por hospedaje, con el precio de los muebles del deudor que se encuentren en la casa o establecimiento donde está hospedado;
+VII. El crédito por hospedaje, con el precio de los muebles del deudor que se encuentren en la casa o establecimiento donde está hospedado;
 
-El crédito del arrendador, con el precio de los bienes muebles embargables que se hallen dentro de la finca arrendada o con el precio de los frutos de la cosecha respectiva si el predio fuere rústico;
+VIII. El crédito del arrendador, con el precio de los bienes muebles embargables que se hallen dentro de la finca arrendada o con el precio de los frutos de la cosecha respectiva si el predio fuere rústico;
 
-El crédito que provenga del precio de los bienes vendidos y no pagados, con el valor de ellos, si el acreedor hace su reclamación dentro de los sesenta días siguientes a la venta, si se hizo al contado, o del vencimiento, si la venta fue a plazo.
+IX. El crédito que provenga del precio de los bienes vendidos y no pagados, con el valor de ellos, si el acreedor hace su reclamación dentro de los sesenta días siguientes a la venta, si se hizo al contado, o del vencimiento, si la venta fue a plazo.
 
 Tratándose de bienes muebles, cesará la preferencia si hubieren sido inmovilizados; y
 
-Los créditos anotados en el Registro de la Propiedad en virtud de mandamiento judicial, por embargos, secuestros o ejecución de sentencias, sobre los bienes anotados y solamente en cuanto a créditos posteriores.
+X. Los créditos anotados en el Registro de la Propiedad en virtud de mandamiento judicial, por embargos, secuestros o ejecución de sentencias, sobre los bienes anotados y solamente en cuanto a créditos posteriores.
 
 #### Capítulo CUARTO · Acreedores de primera clase
 
@@ -13795,17 +13852,17 @@ Los créditos anotados en el Registro de la Propiedad en virtud de mandamiento j
 
 Pagados los acreedores mencionados en los dos capítulos anteriores, se pagarán, con el valor de todos los bienes que queden:
 
-Los gastos judiciales comunes, en los términos que establezca el Código de Procedimientos;
+I. Los gastos judiciales comunes, en los términos que establezca el Código de Procedimientos;
 
-Los gastos de rigurosa conservación y administración de los bienes concursados;
+II. Los gastos de rigurosa conservación y administración de los bienes concursados;
 
-Los gastos de los funerales del deudor, proporcionados a su posición social, y también los de su mujer e hijos que estén bajo su patria potestad y no tuviesen bienes propios;
+III. Los gastos de los funerales del deudor, proporcionados a su posición social, y también los de su mujer e hijos que estén bajo su patria potestad y no tuviesen bienes propios;
 
-Los gastos de la última enfermedad de las personas mencionadas en la fracción anterior, hechos en los últimos seis meses que precedieron al día del fallecimiento;
+IV. Los gastos de la última enfermedad de las personas mencionadas en la fracción anterior, hechos en los últimos seis meses que precedieron al día del fallecimiento;
 
-El crédito por alimentos fiados al deudor para su subsistencia y la de su familia, en los seis meses anteriores a la formación del concurso;
+V. El crédito por alimentos fiados al deudor para su subsistencia y la de su familia, en los seis meses anteriores a la formación del concurso;
 
-La responsabilidad civil en la parte que comprende el pago de los gastos de curación o de los funerales del ofendido y las pensiones que por concepto de alimentos se deban a sus familiares. En lo que se refiere a la obligación de restituir, por tratarse de devoluciones de bien ajeno, no entra en concurso, y por lo que toca a las otras indemnizaciones que se deban por el delito, se pagarán como si se tratara de acreedores comunes de cuarta clase.
+VI. La responsabilidad civil en la parte que comprende el pago de los gastos de curación o de los funerales del ofendido y las pensiones que por concepto de alimentos se deban a sus familiares. En lo que se refiere a la obligación de restituir, por tratarse de devoluciones de bien ajeno, no entra en concurso, y por lo que toca a las otras indemnizaciones que se deban por el delito, se pagarán como si se tratara de acreedores comunes de cuarta clase.
 
 #### Capítulo QUINTO · Acreedores de segunda clase
 
@@ -13813,11 +13870,11 @@ La responsabilidad civil en la parte que comprende el pago de los gastos de cura
 
 Pagados los créditos antes mencionados, se pagarán:
 
-Los créditos de las personas comprendidas en las fracciones II, III y IV del artículo 3118 que no hubieren exigido la hipoteca necesaria;
+I. Los créditos de las personas comprendidas en las fracciones II, III y IV del artículo 3118 que no hubieren exigido la hipoteca necesaria;
 
-Los créditos del erario que no estén comprendidos en la fracción I del artículo 2537 y los créditos a que se refiere la fracción V del artículo 3118 que no hayan sido garantizados en la forma allí prevenida;
+II. Los créditos del erario que no estén comprendidos en la fracción I del artículo 2537 y los créditos a que se refiere la fracción V del artículo 3118 que no hayan sido garantizados en la forma allí prevenida;
 
-Los créditos de los establecimientos de beneficencia pública o privada.
+III. Los créditos de los establecimientos de beneficencia pública o privada.
 
 #### Capítulo SEXTO · Acreedores de tercera clase
 
@@ -13851,11 +13908,11 @@ El contrato de promesa sólo da origen a obligaciones de hacer, consistentes en 
 
 El contrato de promesa, además de satisfacer los requisitos esenciales y de validez de los contratos, para obligar, debe:
 
-Constar por escrito;
+I. Constar por escrito;
 
-Expresar los elementos característicos del contrato cuya celebración se promete, precisando las bases fundamentales sobre las que deben desarrollarse sus cláusulas principales; y
+II. Expresar los elementos característicos del contrato cuya celebración se promete, precisando las bases fundamentales sobre las que deben desarrollarse sus cláusulas principales; y
 
-Limitarse a cierto tiempo.
+III. Limitarse a cierto tiempo.
 
 ###### Artículo 2546.
 
@@ -13973,15 +14030,15 @@ Las compras hechas en contravención a lo dispuesto en este capítulo serán nul
 
 El vendedor está obligado:
 
-A conservar y custodiar, con la diligencia de un buen padre de familia y mientras no lo entregue materialmente al comprador, el bien vendido;
+I. A conservar y custodiar, con la diligencia de un buen padre de familia y mientras no lo entregue materialmente al comprador, el bien vendido;
 
-A hacer dicha entrega;
+II. A hacer dicha entrega;
 
-A responder del saneamiento para los casos de evicción y de redhibición;
+III. A responder del saneamiento para los casos de evicción y de redhibición;
 
-A cumplir con todo lo que en el contrato se ha obligado; y que no sea contrario a las leyes de orden público ni a la moral o a las buenas costumbres; y
+IV. A cumplir con todo lo que en el contrato se ha obligado; y que no sea contrario a las leyes de orden público ni a la moral o a las buenas costumbres; y
 
-A cumplir con las demás obligaciones señaladas al respecto por la ley.
+V. A cumplir con las demás obligaciones señaladas al respecto por la ley.
 
 ###### Artículo 2570.
 
@@ -14013,9 +14070,9 @@ Además de lo dispuesto en este precepto en cuanto al lugar, en el anterior y en
 
 Aparte de los derechos que por ley le correspondan o que por convenio adquiera, el vendedor tendrá los que a continuación se expresan:
 
-El de retención, en virtud del cual no está obligado a entregar el bien si el comprador no le paga el precio, salvo que en el contrato se haya señalado un plazo para hacer el pago; en la inteligencia de que tampoco estará obligado a la entrega aun en el caso de que se haya concedido dicho plazo, si después de la venta se descubre que el comprador se halla en estado de insolvencia, de suerte que el vendedor corra inminente riesgo de perder el precio, a no ser que el comprador le garantice, en legal forma, pagar el precio en el tiempo convenido; y
+I. El de retención, en virtud del cual no está obligado a entregar el bien si el comprador no le paga el precio, salvo que en el contrato se haya señalado un plazo para hacer el pago; en la inteligencia de que tampoco estará obligado a la entrega aun en el caso de que se haya concedido dicho plazo, si después de la venta se descubre que el comprador se halla en estado de insolvencia, de suerte que el vendedor corra inminente riesgo de perder el precio, a no ser que el comprador le garantice, en legal forma, pagar el precio en el tiempo convenido; y
 
-El de que se le abone el alquiler de las bodegas, graneros o vasijas en que se contenga lo vendido, si el comprador se constituyó en mora de recibir, en cuyo caso el vendedor quedará descargado del cuidado ordinario de conservación y custodiar el bien y solamente será responsable de su dolo o de su culpa grave.
+II. El de que se le abone el alquiler de las bodegas, graneros o vasijas en que se contenga lo vendido, si el comprador se constituyó en mora de recibir, en cuyo caso el vendedor quedará descargado del cuidado ordinario de conservación y custodiar el bien y solamente será responsable de su dolo o de su culpa grave.
 
 #### Capítulo QUINTO · De las obligaciones y derechos del comprador
 
@@ -14031,11 +14088,11 @@ Si ocurre duda sobre quién de los contratantes deberá hacer primero la entrega
 
 El comprador debe intereses por el tiempo que medie entre la entrega del bien y el pago del precio, en los tres siguientes casos:
 
-Si así se hubiere convenido;
+I. Si así se hubiere convenido;
 
-Si el bien vendido y entregado produce fruto o renta;
+II. Si el bien vendido y entregado produce fruto o renta;
 
-Si se hubiere constituido en mora.
+III. Si se hubiere constituido en mora.
 
 ###### Artículo 2579.
 
@@ -14099,11 +14156,11 @@ El vendedor tiene derecho al precio aunque no lleguen a existir los frutos o pro
 
 La venta que se haga facultando al comprador para que pague el precio en abonos, se sujetará a las reglas siguientes:
 
-Si la venta es de bienes inmuebles, puede pactarse que la falta de pago de uno o varios abonos ocasionará la rescisión de contrato. La rescisión producirá efectos contra tercero que hubiere adquirido los bienes de que se trata, siempre que la cláusula rescisoria se haya inscrito en el Registro Público;
+I. Si la venta es de bienes inmuebles, puede pactarse que la falta de pago de uno o varios abonos ocasionará la rescisión de contrato. La rescisión producirá efectos contra tercero que hubiere adquirido los bienes de que se trata, siempre que la cláusula rescisoria se haya inscrito en el Registro Público;
 
-Si se trata de bienes muebles, tales como automóviles, computadoras, motores, pianos, máquinas de coser o de escribir u otros que sean susceptibles de identificarse de manera indubitable, podrá también pactarse la cláusula resolutoria de que habla la fracción anterior y esa cláusula producirá efectos contra tercero que haya adquirido los bienes, si se inscribió en el Registro Público;
+II. Si se trata de bienes muebles, tales como automóviles, computadoras, motores, pianos, máquinas de coser o de escribir u otros que sean susceptibles de identificarse de manera indubitable, podrá también pactarse la cláusula resolutoria de que habla la fracción anterior y esa cláusula producirá efectos contra tercero que haya adquirido los bienes, si se inscribió en el Registro Público;
 
-Si se trata de bienes muebles que no sean susceptibles de identificarse indubitablemente y que, por lo mismo, su venta no pueda registrarse, los contratantes podrán pactar la rescisión de la venta por falta de pago del precio, pero esa cláusula no producirá efectos contra tercero de buena fe que hubiere adquirido los bienes a que esta fracción se refiere.
+III. Si se trata de bienes muebles que no sean susceptibles de identificarse indubitablemente y que, por lo mismo, su venta no pueda registrarse, los contratantes podrán pactar la rescisión de la venta por falta de pago del precio, pero esa cláusula no producirá efectos contra tercero de buena fe que hubiere adquirido los bienes a que esta fracción se refiere.
 
 ###### Artículo 2591.
 
@@ -14327,13 +14384,13 @@ En cambio, si se trata de hijos que no sean póstumos pero que tengan derecho a 
 
 La donación no podrá ser revocada por superveniencia de hijos:
 
-Cuando sea menor de cinco mil pesos;
+I. Cuando sea menor de cinco mil pesos;
 
-Cuando sea antenupcial;
+II. Cuando sea antenupcial;
 
-Cuando sea entre consortes;
+III. Cuando sea entre consortes;
 
-Cuando sea puramente remuneratoria.
+IV. Cuando sea puramente remuneratoria.
 
 ###### Artículo 2634.
 
@@ -14363,9 +14420,9 @@ El donatario responde sólo del cumplimiento de las cargas que se le imponen con
 
 La donación puede ser revocada por ingratitud:
 
-Si el donatario comete algún delito contra la persona, la honra o los bienes del donante o de los ascendientes, descendientes o cónyuge de éste;
+I. Si el donatario comete algún delito contra la persona, la honra o los bienes del donante o de los ascendientes, descendientes o cónyuge de éste;
 
-Si el donatario rehusa socorrer, según el valor de la donación, al donante que ha venido a pobreza.
+II. Si el donatario rehusa socorrer, según el valor de la donación, al donante que ha venido a pobreza.
 
 ###### Artículo 2641.
 
@@ -14427,13 +14484,13 @@ El mutuo, llamado también préstamo de consumo, es un contrato por el cual el m
 
 Si en el contrato no se ha fijado plazo para la devolución de lo prestado, se observarán las reglas siguientes:
 
-Si el mutuario fuere labrador y el préstamo consistiere en cereales u otros productos del campo, la restitución se hará en la siguiente cosecha de los mismos o semejantes frutos o productos;
+I. Si el mutuario fuere labrador y el préstamo consistiere en cereales u otros productos del campo, la restitución se hará en la siguiente cosecha de los mismos o semejantes frutos o productos;
 
-Lo mismo se observará respecto de los mutuarios que, no siendo labradores, hayan de percibir frutos semejantes por otro título;
+II. Lo mismo se observará respecto de los mutuarios que, no siendo labradores, hayan de percibir frutos semejantes por otro título;
 
-Si se ha pactado que el mutuario restituya cuando le sea posible, podrá el juez, pasado un término razonable, a petición de parte y atendidas las circunstancias, fijar un plazo; y
+III. Si se ha pactado que el mutuario restituya cuando le sea posible, podrá el juez, pasado un término razonable, a petición de parte y atendidas las circunstancias, fijar un plazo; y
 
-En los demás casos, la obligación de restituir se rige por lo dispuesto en el artículo 2270.
+IV. En los demás casos, la obligación de restituir se rige por lo dispuesto en el artículo 2270.
 
 ###### Artículo 2652.
 
@@ -14443,9 +14500,9 @@ La entrega del bien prestado y la restitución de lo prestado se harán en el lu
 
 Cuando no se ha señalado lugar, se observarán las reglas siguientes:
 
-Si lo prestado consistiere en efectos, se entregará en el lugar donde se encuentren, y si consistiere en dinero, en el domicilio del mutuante; y
+I. Si lo prestado consistiere en efectos, se entregará en el lugar donde se encuentren, y si consistiere en dinero, en el domicilio del mutuante; y
 
-La restitución se hará, si el préstamo consiste en efectos, en el lugar donde se recibieron. Si consiste en dinero, en el domicilio del deudor, observándose lo dispuesto en el artículo 2273.
+II. La restitución se hará, si el préstamo consiste en efectos, en el lugar donde se recibieron. Si consiste en dinero, en el domicilio del deudor, observándose lo dispuesto en el artículo 2273.
 
 ###### Artículo 2654.
 
@@ -14551,9 +14608,9 @@ Este, por su parte, es responsable de los vicios o defectos que sobrevengan al b
 
 Además de las causas generales de terminación de todo contrato, el comodato termina:
 
-Por la muerte del comodatario; y
+I. Por la muerte del comodatario; y
 
-Por la enajenación del bien comodado, en cuyo caso el comodatario deberá restituir el bien al comodante, aun cuando no hubiere terminado el plazo o uso convenidos.
+II. Por la enajenación del bien comodado, en cuyo caso el comodatario deberá restituir el bien al comodante, aun cuando no hubiere terminado el plazo o uso convenidos.
 
 ### Título SEPTIMO · Del arrendamiento
 
@@ -14621,15 +14678,15 @@ Los arrendamientos de bienes del Estado, municipales o de establecimientos públ
 
 El arrendador está obligado, aunque no haya pacto expreso:
 
-A mantener el bien arrendado en estado de servir para el uso convenido, y a falta de convenio al respecto, para el uso a que aquél, por su misma naturaleza, estuviere destinado, haciendo para ello todas las reparaciones necesarias;
+I. A mantener el bien arrendado en estado de servir para el uso convenido, y a falta de convenio al respecto, para el uso a que aquél, por su misma naturaleza, estuviere destinado, haciendo para ello todas las reparaciones necesarias;
 
 *REFORMADA, P.O. 24 DE NOVIEMBRE DE 2021*
 
-A no estorbar ni embarazar de manera alguna el uso del bien arrendado, o del suministro de los servicios básicos, a no ser por causa de reparaciones urgentes e indispensables.
+II. A no estorbar ni embarazar de manera alguna el uso del bien arrendado, o del suministro de los servicios básicos, a no ser por causa de reparaciones urgentes e indispensables.
 
-A garantizar el uso o goce pacífico del bien por todo el tiempo del contrato; y
+III. A garantizar el uso o goce pacífico del bien por todo el tiempo del contrato; y
 
-A responder de los daños y perjuicios que sufra el arrendatario por los defectos o vicios ocultos del bien, anteriores al arrendamiento.
+IV. A responder de los daños y perjuicios que sufra el arrendatario por los defectos o vicios ocultos del bien, anteriores al arrendamiento.
 
 ###### Artículo 2688.
 
@@ -14663,11 +14720,11 @@ Si al terminar el arrendamiento hubiere algún saldo a favor del arrendatario, e
 
 Corresponde al arrendador pagar las mejoras hechas por el arrendatario:
 
-Si en el contrato, o posteriormente, lo autorizó para hacerlas y se obligó a pagarlas;
+I. Si en el contrato, o posteriormente, lo autorizó para hacerlas y se obligó a pagarlas;
 
-Si se trata de mejoras útiles y por culpa del arrendador se rescindiese el contrato;
+II. Si se trata de mejoras útiles y por culpa del arrendador se rescindiese el contrato;
 
-Cuando el contrato fuere por tiempo indeterminado, si el arrendador autorizó al arrendatario para que hiciera mejoras y antes de que transcurra el tiempo necesario para que el arrendatario quede compensado con el uso de las mejoras de los gastos que hizo, da el arrendador por concluido el arrendamiento.
+III. Cuando el contrato fuere por tiempo indeterminado, si el arrendador autorizó al arrendatario para que hiciera mejoras y antes de que transcurra el tiempo necesario para que el arrendatario quede compensado con el uso de las mejoras de los gastos que hizo, da el arrendador por concluido el arrendamiento.
 
 Las mejoras a que se refieren las fracciones II y III deberán ser pagadas por el arrendador, no obstante que en el contrato se hubiese estipulado que las mejoras quedasen a beneficio del bien arrendado.
 
@@ -14677,19 +14734,19 @@ Las mejoras a que se refieren las fracciones II y III deberán ser pagadas por e
 
 El arrendatario está obligado:
 
-A satisfacer la renta en la forma y tiempo convenidos;
+I. A satisfacer la renta en la forma y tiempo convenidos;
 
-A responder de los perjuicios que el bien arrendado sufra por su culpa o negligencia, la de sus familiares, visitas, sirvientes o subarrendatarios. En el caso de estos últimos la responsabilidad será solidaria y sólo la tendrá el arrendatario si subarrendó sin autorización especial;
+II. A responder de los perjuicios que el bien arrendado sufra por su culpa o negligencia, la de sus familiares, visitas, sirvientes o subarrendatarios. En el caso de estos últimos la responsabilidad será solidaria y sólo la tendrá el arrendatario si subarrendó sin autorización especial;
 
-A servirse del bien solamente para el uso convenido o conforme a la naturaleza y destino de él;
+III. A servirse del bien solamente para el uso convenido o conforme a la naturaleza y destino de él;
 
-A responder por el incendio del bien arrendado;
+IV. A responder por el incendio del bien arrendado;
 
-A hacer las reparaciones de los deterioros de poca importancia que sufra el inmueble o sus accesorios y que regularmente se causan al habitar una casa;
+V. A hacer las reparaciones de los deterioros de poca importancia que sufra el inmueble o sus accesorios y que regularmente se causan al habitar una casa;
 
-A restituir el bien al terminar el contrato; y
+VI. A restituir el bien al terminar el contrato; y
 
-A cumplir las demás obligaciones que la ley le señale.
+VII. A cumplir las demás obligaciones que la ley le señale.
 
 ###### Artículo 2696.
 
@@ -14889,21 +14946,21 @@ En el primero de estos casos la responsabilidad que al respecto establece el art
 
 El arrendamiento puede terminar:
 
-Por haberse cumplido el plazo fijado en el contrato o por la ley, o por estar satisfecho el objeto para el que el bien fue arrendado;
+I. Por haberse cumplido el plazo fijado en el contrato o por la ley, o por estar satisfecho el objeto para el que el bien fue arrendado;
 
-Por convenio expreso;
+II. Por convenio expreso;
 
-Por nulidad;
+III. Por nulidad;
 
-Por rescisión;
+IV. Por rescisión;
 
-Por confusión;
+V. Por confusión;
 
-Por pérdida o destrucción total del bien arrendado, causadas por caso fortuito o fuerza mayor;
+VI. Por pérdida o destrucción total del bien arrendado, causadas por caso fortuito o fuerza mayor;
 
-Por expropiación del bien arrendado hecha por causa de utilidad pública; y
+VII. Por expropiación del bien arrendado hecha por causa de utilidad pública; y
 
-Por evicción del bien dado en arrendamiento.
+VIII. Por evicción del bien dado en arrendamiento.
 
 ###### Artículo 2737.
 
@@ -14929,11 +14986,11 @@ Cuando haya prórroga en el contrato de arrendamiento o tácita reconducción a 
 
 El arrendador puede exigir la rescisión del contrato:
 
-Por falta de pago de la renta en los términos prevenidos en la fracción I del artículo 2683;
+I. Por falta de pago de la renta en los términos prevenidos en la fracción I del artículo 2683;
 
-Por usarse el bien en contravención a lo dispuesto en la fracción III del artículo 2695; y
+II. Por usarse el bien en contravención a lo dispuesto en la fracción III del artículo 2695; y
 
-Por el subarriendo del bien en contravención a lo dispuesto en el artículo 2716.
+III. Por el subarriendo del bien en contravención a lo dispuesto en el artículo 2716.
 
 ###### Artículo 2742.
 
@@ -14961,9 +15018,9 @@ En el arrendamiento financiero hay una unión de contratos, por el primero de lo
 
 El arrendamiento financiero puede presentar cualquiera de las siguientes características:
 
-El arrendador puede ser el fabricante o proveedor, quedando, por ello mismo, eliminado el primero de los contratos citados en el artículo anterior; y
+I. El arrendador puede ser el fabricante o proveedor, quedando, por ello mismo, eliminado el primero de los contratos citados en el artículo anterior; y
 
-El vendedor de un bien o de un conjunto de bienes puede conservar aquél o éstos, para usarlos temporalmente como arrendatario del comprador de los mismos, mediante el pago de la renta correspondiente.
+II. El vendedor de un bien o de un conjunto de bienes puede conservar aquél o éstos, para usarlos temporalmente como arrendatario del comprador de los mismos, mediante el pago de la renta correspondiente.
 
 ###### Artículo 2748.
 
@@ -15033,17 +15090,17 @@ Para celebrar el contrato de habitación en tiempo compartido, deberá obtenerse
 
 Para que pueda constituirse el régimen de tiempo compartido para el servicio turístico, se requiere que el propietario del inmueble o la persona que con legítima causa pueda disponer del mismo, acuda ante Notario Público y formalice mediante escritura pública la declaración unilateral por la que su inmueble se destina parcial o totalmente, en forma irrevocable, al uso exclusivo de la prestación de los servicios turísticos que integran el régimen de tiempo compartido, debiendo acompañar para estos efectos los siguientes documentos:
 
-Título de propiedad del inmueble o documentos que acreditan que puede disponer legítimamente del mismo; y que no tenga limitaciones de dominio o bravámenes (sic);
+a) Título de propiedad del inmueble o documentos que acreditan que puede disponer legítimamente del mismo; y que no tenga limitaciones de dominio o bravámenes (sic);
 
-Copia del plano general y de las unidades afectas al tiempo compartido debidamente certificados con sus correspondientes medidas, colindancias y características específicas de construcción;
+b) Copia del plano general y de las unidades afectas al tiempo compartido debidamente certificados con sus correspondientes medidas, colindancias y características específicas de construcción;
 
-Descripción y número de unidades vacacionales e instalaciones afectas al tiempo compartido;
+c) Descripción y número de unidades vacacionales e instalaciones afectas al tiempo compartido;
 
-Plazo por el cual se afecta el inmueble o la parte proporcional del mismo con el régimen de tiempo compartido;
+d) Plazo por el cual se afecta el inmueble o la parte proporcional del mismo con el régimen de tiempo compartido;
 
-Condiciones en que se prorrogará la afectación a que se refiere la declaración; y
+e) Condiciones en que se prorrogará la afectación a que se refiere la declaración; y
 
-Los casos en que pueda ser modificada la propia escritura.
+f) Los casos en que pueda ser modificada la propia escritura.
 
 Una vez protocolizada la declaratoria, se inscribirá en el Registro Público de la Propiedad y del Comercio de la Jurisdicción que corresponda, y solamente por sentencia judicial podrá dejarse sin efectos la declaratoria, cuando se le demuestre al juez que no existe ningún contrato vigente de tiempo compartido que se refiera al inmueble que se pretende liberar.
 
@@ -15143,13 +15200,13 @@ Cuando la incapacidad no fuere absoluta y el depositario hubiere procedido con d
 
 El depositario está obligado:
 
-A conservar el bien objeto del depósito, según lo reciba;
+I. A conservar el bien objeto del depósito, según lo reciba;
 
-A devolverlo cuando el depositante se lo pida, aunque al constituirse el depósito se hubiere fijado plazo y éste no hubiere llegado;
+II. A devolverlo cuando el depositante se lo pida, aunque al constituirse el depósito se hubiere fijado plazo y éste no hubiere llegado;
 
-A responder de los menoscabos, daños y perjuicios que el bien depositado sufriere por su malicia o negligencia; y
+III. A responder de los menoscabos, daños y perjuicios que el bien depositado sufriere por su malicia o negligencia; y
 
-A dar el aviso a que se refiere el artículo que sigue.
+IV. A dar el aviso a que se refiere el artículo que sigue.
 
 ###### Artículo 2781.
 
@@ -15183,9 +15240,9 @@ El depositario no está obligado a entregar el bien cuando judicialmente se haya
 
 El depositario puede devolver el bien al depositante:
 
-Antes de vencerse el plazo convenido, si existe una causa justa para devolverlo; y
+I. Antes de vencerse el plazo convenido, si existe una causa justa para devolverlo; y
 
-Si no hay plazo estipulado, cuando lo quiera.
+II. Si no hay plazo estipulado, cuando lo quiera.
 
 En ambos casos el depositario debe avisar al depositante con una prudente anticipación, si se necesita preparar algo para la guarda del bien.
 
@@ -15277,13 +15334,13 @@ El mandato escrito puede otorgarse:
 
 *REFORMADA, P.O. 7 DE SEPTIEMBRE DE 2022*
 
-En escritura pública; y podrá contener el plazo o condición por el cual el mandante de forma voluntaria lo confiere, incluso si éste se confiere por tiempo indefinido.
+I. En escritura pública; y podrá contener el plazo o condición por el cual el mandante de forma voluntaria lo confiere, incluso si éste se confiere por tiempo indefinido.
 
 Si por alguna razón el mandato no determina vigencia, éste se entenderá que es de tres años contados a partir de su otorgamiento;
 
-En carta poder firmada por el otorgante y dos testigos y ratificadas las firmas ante notario público, Juez de Primera Instancia, Menor o de Paz, o ante el correspondiente funcionario administrativo cuando el mandato se otorgue para asuntos administrativos; y
+II. En carta poder firmada por el otorgante y dos testigos y ratificadas las firmas ante notario público, Juez de Primera Instancia, Menor o de Paz, o ante el correspondiente funcionario administrativo cuando el mandato se otorgue para asuntos administrativos; y
 
-En carta poder firmada por el otorgante y dos testigos sin ratificación de firmas.
+III. En carta poder firmada por el otorgante y dos testigos sin ratificación de firmas.
 
 ###### Artículo 2808.
 
@@ -15311,11 +15368,11 @@ Los notarios insertarán este artículo en los testimonios de los poderes que an
 
 El mandato debe otorgarse en escritura pública o en carta poder firmada ante dos testigos y ratificadas las firmas del otorgante y testigos ante notario, o ante los jueces o autoridades administrativas correspondientes:
 
-Cuando sea general;
+I. Cuando sea general;
 
-Cuando el interés del negocio para el que se confiere exceda de cinco mil pesos; y
+II. Cuando el interés del negocio para el que se confiere exceda de cinco mil pesos; y
 
-Cuando en virtud de él haya de ejecutar el mandatario, a nombre del mandante, algún acto que conforme a la ley debe constar en instrumento público.
+III. Cuando en virtud de él haya de ejecutar el mandatario, a nombre del mandante, algún acto que conforme a la ley debe constar en instrumento público.
 
 ###### Artículo 2812.
 
@@ -15459,11 +15516,11 @@ El tercero que hubiere contratado con el mandatario que se excedió en sus facul
 
 No pueden ser procuradores en juicio:
 
-Los incapacitados;
+I. Los incapacitados;
 
-Los jueces, magistrados, agentes del Ministerio Público y demás funcionarios y empleados de la administración de justicia en ejercicio, dentro de los límites de su jurisdicción; y
+II. Los jueces, magistrados, agentes del Ministerio Público y demás funcionarios y empleados de la administración de justicia en ejercicio, dentro de los límites de su jurisdicción; y
 
-Los empleados de la Hacienda Pública, en cualquiera causa en que puedan intervenir de oficio, dentro de los límites de sus respectivos distritos.
+III. Los empleados de la Hacienda Pública, en cualquiera causa en que puedan intervenir de oficio, dentro de los límites de sus respectivos distritos.
 
 ###### Artículo 2842.
 
@@ -15485,19 +15542,19 @@ En caso de que el otorgante no cuente con identificación oficial que acredite s
 
 El procurador no necesita poder o cláusula especial sino en los casos siguientes:
 
-Para desistir;
+I. Para desistir;
 
-Para transigir;
+II. Para transigir;
 
-Para comprometer en árbitros o en arbitradores;
+III. Para comprometer en árbitros o en arbitradores;
 
-Para absolver y articular posiciones;
+IV. Para absolver y articular posiciones;
 
-Para hacer cesión de bienes;
+V. Para hacer cesión de bienes;
 
-Para recibir pagos; y
+VI. Para recibir pagos; y
 
-Para los demás actos que expresamente determine la ley.
+VII. Para los demás actos que expresamente determine la ley.
 
 Estas facultades se sobreentienden comprendidas en los poderes generales que para pleitos y cobranzas se otorguen en los términos del párrafo primero del artículo 2810, por lo que si se quiere que alguna o algunas de ellas queden fuera del mandato, se deberá hacer en forma expresa la limitación en la misma escritura en que aquél se otorgue.
 
@@ -15505,11 +15562,11 @@ Estas facultades se sobreentienden comprendidas en los poderes generales que par
 
 El procurador, aceptado el poder, está obligado:
 
-A seguir el juicio por todas sus instancias, incluyendo el amparo, mientras no haya cesado en su encargo por alguna de las causas expresadas en el artículo 2851.
+I. A seguir el juicio por todas sus instancias, incluyendo el amparo, mientras no haya cesado en su encargo por alguna de las causas expresadas en el artículo 2851.
 
-A pagar los gastos que se causen a su instancia, salvo el derecho que tiene de que el mandante se los reembolse; y
+II. A pagar los gastos que se causen a su instancia, salvo el derecho que tiene de que el mandante se los reembolse; y
 
-A practicar, bajo la responsabilidad que este Código impone al mandatario, todo lo que sea necesario para la defensa de su poderdante, arreglándose al efecto a las instrucciones que éste le hubiera dado, y si no las tuviere, a lo que exija la naturaleza e índole del litigio.
+III. A practicar, bajo la responsabilidad que este Código impone al mandatario, todo lo que sea necesario para la defensa de su poderdante, arreglándose al efecto a las instrucciones que éste le hubiera dado, y si no las tuviere, a lo que exija la naturaleza e índole del litigio.
 
 ###### Artículo 2845.
 
@@ -15527,15 +15584,15 @@ El procurador que tuviere justo impedimento para desempeñar su encargo, no podr
 
 La representación del procurador cesa, además de los casos expresados en el artículo 2851:
 
-Por separarse el poderdante de la acción u oposición que haya formulado;
+I. Por separarse el poderdante de la acción u oposición que haya formulado;
 
-Por haber terminado la personalidad del poderdante;
+II. Por haber terminado la personalidad del poderdante;
 
-Por haber transmitido el mandante a otro sus derechos sobre la cosa litigiosa, luego que la transmisión o cesión sea debidamente notificada y se haga constar en autos;
+III. Por haber transmitido el mandante a otro sus derechos sobre la cosa litigiosa, luego que la transmisión o cesión sea debidamente notificada y se haga constar en autos;
 
-Por hacer el dueño del negocio alguna gestión en el juicio, manifestando que revoca el mandato;
+IV. Por hacer el dueño del negocio alguna gestión en el juicio, manifestando que revoca el mandato;
 
-Por nombrar el mandante otro procurador para el mismo negocio.
+V. Por nombrar el mandante otro procurador para el mismo negocio.
 
 ###### Artículo 2849.
 
@@ -15551,17 +15608,17 @@ El poderdante puede ratificar antes de la sentencia que cause ejecutoria, lo que
 
 El mandato termina:
 
-Por la revocación;
+I. Por la revocación;
 
-Por la renuncia del mandatario;
+II. Por la renuncia del mandatario;
 
-Por la muerte del mandante o del mandatario;
+III. Por la muerte del mandante o del mandatario;
 
-Por la interdicción de uno u otro;
+IV. Por la interdicción de uno u otro;
 
-Por el vencimiento del plazo y por la conclusión del negocio para el que fue concedido; y
+V. Por el vencimiento del plazo y por la conclusión del negocio para el que fue concedido; y
 
-En el caso previsto por los artículos 562 y 563.
+VI. En el caso previsto por los artículos 562 y 563.
 
 ###### Artículo 2852.
 
@@ -15789,15 +15846,15 @@ El contrato por el cual alguno se obliga a transportar, bajo su inmediata direcc
 
 Los porteadores responden:
 
-Del daño causado a las personas por defecto de los conductores y medios de transporte que empleen. Este defecto se presume siempre que el empresario no pruebe que el mal aconteció por fuerza mayor o por caso fortuito que no le puede ser imputado;
+I. Del daño causado a las personas por defecto de los conductores y medios de transporte que empleen. Este defecto se presume siempre que el empresario no pruebe que el mal aconteció por fuerza mayor o por caso fortuito que no le puede ser imputado;
 
-De la pérdida y de las averías de los bienes que reciban, a no ser que prueben que la pérdida o la avería ha provenido de caso fortuito, de fuerza mayor o de vicio de los mismos bienes;
+II. De la pérdida y de las averías de los bienes que reciban, a no ser que prueben que la pérdida o la avería ha provenido de caso fortuito, de fuerza mayor o de vicio de los mismos bienes;
 
-De las omisiones o equivocaciones que haya en la remisión de efectos, ya sea que no los envíen en el viaje estipulado, ya sea que los envíen a parte distinta de la convenida;
+III. De las omisiones o equivocaciones que haya en la remisión de efectos, ya sea que no los envíen en el viaje estipulado, ya sea que los envíen a parte distinta de la convenida;
 
-De los daños causados por retardo en el viaje, ya sea al comenzarlo o durante su curso, o por mutación de ruta, a menos que prueben que un caso fortuito o de fuerza mayor los obligó a ello; y
+IV. De los daños causados por retardo en el viaje, ya sea al comenzarlo o durante su curso, o por mutación de ruta, a menos que prueben que un caso fortuito o de fuerza mayor los obligó a ello; y
 
-De los bienes que para ser transportados se les entreguen a ellos, o a sus conductores o dependientes, cuando éstos estén autorizados para recibirlos.
+V. De los bienes que para ser transportados se les entreguen a ellos, o a sus conductores o dependientes, cuando éstos estén autorizados para recibirlos.
 
 ###### Artículo 2904.
 
@@ -15813,23 +15870,23 @@ Las personas transportadas no tienen derecho para exigir aceleración o retardo 
 
 El porteador de efectos deberá extender al cargador una carta de porte, de la que éste podrá pedir una copia. En dicha carta se expresarán:
 
-El nombre, apellido y domicilio del cargador;
+I. El nombre, apellido y domicilio del cargador;
 
-El nombre, apellido y domicilio del porteador;
+II. El nombre, apellido y domicilio del porteador;
 
-El nombre, apellido y domicilio del consignatario o sea de la persona a quien o a cuya orden van dirigidos los efectos, o si han de entregarse al portador de la misma carta;
+III. El nombre, apellido y domicilio del consignatario o sea de la persona a quien o a cuya orden van dirigidos los efectos, o si han de entregarse al portador de la misma carta;
 
-La designación de los efectos, con expresión de su calidad genérica, de su peso y de las marcas o signos exteriores de los bultos en que se contengan;
+IV. La designación de los efectos, con expresión de su calidad genérica, de su peso y de las marcas o signos exteriores de los bultos en que se contengan;
 
-El precio del transporte;
+V. El precio del transporte;
 
-La fecha en que se hace la expedición;
+VI. La fecha en que se hace la expedición;
 
-El lugar y la fecha de la entrega hecha al porteador;
+VII. El lugar y la fecha de la entrega hecha al porteador;
 
-El lugar y el plazo en que habrá de hacerse la entrega al consignatario; y
+VIII. El lugar y el plazo en que habrá de hacerse la entrega al consignatario; y
 
-La indemnización que haya de abonar el porteador en caso de retardo, si sobre este punto mediare algún pacto.
+IX. La indemnización que haya de abonar el porteador en caso de retardo, si sobre este punto mediare algún pacto.
 
 ###### Artículo 2907.
 
@@ -16177,25 +16234,25 @@ La excusión consiste en aplicar todo el valor libre de los bienes del deudor al
 
 La excusión no tendrá lugar:
 
-Cuando el fiador renunció expresamente a ella;
+I. Cuando el fiador renunció expresamente a ella;
 
-En los casos de concurso o de insolvencia probada del deudor;
+II. En los casos de concurso o de insolvencia probada del deudor;
 
-Cuando el deudor no puede ser judicialmente demandado dentro del territorio de la República;
+III. Cuando el deudor no puede ser judicialmente demandado dentro del territorio de la República;
 
-Cuando el negocio para el que se prestó la fianza sea propio del fiador; y
+IV. Cuando el negocio para el que se prestó la fianza sea propio del fiador; y
 
-Cuando se ignore el paradero del deudor, siempre que llamado éste por edictos, no comparezca, ni tenga bienes embargables en el lugar donde deba cumplirse la obligación.
+V. Cuando se ignore el paradero del deudor, siempre que llamado éste por edictos, no comparezca, ni tenga bienes embargables en el lugar donde deba cumplirse la obligación.
 
 ###### Artículo 2978.
 
 Para que el beneficio de excusión aproveche al fiador, son indispensables los requisitos siguientes:
 
-Que el fiador alegue el beneficio luego que se le requiera de pago;
+I. Que el fiador alegue el beneficio luego que se le requiera de pago;
 
-Que designe bienes del deudor que basten para cubrir el crédito y que se hallen dentro del distrito judicial en que deba hacerse el pago; y
+II. Que designe bienes del deudor que basten para cubrir el crédito y que se hallen dentro del distrito judicial en que deba hacerse el pago; y
 
-Que anticipe o asegure competentemente los gastos de excusión.
+III. Que anticipe o asegure competentemente los gastos de excusión.
 
 ###### Artículo 2979.
 
@@ -16253,11 +16310,11 @@ El fiador que paga debe ser indemnizado por el deudor, aunque éste no haya pres
 
 El fiador que paga por el deudor que se encuentre en cualquiera de los casos señalados en la parte inicial del artículo anterior, es decir, acerca de quien la fianza se haya otorgado con su consentimiento o sin éste, se subroga en todos los derechos del acreedor contra el deudor y tiene por ello derecho a que éste lo indemnice de lo que por él pagó, y además:
 
-De los intereses respectivos, desde que haya noticiado el pago al deudor, aun cuando éste no estuviere obligado por razón del contrato a pagarlos al acreedor;
+I. De los intereses respectivos, desde que haya noticiado el pago al deudor, aun cuando éste no estuviere obligado por razón del contrato a pagarlos al acreedor;
 
-De los gastos que haya hecho desde que dio noticia al deudor de haber sido requerido de pago; y
+II. De los gastos que haya hecho desde que dio noticia al deudor de haber sido requerido de pago; y
 
-De los daños y perjuicios que haya sufrido por causa del deudor.
+III. De los daños y perjuicios que haya sufrido por causa del deudor.
 
 ###### Artículo 2992.
 
@@ -16285,15 +16342,15 @@ Si la deuda fuere a plazo o bajo condición, y el fiador la pagare antes de que 
 
 El fiador puede exigir que el deudor asegure el pago o lo releve de la fianza:
 
-Si fue demandado judicialmente por el pago;
+I. Si fue demandado judicialmente por el pago;
 
-Si el deudor sufre menoscabo en sus bienes, de modo que se halle en riesgo de quedar insolvente;
+II. Si el deudor sufre menoscabo en sus bienes, de modo que se halle en riesgo de quedar insolvente;
 
-Si el fiado pretende ausentarse de la República;
+III. Si el fiado pretende ausentarse de la República;
 
-Si el propio fiado se obligó a relevarlo de la fianza en tiempo determinado, y éste ha transcurrido; y
+IV. Si el propio fiado se obligó a relevarlo de la fianza en tiempo determinado, y éste ha transcurrido; y
 
-Si la deuda se hace exigible por el vencimiento del plazo.
+V. Si la deuda se hace exigible por el vencimiento del plazo.
 
 El fallo condenatorio dará mérito para asegurar los bienes de la propiedad del deudor que sean bastantes para responder de la deuda. Cuando ésta o la fianza se extingan o sea garantizando su pago a satisfacción del fiador, se levantará el aseguramiento.
 
@@ -16315,15 +16372,15 @@ En el caso del artículo anterior podrán los cofiadores oponer al que pagó, cu
 
 El beneficio de división no tiene lugar entre los fiadores:
 
-Cuando se haya renunciado expresamente;
+I. Cuando se haya renunciado expresamente;
 
-Cuando todos se obligaron solidariamente con el deudor;
+II. Cuando todos se obligaron solidariamente con el deudor;
 
-Cuando alguno o algunos de los fiadores son concursados o se hallan insolventes, en cuyo caso se procederá conforme a lo dispuesto en los párrafos segundo y tercero del artículo 2998;
+III. Cuando alguno o algunos de los fiadores son concursados o se hallan insolventes, en cuyo caso se procederá conforme a lo dispuesto en los párrafos segundo y tercero del artículo 2998;
 
-Cuando el negocio para el cual se prestó la fianza sea propio de uno de los fiadores, en cuyo caso éste responderá por la totalidad de la deuda, sin tener facultad de exigir a sus cofiadores el reembolso;
+IV. Cuando el negocio para el cual se prestó la fianza sea propio de uno de los fiadores, en cuyo caso éste responderá por la totalidad de la deuda, sin tener facultad de exigir a sus cofiadores el reembolso;
 
-Cuando alguno o algunos de los fiadores se encuentren en alguno de los casos señalados para el deudor en las fracciones III y V del artículo 2977.
+V. Cuando alguno o algunos de los fiadores se encuentren en alguno de los casos señalados para el deudor en las fracciones III y V del artículo 2977.
 
 ###### Artículo 3001.
 
@@ -16515,13 +16572,13 @@ En el caso del artículo anterior, el acreedor no podrá pedir que se le entregu
 
 El acreedor adquiere por el empeño:
 
-El derecho de ser pagado de su deuda con el precio del bien empeñado, con la preferencia que establece el artículo 2529;
+I. El derecho de ser pagado de su deuda con el precio del bien empeñado, con la preferencia que establece el artículo 2529;
 
-El derecho de recobrar la prenda de cualquier detentador, sin exceptuar al mismo deudor;
+II. El derecho de recobrar la prenda de cualquier detentador, sin exceptuar al mismo deudor;
 
-El derecho de ser indemnizado de los gastos necesarios y útiles que hiciere para conservar el bien empeñado, a no ser que use de él por convenio; y
+III. El derecho de ser indemnizado de los gastos necesarios y útiles que hiciere para conservar el bien empeñado, a no ser que use de él por convenio; y
 
-El derecho de exigir del deudor otra prenda o el pago de la deuda aun antes del plazo convenido, si el bien empeñado se pierde o se deteriora sin su culpa.
+IV. El derecho de exigir del deudor otra prenda o el pago de la deuda aun antes del plazo convenido, si el bien empeñado se pierde o se deteriora sin su culpa.
 
 ###### Artículo 3039.
 
@@ -16547,9 +16604,9 @@ Cuando el bien dado en prenda sea el accesorio, y el principal pertenezca a un t
 
 El acreedor está obligado:
 
-A conservar el bien empeñado como si fuera propio, y a responder de los deterioros y perjuicios que sufra por su culpa o negligencia; y
+I. A conservar el bien empeñado como si fuera propio, y a responder de los deterioros y perjuicios que sufra por su culpa o negligencia; y
 
-A restituir la prenda luego que estén pagados íntegramente la deuda, sus intereses y los gastos de conservación del bien, si se han estipulado los primeros y hecho los segundos.
+II. A restituir la prenda luego que estén pagados íntegramente la deuda, sus intereses y los gastos de conservación del bien, si se han estipulado los primeros y hecho los segundos.
 
 ###### Artículo 3044.
 
@@ -16651,21 +16708,21 @@ El contrato de anticresis se otorgará por escrito, mismo que deberá inscribirs
 
 La anticresis confiere a su titular el derecho de:
 
-Retener el inmueble hasta que la deuda sea pagada íntegramente, salvo el derecho especial adquirido por un tercero sobre la finca por efecto de hipoteca anteriormente registrada;
+I. Retener el inmueble hasta que la deuda sea pagada íntegramente, salvo el derecho especial adquirido por un tercero sobre la finca por efecto de hipoteca anteriormente registrada;
 
-Transferir a otro, bajo su responsabilidad, el usufructo y la administración del bien, si no hubiere pacto en contrario. Esta transferencia no podrá ser por más tiempo que el señalado a la anticresis; y
+II. Transferir a otro, bajo su responsabilidad, el usufructo y la administración del bien, si no hubiere pacto en contrario. Esta transferencia no podrá ser por más tiempo que el señalado a la anticresis; y
 
-Ejercitar las acciones reales de persecución, venta y preferencia en el pago, y las posesorias interdictales correspondientes, en sus respectivos casos.
+III. Ejercitar las acciones reales de persecución, venta y preferencia en el pago, y las posesorias interdictales correspondientes, en sus respectivos casos.
 
 ###### Artículo 3066.
 
 El acreedor anticrético debe dar cuenta a su deudor de los productos del bien que tiene en anticresis; tiene las mismas obligaciones que el acreedor pignoraticio, y responde:
 
-Por los frutos y rendimientos que se perdieren por su culpa;
+I. Por los frutos y rendimientos que se perdieren por su culpa;
 
-Por las contribuciones y demás cargas prediales, salvo el derecho de deducirlas de los rendimientos; y
+II. Por las contribuciones y demás cargas prediales, salvo el derecho de deducirlas de los rendimientos; y
 
-Por la conservación y custodia del bien, debiendo solventar todos los gastos que sean necesarios al respecto; pero con la facultad de deducirlos del importe de los frutos.
+III. Por la conservación y custodia del bien, debiendo solventar todos los gastos que sean necesarios al respecto; pero con la facultad de deducirlos del importe de los frutos.
 
 Cuando por cualquier causa y en cualquier momento éstos no pueden ser exactamente conocidos, se regularán por peritos, a efecto de que se liquiden las cuentas entre el acreedor y el deudor; pero pasados cinco años de la celebración del contrato, si el acreedor no rindió cuentas correspondientes a todos ellos, o solo a algunos, la obligación principal y la anticresis se extinguen.
 
@@ -16705,15 +16762,15 @@ A excepción de la hipoteca naval, marítima o aérea, que recae sobre naves y p
 
 La hipoteca se extiende, aunque no se exprese:
 
-A las accesiones del inmueble hipotecado;
+I. A las accesiones del inmueble hipotecado;
 
-A las mejoras hechas por el propietario en los bienes gravados;
+II. A las mejoras hechas por el propietario en los bienes gravados;
 
-A los objetos muebles incorporados permanentemente por el propietario a la finca y que no puedan separarse sin menoscabo de ésta o deterioro de esos objetos;
+III. A los objetos muebles incorporados permanentemente por el propietario a la finca y que no puedan separarse sin menoscabo de ésta o deterioro de esos objetos;
 
-A los nuevos edificios que el propietario construya sobre el terreno hipotecado y a los nuevos pisos que levante sobre los edificios hipotecados; y
+IV. A los nuevos edificios que el propietario construya sobre el terreno hipotecado y a los nuevos pisos que levante sobre los edificios hipotecados; y
 
-A los nuevos edificios que el constituyente de la garantía levantare en reconstrucción total o parcial de los edificios hipotecados y que para esta finalidad hubiera demolido.
+V. A los nuevos edificios que el constituyente de la garantía levantare en reconstrucción total o parcial de los edificios hipotecados y que para esta finalidad hubiera demolido.
 
 ###### Artículo 3074.
 
@@ -16723,21 +16780,21 @@ Pueden ser hipotecadas las negociaciones industriales, comerciales, agrícolas o
 
 Salvo pacto en contrario, la hipoteca no comprenderá:
 
-Los frutos industriales de los bienes hipotecados, siempre que esos frutos se hayan producido antes de que el acreedor exija el pago de su crédito; y
+I. Los frutos industriales de los bienes hipotecados, siempre que esos frutos se hayan producido antes de que el acreedor exija el pago de su crédito; y
 
-Las rentas vencidas y no satisfechas al tiempo de exigirse el cumplimiento de la obligación garantizada.
+II. Las rentas vencidas y no satisfechas al tiempo de exigirse el cumplimiento de la obligación garantizada.
 
 ###### Artículo 3076.
 
 No se podrán hipotecar:
 
-Los bienes muebles, salvo los que teniendo el carácter de frutos pendientes o de pertenencias de un inmueble, se hipotequen con éste;
+I. Los bienes muebles, salvo los que teniendo el carácter de frutos pendientes o de pertenencias de un inmueble, se hipotequen con éste;
 
-Las servidumbres, a no ser que se hipotequen juntamente con el predio dominante;
+II. Las servidumbres, a no ser que se hipotequen juntamente con el predio dominante;
 
-El uso y la habitación; y
+III. El uso y la habitación; y
 
-Los bienes litigiosos, a no ser que la demanda origen del pleito se haya registrado preventivamente, o si se hace constar en el título constitutivo de la hipoteca que el acreedor tiene conocimiento del litigio; pero en cualquiera de ambos casos, la hipoteca quedará pendiente de la resolución del pleito.
+IV. Los bienes litigiosos, a no ser que la demanda origen del pleito se haya registrado preventivamente, o si se hace constar en el título constitutivo de la hipoteca que el acreedor tiene conocimiento del litigio; pero en cualquiera de ambos casos, la hipoteca quedará pendiente de la resolución del pleito.
 
 ###### Artículo 3077.
 
@@ -16959,17 +17016,17 @@ La hipoteca necesaria durará el mismo tiempo que la obligación que con ella se
 
 Tienen derecho de pedir la hipoteca necesaria para seguridad de sus créditos:
 
-El coheredero o partícipe, sobre los inmuebles repartidos, en cuanto importen los respectivos saneamientos o el exceso de los bienes que hayan recibido;
+I. El coheredero o partícipe, sobre los inmuebles repartidos, en cuanto importen los respectivos saneamientos o el exceso de los bienes que hayan recibido;
 
-Los descendientes de cuyos bienes fueren meros administradores los ascendientes, sobre los bienes de éstos, para garantizar la conservación y devolución de aquéllos, teniendo en cuenta lo que dispone la fracción III del artículo 1103;
+II. Los descendientes de cuyos bienes fueren meros administradores los ascendientes, sobre los bienes de éstos, para garantizar la conservación y devolución de aquéllos, teniendo en cuenta lo que dispone la fracción III del artículo 1103;
 
-Los menores y demás incapacitados, sobre los bienes de sus tutores, por los que éstos administren;
+III. Los menores y demás incapacitados, sobre los bienes de sus tutores, por los que éstos administren;
 
-Los legatarios, por el importe de sus legados, si no hubiere hipoteca especial designada por el mismo testador;
+IV. Los legatarios, por el importe de sus legados, si no hubiere hipoteca especial designada por el mismo testador;
 
-Los acreedores de la herencia, por el importe de sus créditos, si en la misma existen bienes inmuebles o derechos reales sobre bienes raíces; y
+V. Los acreedores de la herencia, por el importe de sus créditos, si en la misma existen bienes inmuebles o derechos reales sobre bienes raíces; y
 
-El Estado, los municipios y los establecimientos públicos, sobre los bienes de sus administradores o recaudadores, para asegurar las rentas de sus respectivos cargos.
+VI. El Estado, los municipios y los establecimientos públicos, sobre los bienes de sus administradores o recaudadores, para asegurar las rentas de sus respectivos cargos.
 
 La constitución de la hipoteca en los casos a que se refieren las fracciones II y III, puede ser pedida por los que por ley deben ser herederos del menor o de los demás incapacitados, y en su defecto por el Ministerio Público.
 
@@ -17013,27 +17070,27 @@ La hipoteca produce todos sus efectos jurídicos contra tercero mientras no sea 
 
 La hipoteca se extingue, a petición de parte interesada y mediante declaración judicial:
 
-Cuando se extingue el bien hipotecado;
+I. Cuando se extingue el bien hipotecado;
 
-Cuando se extinga la obligación a que sirvió de garantía, salvo los casos de hipoteca de propietario;
+II. Cuando se extinga la obligación a que sirvió de garantía, salvo los casos de hipoteca de propietario;
 
-Cuando se expropie por causa de utilidad pública el bien hipotecado, observándose lo dispuesto en el artículo 3091;
+III. Cuando se expropie por causa de utilidad pública el bien hipotecado, observándose lo dispuesto en el artículo 3091;
 
-Cuando se resuelva o extinga el derecho del constituyente de la hipoteca sobre el bien gravado;
+IV. Cuando se resuelva o extinga el derecho del constituyente de la hipoteca sobre el bien gravado;
 
-Cuando se remate judicialmente el bien hipotecado, teniendo aplicación lo prevenido en el artículo 2604;
+V. Cuando se remate judicialmente el bien hipotecado, teniendo aplicación lo prevenido en el artículo 2604;
 
-Por la remisión expresa del acreedor; y
+VI. Por la remisión expresa del acreedor; y
 
-Por la declaración de estar prescrita la acción hipotecaria o la obligación principal.
+VII. Por la declaración de estar prescrita la acción hipotecaria o la obligación principal.
 
 ###### Artículo 3128.
 
 Para los efectos de la fracción I del artículo anterior, se extingue el inmueble hipotecado:
 
-Cuando se destruye; y
+I. Cuando se destruye; y
 
-Cuando queda fuera del comercio.
+II. Cuando queda fuera del comercio.
 
 ###### Artículo 3129.
 
@@ -17083,15 +17140,15 @@ Es válida la transacción sobre los derechos pecuniarios que de la declaración
 
 Estará afectada de nulidad absoluta la transacción que verse:
 
-Sobre las consecuencias jurídicas de un delito, de un acto doloso o de un hecho ilícito que puedan tener realización en el futuro;
+I. Sobre las consecuencias jurídicas de un delito, de un acto doloso o de un hecho ilícito que puedan tener realización en el futuro;
 
-Sobre la acción civil que nazca de un delito o culpa futuros;
+II. Sobre la acción civil que nazca de un delito o culpa futuros;
 
-Sobre sucesión futura;
+III. Sobre sucesión futura;
 
-Sobre una herencia, antes de visto el testamento, si lo hay; y
+IV. Sobre una herencia, antes de visto el testamento, si lo hay; y
 
-Sobre el derecho de recibir alimentos, pero no la transacción que verse sobre las cantidades que ya sean debidas por alimentos caídos pero no pagados.
+V. Sobre el derecho de recibir alimentos, pero no la transacción que verse sobre las cantidades que ya sean debidas por alimentos caídos pero no pagados.
 
 ###### Artículo 3140.
 
@@ -17135,11 +17192,11 @@ Cuando el bien dado tiene vicios o gravámenes ignorados por el que lo recibió,
 
 La transacción puede tener por objeto:
 
-Crear, transmitir, modificar o extinguir derechos respecto de ambas partes o de una de ellas, siempre y cuando guarden alguna relación con los derechos disputados o inciertos.
+I. Crear, transmitir, modificar o extinguir derechos respecto de ambas partes o de una de ellas, siempre y cuando guarden alguna relación con los derechos disputados o inciertos.
 
-Declarar o reconocer los derechos que son objeto de las diferencias sobre las que la transacción recae;
+II. Declarar o reconocer los derechos que son objeto de las diferencias sobre las que la transacción recae;
 
-Establecer certidumbre en cuanto a derechos dudosos o inciertos, determinando en su caso sus alcances y efectos.
+III. Establecer certidumbre en cuanto a derechos dudosos o inciertos, determinando en su caso sus alcances y efectos.
 
 La declaración o reconocimiento de los derechos a que se refiere la fracción II, no obliga al que la hace a garantizarlos, ni le impone responsabilidad alguna en el caso de evicción salvo pacto en contrario, ni tampoco implica un título propio para fundar la prescripción en perjuicio de tercero, pero sí en contra de quien haga la declaración o reconocimiento.
 
@@ -17181,17 +17238,71 @@ Para la preparación del juicio de árbitros y el de arbitradores y su tramitaci
 
 #### Capítulo PRIMERO · De la institución, del sistema y de los efectos del registro
 
+##### Sección PRIMERA · De la Institución
+
 ###### Artículo 3157.
 
-Para el registro de los acontecimientos jurídicos que conforme a las leyes deben registrarse, funcionará una dependencia del Poder Ejecutivo local que se denominará Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo que tendrá oficinas en los lugares que el Ejecutivo del Estado acuerde.
+Para el registro de los acontecimientos jurídicos que conforme a las leyes deben registrarse, funcionará un Órgano Administrativo Desconcentrado de la Secretaría de Gobierno, dotado de autonomía técnica, funcional, de gestión y ejecución, denominado Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo que tendrá oficinas en los lugares que el Ejecutivo del Estado acuerde.
+
+*Artículo reformado POE 07-09-2026*
+
+##### Sección SEGUNDA · Del Sistema Inmobiliario de Quintana Roo
 
 ###### Artículo 3158.
 
-*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2004*
+El Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo será en cuanto a la forma y manera de llevarlo a cabo, a través del Sistema de Folio Registral y en cuanto a sus efectos será, en unos casos, además de publicitario, constitutivo, y en otros, meramente publicitario.
 
-El Registro Público de la Propiedad de Quintana Roo será en cuanto a la forma y manera de llevarlo a cabo, por el sistema de folio registral, y en cuanto a sus efectos será, en unos casos, además de publicitario, constitutivo, y en otros, meramente publicitario.
+El folio registral electrónico es el número único que identifica a cada bien, persona o actos referidos a estos, al que en lo sucesivo se le denominará el o los Folios.
 
-El folio registral es el número único que identifica a cada bien, persona o actos referidos a éstos, al que en lo sucesivo se le denominará el o los Folios.
+*Artículo reformado POE 07-09-2026*
+
+###### Artículo 3158 Bis.
+
+El Sistema Inmobiliario de Quintana Roo se regirá por las disposiciones del presente Código, del Reglamento del Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo, de los Lineamientos para Trámites y Servicios del Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo y demás disposiciones legales reglamentarias y administrativas vigentes y aplicables en la materia.
+
+*Artículo adicionado POE 07-09-2026*
+
+###### Artículo 3158 Ter.
+
+El Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo operará a través del Sistema Inmobiliario de Quintana Roo, el cual se constituye como la plataforma informática y base de datos centralizada oficial para la gestión de información de la institución, para llevar a cabo las operaciones de los procesos registrales de manera digital, el cual tiene por objeto principal el resguardo digital de la información relacionada con cada Folio Registral Electrónico.
+
+Mediante dicha plataforma se realizará la recepción, prevención, captura, almacenamiento, custodia, seguridad, consulta, certificación, verificación, administración, transmisión, generación, inscripción, envío, archivo, reproducción, anotación y procesamiento de la información registral.
+
+*Artículo adicionado POE 07-09-2026*
+
+###### Artículo 3158 Quater.
+
+El Sistema Inmobiliario de Quintana Roo contará con una base de datos estatal y con los siguientes portales digitales:
+
+I.- Portal Ciudadano;
+
+II.- Portal de Notarios, siendo este el único medio de ingreso para los trámites y servicios que soliciten las Notarías ante el Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo, y
+
+III.- Portal de Autoridades.
+
+La base de datos se integrará con el conjunto de la información que produzca cada inscripción o anotación de los actos o negocios jurídicos registrables.
+
+*Artículo adicionado POE 07-09-2026*
+
+###### Artículo 3158 Quinquies.
+
+Las determinaciones que emita el Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo respecto de la inscripción, suspensión, denegación, rectificación o cancelación de actos registrales, deberán encontrarse debidamente fundadas y motivadas y constarán en documentos electrónicos expedidos a través del Sistema Inmobiliario de Quintana Roo.
+
+Los documentos electrónicos emitidos por el Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo deberán incorporar los mecanismos de autenticación, validación y seguridad tecnológica previstos en la legislación aplicable, incluyendo, en su caso, los siguientes elementos de seguridad:
+
+a) Firma Electrónica Avanzada.- Al conjunto de datos y caracteres que permite la identificación de la persona firmante, misma que ha sido creada a través de medios electrónicos bajo su control exclusivo, de manera que se encuentra vinculada únicamente a la misma y a los datos a los que se refiere, lo que permite que sea detectable cualquier modificación ulterior de estos, la cual produce los mismos efectos jurídicos que la firma autógrafa en los términos previstos en la Ley de Firma Electrónica Avanzada, el Código de Comercio y las respectivas Normas Oficiales Mexicanas;
+
+b) Sello Digital de Tiempo.- Al registro que prueba que un dato existía antes de la fecha y hora de emisión del citado Sello, en los términos que se establezca en la Norma Oficial Mexicana sobre digitalización;
+
+c) Código QR.- Al código que permita comprobar la autenticidad de su contenido, y
+
+d) Demás medios de verificación electrónica que se incorporen para permitir corroborar su autenticidad e integridad.
+
+Los documentos emitidos conforme al presente artículo tendrán la misma validez y eficacia jurídica que los documentos suscritos mediante firma autógrafa y serán oponibles frente a terceros en términos de las disposiciones legales aplicables.
+
+*Artículo adicionado POE 07-09-2026*
+
+##### Sección TERCERA · De los Efectos del Registro
 
 ###### Artículo 3159.
 
@@ -17199,7 +17310,9 @@ El registro será constitutivo en lo que respecta a los convenios y contratos po
 
 ###### Artículo 3160.
 
-Los contratos a que se refiere el artículo anterior sólo se perfeccionan y surten plenamente efectos hasta que se registren.
+Los convenios y contratos a que se refiere el artículo anterior sólo se perfeccionan y surten plenamente efectos hasta que se registren.
+
+*Párrafo reformado POE 07-09-2026*
 
 La función en los casos de adquisición de la propiedad por usucapión, accesión, sucesión hereditaria o ejecución forzosa se realiza mediante la inscripción de la resolución judicial que la declare o decrete respectivamente.
 
@@ -17221,11 +17334,11 @@ Tratándose de testamentos ológrafos depositados en el Registro, se estará a l
 
 Sólo se registrarán, no por transcripción sino por inscripción de los documentos relativos, los derechos, gravámenes, actos, negocios y contratos que conforme a este Código sean registrables y cuya existencia fehacientemente se compruebe por:
 
-Los testimonios de las escrituras o actas notariales, u otros documentos auténticos;
+I. Los testimonios de las escrituras o actas notariales, u otros documentos auténticos;
 
-Las copias certificadas de resoluciones y providencias judiciales; y
+II. Las copias certificadas de resoluciones y providencias judiciales; y
 
-Los documentos privados que fueren válidos con arreglo a la ley, siempre que al calce de los mismos haya la constancia de que el notario, el registrador o el Juez de Primera Instancia, Menor o de Paz, se cercioraron, en la ratificación de las firmas, de la autenticidad de éstas y de que las partes, gozando de su cabal juicio, expresaron su voluntad libres de toda coacción. Dicha constancia deberá estar firmada por los mencionados funcionarios y por su secretario, en su caso, y llevar el sello correspondiente.
+III. Los documentos privados que fueren válidos con arreglo a la ley, siempre que al calce de los mismos haya la constancia de que el notario, el registrador o el Juez de Primera Instancia, Menor o de Paz, se cercioraron, en la ratificación de las firmas, de la autenticidad de éstas y de que las partes, gozando de su cabal juicio, expresaron su voluntad libres de toda coacción. Dicha constancia deberá estar firmada por los mencionados funcionarios y por su secretario, en su caso, y llevar el sello correspondiente.
 
 Hecho el registro, serán devueltos los documentos al que los presentó, con la anotación de la fecha, folio y número en que quedaron registrados.
 
@@ -17235,21 +17348,21 @@ Los actos ejecutados y los negocios o contratos otorgados en otra entidad federa
 
 ###### Artículo 3164.
 
-El reglamento precisará la forma y manera en que deberán llevarse los folios del Registro y practicarse los asientos y señalará los datos que deberán contener las notas marginales y de presentación, los asientos preventivos y definitivos, y las cancelaciones tanto de las anotaciones como de los asientos.
+El Reglamento del Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo preverá la forma y elementos que deberán contener los Folios Registrales Electrónicos, las características de las formas precodificadas para su inscripción; los procedimientos y requisitos para la inscripción, rectificación, modificación o cancelación de un acto registral.
+
+*Artículo reformado POE 07-09-2026*
 
 ###### Artículo 3165.
 
-*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2004*
+Derogado.
 
-El Registro Público de la Propiedad operará a través de un programa informático que contendrá una base de datos, la cual deberá contar con al menos un respaldo electrónico.
-
-Mediante el programa informático se realizará la captura, almacenamiento, custodia, seguridad, consulta, reproducción, verificación, administración y transmisión de la información registral, en los términos que fije el Reglamento.
+*Artículo derogado POE 07-09-2026*
 
 ###### Artículo 3166.
 
-*REFORMADO, P.O. 18 DE NOVIEMBRE DE 2004*
+En los casos en los que se suspenda temporalmente la operatividad del Sistema Inmobiliario de Quintana Roo por caso fortuito o causas de fuerza mayor decretadas por autoridad competente y publicada mediante comunicación oficial, podrán recibirse los documentos de manera física en las oficinas de las Delegaciones del Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo y continuar el procedimiento de registro una vez reestablecido el servicio, capturándose en el Sistema Inmobiliario de Quintana Roo, la información recibida durante la contingencia.
 
-En los casos de suspensión temporal del servicio registral electrónico por causa de fuerza mayor, podrán recibirse los documentos y continuar el procedimiento de registro de manera manual en las formas precodificadas, debiéndose una vez reestablecido el servicio, capturar en el programa informático del sistema, la información generada durante la contingencia.
+*Artículo reformado POE 18-11-2004, 07-09-2026*
 
 ###### Artículo 3167.
 
@@ -17265,7 +17378,11 @@ La anterior disposición no es aplicable a los casos en que se trate de hechos, 
 
 Si llegara por no haberse aún hecho la correspondiente inscripción en el Registro, quien en éste todavía figurase como dueño, a otorgar escritura de enajenación onerosa, o gratuita, a favor de un tercero, la operación tendrá validez y podrá registrarse, pero hará incurrir al enajenante en la sanción que atendiendo a la cuantía de la enajenación primera, corresponda al delito de fraude, sin perjuicio de que devuelva al primer adquirente lo que de él recibió, con todos los gastos legales que hubiera hecho, y además lo resarza de los correspondientes daños y perjuicios. Si el tercer adquirente es de mala fe también será castigado como coautor del expresado delito, quedando afectado de nulidad absoluta el contrato por el que adquirió.
 
+*Párrafo reformado POE 07-09-2026*
+
 Las anteriores sanciones de reparación e indemnización económicas se impondrán, además de la privativa de la libertad, como pena pública en la sentencia penal respectiva, pero en todo caso el ofendido tendrá acción para reclamarlas en la vía civil.
+
+*Párrafo reformado POE 07-09-2026*
 
 ###### Artículo 3169.
 
@@ -17277,7 +17394,9 @@ Para que la constancia fehaciente de la inscripción de propiedad a que se refie
 
 ###### Artículo 3171.
 
-Para los efectos de los tres artículos anteriores y los del Registro, es tercero toda persona que sin haber intervenido ni como autor ni como parte en un negocio jurídico específicamente determinado, inscrito en el Registro, posteriormente entra en relación con alguno de los contratantes respecto del bien o derecho que fue materia de dicho negocio, por haber adquirido a su favor derechos o gravámenes sobre ese bien o ese derecho, o por haberlos embargado.
+Para los efectos de este Código y de la legislación registral, se considera tercero a toda persona que, sin haber intervenido ni como autor ni como parte en un negocio jurídico específicamente determinado, inscrito en el Registro, posteriormente entra en relación con alguno de los contratantes respecto del bien o derecho que fue materia de dicho negocio, por haber adquirido a su favor derechos o gravámenes sobre ese bien o ese derecho, o por haberlos embargado.
+
+*Párrafo reformado POE 07-09-2026, 07-09-2026*
 
 El tercero será de buena fe si al adquirir o embargar desconoce en lo absoluto la inexactitud registral, esto es, la discordancia entre la realidad jurídica y el contenido de los asientos del Registro.
 
@@ -17351,23 +17470,23 @@ Si sólo se hubiere extendido el asiento de presentación, tampoco podrá inscri
 
 Los registradores calificarán bajo su responsabilidad los documentos que se presenten para la práctica de alguna inscripción o anotación, las que suspenderán o denegarán en los casos siguientes:
 
-Cuando el título presentado no sea de los que deben inscribirse o anotarse;
+I. Cuando el título presentado no sea de los que deben inscribirse o anotarse;
 
-Cuando el documento no revista las formas extrínsecas que establezca la ley;
+II. Cuando el documento no revista las formas extrínsecas que establezca la ley;
 
-Cuando los funcionarios ante quienes se haya otorgado o ratificado el documento, no hayan hecho constar la capacidad de los otorgantes, o cuando sea notoria la incapacidad de éstos;
+III. Cuando los funcionarios ante quienes se haya otorgado o ratificado el documento, no hayan hecho constar la capacidad de los otorgantes, o cuando sea notoria la incapacidad de éstos;
 
-Cuando el contenido del documento sea notoriamente contrario a las leyes prohibitivas o de interés público;
+IV. Cuando el contenido del documento sea notoriamente contrario a las leyes prohibitivas o de interés público;
 
-Cuando el negocio jurídico de que se trate carezca de validez;
+V. Cuando el negocio jurídico de que se trate carezca de validez;
 
-Cuando haya incompatibilidad entre el texto del documento y los asientos del registro;
+VI. Cuando haya incompatibilidad entre el texto del documento y los asientos del registro;
 
-Cuando se trate de resoluciones judiciales que provengan de Juez notoriamente incompetente;
+VII. Cuando se trate de resoluciones judiciales que provengan de Juez notoriamente incompetente;
 
-Cuando no se individualicen los bienes del deudor sobre los que constituyan un derecho real, o cuando no se fije la cantidad máxima que garantice un gravamen en el caso de obligaciones de monto indeterminado; y
+VIII. Cuando no se individualicen los bienes del deudor sobre los que constituyan un derecho real, o cuando no se fije la cantidad máxima que garantice un gravamen en el caso de obligaciones de monto indeterminado; y
 
-Cuando falte algún otro requisito que deba llenar el documento de acuerdo con este Código u otras leyes aplicables.
+IX. Cuando falte algún otro requisito que deba llenar el documento de acuerdo con este Código u otras leyes aplicables.
 
 ###### Artículo 3186.
 
@@ -17425,25 +17544,25 @@ La cancelación de las inscripciones y anotaciones preventivas podrá ser total 
 
 Podrá pedirse y deberá ordenarse, en su caso, la cancelación total:
 
-Cuando se extinga por completo el inmueble objeto de la inscripción;
+I. Cuando se extinga por completo el inmueble objeto de la inscripción;
 
-Cuando se extinga, también por completo, el derecho inscrito o anotado;
+II. Cuando se extinga, también por completo, el derecho inscrito o anotado;
 
-Cuando se declare la nulidad del título en cuya virtud se haya hecho la inscripción o anotación;
+III. Cuando se declare la nulidad del título en cuya virtud se haya hecho la inscripción o anotación;
 
-Cuando se declare la nulidad del asiento;
+IV. Cuando se declare la nulidad del asiento;
 
-Cuando sea vendido judicialmente el inmueble que reporte el gravamen en el caso previsto en el artículo 2604; y
+V. Cuando sea vendido judicialmente el inmueble que reporte el gravamen en el caso previsto en el artículo 2604; y
 
-Cuando tratándose de cédula hipotecaria o de embargo, hayan transcurrido dos años desde la fecha del asiento, sin que el interesado haya promovido en el juicio correspondiente.
+VI. Cuando tratándose de cédula hipotecaria o de embargo, hayan transcurrido dos años desde la fecha del asiento, sin que el interesado haya promovido en el juicio correspondiente.
 
 ###### Artículo 3194.
 
 Podrá pedirse y deberá decretarse, en su caso, la cancelación parcial:
 
-Cuando se reduzca el inmueble objeto de la inscripción o anotación preventiva; y
+I. Cuando se reduzca el inmueble objeto de la inscripción o anotación preventiva; y
 
-Cuando se reduzca el derecho inscrito o anotado.
+II. Cuando se reduzca el derecho inscrito o anotado.
 
 ###### Artículo 3195.
 
@@ -17465,11 +17584,11 @@ Los padres como administradores de los bienes de sus hijos, los tutores de menor
 
 El registro se diversificará en los siguientes ramos:
 
-Registro inmobiliario;
+I. Registro inmobiliario;
 
-Registro mobiliario; y
+II. Registro mobiliario; y
 
-Registro de personas jurídicas o morales.
+III. Registro de personas jurídicas o morales.
 
 ### Título SEGUNDO · Del registro inmobiliario
 
@@ -17479,35 +17598,35 @@ Registro de personas jurídicas o morales.
 
 En el Registro de la Propiedad Inmueble se inscribirán:
 
-Los títulos por los cuales se creé, declare, reconozca, adquiera, transmita, modifique, limite, grave o extinga el dominio, la posesión originaria y los demás derechos reales sobre inmuebles;
+I. Los títulos por los cuales se creé, declare, reconozca, adquiera, transmita, modifique, limite, grave o extinga el dominio, la posesión originaria y los demás derechos reales sobre inmuebles;
 
-Las resoluciones que aprueben la constitución del patrimonio de familia;
+II. Las resoluciones que aprueben la constitución del patrimonio de familia;
 
-Los contratos de arrendamiento de bienes inmuebles por un período mayor de seis años y aquéllos en que haya anticipos de rentas por más de tres años;
+III. Los contratos de arrendamiento de bienes inmuebles por un período mayor de seis años y aquéllos en que haya anticipos de rentas por más de tres años;
 
-Los embargos trabados sobre bienes inmuebles; y
+IV. Los embargos trabados sobre bienes inmuebles; y
 
-Los demás títulos que la ley ordene expresamente que sean registrados.
+V. Los demás títulos que la ley ordene expresamente que sean registrados.
 
 ###### Artículo 3200.
 
 Se anotarán preventivamente en el Registro inmobiliario:
 
-Las demandas relativas a la propiedad de bienes inmuebles o a la constitución, declaración, modificación, transmisión o extinción de cualquier derecho real sobre ellos;
+I. Las demandas relativas a la propiedad de bienes inmuebles o a la constitución, declaración, modificación, transmisión o extinción de cualquier derecho real sobre ellos;
 
-Las demandas promovidas para exigir el cumplimiento de contratos preparatorios o para dar forma legal al negocio o contrato concertado, cuando tenga por objeto inmuebles o derechos reales sobre los mismos;
+II. Las demandas promovidas para exigir el cumplimiento de contratos preparatorios o para dar forma legal al negocio o contrato concertado, cuando tenga por objeto inmuebles o derechos reales sobre los mismos;
 
-Las providencias judiciales que ordenen el secuestro o prohíban la enajenación de bienes inmuebles o derechos reales perfectamente determinados;
+III. Las providencias judiciales que ordenen el secuestro o prohíban la enajenación de bienes inmuebles o derechos reales perfectamente determinados;
 
-Los títulos presentados al Registro y cuya inscripción haya sido denegada o suspendida por el registrador;
+IV. Los títulos presentados al Registro y cuya inscripción haya sido denegada o suspendida por el registrador;
 
-Las fianzas legales o judiciales, de acuerdo con lo establecido en el artículo 3013 de este Código;
+V. Las fianzas legales o judiciales, de acuerdo con lo establecido en el artículo 3013 de este Código;
 
-Las declaraciones de expropiación, de limitación de dominio o de ocupación temporal de bienes inmuebles;
+VI. Las declaraciones de expropiación, de limitación de dominio o de ocupación temporal de bienes inmuebles;
 
-Las resoluciones judiciales en materia de amparo que ordenen la suspensión, provisional o definitiva, en relación con bienes inscritos en el Registro; y
+VII. Las resoluciones judiciales en materia de amparo que ordenen la suspensión, provisional o definitiva, en relación con bienes inscritos en el Registro; y
 
-Cualquier otro título que sea anotable, de acuerdo con este Código u otras leyes.
+VIII. Cualquier otro título que sea anotable, de acuerdo con este Código u otras leyes.
 
 #### Capítulo SEGUNDO · De la inmatriculación
 
@@ -17515,15 +17634,15 @@ Cualquier otro título que sea anotable, de acuerdo con este Código u otras ley
 
 La inmatriculación, o sea la primera inscripción de dominio de una finca en el Registro, puede llevarse a cabo mediante:
 
-Información de posesión;
+I. Información de posesión;
 
-Información de dominio;
+II. Información de dominio;
 
-Inscripción de cada una de las fracciones de terreno, o de éstas y de las casas constituidas sobre ellas, que el Gobierno Federal, el del Estado, los ayuntamientos o los organismos paraestatales dedicados a esta materia, enajenan a los particulares;
+III. Inscripción de cada una de las fracciones de terreno, o de éstas y de las casas constituidas sobre ellas, que el Gobierno Federal, el del Estado, los ayuntamientos o los organismos paraestatales dedicados a esta materia, enajenan a los particulares;
 
-Inscripción de las fracciones de terreno, o de éstas y de las casas construidas sobre ellas por los fraccionadores para su venta a particulares; y
+IV. Inscripción de las fracciones de terreno, o de éstas y de las casas construidas sobre ellas por los fraccionadores para su venta a particulares; y
 
-Inscripción de cada uno de los departamentos destinados a su enajenación en los edificios multifamiliares sujetos al régimen de condominio y de tiempo compartido.
+V. Inscripción de cada uno de los departamentos destinados a su enajenación en los edificios multifamiliares sujetos al régimen de condominio y de tiempo compartido.
 
 En los casos previstos en las fracciones I y II, se estará a lo dispuesto en los artículos 1848 y 1850 para la I, y 1854 para la II; y para los de las fracciones III, IV y V, a lo que sobre el particular disponga el Reglamento.
 
@@ -17533,23 +17652,23 @@ En los casos previstos en las fracciones I y II, se estará a lo dispuesto en lo
 
 Se inscribirá en los folios de operaciones sobre bienes muebles:
 
-Los contratos de compraventa de bienes muebles sujetos a condición resolutoria a que se refiere la fracción II del artículo 2580;
+I. Los contratos de compraventa de bienes muebles sujetos a condición resolutoria a que se refiere la fracción II del artículo 2580;
 
-Los contratos de compraventa de bienes muebles por los cuales el vendedor se reserva la propiedad de los mismos, a que se refiere el artículo 2593;
+II. Los contratos de compraventa de bienes muebles por los cuales el vendedor se reserva la propiedad de los mismos, a que se refiere el artículo 2593;
 
-Los contratos de prenda que mencionan los artículos 3019, 3020 y 3022;
+III. Los contratos de prenda que mencionan los artículos 3019, 3020 y 3022;
 
-Las facturas que amparen adquisición de vehículos de motor de combustión interna, así como de embarcaciones marítimas y aéreas en todos sus tipos.
+IV. Las facturas que amparen adquisición de vehículos de motor de combustión interna, así como de embarcaciones marítimas y aéreas en todos sus tipos.
 
 ###### Artículo 3203.
 
 En los folios de las personas jurídicas se inscribirán:
 
-Los instrumentos por los que se constituyan, reformen o disuelvan las sociedades y asociaciones civiles, y sus estatutos;
+I. Los instrumentos por los que se constituyan, reformen o disuelvan las sociedades y asociaciones civiles, y sus estatutos;
 
-Los instrumentos que contengan la protocolización de los estatutos de asociaciones y sociedades extranjeras de carácter civil y de sus reformas, cuando deban hacerse esas inscripciones conforme a las leyes; y
+II. Los instrumentos que contengan la protocolización de los estatutos de asociaciones y sociedades extranjeras de carácter civil y de sus reformas, cuando deban hacerse esas inscripciones conforme a las leyes; y
 
-Las fundaciones y asociaciones de beneficencia privada.
+III. Las fundaciones y asociaciones de beneficencia privada.
 
 ### Título CUARTO · Del Archivo General de Notarías
 
@@ -17571,13 +17690,13 @@ DISPOSICION FINAL
 
 El Registrador y en general todos los funcionarios o empleados del Registro, cuya denominación y funciones establecerá el Reglamento, además de las sanciones en que puedan incurrir penalmente, responderán en el orden civil de los daños y perjuicios que causen:
 
-Por negarse a realizar, infundadamente, las inscripciones y anotaciones que sean procedentes conforme a este Código;
+I. Por negarse a realizar, infundadamente, las inscripciones y anotaciones que sean procedentes conforme a este Código;
 
-Por llevar a cabo algún asiento indebidamente o demorarlo sin causa justificada;
+II. Por llevar a cabo algún asiento indebidamente o demorarlo sin causa justificada;
 
-Por cometer errores, inexactitudes u omisiones en los asientos o en los certificados que expidan; y
+III. Por cometer errores, inexactitudes u omisiones en los asientos o en los certificados que expidan; y
 
-Por no expedir éstos en el término que fije el Reglamento.
+IV. Por no expedir éstos en el término que fije el Reglamento.
 
 El funcionario o empleado que fuere condenado ejecutoriadamente por la reparación del daño y por la indemnización de los perjuicios, quedará suspendido del cargo hasta que haga el pago o lo asegure debidamente a satisfacción del reclamante.
 
@@ -17625,13 +17744,13 @@ Dado en la residencia del Poder Ejecutivo del Estado en la ciudad de Chetumal, c
 
 El Gobernador Constitucional del Estado
 
-JESUS MARTINEZ ROSS
+LIC. JESUS MARTINEZ ROSS
 
 (Rúbrica)
 
 El Secretario de Gobierno
 
-JOSE IRABIEN MEDINA
+LIC. JOSE IRABIEN MEDINA
 
 (Rúbrica)
 
@@ -18278,3 +18397,65 @@ El presente decreto entrará en vigor el día de su publicación en el Periódic
 **Transitorio SEGUNDO.**
 
 Se derogan todas las disposiciones que contravengan el presente decreto.
+
+DECRETO 260 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 07 DE SEPTIEMBRE DE 2026.
+
+**Primero.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
+
+**Segundo.**
+
+Se otorga un plazo de 90 días hábiles, contados a partir de la entrada en vigor del presente decreto, para que se lleven a cabo las reformas reglamentarias correspondientes y se expidan los Lineamientos para Trámites y Servicios del Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo.
+
+**Tercero.**
+
+Se otorga un plazo de 180 días naturales, contados a partir de la entrada en vigor del presente decreto, para que los Fedatarios Públicos realicen la totalidad de sus trámites a través del Portal respectivo de conformidad con la legislación aplicable.
+
+**Cuarto.**
+
+La información, asientos, folios, índices, antecedentes registrales, bases de datos y demás registros físicos o electrónicos que obren en poder del Registro Público de la Propiedad y del Comercio del Estado de Quintana Roo con anterioridad a la entrada en vigor del presente decreto conservarán plena validez jurídica.
+
+**Quinto.**
+
+Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al presente decreto.
+
+DECRETO 263 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 14 DE OCTUBRE DE 2026.
+
+**Primero.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
+
+**Segundo.**
+
+Se derogan todas las disposiciones que contravengan a lo dispuesto en el presente decreto.
+
+DECRETO 210 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 07 DE DICIEMBRE DE 2026.
+
+**Primero.**
+
+Las disposiciones contenidas en el presente Decreto entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
+
+**Segundo.**
+
+Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+DECRETO 235 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE DICIEMBRE DE
+
+**Primero.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
+
+**Segundo.**
+
+Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+DECRETO 249 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE DICIEMBRE DE 2026.
+
+**Primero.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
+
+**Segundo.**
+
+Se derogan todas las disposiciones que se opongan al presente Decreto.
