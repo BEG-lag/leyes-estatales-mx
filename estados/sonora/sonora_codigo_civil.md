@@ -10,8 +10,11 @@ articles: 3535
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=34690&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
-audit: sin_confirmar
+audit: coincide
 audit_date: '2026-12-19'
+congress_source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/10/AYj_yRdRTp33Ll6xgFzqCkF9bbYdO_B.doc
+corrected_articles:
+- '222'
 ---
 
 # Código Civil para el Estado de Sonora
@@ -1194,7 +1197,7 @@ N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRA
 
 ###### Artículo 222.
 
-Si por haber ocurrido la muerte en despoblado, por ignorancia o por cualquier otro motivo no se hubiere levantado oportunamente un acta de defunción, los interesados o el Ministerio Público promoverán información testimonial ante un Juez de Primera Instancia, y con esas diligencias el Oficial del Registro Civil levantará el acta omitida.
+Derogado.
 
 ###### Artículo 223.
 

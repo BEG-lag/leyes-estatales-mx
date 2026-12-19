@@ -10,7 +10,7 @@ articles: 86
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=89282&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
-audit: sin_confirmar
+audit: coincide
 audit_date: '2026-12-19'
 ---
 

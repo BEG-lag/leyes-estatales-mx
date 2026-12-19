@@ -5,20 +5,16 @@ slug: veracruz_codigo_penal
 kind: codigo
 jurisdiction: Veracruz
 published: '2003-11-07'
-last_reform: '2026-10-19'
+last_reform: '2026-12-17'
 articles: 471
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=37430&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
-audit: sin_confirmar
+source: https://www.legisver.gob.mx/leyes/LeyesPDF/CODIGOPENAL17122026.pdf
+publisher: H. Congreso del Estado de Veracruz
+captured: '2026-12-19'
+audit: coincide
 audit_date: '2026-12-19'
 ---
 
 # Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave
-
-## Libro PRIMERO · Libro PRIMERO
-
-### Título · PRELIMINAR
 
 ###### Artículo 1º.
 
@@ -26,7 +22,7 @@ Los ámbitos de validez para la aplicación de este código son: el espacial, el
 
 ###### Artículo 2º.
 
-Las normas relativas a los derechos humanos, contenidas en las Constituciones Políticas de los Estados Unidos Mexicanos y del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, respectivamente, así como en los Tratados Internacionales suscritos por el Depositario del Poder Ejecutivo Federal y aprobados por el Senado de la República, regirán en la aplicación de este código.
+Las normas relativas a los derechos humanos, contenidas en las Constituciones Políticas de los Estados Unidos Mexicanos y del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, respectivamente, así como en los Tratados Internacionales suscritos por el Depositario del Poder Ejecutivo Federal y aprobados por el Senado de la República, regirán en la aplicación de este código
 
 ###### Artículo 3º.
 
@@ -60,9 +56,9 @@ Las sanciones tendrán por objeto, además de la protección de los bienes jurí
 
 Las penas y las medidas de seguridad se impondrán en sentencia ejecutoria dentro del debido proceso legal, y se ejecutarán por las autoridades competentes.
 
-### Título I · DE LA LEY PENAL
+### TÍTULO I · DE LA LEY PENAL
 
-#### Capítulo I · APLICACIÓN EN EL ESPACIO
+#### CAPÍTULO I · APLICACIÓN EN EL ESPACIO
 
 ###### Artículo 11.
 
@@ -78,7 +74,7 @@ III. Por los delitos permanentes y por los continuados, que se sigan cometiendo 
 
 El lugar de la realización del delito es aquel en que se lleva a cabo la conducta típica.
 
-#### Capítulo II · APLICACIÓN EN EL TIEMPO
+#### CAPÍTULO II · APLICACIÓN EN EL TIEMPO
 
 ###### Artículo 13.
 
@@ -94,27 +90,27 @@ Si la nueva disposición entra en vigor durante la extinción de la pena o medid
 
 Cuando la nueva norma deje de considerar una determinada conducta como delictuosa, se ordenará la libertad absoluta de los sujetos activos, cesando el procedimiento o los efectos de la sentencia pronunciada.
 
-#### Capítulo III · APLICACIÓN EN CUANTO A LAS PERSONAS
+#### CAPÍTULO III · APLICACIÓN EN CUANTO A LAS PERSONAS
 
 ###### Artículo 15.
 
 Este código se aplicará a todas las personas sin distinción alguna, con las excepciones que sobre inimputabilidad, aplicación de usos y costumbres de las comunidades indígenas, inmunidades y satisfacción previa de requisitos de procedencia, establezcan las leyes.
 
-#### Capítulo IV · LEYES ESPECIALES
+#### CAPÍTULO IV · LEYES ESPECIALES
 
 ###### Artículo 16.
 
-Para los delitos previstos en leyes especiales, se aplicarán supletoriamente las disposiciones de este código.
+Para los delitos previstos en leyes especiales, se aplicarán supletoriamente las disposiciones de este código
 
-#### Capítulo V · RESOLUCIÓN DE CONFLICTO DE NORMAS
+#### CAPÍTULO V · RESOLUCIÓN DE CONFLICTO DE NORMAS
 
 ###### Artículo 17.
 
 Cuando un mismo delito esté regulado en normas o leyes diversas, la especial prevalecerá sobre la general, la de mayor alcance absorberá a la de menor amplitud y la principal excluirá a la secundaria.
 
-### Título II · EL DELITO
+### TÍTULO II · EL DELITO
 
-#### Capítulo I · CONDUCTA, HECHOS Y CLASIFICACIÓN DE LOS DELITOS
+#### CAPÍTULO I · CONDUCTA, HECHOS Y CLASIFICACIÓN DE LOS DELITOS
 
 ###### Artículo 18.
 
@@ -136,7 +132,7 @@ II. Permanente o continuo, cuando integrado el tipo la conducta se prolonga en e
 
 III. Continuado, cuando con unidad de propósito delictivo, pluralidad de conductas e identidad de sujeto pasivo se viola el mismo precepto legal.
 
-#### Capítulo II · DOLO Y CULPA
+#### CAPÍTULO II · DOLO Y CULPA
 
 ###### Artículo 21.
 
@@ -146,13 +142,13 @@ Obra con dolo, el que conociendo las circunstancias que integran la descripción
 
 Hay culpa cuando violando un deber de cuidado se realiza una conducta o hecho cuyas consecuencias eran previsibles y no se previeron; cuando habiéndose previsto se confía en que no sucederán; o por impericia.
 
-#### Capítulo III · ERROR
+#### CAPÍTULO III · ERROR
 
 ###### Artículo 22.
 
 A quien cometa un delito por error en perjuicio de persona distinta de aquella contra la que iba dirigida su acción, no le serán aplicables las circunstancias que deriven de la cualidad del ofendido, salvo para efectos de la reparación del daño, siendo en cambio valuadas, para los efectos de la sanción, las particularidades subjetivas en las que deliberó y ejecutó el delito.
 
-#### Capítulo IV · CAUSAS QUE EXCLUYEN EL DELITO
+#### CAPÍTULO IV · CAUSAS QUE EXCLUYEN EL DELITO
 
 ###### Artículo 23.
 
@@ -180,7 +176,7 @@ I. Actuar en cumplimiento de un deber jurídico o en ejercicio legítimo de un d
 
 II. Actuar contra lo dispuesto en una norma de naturaleza penal incumpliendo su mandato por tener un impedimento legítimo;
 
-*REFORMADA [N. DE E. CON SUS INCISOS], G.O. 1 DE DICIEMBRE DE 2017*
+*REFORMADA, G.O. 1 DE DICIEMBRE DE2017*
 
 III. Actuar en defensa de su persona, de su familia, de los bienes propios o de un tercero, repeliendo una agresión, actual o inminente y sin derecho; a no ser que intervino alguna de las siguientes circunstancias:
 
@@ -188,13 +184,13 @@ a. Existió una provocación inmediata y suficiente por parte de la persona que 
 
 b. Utilizó un medio irracional para repeler la agresión de acuerdo con la necesidad.
 
-*[N. DE E. PERTENECE A LA FRACCIÓN III, G.O. 1 DE DICIEMBRE DE 2017]*
-
 Se presumirá la defensa legítima, salvo prueba en contrario, al causar un daño, lesión o incluso la privación de la vida, a quien, por cualquier medio, trate de penetrar o penetre sin derecho al lugar en que, temporal o permanentemente, habite el que se defiende, su familia o cualquier persona a la que tenga obligación de defender, o donde se encuentren bienes propios o ajenos respecto de los que tenga igual obligación de defensa, o bien, lo encuentre al interior de alguno de aquellos lugares; siempre y cuando medien circunstancias que revelen la probabilidad de una agresión.
 
 IV. La necesidad de salvar un bien jurídico propio o ajeno, de un peligro grave, actual o inminente que no se tuviere el deber jurídico de afrontarlo, no provocado por el agente dolosa o culposamente, lesionando otro bien jurídico de igual o menor valor;
 
-V. (DEROGADA, G.O. 26 DE SEPTIEMBRE DE 2008)
+*DEROGADO, G.O. 26 DE SEPTIEMBRE DE 2008*
+
+V. Derogado;
 
 VI. Que se produzca un resultado que no se previó, por ser imprevisible.
 
@@ -204,9 +200,9 @@ Son causas de inculpabilidad:
 
 I. Que razonablemente no pueda exigirse al agente una conducta diversa de la que llevó a cabo;
 
-*REFORMADA, G.O. 31 DE OCTUBRE DE 2025*
+*REFORMADA; G.O. 31 DE OCTUBRE DE 2025*
 
-II. Que el agente actúe por miedo o temor fundado e irresistible de un mal inminente o grave en su persona, o de alguien ligado a él, cuando se trate de:
+II. Que el agente actúe por miedo o temor fundado e irresistible de un mal inminente o grave en su persona o de alguien ligado a él cuando se trate de:
 
 a) Los ascendientes y descendientes consanguíneos, afines o por adopción, dentro del primer grado, y los tutores legalmente nombrados;
 
@@ -226,9 +222,9 @@ IV. La inimputabilidad.
 
 Serán inimputables:
 
-*REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2006) (F. DE E., G.O. 15 DE SEPTIEMBRE DE 2006*
+*REFORMADO, G.O. 11 DE SEPTIEMBRE DE 2006*
 
-a) Los menores de dieciocho años de edad.
+a) Los menores de dieciocho años de edad;
 
 b) Los que al momento de realizar la conducta típica carezcan de capacidad para comprender el hecho ilícito por trastorno, enajenación o retraso mentales; y
 
@@ -238,7 +234,7 @@ c) Los que al momento de realizar la conducta típica, a virtud de cualquier cau
 
 Las causas de exclusión del delito se harán valer de oficio en cualquier etapa del procedimiento.
 
-#### Capítulo V · LA TENTATIVA
+#### CAPÍTULO V · LA TENTATIVA
 
 ###### Artículo 28.
 
@@ -248,7 +244,7 @@ Existe tentativa cuando, con el propósito de cometer un delito, se inicia su ej
 
 Cuando iniciada la ejecución de un delito el autor desista voluntariamente de llevar a cabo todos los actos necesarios para consumarlo, sólo se le aplicará sanción por los actos ejecutados si éstos constituyen delito por sí mismos.
 
-#### Capítulo VI · CONCURSO DE DELITOS
+#### CAPÍTULO VI · CONCURSO DE DELITOS
 
 ###### Artículo 30.
 
@@ -262,11 +258,11 @@ Existe concurso ideal cuando el agente, con una sola conducta, viola varias disp
 
 No hay concurso cuando las conductas constituyen un delito continuado.
 
-#### Capítulo VII · REINCIDENCIA Y HABITUALIDAD
-
-###### Artículo 33.
+#### CAPÍTULO VII · REINCIDENCIA Y HABITUALIDAD
 
 *REFORMADO, G.O. 14 DE AGOSTO DE 2013*
+
+###### Artículo 33.
 
 Hay reincidencia siempre que el condenado por sentencia ejecutoria, dictada por cualquier tribunal de la República Mexicana o del extranjero, cometa otro delito en la entidad, si no ha transcurrido, desde el cumplimiento de la condena, un término igual al de la prescripción de la pena.
 
@@ -274,9 +270,9 @@ Hay reincidencia siempre que el condenado por sentencia ejecutoria, dictada por 
 
 La condena impuesta en el extranjero o en otra entidad federativa se tendrá en cuenta si proviniere de algún delito que tenga tal carácter en el Estado.
 
-###### Artículo 35.
-
 *REFORMADO, G.O. 14 DE AGOSTO DE 2013*
+
+###### Artículo 35.
 
 Se considerará delincuente habitual o multirreincidente a quien haya sido condenado, cuando menos, por tres delitos dolosos del mismo género.
 
@@ -284,7 +280,7 @@ Se considerará delincuente habitual o multirreincidente a quien haya sido conde
 
 No se aplicarán los artículos anteriores de este capítulo cuando se trate de delitos que atenten contra la seguridad del Estado o cuando el sujeto activo haya sido indultado.
 
-#### Capítulo VIII · AUTORES, PARTÍCIPES, PANDILLEROS Y ASOCIACIÓN DELICTUOSA
+#### CAPÍTULO VIII · AUTORES, PARTÍCIPES, PANDILLEROS Y ASOCIACIÓN DELICTUOSA
 
 ###### Artículo 37.
 
@@ -310,7 +306,7 @@ La pandilla existe cuando tres o más personas se reúnen habitual, ocasional o 
 
 Existe asociación delictuosa cuando tres o más personas se reúnen para cometer, en forma reiterada, delitos de los tipificados en este código.
 
-#### Capítulo IX · COMUNICABILIDAD DE CIRCUNSTANCIAS
+#### CAPÍTULO IX · COMUNICABILIDAD DE CIRCUNSTANCIAS
 
 ###### Artículo 41.
 
@@ -318,13 +314,17 @@ Las circunstancias personales o subjetivas que aumenten o disminuyan la sanción
 
 Las objetivas se tendrán en cuenta para los que intervienen en la comisión del ilícito, si tienen conocimiento de ellas.
 
-#### Capítulo X · PERSONAS JURÍDICAS
+#### CAPÍTULO X
 
-###### Artículo 42.
+*REFORMADA SU DENOMINACIÓN, G.O. 21 DE DICIEMBRE DE 2017*
+
+PERSONAS JURÍDICAS
 
 *REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
-Cuando algún miembro o representante de una persona jurídica, de una sociedad, corporación o empresa de cualquier clase, con excepción de las instituciones del Estado, cometa un delito con los medios que para tal objeto las mismas entidades le proporcione, de modo que éste resulte cometido a su nombre, bajo el amparo de la representación social o en beneficio de ella, el juez podrá, en los casos especificados por la ley, decretar en la sentencia las sanciones previstas en este Código, por los tipos penales que el mismo prevé, así como por los señalados en otras leyes, sin perjuicio de la responsabilidad individual por el delito cometido.
+###### Artículo 42.
+
+Cuando algún miembro o representante de una persona jurídica, de una sociedad, corporación o empresa de cualquier clase, con excepción de las instituciones del Estado, cometa un delito con los medios que para tal objeto las mismas entidades le proporcione, de modo que éste resulte cometido a su nombre, bajo el amparo de la representación social o en beneficio de ella, el juez podrá , en los casos especificados por la ley, decretar en la sentencia las sanciones previstas en este Código, por los tipos penales que el mismo prevé, así como por los señalados en otras leyes, sin perjuicio de la responsabilidad individual por el delito cometido.
 
 Para los efectos de lo previsto en el artículo 422 del Código Nacional de Procedimientos Penales, a las personas jurídicas se les podrá imponer una o varias de las sanciones previstas en este Código, si hubieran intervenido en la comisión de los siguientes delitos:
 
@@ -332,15 +332,17 @@ I. De los previstos en el presente Código:
 
 a) Terrorismo, previsto en los artículos 311 al 313;
 
-(NOTA: EL 8 DE OCTUBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 15/2018 Y SU ACUMULADA 17/2018, DECLARÓ LA INVALIDEZ DEL INCISO B) DE LA FRACCIÓN I DEL PÁRRAFO SEGUNDO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 1 DE ENERO DE 2018, FECHA EN QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 379, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
+(DECLARADA INVALIDA POR SENTENCIA DE LA SCJN)
 
-b) SECUESTRO, PREVISTO EN LOS ARTÍCULOS 163 AL 167;
+b) Secuestro, previsto en los artículos 163 al 167;\*
+
+Nota de Editor: El Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez del artículo 42, párrafo segundo, fracción I, inciso b), del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, reformados y adicionados mediante Decreto número 379, publicado en la Gaceta Oficial de dicha entidad federativa el 21 de noviembre de 2017; mediante Sentencia de Acción de Inconstitucionalidad número 15/2018 y acumulada 17/2018, notificada al Poder Legislativo del Estado de Veracruz de Ignacio de la Llave el 9 de octubre de 2019 para los efectos del resolutivo cuarto de la Sentencia. (Ver parte final de este documento en la sección de registro de reformas y modificaciones.)
 
 c) Corrupción de niñas, niños, adolescentes o de personas que no tienen capacidad para comprender el significado del hecho o incapaces, previsto en el artículo 190 sexies, párrafo primero;
 
 d) Tráfico de influencias, previsto en el artículo 327;
 
-e) Cohecho, previsto en el artículo 322, fracción II;
+e) Cohecho, previsto en el artículo 322, fracción ll;
 
 f) Tráfico de menores, previsto en los artículos 243 y 244;
 
@@ -362,15 +364,15 @@ a) Defraudación Fiscal y su equiparable, previstos en el artículo 96 del Códi
 
 b) Trata de personas, previsto en la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos en el Estado de Veracruz de Ignacio de la Llave;
 
-*ADICIONADO, G.O. 11 DE DICIEMBRE DE 2025*
+*ADICIONADAO, G.O. 11 DE DICIEMBRE DE 2025*
 
 c) Extorsión, previsto en la Ley General para Prevenir, Investigar y Sancionar los Delitos en Materia de Extorsión, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos; y
 
 d) En los demás casos expresamente previstos en la legislación aplicable.
 
-### Título III · DE LAS CONSECUENCIAS JURÍDICAS DEL DELITO
+### TÍTULO III · DE LAS CONSECUENCIAS JURÍDICAS DEL DELITO
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 43.
 
@@ -380,7 +382,7 @@ Las consecuencias jurídicas del delito serán las penas y medidas de seguridad 
 
 Las penas y medidas de seguridad se impondrán con sus modalidades, en los términos previstos en este código. La autoridad judicial dictará las sanciones y éstas serán ejecutadas por las autoridades competentes.
 
-#### Capítulo II · DE LAS PENAS
+#### CAPÍTULO II · DE LAS PENAS
 
 ###### Artículo 45.
 
@@ -404,7 +406,11 @@ VI. Suspensión, privación, destitución e inhabilitación de derechos, funcion
 
 VII. Pérdida definitiva de la patria potestad, tutela y custodia.
 
+*REFORMADA, G.O. 219 DE NOVIEMBRE DE 2018*
+
 VIII. Amonestación; y
+
+*REFORMADA, G.O. 219 DE NOVIEMBRE DE 2018*
 
 IX. Publicación de sentencia.
 
@@ -418,7 +424,7 @@ II. Publicación de sentencia;
 
 III. Suspensión;
 
-IV. Disolución;
+VI. Disolución;
 
 V. Prohibición de realizar determinadas operaciones o negocios;
 
@@ -426,7 +432,7 @@ VI. Intervención; y
 
 VII. Decomiso y aplicación de los instrumentos y objetos del delito.
 
-#### Capítulo III · DE LAS MEDIDAS DE SEGURIDAD
+#### CAPÍTULO III · DE LAS MEDIDAS DE SEGURIDAD
 
 ###### Artículo 47.
 
@@ -438,7 +444,7 @@ II. Tratamiento de deshabituación;
 
 III. Confinamiento;
 
-IV. Prohibición de ir a una circunscripción territorial determinada o de residir en ella;
+VI. Prohibición de ir a una circunscripción territorial determinada o de residir en ella;
 
 V. Decomiso y aplicación de los instrumentos y objetos del delito;
 
@@ -448,27 +454,25 @@ VII. Caución de no ofender; y
 
 VIII. Vigilancia de la autoridad.
 
-#### Capítulo IV · PRISIÓN
+#### CAPÍTULO IV · PRISIÓN
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE AGOSTO DE 2008*
 
 ###### Artículo 48.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 15 DE AGOSTO DE 2008*
+La prisión consiste en la privación de la libertad corporal del sujeto activo del delito, hasta por setenta años o vitalicia, que será compurgada en el lugar que designe el órgano ejecutor de las sanciones. Sólo en los casos en que la Ley expresamente lo autorice, se podrá imponer prisión vitalicia. En toda pena de prisión se computará el tiempo de detención y de prisión preventiva. Tratándose de dos o más penas de prisión, impuestas cada una en sentencias diferentes, se cumplirán invariablemente de manera sucesiva.
 
-La prisión consiste en la privación de la libertad corporal del sujeto activo del delito, hasta por setenta años o vitalicia, que será compurgada en el lugar que designe el órgano ejecutor de las sanciones. Sólo en los casos en que la Ley expresamente lo autorice, se podrá imponer prisión vitalicia.
-
-En toda pena de prisión se computará el tiempo de detención y de prisión preventiva. Tratándose de dos o más penas de prisión, impuestas cada una en sentencias diferentes, se cumplirán invariablemente de manera sucesiva.
+*REFORMADO, G.O. 02 DE AGOSTO DE 2007*
 
 ###### Artículo 49.
 
-*REFORMADO, G.O. 2 DE AGOSTO DE 2007*
-
-Cuando la prisión no exceda de cinco años, el juez podrá suspender su ejecución en los términos que establece este código.
+Cuando la prisión no exceda de cinco años, el juez podrá suspender su ejecución en los términos que establece este Código.
 
 Cuando se ejecute la orden de aprehensión y se dicte en el término auto de formal prisión en contra de una persona mayor de 70 años de edad, mujeres en los tres últimos meses de embarazo, discapacitados y personas enfermas declaradas por autoridad competente o afectadas por una enfermedad en fase terminal debidamente comprobada, el juez podrá ordenar que la prisión preventiva, se lleve a cabo en el domicilio del indiciado bajo las medidas de seguridad que procedan, con opinión de la representación social y previa garantía que haga de la reparación del daño, no así en los delitos leves, cuya pena máxima sea de tres años.
 
 No gozarán de esta prerrogativa quienes a criterio del juez puedan sustraerse de la acción de la justicia o manifiesten una conducta que haga presumible su peligrosidad. En todo caso la valoración por parte del juez se apoyará en dictámenes de peritos.
 
-#### Capítulo V · TRATAMIENTO EN LIBERTAD O SEMILIBERTAD PERSONAL
+#### CAPÍTULO V · TRATAMIENTO EN LIBERTAD O SEMILIBERTAD PERSONAL
 
 ###### Artículo 50.
 
@@ -486,7 +490,7 @@ La semilibertad se cumplirá bajo la supervisión de la autoridad competente.
 
 Estas penas podrán imponerse con carácter autónomo o sustitutivo de la prisión, sin que puedan exceder del término fijado para esta última.
 
-#### Capítulo VI · SANCIÓN PECUNIARIA
+#### CAPÍTULO VI · SANCIÓN PECUNIARIA
 
 ###### Artículo 51.
 
@@ -502,9 +506,9 @@ La reparación del daño tiene el carácter de pena pública. El sujeto pasivo o
 
 La obligación de pagar el importe de la reparación del daño es preferente respecto a la multa y se cubrirá primero que cualquiera otra de las obligaciones personales que se hubieren contraído por el sentenciado con anterioridad a la realización del delito, con excepción de las alimentarias y salariales.
 
-*REFORMADO, G.O. 24 DE AGOSTO DE 2004*
+*REFORMADO, TERCER PÁRRAFO; G.O. 24 DE AGOSTO DE 2004*
 
-El importe de la reparación del daño se distribuirá entre aquellos que tienen derecho a recibirla, proporcionalmente a los daños que hubieren sufrido. Si uno o más de los que tienen derecho a recibir la indemnización renuncian a la parte proporcional que les corresponde, ésta se aplicará al Fondo Auxiliar para la Impartición de Justicia, siempre que los demás hubieren sido satisfechos.
+El importe de la reparación del daño se distribuirá entre aquellos que tienen derecho a recibirla, proporcionalmente a los daños que hubieren sufrido. Si uno o más de los que tienen derecho a recibir la indemnización renuncian a la parte proporcional que les corresponde, ésta se aplicará al Fondo Auxiliar para la impartición de Justicia, siempre que los demás hubieren sido satisfechos.
 
 ###### Artículo 54.
 
@@ -530,25 +534,17 @@ III. El pago de gastos e intereses legales; y
 
 IV. Tratándose de delitos que afecten la vida y la integridad corporal, el monto de la reparación del daño no podrá ser menor del que resulte aplicándose las disposiciones relativas de la Ley Federal del Trabajo.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 7 DE MARZO DE 2025*
+*REFORMADA, G.O.7 DE MARZO DE 2025*
 
-V. En los casos de delitos contra la libertad y seguridad sexual, violencia familiar, violencia vicaria, violencia de género y lesiones que sean con violencia de género, así como en el de feminicidio, la reparación incluirá:
-
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
+V.- En los casos de delitos contra la libertad y seguridad sexual, violencia familiar, violencia vicaria, violencia de género y lesiones que sean con violencia de género, así como en el de feminicidio, la reparación incluirá:
 
 a) Las hipótesis contenidas en las fracciones anteriores;
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
-
 b) El restablecimiento de su dignidad, mediante disculpa pública, a través de los mecanismos que señale la autoridad judicial;
-
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 c) La reparación por la afectación en su entorno laboral, educativo, comunitario, y psicológico, a fin de lograr su restablecimiento; ante la imposibilidad de éste, la indemnización correspondiente, en los términos de la fracción VIII del artículo 11 del Código de Procedimientos Penales para el Estado de Veracruz de Ignacio de la Llave.
 
 La indemnización a que se refiere el párrafo anterior se cuantificará con base en diversos factores como la pérdida del empleo, la inasistencia a las jornadas laborales, la necesidad de cambio de plantel educativo o inasistencia a éste, el cambio de domicilio, la pérdida de instrumentos de trabajo y demás datos relevantes que permitan realizar la cuantificación correspondiente; y
-
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 d) El pago de los gastos indispensables para su subsistencia y, si los hubiere, de los hijos e hijas menores de edad o discapacitados, cuando como consecuencia del delito sufrido se haya visto imposibilitada para desarrollarse en el ámbito laboral; lo anterior, por el tiempo que determine la autoridad judicial, atendiendo a su grado de estudios, edad y estado de salud.
 
@@ -612,7 +608,7 @@ El importe de las garantías otorgadas por el inculpado para obtener su libertad
 
 El propietario o poseedor del vehículo que otorgue su consentimiento al agente activo del delito para su uso será responsable solidariamente de las sanciones pecuniarias, aunque no tenga el carácter de tercero obligado.
 
-#### Capítulo VII · TRABAJO EN FAVOR DE LA COMUNIDAD Y DE LA VÍCTIMA U OFENDIDO
+#### CAPÍTULO VII · TRABAJO EN FAVOR DE LA COMUNIDAD Y DE LA VÍCTIMA U OFENDIDO
 
 ###### Artículo 65.
 
@@ -626,7 +622,7 @@ Por ningún concepto se desarrollará esta pena en forma que resulte denigrante 
 
 El trabajo en favor de la víctima u ofendido del delito consiste en la prestación de servicios remunerados en instituciones o empresas públicas o privadas, en las jornadas señaladas para el trabajo en favor de la comunidad y su retribución se aplicará en beneficio de la víctima u ofendido para la reparación del daño.
 
-#### Capítulo VIII · SUSPENSIÓN, PRIVACIÓN, DESTITUCIÓN E INHABILITACIÓN DE DERECHOS, FUNCIONES Y EMPLEOS
+#### CAPÍTULO VIII · SUSPENSIÓN, PRIVACIÓN, DESTITUCIÓN E INHABILITACIÓN DE DERECHOS, FUNCIONES Y EMPLEOS
 
 ###### Artículo 67.
 
@@ -646,13 +642,13 @@ La suspensión comenzará desde que cause ejecutoria la sentencia respectiva y d
 
 Una vez que cause ejecutoria la sentencia, la autoridad jurisdiccional comunicará a las autoridades electorales competentes la suspensión de los derechos políticos impuesta al sentenciado.
 
-###### Artículo 69.
-
 *REFORMADO, G.O. 24 DE AGOSTO DE 2004*
+
+###### Artículo 69.
 
 La inhabilitación será de seis meses a quince años y se computará en los mismos términos que la suspensión.
 
-#### Capítulo IX · AMONESTACIÓN
+#### CAPÍTULO IX · AMONESTACIÓN
 
 ###### Artículo 70.
 
@@ -660,7 +656,7 @@ La amonestación consiste en la advertencia que el juez hace directamente al sen
 
 Todo sentenciado será amonestado en público o en privado, a discreción del juez.
 
-#### Capítulo X · PUBLICACIÓN DE SENTENCIA
+#### CAPÍTULO X · PUBLICACIÓN DE SENTENCIA
 
 ###### Artículo 71.
 
@@ -670,11 +666,13 @@ La publicación de sentencia consiste en su inserción total o parcial en uno o 
 
 Si el delito por el que se impuso la publicación de sentencia fue cometido valiéndose de un medio de comunicación masiva, además de la publicación a que se refiere el artículo anterior, se hará también en el medio utilizado al cometer el delito, con las mismas características que en este acto se tomaron en cuenta.
 
-#### Capítulo XI · DISPOSICIONES ACERCA DE SANCIONES A LAS PERSONAS JURÍDICAS
+#### CAPÍTULO XI
+
+*REFORMADA SU DENOMINACIÓN, G.O. 21 DE DICIEMBRE DE 2017*
+
+DISPOSICIONES ACERCA DE SANCIONES A LAS PERSONAS JURIDICAS.
 
 ###### Artículo 73.
-
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 En concordancia con el artículo 422 del Código Nacional de Procedimientos Penales, para la imposición de sanciones a las personas jurídicas, el juez observará las siguientes reglas y límites de punibilidad:
 
@@ -702,7 +700,7 @@ La parte conducente de la sentencia se inscribirá en el Registro Público de la
 
 Al imponer las sanciones previstas en este Capítulo se adoptarán las medidas necesarias para dejar a salvo los derechos de los trabajadores.
 
-#### Capítulo XII · TRATAMIENTO DE INIMPUTABLES O IMPUTABLES DISMINUIDOS
+#### CAPÍTULO XII · TRATAMIENTO DE INIMPUTABLES O IMPUTABLES DISMINUIDOS
 
 ###### Artículo 74.
 
@@ -712,13 +710,13 @@ Considerando los estudios criminológicos que se practiquen al sujeto y las nece
 
 Las personas inimputables podrán ser, en su caso, entregadas por la autoridad competente a quienes legalmente corresponda hacerse cargo de ellas, siempre que se obliguen a tomar las medidas adecuadas para su tratamiento y vigilancia, garantizando por cualquier medio y a satisfacción de las mencionadas autoridades el cumplimiento de las obligaciones contraídas. De incumplirse éstas, la autoridad que concedió la medida la revocará e impondrá multa de cien a doscientos días de salario.
 
-#### Capítulo XIII · TRATAMIENTO DE DESHABITUACIÓN
+#### CAPÍTULO XIII · TRATAMIENTO DE DESHABITUACIÓN
 
 ###### Artículo 75.
 
 Cuando el sujeto activo haya sido sentenciado por un delito cuya comisión sea originada por la adicción a bebidas alcohólicas, estupefacientes, psicotrópicos o substancias tóxicas, independientemente de las penas que le correspondan, el juez ordenará el tratamiento que proceda, que no excederá del término de la pena impuesta por el delito cometido. Si concluido este tiempo la autoridad ejecutora considera que el sujeto continúa necesitando el tratamiento, lo pondrá a disposición de las autoridades sanitarias para que procedan conforme a las leyes aplicables.
 
-#### Capítulo XIV · CONFINAMIENTO, PROHIBICIÓN DE IR A UNA CIRCUNSCRIPCIÓN DETERMINADA O DE RESIDIR EN ELLA
+#### CAPÍTULO XIV · CONFINAMIENTO, PROHIBICIÓN DE IR A UNA CIRCUNSCRIPCIÓN DETERMINADA O DE RESIDIR EN ELLA
 
 ###### Artículo 76.
 
@@ -728,7 +726,7 @@ El confinamiento consiste en la obligación de residir en determinada circunscri
 
 Tomando en cuenta las circunstancias del delito, así como las propias del delincuente y de la víctima, el juez podrá disponer que aquél no vaya a una circunscripción territorial o resida en ella. La prohibición tendrá una duración máxima de tres años.
 
-#### Capítulo XV · DECOMISO Y APLICACIÓN DE LOS INSTRUMENTOS, OBJETOS Y PRODUCTOS DEL DELITO
+#### CAPÍTULO XV · DECOMISO Y APLICACIÓN DE LOS INSTRUMENTOS, OBJETOS Y PRODUCTOS DEL DELITO
 
 ###### Artículo 78.
 
@@ -738,17 +736,17 @@ Los instrumentos del delito, así como las cosas que sean objeto o producto de �
 
 Si lo decomisado consiste en sustancias nocivas o peligrosas, se destruirán a juicio de la autoridad que esté conociendo del caso, conforme a la ley; pero si lo estima conveniente y es posible, podrá determinar su conservación para fines de docencia o investigación.
 
-###### Artículo 80.
-
 *REFORMADO, G.O. 24 DE AGOSTO DE 2004*
+
+###### Artículo 80.
 
 Los objetos, incluyendo dinero o valores, que estén a disposición de las autoridades judiciales que no hayan sido ni puedan ser decomisados, y que en un lapso de un año a partir de la fecha en que fueron asegurados no sean solicitados por quien tenga derecho, se destinarán previo trámite incidental al Fondo Auxiliar para la Impartición de Justicia.
 
-*ADICIONADO [N. DE E. REFORMADO], G.O. 9 DE MAYO DE 2012*
+*ADICIONADO, G.O. 9 DE MAYO DE 2012*
 
-Los bienes muebles que en una investigación ministerial se encuentren asegurados, cuya retención no sea necesaria y que no hayan sido solicitados por quien tenga derecho a ellos, en un lapso mayor a un año a partir de su aseguramiento, previo trámite de jurisdicción voluntaria, se adjudicarán al patrimonio del Estado, con afectación de destino a la Procuraduría General de Justicia.
+Los bienes muebles que en una investigación ministerial se encuentren asegurados, cuya retención no sea necesaria y que no hayan sido solicitados por quien tenga derecho a ellos, en un lapso mayor a un año a partir de se aseguramiento, previo trámite de jurisdicción voluntaria, se adjudicarán al patrimonio del Estado, con afectación de destino a la Procuraduría General de Justicia.
 
-#### Capítulo XVI · APERCIBIMIENTO Y CAUCIÓN DE NO OFENDER
+#### CAPÍTULO XVI · APERCIBIMIENTO Y CAUCIÓN DE NO OFENDER
 
 ###### Artículo 81.
 
@@ -758,7 +756,7 @@ El apercibimiento consiste en la conminación que el juez hace al sentenciado qu
 
 La caución de no ofender consiste en la garantía que el juez puede exigir al sentenciado en los casos que estime conveniente, para que no cause un nuevo daño al ofendido, la cual se fijará atendiendo a sus condiciones personales. Si el nuevo daño se realiza, la garantía se hará efectiva en favor del ofendido. Si el sentenciado prueba que no puede otorgar la garantía, el juez la sustituirá por vigilancia de la autoridad.
 
-#### Capítulo XVII · VIGILANCIA DE LA AUTORIDAD
+#### CAPÍTULO XVII · VIGILANCIA DE LA AUTORIDAD
 
 ###### Artículo 83.
 
@@ -766,9 +764,9 @@ Además de la hipótesis indicada en la parte final del artículo anterior, cuan
 
 La vigilancia consistirá en mantener en observación la conducta del sentenciado, a fin de ser orientado por el personal especializado que dependa de la autoridad ejecutora, para coadyuvar a su readaptación social y a la protección de la comunidad.
 
-### Título IV · APLICACIÓN DE SANCIONES
+### TÍTULO IV · APLICACIÓN DE SANCIONES
 
-#### Capítulo I · REGLAS GENERALES
+#### CAPÍTULO I · REGLAS GENERALES
 
 ###### Artículo 84.
 
@@ -780,27 +778,27 @@ Cuando al sujeto activo, por haber sufrido consecuencias graves en su persona o 
 
 Cuando el inculpado pertenezca a una comunidad indígena, se tomará en consideración el grado de diferencia cultural que guarde con relación a la media del Estado, así como los usos, costumbres y tradiciones culturales características de su comunidad, en los términos que les reconozca la ley.
 
-#### Capítulo II · DELITOS CULPOSOS
-
-###### Artículo 85.
+#### CAPÍTULO II · DELITOS CULPOSOS
 
 *REFORMADO, G.O. 24 DE AGOSTO DE 2004*
 
+###### Artículo 85.
+
 Los delitos culposos serán sancionados, salvo disposición en contrario, con prisión de quince días a diez años, multa hasta de doscientos días de salario y privación o suspensión del derecho para ejercer la profesión, oficio o actividad que dio origen a la conducta culposa, hasta por cinco años.
 
-#### Capítulo III · TENTATIVA
-
-###### Artículo 86.
+#### CAPÍTULO III · TENTATIVA
 
 *REFORMADO, G.O. 29 DE ABRIL DE 2016*
 
+###### Artículo 86.
+
 Al responsable de tentativa se le aplicará, salvo disposición en contrario, hasta las dos terceras partes de la sanción que se le debiera imponer de haberse consumado el delito que quiso realizar; para imponer la pena el Juez tomará en cuenta, además de lo previsto por este Código para la individualización de la pena, el mayor o menor grado de aproximación al momento de consumación del delito.
 
-#### Capítulo IV · REINCIDENCIA
-
-###### Artículo 87.
+#### CAPÍTULO IV · REINCIDENCIA
 
 *REFORMADO, G.O. 14 DE AGOSTO DE 2013*
+
+###### Artículo 87.
 
 Al reincidente se le aplicará la sanción que corresponda por el último delito cometido, la que podrá aumentarse hasta en una tercera parte, según la peligrosidad del delincuente o la mayor o menor gravedad de la culpa en que haya incurrido.
 
@@ -808,25 +806,25 @@ Al delincuente habitual o multirreincidente se le aplicará la pena del último 
 
 En los casos previstos en este artículo, el sentenciado no podrá gozar de los beneficios o de los sustitutivos penales que este código prevé.
 
-#### Capítulo V · CONCURSO DE DELITOS Y DELITO CONTINUADO
+#### CAPÍTULO V · CONCURSO DE DELITOS Y DELITO CONTINUADO
+
+*REFORMADO, G.O. 15 DE AGOSTO DE 2008*
 
 ###### Artículo 88.
 
-*REFORMADO, G.O. 15 DE AGOSTO DE 2008*
+En caso de concurso real o material se impondrá la sanción correspondiente al delito que tenga prevista la mayor, a la cual podrán sumarse las sanciones de los demás ilícitos, sin que exceda de setenta años de prisión; salvo los delitos que se sancionen con prisión vitalicia.
 
-En caso de concurso real o material, se impondrá la sanción correspondiente al delito que tenga prevista la mayor, a la cual podrán sumarse las sanciones de los demás ilícitos, sin que excedan de setenta años de prisión; salvo los delitos que se sancionen con prisión vitalicia.
+*REFORMADO, G.O. 15 DE AGOSTO DE 2008*
 
 ###### Artículo 89.
 
-*REFORMADO, G.O. 15 DE AGOSTO DE 2008*
-
-Tratándose de concurso ideal, se aplicará la sanción correspondiente al delito que merezca la mayor, la que podrá aumentarse hasta por la mitad del máximo correspondiente a dicho ilícito, sin que exceda de setenta años de prisión; salvo los delitos que se sancionen con prisión vitalicia.
+Tratándose de concurso ideal se aplicará la sanción correspondiente al delito que merezca la mayor, la que podrá aumentarse hasta por la mitad del máximo correspondiente a dicho ilícito, sin que exceda de setenta años de prisión; salvo los delitos que se sancionen con prisión vitalicia.
 
 ###### Artículo 90.
 
 En el delito continuado las sanciones se aumentarán hasta por una mitad más de las que resulten aplicables.
 
-#### Capítulo VI · DE LOS DELITOS COMETIDOS EN PANDILLA O ASOCIACIÓN DELICTUOSA
+#### CAPÍTULO VI · DE LOS DELITOS COMETIDOS EN PANDILLA O ASOCIACIÓN DELICTUOSA
 
 ###### Artículo 91.
 
@@ -836,7 +834,7 @@ Cuando el delito se cometa en asociación delictuosa, a quienes intervengan se l
 
 Cuando un miembro de la pandilla o asociación delictuosa sea o haya sido servidor público de alguna corporación policíaca, el aumento de la pena será hasta de tres cuartas partes de la que le corresponda por el o los delitos cometidos, se le inhabilitará para desempeñar otro empleo, cargo o comisión públicos por un período de diez a quince años y, en su caso, se le destituirá.
 
-#### Capítulo VII · SUSTITUCIÓN DE PENAS
+#### CAPÍTULO VII · SUSTITUCIÓN DE PENAS
 
 ###### Artículo 92.
 
@@ -860,29 +858,29 @@ La sustitución procederá cuando el sentenciado sea delincuente primario y cubr
 
 Este beneficio se tramitará en los términos que establezca el Código de Procedimientos Penales.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
+*ADICIONADO, PÁRRAFO TERCERO; G.O. 29 DE AGOSTO DE 2011*
 
 No procederá la sustitución en los delitos de violencia de género.
 
-#### Capítulo VIII · LIBERTAD CONDICIONAL
+#### CAPÍTULO VIII · LIBERTAD CONDICIONAL
 
 ###### Artículo 94.
 
 Cuando el sentenciado cubra o garantice la reparación del daño y cumpla las tres quintas partes de la pena de prisión, en el caso de los delitos dolosos, o la mitad en los culposos, podrá obtener su libertad condicional por acuerdo de la autoridad ejecutora, siempre que por pruebas evidentes se aprecie su readaptación social.
 
-*NOTA: EL 8 DE OCTUBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 15/2018 Y SU ACUMULADA 17/2018, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DEL PÁRRAFO ÚLTIMO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 28 DE FEBRERO DE 2011, FECHA EN QUE ENTRÓ EN VIGOR LA LEY GENERAL PARA PREVENIR Y SANCIONAR LOS DELITOS EN MATERIA DE SECUESTRO, REGLAMENTARIA DE LA FRACCIÓN XXI DEL ARTÍCULO 73 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+(PORCIÓN NORMATIVA DECLARADA INVALIDA POR SENTENCIA DE LA SCJN) Este beneficio no se concederá a los reincidentes ni a los sentenciados por los delitos de homicidio calificado, secuestro,\* violación, pornografía infantil o robo calificado.
 
-Este beneficio no se concederá a los reincidentes ni a los sentenciados por los delitos de homicidio calificado, SECUESTRO, violación, pornografía infantil o robo calificado.
+Nota de editor: El Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez por extensión, del artículo 94, párrafo último, en su porción normativa ‘secuestro’, del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, la cual surtirá sus efectos retroactivos a partir de la entrada en vigor de la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, en los términos precisados en el considerando sexto de la sentencia de Acción de Inconstitucionalidad 15/2018 y acumulada 17/2018, notificada al Poder Legislativo del estado de Veracruz de Ignacio de la Llave el 9 de octubre de 2019. (Ver parte final de este documento en la sección de registro de reformas y modificaciones.)
 
 ###### Artículo 95.
 
 Si el beneficiado con la libertad condicional dejare de cumplir con alguna de las obligaciones que se le impusieron conforme a ley de la materia, se le revocará este beneficio y deberá cumplir el resto de la sanción impuesta.
 
-#### Capítulo IX · SUSPENSIÓN CONDICIONAL
+#### CAPÍTULO IX · SUSPENSIÓN CONDICIONAL
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 02 DE AGOSTO DE 2007*
 
 ###### Artículo 96.
-
-*REFORMADO PRIMER PÁRRAFO, G.O. 2 DE AGOSTO DE 2007*
 
 El juez podrá suspender la ejecución de la pena privativa de libertad que no exceda de cinco años, cuando el sentenciado:
 
@@ -902,9 +900,9 @@ Para asegurar el cumplimiento de las condiciones impuestas, al conceder la suspe
 
 La sanción corporal se tendrá por extinguida si durante el plazo de la misma, a partir de la sentencia definitiva, el reo no da lugar a un proceso ulterior en su contra, que concluya con sentencia condenatoria y subsisten las circunstancias que determinaron el otorgamiento de la suspensión. Si el nuevo delito es doloso, se harán efectivas ambas sentencias. Si el delito es culposo, el juez resolverá si debe aplicarse o no la sanción suspendida. Si el reo no cumple las obligaciones que trae aparejadas la suspensión, el juez podrá hacer efectiva la sanción o amonestarlo, con el apercibimiento de que si incurre en nueva falta se estará a lo anterior.
 
-### Título V · EXTINCIÓN PENAL
+### TÍTULO V · EXTINCIÓN PENAL
 
-#### Capítulo I · REGLAS GENERALES
+#### CAPÍTULO I · REGLAS GENERALES
 
 ###### Artículo 99.
 
@@ -936,25 +934,25 @@ La resolución sobre la extinción de la pretensión punitiva y de las sanciones
 
 La extinción que se produzca en términos del artículo anterior, excepto lo dispuesto en su fracción VII, no comprende el decomiso de instrumentos, objetos y productos del delito ni afecta la reparación del daño.
 
-#### Capítulo II · CUMPLIMIENTO DE LAS CONSECUENCIAS JURÍDICAS DEL DELITO
+#### CAPÍTULO II · CUMPLIMIENTO DE LAS CONSECUENCIAS JURÍDICAS DEL DELITO
 
 ###### Artículo 101.
 
 La pena y la medida de seguridad se extinguen, con todos sus efectos, por su cumplimiento o el de las sanciones por las que hubieren sido sustituidas. La sanción que se suspenda se extinguirá por el cumplimiento de los requisitos establecidos al otorgarla, en los términos y dentro de los plazos legalmente aplicables.
 
-#### Capítulo III · MUERTE DEL INCULPADO O SENTENCIADO
+#### CAPÍTULO III · MUERTE DEL INCULPADO O SENTENCIADO
 
 ###### Artículo 102.
 
 La muerte del inculpado o sentenciado extingue la acción penal y, en su caso, las sanciones impuestas.
 
-#### Capítulo IV · AMNISTÍA
+#### CAPÍTULO IV · AMNISTÍA
 
 ###### Artículo 103.
 
 La amnistía extingue la acción penal y las sanciones impuestas, en los términos de la ley que la conceda.
 
-#### Capítulo V · PERDÓN EN LOS DELITOS POR QUERELLA
+#### CAPÍTULO V · PERDÓN EN LOS DELITOS POR QUERELLA
 
 ###### Artículo 104.
 
@@ -966,11 +964,11 @@ II. Que lo otorgue expresamente el ofendido o su representante legal, con facult
 
 III. Que el imputado no se oponga al otorgamiento.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
+*ADICIONADO, SEGUNDO PÁRRAFO; G.O. 29 DE AGOSTO DE 2011*
 
 Tratándose de delitos contra la libertad y seguridad sexuales y lesiones que admitan el perdón, éste estará condicionado a la reparación del daño.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
+*ADICIONADO, TERCER PÁRRAFO; G.O. 29 DE AGOSTO DE 2011*
 
 Al sujeto activo de los delitos mencionados en el párrafo anterior se le aplicarán medidas reeducativas, integrales, especializadas y gratuitas, conforme a los programas establecidos por el Sistema Estatal para Prevenir, Atender, Sancionar y Erradicar la Violencia contra las Mujeres.
 
@@ -982,25 +980,25 @@ El perdón del ofendido o del legitimado para otorgarlo en delitos de querella n
 
 Cuando sean varios los sujetos pasivos y cada uno pueda ejercer por sí mismo la facultad de perdonar al autor o partícipe del delito, el perdón surtirá efecto sólo por cuanto concierne a quien lo otorga. En este caso, para dejar extinguida la pretensión punitiva o la potestad de ejecutar las consecuencias jurídicas del delito, se requerirá el perdón de todos los sujetos pasivos, otorgado por sí mismos o por sus representantes legítimos, facultados para ello.
 
-#### Capítulo VI · REHABILITACIÓN
+#### CAPÍTULO VI · REHABILITACIÓN
 
 ###### Artículo 106.
 
 La rehabilitación tiene por objeto reintegrar al reo en el goce de los derechos de cuyo ejercicio se le hubiere suspendido o inhabilitado, y se tramitará ante la autoridad competente.
 
-#### Capítulo VII · INDULTO
+#### CAPÍTULO VII · INDULTO
 
 ###### Artículo 107.
 
 El indulto extingue las sanciones impuestas en la sentencia, salvo el decomiso de objetos prohibidos o de sustancias nocivas y peligrosas y la reparación del daño.
 
-#### Capítulo VIII · RECONOCIMIENTO DE LA INOCENCIA DEL SENTENCIADO
+#### CAPÍTULO VIII · RECONOCIMIENTO DE LA INOCENCIA DEL SENTENCIADO
 
 ###### Artículo 108.
 
 Procede el reconocimiento cuando por prueba indubitable se justifique que el sentenciado es inocente del delito por el que se le juzgó. El Estado hará la publicación correspondiente de la anulación de la sentencia.
 
-#### Capítulo IX · LA PRESCRIPCIÓN
+#### CAPÍTULO IX · LA PRESCRIPCIÓN
 
 ###### Artículo 109.
 
@@ -1060,7 +1058,7 @@ La prescripción se interrumpirá igualmente cuando el inculpado cometiere un nu
 
 Lo previsto en el artículo anterior no se aplicará en caso de que las diligencias comenzaren a practicarse después de transcurrida la tercera parte del plazo de prescripción. Ésta continuará y no podrá ser interrumpida sino por la aprehensión del indiciado.
 
-#### Capítulo X · PRESCRIPCIÓN DE LAS SANCIONES
+#### CAPÍTULO X · PRESCRIPCIÓN DE LAS SANCIONES
 
 ###### Artículo 119.
 
@@ -1090,7 +1088,7 @@ La acción de reparación del daño que se exija a terceros, así como el derech
 
 Las demás sanciones prescribirán en un término igual al de su duración y las que no tengan temporalidad prescribirán en dos años.
 
-#### Capítulo XI · PRESCRIPCIÓN DE LA FACULTAD DE EJECUCIÓN DE LAS MEDIDAS DE SEGURIDAD
+#### CAPÍTULO XI · PRESCRIPCIÓN DE LA FACULTAD DE EJECUCIÓN DE LAS MEDIDAS DE SEGURIDAD
 
 ###### Artículo 126.
 
@@ -1100,11 +1098,11 @@ La facultad para ejecutar las medidas de seguridad dispuestas como sanción apli
 
 Cuando se hubiere cumplido parte de la medida de seguridad, para que opere la prescripción se necesitará que corra un tiempo igual al que falta para el cumplimiento de la misma, atendiendo a los límites especificados en el artículo anterior.
 
-## Libro SEGUNDO · Libro SEGUNDO
+## LIBRO SEGUNDO
 
-### Título I · DELITOS CONTRA LA VIDA Y LA SALUD PERSONAL
+### TÍTULO I · DELITOS CONTRA LA VIDA Y LA SALUD PERSONAL
 
-#### Capítulo I · HOMICIDIO
+#### CAPÍTULO I · HOMICIDIO
 
 ###### Artículo 128.
 
@@ -1114,19 +1112,19 @@ Comete el delito de homicidio quien priva de la vida a otra persona.
 
 Al responsable de homicidio doloso que no tenga señalada una sanción especial en este código se le impondrán de diez a veinte años de prisión y multa hasta de cien días de salario.
 
-###### Artículo 130.
-
 *REFORMADO, G.O. 15 DE AGOSTO DE 2008*
 
-Al responsable de homicidio calificado, se le impondrán de veinte a setenta años de prisión y multa hasta de mil días de salario; si además en la comisión del homicidio se actualizan cuatro o más de las circunstancias agravantes señaladas en el artículo 144 de este Código, se le impondrán de treinta años a prisión vitalicia.
+###### Artículo 130.
+
+Al responsable de homicidio calificado se le impondrán de veinte a setenta años de prisión y multa hasta de mil días de salario; si además en la comisión del homicidio se actualizaran cuatro o más de las circunstancias agravantes señaladas en el artículo 144 de este Código, se le impondrían de treinta años a prisión vitalicia.
 
 ###### Artículo 131.
 
 Cuando en la comisión de un homicidio intervengan dos o más sujetos y no constare quién o quiénes son los homicidas, a todos se les impondrán de diez a catorce años de prisión si el delito fuere simple; pero si se tratare de homicidio calificado, la sanción será de quince a treinta años de prisión y multa, en ambos casos, hasta de quinientos días de salario.
 
-###### Artículo 132.
-
 *REFORMADO, G.O. 15 DE AGOSTO DE 2008*
+
+###### Artículo 132.
 
 A quien prive de la vida a su ascendiente o descendiente consanguíneo en línea recta, hermano, cónyuge, concubina o concubinario, adoptante o adoptado, sabiendo esa relación, se le impondrán de diez a setenta años de prisión y multa hasta de quinientos días de salario; si además en la comisión del homicidio se actualizan cuatro o más de las circunstancias agravantes señaladas en el artículo 144 de este Código, se le impondrán de treinta años a prisión vitalicia.
 
@@ -1144,7 +1142,7 @@ No se procederá en contra de quien, a petición del cónyuge, ascendiente, desc
 
 Al conductor de un vehículo en movimiento que con éste prive de la vida o cause lesiones culposamente a un ascendiente o descendiente, hermano, cónyuge, concubina o concubinario, adoptante o adoptado, no se le aplicará sanción alguna, siempre que al conducir no se hubiere hallado en estado de ebriedad o bajo el influjo de estupefacientes, psicotrópicos o cualquier otra sustancia tóxica.
 
-#### Capítulo II · LESIONES
+#### CAPÍTULO II · LESIONES
 
 ###### Artículo 136.
 
@@ -1166,7 +1164,7 @@ V. De cinco a ocho años de prisión y multa hasta de cien días de salario, cua
 
 VI. De cinco a doce años de prisión y multa hasta de cien días de salario, cuando ocasionen incapacidad permanente para trabajar.
 
-*ADICIONADO, G.O. 18 DE OCTUBRE DE 2010*
+*ADICIONADO, SEGUNDO PÁRRAFO; G.O. 18 DE OCTUBRE DE 2010*
 
 Cuando las lesiones consideradas en las fracciones I, II y III de este artículo sean consecuencia de un accidente automovilístico, dicha conducta será sancionable solamente si el conductor responsable presenta estado de ebriedad con nivel superior de 0.4 (cero punto cuatro) miligramos de alcohol en aire exhalado o 0.8 (cero punto ocho) gramos de alcohol en la sangre, o bajo el influjo de estupefacientes u otras sustancias tóxicas, o que el vehículo con el que se provoquen no estuviere amparado con una póliza de seguro vigente o comprendido en un fondo de garantía.
 
@@ -1174,7 +1172,7 @@ Cuando las lesiones consideradas en las fracciones I, II y III de este artículo
 
 Las lesiones comprendidas en las fracciones I y II se perseguirán por querella, salvo que la víctima sea incapaz, en cuyo caso se perseguirán de oficio.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
+*ADICIONADO, CUARTO PÁRRAFO; G.O. 29 DE AGOSTO DE 2011*
 
 Las penas previstas en las fracciones anteriores se incrementarán hasta en una mitad, sin perjuicio de las agravantes o calificativas que les sean aplicables, en los siguientes casos:
 
@@ -1194,9 +1192,9 @@ A quien infiera lesiones que pongan en peligro la vida se le impondrán de tres 
 
 Cuando las lesiones sean calificadas, se aumentarán las sanciones hasta en dos terceras partes del máximo de las que corresponderían a las lesiones simples.
 
-###### Artículo 140.
-
 *REFORMADO, G.O. 15 DE AGOSTO DE 2005*
+
+###### Artículo 140.
 
 Al que infiera dolosamente lesiones a sus parientes, cónyuge, concubina o concubinario, sabiendo esa relación, se le aumentarán hasta seis años de prisión y multa hasta de ciento cincuenta días de salario en las sanciones que corresponderían con arreglo a los artículos precedentes.
 
@@ -1208,15 +1206,17 @@ Cuando en la comisión de las lesiones intervengan dos o más individuos y no co
 
 Los propietarios o poseedores de animales que causen lesiones o muerte a personas, serán responsables a título de culpa. Si fueren a consecuencia de su acción, el delito se considerará doloso.
 
-###### Artículo 143.
+*REFORMADO, PRIMER PÁRRAFO; G.O. 24 DE AGOSTO DE 2004*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 24 DE AGOSTO DE 2004*
+###### Artículo 143.
 
 Las lesiones que se produzcan de manera culposa se perseguirán por querella, excepto las que se ocasionen por el conductor de un vehículo en movimiento que al conducir se hubiere hallado en estado de ebriedad o bajo el influjo de estupefacientes, psicotrópicos o cualquiera otra sustancia tóxica o haya abandonado a la víctima.
 
 Si la víctima no estuviere en condiciones de formular querella y careciere de legítimo representante, el Ministerio Público actuará de oficio.
 
-#### Capítulo III · DISPOSICIONES COMUNES AL HOMICIDIO Y LESIONES
+#### CAPÍTULO III · DISPOSICIONES COMUNES AL HOMICIDIO Y LESIONES
+
+*REFORMADO, G.O. 10 DE FEBRERO DE 2005*
 
 ###### Artículo 144.
 
@@ -1238,7 +1238,7 @@ VI. Por contagio intencional de una enfermedad incurable.
 
 VII. Por motivos de odio o de prejuicio discriminatorio derivados del origen étnico o nacional, lengua, orientación sexual, identidad de género, expresión de género o características sexuales de la víctima.
 
-*REFORMADO, G.O. 1 DE DICIEMBRE DE 2017*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 1 DE DICIEMBRE DE 2017*
 
 Para los efectos de la fracción I, hay premeditación cuando el agente causa la muerte o lesión después de haber reflexionado sobre el delito que pretende cometer; alevosía, cuando se sorprende intencionalmente a alguien empleando acechanza o engaño; ventaja, cuando el delincuente tenga superioridad física sobre la víctima, o ésta sea mujer, en aquellos casos no previstos por el artículo 367 Bis, niños, adultos mayores o personas con capacidades diferentes o cuando el delincuente no corra el riesgo de ser muerto o herido por el ofendido; y traición, cuando se viola la seguridad que expresamente se había prometido a la víctima, o la tácita que ésta debía esperar en razón del parentesco, gratitud, amistad o cualquier otra circunstancia que inspire confianza.
 
@@ -1254,39 +1254,41 @@ I. Declarar al reo sujeto a la vigilancia de la autoridad; o
 
 II. Prohibirle ir a una circunscripción territorial determinada o residir en ella.
 
-###### Artículo 147.
+*REFORMADO, PRIMER PÁRRAFO; G.O. 02 DE NOVIEMBRE DE 2009*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 2 DE NOVIEMBRE DE 2009*
+###### Artículo 147.
 
 A quien en estado de ebriedad, bajo el influjo de alguna droga o en forma temeraria conduzca un vehículo de transporte de pasajeros, turismo o carga, en cualquiera de sus modalidades, incluidos los de materiales, residuos, remanentes y desechos peligrosos, o de arrastre, independientemente del origen de la concesión o permiso para prestar el servicio, y cause lesiones de las previstas en las fracciones IV, V y VI del artículo 137, se le impondrán de seis a quince años de prisión y multa hasta de ochocientas veces el salario, además de la suspensión de cinco a diez años del derecho para conducir vehículos de motor.
 
-*REFORMADO, G.O. 2 DE NOVIEMBRE DE 2009*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 02 DE NOVIEMBRE DE 2009*
 
-Si el conductor causare uno o más homicidios se le impondrán de siete a veinte años de prisión y multa hasta de mil veces el salario, además de la suspensión de siete a doce años del derecho para conducir vehículos de motor o privación definitiva del derecho de manejar, en caso de reincidencia.
+Si el conductor causare uno o más homicidios se le impondrán de siete a veinte años de prisión y multa hasta de mil veces el salario, además de la suspensión de siete a doce años del derecho para conducir vehículos de motor.
 
 A los conductores de vehículos particulares que, conduciendo en las condiciones a que se refieren los párrafos anteriores, causen lesiones u homicidio, se les aplicará la pena prevista para los delitos culposos, aumentada hasta en una mitad.
 
-*ADICIONADO, G.O. 18 DE OCTUBRE DE 2010*
+*ADICIONADO, CUARTO PÁRRAFO; G.O. 18 DE OCTUBRE DE 2010*
 
 Los servidores públicos que, en ejercicio de sus funciones, incurran en las conductas señaladas en los párrafos anteriores, además de las penas previstas en éstos, serán inhabilitados de cinco a diez años para el ejercicio del servicio público.
 
+*ADICIONADO, G.O. 02 DE AGOSTO 2007*
+
 ###### Artículo 147 Bis.
 
-*ADICIONADO, G.O. 2 DE AGOSTO DE 2007*
+Tratándose de lesiones culposas u homicidio culposo cometido por médicos en ele ejercicio de sus funciones profesionales, el Agente del Ministerio Público deberá dentro de la integración de la investigación ministerial, solicitar a la Comisión de Arbitraje Médico del Estado de Veracruz, la expedición del dictamen técnico correspondiente.
 
-Tratándose de lesiones culposas u homicidio culposo cometido por médicos en el ejercicio de sus funciones profesionales, el Agente del Ministerio Público deberá dentro de la integración de la investigación ministerial, solicitar a la Comisión de Arbitraje Médico del Estado de Veracruz, la expedición del dictamen técnico correspondiente.
+*CAPITULO ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, G.O. 21 DE AGOSTO DE 2024*
 
-#### Capítulo III BIS · LESIONES POR ATAQUES CON ÁCIDO, SUSTANCIAS QUÍMICAS O CORROSIVAS
+#### CAPÍTULO III BIS · LESIONES POR ATAQUES CON ÁCIDO, SUSTANCIAS QUÍMICAS O CORROSIVAS
+
+*ADICIONADO, G.O. 21 DE AGOSTO DE 2024*
 
 ###### Artículo 147 Ter.
 
-*ADICIONADO, G.O. 21 DE AGOSTO DE 2024*
+A quien cause a otra persona por sí o por interpósita persona, daño en la integridad física o en la salud, usando para ello cualquier tipo de agente o sustancia química, corrosiva, tóxica, inflamable, incluyendo álcalis, ácidos, irritantes, líquidos a altas temperaturas o cualquier otra sustancia similar que provoque lesiones, ya sea internas o externas o en ambas, se le impondrán de ocho a doce años de prisión y multa de trecientas a setecientas veces el valor de la unidad de medida y actualización diario.
 
-A quien cause a otra persona por sí o por interpósita persona, daño en la integridad física o en la salud, usando para ello cualquier tipo de agente o sustancia química, corrosiva, tóxica, inflamable, Incluyendo álcalis, ácidos, irritantes, líquidos a altas temperaturas o cualquier otra sustancia similar que provoque lesiones, ya sea internas o externas o en ambas, se le impondrán de ocho a doce años de prisión y multa de trecientas a setecientas veces el valor de la unidad de medida y actualización diario.
+*ADICIONADO, G.O. 21 DE AGOSTO DE 2024*
 
 ###### Artículo 147 Quater.
-
-*ADICIONADO, G.O. 21 DE AGOSTO DE 2024*
 
 Sin perjuicio de lo previsto en el artículo anterior, serán agravantes de la pena las circunstancias siguientes:
 
@@ -1294,27 +1296,27 @@ I. Cuando cause deformidad o daño permanente, entorpezca o debilite permanentem
 
 II. Cuando la conducta delictiva cause deformidad en el rostro, pérdida parcial o total del oído, vista, habla o incapacidad permanente para trabajar, cause alteración o daño en el aparato genital, en las funciones de reproducción sexual o atente contra el ejercicio de la autonomía sexual, en cuyo caso la pena se aumentará hasta en una mitad.
 
-###### Artículo 147 Quinquies.
-
 *ADICIONADO, G.O. 21 DE AGOSTO DE 2024*
+
+###### Artículo 147 Quinquies.
 
 Cuando las lesiones por ataques con ácido, sustancias químicas o corrosivas sean cometidas en contra de una mujer en razón de su género, la pena establecida en los artículos anteriores aumentará hasta en una mitad.
 
 Se consideran lesiones por ataques con ácido, sustancias químicas o corrosivas cometidas contra la mujer en razón de su género, cuando ocurra cualquiera de las siguientes circunstancias:
 
-I. Si entre el sujeto activo y la victima existe o existió una relación sentimental, sexual, afectiva o de confianza, de parentesco, laboral, docente o de hecho; o
+I. Si entre el sujeto activo y la víctima existe o existió una relación sentimental, sexual, afectiva o de confianza, de parentesco, laboral, docente o de hecho; o
 
 II. Que previo a la lesión infligida existan antecedentes de violencia contra las mujeres o delitos de género, se hayan cometido amenazas, acoso o cualquier tipo de violencia o acto de agresión en el ámbito familiar, laboral, docente o de hecho, ejercida por parte del sujeto activo contra la mujer.
 
-###### Artículo 147 Sexies.
-
 *ADICIONADO, G.O. 21 DE AGOSTO DE 2024*
+
+###### Artículo 147 Sexies.
 
 Este delito se considerará tentativa de feminicidio, cuando las lesiones cometidas contra la mujer provoquen resección parcial o total en las mamas, alteración en el aparato genital, en las funciones de reproducción sexual o atente contra el ejercicio de la autonomía sexual, cause alguna deformidad o daño físico permanente en algún órgano interno o externo o en ambos, provoque daños en extremidades, entorpezca, debilite u ocasione la pérdida parcial o total del oído, vista, habla o incapacidad permanente para trabajar.
 
-###### Artículo 147 Septies.
-
 *ADICIONADO, G.O. 21 DE AGOSTO DE 2024*
+
+###### Artículo 147 Septies.
 
 Las Instituciones de Salud deberán notificar inmediatamente de que tengan conocimiento al Ministerio Público de todos los casos de lesiones provocadas por ataques con ácido, sustancias químicas o corrosivas.
 
@@ -1322,7 +1324,31 @@ En los delitos y las conductas señaladas en este Capítulo, el Ministerio Públ
 
 El Ministerio Público deberá decretar las medidas de protección necesarias previstas en el artículo 154 Quater de este Código.
 
-#### Capítulo IV · INDUCCIÓN O AYUDA AL SUICIDIO
+*ADICIONADO, G.O. 17 DE DICIEMBRE DE 2026*
+
+#### CAPÍTULO III TER · APLICACIÓN DE SUSTANCIAS MODELANTES TÓXICAS CON FINES ESTÉTICOS
+
+*ADICIONADO, G.O. 17 DE DICIEMBRE DE 2026*
+
+###### Artículo 147 Octies.
+
+A quien, con fines estéticos, inyecte o aplique sustancias modelantes tóxicas que no estén autorizadas por la autoridad sanitaria y causen daños o alteraciones a la salud, de manera temporal o permanente, se le impondrá una pena de seis a ocho años de prisión.
+
+Para efectos de este artículo, son sustancias modelantes tóxicas los biopolímeros de origen sintético u orgánico como la parafina, la silicona líquida, el cemento óseo, el aceite de automóvil, el aceite mineral, el aceite comestible y la grasa de origen animal o vegetal, así como cualquier otra sustancia o mezcla que, por su naturaleza, no sea apta para el uso humano o que no estén destinadas a su aplicación o implantación en el cuerpo humano.
+
+Se entiende por fines estéticos los procedimientos que tengan como objetivo cambiar, modificar o corregir el contorno o forma de diferentes zonas o regiones de la cara o del cuerpo humano, mediante el procedimiento invasivo, tratamiento o intervención quirúrgica con fines cosméticos, o mediante la cirugía plástica estética.
+
+*ADICIONADO, G.O. 17 DE DICIEMBRE DE 2026*
+
+###### Artículo 147 Nonies.
+
+La pena prevista en el artículo anterior se incrementará hasta en una mitad cuando:
+
+I. La víctima quede con secuelas visibles permanentes como consecuencia de la aplicación de sustancias modelantes toxicas o por su tratamiento y afecte su calidad de vida o proyecto de vida; o
+
+II. Se cometan en perjuicio de niñas, niños o adolescentes, o de una mujer cuando con el sujeto activo tenga o haya tenido una relación sentimental, afectiva, de parentesco, laboral o docente.
+
+#### CAPÍTULO IV · INDUCCIÓN O AYUDA AL SUICIDIO
 
 ###### Artículo 148.
 
@@ -1330,73 +1356,69 @@ A quien induzca o ayude a otro al suicidio se le impondrán de tres a diez años
 
 Si la persona a quien se induzca o ayude al suicidio fuere menor de edad o incapaz de comprender, se sancionará al inductor o a quien apoye con prisión de cinco a veinte años y multa hasta de cien días de salario.
 
-#### Capítulo V · ABORTO
+#### CAPÍTULO V · ABORTO
+
+*REFORMADO, G.O. 20 DE JULIO DE 2021*
 
 ###### Artículo 149.
 
-*REFORMADO, G.O. 20 DE JULIO DE 2021*
-
 Comete el delito de aborto quien interrumpe el embarazo después de la décima segunda semana de gestación.
 
-Para efectos de este Código, el embarazo es la parte del proceso de la reproducción humana que comienza con la implantación del embrión en el endometrio.
+*REFORMADO, G.O. 20 DE JULIO DE 2021*
 
 ###### Artículo 150.
 
+A la mujer que se provoque o consienta que se le practique un aborto, una vez transcurridas las primeras doce semanas de gestación se le impondrán de 15 días a dos meses de tratamiento en libertad, consistentes en la aplicación de medidas integrales de salud, con respeto a sus derechos humanos.
+
+A la persona que haga abortar a la mujer con su consentimiento, en los términos del párrafo anterior, se le impondrán de quince días a dos meses de prisión o de cincuenta a cien días de trabajo en favor de la comunidad, y multa hasta de setenta y cinco días de Unidad de Mediada de Actualización.
+
+En este caso, el delito únicamente se sancionará cuando se haya consumado.
+
 *REFORMADO, G.O. 20 DE JULIO DE 2021*
-
-A la mujer que se provoque o consienta que se le practique un aborto, una vez transcurridas las primeras doce semanas de gestación, se le impondrán de 15 días a dos meses de tratamiento en libertad, consistente en la aplicación de medidas integrales de salud, con respeto a sus derechos humanos.
-
-A la persona que haga abortar a la mujer con su consentimiento, en los términos del párrafo anterior, se le impondrán de quince días a dos meses de prisión o de cincuenta a cien días de trabajo en favor de la comunidad, y multa de hasta setenta y cinco días de Unidad de Medida de Actualización
-
-En este caso, el delito de aborto únicamente se sancionará cuando se haya consumado.
 
 ###### Artículo 151.
 
-*REFORMADO, G.O. 20 DE JULIO DE 2021*
+Comete el delito de aborto forzado quien interrumpa el embarazo de una mujer sin el consentimiento de ella, en cualquier momento de la gestación. En este caso, el delito de aborto forzado podrá se sancionado en grado de tentativa, en los términos dispuestos por el presente Código.
 
-Comete el delito de aborto forzado quien interrumpa el embarazo de una mujer sin el consentimiento de ella, en cualquier momento de la gestación. En este caso, el delito de aborto forzado podrá ser sancionado en grado de tentativa, en los términos dispuestos por el presente Código.
+A quien hiciera abortar a una mujer sin su consentimiento se le impondrán prisión de tres a diez años y multa de hasta cien días de Unidad de Medida de Actualización. Si se empleare la violencia física o moral, las sanciones serán de seis a quince años de prisión y multa hasta de ciento cincuenta días de Unidad de Medida de Actualización.
 
-A quien hiciere abortar a una mujer sin su consentimiento se le impondrán (sic) prisión de tres a diez años y multa de hasta cien días de Unidad de Medida de Actualización. Si se empleare la violencia física o moral, las sanciones serán de seis a quince años de prisión y multa hasta de ciento cincuenta días de Unidad de Medida de Actualización.
+*DEROGADO, G.O. 20 DE JULIO DE 2021*
 
 ###### Artículo 152.
 
-(DEROGADO, G.O. 20 DE JULIO DE 2021)
-
-###### Artículo 153.
+Se deroga
 
 *REFORMADO, G.O. 20 DE JULIO DE 2021*
 
+###### Artículo 153.
+
 Si el aborto forzado fuese causado por un médico, partero o enfermero, además de las sanciones que les correspondan serán suspendidos de dos a cinco años en el ejercicio de su profesión.
 
-###### Artículo 154.
+*REFORMADO, G.O. 20 DE JULIO DE 2021*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 20 DE JULIO DE 2021*
+###### Artículo 154.
 
 Se consideran excluyentes de responsabilidad penal para el delito de aborto, cuando:
 
 I. Es causado por imprevisión de la mujer embarazada;
 
-*REFORMADA, G.O. 20 DE JULIO DE 2021*
-
-II. El embarazo sea resultado de una violación o de una inseminación artificial no consentida, independientemente de que exista, o no, causa penal sobre dichos delitos previo al aborto.
-
-*REFORMADA, G.O. 20 DE JULIO DE 2021*
+II. El embarazo sea resultado de una violación o de una inseminación artificial no consentida, independientemente de que exista, o no, causa penal sobre dichos delitos precio al aborto;
 
 III. De no provocarse, la mujer embarazada quede en peligro de muerte o en riesgo de afectación a su salud, a juicio del médico que la asista; o
 
-*REFORMADA, G.O. 20 DE JULIO DE 2021*
+IV. A juicio de un médico, exista razón suficiente para diagnosticar que el producto padece una situación que dé por resultado el nacimiento de un ser con trastornos físicos o mentales graves, siempre que se practique con el consentimiento de la mujer embarazada.
 
-IV. A juicio de un médico, exista razón suficiente para diagnosticar que el producto padece una alteración que dé por resultado el nacimiento de un ser con trastornos físicos o mentales graves, siempre que se practique con el consentimiento de la mujer embarazada.
+*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
 
-#### Capítulo VI · VIOLENCIA FAMILIAR
+#### CAPÍTULO VI · VIOLENCIA FAMILIAR
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 23 DE AGOSTO DE 2018*
 
 ###### Artículo 154 Bis.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 23 DE AGOSTO DE 2018*
-
 A quien ejerza cualquier tipo de violencia física, psicológica, patrimonial, económica o sexual, dentro o fuera del domicilio familiar, comparta éste o no, en contra de su cónyuge, concubina o concubinario, pariente hasta el cuarto grado en ambas líneas o incapaz sobre el que sea tutor o curador, se le impondrán, independientemente de las sanciones que correspondan por cualquier otro delito, de cuatro a seis años de prisión, multa de hasta seiscientas Unidades de Medida y Actualización, caución de no ofender y, en su caso, pérdida de los derechos que tenga respecto de la víctima, incluidos los de carácter sucesorio, patria potestad o tutela.
 
-*REFORMADO, G.O. 2 DE JULIO DE 2026*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 2 DE JULIO DE 2026*
 
 En caso de que la víctima sea mujer, niña, niño o adolescente o persona de sesenta años de edad o más, o cuando el delito se cometa por motivos de odio o de prejuicio discriminatorio derivados de la orientación sexual, la identidad de género, la expresión de género o las características sexuales de la víctima, se sancionará con pena de cuatro a siete años de prisión y multa de hasta setecientas unidades de medida y actualización. En estos casos, se sujetará al activo a las medidas reeducativas que establezcan las leyes en la materia o la autoridad competente, las que, en ningún caso, excederán del tiempo impuesto en la pena de prisión.
 
@@ -1404,13 +1426,13 @@ En caso de que la víctima sea mujer, niña, niño o adolescente o persona de se
 
 La persona sentenciada por este delito tendrá la obligación de reparar el daño a las víctimas directa o indirectamente afectadas, considerando lo previsto en el artículo 56 fracción V de este Código.
 
-*ADICIONADO, G.O. 23 DE AGOSTO DE 2018*
+*ADICIONADO, CUARTO PÁRRAFO; G.O. 23 DE AGOSTO DE 2018*
 
 A quien siendo condenado por este delito, reincida en el mismo, será sancionado elevándose la pena corporal hasta el doble; asimismo, se le impondrá, previa solicitud del agraviado, trabajo comunitario a favor de otras víctimas de este delito. Este delito se perseguirá de oficio sea cual fuere el medio o el sujeto que formule la denuncia.
 
-###### Artículo 154 Ter.
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
 
-*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
+###### Artículo 154 Ter.
 
 Se equiparará a la violencia familiar y se sancionará como tal, cuando el sujeto activo del delito cometa cualquiera de los actos señalados en el artículo anterior en contra de persona:
 
@@ -1422,33 +1444,33 @@ III. Con la que esté o hubiese estado unida fuera de matrimonio, en un período
 
 Para los efectos de este artículo, se entenderá por uniones fuera de matrimonio las que existan entre quienes hagan vida en común, en forma constante y permanente, por un período mínimo de seis meses, o mantengan una relación de pareja, aunque no vivan en el mismo domicilio.
 
-###### Artículo 154 Quáter.
-
 *REFORMADO, G.O. 3 DE JUNIO DE 2020*
+
+###### Artículo 154 Quáter.
 
 En todos los casos previstos en este Capítulo, el Ministerio Público ordenará las medidas de protección que correspondan establecidas en el artículo 137 del Código Nacional de Procedimientos Penales; si la víctima fuese mujer también podrá solicitar las órdenes de protección referidas en la Ley de Acceso de las Mujeres a Una Vida Libre de Violencia para el Estado de Veracruz de Ignacio de la Llave, para salvaguardar la integridad física o psíquica de la víctima, debiendo informar al juez para que en audiencia pública decrete lo procedente.
 
-### Título II · DELITOS DE PELIGRO PARA LA VIDA O LA SALUD PERSONAL
+### TÍTULO II · DELITOS DE PELIGRO PARA LA VIDA O LA SALUD PERSONAL
 
-#### Capítulo I · OMISIÓN DE AUXILIO
+#### CAPÍTULO I · OMISIÓN DE AUXILIO
 
 ###### Artículo 155.
 
 A quien omita prestar el auxilio necesario a una persona que, en su presencia, estuviere lesionada o amenazada de un peligro actual e inminente, siendo aquél capaz de otorgarlo sin riesgo de su parte, o a quien, no estando en condiciones de proporcionarlo, no diere aviso inmediato a la autoridad, se le impondrán de un mes a tres años de prisión y multa hasta de veinticinco días de salario.
 
-*REFORMADO, G.O. 24 DE AGOSTO DE 2004*
+*REFORMADO, SEGUNDO PARRAFO; G.O. 24 DE AGOSTO DE 2004*
 
 A quien lesione a una persona, así sea culposa o fortuitamente, y no le preste el auxilio inmediato que fuere posible y adecuado o, si no pudiera hacerlo personalmente, omita solicitarlo a la institución o autoridad que pueda prestarlo y no permanezca en el lugar de los hechos hasta que el auxilio sea prestado, se le impondrán de nueve meses a cuatro años de prisión y multa hasta de veinticinco días de salario.
 
-#### Capítulo II · OMISIÓN DE CUIDADO
+#### CAPÍTULO II · OMISIÓN DE CUIDADO
+
+*REFORMADO, G.O. 3 DE ENERO DE 2017*
 
 ###### Artículo 156.
 
-(REFORMADO, G.O. 3 DE ENERO DE 2017
-
 A quien abandone a menores o personas enfermas, adultas mayores o incapaces de cuidarse por sí mismos, exponiéndolas a un peligro en su integridad física, teniendo la obligación de cuidarlas, se le impondrán de dos a seis años de prisión y multa hasta de trescientos días de salario. Además, si el activo fuese ascendiente o tutor del ofendido, se le privará de la patria potestad o de la tutela o custodia, así como del derecho a heredar si estuviere en aptitud legal para ello.
 
-#### Capítulo III · EXPOSICIÓN DE MENORES E INCAPACES
+#### CAPÍTULO III · EXPOSICIÓN DE MENORES E INCAPACES
 
 ###### Artículo 157.
 
@@ -1458,21 +1480,21 @@ Si la persona a quien se le confió el menor o incapaz lo entrega a otra persona
 
 No se impondrá pena alguna a los padres que por su ignorancia o extrema pobreza hagan la entrega de su hijo y, en el caso de la madre, cuando el hijo sea producto de una violación o de una inseminación artificial que no consintió.
 
-#### Capítulo IV · PELIGRO DE CONTAGIO
-
-###### Artículo 158.
-
-*NOTA: EL 30 DE ABRIL DE 2018, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 139/2015, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 2 DE DICIEMBRE DE 2015 FECHA EN QUE ENTRÓ EN VIGOR DICHO PRECEPTO DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+#### CAPÍTULO IV · PELIGRO DE CONTAGIO
 
 *REFORMADO, G.O. 1 DE DICIEMBRE DE 2015*
 
-A quien padezca INFECCIONES DE TRANSMISIÓN SEXUAL U OTRAS enfermedades graves y dolosamente ponga en peligro de contagio a otra persona, se le impondrán de seis meses a cinco años de prisión y multa hasta de cincuenta días de salario. El juez dispondrá lo necesario para la protección de la salud pública.
+###### Artículo 158.
 
-#### Capítulo V · MANIPULACIÓN GENÉTICA
+A quien padezca infecciones de transmisión sexual u otras\* enfermedades graves y dolosamente ponga en peligro de contagio a otra persona, se le impondrán de seis meses a cinco años de prisión y multa hasta de cincuenta días de salario. El juez dispondrá lo necesario para la protección de la salud pública.
+
+*Nota de Editor: El Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez de esta porción normativa, en la Sentencia de Acción de Inconstitucionalidad 139/2015, notificada al Congreso del Estado el 4 de junio de 2018 y publicada en la Gaceta Oficial del Estado el 28 de junio de 2018.*
+
+#### CAPÍTULO V · MANIPULACIÓN GENÉTICA
+
+*REFORMADO, PRIMER PARRAFO; G.O. 24 DE AGOSTO DE 2004*
 
 ###### Artículo 159.
-
-*REFORMADO PRIMER PÁRRAFO, G.O. 24 DE AGOSTO DE 2004*
 
 Se impondrán prisión de dos a seis años, inhabilitación hasta por el mismo tiempo para desempeñar empleo, cargo o comisión públicos, profesión u oficio y multa hasta de trescientos días de salario, a quien:
 
@@ -1492,25 +1514,27 @@ II. Sin consentimiento de una mujer mayor de dieciséis años o aun con el conse
 
 III. Implante a una mujer un óvulo fecundado, sin su consentimiento o sin el de los donantes o depositarios o con el consentimiento de una menor de edad o de una incapaz para comprender el hecho o para resistirlo.
 
-*REFORMADO, G.O. 24 DE AGOSTO DE 2004*
+*REFORMADO, SEGUNDO PARRAFO; G.O. 24 DE AGOSTO DE 2004*
 
 Este delito se perseguirá por querella. Si el delito se realiza con violencia o del mismo resultare un embarazo, la pena aplicable será de cinco a catorce años de prisión y multa hasta de quinientos días de salario.
 
 Además de las penas previstas, se impondrá privación del derecho para ejercer la profesión por un tiempo igual al de la pena de prisión impuesta. Si se trata de servidores públicos, se impondrán también, en los mismos términos, la destitución y la inhabilitación para el desempeño de empleo, cargo o comisión públicos.
 
-#### Capítulo VI · ESTERILIDAD FORZADA
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
+
+#### CAPÍTULO VI · ESTERILIDAD FORZADA
+
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 160 Bis.
-
-*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
 
 Comete el delito de esterilidad forzada quien practique u ordene que se realicen en una persona procedimientos quirúrgicos o de otro tipo sin su consentimiento, con el propósito de provocar esterilidad. Este delito se sancionará con una pena de tres a diez años de prisión y multa de hasta trescientos días de salario, más la reparación del daño, que consistirá, de ser procedente, en la reestructuración, apertura, recanalización de conductos deferentes o cualquier otro procedimiento quirúrgico que restablezca la función reproductora anulada y, en su caso, tratamiento psicológico, cuyo costo será a cargo del agresor.
 
 Además de las penas previstas, se impondrá al sujeto activo, en su caso, privación del derecho de ejercer la profesión por un tiempo igual al de la pena de prisión, y si fuere servidor público, se le impondrá también destitución e inhabilitación, hasta por diez años, para ejercer otro empleo, cargo o comisión públicos.
 
-### Título III · DELITOS CONTRA LA LIBERTAD
+### TÍTULO III · DELITOS CONTRA LA LIBERTAD
 
-#### Capítulo I · PRIVACIÓN DE LA LIBERTAD FÍSICA
+#### CAPÍTULO I · PRIVACIÓN DE LA LIBERTAD FÍSICA
 
 ###### Artículo 161.
 
@@ -1518,75 +1542,73 @@ Al particular que ilegalmente prive a otro de su libertad física se le impondr�
 
 Cuando la víctima sea menor de edad o incapaz, la pena de prisión será de tres a diez años.
 
-#### Capítulo II · PRIVACIÓN DE LA LIBERTAD LABORAL
+#### CAPÍTULO II · PRIVACIÓN DE LA LIBERTAD LABORAL
 
 ###### Artículo 162.
 
 A quien obligue a otro a prestar servicios laborales, se le impondrán de uno a cuatro años de prisión y multa hasta de cuarenta días de salario.
 
-#### Capítulo III · SECUESTRO
-
-###### Artículo 163.
-
-*NOTA: EL 8 DE OCTUBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 15/2018 Y SU ACUMULADA 17/2018, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 28 DE FEBRERO DE 2011, FECHA EN QUE ENTRÓ EN VIGOR LA LEY GENERAL PARA PREVENIR Y SANCIONAR LOS DELITOS EN MATERIA DE SECUESTRO, REGLAMENTARIA DE LA FRACCIÓN XXI DEL ARTÍCULO 73 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+#### CAPÍTULO III · SECUESTRO
 
 *REFORMADO, G.O. 15 DE AGOSTO DE 2008*
 
-A quien prive de su libertad a otro, se le sancionará:
+(DECLARADO INVALIDO POR EXTENSIÓN POR SENTENCIA DE LA SCJN))\*
+
+###### Artículo 163.
+
+A quien prive de su libertad a otro se le sancionará:
 
 I. Con veinte a cincuenta años de prisión y multa hasta de mil días de salario, cuando se pretenda:
 
 a). Obtener rescate;
 
-b). Causar daño o perjuicio al secuestrado, o a terceros relacionados con el secuestrado; o
+b). Causar un daño o perjuicio al secuestrado, o a terceros relacionados con el secuestrado; o
 
-c). Que la autoridad haga o deje de hacer un acto de cualquier índole.
+c) Que la autoridad haga o deje de hacer un acto de cualquier índole.
 
-II. La prisión será de treinta años a vitalicia cuando:
+II. La prisión será de treinta años o vitalicia cuando:
 
-a). La víctima del delito sea mujer, menor de edad, mayor de sesenta años o por cualquier causa no pueda resistir el ilícito; padezca alguna enfermedad que requiera el suministro de medicamentos o de tratamiento médico que no deba de ser suspendido.
+a). La víctima del delito sea mujer, menor de edad, mayor de sesenta años o por cualquier causa no pueda resistir el ilícito; padezca alguna enfermedad que requiera el suministro de medicamentos o de tratamiento médico que no deba ser suspendido.
 
 b). El sujeto activo del delito sea o haya sido, o se ostente sin serlo, integrante de alguna institución policial o servidor público en alguna de las áreas de prevención o persecución de delitos, administración de justicia o readaptación social; o tenga alguna relación de confianza, laboral, de parentesco o de negocios con la víctima o con sus familiares; cometa el delito en pandilla o asociación delictuosa o con la intervención de inimputables, o mutile el cuerpo de la víctima.
 
 III. La prisión será de cincuenta años a vitalicia cuando se prive de la vida a la víctima del delito.
 
-A los sentenciados por el delito de secuestro previsto en este artículo no se les concederán los beneficios comprendidos en la Ley de Ejecución de Sanciones para el Estado de Veracruz de Ignacio de la Llave; y su tratamiento o internamiento penitenciario se ajustará estrictamente a lo que dicho ordenamiento disponga en el caso específico de la comisión de este ilícito.
+A los sentenciados por el delito de secuestro previsto en este artículo no se les concederán los beneficios comprendidos en la Ley de Ejecución de sanciones para el Estado de Veracruz de Ignacio de la Llave; y su tratamiento o internamiento penitenciario se ajustará estrictamente a lo que dicho ordenamiento disponga en el caso específico de la comisión de este ilícito.\*
+
+*REFORMADO G.O. 7 DE FEBRERO DE 2013*
+
+(DECLARADO INVALIDO POR EXTENSIÓN POR SENTENCIA DE LA SCJN)\*
 
 ###### Artículo 163 Bis.
-
-*NOTA: EL 8 DE OCTUBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 15/2018 Y SU ACUMULADA 17/2018, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 28 DE FEBRERO DE 2011, FECHA EN QUE ENTRÓ EN VIGOR LA LEY GENERAL PARA PREVENIR Y SANCIONAR LOS DELITOS EN MATERIA DE SECUESTRO, REGLAMENTARIA DE LA FRACCIÓN XXI DEL ARTÍCULO 73 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
-*REFORMADO, G.O. 7 DE FEBRERO DE 2013*
 
 Comete el delito de privación de la libertad en su modalidad de secuestro exprés, el que disponga de otro reteniéndolo sin su consentimiento el tiempo estrictamente indispensable para cometer los delitos de robo, extorsión, o para obtener algún beneficio económico.
 
 Se le impondrán de veinte a cuarenta años de prisión y multa de quinientos a dos mil días de salario mínimo, sin perjuicio de las penas que corresponden por los delitos de robo u extorsión y las reglas de aplicación de concurso para la imposición de sanciones.
 
-La pena contemplada en el párrafo que antecede, se le impondrá a quien realice la privación de la libertad a través de una detención en calidad de rehén a una persona amenazándola con privarla de la vida o con causarle daño, para obligar a sus familiares o a un particular a que realice o deje de realizar un acto cualquiera.
+La pena contemplada en el párrafo que antecede, se le impondrá a quien realice la privación de la libertad a través de una detención en calidad de rehén a una persona amenazándola con privarla de la vida o con causarle daño, para obligar a sus familiares o a un particular a que realice o deje de realizar un acto cualquiera.\*
+
+*REFORMADO, G.O. 03 DE ENERO DE 2007*
+
+(DECLARADO INVALIDO POR EXTENSIÓN POR SENTENCIA DE LA SCJN)\*
 
 ###### Artículo 164.
 
-*NOTA: EL 8 DE OCTUBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 15/2018 Y SU ACUMULADA 17/2018, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 28 DE FEBRERO DE 2011, FECHA EN QUE ENTRÓ EN VIGOR LA LEY GENERAL PARA PREVENIR Y SANCIONAR LOS DELITOS EN MATERIA DE SECUESTRO, REGLAMENTARIA DE LA FRACCIÓN XXI DEL ARTÍCULO 73 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+Si el secuestrador libera espontáneamente a la víctima dentro de las cuarenta y ocho horas siguientes a la privación de su libertad, sin causarle daño y sin haber satisfecho ninguna de las pretensiones a que se refiere el artículo 163 de este Código, se le impondrán de ocho a quince años de prisión y multa de cuan a trescientos días de salario. \*
 
-*REFORMADO, G.O. 3 DE ENERO DE 2007*
+*REFORMADO, PRIMER PÁRRAFO; G.O. 3 DE NOVIEMBRE DE 2004*
 
-Si el secuestrador libera espontáneamente a la víctima dentro de las cuarenta y ocho horas siguientes a la privación de su libertad, sin causarle daño y sin haber satisfecho ninguna de las pretensiones a que se refiere el artículo 163 de este Código, se le impondrán de ocho a quince años de prisión y multa de cien a trescientos días de salario.
+(DECLARADO INVALIDO POR EXTENSIÓN POR SENTENCIA DE LA SCJN)\*
 
 ###### Artículo 165.
-
-*NOTA: EL 8 DE OCTUBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 15/2018 Y SU ACUMULADA 17/2018, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 28 DE FEBRERO DE 2011, FECHA EN QUE ENTRÓ EN VIGOR LA LEY GENERAL PARA PREVENIR Y SANCIONAR LOS DELITOS EN MATERIA DE SECUESTRO, REGLAMENTARIA DE LA FRACCIÓN XXI DEL ARTÍCULO 73 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
-*REFORMADO PRIMER PÁRRAFO, G.O. 3 DE NOVIEMBRE DE 2004*
 
 Se impondrán de cinco a doce años de prisión y multa hasta de cien días de salario a quien:
 
 I. Intervenga, con fines lucrativos, como asesor de los familiares o de quienes gestionen legítimamente a favor de la víctima, y evite informar o colaborar con la autoridad competente en el conocimiento de la comisión del secuestro; o
 
-II. Intimide a los familiares de la víctima o a sus gestores para no colaborar con las autoridades competentes.
+II. Intimide a los familiares de la víctima o a sus gestores para no colaborar con las autoridades competentes.\* (DECLARADO INVALIDO POR EXTENSIÓN POR SENTENCIA DE LA SCJN)\*
 
 ###### Artículo 166.
-
-*NOTA: EL 8 DE OCTUBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 15/2018 Y SU ACUMULADA 17/2018, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 28 DE FEBRERO DE 2011, FECHA EN QUE ENTRÓ EN VIGOR LA LEY GENERAL PARA PREVENIR Y SANCIONAR LOS DELITOS EN MATERIA DE SECUESTRO, REGLAMENTARIA DE LA FRACCIÓN XXI DEL ARTÍCULO 73 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
 
 Se impondrán de uno a ocho años de prisión y multa hasta de quinientos días de salario a quien:
 
@@ -1594,29 +1616,39 @@ I. Actúe como intermediario en las negociaciones del rescate sin el acuerdo de 
 
 II. Proporcione o difunda información confidencial; o
 
-III. Aconseje o disuada para no presentar la denuncia del secuestro cometido o para no informar o no colaborar con la autoridad competente en el conocimiento de la comisión del secuestro.
+III. Aconseje o disuada para no presentar la denuncia del secuestro cometido o para no informar o no colaborar con la autoridad competente en el conocimiento de la comisión del secuestro.\*
+
+(DECLARADO INVALIDO POR EXTENSIÓN POR SENTENCIA DE LA SCJN)\*
 
 ###### Artículo 167.
 
-*NOTA: EL 8 DE OCTUBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL CONSIDERANDO SEXTO, ASÍ COMO EN EL RESOLUTIVO TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 15/2018 Y SU ACUMULADA 17/2018, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 28 DE FEBRERO DE 2011, FECHA EN QUE ENTRÓ EN VIGOR LA LEY GENERAL PARA PREVENIR Y SANCIONAR LOS DELITOS EN MATERIA DE SECUESTRO, REGLAMENTARIA DE LA FRACCIÓN XXI DEL ARTÍCULO 73 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+A quien simule hallarse privado de su libertad bajo amenaza de muerte o daño a su persona, con el fin de obtener rescate, o con el propósito de que la autoridad o un particular lleve o no a cabo un acto cualquiera, se le impondrán de cuatro a ocho años de prisión y multa de cien a quinientos días de salario. Las mismas sanciones se aplicarán a quien preste ayuda para la comisión de este delito.\*
 
-A quien simule hallarse privado de su libertad bajo amenaza de muerte o daño a su persona, con el fin de obtener rescate, o con el propósito de que la autoridad o un particular lleve o no a cabo un acto cualquiera, se le impondrán de cuatro a ocho años de prisión y multa de cien a quinientos días de salario. Las mismas sanciones se aplicarán a quien preste ayuda para la comisión de este delito.
+Nota de editor: El Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez por extensión, de los artículos 163 al 167 del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, la cual surtirá sus efectos retroactivos a partir de la entrada en vigor de la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, en los términos precisados en el considerando sexto de la Sentencia de Acción de Inconstitucionalidad 15/2018 y acumulada 17/2018, notificada al Poder Legislativo del Estado de Veracruz de Ignacio de la Llave el 9 de octubre de 2019. (Ver parte final de este documento en la sección de registro de reformas y modificaciones.)
 
-#### Capítulo IV · RAPTO
+*DEROGADO, G.O. 02 DE ABRIL DE 2010*
+
+#### CAPÍTULO IV · RAPTO Derogado
+
+*DEROGADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 168.
 
-(DEROGADO, G.O. 2 DE ABRIL DE 2010)
+Derogado.
+
+*DEROGADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 169.
 
-(DEROGADO, G.O. 2 DE ABRIL DE 2010)
+Derogado.
+
+*DEROGADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 170.
 
-(DEROGADO, G.O. 2 DE ABRIL DE 2010)
+Derogado.
 
-#### Capítulo V · ASALTO
+#### CAPÍTULO V · ASALTO
 
 ###### Artículo 171.
 
@@ -1624,13 +1656,13 @@ A quien, en lugar desprotegido, haga uso de la violencia física o moral sobre u
 
 A quienes asalten, haciendo uso de la violencia física o moral, a los habitantes de una comunidad, con el propósito de causarles un daño, obtener un lucro o lograr su asentimiento para cualquier fin, se les sancionará con prisión de diez a treinta años y multa hasta de trescientos días de salario.
 
-#### Capítulo VI · COACCIÓN Y AMENAZAS
+#### CAPÍTULO VI · COACCIÓN Y AMENAZAS
 
 ###### Artículo 172.
 
 A quien mediante violencia física o moral obligue a otro a dar, hacer o dejar de hacer algo, se le impondrán prisión de seis meses a dos años y multa hasta de cuarenta días de salario.
 
-*ADICIONADO, G.O. 7 DE AGOSTO DE 2015*
+*ADICIONADO, SEGUNDO PÁRRAFO; G.O. 7 DE AGOSTO DE 2015*
 
 Las penas a que hace referencia el presente artículo se duplicarán si se comete por un servidor público, a quien se le sancionará, sin perjuicio de las sanciones administrativas que correspondan, con destitución e inhabilitación de tres a seis años para desempeñar empleo, cargo o comisión públicos.
 
@@ -1646,11 +1678,13 @@ II. El cónyuge, la concubina, el concubinario y parientes colaterales por consa
 
 III. Los relacionados por amor, gratitud o estrecha amistad.
 
-#### Capítulo VI BIS · ENGAÑO TELEFÓNICO
+*ADICIONADO, CAPÍTULO VI BIS; G.O. 13 DE JUNIO DE 2014*
 
-###### Artículo 173 Bis.
+#### CAPÍTULO VI BIS · ENGAÑO TELEFÓNICO
 
 *ADICIONADO, G.O. 13 DE JUNIO DE 2014*
+
+###### Artículo 173 bis.
 
 A quien con el propósito de obtener un lucro para sí o para otro, a través de una llamada telefónica o por cualquier medio electrónico, pretenda engañar a una persona haciéndole creer que le va a causar o le está causando un daño a un tercero, se le aplicarán de tres a diez años de prisión y multa de quinientos a mil días de salario.
 
@@ -1658,21 +1692,23 @@ Igual penalidad se aplicará si quien realiza la llamada o envía el mensaje ele
 
 Este delito se perseguirá de oficio.
 
-#### Capítulo VI TER · COBRANZA ILEGÍTIMA
+*ADICIONADO, CAPÍTULO VI TER, G.O. 27 DE ENERO DE 2015)(F. E. 20 DE FEBRERO DE 2015*
 
-###### Artículo 173 Ter.
+#### CAPÍTULO VI TER · Cobranza Ilegítima
 
-*ADICIONADO, G.O. 27 DE ENERO DE 2015) (F. DE E., G.O. 20 DE FEBRERO DE 2015*
+*ADICIONADO, G.O. 27 DE ENERO DE 2015*
+
+###### Artículo 173 ter.
 
 Al que, con la intención de requerir el pago de una deuda, utilice medios ilegítimos, se valga del engaño o efectúe actos de hostigamiento o intimidación en contra del deudor, de quien funja como aval de éste o de quien haya servido como referencia, se le impondrá prisión de seis meses a dos años y una multa de ciento cincuenta a trescientos días de salario mínimo, además de las sanciones que correspondan si, para tal efecto, se emplearon documentos o sellos falsos o se usurparon funciones públicas o de profesión.
 
-#### Capítulo VII · ATAQUES A LA LIBERTAD DE REUNIÓN Y DE EXPRESIÓN
+#### CAPÍTULO VII · ATAQUES A LA LIBERTAD DE REUNIÓN Y DE EXPRESIÓN
 
 ###### Artículo 174.
 
 A quien impida o disuelva una reunión legítima o no permita a alguien expresar sus ideas o creencias, se le impondrán de seis meses a tres años de prisión y multa hasta de cuarenta días de salario.
 
-#### Capítulo VIII · ALLANAMIENTO DE MORADA
+#### CAPÍTULO VIII · ALLANAMIENTO DE MORADA
 
 ###### Artículo 175.
 
@@ -1680,7 +1716,7 @@ A quien sin motivo justificado, con engaño, intimidación o violencia se introd
 
 Este delito se perseguirá por querella.
 
-#### Capítulo IX · ALLANAMIENTO DE DESPACHO, OFICINA O CONSULTORIO
+#### CAPÍTULO IX · ALLANAMIENTO DE DESPACHO, OFICINA O CONSULTORIO
 
 ###### Artículo 176.
 
@@ -1692,31 +1728,41 @@ Si se emplea violencia o se realiza por dos o más personas, las penas se increm
 
 Este delito se perseguirá por querella.
 
-#### Capítulo X · EXTORSIÓN
+*DEROGADO, G.O. 11 DE DICIEMBRE DE 2025*
+
+#### CAPÍTULO X · EXTORSIÓN Se deroga
+
+*DEROGADO, G.O. 11 DE DICIEMBRE DE 2025*
 
 ###### Artículo 176 Bis.
 
-(DEROGADO, G.O. 11 DE DICIEMBRE DE 2025)
+Se deroga.
+
+*DEROGADO, G.O. 11 DE DICIEMBRE DE 2025*
 
 ###### Artículo 176 Ter.
 
-(DEROGADO, G.O. 11 DE DICIEMBRE DE 2025)
+Se deroga.
+
+*DEROGADO, G.O. 11 DE DICIEMBRE DE 2025*
 
 ###### Artículo 176 Quáter.
 
-(DEROGADO, G.O. 11 DE DICIEMBRE DE 2025)
+Se deroga.
 
-#### Capítulo XI · ACECHO
+*ADICIONADO, G.O. 2 DE JULIO DE 2026*
+
+#### CAPÍTULO XI · ACECHO
+
+*ADICIONADO, G.O. 2 DE JULIO DE 2026*
 
 ###### Artículo 176 Quinquies.
 
-*ADICIONADO, G.O. 2 DE JULIO DE 2026*
-
 A quien, sin autorización legítima o consentimiento de la víctima, realice en dos o más ocasiones, por cualquier vía, actos de vigilancia, persecución o acercamiento, orientados a establecer contacto con una persona, con los que se genere riesgo o afectación en su libertad o seguridad, se le impondrá una pena de seis meses a dos años de prisión, así como multa de doscientas a quinientas veces el valor diario de la Unidad de Medida y Actualización.
 
-###### Artículo 176 Sexies.
-
 *ADICIONADO, G.O. 2 DE JULIO DE 2026*
+
+###### Artículo 176 Sexies.
 
 Se incrementarán hasta en una tercera parte las penas que se señalan en el artículo anterior, cuando concurra cualquiera de las circunstancias siguientes:
 
@@ -1740,39 +1786,41 @@ IX. La persona responsable se aproveche intencionalmente de una fobia identifica
 
 X. Se causen daños a bienes muebles o inmuebles propiedad de la víctima, su familia o persona cercana a ella, o en sus lugares de trabajo, estudio o domicilio.
 
-###### Artículo 176 Septies.
-
 *ADICIONADO, G.O. 2 DE JULIO DE 2026*
+
+###### Artículo 176 Septies.
 
 La acción penal sólo podrá iniciarse mediante querella presentada por la víctima u ofendido; cuando la persona afectada sea niña, niño o adolescente, dicha querella podrá ser promovida por el ascendiente, tutor, depositario o quien tenga la guarda y custodia, de hecho, o de derecho, de la niña, niño o adolescente y, en ausencia de éstos, por la persona titular de la Procuraduría Estatal de Protección de Niñas, Niños y Adolescentes.
 
-### Título IV · DELITOS CONTRA LA INTIMIDAD PERSONAL Y LA INVIOLABILIDAD DEL SECRETO
+### TÍTULO IV · DELITOS CONTRA LA INTIMIDAD PERSONAL Y LA INVIOLABILIDAD DEL SECRETO
 
-#### Capítulo I · VIOLACIÓN DE LA INTIMIDAD
+#### CAPÍTULO I · VIOLACIÓN DE LA INTIMIDAD
+
+*REFORMADO, G.O. 23 DE AGOSTO DE 2018*
 
 ###### Artículo 177.
-
-*REFORMADO PRIMER PÁRRAFO, G.O. 23 DE AGOSTO DE 2018*
 
 Se impondrán prisión de seis meses a cinco años y multa hasta de trescientas Unidades de Medida y Actualización, a quien sin consentimiento del que esté legitimado para otorgarlo, con el fin de conocer asuntos propios de la intimidad personal o familiar de una o más personas:
 
 I. Se apodere de documentos u objetos de cualquier clase;
 
-*REFORMADA, G.O. 23 DE AGOSTO DE 2018*
-
 II. Reproduzca dichos documentos u objetos; y
 
 III. Intercepte comunicaciones o utilice medios técnicos para escuchar, observar, grabar, transmitir o reproducir la imagen, el sonido o ambos.
 
+*DEROGADO, G.O. 4 DE JUNIO DE 2019*
+
 ###### Artículo 177 Bis.
 
-(DEROGADO, G.O. 4 DE JUNIO DE 2019)
+Derogado.
+
+*DEROGADO, G.O. 4 DE JUNIO DE 2019*
 
 ###### Artículo 177 Ter.
 
-(DEROGADO, G.O. 4 DE JUNIO DE 2019)
+Derogado.
 
-#### Capítulo II · REVELACIÓN DE SECRETOS
+#### CAPÍTULO II · REVELACIÓN DE SECRETOS
 
 ###### Artículo 178.
 
@@ -1786,7 +1834,7 @@ Cuando alguien haya recibido el secreto o comunicación reservada en razón de s
 
 A quien revele, divulgue o utilice indebidamente o en perjuicio de tercero, información o imágenes obtenidas en una intervención de comunicación privada sostenida por él, con otra persona o entre otras personas, se le aplicará prisión de uno a ocho años y multa de trescientos a seiscientos días de salario.
 
-#### Capítulo III · DELITOS INFORMÁTICOS
+#### CAPÍTULO III · DELITOS INFORMÁTICOS
 
 ###### Artículo 181.
 
@@ -1800,89 +1848,85 @@ II. Intercepte, interfiera, use, altere, dañe o destruya un soporte lógico o p
 
 Al responsable de este delito se le impondrán de dos a cinco años de prisión y multa de doscientas a seiscientas unidades de medida y actualización.
 
-###### Artículo 181 Bis.
-
 *ADICIONADO, G.O. 16 DE AGOSTO DE 2018*
+
+###### Artículo 181 bis.
 
 Al que sin autorización modifique, destruya o provoque pérdida de información contenida en sistemas o equipos de informática del estado, protegidos por algún mecanismo de seguridad, se le impondrán de dos a cinco años de prisión y multa de doscientas a seiscientas unidades de medida y actualización.
 
 Al que sin autorización conozca, copie o utilice información contenida en sistemas o equipos de informática del estado, protegidos por algún mecanismo de seguridad, se le impondrán de uno a tres años de prisión y multa de cien a trescientas unidades de medida y actualización.
 
-###### Artículo 181 Ter.
-
 *ADICIONADO, G.O. 16 DE AGOSTO DE 2018*
 
-A quien sin autorización conozca, obtenga, copie o utilice información contenida en cualquier sistema, equipo o medio de almacenamiento informáticos de seguridad pública, protegido por algún medio de seguridad, se le impondrá pena de cuatro a diez años de prisión y multa de hasta quinientas a mil unidades de medida y actualización.
+###### Artículo 181 ter.
 
-Si el responsable es o hubiera sido servidor público en una institución de seguridad pública, se impondrá además, destitución e inhabilitación hasta por el mismo tiempo indicado en los párrafos anteriores para desempeñarse en otro empleo, puesto, cargo o comisión pública.
+A quien sin autorización conozca, obtenga, copie o utilice información contenida en cualquier sistema, equipo o medio de almacenamiento informáticos de seguridad pública, protegido por algún medio de seguridad, se le impondrá pena de cuatro a diez años de prisión y multa de hasta quinientas a mil unidades de medida y actualización. Si el responsable es o hubiera sido servidor público en una institución de seguridad pública, se impondrá además, destitución e inhabilitación hasta por el mismo tiempo indicado en los párrafos anteriores para desempeñarse en otro empleo, puesto, cargo o comisión pública.
+
+*ADICIONADO, G.O. 16 DE AGOSTO DE 2018*
 
 ###### Artículo 181 Quater.
 
+Al que estando autorizado para acceder a sistemas y equipos de informática del estado, indebidamente modifique, destruya o provoque pérdida de información que contengan, se le impondrán de tres a siete años de prisión y multa de hasta quinientas unidades de medida y actualización. Al que estando autorizado para acceder a sistemas y equipos de informática del estado, indebidamente obtenga, copie o utilice información que contengan, se le impondrán de dos a cinco años de prisión y multa de doscientas a seiscientas unidades de medida y actualización.
+
 *ADICIONADO, G.O. 16 DE AGOSTO DE 2018*
-
-Al que estando autorizado para acceder a sistemas y equipos de informática del estado, indebidamente modifique, destruya o provoque pérdida de información que contengan, se le impondrán de tres a siete años de prisión y multa de hasta quinientas unidades de medida y actualización.
-
-Al que estando autorizado para acceder a sistemas y equipos de informática del estado, indebidamente obtenga, copie o utilice información que contengan, se le impondrán de dos a cinco años de prisión y multa de doscientas a seiscientas unidades de medida y actualización.
 
 ###### Artículo 181 Quinquies.
 
+A quien estando autorizado para acceder a sistemas, equipos o medios de almacenamiento informáticos en materia de seguridad pública, indebidamente obtenga, copie o utilice información que contengan, se le impondrá pena de cinco a quince años de prisión y multa de seiscientas a mil unidades de medida y actualización. Si el responsable es o hubiera sido servidor público en una institución de seguridad pública, se impondrá además, hasta una mitad más de la pena impuesta, destitución e inhabilitación por un plazo igual al de la pena resultante para desempeñarse en otro empleo, puesto, cargo o comisión pública.
+
 *ADICIONADO, G.O. 16 DE AGOSTO DE 2018*
-
-A quien estando autorizado para acceder a sistemas, equipos o medios de almacenamiento informáticos en materia de seguridad pública, indebidamente obtenga, copie o utilice información que contengan, se le impondrá pena de cinco a quince años de prisión y multa de seiscientas a mil unidades de medida y actualización.
-
-Si el responsable es o hubiera sido servidor público en una institución de seguridad pública, se impondrá además, hasta una mitad más de la pena impuesta, destitución e inhabilitación por un plazo igual al de la pena resultante para desempeñarse en otro empleo, puesto, cargo o comisión pública.
 
 ###### Artículo 181 Sexies.
 
-*ADICIONADO, G.O. 16 DE AGOSTO DE 2018*
-
 Las sanciones previstas en este capítulo se aumentarán hasta en una mitad cuando la información obtenida se utilice en provecho propio o ajeno; duplicándose cuando la conducta obstruya, entorpezca, obstaculice, limite o imposibilite la procuración o impartición de justicia.
 
-### Título V · DELITOS CONTRA LA LIBERTAD Y LA SEGURIDAD SEXUAL
+### TÍTULO V · DELITOS CONTRA LA LIBERTAD Y LA SEGURIDAD SEXUAL
 
-#### Capítulo I · PEDERASTIA
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
+
+#### CAPÍTULO I · PEDERASTIA
+
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
 
 ###### Artículo 182.
 
-(DEROGADO, G.O. 1 DE DICIEMBRE DE 2015)
+Derogado.
+
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
 
 ###### Artículo 183.
 
-(DEROGADO, G.O. 1 DE DICIEMBRE DE 2015)
+Derogado.
 
-#### Capítulo II · VIOLACIÓN
+#### CAPÍTULO II · VIOLACIÓN
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 06 DE MARZO DE 2026*
 
 ###### Artículo 184.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 6 DE MARZO DE 2026*
-
 A quien por medio de la violencia física o moral tenga cópula con una persona, se le impondrán de siete años a veinte años de prisión y multa de hasta mil doscientas unidades de medida y actualización. Se entiende por cópula la introducción del pene en el cuerpo de la víctima, por vía vaginal, anal u oral.
-
-*REFORMADO, G.O. 2 DE ABRIL DE 2010*
 
 También se considera que comete el delito de violación quien, por medio de la fuerza física o moral, introduzca por vía vaginal o anal cualquier objeto o parte del cuerpo distinto al pene, sin importar el sexo de la víctima.
 
-*REFORMADO, G.O. 13 DE NOVIEMBRE DE 2020*
+*REFORMADO, TERCER PÁRRAFO; G.O. 13 DE NOVIEMBRE DE 2020*
 
 Este delito se configura también cuando entre el activo y el pasivo de la violación existiere o haya existido un vínculo matrimonial, de concubinato o una relación de pareja o de hecho.
 
-###### Artículo 184 Bis.
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
 
-*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
+###### Artículo 184 Bis.
 
 Se impondrá de diez a veinticinco años de prisión y multa de hasta quinientos días de salario cuando el delito previsto en el artículo anterior se cometa en contra de persona que no tenga la capacidad de comprender el significado del hecho o que por cualquier causa no pueda resistir.
 
-###### Artículo 185.
+*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE MARZO DE 2026*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 6 DE MARZO DE 2026*
+###### Artículo 185.
 
 La violación se considerará agravada, y se sancionará con pena de doce años a treinta años de prisión y multa hasta de tres mil unidades de medida y actualización, cuando concurra uno o más de los siguientes supuestos:
 
-*REFORMADA, G.O. 2 DE ABRIL DE 2010*
-
 I. Que se cometa por dos o más personas;
 
-*REFORMADA, G.O. 1 DE DICIEMBRE DE 2015*
+*REFORMADO, G.O. 1 DE DICIEMBRE DE 2015*
 
 II. Que el responsable fuere ascendiente, descendiente, adoptante, adoptado, hermano, hermana, padrastro, madrastra o tutor de la víctima; fuere o haya sido concubina, concubinario, amasia, amasio o pareja sentimental del padre o de la madre de la víctima.
 
@@ -1890,11 +1934,11 @@ II. Que el responsable fuere ascendiente, descendiente, adoptante, adoptado, her
 
 III. Que el responsable tenga bajo su custodia, guarda o educación a la víctima;
 
-*REFORMADA, G.O. 5 DE JULIO DE 2019*
+*REFORMADA, G.O. 20 DE FEBRERO DE 2017*
 
 IV. Que se cometa por quien desempeñe un empleo, cargo o comisión públicos, o en ejercicio de una profesión, empleo o ministerio religioso, utilizando los medios o circunstancias que ello le proporciona;
 
-*REFORMADA, G.O. 5 DE JULIO DE 2019*
+*ADICIONADA, G.O. 20 DE FEBRERO DE 2017*
 
 V. Que se obligue a la víctima a consumir, o se le suministre sin su consentimiento, drogas, estupefacientes, psicotrópicos o cualquier otra sustancia tóxica que imposibilite su defensión de manera total, parcial, momentánea o permanente;
 
@@ -1918,25 +1962,25 @@ IX. Que el sujeto activo lo cometa en lugares despoblados o solitarios; o
 
 X. Que se lleve a cabo al interior de instituciones educativas o en establecimientos públicos o privados en los que se preste el servicio de auxilio o refugio de personas, en ambos casos si es cometido por personal de las mismas.
 
-*REFORMADO, G.O. 2 DE ABRIL DE 2010*
-
 Además de las sanciones arriba señaladas, en los casos respectivos, el responsable perderá la patria potestad o la tutela, así como el derecho de heredar, por ley, del ofendido.
-
-*REFORMADO, G.O. 2 DE ABRIL DE 2010*
 
 En el caso previsto en la fracción IV, además de las sanciones arriba indicadas, se impondrán destitución, en su caso, e inhabilitación para desempeñar otro empleo, cargo o comisión públicos, o para ejercer profesión, hasta por cinco años.
 
-#### Capítulo II BIS · PEDERASTIA
+*DEROGADO, G.O. 02 DE ABRIL DE 2010*
+
+#### CAPITULO II BIS · PEDERASTIA
 
 ###### Artículo 185 Bis.
 
-(DEROGADO, G.O. 2 DE ABRIL DE 2010)
+Derogado.
 
-#### Capítulo III · ABUSO SEXUAL
+*REFORMADA SU DENOMINACIÓN; G.O. 5 DE FEBRERO DE 2016*
+
+#### CAPÍTULO III · ABUSO SEXUAL
+
+*REFORMADO, 6 DE MARZO DE 2026*
 
 ###### Artículo 186.
-
-*REFORMADO, G.O. 6 DE MARZO DE 2026*
 
 Comete el delito de abuso sexual quien sin el consentimiento de la víctima y sin el propósito de llegar a la cópula, realice en el ámbito público o privado, cualquier acto de naturaleza sexual, la obligue a observarlo, o la haga ejecutarlo sobre sí, para un tercero o para el propio sujeto activo.
 
@@ -1946,11 +1990,11 @@ Para los efectos del presente artículo no se considera consentimiento cuando la
 
 A quien cometa este delito se le impondrá una sanción de cuatro a ocho años de prisión y multa de doscientas cincuenta a quinientas cincuenta veces el valor diario de la Unidad de Medida y Actualización. Así mismo, se impondrá la obligación de acudir a talleres reeducativos con perspectiva de género y no violencia contra las mujeres y/o prestar servicio social en favor del Estado o de instituciones de beneficencia pública a fin de favorecer medidas de no repetición y promover un cambio cultural a favor de la igualdad sustantiva entre mujeres y hombres.
 
-Este delito se perseguirá de oficio.
+*REFORMADO, G.O. 6 DE MARZO DE 2026*
 
 ###### Artículo 187.
 
-*REFORMADO, G.O. 6 DE MARZO DE 2026*
+Este delito se perseguirá de oficio.
 
 Las penas previstas en el artículo anterior se aumentarán hasta en una tercera parte cuando en el delito de abuso sexual concurra alguna de las circunstancias siguientes:
 
@@ -1982,15 +2026,17 @@ XIII. Se cometa en el domicilio de la víctima.
 
 Como parte de la reparación del daño, el sujeto activo deberá cubrir los gastos relacionados a la atención psicológica para la víctima, hasta su total recuperación, sin perjuicio de las otras medidas establecidas en la Ley de Víctimas para el Estado de Veracruz de Ignacio de la Llave.
 
+*DEROGADO, G.O. 6 DE MARZO DE 2026*
+
 ###### Artículo 188.
 
-(DEROGADO, G.O. 6 DE MARZO DE 2026)
+Se Deroga
 
-#### Capítulo IV · ESTUPRO
+*REFORMADA SU DENOMINACION, G.O. 02 DE ABRIL DE 2010*
+
+#### CAPÍTULO IV · Estupro
 
 ###### Artículo 189.
-
-*REFORMADO, G.O. 2 DE ABRIL DE 2010*
 
 A quien tenga cópula con una persona mayor de catorce y menor de dieciocho años, obteniendo su consentimiento por medio de seducción o cualquier tipo de engaño, se le sancionará de acuerdo a las siguientes disposiciones:
 
@@ -2000,21 +2046,23 @@ II. Si el activo del delito excede en más de cinco años pero en menos de siete
 
 Este delito se perseguirá por querella.
 
-#### Capítulo V · ACOSO Y HOSTIGAMIENTO SEXUAL
+#### CAPÍTULO V
+
+*REFORMADA SU DENOMINACIÓN, G.O. 30 DE DICIEMBRE DE 2016*
+
+ACOSO Y HOSTIGAMIENTO SEXUAL
+
+*REFORMADO; G.O. 6 DE MARZO DE 2026*
 
 ###### Artículo 190.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 6 DE MARZO DE 2026*
-
 Comete el delito de acoso sexual quien, con fines lascivos, acose reiteradamente a una persona de cualquier sexo, y se le impondrán de un año y ocho meses a cuatro años de prisión y multa por el valor diario de hasta quinientas unidades de medida y actualización.
-
-*REFORMADO, G.O. 3 DE JULIO DE 2020*
 
 Cuando la víctima sea menor de dieciocho años de edad o no tenga capacidad para comprender el significado del hecho, se impondrá una pena de dos a ocho años de prisión y multa por el valor diario de hasta quinientas unidades de medida y actualización vigente.
 
-###### Artículo 190 Bis.
+*REFORMADO; G.O. 3 DE JULIO DE 2020*
 
-*REFORMADO, G.O. 3 DE JULIO DE 2020*
+###### Artículo 190 Bis.
 
 Comete el delito de hostigamiento sexual quien, con fines lascivos, asedie a una persona de cualquier sexo, valiéndose de su posición jerárquica o de poder, derivada de sus relaciones laborales, docentes, domésticas, religiosas, o cualquier otra condición que implique subordinación de la víctima. Al sujeto activo se le impondrán de dos a cinco años de prisión y multa por el valor diario de hasta trescientas unidades de medida y actualización vigente.
 
@@ -2022,25 +2070,31 @@ Cuando la víctima sea menor de dieciocho años de edad o no tenga capacidad par
 
 Si el sujeto activo fuere servidor público y utilizare los medios y las circunstancias que su encargo le proporcione, será destituido y se le inhabilitará para ocupar otro empleo o comisión públicos, hasta por cinco años.
 
-###### Artículo 190 Ter.
+*REFORMADO; G.O. 3 DE JULIO DE 2020*
 
-*REFORMADO, G.O. 3 DE JULIO DE 2020*
+###### Artículo 190 Ter.
 
 Los delitos de acoso sexual y hostigamiento sexual se perseguirán por querella, salvo que la víctima sea menor de dieciocho años de edad o no tenga capacidad para comprender el significado del hecho, en cuyo caso serán perseguibles de oficio.
 
-### Título V BIS · DELITOS CONTRA EL LIBRE Y SANO DESARROLLO DE LA PERSONALIDAD
+*ADICIONADO, G.O. 1 DE DICIEMBRE DE 2015*
 
-#### Capítulo I · PEDERASTIA
+### TÍTULO V BIS
 
-###### Artículo 190 Quater.
+*REFORMADA SU DENOMINACIÓN, G.O. 23 DE NOVIEMBRE DE 2017*
+
+DELITOS CONTRA EL LIBRE Y SANO DESARROLLO DE LA PERSONALIDAD
+
+#### CAPÍTULO I · PEDERASTIA
 
 *REFORMADO, G.O. 6 DE MARZO DE 2026*
 
+###### Artículo 190 Quater.
+
 A quien, con consentimiento o sin él, introduzca el pene por la vía vaginal, anal u oral, o por la vía vaginal o anal cualquier otro artefacto u otra parte del cuerpo distinta del pene, a una niña, niño o adolescente, se le impondrán de ocho años a treinta años de prisión y multa de hasta cinco mil unidades de medida y actualización.
 
-###### Artículo 190 Quinquies.
-
 *ADICIONADO, G.O. 1 DE DICIEMBRE DE 2015*
+
+###### Artículo 190 Quinquies.
 
 La pederastia se considerará agravada si:
 
@@ -2056,11 +2110,11 @@ III. El sujeto activo del delito tuviere una relación docente, religiosa, labor
 
 IV. El sujeto activo se aproveche de la confianza, ignorancia, extrema necesidad económica o alimentaria o subordinación de la víctima, o de la relación de superioridad o de cualquier índole que sobre ésta tenga;
 
-*REFORMADA, G.O. 5 DE JULIO DE 2019*
+*REFORMADA, G.O. 20 DE FEBRERO DE 2017*
 
 V. El sujeto activo hubiese contactado y propuesto a la víctima mediante el uso de internet, telefonía o de cualquier otra tecnología de la información y la comunicación, un encuentro para cometer este delito;
 
-*REFORMADA, G.O. 5 DE JULIO DE 2019*
+*ADICIONADA, G.O. 20 DE FEBRERO DE 2017*
 
 VI. Si el sujeto activo obliga a la víctima a consumir, o le suministra sin su consentimiento, drogas, estupefacientes, psicotrópicos o cualquier otra sustancia tóxica que imposibilite su defensión de manera total, parcial, momentánea o permanente;
 
@@ -2080,17 +2134,19 @@ IX. Si el sujeto activo lo comete en lugares despoblados o solitarios; o
 
 X. Si el sujeto activo lo comete al interior de una institución educativa en la que labore o en establecimientos públicos o privados en los que se preste el servicio de auxilio o refugio de personas, si forma parte del personal de los mismos.
 
-*REFORMADO, G.O. 6 DE MARZO DE 2026*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 6 DE MARZO DE 2026*
 
 En estos supuestos, se impondrán al activo de quince años a cuarenta años de prisión y multa de hasta cinco mil unidades de medida y actualización.
 
 El responsable perderá, en su caso, la patria potestad o la tutela de la víctima.
 
-#### Capítulo II · CORRUPCIÓN DE NIÑAS, NIÑOS, ADOLESCENTES O INCAPACES
+*ADICIONADO, G.O. 1 DE DICIEMBRE DE 2015*
 
-###### Artículo 190 Sexies.
+#### CAPÍTULO II · CORRUPCIÓN DE NIÑAS, NIÑOS, ADOLESCENTES O INCAPACES
 
 *ADICIONADO, G.O. 1 DE DICIEMBRE DE 2015*
+
+###### Artículo 190 Sexies.
 
 Se impondrán de seis a doce años de prisión y multa hasta de seiscientos días de salario a quien procure, facilite o provea a niñas, niños, adolescentes o incapaces libros, escritos, grabaciones, filmes, fotografías, anuncios impresos, imágenes u objetos de carácter pornográfico, reales o simulados, sea de manera física o por cualquier medio; o les induzca u obligue a:
 
@@ -2100,33 +2156,33 @@ II. Consumir bebidas embriagantes u otras sustancias nocivas o tóxicas para la 
 
 Las penas a que hace referencia el presente artículo, se aumentarán en una mitad, en los casos en que se venda o expenda bebidas alcohólicas u otras sustancias nocivas o tóxicas para la salud a personas menores de dieciocho años para su consumo.
 
-###### Artículo 190 Septies.
-
 *ADICIONADO, G.O. 1 DE DICIEMBRE DE 2015*
+
+###### Artículo 190 Septies.
 
 No se considerará corrupción de niñas, niños o adolescentes, la impartición de programas o cursos por parte de instituciones públicas o privadas sobre educación sexual, función reproductiva, prevención de enfermedades de transmisión sexual, embarazo de adolescentes y prevención de adicciones, siempre que estén aprobados por la autoridad competente.
 
-###### Artículo 190 Octies.
+*REFORMADO, PRIMER PÁRRAFO; G.O. 6 DE MARZO DE 2026*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 6 DE MARZO DE 2026*
+###### Artículo 190 Octies.
 
 A quien emplee o permita que personas menores de dieciocho años laboren en cantinas, prostíbulos o algún centro de vicio, se le impondrán de un año y seis meses a seis años de prisión, multa hasta de doscientas unidades de medida y actualización y cierre definitivo del establecimiento, en caso de reincidencia.
 
-*ADICIONADO, G.O. 1 DE DICIEMBRE DE 2015*
-
 Para los efectos del párrafo anterior, se considerará como empleada a la persona que por un salario, la sola comida, comisión de cualquier índole, cualquier otro estipendio, emolumento, o gratuitamente, preste servicios en algún lugar de los señalados.
-
-###### Artículo 190 Nonies.
 
 *REFORMADO, G.O. 6 DE MARZO DE 2026*
 
+###### Artículo 190 Nonies.
+
 A quien tenga bajo su responsabilidad directa permitir el acceso a salas en que se exhiban películas o se ofrezcan espectáculos calificados de no aptos para niñas, niños o adolescentes y les facilite su entrada, se le impondrán de tres a seis meses de prisión y multa hasta de diez unidades de medida y actualización.
 
-#### Capítulo III · PORNOGRAFÍA
+*ADICIONADO, G.O. 1 DE DICIEMBRE DE 2015*
 
-###### Artículo 190 Decies.
+#### CAPÍTULO III · PORNOGRAFÍA
 
 *ADICIONADO, G.O. 1 DE DICIEMBRE DE 2015*
+
+###### Artículo 190 Decies.
 
 A quien procure, facilite, induzca, promueva, publicite, gestione u obligue a una o varias personas, por cualquier medio, a realizar actos sexuales o de exhibicionismo corporal con fines lascivos o sexuales, reales o simulados, con el objeto de videograbarlos, audiograbarlos, fotografiarlos, filmarlos, exhibirlos o describirlos a través de anuncios impresos, de difusión gráfica, fotográfica, analógica, digital o de cualquier otra especie tecnológica o medio de difusión, se le sancionará de conformidad con lo siguiente:
 
@@ -2152,27 +2208,29 @@ VI. A quien almacene, compre o arriende el material pornográfico a que se refie
 
 No constituye pornografía el empleo de programas preventivos, educativos o informativos que diseñen e impartan las instituciones públicas, privadas o sociales, que tengan por objeto la educación sexual o reproductiva, la prevención de infecciones de transmisión sexual o del embarazo de adolescentes.
 
-#### Capítulo III BIS · ABUSO SEXUAL DE MENORES DE EDAD Y DE PERSONAS INCAPACES
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
-###### Artículo 190 Undecies.
+#### CAPÍTULO III BIS · ABUSO SEXUAL DE MENORES DE EDAD Y DE PERSONAS INCAPACES
 
 *REFORMADO, G.O. 6 DE MARZO DE 2026*
+
+###### Artículo 190 Undecies.
 
 A quien sin llegar a la cópula o a la introducción vaginal, anal u oral, realice en una niña, niño o adolescente, en el ámbito público o privado, cualquier acto de naturaleza sexual, le obligue a observarlo, o le induzca, convenza o haga ejecutarlo sobre sí, para un tercero o para el propio sujeto activo, o le obligue, induzca o convenza a exhibir su cuerpo, se le impondrán de ocho a doce años de prisión y multa hasta de tres mil Unidades de Medida y Actualización.
 
 Para los efectos de este artículo, se entiende por acto sexual los tocamientos, caricias, roces corporales, exhibiciones o representaciones sexuales explícitas.
 
-#### Capítulo IV · DISPOSICIONES COMUNES PARA LOS DELITOS DE ESTE TÍTULO
-
-###### Artículo 190 Duodecies.
+#### CAPÍTULO IV · DISPOSICIONES COMUNES PARA LOS DELITOS DE ESTE TÍTULO
 
 *REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
-A los partícipes de estos delitos que tengan una relación de parentesco consanguíneo, por afinidad o civil con niñas, niños, adolescentes o incapaces víctimas de estos delitos, o a quienes ejerzan autoridad sobre éstos o habiten en el mismo domicilio, aun cuando no tengan parentesco, se les impondrán de diez a veinte años de prisión, multa hasta de setecientas Unidades de Medida y Actualización e inhabilitación para el ejercicio de los derechos de patria potestad, tutela, curatela o custodia y, en su caso, se les privará de todo derecho sobre los bienes del derecho.
+###### Artículo 190 Duodecies.
+
+A los partícipes de estos delitos que tengan una relación de parentesco consanguíneo, por afinidad o civil con niñas, niños, adolescentes o incapaces víctimas de estos delitos, o a quienes ejerzan autoridad sobre éstos o habiten en el mismo domicilio, aun cuando no tengan parentesco, se les impondrán de diez a veinte años de prisión, multa hasta de setecientas Unidades de Medida y Actualización e inhabilitación para el ejercicio de los derechos de patria potestad, tutela, curatela o custodia y, en su caso, se les privará de todo derecho sobre los bienes el derecho.
+
+*REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
 ###### Artículo 190 Terdecies.
-
-*ADICIONADO, G.O. 1 DE DICIEMBRE DE 2015*
 
 Las sanciones se aumentarán en una mitad, cuando el delito sea cometido con violencia.
 
@@ -2180,37 +2238,31 @@ Las sanciones se aumentarán en una mitad, cuando el delito sea cometido con vio
 
 En el caso de las penas previstas para los delitos de este Capítulo se aumentarán hasta en una tercera parte cuando el delito se cometa por dos o más personas; se realice por persona servidora pública o profesionista aprovechando su empleo, cargo o comisión, en cuyo caso, además de la pena de prisión, la persona agresora será destituida e inhabilitada por un plazo igual al de la pena privativa de la libertad impuesta; se realice por ministro de culto aprovechando su cargo, función o comisión; la víctima se encuentre bajo los efectos de alcohol, fármacos, narcóticos u otras sustancias que afecten su voluntad o discernimiento; se cometa en un lugar despoblado, solitario o poco accesible; o cuando la víctima se encuentre en estado de indefensión.
 
-###### Artículo 190 Quaterdecies.
+*REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
-*ADICIONADO, G.O. 1 DE DICIEMBRE DE 2015*
+###### Artículo 190 Quaterdecies.
 
 Si el sujeto activo se valiere de su función pública, profesión u oficio, además de las penas previstas, se le suspenderá del ejercicio de éstos y, en su caso, se le destituirá e inhabilitará para desempeñar empleo, cargo o comisión públicos, por un tiempo de tres a diez años.
 
-#### Capítulo V · VIOLACIÓN A LA INTIMIDAD SEXUAL
+*ADICIONADO, G.O. 4 DE JUNIO DE 2019*
+
+#### CAPÍTULO V · VIOLACIÓN A LA INTIMIDAD SEXUAL
+
+*REFORMADO, G.O. 15 DE NOVIEMBRE DE 2021*
 
 ###### Artículo 190 Quindecies.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 15 DE NOVIEMBRE DE 2021*
-
 Comete el delito de violación a la intimidad sexual quien por cualquier medio divulgue, comparta, distribuya o publique imágenes, audios o videos de una persona que tenga la mayoría de edad de contenido íntimo o erótico sexual, sin su consentimiento, su aprobación o su autorización.
-
-*ADICIONADO, G.O. 15 DE NOVIEMBRE DE 2021*
 
 Así como quien videograbe, audiograbe, fotografíe, imprima o elabore, imágenes, audios o videos con contenido íntimo sexual de una persona sin su consentimiento, sin su aprobación, o sin su autorización.
 
-*REFORMADO, G.O. 6 DE MARZO DE 2026*
+*REFORMADO, TERCER PÁRRAFO; G.O. 6 DE MARZO DE 2026*
 
 Estas conductas se sancionarán de cuatro años y seis meses a ocho años de prisión y multa de mil quinientas hasta tres mil Unidades de Medida y Actualización, al momento de que se cometa el delito.
 
-*ADICIONADO, G.O. 15 DE NOVIEMBRE DE 2021*
-
 Se impondrá las mismas penas que en el párrafo anterior cuando las imágenes, videos o audios de contenido íntimo sexual que se divulguen, compartan, distribuyan o publiquen no correspondan con la persona que es señalada o identificada en los mismos.
 
-###### Artículo 190 Sexdecies.
-
-*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], G.O. 15 DE NOVIEMBRE DE 2021*
-
-Las penas del artículo anterior se aumentarán hasta en una mitad del máximo de la pena cuando:
+Artículo 190 Sexdecies. Las penas del artículo anterior se aumentarán hasta en una mitad del máximo de la pena cuando:
 
 *REFORMADA, G.O. 15 DE NOVIEMBRE DE 2021*
 
@@ -2219,8 +2271,6 @@ I. El delito sea cometido por el cónyuge, concubinario o concubina o por person
 *REFORMADA, G.O. 15 DE NOVIEMBRE DE 2021*
 
 II. Se cometa en contra de una persona que por su situación de discapacidad no comprenda el significado del hecho, o no tenga la capacidad para resistirlo;
-
-*ADICIONADO, G.O. 4 DE JUNIO DE 2019*
 
 III. De esa acción se obtenga algún tipo de beneficio no lucrativo.
 
@@ -2236,65 +2286,75 @@ V. Cuando se haga con fines lucrativos, o
 
 VI. Cuando a consecuencia de los efectos o impactos del delito, la víctima atente contra su integridad o contra su propia vida.
 
-###### Artículo 190 Septendecim.
-
-*ADICIONADO, G.O. 4 DE JUNIO DE 2019*
-
-Para los efectos de las disposiciones señaladas en este Capítulo, la autoridad investigadora ordenará el retiro inmediato de la publicación que se realizó sin consentimiento de la víctima, al administrador o titular de la plataforma digital, medio de comunicación o red social que la contenga.
-
-#### Capítulo VI · COHABITACIÓN FORZADA
-
-###### Artículo 190 Octodecies.
+Artículo 190 Septendecim. Para los efectos de las disposiciones señaladas en este Capítulo, la autoridad investigadora ordenará el retiro inmediato de la publicación que se realizó sin consentimiento de la víctima, al administrador o titular de la plataforma digital, medio de comunicación o red social que la contenga.
 
 *ADICIONADO, G.O. 7 DE OCTUBRE DE 2026*
 
-Comete el delito de cohabitación forzada de personas menores de dieciocho años de edad, quien obligue, coaccione, induzca, solicite, gestione u oferte a una o varias de estas personas a sostener una unión informal o consuetudinaria, con o sin su consentimiento, con alguien de su misma condición o con persona mayor de dieciocho años de edad, con el fin de convivir en forma constante y equiparable a la de un matrimonio.
+#### CAPÍTULO VI · COHABITACIÓN FORZADA
+
+*ADICIONADO, G.O. 7 DE OCTUBRE DE 2026*
+
+Artículo 190 Octodecies. Comete el delito de cohabitación forzada de personas menores de dieciocho años de edad, quien obligue, coaccione, induzca, solicite, gestione u oferte a una o varias de estas personas a sostener una unión informal o consuetudinaria, con o sin su consentimiento, con alguien de su misma condición o con persona mayor de dieciocho años de edad, con el fin de convivir en forma constante y equiparable a la de un matrimonio.
 
 Al responsable se le impondrán de ocho a quince años de prisión y multa de mil a dos mil quinientas veces el valor diario de la Unidad de Medida y Actualización.
 
-### Título VI · DELITOS CONTRA LA DIGNIDAD
+*REFORMADA SU DENOMINACIÓN; G.O. 02 DE ABRIL DE 2010*
 
-#### Capítulo I · DIFAMACIÓN
+### TÍTULO VI · DELITOS CONTRA LA DIGNIDAD
+
+#### CAPÍTULO I
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
+
+DIFAMACIÓN (Derogado)
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
 
 ###### Artículo 191.
 
-(DEROGADO, G.O. 10 DE AGOSTO DE 2010)
+Derogado.
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
 
 ###### Artículo 192.
 
-(DEROGADO, G.O. 10 DE AGOSTO DE 2010)
+Derogado.
 
-#### Capítulo II · CALUMNIA
+#### CAPÍTULO II
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
+
+CALUMNIA (Derogado)
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
 
 ###### Artículo 193.
 
-(DEROGADO, G.O. 10 DE AGOSTO DE 2010)
+Derogado.
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
 
 ###### Artículo 194.
 
-(DEROGADO, G.O. 10 DE AGOSTO DE 2010)
+Derogado.
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
 
 ###### Artículo 195.
 
-(DEROGADO, G.O. 10 DE AGOSTO DE 2010)
+Derogado.
 
-#### Capítulo III · DISCRIMINACIÓN DE LAS PERSONAS
+#### CAPÍTULO III · DISCRIMINACIÓN DE LAS PERSONAS
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 5 DE FEBRERO DE 2016*
 
 ###### Artículo 196.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 23 DE NOVIEMBRE DE 2017*
-
 Se impondrán de uno a tres años de prisión, hasta cien días de trabajo a favor de la comunidad y hasta ciento cincuenta Unidades de Medida y Actualización de multa al que, por razones de edad, sexo, género, embarazo, estado civil, origen étnico o nacional, lengua, religión, ideología, modificaciones corporales, preferencia sexual, orientación sexual, identidad de género o expresión de género de la víctima, vinculación, pertenencia, o relación con un grupo social definido, color de piel, condición social o económica, trabajo, profesión, características físicas, discapacidad o condición de salud, o cualquier otra causa que atente contra la dignidad humana, realice cualquiera de las siguientes conductas:
-
-*REFORMADA, G.O. 10 DE JULIO DE 2008*
 
 I. Provoque o incite al odio o a la violencia;
 
-*REFORMADA, G.O. 10 DE JULIO DE 2008*
-
-II. En el ejercicio de sus actividades profesionales, mercantiles o empresariales, niegue a una persona un servicio o una prestación a la que tenga derecho. Para este efecto, se considera que toda persona tiene derecho a los servicios o prestaciones que se ofrecen al público en general;
-
-*REFORMADA, G.O. 10 DE JULIO DE 2008*
+II. En el ejercicio de sus actividades profesionales, mercantiles o empresariales, niegue a una persona un servicio o una prestación a la que tenga derecho. Para este efecto, se considera que toda persona tiene derecho a los servicios que se ofrecen al público en general;
 
 III. Veje o excluya a alguna persona o grupo de personas; o
 
@@ -2310,41 +2370,57 @@ Cuando las conductas a las que se refiere este artículo sean cometidas en contr
 
 Al servidor público que en ejercicio de su función, incurra en alguna de las conductas previstas en este artículo o niegue o retrase a una persona un trámite o servicio al que tenga derecho, además de las sanciones previstas, se le impondrán destitución e inhabilitación para el desempeño de cualquier cargo, empleo o comisión públicos, hasta por el mismo lapso de la prisión impuesta.
 
-*ADICIONADO, G.O. 10 DE AGOSTO DE 2010*
+*ADICIONADO, ULTIMO PÁRRAFO; G.O. 10 DE AGOSTO DE 2010*
 
 Este delito se perseguirá por querella.
 
-#### Capítulo IV · DISPOSICIONES COMUNES PARA LOS DELITOS CONTRA LA DIGNIDAD
+*REFORMADA SU DENOMINACIÓN; G.O. 02 DE ABRIL DE 2010*
+
+#### CAPÍTULO IV
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
+
+DISPOSICIONES COMUNES PARA LOS DELITOS CONTRA LA DIGNIDAD (Derogado)
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
 
 ###### Artículo 197.
 
-(DEROGADO, G.O. 10 DE AGOSTO DE 2010)
+Derogado.
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
 
 ###### Artículo 198.
 
-(DEROGADO, G.O. 10 DE AGOSTO DE 2010)
+Derogado.
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
 
 ###### Artículo 199.
 
-(DEROGADO, G.O. 10 DE AGOSTO DE 2010)
+Derogado.
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
 
 ###### Artículo 200.
 
-(DEROGADO, G.O. 10 DE AGOSTO DE 2010)
+Derogado.
+
+*DEROGADO, G.O. 10 DE AGOSTO DE 2010*
 
 ###### Artículo 201.
 
-(DEROGADO, G.O. 10 DE AGOSTO DE 2010)
+Derogado.
 
-### Título VII · DELITOS CONTRA EL PATRIMONIO
+### TÍTULO VII · DELITOS CONTRA EL PATRIMONIO
 
-#### Capítulo I · ROBO
+#### CAPÍTULO I · ROBO
 
 ###### Artículo 202.
 
 A quien con ánimo de dominio, lucro o uso, se apodere de una cosa mueble, total o parcialmente ajena, sin consentimiento de quien legalmente pueda disponer de ella, se le sancionará de la siguiente manera:
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 3 DE AGOSTO DE 2004*
+*REFORMADO, G.O. 3 DE AGOSTO DE 2004*
 
 I. Si el apoderamiento fuere con ánimo de dominio o lucro, y el valor de lo robado no excediere de cien días de salario, con prisión de tres meses a cinco años y multa hasta de ciento cincuenta días de salario.
 
@@ -2386,7 +2462,7 @@ e) Lo cometan los obreros, artesanos, aprendices o discípulos en la casa, talle
 
 f) Se aprovechen las condiciones de confusión producidas por catástrofe o desorden público.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 11 DE MARZO DE 2021*
+*REFORMADA, G.O. 11 DE MARZO DE 2021*
 
 II. De cinco a nueve años de prisión, cuando:
 
@@ -2396,9 +2472,9 @@ b) Se ejecute con violencia física o moral en las personas o en las cosas, o bi
 
 c) Se cometa en lugar cerrado, habitado o destinado para habitación o sus dependencias.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 23 DE NOVIEMBRE DE 2017*
+*REFORMADA, PRIMER PÁRRAFO; G.O. 23 DE NOVIEMBRE DE 2017*
 
-III. De seis a ocho años de prisión y multa hasta de doscientas Unidades de Medida y Actualización, cuando:
+III. De seis a ocho años de 6prisión y multa hasta de doscientas Unidades de Medida y Actualización, cuando:
 
 *REFORMADO, G.O. 10 DE MARZO DE 2021*
 
@@ -2414,11 +2490,11 @@ c) El objeto del robo sean vales de papel o cualquier dispositivo en forma de ta
 
 *ADICIONADO, G.O. 20 DE FEBRERO DE 2017*
 
-d) Cuando se cometa por elementos de los cuerpos policiacos o de procuración de justicia durante un incendio, naufragio, inundación, cualquier fenómeno climatológico u otra calamidad pública, aprovechándose del desorden y confusión que producen o de la consternación que una desgracia privada causa al ofendido y a su familia.
-
-###### Artículo 206.
+d) Cuando se cometa por elementos de los cuerpos policiacos o de procuración de justicia durante un incendio, naufragio, inundación, cualquier fenómeno climatológico u otra calamidad pública, aprovechándose del desorden y confusión que producen o de la consternación que una desgracia privada causa al ofendido y a su familia
 
 *REFORMADO, G.O. 10 DE JULIO DE 2026*
+
+###### Artículo 206.
 
 A quien, con ánimo de dominio, lucro o uso, se apodere de instrumentos o maquinaria de labranza, equipo e insumos apícolas, colmenas pobladas o vacías, frutos cosechados o por cosechar, alambre para cercar, abejas y demás bienes indispensables para la producción apícola, total o parcialmente ajenos, sin consentimiento de quien legalmente pueda disponer de ellos, se le sancionará de la manera siguiente:
 
@@ -2428,9 +2504,9 @@ II. Si el valor de lo robado excediere de doscientas setenta veces el valor diar
 
 III. Si el valor de lo robado excediere de quinientas treinta veces el valor diario de la Unidad de Medida y Actualización y además fuere cometido en el medio rural, con prisión de cuatro a doce años y multa de hasta mil setecientas veces el valor diario de la Unidad de Medida y Actualización.
 
-###### Artículo 206 Bis.
-
 *ADICIONADO, G.O. 7 DE OCTUBRE DE 2010*
+
+###### Artículo 206 Bis.
 
 A quien, con ánimo de dominio, lucro o uso, sin consentimiento de quien legalmente pueda otorgarlo, se apodere de metales, como cobre, bronce, fierro, aluminio, acero, níquel y sus aleaciones, utilizados en monumentos, instalaciones eléctricas o hidráulicas, partes de medidores de agua, luz o gas, o en equipamiento urbano, industrial, agrícola o de cualquier otra naturaleza, se le sancionará de la manera siguiente:
 
@@ -2438,11 +2514,11 @@ I. Si el valor de lo robado no excediere de cien días de salario, con prisión 
 
 II. Si el valor de lo robado excediere de cien días de salario, con prisión de tres a doce años y multa de hasta seiscientos días de salario.
 
-###### Artículo 206 Ter.
-
-*NOTA: EL 4 DE JULIO DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 78/2016, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 4 DE AGOSTO DE 2016 FECHA EN QUE ENTRÓ EN VIGOR DICHO PRECEPTO DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
 *ADICIONADO, G.O. 3 DE AGOSTO DE 2016*
+
+(DECLARADO INVALIDO POR SENTENCIA DE LA SCJN)\*
+
+###### Artículo 206 Ter.
 
 A quien, con ánimo de dominio, lucro o uso, sin consentimiento de quien legalmente pueda otorgarlo se apodere de equipos, maquinaria, insumos, instrumentos o productos pesqueros y/o acuícolas, se le sancionará de la manera siguiente:
 
@@ -2450,7 +2526,9 @@ I. Si el valor de lo robado no excediere de cien días de salario, con prisión 
 
 II. Si el valor de lo robado excediere de cien días de salario, con prisión de tres a diez años y multa de hasta cuatrocientos días de salario; o
 
-III. Si el valor de lo robado excediere de doscientos días de salario, con prisión de cuatro a doce años y multa de hasta seiscientos días de salario.
+III. Si el valor de lo robado excediere de doscientos días de salario, con prisión de cuatro a doce años y multa de hasta seiscientos días de salario.\*
+
+Nota de Editor: El Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez del artículo 206 Ter del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, adicionado mediante Decreto Número 897, publicado en la Gaceta Oficial de dicha entidad el 3 de agosto de 2016; en la inteligencia de que esta declaración de invalidez con efectos retroactivos surtirá sus efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Poder Legislativo del Estado de Veracruz de Ignacio de la Llave. Sentencia de Acción de Inconstitucionalidad 78/2016, notificada al Poder Legislativo del Estado de Veracruz de Ignacio de la Llave el 31 de octubre de 2019. (Ver parte final de este documento la ficha de reforma número 71 en la sección de registro de reformas y modificaciones.)
 
 ###### Artículo 207.
 
@@ -2462,15 +2540,15 @@ A quien adquiera o comercie mercancías o bienes procedentes del robo a que se r
 
 Cuando el sujeto activo participe en más de una ocasión en la adquisición o comercialización de esas mercancías o bienes, se le impondrán prisión de cinco a quince años y multa hasta de quinientos días de salario.
 
-###### Artículo 208 Bis.
-
 *ADICIONADO, G.O. 7 DE OCTUBRE DE 2026*
+
+###### Artículo 208 Bis.
 
 A quien se apodere de mercancías, objetos o bienes transportados en vehículos públicos o privados, aprovechando el estado de vulnerabilidad, confusión o desorden provocado por un accidente, siniestro o hecho de tránsito, se le impondrán de dos a cinco años de prisión y multa de cien a quinientas Unidades de Medida y Actualización.
 
-###### Artículo 209.
+*REFORMADO, PRIMER PARRAFO; G.O. 24 DE AGOSTO DE 2004*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 24 DE AGOSTO DE 2004*
+###### Artículo 209.
 
 Se impondrán de cuatro a diez años de prisión y multa hasta de trescientos días de salario, a quien:
 
@@ -2492,25 +2570,35 @@ A quien proporcione recursos, de cualquier naturaleza, para llevar a cabo las ac
 
 Si en los actos de referencia interviene algún servidor público que tenga a su cargo funciones de prevención, persecución o sanción de conductas o de ejecución de sus consecuencias jurídicas, además de las penas mencionadas en este artículo, se le aumentará la privativa de libertad que le correspondiere hasta en una mitad, se le destituirá e inhabilitará para desempeñar cualquier empleo, cargo o comisión públicos hasta por el doble del tiempo de la pena de prisión que le fuere impuesta.
 
-#### Capítulo II · ABIGEATO
+*DEROGADO, G.O. 2 DE JUNIO DE 2026*
+
+#### CAPÍTULO II · ABIGEATO
+
+*DEROGADO, G.O. 2 DE JUNIO DE 2026*
 
 ###### Artículo 210.
 
-(DEROGADO, G.O. 2 DE JUNIO DE 2026)
+Se deroga.
+
+*DEROGADO, G.O. 2 DE JUNIO DE 2026*
 
 ###### Artículo 210 Bis.
 
-(DEROGADO, G.O. 2 DE JUNIO DE 2026)
+Se deroga.
+
+*DEROGADO, G.O. 2 DE JUNIO DE 2026*
 
 ###### Artículo 211.
 
-(DEROGADO, G.O. 2 DE JUNIO DE 2026)
+Se deroga.
+
+*DEROGADO, G.O. 2 DE JUNIO DE 2026*
 
 ###### Artículo 212.
 
-(DEROGADO, G.O. 2 DE JUNIO DE 2026)
+Se deroga.
 
-#### Capítulo III · ABUSO DE CONFIANZA
+#### CAPÍTULO III · ABUSO DE CONFIANZA
 
 ###### Artículo 213.
 
@@ -2538,17 +2626,27 @@ IV. Sea gerente, directivo, administrador, mandatario o intermediario de persona
 
 Este delito se perseguirá por querella.
 
-#### Capítulo IV · RETENCIÓN INDEBIDA DE COSA MUEBLE
+*ADICIONADO, G.O. 27 DE NOVIEMBRE DE 2026*
+
+###### Artículo 214 Bis.
+
+Se equiparará al delito de abuso de confianza y se sancionará como tal a quien, en perjuicio de la persona titular o beneficiaria, disponga, retenga u oculte para sí o para otra persona, total o parcialmente, del dinero, los ahorros, las pensiones, las jubilaciones o los apoyos económicos cuyo acceso, custodia o administración se le haya confiado, incluidos los recursos que la persona beneficiaria reciba con motivo de su incorporación a programas públicos de apoyo social, sin el consentimiento libre e informado de dicha persona o excediendo las facultades conferidas.
+
+Las penas se incrementarán hasta en una mitad cuando la víctima tenga sesenta años o más, o cuando la conducta ponga en riesgo la alimentación, la vivienda, la salud o los cuidados de la víctima.
+
+El delito se perseguirá por querella de la parte ofendida, salvo cuando la víctima sea menor de dieciocho años o tenga sesenta años o más, supuestos en los cuales se perseguirá de oficio.
+
+#### CAPÍTULO IV · RETENCIÓN INDEBIDA DE COSA MUEBLE
+
+*REFORMADO, PRIMER PARRAFO; G.O. 24 DE AGOSTO DE 2004*
 
 ###### Artículo 215.
-
-*REFORMADO PRIMER PÁRRAFO, G.O. 24 DE AGOSTO DE 2004*
 
 Se sancionará con prisión de dos a cinco años y multa hasta de quinientos días de salario, a quien, teniendo la posesión derivada o la detentación subordinada de una cosa mueble ajena, con obligación de entregarla a quien tenga derecho a recibirla, en tiempo y lugar determinado, no lo hiciere habiendo sido legalmente requerido para ello.
 
 Este delito se perseguirá por querella.
 
-#### Capítulo V · FRAUDE
+#### CAPÍTULO V · FRAUDE
 
 ###### Artículo 216.
 
@@ -2600,7 +2698,7 @@ XII. Venda o intercambie por algún otro bien, vales de papel o cualquier dispos
 
 XIII. Haga efectivos vales de papel o cualquier dispositivo en forma de tarjeta plástica, emitido por personas morales utilizados para canjear bienes y servicios, ante las tiendas o establecimientos que los aceptan, con conocimiento de que son falsos.
 
-#### Capítulo VI · ADMINISTRACIÓN FRAUDULENTA
+#### CAPÍTULO VI · ADMINISTRACIÓN FRAUDULENTA
 
 ###### Artículo 218.
 
@@ -2614,23 +2712,29 @@ III. Oculte o retenga valores, o los emplee indebidamente.
 
 Este delito se sancionará de la misma forma que el fraude genérico, atendiendo al beneficio obtenido o al perjuicio causado, conforme a la cantidad que resulte más elevada.
 
-#### Capítulo VII · INSOLVENCIA FRAUDULENTA EN PERJUICIO DE ACREEDORES.
+#### CAPÍTULO VII · INSOLVENCIA FRAUDULENTA EN PERJUICIO DE ACREEDORES
 
 ###### Artículo 219.
 
 A quien, artificiosamente, se coloque en estado de insolvencia, con el objeto de eludir las obligaciones que tenga frente a sus acreedores, se le impondrán las sanciones previstas para el delito de fraude, conforme al valor de las obligaciones incumplidas.
 
-#### Capítulo VIII · EXTORSIÓN
+*DEROGADO, G.O. 11 DE MARZO DE 2021*
+
+#### CAPÍTULO VIII · EXTORSIÓN
+
+*DEROGADO, G.O. 11 DE MARZO DE 2021*
 
 ###### Artículo 220.
 
-(DEROGADO, G.O. 11 DE MARZO DE 2021)
+Se deroga.
+
+*DEROGADO, G.O. 11 DE MARZO DE 2021*
 
 ###### Artículo 220 Bis.
 
-(DEROGADO, G.O. 11 DE MARZO DE 2021)
+Se deroga
 
-#### Capítulo IX · USURA
+#### CAPÍTULO IX · USURA
 
 ###### Artículo 221.
 
@@ -2648,13 +2752,13 @@ A los dirigentes, administradores y mandatarios de personas morales que ordenen,
 
 La sanción privativa de libertad se reducirá en una tercera parte si, antes de que se dicte sentencia ejecutoriada, se devolviere a la víctima la cantidad lucrada ilícitamente con el pago de los intereses legales correspondientes.
 
-#### Capítulo X · DESPOJO
+#### CAPÍTULO X · DESPOJO
+
+*REFORMADO, PRIMER PÁRRAFO; 11 DE MARZO DE 2021*
 
 ###### Artículo 222.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 11 DE MARZO DE 2021*
-
-Se impondrán prisión de uno a diez años y multa de cien hasta cuatrocientos (sic) veces el valor de la unidad de medida y actualización diaria a quien, sin consentimiento del que tenga el derecho a otorgarlo o engañando a éste:
+Se impondrán prisión de uno a diez años y multa de cien hasta cuatrocientos veces el valor de la unidad de medida y actualización diaria a quien, sin consentimiento del que tenga el derecho a otorgarlo o engañando a éste:
 
 I. Ocupe un inmueble ajeno o haga uso de él o de un derecho real que no le pertenezca;
 
@@ -2666,11 +2770,11 @@ IV. Ejecute actos de dominio que lesionen derechos vigentes del usuario legítim
 
 *REFORMADO, G.O. 11 DE JUNIO DE 2008*
 
-Las sanciones se impondrán aunque el derecho a la posesión sea dudoso o esté en disputa. Para el caso de los bienes inmuebles propiedad del Gobierno del Estado o los Municipios, bastará acreditar por éstos su calidad de propietario de los mismos para presumir su posesión.
+Las sanciones se impondrán aunque el derecho a la posesión sea dudoso o esté en disputa. Para el caso de los bienes inmuebles propiedad del Gobierno del Estado o los municipios, bastará acreditar por éstos su calidad de propietario de los mismos para presumir su posesión.
 
 *ADICIONADO, G.O. 11 DE MARZO DE 2021*
 
-(SIC) 222 Bis.- Al responsable del delito señalado en el artículo anterior, además de las sanciones que le corresponden, se le aplicarán una pena de cuatro a ocho años de prisión, cuando en la comisión del delito se actualicen cualquiera de los supuestos siguientes:
+222 Bis. Al responsable del delito señalado en el artículo anterior, además de las sanciones que le corresponden, se le aplicarán una pena de cuatro a ocho años de prisión, cuando en la comisión del delito se actualicen cualquiera de los supuestos siguientes:
 
 I. Se realice por más de una persona;
 
@@ -2682,13 +2786,17 @@ IV. Que el sujeto activo manifieste ser miembro de una pandilla, asociación del
 
 V. Cuando la víctima sea una persona adulta mayor o sea mujer embarazada, o sea persona menor de dieciocho años.
 
+*REFORMADO, G.O. 11 DE JUNIO DE 2008*
+
 ###### Artículo 223.
+
+Si el despojo se realiza sobre uno o mas predios que formen parte de la reserva territorial del Estado o de los Municipios, se impondrán de tres s ocho años de prisión y multa hasta de quinientos días de salario mínimo.
 
 *REFORMADO, G.O. 11 DE JUNIO DE 2008*
 
-Si el despojo se realiza sobre uno o más predios que formen parte de la reserva territorial del Estado, o de los Municipios, se impondrán de tres a ocho años de prisión y multa hasta de quinientos días de salario mínimo.
+A quienes, en forma reiterada, se dediquen a promover el despojo, se les aumentarán las sanciones en una mitad de las señaladas anteriormente.
 
-A quienes, en forma reiterada, se dediquen a promover el despojo, se les aumentarán las sanciones en una mitad del máximo de las señaladas anteriormente.
+*ADICIONADO, G.O. 11 DE JUNIO DE 2008*
 
 La misma pena se aplicará a los autores intelectuales o a quienes induzcan, organicen o dirijan invasiones, y se podrá aumentar la pena en una tercera parte del máximo, si son responsables del ilícito servidores públicos o el despojo se realiza con fines de lotificación o comercialización de la tierra.
 
@@ -2700,7 +2808,7 @@ Cuando el delito de despojo se cometa en el medio rural, sin violencia, se trate
 
 Si la invasión y ocupación consecuente no se ejecutan con violencia y el o los ocupantes restituyen voluntariamente al poseedor en el goce de sus derechos, antes de que el Ministerio Público ejerza la acción penal persecutoria, no se impondrá sanción alguna.
 
-#### Capítulo XI · DAÑOS
+#### CAPÍTULO XI · DAÑOS
 
 ###### Artículo 226.
 
@@ -2710,17 +2818,15 @@ A quien, en perjuicio de tercero, por cualquier medio destruya o deteriore una c
 
 Si el daño cometido en los términos del párrafo anterior se ocasiona, durante emergencias sanitarias o catástrofes, sobre bienes de instituciones públicas o establecimientos privados de salud, laboratorios, consultorios médicos o inmuebles habilitados para operar como hospitales, se impondrán de uno a nueve años de prisión y multa de treinta a doscientas veces el valor diario de la Unidad de Medida y Actualización.
 
-*REFORMADO [N. DE E. ADICIONADO], G.O. 10 DE JULIO DE 2026*
+*REFORMADO, TERCER PÁRRAFO; G.O. 10 DE JULIO DE 2026*
 
 Se equiparará al delito de daños y se sancionará con la misma pena establecida en el primer párrafo de este artículo, a quien, mediante la aplicación o contraviniendo las disposiciones fitosanitarias use plaguicidas, agroquímicos u otras sustancias tóxicas, causando, en perjuicio de tercero, la muerte de colonias de abejas o la destrucción total o parcial de apiarios, sin perjuicio de las sanciones administrativas que correspondan.
 
-*ADICIONADO [N. DE E. REFORMADO], G.O. 10 DE JULIO DE 2026*
-
 Los delitos previstos en este artículo se perseguirán por querella.
 
-###### Artículo 227.
-
 *REFORMADO, G.O. 18 DE OCTUBRE DE 2010*
+
+###### Artículo 227.
 
 Si el daño se ocasiona con motivo del tránsito de vehículos y el conductor se hallare en estado de ebriedad, con un nivel superior de 0.4 (cero punto cuatro) miligramos de alcohol en aire exhalado, o 0.8 (cero punto ocho) gramos de alcohol en la sangre, o bajo el influjo de estupefacientes u otras sustancias tóxicas, se sancionará con prisión de tres a nueve años, multa hasta de trescientos días de salario y suspensión del derecho de conducir vehículos hasta por tres años. Esta conducta se perseguirá de oficio.
 
@@ -2730,49 +2836,41 @@ No se sancionará al presunto responsable del daño en términos del presente ar
 
 La prisión podrá aumentarse hasta diez años y la multa hasta trescientos días de salario, si el daño recae en bienes de valor científico, artístico, cultural o de utilidad pública.
 
-#### Capítulo XI BIS · GRAFITI ILEGAL
+*ADICIONADO, G.O. 26 DE NOVIEMBRE DE 2007*
+
+#### CAPITULO XI BIS · GRAFITI ILEGAL
 
 ###### Artículo 228 Bis.
 
-*ADICIONADO, G.O. 26 DE NOVIEMBRE DE 2007*
+A quien, sin importar el material ni los instrumentos utilizados, pinte, tiña, grabe o imprima palabras, dibujos, símbolos, manchas o figuras a un bien mueble o inmueble, sin consentimiento de quien pueda darlo conforme a la ley, se le impondrán de tres mese a ocho años de prisión, multa hasta de trescientos días de salario y trabajo en favor de la comunidad y de la víctima u ofendido.
 
-A quien, sin importar el material ni los instrumentos utilizados, pinte, tiña, grabe o imprima palabras, dibujos, símbolos, manchas o figuras a un bien mueble o inmueble, sin consentimiento de quien pueda darlo conforme a la ley, se le impondrán de tres meses a ocho años de prisión, multa hasta de trescientos días de salario y trabajo en favor de la comunidad y de la víctima u ofendido.
-
-#### Capítulo XII · ENCUBRIMIENTO POR RECEPTACIÓN
+#### CAPÍTULO XII · ENCUBRIMIENTO POR RECEPTACIÓN
 
 ###### Artículo 229.
 
 A quien, después de la ejecución del delito y sin haber participado en él, adquiera, reciba u oculte el producto del mismo, a sabiendas de que provenía de éste o si, de acuerdo con las circunstancias, debía presumir su procedencia ilegítima, así como a quien ayude a otro para los mismos fines, se le impondrán de dos a seis años de prisión y multa hasta de trescientos días de salario. Si el delito se comete con ánimo de lucro, la prisión será de cuatro a nueve años y la multa hasta de quinientos días de salario.
 
-*ADICIONADO, G.O. 20 DE FEBRERO DE 2017*
+*ADICIONADO, SEGUNDO PÁRRAFO; G.O. 20 DE FEBRERO DE 2017*
 
 Si el delito se comete por elementos de los cuerpos policiacos o de procuración de justicia, la prisión será de cinco a diez años, además de la inhabilitación hasta por quince años para ejercer la función pública.
 
-#### Capítulo XIII · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
+#### CAPÍTULO XIII · OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
 
 ###### Artículo 230.
 
-*REFORMADO, G.O. 16 DE ABRIL DE 2026*
-
-Se impondrá de cinco a quince años de prisión y multa de mil a cinco mil veces el valor diario de la Unidad de Medida y Actualización al que, por sí o por interpósita persona realice cualquiera de las siguientes conductas:
-
-I. Adquiera, enajene, administre, custodie, posea, cambie, convierta, deposite, retire, dé o reciba por cualquier motivo, invierta, traspase, transporte o transfiera, dentro del territorio estatal, de éste hacia el exterior o a la inversa, recursos, derechos o bienes de cualquier naturaleza, cuando tenga conocimiento de que proceden o representan el producto de una actividad ilícita, o
-
-II. Oculte, encubra o pretenda ocultar o encubrir la naturaleza, origen, ubicación, destino, movimiento, propiedad o titularidad de recursos, derechos o bienes, cuando tenga conocimiento de que proceden o representan el producto de una actividad ilícita.
-
-Se entenderá que son producto de una actividad ilícita, los recursos, derechos o bienes de cualquier naturaleza, cuando existan indicios fundados o certeza de que provienen directa o indirectamente, o representan las ganancias derivadas de la comisión de algún delito y no pueda acreditarse su legítima procedencia.
+Se impondrán de cinco a quince años de prisión y multa hasta de mil días de salario a quien a sabiendas y por cuenta de otra persona, adquiera, administre, enajene, cambie, deposite, dé en garantía, invierta, transporte o transfiera dentro o fuera del territorio veracruzano, recursos o bienes de cualquier naturaleza, que procedan o representen el producto de una actividad ilícita.
 
 Cuando el agente activo sea servidor público las sanciones anteriores serán aumentadas hasta en una mitad y se le destituirá e inhabilitará para desempeñar empleo, cargo o comisión públicos por otro tiempo igual al de la pena de prisión impuesta.
 
-#### Capítulo XIV · DISPOSICIONES COMUNES A LOS DELITOS CONTRA EL PATRIMONIO
-
-###### Artículo 231.
+#### CAPÍTULO XIV · DISPOSICIONES COMUNES A LOS DELITOS CONTRA EL PATRIMONIO
 
 *REFORMADO, G.O. 12 DE NOVIEMBRE DE 2009*
 
+###### Artículo 231.
+
 Cuando el agente activo sea delincuente primario y repare el daño voluntariamente antes de dictarse sentencia, la sanción correspondiente al delito cometido de los previstos en el presente título, se reducirá por el juzgador hasta en una mitad; esa reparación producirá además el efecto de permitir que el inculpado obtenga el beneficio de la libertad provisional bajo caución.
 
-*REFORMADO, G.O. 11 DE MARZO DE 2021*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 11 DE MARZO DE 2021*
 
 Lo dispuesto en el párrafo anterior no se aplicará cuando se trate de delitos calificados, abigeato o de los delitos de operaciones con recursos de procedencia ilícita.
 
@@ -2786,13 +2884,15 @@ Asimismo, se perseguirá el fraude a petición de la parte ofendida cuando su mo
 
 Si el juez lo considera conveniente, además de las penas previstas para cada uno de los delitos comprendidos en este Título, podrá imponer al sentenciado suspensión durante un lapso de dos a cinco años en el ejercicio de los derechos civiles que tenga en relación con el ofendido, o privarlo de ellos.
 
-### Título VII BIS · DELITOS CONTRA LA PRODUCCIÓN PECUARIA
+*ADICIONADO, G.O. 2 DE JUNIO DE 2026*
 
-#### Capítulo I · ABIGEATO
+### TÍTULO VII BIS · DELITOS CONTRA LA PRODUCCIÓN PECUARIA
 
-###### Artículo 232 Bis.
+#### CAPÍTULO I · ABIGEATO
 
 *ADICIONADO, G.O. 2 DE JUNIO DE 2026*
+
+###### Artículo 232 Bis.
 
 Comete el delito de abigeato quien, por sí o por interpósita persona:
 
@@ -2804,9 +2904,9 @@ III. Sacrifique ganado sin el consentimiento de quien legalmente pueda otorgarlo
 
 Al responsable de este delito se le impondrán de seis a doce años de prisión y multa de hasta trescientas Unidades de Medida y Actualización; pero si el apoderamiento, disposición o sacrificio a que se hace referencia en las fracciones anteriores fuere de ganado bovino o caballar, se impondrán de seis a quince años de prisión y multa hasta de cuatrocientas Unidades de Medida y Actualización.
 
-###### Artículo 232 Ter.
-
 *ADICIONADO, G.O. 2 DE JUNIO DE 2026*
+
+###### Artículo 232 Ter.
 
 Las sanciones previstas en el artículo 232 Bis de este Código se agravarán hasta en una mitad más si en la comisión del delito ocurre alguna de las circunstancias siguientes:
 
@@ -2832,17 +2932,17 @@ X. Cuando el ganado fuere de registro para el mejoramiento genético; o
 
 XI. Cuando el sujeto activo fuere integrante de una asociación o unión de productores ganaderos o empleado de éstas.
 
-###### Artículo 232 Quáter.
-
 *ADICIONADO, G.O. 2 DE JUNIO DE 2026*
+
+###### Artículo 232 Quáter.
 
 A quien a sabiendas adquiera ganado producto de abigeato o comercie con sus pieles, carne u otros derivados, obtenidos de dicho ilícito, se le impondrán de seis a quince años de prisión y multa hasta de trescientas Unidades de Medida y Actualización.
 
 A las autoridades que intervengan en esas operaciones, si no tomaron las medidas indispensables para cerciorarse de la procedencia legítima de las cosas, se les sancionará en los términos del párrafo anterior.
 
-###### Artículo 232 Quinquies.
-
 *ADICIONADO, G.O. 2 DE JUNIO DE 2026*
+
+###### Artículo 232 Quinquies.
 
 Se impondrán de seis a diez años de prisión y multa hasta de cien Unidades de Medida y Actualización a quien:
 
@@ -2856,11 +2956,9 @@ IV. Contramarque o contraseñale animales ajenos en cualquier parte, sin derecho
 
 V. Expida certificados falsos para obtener guías simulando ventas; haga conducir animales que no sean de su propiedad sin estar debidamente autorizado para ello; o use documentos falsificados para cualquier negociación sobre ganados o cueros.
 
-#### Capítulo II · TRÁFICO ILEGAL DE GANADO
+#### CAPÍTULO II · TRÁFICO ILEGAL DE GANADO
 
 ###### Artículo 232 Sexies.
-
-*ADICIONADO, G.O. 2 DE JUNIO DE 2026*
 
 Comete el delito de tráfico ilegal de ganado quien, con el propósito de obtener un beneficio indebido, encubrir el origen ilícito de animales o evadir los controles sanitarios o de movilización establecidos en la legislación aplicable, realice cualquiera de las siguientes conductas, sin cumplir los requisitos previstos en la legislación federal o estatal en materia de sanidad animal, movilización pecuaria o identificación individual del ganado:
 
@@ -2892,39 +2990,47 @@ II. Especies menores: caprinos, ovinos, porcinos, conejos, liebres, abejas y ave
 
 III. Dispositivos oficiales de identificación: aquellos reconocidos por la legislación federal o estatal en materia de sanidad animal o control pecuario, incluyendo los aretes del Sistema Nacional de Identificación Individual de Ganado (SINIIGA).
 
-### Título VIII · DELITOS CONTRA LA FAMILIA
+### TÍTULO VIII · DELITOS CONTRA LA FAMILIA
 
-#### Capítulo I · VIOLENCIA FAMILIAR
+*DEROGADO, G.O. 02 DE ABRIL DE 2010*
+
+#### CAPÍTULO I · VIOLENCIA FAMILIAR Derogado
+
+*DEROGADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 233.
 
-(DEROGADO, G.O. 2 DE ABRIL DE 2010)
+Derogado.
+
+*DEROGADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 234.
 
-(DEROGADO, G.O. 2 DE ABRIL DE 2010)
+Derogado.
+
+*DEROGADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 235.
 
-(DEROGADO, G.O. 2 DE ABRIL DE 2010)
+Derogado.
 
-#### Capítulo II · INCUMPLIMIENTO DE LA OBLIGACIÓN DE DAR ALIMENTOS Y ABANDONO DE FAMILIARES
-
-###### Artículo 236.
+#### CAPÍTULO II · INCUMPLIMIENTO DE LA OBLIGACIÓN DE DAR ALIMENTOS Y ABANDONO DE FAMILIARES
 
 *REFORMADO, G.O. 24 DE AGOSTO DE 2004*
+
+###### Artículo 236.
 
 A quien sin motivo justificado deje de cumplir con la obligación de proporcionar alimentos a sus hijos, se le impondrán de uno a seis años de prisión y multa hasta de doscientos días de salario.
 
 La sanción será de tres meses a cuatro años de prisión y multa hasta de ciento cincuenta días de salario para quien abandone a persona, distinta de los hijos, a la que se tenga obligación legal de proporcionarle alimentos, dejándola sin recursos para atender sus necesidades de subsistencia.
 
-*REFORMADO, G.O. 5 DE FEBRERO DE 2016*
+*REFORMADO, TERCER PÁRRAFO; 5 DE FEBRERO DE 2016*
 
 El Juez suspenderá los derechos familiares al imputado, pudiendo levantar dicha suspensión una vez que se hubieran cubierto todas las cantidades correspondientes a los alimentos y se garantice la continuidad de las mismas.
 
-###### Artículo 237.
-
 *REFORMADO, G.O. 24 DE AGOSTO DE 2004*
+
+###### Artículo 237.
 
 Las sanciones anteriores se aumentarán hasta en tres años de prisión y multa hasta de cien días de salario, cuando el deudor alimentista se coloque dolosamente en estado de insolvencia, con el objeto de eludir sus obligaciones para con sus acreedores alimentarios, conforme a la ley correspondiente.
 
@@ -2940,15 +3046,15 @@ Para que el perdón concedido por el agraviado o por su representante legítimo 
 
 No procederá el perdón para quien habiéndolo obtenido sea procesado nuevamente por el mismo delito.
 
-#### Capítulo III · SUSTRACCIÓN O RETENCIÓN DE MENORES O INCAPACES
-
-###### Artículo 241.
+#### CAPÍTULO III · SUSTRACCIÓN O RETENCIÓN DE MENORES O INCAPACES
 
 *REFORMADO, G.O. 19 DE MAYO DE 2015*
 
+###### Artículo 241.
+
 A quien le una parentesco con persona menor de dieciocho años de edad o incapaz, o a quien por instrucciones de aquél, sin causa justificada o sin orden de autoridad competente, la sustraiga de la custodia o guarda de quien la tenga de hecho o por derecho, o bien la retenga sin la voluntad de ésta, se le impondrán de dos a nueve años de prisión y multa de hasta cien días de salario.
 
-*ADICIONADO, G.O. 11 DE SEPTIEMBRE DE 2018*
+*ADICIONADO, SEGUNDO PÁRRAFO; G.O. 11 DE SEPTIEMBRE DE 2018*
 
 La pena señalada en el párrafo anterior se aumentará en una mitad a la persona cónyuge, concubina o concubinaria, o con quien existió una relación de pareja, sea padre o madre del menor o incapaz, que sustraiga, retenga u oculte a un hijo menor de edad o incapaz, con la finalidad de obligar al otro a dar, hacer o dejar de hacer algo.
 
@@ -2956,7 +3062,7 @@ La pena señalada en el párrafo anterior se aumentará en una mitad a la person
 
 Si el agente activo devuelve espontáneamente al menor o al incapaz dentro de los siete días siguientes a la comisión del delito, se le impondrá una tercera parte de las sanciones antes señaladas.
 
-#### Capítulo IV · TRÁFICO DE MENORES
+#### CAPÍTULO IV · TRÁFICO DE MENORES
 
 ###### Artículo 243.
 
@@ -2972,15 +3078,17 @@ Si el menor es trasladado fuera del territorio nacional, las sanciones serán de
 
 Cuando en la comisión del delito no haya existido el consentimiento a que se alude en la fracción I, las penas se aumentarán hasta el doble.
 
+*DEROGADO, G.O. 05 DE NOVIEMBRE DE 2010*
+
 ###### Artículo 243 Bis.
 
-(DEROGADO, POR ARTÍCULO SEGUNDO TRANSITORIO DE LA LEY NÚMERO 875 PARA PREVENIR, ATENDER, COMBATIR, SANCIONAR Y ERRADICAR LA TRATA DE PERSONAS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, G.O. 5 DE NOVIEMBRE DE 2010)
+Derogado.
 
 ###### Artículo 244.
 
 A quienes ejerciendo el derecho de patria potestad, tutela o custodia, cometan el delito en cualquiera de los casos indicados, se les impondrá, además, la privación de este derecho, así como de los derechos de familia en relación con el sujeto pasivo.
 
-#### Capítulo V · DELITOS CONTRA LA FILIACIÓN Y EL ESTADO CIVIL
+#### CAPÍTULO V · DELITOS CONTRA LA FILIACIÓN Y EL ESTADO CIVIL
 
 ###### Artículo 245.
 
@@ -2996,7 +3104,7 @@ IV. Usurpe el estado civil o la filiación de otro con el fin de adquirir derech
 
 V. Inscriba o haga inscribir un divorcio o la nulidad de un matrimonio, no declarados por sentencia ejecutoriada.
 
-#### Capítulo VI · BIGAMIA
+#### CAPÍTULO VI · BIGAMIA
 
 ###### Artículo 246.
 
@@ -3004,7 +3112,7 @@ Se impondrán de seis meses a cinco años de prisión y multa de veinte a ochent
 
 Las mismas sanciones se impondrán al otro contrayente, al encargado del registro civil, a los testigos y a quienes, en su caso, ejerzan la patria potestad o la tutela y hayan autorizado u otorgado su consentimiento, si conocían el impedimento al tiempo de celebrarse el matrimonio.
 
-#### Capítulo VII · MATRIMONIOS ILEGALES
+#### CAPÍTULO VII · MATRIMONIOS ILEGALES
 
 ###### Artículo 247.
 
@@ -3012,7 +3120,7 @@ A quien contraiga matrimonio a sabiendas de la existencia de un impedimento no d
 
 Las mismas sanciones se impondrán al encargado del registro civil, a los testigos y a quienes ejerzan la patria potestad o la tutela, que hayan autorizado, declarado u otorgado su consentimiento, conociendo el impedimento.
 
-#### Capítulo VIII · INCESTO
+#### CAPÍTULO VIII · INCESTO
 
 ###### Artículo 248.
 
@@ -3020,33 +3128,37 @@ Se impondrán de uno a seis años de prisión y multa hasta de ochenta días de 
 
 Se aplicarán las mismas sanciones en caso de que la cópula sea entre hermanos.
 
-### Título IX · DELITOS DE MALTRATO E INDUCCIÓN A LA MENDICIDAD
+### TÍTULO IX · DELITOS DE MALTRATO E INDUCCIÓN A LA MENDICIDAD
 
-#### Capítulo I · MALTRATO
-
-###### Artículo 249.
+#### CAPÍTULO I · MALTRATO
 
 *REFORMADO, G.O. 13 DE ENERO DE 2016*
 
+###### Artículo 249.
+
 A quien reiteradamente haga uso de la fuerza física o moral contra una persona mayor de edad, incapaz, o que no pueda resistir, sujeta a su protección, instrucción o cuidado, se le impondrán de seis meses a seis años de prisión y multa hasta de trescientos días.
-
-#### Capítulo I BIS · MALTRATO INFANTIL
-
-###### Artículo 249 Bis.
 
 *ADICIONADO, G.O. 13 DE ENERO DE 2016*
 
+#### CAPÍTULO I BIS · MALTRATO INFANTIL
+
+*ADICIONADO, G.O. 13 DE ENERO DE 2016*
+
+###### Artículo 249 Bis.
+
 A quien prive de sus derechos y su bienestar a persona menor de edad o le inflija deterioro a su integridad física o psicológica, se le impondrán de tres a siete años de prisión y multa de hasta quinientos días.
 
-#### Capítulo II · INDUCCIÓN A LA MENDICIDAD
+#### CAPÍTULO II · INDUCCIÓN A LA MENDICIDAD
+
+*DEROGADO, G.O. 05 DE NOVIEMBRE DE 2010*
 
 ###### Artículo 250.
 
-(DEROGADO, POR ARTÍCULO SEGUNDO TRANSITORIO DE LA LEY NÚMERO 875 PARA PREVENIR, ATENDER, COMBATIR, SANCIONAR Y ERRADICAR LA TRATA DE PERSONAS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, G.O. 5 DE NOVIEMBRE DE 2010)
+Derogado.
 
-### Título X · DELITOS COMETIDOS EN EL EJERCICIO DE UNA ACTIVIDAD PROFESIONAL O TÉCNICA
+### TÍTULO X · DELITOS COMETIDOS EN EL EJERCICIO DE UNA ACTIVIDAD PROFESIONAL O TÉCNICA
 
-#### Capítulo I · DELITOS DE ABOGADOS, DEFENSORES Y LITIGANTES
+#### CAPÍTULO I · DELITOS DE ABOGADOS, DEFENSORES Y LITIGANTES
 
 ###### Artículo 251.
 
@@ -3066,15 +3178,15 @@ VI. Con el carácter de defensor o apoderado no ofrezca ni rinda pruebas dentro 
 
 VII. Como defensor de un inculpado se concrete a aceptar el cargo y solicitar la libertad provisional y, sin causa justificada, no ofrezca pruebas o promueva diligencias tendientes a la defensa; o
 
-VIII. A sabiendas ejercite acción u oponga excepciones ante cualquier autoridad judicial o administrativa, fundándose en documentos o testimonios falsos.
+IX. A sabiendas ejercite acción u oponga excepciones ante cualquier autoridad judicial o administrativa, fundándose en documentos o testimonios falsos.
 
 ###### Artículo 252.
 
 Al defensor de oficio que incurra en alguna de las conductas previstas en el artículo anterior, además de las penas señaladas, se le impondrán destitución e inhabilitación para ejercer otro empleo, cargo o comisión públicos hasta por dos años.
 
-#### Capítulo II · DELITOS COMETIDOS POR MÉDICOS, AUXILIARES Y OTROS RELACIONADOS CON LA PRÁCTICA DE LA MEDICINA
+#### CAPÍTULO II · DELITOS COMETIDOS POR MÉDICOS, AUXILIARES Y OTROS RELACIONADOS CON LA PRÁCTICA DE LA MEDICINA
 
-###### Artículo 253.
+###### Articulo 253.
 
 Se impondrán prisión de seis meses a cinco años, multa hasta de doscientos días de salario y suspensión de dos meses a dos años para ejercer la profesión al médico que:
 
@@ -3110,13 +3222,13 @@ Se impondrán de tres meses a dos años de prisión y multa hasta de cien días 
 
 Si el daño en la salud se realiza, se impondrán además las sanciones que correspondan a este delito, aplicando en su caso las reglas del concurso.
 
-#### Capítulo III · DELITOS COMETIDOS POR OTROS PROFESIONALES Y TÉCNICOS
+#### CAPÍTULO III · DELITOS COMETIDOS POR OTROS PROFESIONALES Y TÉCNICOS
 
 ###### Artículo 257.
 
 Quienes ejerzan una profesión o actividad técnica, distinta a las previstas en los capítulos precedentes de este Título, serán responsables por los daños que causen con motivo de sus actividades y, además de las sanciones que correspondan por los delitos cometidos, se les impondrá suspensión de tres meses a dos años para ejercer la profesión o actividad técnica de que se trate.
 
-#### Capítulo IV · USURPACIÓN DE FUNCIONES PÚBLICAS O DE PROFESIÓN
+#### CAPÍTULO IV · USURPACIÓN DE FUNCIONES PÚBLICAS O DE PROFESIÓN
 
 ###### Artículo 258.
 
@@ -3132,27 +3244,25 @@ IV. Use un título o autorización con el propósito de ejercer alguna actividad
 
 Para el caso de las fracciones I y II, si además ejerce alguna de sus funciones, la pena se aumentará hasta en una mitad.
 
-###### Artículo 258 Bis.
-
 *ADICIONADO, G.O. 24 DE JUNIO DE 2009*
 
-Se equiparará al delito de usurpación de funciones públicas, la prestación ilegal de servicios de seguridad privada, por lo que se sancionará a quien, sin contar con autorización vigente expedida por la autoridad competente, preste servicios en cualquiera de las modalidades de seguridad privada a que se refiere la ley respectiva.
+###### Artículo 258 Bis.
 
-A quien incurra en esta conducta se le sancionará con pena privativa de libertad de cuatro a seis años de prisión y con multa de mil a cinco mil veces el salario mínimo general vigente en la capital del Estado.
+Se equiparará al delito de usurpación de funciones públicas, la presentación ilegal de servicios de seguridad pública privada, por lo que se sancionará a quien, sin contar con autorización vigente expedida por la autoridad competente, preste servicios en cualquiera de las modalidades de seguridad privada a que se refiere la ley respectiva.
+
+A quien incurra en esta conducta se le sancionará con pena privativa de libertad de cuatro a seis años de prisión y con multa de mil a cinco mil veces el salario mínimo general vigente en al capital del estado.
+
+*ADICIONADO, G.O. 24 DE JUNIO DE 2009*
 
 ###### Artículo 258 Ter.
 
-*ADICIONADO, G.O. 24 DE JUNIO DE 2009*
+Se impondrán de dos a cuatro años de prisión y multa de cien a quinientas veces el salario mínimo, a quien promueva, dirija, organice, incite, compela o patrocine a otro u otros, aprestar el servicio de seguridad privada en el Estado, sin contar con la autorización expedida por la autoridad competente en términos de la ley respectiva.
 
-Se impondrán de dos a cuatro años de prisión y multa de cien a quinientas veces el salario mínimo, a quien promueva, dirija, organice, incite, compela o patrocine a otro u otros, a prestar el servicio de seguridad privada en el Estado, sin contar con la autorización expedida por la autoridad competente en términos de la ley respectiva.
+### TÍTULO XI · DELITOS DE PELIGRO CONTRA LA SEGURIDAD COLECTIVA
 
-### Título XI · DELITOS DE PELIGRO CONTRA LA SEGURIDAD COLECTIVA
-
-#### Capítulo I · DELITOS AMBIENTALES
+#### CAPÍTULO I · DELITOS AMBIENTALES
 
 ###### Artículo 259.
-
-*REFORMADO PRIMER PÁRRAFO, G.O. 7 DE AGOSTO DE 2024*
 
 Se impondrán de uno a seis años de prisión y multa de trescientas a quinientas UMAS a quien, sin contar con los permisos, licencias o autorizaciones correspondientes o sin aplicar las medidas de previsión o de seguridad adecuadas:
 
@@ -3188,13 +3298,13 @@ VIII. Cause pérdida o menoscabo en cualquier elemento natural o en un ecosistem
 
 *REFORMADA, G.O. 1 DE FEBRERO DE 2016*
 
-IX. Ocasione incendios en bosques, parques, barrancas y áreas forestales en zonas urbanas;
-
-*NOTA: EL 19 DE MARZO DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO IV, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 18/2016, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN X DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 2 DE FEBRERO DE 2016 FECHA EN QUE ENTRÓ EN VIGOR DICHO PRECEPTO DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+IX. Ocasione incendios en bosques, parques, barrancas y áreas forestales en zonas urbanas
 
 *REFORMADA, G.O. 1 DE FEBRERO DE 2016*
 
-X. HABIÉNDOLE SIDO APLICADA UNA SANCIÓN ADMINISTRATIVA POR HECHO SIMILAR, REINCIDA EN REALIZAR A CIELO ABIERTO LA QUEMA DE LLANTAS, PLÁSTICOS O CUALQUIERA OTRO MATERIAL CONTAMINANTE DEL MEDIO AMBIENTE; O
+X. Habiéndole sido aplicada una sanción administrativa por hecho similar\*, reincida en realizar a cielo abierto la quema de llantas, plásticos o cualquiera otro material contaminante del medio ambiente; o
+
+*Nota de Editor: El Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez de esta porción normativa, en la Sentencia de Acción de Inconstitucionalidad 18/2016, notificada al Congreso del Estado el 30 de abril de 2019 y publicada en la Gaceta Oficial del Estado el 23 de mayo de 2019.*
 
 *ADICIONADA, G.O. 1 DE FEBRERO DE 2016*
 
@@ -3204,9 +3314,9 @@ XI. Autorice, ordene o consienta la comisión de cualquiera de las conductas des
 
 Las penas de prisión y las multas establecidas en el presente artículo se aumentarán hasta en una mitad cuando las conductas previstas en las fracciones I, II, III y VIII se relacionen directamente con el uso, aplicación, almacenamiento, transporte o disposición de agroquímicos que se encuentren expresamente identificados como prohibidos o restringidos conforme a los listados, catálogos, normas oficiales mexicanas, acuerdos o disposiciones de carácter general publicados por las autoridades federales competentes y los tratados internacionales de los que el Estado Mexicano sea parte, tales como plaguicidas, fungicidas, herbicidas, nematicidas, fertilizantes y demás sustancias fitosanitarias comprendidas en dichas disposiciones.
 
-###### Artículo 259 Bis.
-
 *ADICIONADO, G.O. 10 DE JULIO DE 2026*
+
+###### Artículo 259 Bis.
 
 Se impondrá de dos a seis años de prisión y multa de quinientas a mil veces el valor diario de la Unidad de Medida y Actualización, a quien, dentro de una zona declarada de preservación ecológica, área natural protegida o ecosistemas cuya conservación o preservación sea competencia de las autoridades estatales o municipales conforme a las leyes de la materia:
 
@@ -3218,9 +3328,9 @@ III. Vierta o permita el vertimiento de residuos de agroquímicos en suelos o su
 
 Las penas privativas de libertad y las multas previstas en el presente artículo se aumentarán hasta en una mitad cuando la conducta sea cometida por una persona física en nombre, por cuenta, en beneficio o mediante los medios proporcionados por una persona jurídica, o cuando el daño grave incida en zonas de recarga hídrica o fuentes de abasto humano determinadas por instrumento oficial o dictamen técnico de autoridad competente.
 
-###### Artículo 259 Ter.
-
 *ADICIONADO, G.O. 10 DE JULIO DE 2026*
+
+###### Artículo 259 Ter.
 
 Al propietario, poseedor, arrendador, administrador o titular de un derecho de uso o disposición sobre un predio que, teniendo conocimiento de que este es o será utilizado para realizar las conductas previstas en los artículos 259 o 259 Bis de este Código, ya sea por requerimiento o notificación de autoridad competente o por cualquier otro medio que lo acredite de manera fehaciente, facilite su uso, goce o posesión para tal fin, o permita la continuidad de dicho uso sin dar aviso a la autoridad competente o sin ejercer oportunamente las acciones legales o contractuales que estén a su alcance, se le impondrá de uno a cuatro años de prisión y multa de doscientas a quinientas veces el valor diario de la Unidad de Medida y Actualización, sin perjuicio de las penas que correspondan cuando su intervención actualice alguna forma de autoría, participación o encubrimiento conforme a este Código.
 
@@ -3238,9 +3348,9 @@ A quien sin la debida autorización derribe o dañe uno o más árboles que se e
 
 A los propietarios, responsables o técnicos de centros de verificación de vehículos automotores, que manipulen o alteren los equipos con el fin de aprobar la verificación vehicular, se les impondrán de seis meses a tres años de prisión y multa hasta de trescientos días de salario.
 
-###### Artículo 263.
-
 *REFORMADO, G.O. 24 DE AGOSTO DE 2004*
+
+###### Articulo 263.
 
 Se impondrán de tres a siete años de prisión, multa hasta de quinientos días de salario y destitución e inhabilitación de cinco a diez años para ocupar un empleo, cargo o comisión públicos, al servidor público que intervenga en la concesión, cambio del uso, desincorporación, afectación, desafectación, permuta, enajenación o usufructo, total o parcial, de una área verde propiedad o a cargo del Estado o de un Municipio.
 
@@ -3250,29 +3360,35 @@ Los delitos del presente capítulo se perseguirán por querella de la autoridad 
 
 Al servidor público que, aprovechándose de sus funciones, intervenga en la comisión de estos delitos, se le aumentará la pena de prisión hasta en cinco años y se le destituirá e inhabilitará para ocupar empleo, cargo o comisión públicos por un tiempo igual.
 
-#### Capítulo I BIS · DELITOS CONTRA LA VIDA, LA INTEGRIDAD Y EL BIENESTAR DE LOS ANIMALES
+*ADICIONADO, CAPÍTULO I BIS: 21 DE JULIO DE 2014*
+
+#### CAPÍTULO I BIS
+
+*REFORMADA SU DENOMINACIÓN; G.O. 19 DE OCTUBRE DE 2026*
+
+DELITOS CONTRA LA VIDA, LA INTEGRIDAD Y EL BIENESTAR DE LOS ANIMALES
+
+*REFORMADO, G.O. 19 DE OCTUBRE DE 2026*
 
 ###### Artículo 264 Bis.
 
-*REFORMADO, G.O. 19 DE OCTUBRE DE 2026*
-
 Para los efectos del presente Capítulo, se entenderá por animal al ser vivo no humano sintiente, comprendido en el ámbito de aplicación de la Ley de Protección a los Animales para el Estado de Veracruz de Ignacio de la Llave; para determinar las conductas de maltrato o crueldad se estará a lo dispuesto en dicha Ley.
+
+*REFORMADO, G.O. 19 DE OCTUBRE DE 2026*
 
 ###### Artículo 264 Ter.
 
-*REFORMADO, G.O. 19 DE OCTUBRE DE 2026*
-
 A quien intencionalmente incurra en conductas de maltrato o crueldad contra un animal y, como consecuencia, le cause sufrimiento o lesiones, se le impondrán de uno a cuatro años de prisión y multa de ciento cincuenta a seiscientas veces el valor diario de la Unidad de Medida y Actualización vigente al momento de los hechos.
 
-###### Artículo 264 Quáter.
-
 *REFORMADO, G.O. 19 DE OCTUBRE DE 2026*
+
+###### Artículo 264. Quáter.
 
 A quien intencionalmente incurra en conductas de maltrato o crueldad contra un animal y, como consecuencia, le cause la muerte, se le impondrán de tres a seis años de prisión y multa de seiscientas a mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente al momento de los hechos.
 
-###### Artículo 264 Quinquies.
-
 *REFORMADO, G.O. 19 DE OCTUBRE DE 2026*
+
+###### Artículo 264. Quinquies.
 
 Las penas previstas en los artículos 264 Ter y 264 Quáter se incrementarán hasta en una mitad cuando concurra alguna de las circunstancias siguientes:
 
@@ -3280,7 +3396,7 @@ I. Si se prolonga la agonía o el sufrimiento del animal;
 
 II. Si se utilizan métodos de extrema crueldad;
 
-III. Si el sujeto activo registra los actos de maltrato o crueldad mediante imágenes, audio y video con el propósito de difundirlos, o los difunde por cualquier medio;
+III. Si el sujeto activo registra los actos de maltrato o crueldad mediante imágenes, audio o video con el propósito de difundirlos, o los difunde por cualquier medio;
 
 IV. Si los hechos se ejecutan con conocimiento del sujeto activo de la presencia de una persona menor de dieciocho años;
 
@@ -3294,13 +3410,13 @@ VIII. Si la conducta se ejecuta sobre un animal guía, de servicio o de trabajo 
 
 IX. Si los hechos se cometen en el contexto de la organización, promoción o realización de peleas de animales, con o sin apuestas; o
 
-X. Si quien tiene el deber jurídico de cuidado priva al animal de alimento, agua o atención médico-veterinaria indispensable y con ello le provoca una desnutrición severa o una deshidratación grave.
+X. Si quien tiene el deber jurídico de cuidado priva al animal de alimento, agua o atención édicoveterinaria indispensable y con ello le provoca una desnutrición severa o una deshidratación grave.
 
 Se entenderán por métodos de extrema crueldad aquellos que, por su forma de ejecución, se empleen deliberadamente para intensificar el dolor o el sufrimiento del animal más allá del inherente a la lesión o muerte causada, o para producirle mutilaciones mientras se encuentre con vida.
 
-###### Artículo 264 Sexies.
-
 *ADICIONADO, G.O. 19 DE OCTUBRE DE 2026*
+
+###### Artículo 264 Sexies.
 
 Se impondrán de dos a cinco años de prisión y multa de doscientas a quinientas veces el valor diario de la Unidad de Medida y Actualización vigente al momento de los hechos a quien, con propósito sexual y fuera de un procedimiento médico-veterinario, zootécnico, reproductivo o de investigación científica lícito realizado conforme a la normativa aplicable, realice en contra de un animal cualquiera de las conductas siguientes:
 
@@ -3312,17 +3428,17 @@ III. Tocar, frotar o manipular los órganos genitales del animal, o hacer que é
 
 Las penas previstas en este artículo se incrementarán hasta en una mitad cuando intervenga más de un sujeto activo. Tratándose del delito previsto en este artículo, la inhabilitación a que se refiere la fracción I del artículo 264 Octies será por un periodo equivalente al doble de la pena de prisión impuesta.
 
-###### Artículo 264 Septies.
-
 *ADICIONADO, G.O. 19 DE OCTUBRE DE 2026*
+
+###### Artículo 264 Septies.
 
 A quien, teniendo el deber jurídico de cuidado respecto de un animal, lo abandone intencionalmente y con ello genere un riesgo concreto y grave para su vida, integridad o salud, se le impondrán de seis meses a dos años de prisión y multa de cincuenta a doscientas veces el valor diario de la Unidad de Medida y Actualización vigente al momento de los hechos.
 
 No se considerará abandono cuando la persona que no pueda continuar haciéndose cargo del animal lo entregue a una asociación protectora legalmente constituida, a un centro de salud animal, a la autoridad municipal o a un tercero, siempre que quien lo reciba acepte expresamente la entrega y asuma su cuidado o canalización conforme a la normativa aplicable. Lo dispuesto en este párrafo no excluirá la responsabilidad penal que, en su caso, corresponda por conductas de maltrato o crueldad realizadas con anterioridad a la entrega.
 
-###### Artículo 264 Octies.
-
 *ADICIONADO, G.O. 19 DE OCTUBRE DE 2026*
+
+###### Artículo 264 Octies.
 
 Además de las penas señaladas en este Capítulo, la autoridad jurisdiccional impondrá a la persona sentenciada:
 
@@ -3336,7 +3452,7 @@ IV. La pérdida de los derechos que correspondan a la persona sentenciada respec
 
 V. La reparación del daño, que se determinará conforme a las disposiciones generales de este Código en la materia y comprenderá, cuando proceda, el reembolso de los gastos veterinarios, de rehabilitación, resguardo y, en su caso, de disposición de los restos del animal, siempre que sean necesarios, razonables, documentados y causalmente relacionados con los hechos, efectivamente erogados por la persona propietaria o poseedora de buena fe, o por la institución, asociación protectora o persona que haya brindado refugio, atención o cuidado al animal.
 
-#### Capítulo II · ESTRAGOS
+#### CAPÍTULO II · ESTRAGOS
 
 ###### Artículo 265.
 
@@ -3356,17 +3472,17 @@ III. Si el delito tuviere como consecuencia la destrucción de un edificio habit
 
 Cuando los delitos señalados en el presente capítulo se cometan de manera culposa se sancionarán conforme a lo previsto para ello en este código.
 
-#### Capítulo III · INCITACIÓN A COMETER UN DELITO Y APOLOGÍA DE ÉSTE O DE ALGÚN VICIO
+#### CAPÍTULO III · INCITACIÓN A COMETER UN DELITO Y APOLOGÍA DE ÉSTE O DE ALGÚN VICIO
 
 ###### Artículo 268.
 
 A quien públicamente incite a cometer un delito o haga apología de éste o de un vicio, se le impondrán de uno a tres años de prisión y multa hasta de cuarenta días de salario.
 
-### Título XII · DELITOS CONTRA LA SEGURIDAD DE LOS MEDIOS DE TRANSPORTE Y DE LAS VÍAS DE COMUNICACIÓN
+### TÍTULO XII · DELITOS CONTRA LA SEGURIDAD DE LOS MEDIOS DE TRANSPORTE Y DE LAS VÍAS DE COMUNICACIÓN
 
-#### Capítulo I · CONTRA LA SEGURIDAD VIAL Y LOS MEDIOS DE TRANSPORTE
+#### CAPÍTULO I · CONTRA LA SEGURIDAD VIAL Y LOS MEDIOS DE TRANSPORTE
 
-###### Artículo 269.
+###### Articulo 269.
 
 A quien obstaculice una vía de comunicación estatal, rural o urbana, se le impondrán prisión de seis meses a cuatro años y multa hasta de ochenta días de salario.
 
@@ -3388,9 +3504,9 @@ A quien ponga en movimiento un vehículo de motor o de otra naturaleza, provocan
 
 A quien destruya, inutilice, quite o cambie un dispositivo o señal de seguridad de una vía de comunicación estatal, se le impondrán de seis meses a tres años de prisión y multa hasta de sesenta días de salario.
 
-###### Artículo 272 Bis.
-
 *ADICIONADO, G.O. 18 DE OCTUBRE DE 2010*
+
+###### Artículo 272 Bis.
 
 A quien promocione o realice un servicio de transporte público en cualquiera de las modalidades establecidas en la ley de la materia, sin contar con la concesión o el permiso respectivo expedido por la autoridad competente, se le impondrán de tres a nueve años de prisión y multa de cuatrocientos hasta seiscientos días de salario.
 
@@ -3400,7 +3516,7 @@ Las penas también le serán aplicadas al conductor de la unidad vehicular con l
 
 La autoridad que conozca de un hecho que pudiere constituir el delito descrito debe de inmediato hacerlo del conocimiento del Agente del Ministerio Público que corresponda para el ejercicio de sus funciones.
 
-#### Capítulo II · VIOLACIÓN DE CORRESPONDENCIA
+#### CAPÍTULO II · VIOLACIÓN DE CORRESPONDENCIA
 
 ###### Artículo 273.
 
@@ -3418,11 +3534,11 @@ No se impondrá sanción a quienes, ejerciendo la patria potestad o la tutela, a
 
 Toda correspondencia que bajo cubierta circule por las estafetas estará protegida en términos de este capítulo.
 
-#### Capítulo III · CONTRA LA SEGURIDAD DEL TRÁNSITO DE VEHÍCULOS
+#### CAPÍTULO III · CONTRA LA SEGURIDAD DEL TRÁNSITO DE VEHÍCULOS
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 02 DE NOVIEMBRE DE 2009*
 
 ###### Artículo 276.
-
-*REFORMADO PRIMER PÁRRAFO, G.O. 2 DE NOVIEMBRE DE 2009*
 
 Se impondrán de uno a tres años de prisión y multa de cien a quinientos días de salario, así como suspensión de derechos para conducir vehículos hasta por tres años a quien:
 
@@ -3432,21 +3548,21 @@ I. Conduzca un vehículo con temeridad y ponga en peligro la vida, la salud pers
 
 II. En estado de ebriedad con un nivel superior de 0.4 (cero punto cuatro) miligramos de alcohol en aire exhalado o 0.8 (cero punto ocho) gramos de alcohol en la sangre, o bajo el influjo de medicamentos sin prescripción médica, estupefacientes, psicotrópicos u otras sustancias tóxicas, maneje vehículos de motor.
 
-*REFORMADO, G.O. 2 DE NOVIEMBRE DE 2009*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 02 DE NOVIEMBRE DE 2009*
 
-Si este delito se comete por conductores de vehículos de transporte de pasajeros, turismo o carga, en cualquiera de sus modalidades, incluidos los de materiales, residuos, remanentes y desechos peligrosos, o de arrastre, independientemente del origen de la concesión o permiso para prestar el servicio, las sanciones serán de tres a nueve años de prisión, multa hasta de ochocientos días de salario y suspensión del derecho de conducir vehículos de motor hasta por otros siete años o privación definitiva del derecho de manejar, en caso de reincidencia.
+Si este delito se comete por conductores de vehículos de transporte de pasajeros, turismo o carga en cualquiera de las modalidades incluidos los de materiales, residuos, remanentes y desechos peligrosos, o de arrastre, independientemente del origen de la concesión o permiso para prestar el servicio, las sanciones serán de tres a nueve años de prisión, multa hasta de ochocientos días de salario y suspensión del derecho de conducir vehículos de motor hasta por otros siete años o privación definitiva del derecho de manejar, en caso de reincidencia.
 
 ###### Artículo 277.
 
 A quien con cualquier finalidad instale en un vehículo placas de circulación o autorización oficial para circular, que no le correspondan legalmente, o a sabiendas de esta circunstancia haga uso del mismo, se le impondrán de seis meses a tres años de prisión y multa hasta de ciento veinte días de salario.
 
-*ADICIONADO, G.O. 18 DE JULIO DE 2014*
+*ADICIONADO, SEGUNDO PÁRRAFO; G.O. 18 DE JULIO DE 2014*
 
 Sólo la autoridad de Transporte en el Estado y sus delegaciones regionales podrán autorizar temporalmente la circulación de vehículos, cumpliendo con lo dispuesto por la Ley de Tránsito y Transporte en el Estado de Veracruz de Ignacio de la Llave y su reglamento.
 
-### Título XIII · DELITOS DE FALSEDAD
+### TÍTULO XIII · DELITOS DE FALSEDAD
 
-#### Capítulo I · FALSIFICACIÓN DE LLAVES, SELLOS, MARCAS Y CONTRASEÑAS
+#### CAPÍTULO I · FALSIFICACIÓN DE LLAVES, SELLOS, MARCAS Y CONTRASEÑAS
 
 ###### Artículo 278.
 
@@ -3460,7 +3576,7 @@ III. Enajene o, a sabiendas, haga uso de llaves, sellos, contraseñas, marcas, e
 
 IV. Al que procurándose los objetos verdaderos antes mencionados para utilizarlos directamente o duplicándolos, haga uso indebido de ellos.
 
-#### Capítulo II · FALSIFICACIÓN DE DOCUMENTOS
+#### CAPÍTULO II · FALSIFICACIÓN DE DOCUMENTOS
 
 ###### Artículo 279.
 
@@ -3486,7 +3602,7 @@ IX. Siendo perito, altere de manera dolosa el contenido de un documento al tradu
 
 X. Imite, simule o altere de distinta manera a las anteriores, un documento verdadero.
 
-#### Capítulo III · FALSIFICACIÓN DE TÍTULOS Y CONTRA LA FE PÚBLICA
+#### CAPÍTULO III · FALSIFICACIÓN DE TÍTULOS Y CONTRA LA FE PÚBLICA
 
 ###### Artículo 280.
 
@@ -3518,23 +3634,25 @@ III. A quien para eximirse de una obligación impuesta por la ley utilice un cer
 
 Cuando alguno de los delitos previstos en este capítulo sea cometido por un servidor público, la pena de que se trate se aumentará hasta en una mitad, se le destituirá del empleo, cargo o comisión públicos e inhabilitará por otro tiempo igual al de la privativa de libertad.
 
-#### Capítulo IV · USO DE DOCUMENTO FALSO
+#### CAPÍTULO IV · USO DE DOCUMENTO FALSO
 
 ###### Artículo 283.
 
 A quien a sabiendas, en beneficio propio, de un tercero o para causar daño a otro, hiciere uso de un documento falso o alterado, se le impondrán de seis meses a cinco años de prisión y multa hasta de cien días de salario.
 
-#### Capítulo V · SUPLANTACIÓN DE IDENTIDAD
+*ADICIONADO, CON LOS ARTÍCULOS QUE LO INTEGRAN; 28 DE MAYO DE 2018*
 
-###### Artículo 283 Bis.
+#### CAPÍTULO V · Suplantación de Identidad
 
 *ADICIONADO, G.O. 28 DE MAYO DE 2018*
 
-Comete el delito de suplantación de identidad quien se atribuya por cualquier medio la identidad de otra persona, u otorgue su consentimiento para llevar a cabo la suplantación de su identidad, produciendo con ello un daño moral o patrimonial u obteniendo un lucro o un provecho indebido para sí o para otra persona. Este delito se sancionará con prisión de uno a ocho años y multa de mil a dos mil unidades de medida y actualización
+###### Artículo 283 bis.
+
+Comete el delito de suplantación de identidad quien se atribuya por cualquier medio la identidad de otra persona, u otorgue su consentimiento para llevar a cabo la suplantación de su identidad, produciendo con ello un daño moral o patrimonial u obteniendo un lucro o un provecho indebido para sí o para otra persona. Este delito se sancionará con prisión de uno a ocho años y multa de mil a dos mil unidades de medida y actualización.
+
+*ADICIONADO, G.O. 28 DE MAYO DE 2018*
 
 ###### Artículo 283 Ter.
-
-*ADICIONADO, G.O. 28 DE MAYO DE 2018*
 
 Serán equiparables al delito de suplantación de identidad y se impondrán las mismas penas previstas en el artículo que precede, las siguientes conductas:
 
@@ -3548,73 +3666,103 @@ IV. Al que porte o utilice para identificarse, un documento expedido por autorid
 
 V. Al que use claves bancarias o de banca electrónica, sin la autorización de su titular u obtenidas de forma ilegal, para obtener un beneficio propio o para algún tercero.
 
-### Título XIV · DELITOS CONTRA LA MORAL PÚBLICA
+### TÍTULO XIV · DELITOS CONTRA LA MORAL PÚBLICA
 
-#### Capítulo I · ULTRAJES A LA MORAL PÚBLICA
+#### CAPÍTULO I · ULTRAJES A LA MORAL PÚBLICA
 
 ###### Artículo 284.
 
 Se impondrán de seis meses a dos años de prisión y multa hasta de cincuenta días de salario a quien públicamente ejecute o haga ejecutar actos obscenos.
 
-#### Capítulo II · CORRUPCIÓN DE MENORES O INCAPACES
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
+
+#### CAPÍTULO II · CORRUPCIÓN DE MENORES O INCAPACES
+
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
 
 ###### Artículo 285.
 
-(DEROGADO, G.O. 1 DE DICIEMBRE DE 2015)
+Derogado.
+
+*DEROGADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 286.
 
-(DEROGADO, G.O. 2 DE ABRIL DE 2010)
+Derogado.
+
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
 
 ###### Artículo 287.
 
-(DEROGADO, G.O. 1 DE DICIEMBRE DE 2015)
+Derogado.
+
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
 
 ###### Artículo 288.
 
-(DEROGADO, G.O. 1 DE DICIEMBRE DE 2015)
+Derogado
+
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
 
 ###### Artículo 289.
 
-(DEROGADO, G.O. 1 DE DICIEMBRE DE 2015)
+Derogado.
 
-#### Capítulo III · PORNOGRAFÍA
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
+
+#### CAPÍTULO III · PORNOGRAFÍA
+
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
 
 ###### Artículo 290.
 
-(DEROGADO, G.O. 1 DE DICIEMBRE DE 2015)
+Derogado
+
+*DEROGADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 291.
 
-(DEROGADO, G.O. 2 DE ABRIL DE 2010)
+Derogado.
 
-#### Capítulo IV · LENOCINIO Y TRATA DE PERSONAS
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
+
+#### CAPÍTULO IV · LENOCINIO Y TRATA DE PERSONAS
+
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
 
 ###### Artículo 292.
 
-(DEROGADO, G.O. 1 DE DICIEMBRE DE 2015)
+Derogado.
+
+*DEROGADO, G.O. 05 DE NOVIEMBRE DE 2010*
 
 ###### Artículo 293.
 
-(DEROGADO, POR ARTÍCULO SEGUNDO TRANSITORIO DE LA LEY NÚMERO 875 PARA PREVENIR, ATENDER, COMBATIR, SANCIONAR Y ERRADICAR LA TRATA DE PERSONAS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, G.O. 5 DE NOVIEMBRE DE 2010)
+Derogado.
 
-#### Capítulo V · DISPOSICIONES COMUNES PARA LOS DELITOS DE ESTE TÍTULO
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
+
+#### CAPÍTULO V · DISPOSICIONES COMUNES PARA LOS DELITOS DE ESTE TÍTULO
+
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
 
 ###### Artículo 294.
 
-(DEROGADO, G.O. 1 DE DICIEMBRE DE 2015)
+Derogado
+
+*DEROGADO, G.O. 1 DE DICIEMBRE DE 2015*
 
 ###### Artículo 295.
 
-(DEROGADO, G.O. 1 DE DICIEMBRE DE 2015)
+Derogado
 
 ###### Artículo 296.
 
 Si el sujeto activo se valiere de su función pública, profesión u oficio, además de las penas previstas, se le suspenderá del ejercicio de estos y, en su caso, se le destituirá e inhabilitará para desempeñar empleo, cargo o comisión públicos por un tiempo de tres a diez años.
 
-### Título XV · DELITOS EN MATERIA DE INHUMACIONES Y EXHUMACIONES
+### TÍTULO XV · DELITOS EN MATERIA DE INHUMACIONES Y EXHUMACIONES
 
-#### Capítulo I · VIOLACIÓN DE LAS LEYES SOBRE INHUMACIONES Y EXHUMACIONES
+#### CAPÍTULO I · VIOLACIÓN DE LAS LEYES SOBRE INHUMACIONES Y EXHUMACIONES
 
 ###### Artículo 297.
 
@@ -3626,11 +3774,11 @@ II. Exhume un cadáver o un feto o parte de ellos; o
 
 III. Sustraiga o esparza las cenizas de un cadáver o restos humanos.
 
-#### Capítulo II · CONTRA EL RESPETO A LOS MUERTOS
-
-###### Artículo 298.
+#### CAPÍTULO II · CONTRA EL RESPETO A LOS MUERTOS
 
 *REFORMADO, G.O. 3 DE JUNIO DE 2019*
+
+###### Artículo 298.
 
 Se impondrán prisión de uno a cinco años y multa hasta de cien Unidades de Medida y Actualización a quien:
 
@@ -3644,9 +3792,9 @@ IV. Fotografíe, video grabe o difunda imágenes de un cadáver o restos humanos
 
 En el caso previsto en la fracción IV, si quien comete este delito es servidor público o ejerce una profesión y utiliza los medios o circunstancias derivadas de ello y tiene bajo su custodia o resguardo un cadáver o restos humanos, las penas se incrementarán en una tercera parte.
 
-### Título XVI · DELITOS CONTRA LA SEGURIDAD DEL ESTADO
+### TÍTULO XVI · DELITOS CONTRA LA SEGURIDAD DEL ESTADO
 
-#### Capítulo I · CONSPIRACIÓN
+#### CAPÍTULO I · CONSPIRACIÓN
 
 ###### Artículo 299.
 
@@ -3660,7 +3808,7 @@ La pena privativa de libertad se aumentará en una mitad para quienes organizan,
 
 A quien contrate, organice, instruya, entrene o equipe a personas en tácticas, técnicas o procedimientos militares para el desarrollo de actividades terroristas, de escuadrones de la muerte o grupos de justicia privada, se le impondrán de siete a veinte años de prisión y multa hasta de seiscientos días de salario.
 
-#### Capítulo II · REBELIÓN
+#### CAPÍTULO II · REBELIÓN
 
 ###### Artículo 301.
 
@@ -3672,7 +3820,7 @@ II. Impedir la integración de las instituciones estatales o su funcionamiento; 
 
 III. Separar o impedir el desempeño de su cargo a algún servidor público estatal o municipal.
 
-*REFORMADO, G.O. 24 DE AGOSTO DE 2004*
+*REFORMADO, ÚLTIMO PÁRRAFO; G.O. 24 DE AGOSTO DE 2004*
 
 A los extranjeros que cometan este delito se les impondrá de uno a veinte años de prisión y multa hasta de quinientos días de salario.
 
@@ -3704,9 +3852,9 @@ A quienes violen la inmunidad de un parlamentario o de un salvoconducto se les i
 
 A quienes violen los deberes de humanidad respecto de prisioneros, rehenes de guerra o lesionados, se les impondrán de seis meses a cinco años de prisión y multa hasta de ochenta días de salario.
 
-###### Artículo 306.
-
 *REFORMADO, G.O. 24 DE AGOSTO DE 2004*
+
+###### Artículo 306.
 
 A los servidores públicos o a los rebeldes que dieren muerte a los prisioneros después de un combate se les impondrán de diez a setenta años de prisión y multa hasta de ciento cincuenta días de salario.
 
@@ -3718,7 +3866,7 @@ Los rebeldes no serán responsables de las muertes o de las lesiones inferidas e
 
 No se aplicará sanción a los rebeldes que depongan las armas antes de ser tomados prisioneros.
 
-#### Capítulo III · SEDICIÓN
+#### CAPÍTULO III · SEDICIÓN
 
 ###### Artículo 309.
 
@@ -3732,13 +3880,13 @@ III. Abolir o reformar la Constitución Política del Estado o las instituciones
 
 IV. Separar o impedir el desempeño de su cargo a algún servidor público, estatal o municipal.
 
-#### Capítulo IV · MOTÍN
+#### CAPÍTULO IV · MOTÍN
 
 ###### Artículo 310.
 
 A quienes, para hacer uso de un derecho o pretextando su ejercicio o para evitar el cumplimiento de una ley, se reúnan tumultuariamente y perturben el orden público, con empleo de violencia en las personas o sobre las cosas o amenacen a la autoridad para obligarla a tomar alguna determinación, se les impondrán de seis meses a tres años de prisión, multa hasta de cuarenta días de salario y suspensión de derechos políticos hasta por dos años.
 
-#### Capítulo V · TERRORISMO
+#### CAPÍTULO V · TERRORISMO
 
 ###### Artículo 311.
 
@@ -3746,9 +3894,9 @@ A quien utilizando explosivos, substancias tóxicas, armas de fuego o por incend
 
 A quien, conociendo las actividades de un terrorista y su identidad, no lo haga saber a las autoridades se le impondrán de uno a nueve años de prisión y multa hasta de ciento cincuenta días de salario.
 
-###### Artículo 312.
-
 *REFORMADO, G.O. 24 DE AGOSTO DE 2004*
+
+###### Artículo 312.
 
 A quien administre dinero o bienes relacionados con terroristas se le impondrán de cinco a veinticinco años de prisión y multa de hasta seiscientos días de salario.
 
@@ -3756,7 +3904,7 @@ A quien administre dinero o bienes relacionados con terroristas se le impondrán
 
 Se considera terrorista y se sancionará como tal a quien haga señales, dé voces de alarma o provoque estruendos por los medios idóneos, simulando la posible existencia de alguno de los actos considerados por el delito de terrorismo, con el fin de suscitar tumultos, desórdenes, alarma o zozobra aun cuando éstos no se produzcan.
 
-#### Capítulo VI · SABOTAJE
+#### CAPÍTULO VI · SABOTAJE
 
 ###### Artículo 314.
 
@@ -3768,9 +3916,13 @@ II. Elementos fundamentales de instituciones de docencia o investigación; o
 
 III. Recursos esenciales que el Estado destine para el mantenimiento del orden público.
 
-### Título XVII · DELITOS POR HECHOS DE CORRUPCIÓN
+### TÍTULO XVII
 
-#### Capítulo I · EJERCICIO INDEBIDO O ABANDONO DEL SERVICIO PÚBLICO
+*REFORMADA SU DENOMINACIÓN, G.O. 21 DE DICIEMBRE DE 2017*
+
+DELITOS POR HECHOS DE CORRUPCIÓN
+
+#### CAPÍTULO I · EJERCICIO INDEBIDO O ABANDONO DEL SERVICIO PÚBLICO
 
 ###### Artículo 315.
 
@@ -3794,7 +3946,7 @@ V. Por sí o por interpósita persona, cuando legalmente le sean requeridos, rin
 
 VI. Teniendo obligación por razones de su empleo, cargo o comisión, de custodiar, vigilar, proteger o dar seguridad a personas, lugares, instalaciones u objetos, incumpliendo su deber, en cualquier forma propicie daño a las personas, o a los lugares, instalaciones u objetos, o pérdida o sustracción de objetos que se encuentren bajo su cuidado.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
+*REFORMADO, ULTIMO PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
 Al responsable del delito previsto en este artículo se le impondrán de dos a siete años de prisión y multa de cincuenta a doscientas Unidades de Medida y Actualización.
 
@@ -3802,15 +3954,15 @@ Al responsable del delito previsto en este artículo se le impondrán de dos a s
 
 Se impondrán las mismas sanciones que señala el artículo anterior al servidor público que, sin presentar renuncia o sin causa justificada, con perjuicio del servicio, abandone el empleo, cargo o comisión para el que fue nombrado.
 
-#### Capítulo II · ABUSO DE AUTORIDAD
+#### CAPÍTULO II · ABUSO DE AUTORIDAD
 
 ###### Artículo 317.
 
 Se impondrán de dos a ocho años de prisión y multa hasta de doscientos días de salario al servidor público que ilegalmente ordene o ejecute un acto o inicie un procedimiento, en beneficio propio o ajeno o en perjuicio de alguien.
 
-###### Artículo 318.
+*REFORMADO, PRIMER PÁRRAFO; G.O. 21 DE DICIEMBRE DE 2017*
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 21 DE DICIEMBRE DE 2017*
+###### Artículo 318.
 
 Se impondrán de tres a doce años de prisión y multa de doscientas hasta setecientas Unidades de Medidas y Actualización, al servidor público que:
 
@@ -3830,13 +3982,13 @@ VI. Realice inversiones, enajenaciones, adquisiciones o cualquier otro acto que 
 
 VII. Para impedir la ejecución de una ley, decreto o reglamento, el cobro de un impuesto o el cumplimiento de una resolución judicial, pida auxilio a la fuerza pública o la emplee con ese objeto;
 
-*NOTA: EL 8 DE OCTUBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 15/2018 Y SU ACUMULADA 17/2018, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN VIII DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 1 DE ENERO DE 2018, FECHA EN QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 379, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
 *ADICIONADA, G.O. 21 DE DICIEMBRE DE 2017*
 
-VIII. EJERCIENDO SUS FUNCIONES O CON MOTIVO DE ELLAS COMETIERA VIOLENCIA, VEJACIONES, TRATOS CRUELES, INHUMANOS, DEGRADANTES O INSULTOS A PERSONA ALGUNA.
+(DECLARADA INVALIDA POR SENTENCIA DE SCJN)\*
 
-ESTE DELITO SE AGRAVARÁ CUANDO EL SUJETO PASIVO SE TRATEN (SIC) MENORES DE EDAD, PERSONAS DE LA TERCERA EDAD, MUJERES EN CUALQUIER ETAPA DEL EMBARAZO, POR ORIGEN ÉTNICO O NACIONAL O CUENTE CON ALGUNA DISCAPACIDAD FÍSICA;
+VIII. Ejerciendo sus funciones o con motivo de ellas cometiera violencia, vejaciones, tratos crueles, inhumanos, degradantes o insultos a persona alguna.\*
+
+Este delito se agravará cuando el sujeto pasivo se traten menores de edad, personas de la tercera edad, mujeres en cualquier etapa del embarazo, por origen étnico o nacional o cuente con alguna discapacidad física;
 
 *ADICIONADA, G.O. 21 DE DICIEMBRE DE 2017*
 
@@ -3874,11 +4026,11 @@ XVI. Autorice o contrate a quien se encuentre inhabilitado por resolución firme
 
 XVII. Otorgue cualquier identificación en que se acredite como servidor público a cualquier persona que realmente no desempeñe el empleo, cargo o comisión a que se haga referencia en dicha identificación;
 
-*NOTA: EL 8 DE OCTUBRE DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS QUINTO Y SEXTO, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 15/2018 Y SU ACUMULADA 17/2018, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN XVIII DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 1 DE ENERO DE 2018, FECHA EN QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 379, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
-
 *ADICIONADA, G.O. 21 DE DICIEMBRE DE 2017*
 
-XVIII. OBLIGUE AL INCULPADO A DECLARAR, USANDO LA INCOMUNICACIÓN, LA INTIMIDACIÓN, LA TORTURA O TRATOS CRUELES, INHUMANOS O DEGRADANTES;
+(DECLARADA INVALIDA POR SENTENCIA DE LA SCJN)
+
+XVIII. Obligue al inculpado a declarar, usando la incomunicación, la intimidación, la tortura o tratos crueles, inhumanos o degradantes;\*
 
 *ADICIONADA, G.O. 21 DE DICIEMBRE DE 2017*
 
@@ -3888,21 +4040,33 @@ XIX. Impida la ejecución de las sanciones de privación de la libertad; y
 
 XX. Omita el registro de la detención correspondiente o dilate injustificadamente poner al detenido a disposición de la autoridad correspondiente.
 
-#### Capítulo II BIS · SIMULACIÓN DE REINTEGRO DE RECURSOS
+*Nota de Editor: El Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez del artículo 318 fracciones VIII y XVIII del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave,*
 
-###### Artículo 318 Bis.
+reformados y adicionados mediante Decreto número 379, publicado en la Gaceta Oficial de dicha entidad federativa el 21 de noviembre de 2017; mediante Sentencia de Acción de Inconstitucionalidad número 15/2018 y acumulada 17/2018, notificada al Poder Legislativo del Estado de Veracruz de Ignacio de la Llave el 9 de octubre de 2019 para los efectos del resolutivo cuarto de la Sentencia. (Ver parte final de este documento en la sección de registro de reformas y modificaciones.)
+
+*ADICIONADO, CAPITULO II BIS; G.O. 18 DE JULIO DE 2014*
+
+#### CAPÍTULO II BIS
+
+*ADICIONADO; G.O. 21 DE DICIEMBRE DE 2017*
+
+SIMULACIÓN DE REINTEGRO DE RECURSOS
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
+###### Artículo 318 Bis.
+
 Se impondrán de cinco a quince años de prisión y multa de quinientas a mil Unidades de Medida y Actualización, y prohibición para desempeñar cargo, empleo o comisión públicos, tomando en consideración el monto de la simulación ocurrida, al servidor o ex servidor público que ordene, autorice o realice el reintegro de recursos públicos a las cuentas bancarias aperturadas para el depósito de recursos financieros de carácter federal, estatal o municipal que le sean asignados al ente público, con la finalidad de resarcir el patrimonio público o solventar las observaciones que hayan sido determinadas por la Auditoría Superior, el Órgano de Fiscalización Superior del Estado, la Contraloría o cualquier otra autoridad que lo hubiere ordenado, y posteriormente los asigne o desvíe nuevamente a un fin distinto al que originalmente estaban reservados o destinados por disposición de ley.
 
-#### Capítulo II TER · DESAPARICIÓN FORZADA DE PERSONAS
+(G.O. 27 DE SEPTIEMBRE DE 2018)
+
+#### CAPÍTULO II TER · \*
+
+DESAPARICIÓN FORZADA DE PERSONAS
+
+*REFORMADA SU NUMERACIÓN, G.O. 21 DE DICIEMBRE DE 2017*
 
 ###### Artículo 318 Ter.
-
-*[N. DE E. VÉASE DECRETO NÚMERO 762, G.O. 27 DE SEPTIEMBRE DE 2018]*
-
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Comete el delito de desaparición forzada de persona el servidor público que realice, ordene, autorice, consienta, tolere, apoye o conozca de la detención o privación de la libertad de una persona y además incurra en una o más de las siguientes hipótesis:
 
@@ -3916,11 +4080,9 @@ IV. Se niegue a informar sobre cualquier dato que tenga sobre la detención, la 
 
 V. Dolosamente proporcione información falsa o rinda informes falsos sobre la detención, la privación de libertad o el paradero de la víctima. Al servidor público que cometa el delito de desaparición forzada de persona, se le impondrá una pena de diez a treinta años de prisión y multa de mil a cuatro mil días de salario, además de la inhabilitación definitiva para ejercer la función pública.
 
+*REFORMADA SU NUMERACIÓN, G.O. 21 DE DICIEMBRE DE 2017*
+
 ###### Artículo 318 Quater.
-
-*[N. DE E. VÉASE DECRETO NÚMERO 762, G.O. 27 DE SEPTIEMBRE DE 2018]*
-
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Será igualmente considerado como sujeto activo del delito de desaparición forzada de persona, el particular que:
 
@@ -3928,19 +4090,15 @@ I. Con la autorización, apoyo, tolerancia, o aquiescencia de algún servidor p�
 
 II. Intervenga con cualquier grado de autoría o participación en la comisión de alguna de las hipótesis descritas en el artículo anterior. Al particular que cometa el delito de desaparición forzada de persona, se le impondrá una pena de diez a veinticinco años de prisión y multa de quinientos a dos mil días de salario.
 
+*REFORMADA SU NUMERACIÓN, G.O. 21 DE DICIEMBRE DE 2017*
+
 ###### Artículo 318 Quinquies.
-
-*[N. DE E. VÉASE DECRETO NÚMERO 762, G.O. 27 DE SEPTIEMBRE DE 2018]*
-
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Se equipara al delito de desaparición forzada de persona el omitir entregar a su familia o a la autoridad a una persona, viva o muerta, que haya nacido durante la privación de libertad de una mujer víctima de desaparición forzada de persona y se sancionará conforme a lo dispuesto en los dos artículos anteriores.
 
-###### Artículo 318 Sexies.
+*REFORMADA SU NUMERACIÓN, G.O. 21 DE DICIEMBRE DE 2017*
 
-*[N. DE E. VÉASE DECRETO NÚMERO 762, G.O. 27 DE SEPTIEMBRE DE 2018]*
-
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
+###### Artículo 318. Sexies.
 
 Se sancionará, a quien sin ser autor o partícipe, incurra en alguna de las conductas relacionadas con este delito, conforme a lo siguiente:
 
@@ -3952,11 +4110,9 @@ III. No evite la comisión de este delito, pudiendo hacerlo sin riesgo propio o 
 
 IV. Teniendo conocimiento del destino final de una persona nacida de una mujer víctima de desaparición forzada de persona, no proporcione la información a la autoridad competente, con pena de tres a seis años de prisión y multa de cien a trescientos días de salario. Si fuere servidor público, se sancionará además con inhabilitación definitiva e inconmutable para ejercer la función pública.
 
+*REFORMADA SU NUMERACIÓN, G.O. 21 DE DICIEMBRE DE 2017*
+
 ###### Artículo 318 Septies.
-
-*[N. DE E. VÉASE DECRETO NÚMERO 762, G.O. 27 DE SEPTIEMBRE DE 2018]*
-
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Serán atenuantes punitivas y reducirán la pena hasta en una mitad, las siguientes:
 
@@ -3964,11 +4120,9 @@ I. Que la víctima fuere liberada espontáneamente durante los cinco días sigui
 
 II. Que quien hubiere intervenido con cualquier grado de participación en la comisión del delito, o quien no lo hubiere evitado pudiendo hacerlo, proporcione información que conduzca a la libertad de la víctima.
 
+*REFORMADA SU NUMERACIÓN, G.O. 21 DE DICIEMBRE DE 2017*
+
 ###### Artículo 318 Octies.
-
-*[N. DE E. VÉASE DECRETO NÚMERO 762, G.O. 27 DE SEPTIEMBRE DE 2018]*
-
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Serán atenuantes punitivas y reducirán la pena hasta en un tercio, las siguientes:
 
@@ -3976,11 +4130,9 @@ I. Que el autor o partícipe proporcione información que conduzca a dar con el 
 
 II. Que el autor material del delito proporcione información relativa a la responsabilidad y paradero del autor intelectual y se logre la ubicación o captura de éste.
 
+*REFORMADA SU NUMERACIÓN, G.O. 21 DE DICIEMBRE DE 2017*
+
 ###### Artículo 318 Nonies.
-
-*[N. DE E. VÉASE DECRETO NÚMERO 762, G.O. 27 DE SEPTIEMBRE DE 2018]*
-
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 Serán agravantes punitivas y aumentarán la pena hasta en una mitad más, las siguientes:
 
@@ -4010,13 +4162,15 @@ e) Tener más de sesenta años de edad o menos de dieciocho; y
 
 f) Su condición migratoria, aislamiento social, cultural o lingüístico.
 
-#### Capítulo III · INCUMPLIMIENTO DEL DEBER LEGAL
+Nota de Editor. Este Capítulo fue Derogado por el Decreto 678 publicado en la Gaceta Oficial de fecha 4 de septiembre de 2018; Abrogado posteriormente por el Decreto 762 publicado en la Gaceta Oficial del Estado el 27 de septiembre de 2018 y de conformidad con su artículo segundo, las disposiciones abrogadas continuarán aplicándose en aquellos procedimientos iniciados antes de la entrada en vigor de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas; igualmente, en aquellos casos en que la continuidad de la conducta delictiva hubiera cesado antes de la entrada en vigor de dicho ordenamiento y en los procesos en etapa de ejecución anteriores a este inicio de vigencia, siempre que no se realice la traslación del tipo penal, conforme a la Ley General citada. (Ver al final de este documento en la sección de registro de reformas y modificaciones, las fichas de reforma No. 92 y 95)
+
+#### CAPÍTULO III · INCUMPLIMIENTO DEL DEBER LEGAL
 
 ###### Artículo 319.
 
 Se impondrán de uno a ocho años de prisión y multa hasta de doscientos días de salario al servidor público que deje de cumplir con los deberes inherentes a su empleo, cargo o comisión en perjuicio de los derechos de un tercero o en beneficio propio o ajeno.
 
-*REFORMADO, G.O. 15 DE AGOSTO DE 2017*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 15 DE AGOSTO DE 2017*
 
 A los servidores públicos que retarden u obstaculicen la prevención, investigación, sanción y reparación, de los delitos contra la familia y violencia de género, mediando discriminación o que incurran en acciones u omisiones que tengan como consecuencia la perpetuación de las condiciones que faciliten la comisión de estos delitos, se les impondrán de cinco a quince años de prisión e inhabilitación para el ejercicio de empleos, cargos o comisiones hasta por el mismo tiempo.
 
@@ -4028,19 +4182,19 @@ I. Por razón de su empleo, cargo o comisión tenga conocimiento de que existe i
 
 II. Al concluir el empleo, cargo o comisión no entregue a la persona autorizada para recibir los bienes, documentación, archivos, expedientes y todo lo que haya estado bajo su responsabilidad.
 
-#### Capítulo IV · COALICIÓN
+#### CAPÍTULO IV · COALICIÓN
+
+*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
 
 ###### Artículo 321.
 
-*REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
-
 Se impondrán prisión de uno a siete años y multa de cien a trescientas Unidades de Medida y Actualización, a los servidores públicos que se unan para tomar medidas contrarias a una ley, reglamento o disposición de carácter general, para impedir su ejecución o para hacer dimisión de sus puestos con el fin de impedir o suspender la función pública, en cualquiera de sus niveles de gobierno.
 
-#### Capítulo V · COHECHO
-
-###### Artículo 322.
+#### CAPÍTULO V · COHECHO
 
 *REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
+
+###### Artículo 322.
 
 Cometen el delito de cohecho:
 
@@ -4064,23 +4218,23 @@ Cuando la cantidad o el valor de la dádiva, los bienes, promesa o prestación e
 
 En ningún caso se devolverá a los responsables del delito de cohecho, el dinero o dádivas entregadas, las mismas se aplicarán en beneficio del Estado.
 
-#### Capítulo V BIS · USO ILÍCITO DE ATRIBUCIONES Y FACULTADES
+*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
 
-###### Artículo 322 Bis.
+#### CAPÍTULO V BIS · USO ILÍCITO DE ATRIBUCIONES Y FACULTADES
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
+
+###### Artículo 322 Bis.
 
 Comete el delito de uso ilícito de atribuciones y facultades el servidor público que:
 
 I. Niegue el otorgamiento o contratación de las operaciones a que hacen referencia las fracciones II, III y IV del artículo 318 de este Código, existiendo todos los requisitos establecidos en la normatividad aplicable para su autorización; y
 
-II. Siendo responsable de administrar y verificar directamente el cumplimiento de los términos de una concesión, permiso, asignación o contrato, omita cumplir con dicha obligación.
-
-Al que cometa el delito a que se refiere el presente artículo, se le impondrán de seis a doce años de prisión y multa de cien a trescientas Unidades de Medida y Actualización.
-
-###### Artículo 322 Ter.
+II. Siendo responsable de administrar y verificar directamente el cumplimiento de los términos de una concesión, permiso, asignación o contrato, omita cumplir con dicha obligación. Al que cometa el delito a que se refiere el presente artículo, se le impondrán de seis a doce años de prisión y multa de cien a trescientas Unidades de Medida y Actualización.
 
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
+
+###### Artículo 322 Ter.
 
 Toda persona que solicite o promueva la realización, el otorgamiento o la contratación indebida de las operaciones, a que hace referencia la fracción anterior, o sea parte en las mismas.
 
@@ -4088,9 +4242,9 @@ Se impondrán las mismas sanciones previstas a cualquier persona que a sabiendas
 
 Al que cometa el delito a que se refiere el presente artículo, se le impondrán de cuatro a ocho años de prisión y multa de cien a trescientas Unidades de Medida y Actualización.
 
-###### Artículo 322 Quater.
-
 *ADICIONADO, G.O. 21 DE DICIEMBRE DE 2017*
+
+###### Artículo 322 Quater.
 
 Al particular que, en su carácter de contratista, permisionario, asignatario, titular de una concesión de prestación de servicio público de explotación, aprovechamiento o uso de bienes del dominio del Estado, con la finalidad de obtener un beneficio para sí o para un tercero:
 
@@ -4100,13 +4254,13 @@ II. Cuando estando legalmente obligado a entregar a una autoridad información s
 
 Al que cometa el delito a que se refiere el presente artículo, se le impondrán de ocho a quince años de prisión y multa de doscientas a quinientas Unidades de Medida y Actualización.
 
-#### Capítulo VI · PECULADO
+#### CAPÍTULO VI · PECULADO
 
 ###### Artículo 323.
 
 Se impondrán de cuatro a quince años de prisión y multa hasta de seiscientos días de salario al servidor público que, en provecho propio o ajeno, utilice o disponga de dinero, valores o cualquier otro bien que hubiere recibido en administración, depósito o por otra causa en razón de su cargo.
 
-*ADICIONADO, G.O. 21 DE DICIEMBRE DE 2012*
+*ADICIONADO, SEGUNDO PÁRRAFO; G.O 21 DE DICIEMBRE DE 2012*
 
 En lo relativo al delito de peculado fiscal, éste se encuentra tipificado en la ley especial, por lo que cuando se trate de este delito se deberá atender a lo establecido en el Código Financiero para el Estado de Veracruz de Ignacio de la Llave.
 
@@ -4118,7 +4272,7 @@ I. El servidor público que a título personal e indebidamente utilice fondos p�
 
 II. Cualquier persona que sin tener el carácter de servidor público, estando obligado legalmente a la custodia, administración o aplicación de recursos públicos estatales o municipales, los distraiga de su objeto para usos propios o ajenos o les dé una aplicación distinta a la que se les destinó.
 
-#### Capítulo VII · EXACCIÓN ILEGAL
+#### CAPÍTULO VII · EXACCIÓN ILEGAL
 
 ###### Artículo 325.
 
@@ -4128,7 +4282,7 @@ I. Cuando las prestaciones indebidas no excedan del equivalente de quinientas ve
 
 II. Si su equivalente excediera de quinientas veces el salario, se impondrán de dos a diez años de prisión y multa de trescientos a quinientos días de salario.
 
-#### Capítulo VIII · INTIMIDACIÓN
+#### CAPÍTULO VIII · INTIMIDACIÓN
 
 ###### Artículo 326.
 
@@ -4138,11 +4292,11 @@ I. Por sí o por interpósita persona, utilizando la violencia física o moral, 
 
 II. Realice una conducta ilícita u omita una lícita que lesione los intereses del denunciante, querellante o informante o de algún tercero interesado.
 
-#### Capítulo IX · TRÁFICO DE INFLUENCIA
-
-###### Artículo 327.
+#### CAPÍTULO IX · TRÁFICO DE INFLUENCIA
 
 *REFORMADO, G.O. 21 DE DICIEMBRE DE 2017*
+
+###### Artículo 327.
 
 Comete el delito de tráfico de influencia:
 
@@ -4156,7 +4310,7 @@ IV. Al particular que, sin estar autorizado para ello, intervenga ante los servi
 
 Se impondrán de ocho a quince años de prisión y multa de cien a trescientas Unidades de Medida y Actualización.
 
-#### Capítulo X · ENRIQUECIMIENTO ILÍCITO
+#### CAPÍTULO X · ENRIQUECIMIENTO ILÍCITO
 
 ###### Artículo 328.
 
@@ -4166,13 +4320,13 @@ Se aplicará la misma sanción a quien haga figurar como suyos bienes que el ser
 
 Además de las sanciones establecidas en este artículo, se decomisarán en beneficio del Estado aquellos bienes cuya procedencia no logre justificarse de acuerdo con la ley en materia de responsabilidades de los servidores públicos del Estado.
 
-#### Capítulo XI · DESOBEDIENCIA Y RESISTENCIA DE PARTICULARES
+#### CAPÍTULO XI · DESOBEDIENCIA Y RESISTENCIA DE PARTICULARES
 
 ###### Artículo 329.
 
 Se impondrán de seis meses a un año de prisión y multa hasta de veinte días de salario a quien rehúse prestar un servicio de interés público a que la ley lo obligue o desobedezca un mandato legítimo de autoridad.
 
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
+*ADICIONADO; G.O. 29 DE AGOSTO DE 2011*
 
 También comete este delito, quien desobedezca una medida precautoria, o medida u orden de protección dictada por el Ministerio Público o por una autoridad judicial.
 
@@ -4180,49 +4334,49 @@ Cuando la ley autorice el empleo de medios de apremio, el delito sólo se consum
 
 Se aplicarán de seis meses a dos años de prisión y multa hasta de cuarenta días de salario a quien impida que la autoridad ejerza sus funciones o resista el cumplimiento de una orden cuya ejecución se lleve a cabo en forma legal. De emplearse violencia física o moral, la sanción se agravará hasta en un año.
 
-ADICIONADO, G.O. 7 DE MAYO DE 2020)
+*ADICIONADO, CUARTO PÁRRAFO; G.O. 7 DE MAYO DE 2020*
 
 Comete de igual forma el delito de desobediencia y resistencia de particulares y se aplicará la sanción prevista en el párrafo que antecede, a quien tenga o detente la guarda y custodia de hecho o por derecho, de un niño, niña o adolescente, que se niegue a presentarlo sin causa justificada ante el Juez que lo ordene, en las audiencias que se requiera su presencia.
 
-#### Capítulo XII · QUEBRANTAMIENTO DE SELLOS
+#### CAPÍTULO XII · QUEBRANTAMIENTO DE SELLOS
 
 ###### Artículo 330.
 
 Se impondrán de seis meses a dos años de prisión y multa hasta de cuarenta días de salario a quien quebrante los sellos que se fijen por orden de autoridad competente.
 
-#### Capítulo XIII · ULTRAJES A LA AUTORIDAD
+#### CAPÍTULO XIII · ULTRAJES A LA AUTORIDAD
 
-###### Artículo 331.
-
-*NOTA: EL 1 DE MARZO DE 2022 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SÉPTIMO, OCTAVO Y DÉCIMO, ASÍ COMO EN EL RESOLUTIVO QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 59/2021 Y SU ACUMULADA 66/2021, DECLARÓ LA INVALIDEZ DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE MARZO DE 2021, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 848, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+(DECLARADO INVALIDO POR SENTENCIA DE LA SCJN\*)
 
 *REFORMADO, G.O. 11 DE MARZO DE 2021*
 
-SE IMPONDRÁN DE SEIS MESES A DOS AÑOS DE PRISIÓN Y MULTA DE DIEZ A CUARENTA VECES EL VALOR DE LA UNIDAD DE MEDIDA Y ACTUALIZACIÓN DIARIA, A QUIEN AMENACE O AGREDA A UN SERVIDOR PÚBLICO EN EL MOMENTO DE EJERCER SUS FUNCIONES O CON MOTIVO DE ELLAS.
+###### Artículo 331.
 
-*NOTA: EL 1 DE MARZO DE 2022 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SÉPTIMO, OCTAVO Y DÉCIMO, ASÍ COMO EN EL RESOLUTIVO QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 59/2021 Y SU ACUMULADA 66/2021, DECLARÓ LA INVALIDEZ DEL PÁRRAFO SEGUNDO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE MARZO DE 2021, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 848, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+Se impondrán de seis meses a dos años de prisión y multa de diez a cuarenta veces el valor de la unidad de medida y actualización diaria, a quien amenace o agreda a un servidor público en el momento de ejercer sus funciones o con motivo de ellas.
 
-SE LE APLICARÁ AL RESPONSABLE DE ESTE DELITO, ADEMÁS DE LAS SANCIONES ANTERIORES, DE CINCO A SIETE AÑOS DE PRISIÓN, CUANDO SE ACTUALICEN CUALQUIERA DE LOS SUPUESTOS SIGUIENTES:
+Se le aplicará al responsable de este delito, además de las sanciones anteriores, de cinco a siete años de prisión, cuando se actualicen cualquiera de los supuestos siguientes:
 
-*NOTA: EL 1 DE MARZO DE 2022 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SÉPTIMO, OCTAVO Y DÉCIMO, ASÍ COMO EN EL RESOLUTIVO QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 59/2021 Y SU ACUMULADA 66/2021, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN I DEL PÁRRAFO SEGUNDO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE MARZO DE 2021, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 848, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+I. Se realice por una o más personas armadas o portando instrumentos peligrosos;
 
-I. SE REALICE POR UNA O MÁS PERSONAS ARMADAS O PORTANDO INSTRUMENTOS PELIGROSOS;
+*DEROGADA, G.O. 28 DE FEBRERO DE 2022*
 
-II. (DEROGADA, G.O. 28 DE FEBRERO DE 2022)
+II. Se deroga;
 
-*NOTA: EL 1 DE MARZO DE 2022 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SÉPTIMO, OCTAVO Y DÉCIMO, ASÍ COMO EN EL RESOLUTIVO QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 59/2021 Y SU ACUMULADA 66/2021, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN III DEL PÁRRAFO SEGUNDO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE MARZO DE 2021, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 848, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+III. Que el sujeto activo manifieste ser miembro de una pandilla, asociación delictuosa o de la delincuencia organizada, real o ficticia o que por cualquier medio manifieste la intervención de estos grupos en la comisión del delito; o
 
-III. QUE EL SUJETO ACTIVO MANIFIESTE SER MIEMBRO DE UNA PANDILLA, ASOCIACIÓN DELICTUOSA O DE LA DELINCUENCIA ORGANIZADA, REAL O FICTICIA O QUE POR CUALQUIER MEDIO MANIFIESTE LA INTERVENCIÓN DE ESTOS GRUPOS EN LA COMISIÓN DEL DELITO; O
+*DEROGADA, G.O. 28 DE FEBRERO DE 2022*
 
-IV. (DEROGADA, G.O. 28 DE FEBRERO DE 2022)
+IV. Se deroga.
 
-###### Artículo 331 Bis.
+Nota de Editor: El Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez del artículo 331 del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, reformado mediante Decreto número 848, publicado en la Gaceta Oficial de dicha entidad federativa el 11 de marzo de 2021, mediante Sentencia de Acción de Inconstitucionalidad número 59/2021 y acumulada 66/2021, misma que fue notificada al Poder Legislativo del Estado de Veracruz de Ignacio de la Llave el 2 de marzo de 2022, ello para los efectos del resolutivo Quinto de dicha Sentencia. (para mayores datos ver la parte final de este documento, en la sección de registro de reformas y modificaciones, las anotaciones en la ficha 108).
 
 *ADICIONADO, G.O. 3 DE JULIO DE 2020*
 
+###### Artículo 331 Bis.
+
 A quien amenace o agreda a personal de las instituciones de seguridad pública, de las fuerzas armadas, de tránsito y vialidad o de protección civil, que se encuentren en el ejercicio de sus funciones durante emergencias sanitarias o catástrofes o con motivo de éstas, se le impondrá pena de uno a cuatro años de prisión y multa de treinta a doscientas veces el valor diario de la Unidad de Medida y Actualización.
 
-#### Capítulo XIV · DISPOSICIONES COMUNES PARA LOS DELITOS DE ESTE TÍTULO
+#### CAPÍTULO XIV · DISPOSICIONES COMUNES PARA LOS DELITOS DE ESTE TÍTULO
 
 ###### Artículo 332.
 
@@ -4230,13 +4384,13 @@ Para los efectos de este Título, es servidor público toda persona que desempe�
 
 Los servidores públicos que cometan los ilícitos previstos en el presente Título serán además inhabilitados para desempeñar otro empleo, cargo o comisión públicos, hasta por un tiempo igual al de la sanción privativa o restrictiva de libertad personal.
 
-### Título XVIII · DELITOS CONTRA LA PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA
+### TÍTULO XVIII · DELITOS CONTRA LA PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA
 
-#### Capítulo I · FALSEDAD ANTE LA AUTORIDAD
+#### CAPÍTULO I · FALSEDAD ANTE LA AUTORIDAD
 
 ###### Artículo 333.
 
-A quien falte a la verdad en una promoción o declaración ante autoridad competente se le impondrán de tres a ocho años de prisión y multa de cien a quinientos días de salario.
+A quien falte a la verdad en una promoción o declaración ante autoridad competente se le impondrá de tres a ocho años de prisión y multa de cien a quinientos días de salario.
 
 Lo previsto en este artículo no es aplicable a quien tenga carácter de inculpado.
 
@@ -4246,9 +4400,9 @@ A quien presente testigos falsos ante autoridad competente en ejercicio de sus f
 
 Igual sanción se impondrá a quien obtenga que un testigo o perito falte a la verdad o la oculte al ser examinado por dicha autoridad.
 
-###### Artículo 334 Bis.
-
 *ADICIONADO, G.O. 18 DE JULIO DE 2014*
+
+###### Artículo 334 Bis.
 
 A quien siendo gerente, directivo, representante legal de casas de empeño, o quien tenga la obligación de hacerlo, omita rendir el reporte mensual ante la Procuraduría General de Justicia del Estado, de los actos o hechos que estén relacionados con las operaciones que realizan, al que están obligados en términos de la Ley Federal de Protección al Consumidor, o que al rendirlo afirme hechos falsos u oculte la verdad, en todo o en parte, se le impondrá de uno a seis años de prisión y multa de quinientos días de salario.
 
@@ -4260,13 +4414,13 @@ A quien se retracte espontáneamente de sus falsas declaraciones rendidas ante l
 
 Si la declaración falsa hubiere sido elemento de convicción para la imposición de sanción privativa de libertad, existiendo posterior reconocimiento de inocencia del inculpado, al falso declarante se le impondrán de tres a diez años de prisión y multa hasta de cien días de salario.
 
-#### Capítulo II · FRAUDE PROCESAL
+#### CAPÍTULO II · FRAUDE PROCESAL
 
 ###### Artículo 337.
 
 A quien simule actos jurídicos o altere elementos de prueba para obtener una resolución judicial o administrativa, de la que derive el perjuicio de alguien o un beneficio indebido, se le impondrán de seis meses a cinco años de prisión y multa hasta de cuarenta días de salario.
 
-#### Capítulo III · FALSAS DENUNCIAS Y SIMULACIÓN DE PRUEBAS
+#### CAPÍTULO III · FALSAS DENUNCIAS Y SIMULACIÓN DE PRUEBAS
 
 ###### Artículo 338.
 
@@ -4274,11 +4428,11 @@ A quien ante la autoridad impute falsamente a una persona un hecho calificado co
 
 No se procederá contra el probable responsable sino una vez pronunciada sentencia absolutoria o acto de sobreseimiento que causen ejecutoria o hubiere reconocimiento de inocencia del inculpado.
 
-#### Capítulo IV · EVASIÓN DE PRESOS
+#### CAPÍTULO IV · EVASIÓN DE PRESOS
+
+*REFORMADO; G.O. 29 DE AGOSTO DE 2011*
 
 ###### Artículo 339.
-
-*REFORMADO, G.O. 29 DE AGOSTO DE 2011*
 
 A quien ponga en libertad o favorezca la evasión de una persona que se encuentre legalmente privada de su libertad se le impondrán de cuatro a diez años de prisión y multa hasta de trescientos días de salario.
 
@@ -4300,49 +4454,51 @@ A los servidores públicos que ilegalmente permitan la salida temporal de las pe
 
 Si la reaprehensión del evadido se lograre por informes proporcionados por el responsable de la evasión, las sanciones se reducirán hasta en dos terceras partes de las previstas.
 
-#### Capítulo V · ENCUBRIMIENTO POR FAVORECIMIENTO
+#### CAPÍTULO V · ENCUBRIMIENTO POR FAVORECIMIENTO
 
 ###### Artículo 344.
 
 Se impondrán de seis meses a tres años de prisión y multa hasta de cuarenta días de salario a quien, después de la ejecución del delito y sin haber participado en éste, ayude en cualquier forma al inculpado a eludir las investigaciones de la autoridad o a sustraerse a la acción de ésta, u oculte, altere, destruya o haga desaparecer los rastros, pruebas o instrumentos del delito o asegure para el inculpado el producto o provecho del mismo.
 
-*ADICIONADO, G.O. 27 DE AGOSTO DE 2014*
+*ADICIONADO, SEGUNDO PÁRRAFO; 27 DE AGOSTO DE 2014*
 
 Esta sanción se aplicará, de igual forma, a aquellas personas que prestan un servicio de transporte público concesionado, en cualquiera de sus modalidades, que no reporten la comisión de un delito a las autoridades competentes, cuando la unidad destinada a la prestación del servicio sea utilizada para la comisión del mismo o que éste se perpetre dentro de aquélla.
 
-###### Artículo 345.
+*REFORMADO, PRIMER PÁRRAFO; G.O. 31 DE OCTUBRE DE 2025*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 31 DE OCTUBRE DE 2025*
+###### Artículo 345.
 
 No se sancionará a quien oculte al responsable de un delito, siempre que para ello no se recurra a la comisión de un delito doloso que por su gravedad merezca pena privativa de libertad. Esta disposición será aplicable cuando se trate de:
 
-*REFORMADA, G.O. 31 DE OCTUBRE DE 2025*
+*REFORMADA; G.O. 31 DE OCTUBRE DE 2025*
 
 I. Los ascendientes y descendientes consanguíneos, afines o por adopción, dentro del primer grado, y los tutores legalmente nombrados;
 
-*REFORMADA, G.O. 31 DE OCTUBRE DE 2025*
+*REFORMADA; G.O. 31 DE OCTUBRE DE 2025*
 
 II. El cónyuge, la concubina, el concubinario o la pareja de hecho y los parientes colaterales por consanguinidad hasta el segundo grado; y
 
-III. (DEROGADA, G.O. 31 DE OCTUBRE DE 2025)
+*DEROGADA; G.O. 31 DE OCTUBRE DE 2025*
 
-*ADICIONADO, G.O. 31 DE OCTUBRE DE 2025*
+III. Se deroga.
+
+*ADICIONADO; G.O. 31 DE OCTUBRE DE 2025*
 
 Para el caso de las personas previstas en las fracciones I y II no será aplicable cuando el delito que se encubra sea el de feminicidio, homicidio, violación o pederastia.
 
-#### Capítulo VI · QUEBRANTAMIENTO DE LA SANCIÓN DE PRIVACIÓN, SUSPENSIÓN O INHABILITACIÓN DE DERECHOS
+#### CAPÍTULO VI · QUEBRANTAMIENTO DE LA SANCIÓN DE PRIVACIÓN, SUSPENSIÓN O INHABILITACIÓN DE DERECHOS
 
 ###### Artículo 346.
 
 A quien quebrante una sanción de privación, suspensión o inhabilitación de derechos se le impondrá multa hasta de ciento cincuenta días de salario. En caso de reincidencia, se duplicará la multa y se impondrá prisión de seis meses a dos años.
 
-#### Capítulo VII · CONTRA LA PRESERVACIÓN DEL LUGAR DE LOS HECHOS
+#### CAPÍTULO VII · CONTRA LA PRESERVACIÓN DEL LUGAR DE LOS HECHOS
 
 ###### Artículo 347.
 
 A quien altere, modifique, cambie, obstruya o destruya, mueva o manipule de cualquier forma los vestigios, huellas, objetos, instrumentos o cadáveres que se encuentren en el lugar de los hechos como resultado de la acción u omisión delictivas, se le impondrán de seis meses a tres años de prisión y multa hasta de cincuenta días de salario.
 
-#### Capítulo VIII · REVELACIÓN DE INFORMACIÓN RESERVADA
+#### CAPÍTULO VIII · REVELACIÓN DE INFORMACIÓN RESERVADA
 
 ###### Artículo 348.
 
@@ -4350,11 +4506,13 @@ Al servidor público que, por cualquier medio, facilite información sobre manda
 
 Igual sanción se aplicará al servidor público que indebidamente quebrante la reserva de las actuaciones o proporcione copia de ellas o de los documentos que obren en la investigación ministerial.
 
-#### Capítulo IX · DELITOS COMETIDOS POR SERVIDORES PÚBLICOS
+*ADICIONADO, G.O. 19 DE DICIEMBRE DE 2017*
 
-###### Artículo 348 Bis.
+#### CAPÍTULO IX · Delitos cometidos por servidores públicos
 
 *ADICIONADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+###### Artículo 348 Bis.
 
 Comete el delito de prevaricación el servidor público que dolosamente:
 
@@ -4366,15 +4524,15 @@ III. Omita dictar una resolución de trámite, de fondo o una sentencia definiti
 
 Al responsable de este delito se le impondrá de cuatro a diez años de prisión, multa de cien a quinientas Unidades de Medida y Actualización, y destitución e inhabilitación hasta por el mismo tiempo para desempeñar empleo, cargo o comisión públicos.
 
-###### Artículo 348 Ter.
-
 *ADICIONADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+###### Artículo 348 Ter.
 
 Se equipara a la prevaricación y se sancionará como tal al servidor público que, por motivos injustificados:
 
 I. Ejecute actos o incurra en omisiones que produzcan un daño o concedan a alguien una ventaja indebida;
 
-II. Oculte al imputado el nombre de quien le acusa, salvo en los casos previstos, por la ley, no le dé a conocer el delito que se le atribuye o no realice el descubrimiento probatorio conforme a lo que se establece (sic) el Código Nacional de Procedimientos Penales;
+II. Oculte al imputado el nombre de quien le acusa, salvo en los casos previstos, por la ley, no le dé a conocer el delito que se le atribuye o no realice el descubrimiento probatorio conforme a lo que se establece el Código Nacional de Procedimientos Penales;
 
 III. No dicte auto de vinculación a proceso o de libertad a un detenido, dentro de las setenta y dos horas siguientes a que lo pongan a disposición, a no ser que el imputado haya solicitado ampliación del plazo, caso en el cual se estará al nuevo plazo;
 
@@ -4382,9 +4540,9 @@ IV. Abra proceso penal contra un servidor público, con fuero, sin habérsele re
 
 V. Admita o nombre un depositario o entregar a éste los bienes secuestrados, sin el cumplimiento de los requisitos correspondientes.
 
-###### Artículo 348 Quater.
-
 *ADICIONADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+###### Artículo 348 Quater.
 
 Comete el delito contra la procuración de justicia el servidor público que indebidamente:
 
@@ -4402,11 +4560,11 @@ VI. Realice la aprehensión sin poner al detenido a disposición del juez en el 
 
 A quien cometa los delitos previstos en las fracciones II, III y IV, se le impondrá pena de prisión de tres a ocho años, multa de cincuenta a doscientas Unidades de Medida y Actualización, y destitución e inhabilitación hasta por el mismo tiempo para desempeñar empleo, cargo o comisión públicos.
 
-A quien cometa los delitos previstos en las fracciones I, V y VI, se le impondrán de cuatro a diez años de prisión, multa de cien a quinientas Unidas (sic) de Medida y Actualización, y destitución e inhabilitación hasta por el mismo tiempo para desempeñar empleo, cargo o comisión públicos.
-
-###### Artículo 348 Quinquies.
+A quien cometa los delitos previstos en las fracciones I, V y VI, se le impondrán de cuatro a diez años de prisión, multa de cien a quinientas Unidas de Medida y Actualización, y destitución e inhabilitación hasta por el mismo tiempo para desempeñar empleo, cargo o comisión públicos.
 
 *ADICIONADO, G.O. 19 DE DICIEMBRE DE 2017*
+
+###### Artículo 348 Quinquies.
 
 Comete el delito contra la administración de justicia el servidor público que a sabiendas:
 
@@ -4432,17 +4590,17 @@ X. Obligue al imputado a declarar.
 
 A quien cometa los delitos previstos en las fracciones I, II, III, IV, VIII y IX, se le impondrá pena de prisión de tres a ocho años, multa de cincuenta a doscientas Unidades de Medida y Actualización, y destitución e inhabilitación hasta por el mismo tiempo para desempeñar empleo, cargo o comisión públicos.
 
-A quien cometa los delitos previstos en las fracciones V, VI, VII y X, se le impondrán de cuatro a diez años de prisión, multa de cien a quinientas Unidas (sic) de Medida y Actualización, y destitución e inhabilitación hasta por el mismo tiempo para desempeñar empleo, cargo o comisión públicos.
+A quien cometa los delitos previstos en las fracciones V, VI, VII y X, se le impondrán de cuatro a diez años de prisión, multa de cien a quinientas Unidas de Medida y Actualización, y destitución e inhabilitación hasta por el mismo tiempo para desempeñar empleo, cargo o comisión públicos.
 
-### Título XIX · DELITOS CONTRA EL DESARROLLO URBANO Y EL DERECHO A LA VIVIENDA
+### TÍTULO XIX · DELITOS CONTRA EL DESARROLLO URBANO Y EL DERECHO A LA VIVIENDA
 
-#### Capítulo I · FRACCIONAMIENTO INDEBIDO
+#### CAPÍTULO I · FRACCIONAMIENTO INDEBIDO
 
 ###### Artículo 349.
 
 Se impondrán de tres a diez años de prisión y multa hasta de mil días de salario a quien, sin contar con el permiso o la licencia de la autoridad correspondiente, inicie obra de construcción de fraccionamiento o de lotificación.
 
-#### Capítulo II · VENTA O PROMESA DE VENTA INDEBIDA
+#### CAPÍTULO II · VENTA O PROMESA DE VENTA INDEBIDA
 
 ###### Artículo 350.
 
@@ -4452,83 +4610,109 @@ I. Venda o prometa vender lotes de fraccionamiento o de lotificaciones; o
 
 II. Venda o prometa vender construcciones ubicadas en conjuntos habitacionales.
 
-#### Capítulo III · DISPOSICIONES COMUNES PARA LOS DELITOS DE ESTE TÍTULO
+#### CAPÍTULO III · DISPOSICIONES COMUNES PARA LOS DELITOS DE ESTE TÍTULO
 
 ###### Artículo 351.
 
 Estos delitos se perseguirán por querella del particular afectado o de la autoridad facultada para conceder el permiso o la licencia correspondiente, quienes podrán otorgar el perdón judicial, cuando el infractor satisfaga los requisitos de la ley aplicable y sus reglamentos, acredite la reparación de los daños que pudiera haber causado y pague las multas que se le impongan.
 
-### Título XX · DELITOS CONTRA LA FUNCIÓN ELECTORAL
+### TÍTULO XX · DELITOS CONTRA LA FUNCIÓN ELECTORAL
 
-#### Capítulo I · DE LOS DELITOS ELECTORALES
+#### CAPÍTULO I · DE LOS DELITOS ELECTORALES
+
+*REFORMADO; G.O. 19 DE DICIEMBRE DE 2014*
 
 ###### Artículo 352.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2014*
-
 Los delitos electorales en el Estado serán los previstos en la Ley General en Materia de Delitos Electorales.
+
+*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 ###### Artículo 353.
 
-(DEROGADO, G.O. 19 DE DICIEMBRE DE 2014)
+Derogado.
+
+*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 ###### Artículo 354.
 
-(DEROGADO, G.O. 19 DE DICIEMBRE DE 2014)
+Derogado.
+
+*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 ###### Artículo 355.
 
-(DEROGADO, G.O. 19 DE DICIEMBRE DE 2014)
+Derogado.
+
+*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 ###### Artículo 356.
 
-(DEROGADO, G.O. 19 DE DICIEMBRE DE 2014)
+Derogado.
+
+*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 ###### Artículo 357.
 
-(DEROGADO, G.O. 19 DE DICIEMBRE DE 2014)
+Derogado.
+
+*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 ###### Artículo 358.
 
-(DEROGADO, G.O. 19 DE DICIEMBRE DE 2014)
+Derogado.
 
-#### Capítulo II · Capítulo II
+*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
+
+#### CAPÍTULO II · DISPOSICIONES COMUNES PARA LOS DELITOS DE ESTE TÍTULO (Se deroga)
+
+*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 ###### Artículo 359.
 
-(DEROGADO, G.O. 19 DE DICIEMBRE DE 2014)
+Derogado.
+
+*DEROGADO, G.O. 19 DE DICIEMBRE DE 2014*
 
 ###### Artículo 360.
 
-(DEROGADO, G.O. 19 DE DICIEMBRE DE 2014)
+Derogado.
 
-### Título XXI · DELITOS DE VIOLENCIA DE GÉNERO
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
 
-#### Capítulo I · VIOLENCIA FÍSICA O PSICOLÓGICA
+### TITULO XXI · DELITOS DE VIOLENCIA DE GÉNERO
+
+CAPÌTULO I
+
+VIOLENCIA FÍSICA O PSICOLÓGICA
+
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 361.
 
-*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
-
-A quien de manera pública o privada ejerza violencia física o psicológica en contra de una mujer, se le impondrán de seis meses a dos años de prisión y multa de hasta cuatrocientos días de salario, independientemente de las sanciones por la comisión de otro delito, con excepción del de violencia familiar.
+A quien de manera pública o privada ejerza violencia física o psicológica en contra de una mujer, se le impondrán de seis meses a dos años de prisión y multa hasta de cuatrocientos días de salario, independientemente de las sanciones por la comisión de otro delito, con excepción del de violencia familiar.
 
 Si la víctima estuviere embarazada o en período de puerperio, la sanción se incrementará hasta en una mitad.
 
-#### Capítulo II · VIOLENCIA ECONÓMICA O PATRIMONIAL
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
+
+#### CAPÍTULO II · VIOLENCIA ECONÓMICA O PATRIMONIAL
+
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 362.
 
-*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
+A quien realice actos que afecten los bienes comunes de la pareja o el patrimonio propio de una mujer, se le impondrán de seis meses a tres años de prisión y multa hasta de doscientos días de salario, siempre que esos actos no configuren otro delito sancionado con una pena mayor.
 
-A quien realice actos que afecten los bienes comunes de la pareja o el patrimonio propio de una mujer, se le impondrán de seis meses a tres años de prisión y multa de hasta doscientos días de salario, siempre que esos actos no configuren otro delito sancionado con una pena mayor.
+En casos de que los actos señalados en el párrafo anterior estuvieren dirigidos a privar a la mujer de los medios económicos indispensables para su subsistencia, o a impedirle satisfacer sus necesidades básicas o las de su familia, la sanción se incrementará en un tercio.
 
-En caso de que los actos señalados en el párrafo anterior estuvieren dirigidos a privar a la mujer de los medios económicos indispensables para su subsistencia, o a impedirle satisfacer sus necesidades básicas o las de su familia, la sanción se incrementará en un tercio.
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
 
-#### Capítulo III · VIOLENCIA OBSTÉTRICA
+#### CAPITULO III · VIOLENCIA OBSTÉTRICA
+
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 363.
-
-*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
 
 Comete este delito el personal de salud que:
 
@@ -4548,35 +4732,27 @@ A quien realice las conductas señaladas en las fracciones I, II, III y IV, se l
 
 Si el sujeto activo del delito fuere servidor público, además de las penas señaladas se le impondrá destitución e inhabilitación, hasta por dos años, para ejercer otro empleo, cargo o comisión públicos.
 
-#### Capítulo IV · VIOLENCIA EN EL ÁMBITO FAMILIAR
+*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
+
+#### CAPÍTULO IV · VIOLENCIA EN EL ÁMBITO FAMILIAR
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 2 DE JULIO DE 2026*
 
 ###### Artículo 364.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 2 DE JULIO DE 2026*
-
 Se impondrán de seis meses a dos años de prisión y multa de hasta quinientas cincuenta Unidades de Medida y Actualización, a quien al interior de una familia y en contra de una mujer, niña o adolescente integrante de la misma, o de cualquier integrante de la familia por motivos de odio o de prejuicio discriminatorio derivados de la orientación sexual, la identidad de género, la expresión de género o las características sexuales de la víctima:
-
-*ADICIONADA, G.O. 2 DE ABRIL DE 2010*
 
 I. Ejerza una selección nutricional;
 
-*ADICIONADA, G.O. 2 DE ABRIL DE 2010*
-
 II. Prohíba injustificadamente iniciar o continuar actividades escolares o laborales lícitas;
-
-*ADICIONADA, G.O. 2 DE ABRIL DE 2010*
 
 III. Asigne trabajo doméstico que la subordine en favor de los integrantes del sexo masculino de la familia;
 
-*ADICIONADA, G.O. 2 DE ABRIL DE 2010*
-
 IV. Imponga profesión u oficio;
-
-*ADICIONADA, G.O. 2 DE ABRIL DE 2010*
 
 V. Obligue a establecer relación de noviazgo, concubinato o matrimonio con persona ajena a su voluntad; y
 
-*REFORMADA, G.O. 2 DE JULIO DE 2026*
+(REFROMADA, G.O. 2 DE JULIO DE 2026)
 
 VI. Limite, prohíba o condicione el acceso y uso de métodos de salud sexual y reproductiva; o
 
@@ -4584,27 +4760,33 @@ VI. Limite, prohíba o condicione el acceso y uso de métodos de salud sexual y 
 
 VII. Induzca, convenza u obligue a recibir tratamientos, terapias o cualquier otra práctica que tenga por objeto modificar, anular o reprimir la orientación sexual, la identidad de género o la expresión de género de la persona.
 
-#### Capítulo V · VIOLENCIA INSTITUCIONAL
+*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
+
+#### CAPÍTULO V · VIOLENCIA INSTITUCIONAL
+
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 365.
 
-*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
-
 A quien en el ejercicio de la función pública dilate, obstaculice, niegue la debida atención o impida el goce y ejercicio de los derechos humanos de las mujeres, así como su acceso a programas, acciones, recursos públicos y al disfrute de políticas públicas, se le impondrán de seis meses a dos años de prisión, multa de hasta trescientos días de salario y destitución e inhabilitación para ejercer otro empleo, cargo o comisión públicos hasta por dos años.
 
-#### Capítulo VI · VIOLENCIA LABORAL
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
+
+#### CAPÍTULO VI · VIOLENCIA LABORAL
+
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 366.
 
-*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
-
 A quien obstaculice o condicione el acceso de una mujer a un empleo, mediante el establecimiento de requisitos referidos a su sexo, edad, apariencia física, estado civil, condición de madre o no, sometimiento a exámenes de laboratorio o de otra índole para descartar estado de embarazo, se le impondrán de seis meses a dos años de prisión y multa de hasta trescientos días de salario.
 
-#### Capítulo VII · VIOLENCIA EN EL ÁMBITO EDUCATIVO
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
+
+#### CAPÍTULO VII · VIOLENCIA EN EL ÁMBITO EDUCATIVO
+
+*REFORMADO, G.O. 02 DE JULIO DE 2026*
 
 ###### Artículo 367.
-
-*REFORMADO, G.O. 2 DE JULIO DE 2026*
 
 Se impondrán de seis meses a tres años de prisión y multa de hasta ochocientas Unidades de Medida y Actualización, a quien:
 
@@ -4618,11 +4800,13 @@ IV. Obstaculice, condicione o excluya el acceso o la permanencia en la escuela o
 
 V. Provoque daño en la autoestima o en la integridad física o psicológica de la víctima por las razones señaladas en la fracción anterior.
 
-#### Capítulo VII BIS · FEMINICIDIO
+*ADICIONADO; G.O. 29 DE AGOSTO DE 2011*
+
+#### CAPÍTULO VII BIS · FEMINICIDIO
+
+*ADICIONADO; G.O. 29 DE AGOSTO DE 2011*
 
 ###### Artículo 367 Bis.
-
-*ADICIONADO, G.O. 29 DE AGOSTO DE 2011*
 
 Comete el delito de feminicidio quien por razones de género priva de la vida a una mujer. Existen razones de género cuando se presenta alguna de las siguientes circunstancias:
 
@@ -4644,25 +4828,29 @@ VI. El cuerpo de la víctima sea expuesto o arrojado en un lugar público; o
 
 VII. La víctima haya sido incomunicada.
 
-*REFORMADO, G.O. 1 DE DICIEMBRE DE 2015*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 1 DE DICIEMBRE DE 2015*
 
 A quien cometa el delito de feminicidio se le impondrá una sanción de cuarenta a setenta años de prisión. Además de la sanción descrita en el presente artículo, el imputado perderá todos los derechos con relación a la víctima. Para el supuesto de la fracción I perderá también los derechos de familia y los de carácter sucesorio.
 
-*ADICIONADO, G.O. 1 DE DICIEMBRE DE 2015*
+*ADICIONADO, TERCER PÁRRAFO; G.O. 1 DE DICIEMBRE DE 2015*
 
 En la configuración del delito, no es necesario que se acredite la personalidad misógina del inculpado.
 
-#### Capítulo VII TER · VIOLENCIA POLÍTICA
+*ADICIONADO, G.O. 22 DE FEBRERO DE 2018*
+
+#### CAPÍTULO VII TER · VIOLENCIA POLÍTICA
+
+*DEROGADO, G.O. 15 DE SEPTIEMBRE DE 2020*
 
 ###### Artículo 367 Ter.
 
-(DEROGADO, G.O. 15 DE SEPTIEMBRE DE 2020)
+Se deroga.
 
-#### Capítulo VII QUATER · VIOLENCIA VICARIA
+*ADICIONADAO, G.O. 7 DE MARZO DE 2025*
+
+#### CAPÍTULO VII QUATER · VIOLENCIA VICARIA
 
 ###### Artículo 367 Quater.
-
-*ADICIONADO, G.O. 7 DE MARZO DE 2025*
 
 A quien realice cualquier acto u omisión que tenga el propósito de causar perjuicio o daño a una mujer, con la que se tenga o haya tenido relación de matrimonio, concubinato o mantenga o haya mantenido una relación de hecho con la persona agresora, incluso cuando no se cohabite en el mismo domicilio, dirigido contra familiares o personas adultas mayores que compartan un vínculo filial o consanguíneo, utilizando o instrumentalizando a sus hijas o hijos, o a través de un animal doméstico o de compañía, se impondrán de dos a seis años de prisión y multa de hasta quinientas unidades de medida y actualización, además de las que las leyes prevean.
 
@@ -4672,15 +4860,19 @@ Este delito se perseguirá por querella e independientemente de otros que puedan
 
 Cuando la Fiscalía advierta la existencia de hechos que pudieran constituir violencia vicaria, deberá solicitar a la autoridad judicial o en su caso, dictar las medidas de protección que correspondan, conforme a lo previsto en el Código Nacional de Procedimientos Penales, en la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Veracruz de Ignacio de la Llave y demás disposiciones aplicables, las autoridades locales deberán coordinarse para garantizar la protección inmediata de la víctima, para salvaguardar su integridad física, psíquica y emocional, durante la integración de la investigación inicial y hasta la conclusión de ésta.
 
-#### Capítulo VIII · DISPOSICIONES COMUNES PARA LOS DELITOS DE VIOLENCIA DE GÉNERO
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
+
+#### CAPÍTULO VIII · DISPOSICIONES COMUNES PARA LOS DELITOS DE VIOLENCIA DE GÉNERO
+
+*DEROGADO, G.O. 29 DE AGOSTO DE 2011*
 
 ###### Artículo 368.
 
-(DEROGADO, G.O. 29 DE AGOSTO DE 2011)
+Derogado.
+
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
 
 ###### Artículo 369.
-
-*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
 
 Para los efectos de este Título se entenderá por:
 
@@ -4696,29 +4888,37 @@ V. Violencia psicológica: Todo acto u omisión que dañe la estabilidad psíqui
 
 VI. Violencia sexual: Acto que degrada o daña el cuerpo o la sexualidad de la víctima, que atenta contra su libertad, dignidad e integridad, como una expresión de abuso de poder, al denigrarla o concebirla como objeto.
 
-###### Artículo 370.
+*ADICIONADO, G.O. 02 DE ABRIL DE 2010*
 
-*ADICIONADO, G.O. 2 DE ABRIL DE 2010*
+###### Artículo 370.
 
 Al sujeto activo de los delitos considerados en este Título, se le aplicarán medidas reeducativas, integrales, especializadas y gratuitas, conforme a los programas establecidos por el Sistema Estatal para Prevenir, Atender, Sancionar y Erradicar la Violencia contra las Mujeres, en el lugar y por el tiempo que la autoridad jurisdiccional indique.
 
 Estas medidas reeducativas tienen por objeto eliminar los estereotipos de supremacía de género y los patrones de conducta machistas y misóginos, que generaron la conducta delictiva.
 
-### Título XXII · DELITOS CONTRA LA SEGURIDAD PUBLICA
+*ADICIONADO, G.O. 27 DE AGOSTO DE 2010*
 
-#### Capítulo I · DELITOS CONTRA LAS INSTITUCIONES DE SEGURIDAD PÚBLICA
+### TÍTULO XXII · Delitos contra la Seguridad Pública
 
-###### Artículo 371.
+#### CAPÍTULO I
 
 *REFORMADO, G.O. 11 DE MARZO DE 2021*
+
+Delitos Contra las Instituciones de Seguridad Pública
+
+*REFORMADO, G.O. 11 DE MARZO DE 2021*
+
+###### Artículo 371.
 
 Comete el delito contra las Instituciones de Seguridad Pública y se le impondrán de siete a quince años de prisión y multa de cuatrocientas a ochocientas unidades de medida y actualización diarias, a quien incurra en cualquiera de las conductas siguientes:
 
 I. Dañe o impida el paso de vehículos de las instituciones de seguridad pública estatal o municipal, utilizando instrumentos punzocortantes, punzo contundentes, contuso cortantes, contuso contundentes o de cualquier material;
 
-*NOTA: EL 1 DE MARZO DE 2022 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS CONSIDERANDOS SÉPTIMO, OCTAVO Y DÉCIMO, ASÍ COMO EN EL RESOLUTIVO QUINTO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 59/2021 Y SU ACUMULADA 66/2021, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN II DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE MARZO DE 2021, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 848, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+(DECLARADA INVALIDA POR SENTENCIA DE LA SCJN)\*
 
-II. POSEA, PORTE O UTILICE, EQUIPOS DE COMUNICACIÓN DE CUALQUIER TIPO PARA ACECHAR, VIGILAR O REALIZAR CUALQUIER ACTO ENCAMINADO A OBTENER Y COMUNICAR, SIN UN FIN LÍCITO, INFORMACIÓN A CUALQUIER PERSONA SOBRE LAS ACCIONES, ACTIVIDADES O LABORES DE LOS INTEGRANTES O ELEMENTOS DE LAS INSTITUCIONES DE SEGURIDAD PÚBLICA ESTATAL O MUNICIPAL;
+II. Posea, porte o utilice, equipos de comunicación de cualquier tipo para acechar, vigilar o realizar cualquier acto encaminado a obtener y comunicar, sin un fin lícito, información a cualquier persona sobre las acciones, actividades o labores de los integrantes o elementos de las Instituciones de Seguridad Pública estatal o municipal;
+
+Nota de Editor: El Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez de la fracción II del artículo 371 del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, reformado mediante Decreto número 848, publicado en la Gaceta Oficial de dicha entidad federativa el 11 de marzo de 2021, mediante Sentencia de Acción de Inconstitucionalidad número 59/2021 y acumulada 66/2021, notificada al Poder Legislativo del Estado de Veracruz de Ignacio de la Llave el 2 de marzo de 2022 ello para los efectos del resolutivo Quinto de dicha Sentencia. (para mayores datos ver la parte final de este documento, en la sección de registro de reformas y modificaciones, las anotaciones en la ficha 108.)
 
 III. Posea, porte o utilice equipos o artefactos que permitan la intervención, escucha o transmisión de canales de comunicaciones oficiales de las instituciones de Seguridad Pública estatal o municipales, sin la autorización de quien esté facultado para ello;
 
@@ -4742,49 +4942,55 @@ La pena se incrementará hasta la mitad cuando, se induzca u obligue a niñas, n
 
 Para los efectos de este Capítulo se entenderá por instituciones de Seguridad Pública a las corporaciones policiales y fuerzas de seguridad estatales, y demás órganos auxiliares de la función de seguridad pública del Estado, incluyendo policía de investigación, tránsito y seguridad vial, integrantes del sistema penitenciario estatal, custodia y traslado tanto de los Centros Penitenciarios, como de internamiento especial para adolescentes y de vigilancia de audiencias judiciales, así como las corporaciones policiales de los municipios, comprendiendo, en su caso, tránsito y seguridad vial, transporte público; así como a las instituciones que integran al Ministerio Público, los servicios periciales, policías de investigación y demás auxiliares de aquél;
 
+*DEROGADO, G.O. 11 DE MARZO DE 2021*
+
 ###### Artículo 371 Bis.
 
-(DEROGADO, G.O. 11 DE MARZO DE 2021)
+Se deroga
+
+*ADICIONADO, G.O. 20 DE AGOSTO DE 2018*
 
 ###### Artículo 371 Ter.
 
-*ADICIONADO, G.O. 20 DE AGOSTO DE 2018*
-
 Se incrementará hasta el doble de la sanción prevista en el artículo 371 a quien, siendo elemento de los cuerpos de seguridad pública municipales, estatales, federales, de las fuerzas armadas mexicanas, de seguridad privada o de traslado de valores, porte o utilice teléfonos móviles, radiofrecuencias, radiotransmisiones o cualquier aparato de comunicación y filtre información relativa a las actividades de los cuerpos de seguridad pública municipales, estatales, federales o de las fuerzas armadas mexicanas para grupos delictivos.
+
+*ADICIONADO, G.O. 20 DE AGOSTO DE 2018*
 
 ###### Artículo 371 Quáter.
 
-*ADICIONADO, G.O. 20 DE AGOSTO DE 2018*
-
 Se incrementará hasta el doble de la sanción prevista en el artículo 371, a quienes hayan tenido el carácter de servidores públicos de los tres niveles de gobierno de los cuerpos de seguridad pública o de las fuerzas armadas mexicanas; y se actualice cualquiera de las hipótesis previstas en este Capítulo.
-
-###### Artículo 371 Quinquies.
 
 *REFORMADO, G.O. 11 DE MARZO DE 2021*
 
+###### Artículo 371 Quinquies.
+
 Se impondrán de siete a quince años de prisión y multa de cuatrocientas a ochocientas unidades de medida y actualización diarias, a quien amenace o agreda a un integrante o elemento de alguna institución de Seguridad Pública municipal o estatal en el momento de ejercer sus funciones o con motivo de ellas, de tal manera que, en razón del arma empleada, de la fuerza o destreza del agresor, pueda producirle como resultado lesiones o muerte.
-
-#### Capítulo II · MOVILIZACION DE SERVICIOS DE EMERGENCIA
-
-###### Artículo 372.
 
 *ADICIONADO, G.O. 8 DE SEPTIEMBRE DE 2010*
 
+#### CAPÍTULO II · Movilización de Servicios de Emergencia
+
+###### Artículo 372.
+
 A quien, por cualquier medio, dolosamente reporte emergencias falsas que movilicen a personal de instituciones públicas o privadas que presten servicios de emergencia, protección civil o seguridad pública, se le impondrán de seis meses a dos años de prisión y multa de diez a cien días de salario.
 
-#### Capítulo III · PERTURBACION DEL ORDEN PUBLICO
+*ADICIONADO, G.O. 20 DE SEPTIEMBRE DE 2011*
 
-###### Artículo 373.
+#### CAPITULO III · Perturbación del Orden Público
 
 *REFORMADO, G.O. 22 DE NOVIEMBRE DE 2012*
 
-Al que, con la intención de perturbar el orden público, dé a conocer falsamente, a sabiendas de ello y por cualquier medio, la existencia de aparatos explosivos u otros que puedan causar el mismo efecto; de ataques con armas de fuego; o de sustancias químicas, biológicas o tóxicas que puedan causar daño a la salud, se le impondrá prisión de uno a cuatro años y multa de quinientos a mil días de salario, atendiendo a la alarma o perturbación del orden efectivamente producida.
+###### Artículo 373.
 
-#### Capítulo IV · DELITOS CONTRA LA SEGURIDAD DE LA COMUNIDAD
-
-###### Artículo 374.
+Al que con intención de perturbar el orden público, dé a conocer falsamente, a sabiendas de ello y por cualquier medio, la existencia de aparatos explosivos u otros que puedan causar el mismo efecto; de ataques con armas de fuego; o se sustancias químicas, biológicas o tóxicas que puedan causar daño a la salud, se le impondrá prisión de uno a cuatro años y multa de quinientos mil días de salario, atendiendo a la alarma o perturbación del orden efectivamente producida.
 
 *ADICIONADO, G.O. 11 DE MARZO DE 2021*
+
+#### CAPÍTULO IV · DELITOS CONTRA LA SEGURIDAD DE LA COMUNIDAD
+
+*ADICIONADO, G.O. 11 DE MARZO DE 2021*
+
+###### Artículo 374.
 
 Comete el delito contra la seguridad de la comunidad y se impondrán de seis a quince años de prisión y multa de doscientas a cuatrocientas unidades de medida y actualización, a quien incurra en dos o más de los siguientes supuestos:
 
@@ -4800,1616 +5006,2338 @@ V. Posea, porte o resguarde uno o varios escritos o mensajes producidos por cual
 
 Se impondrá la misma sanción, cuando en la comisión de este delito intervengan dos o más individuos y no conste quién o quiénes fueron los autores.
 
-###### Artículo 375.
-
 *ADICIONADO, G.O. 11 DE MARZO DE 2021*
+
+###### Artículo 375.
 
 Las penas a que se refiere el artículo anterior se incrementarán hasta la mitad, cuando para la comisión de cualquiera de las hipótesis, se induzca u obligue a niñas, niños o adolescentes, personas que no tienen capacidad para comprender el significado del hecho o resistirlo o personas adultas mayores; o cuando el responsable sea un servidor público o haya tenido tal carácter dentro de los cinco años anteriores a la comisión delictiva.
 
 ## TRANSITORIOS
 
-**Transitorio PRIMERO.**
+PRIMERO.-El presente ordenamiento entrará en vigor el día primero de enero de 2004, previa publicación en la Gaceta Oficial del Estado.
 
-El presente ordenamiento entrará en vigor el día primero de enero de 2004, previa publicación en la Gaceta Oficial del estado.
+SEGUNDO.-A partir de la entrada en vigor de este ordenamiento quedará abrogado el Código Penal para el Estado Libre y Soberano de Veracruz-Llave que inició su vigencia el 20 de octubre de 1980; y se derogarán sus reformas y adiciones subsiguientes, así como las demás disposiciones que se opongan al presente Código.
 
-**Transitorio SEGUNDO.**
+Dado en el Salón de Sesiones de La LIX Legislatura del Honorable Congreso del Estado, en la Ciudad de Xalapa-Enríquez, Veracruz de Ignacio de la Llave, a los quince días del mes octubre del año dos mil tres. Felipe Amadeo Flores Espinosa, diputado presidente.-Rúbrica. Natalio Alejandro Arrieta Castillo, diputado secretario.-Rúbrica.
 
-A partir de la entrada en vigor de este ordenamiento quedará abrogado el Código Penal para el Estado Libre y Soberano de Veracruz-Llave que inició su vigencia el 20 de octubre de 1980; y se derogarán sus reformas y adiciones subsiguientes, así como las demás disposiciones que se opongan al presente Código.
+Por tanto, en atención a lo dispuesto por los artículos 35 párrafo segundo y 49, fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/01342, de los diputados Presidente y Secretario de la Quincuagésima Novena Legislatura del Honorable Congreso del Estado, mando se publiques y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veinticuatro días del mes de octubre del año dos mil tres.
 
-Dado en el Salón de Sesiones de la LIX Legislatura del Honorable Congreso del Estado, en la Ciudad de Xalapa-Enríquez, Veracruz de Ignacio de la Llave, a los quince días del mes octubre del año dos mil tres. Felipe Amadeo Flores Espinosa, diputado presidente.- Rúbrica. Natalio Alejandro Arrieta Castillo, diputado secretario.- Rúbrica.
+A t e n t a m e n t e Sufragio efectivo. No reelección.
 
-Por tanto, en atención a lo dispuesto por los artículos 35 párrafo segundo y 49, fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/01342, de los diputados Presidente y Secretario de la Quincuagésima Novena Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veinticuatro días del mes de octubre del año dos mil tres.
-
-A t e n t a m e n t e
-
-Sufragio efectivo. No reelección.
-
-Licenciado Miguel Alemán Velazco
-
-Gobernador del Estado.
+Licenciado Miguel Alemán Velazco Gobernador del Estado.
 
 Rúbrica.
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE CÓDIGO.]*
+NOTA DEL EDITOR:
 
-G.O. 3 DE AGOSTO DE 2004.
+A CONTINUACIÓN SE CITAN EN ORDEN CRONOLÓGICO LOS DIVERSOS DECRETOS DE REFORMAS AL CÓDIGO PENAL DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE; PRESENTADOS EN FICHAS DONDE SE INDICA EL NÚMERO DE DECRETO, LA FECHA DE SU PUBLICACIÓN EN LA GACETA OFICIAL, EL SENTIDO DEL DECRETO, LOS ARTÍCULOS TRANSITORIOS DEL MISMO, NOTAS (CUANDO ASÍ PROCEDA) Y A PARTIR DEL AÑO 2010 EL LINK A LA VERSIÓN ELECTRÓNICA DE LA GACETA OFICIAL DEL ESTADO EN LA CUAL SE PUBLICÓ EL DECRETO CORRESPONDIENTE.
 
-**Transitorio Primero.**
+EN TÉRMINOS DE LO DISPUESTO POR LOS ARTÍCULOS 2 Y 6 DE LA LEY DE LA GACETA OFICIAL DEL GOBIERNO DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE Y 2º DEL CÓDIGO CIVIL DEL ESTADO DE VERACRUZ, LA VERSIÓN DE ESTE CÓDIGO NO REPRESENTA UNA VERSIÓN OFICIAL CON VALIDEZ, CONTENIDO, NI EFECTOS JURÍDICOS, YA QUE LA ÚNICA VERSIÓN VÁLIDA PARA ESOS EFECTOS DE DERECHO, ES LA VERSIÓN DE DICHO CÓDIGO Y SUS DECRETOS DE MODIFICACIÓN PUBLICADOS EN LA GACETA OFICIAL DEL ESTADO.
 
-El presente Decreto entrará en vigor a los quince días de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
+Cabe señalar que la enumeración de la reforma que se presenta en la columna izquierda de cada ficha, solo tiene efectos didácticos para una mejor apreciación del número de modificaciones al presente ordenamiento.
 
-**Transitorio Segundo.**
+DECRETO 853. G.O. 03 DE AGOSTO DE 2004.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tomo CLXXI, Núm. 154.
 
-G.O. 24 DE AGOSTO DE 2004.
+ARTICULO UNICO. QUE REFORMA LOS ARTÍCULOS 14, PÁRRAFO SEGUNDO Y 202 PÁRRAFO PRIMERO DE LA FRACCIÓN I, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio ÚNICO.**
+Reforma TRANSITORIOS.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+numero Primero: El presente Decreto entrará en vigor a los Quince días de su publicación en la Gaceta 1 Oficial, órgano del gobierno del estado.
 
-G.O. 3 DE NOVIEMBRE DE 2004.
+Segundo: Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio PRIMERO.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2004-
 
-El presente Decreto entrará en vigor los quince días siguientes al de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
+154%20Martes%2003.pdf&anio=2004&mes=8
 
-**Transitorio SEGUNDO.**
+DECRETO 864. G.O. 24 DE AGOSTO DE 2004.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tomo CLXXI, Núm. 169.
 
-G.O. 10 DE FEBRERO DE 2005.
+ARTICULO ÚNICO. SE REFORMAN LOS ARTÍCULOS 48, 53 EN SU PÁRRAFO TERCERO, 56, FRACCIÓN I, 69, 80, 85, 86,87, 88, 89, 92, PÁRRAFO ÚLTIMO, 130, 132, 143, PÁRRAFO PRIMERO, 155, PÁRRAFO SEGUNDO, 159, 160, PÁRRAFO SEGUNDO, 163, PÁRRAFO SEGUNDO, 164, 182, PÁRRAFO TERCERO, 183, PÁRRAFO PRIMERO, 185, 196, PÁRRAFO PRIMERO, 209, PÁRRAFO PRIMERO, 215, PÁRRAFO PRIMERO, 223, PÁRRAFO SEGUNDO, 227, PÁRRAFO PRIMERO, 236, 237, 263, 301, PÁRRAFO ÚLTIMO, 306,312, 352, PÁRRAFO PRIMERO, 357; Y SE ADICIONAN UN TERCER PÁRRAFO AL ARTÍCULO 163 Y UN PÁRRAFO TERCERO AL ARTÍCULO 183, DEL CÓDIGO PENAL PARA EL Reforma ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Primero.**
+Numero
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial.
+2 TRANSITORIO.
 
-**Transitorio Segundo.**
+Único.- El presente Decreto entrará en vigor al día siguiente al de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
 
-Se derogan todas las disposiciones de observancia general que se opongan a este Decreto.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2004-
 
-G.O. 15 DE AGOSTO DE 2005.
+169%20Martes%2024.pdf&anio=2004&mes=8
 
-DECRETO No. 258, POR EL QUE SE REFORMAN LOS ARTÍCULOS 140 Y 233 DEL CÓDIGO.
+DECRETO 872. G.O. 03 DE NOVIEMBRE DE 2004.
 
-**Transitorio Primero.**
+Tomo CLXXI, Núm. 220.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
+ARTICULO ÚNICO. SE REFORMAN LOS ARTÍCULOS 163, PÁRRAFO TERCERO, Y 165, PÁRRAFO PRIMERO, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Segundo.**
+Reforma TRANSITORIOS.
 
-Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+Numero Primero. El presente Decreto entrará en vigor los quince días siguientes al de su publicación en la 3 Gaceta Oficial, órgano del gobierno del estado.
 
-G.O. 15 DE AGOSTO DE 2005.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-DECRETO No. 274, POR EL QUE SE REFORMA EL ARTÍCULO 276 DEL CÓDIGO.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2004-
 
-**Transitorio Primero.**
+220%20Miercoles%2003.pdf&anio=2004&mes=11
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+DECRETO 232. G.O. 10 DE FEBRERO DEL 2005.
 
-**Transitorio Segundo.**
+Tomo CLXXII, Núm. Ext.29.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+ARTICULO UNICO. QUE REFORMA EL ARTÍCULO 144 DEL CODIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 15 DE AGOSTO DE 2005.
+Reforma TRANSITORIOS
 
-DECRETO No. 279, POR EL QUE SE REFORMA EL ARTÍCULO 189 DEL CÓDIGO.
+Numero Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta 4 Oficial.
 
-**Transitorio Primero.**
+Segundo. Se derogan todas las disposiciones de observancia general que se opongan a este Decreto.
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial.
+DECRETO 258 G.O. 15 DE AGOSTO DEL 2005.
 
-**Transitorio Segundo.**
+Tomo CLXXIII, Núm. 154.
 
-Se derogan todas las disposiciones de observancia general que se opongan a este Decreto.
+ARTICULO UNICO. QUE REFORMA LOS ARTÍCULOS 140 Y 233 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE; LAS FRACCIONES II Y III DEL ARTÍCULO 2 DE LA LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR EN EL ESTADO DE VERACRUZ; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 254 TER Y QUE ADICIONA LA FRACCIÓN VII AL ARTÍCULO 373 DEL CÓDIGO CIVIL PARA EL ESTADO Reforma LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 15 DE AGOSTO DE 2005.
+Numero
 
-DECRETO No. 284, POR EL QUE SE REFORMA EL ARTÍCULO 233 DEL CÓDIGO.
+TRANSITORIOS 5
 
-**Transitorio Primero.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
 
-(sic) Presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
+Segundo. Se derogan todas las disposiciones legales que se opongan al presente Decreto. https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2005-
 
-**Transitorio Segundo.**
+154%20Lunes%2015.pdf&anio=2005&mes=8
 
-Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+DECRETO 274. G.O. 15 DE AGOSTO DE 2005.
 
-G.O. 11 DE SEPTIEMBRE DE 2006.
+Tomo CLXXIII, Núm. 154.
 
-**Transitorio ÚNICO.**
+ARTÍCULO SEGUNDO. SE REFORMA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 276 DEL CÓDIGO NÚMERO 586 PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor seis meses después de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
+Reforma
 
-G.O. 3 DE ENERO DE 2007.
+Numero TRANSITORIOS
 
-DECRETO No. 622 POR EL QUE SE ADICIONA EL ARTÍCULO 163 BIS DEL CÓDIGO.
+6 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-**Transitorio PRIMERO.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2005-
 
-**Transitorio SEGUNDO.**
+154%20Lunes%2015.pdf&anio=2005&mes=8
 
-Se derogan las disposiciones que se opongan al presente decreto.
+DECRETO 279. G.O. 15 DE AGOSTO 2005.
 
-G.O. 3 DE ENERO DE 2007.
+Tomo CLXXIII, Núm. 154.
 
-DECRETO No. 623 POR EL QUE SE REFORMA EL ARTÍCULO 164 DEL CÓDIGO.
+ARTICULO UNICO. QUE REFORMA EL ARTÍCULO 189 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
+*Reforma Primero. El presente decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Numero Oficial.*
 
-**Transitorio SEGUNDO.**
+7 Segundo. Se derogan todas las disposiciones de observancia general que se opongan a este Decreto.
 
-Se derogan las disposiciones que se opongan al presente decreto.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2005-
 
-G.O. 30 DE MAYO DE 2007.
+154%20Lunes%2015.pdf&anio=2005&mes=8
 
-**Artículo Primero.**
+DECRETO 284. G.O 15 DE AGOSTO DEL 2005.
 
-El presente decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial del estado.
+Tomo CLXXIII, Núm. 154.
 
-**Artículo Segundo.**
+ARTICULO UNICO. QUE REFORMA EL PÁRRAFO TERCERO DEL ARTÍCULO 233 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se derogan todas las disposiciones opuestas a este decreto.
+QUE REFORMA EL PÁRRAFO CUARTO DEL ARTÍCULO 233 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 2 DE AGOSTO DE 2007.
+Reforma
 
-DECRETO No. 888 POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 186 DEL CÓDIGO.
+TRANSITORIOS Numero 8 Primero. Presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
 
-**Transitorio Primero.**
+Segundo. Se derogan todas las disposiciones legales que se opongan al presente Decreto. https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2005-
 
-El presente Decreto surtirá efectos al siguiente día de su publicación en la Gaceta Oficial del estado.
+154%20Lunes%2015.pdf&anio=2005&mes=8
 
-**Transitorio Segundo.**
+DECRETO 588. G.O. 11 DE SEPTIEMBRE DE 2006.
 
-A partir de la entrada en vigor del presente decreto se derogan todas las disposiciones que se le opongan.
+Tomo CLXXV, Núm. Ext. 217. ARTICULO UNICO. QUE REFORMA EL INCISO A) DE LA FRACCIÓN IV DEL ARTÍCULO 26 DEL CODIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 2 DE AGOSTO DE 2007.
+Reforma TRANSITORIOS
 
-DECRETO No. 889 POR EL QUE SE ADICIONA EL ARTÍCULO 243 BIS AL CÓDIGO.
+Numero Único. El presente Decreto entrará en vigor seis meses después de su publicación en la Gaceta 9 Oficial, órgano del gobierno del estado. �
 
-**Transitorio Primero.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2006-
 
-El presente Decreto surtirá efectos al siguiente día de su publicación en la Gaceta Oficial del estado.
+217%20Lunes%2011%20Ext.pdf&anio=2006&mes=9
 
-**Transitorio Segundo.**
+DECRETO 622. G.O. 3 DE ENERO 2007.
 
-A partir de la entrada en vigor del presente decreto se derogan todas las disposiciones que se le opongan.
+Tomo CLXXVI, Núm. Ext. 4.
 
-G.O. 2 DE AGOSTO DE 2007.
+ARTICULO UNICO.SE ADICIONA EL ARTICULO 163 BIS AL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-DECRETO No. 890 POR EL QUE SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 292 DEL CÓDIGO.
+TRANSITORIOS Reforma Numero Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gacela Oficial, órgano del gobierno del estado.
 
-**Transitorio Primero.**
+10
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Segundo. Se derogan las disposiciones que se opongan al presente decreto.
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+04%20Miercoles%2003%20Ext.pdf&anio=2007&mes=1
 
-G.O. 2 DE AGOSTO DE 2007.
+DECRETO 623. G.O. 3 DE ENERO DE 2007.
 
-DECRETO No. 891 POR EL QUE SE REFORMAN LOS ARTÍCULOS 49 Y 96 DEL CÓDIGO.
+Tomo CLXXVI, Núm. Ext. 4.
 
-**Transitorio Primero.**
+ARTICULO UNICO. QUE REFORMA EL ARTICULO 164 DEL CODIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Reforma TRANSITORIOS
 
-**Transitorio Segundo.**
+Numero Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, 11 órgano del gobierno del estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan las disposiciones que se opongan al presente decreto.
 
-G.O. 2 DE AGOSTO DE 2007.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-DECRETO No. 892 POR EL QUE SE REFORMA EL ARTÍCULO 241 DEL CÓDIGO.
+04%20Miercoles%2003%20Ext.pdf&anio=2007&mes=1
 
-**Artículo primero.**
+DECRETO 873. G.O. 30 DE MAYO DE 2007.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+Tomo CLXXVI, Núm. Ext. 154. ARTICULO UNICO. QUE ADICIONA EL CAPÍTULO II BIS Y EL ARTÍCULO 185 BIS, AL TÍTULO V DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Artículo segundo.**
+TRANSITORIOS Reforma Numero Primero. El presente decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial del estado.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+Segundo. Se derogan todas las disposiciones opuestas a este decreto.
 
-G.O. 2 DE AGOSTO DE 2007.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-DECRETO No. 893 POR EL QUE SE REFORMAN LOS ARTÍCULOS 288, 290 Y 291 DEL CÓDIGO.
+154%20Miercoles%2030%20Ext.pdf&anio=2007&mes=5
 
-**Transitorio Primero.**
+DECRETO 888. G.O 2 DE AGOSTO DE 2007.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Tomo CLXXVII, Núm. Ext. 229.
 
-**Transitorio Segundo.**
+ARTICULO UNICO. QUE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 186 DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Reforma TRANSITORIOS
 
-G.O. 2 DE AGOSTO DE 2007.
+Numero Primero. El presente Decreto surtirá efectos al siguiente día de su publicación en la Gaceta Oficial 13 del Estado.
 
-DECRETO No. 894 POR EL QUE SE ADICIONA EL ARTÍCULO 147 BIS AL CÓDIGO.
+Segundo. A partir de la entrada en vigor del presente decreto se derogan todas las disposiciones que se le opongan.
 
-**Transitorio Primero.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-El presente decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+229%20Jueves%2002%20Ext.pdf&anio=2007&mes=8
 
-**Transitorio Segundo.**
+DECRETO 889. G.O. 2 DE AGOSTO DE 2007.
 
-Se derogan todas las disposiciones de observancia general que se opongan a este decreto.
+Tomo CLXXVII, Núm. Ext. 229.
 
-G.O. 8 DE AGOSTO DE 2007.
+ARTICULO UNICO. QUE ADICIONA EL ARTÍCULO 243 BIS AL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Artículo primero.**
+Reforma TRANSITORIOS
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+Numero Primero. El presente Decreto surtirá efectos al siguiente día de su publicación en la Gaceta Oficial del 14 Estado.
 
-**Artículo segundo.**
+Segundo. A partir de la entrada en vigor del presente decreto se derogan todas las disposiciones que se le opongan.
 
-Se derogan las disposiciones que se opongan al presente decreto.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-G.O. 26 DE NOVIEMBRE DE 2007.
+229%20Jueves%2002%20Ext.pdf&anio=2007&mes=8
 
-**Transitorio Primero.**
+DECRETO 890. G.O. 2 DE AGOSTO DE 2007.
 
-El presente decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial del estado.
+Tomo CLXXVII, Núm. Ext. 229.
 
-**Transitorio Segundo.**
+ARTICULO UNICO. QUE REFORMA EL ARTÍCULO 292, FRACCIÓN V, DEL DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se derogan todas las disposiciones opuestas al presente decreto.
+Reforma
 
-G.O. 30 DE ABRIL DE 2008.
+Numero TRANSITORIOS
 
-**Artículo primero.**
+15 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Artículo segundo.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+229%20Jueves%2002%20Ext.pdf&anio=2007&mes=8
 
-G.O. 11 DE JUNIO DE 2008.
+DECRETO 891 G.O. 2 DE AGOSTO DE 2007
 
-**Transitorio Primero.**
+Tomo CLXXVII, Núm. Ext. 229.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+ARTICULO UNICO. QUE REFORMA LOS ARTÍCULOS 49 Y 96 DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Segundo.**
+TRANSITORIOS Reforma Numero Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-G.O. 10 DE JULIO DE 2008.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-**Transitorio Primero.**
+229%20Jueves%2002%20Ext.pdf&anio=2007&mes=8
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+DECRETO 892. G.O. 2 DE AGOSTO DE 2007.
 
-**Transitorio Segundo.**
+Tomo CLXXVII, Núm. Ext. 229.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTICULO UNICO. QUE REFORMA EL ARTÍCULO 241 DEL CODIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 7 DE AGOSTO DE 2008.
+Reforma TRANSITORIOS
 
-**Transitorio Primero.**
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 17 del estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Segundo. Se derogan las disposiciones que se opongan al presente decreto.
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+229%20Jueves%2002%20Ext.pdf&anio=2007&mes=8
 
-G.O. 15 DE AGOSTO DE 2008.
+DECRETO 893. G.O. 2 DE AGOSTO DE 2007.
 
-**Transitorio Primero.**
+Tomo CLXXVII, Núm. Ext. 229.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+ARTICULO UNICO. SE REFORMA EL PÁRRAFO PRIMERO Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 288 DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Segundo.**
+SE REFORMAN LOS ARTÍCULOS 290 Y 291 DEL CÓDIGO PENAL PARA EL ESTADO DE Reforma VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Numero
 
-G.O. 26 DE SEPTIEMBRE DE 2008.
+TRANSITORIOS 18
 
-**Transitorio Primero.**
+Primero. El presente decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Segundo. Se derogan todas las disposiciones de observancia general que se opongan a este decreto.
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+229%20Jueves%2002%20Ext.pdf&anio=2007&mes=8
 
-G.O. 7 DE ENERO DE 2009.
+DECRETO 894. G.O. 2 DE AGOSTO DE 2007.
 
-**Transitorio Primero.**
+Tomo CLXXVII, Núm. Ext. 229.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+ARTICULO UNICO. QUE ADICIONA EL ARTÍCULO 147 BIS AL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE Y QUE ADICIONA UN PÁRRAFO AL ARTÍCULO 132 DEL CÓDIGO DE PROCEDIMIENTOS PENALES PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Segundo.**
+TRANSITORIOS Reforma Numero Primero. El presente decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones de observancia general que se opongan a este decreto.
 
-G.O. 24 DE JUNIO DE 2009.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-**Artículo Primero.**
+229%20Jueves%2002%20Ext.pdf&anio=2007&mes=8
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave.
+DECRETO 900. G.O. 8 DE AGOSTO DE 2007.
 
-**Artículo Segundo.**
+Tomo CLXXVII, Núm. Ext. 236.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+ARTICULO UNICO. QUE ADICIONA AL ARTÍCULO 205, UNA FRACCIÓN III CON INCISOS A) Y B) DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 2 DE NOVIEMBRE DE 2009.
+TRANSITORIOS Reforma Numero Primero. El presente decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-**Transitorio Primero.**
+20
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+Segundo. Se derogan todas las disposiciones de observancia general que se opongan a este decreto.
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+236%20Miercoles%2008%20Ext.pdf&anio=2007&mes=8
 
-G.O. 12 DE NOVIEMBRE DE 2009.
+DECRETO 3 G.O. 26 DE NOVIEMBRE DE 2007.
 
-**Transitorio Primero.**
+Tomo CLXXVII, Núm. Ext. 356.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+ARTICULO UNICO. QUE ADICIONA EL CAPÍTULO XI BIS, DENOMINADO "GRAFITI ILEGAL", Y EL ARTÍCULO 228 BIS, AL TÍTULO VII, DENOMINADO "DELITOS CONTRA EL PATRIMONIO", DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Segundo.**
+Reforma TRANSITORIOS
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 21 del estado.
 
-G.O. 4 DE DICIEMBRE DE 2009.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Artículo primero.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+356%20Lunes%2026%20Ext.pdf&anio=2007&mes=11
 
-**Artículo segundo.**
+DECRETO 237. G.O. 30 DE ABRIL DE 2008.
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+Tomo CLXXVIII, Núm. Ext. 140.
 
-G.O. 2 DE ABRIL DE 2010.
+ARTICULO UNICO. QUE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 80 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Artículo primero.**
+TRANSITORIOS Reforma Numero Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta 22 Oficial, Órgano del Gobierno del Estado.
 
-El presente decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial del estado.
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente decreto. https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2008- 140%20Miercoles%2030%C2%A0TOMO%C2%A0I%C2%A0Ext.pdf&anio=2008&mes=4
 
-**Artículo segundo.**
+*NOTA DEL EDITOR: A CONTINUACION SE TRASCRIBEN LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DE ACCION DE INCONSTITUCIONALIDAD DEL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, NUMERO 81/2008, POR EL QUE DECLARA LA INVALIDEZ DEL ARTICULO 80, SEGUNDO PARRAFO DEL CODIGO PENAL.*
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+“ACCIÓN DE INCONSTITUCIONALIDAD 81/2008.
 
-G.O. 10 DE AGOSTO DE 2010.
+PROMOVENTES:
 
-**Transitorio Primero.**
+DIPUTADOS INTEGRANTES DE LA SEXAGÉSIMA PRIMERA LEGISLATURA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+MINISTRO PONENTE: SERGIO A. VALLS HERNÁNDEZ.
 
-**Transitorio Segundo.**
+SECRETARIO: DAVID RODRÍGUEZ MATHA.
 
-Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente Decreto.
+México, Distrito Federal. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al día tres de junio de dos mil diez.
 
-G.O. 27 DE AGOSTO DE 2010.
+Vo. Bo.
 
-**Transitorio Primero.**
+Ministro.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+V I S T O S; Y,”
 
-**Transitorio Segundo.**
+RESOLUCIÓN
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad.
 
-G.O. 8 DE SEPTIEMBRE DE 2010.
+SEGUNDO. Se declara la invalidez del artículo 80, segundo párrafo, del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, reformado mediante Decreto 237, publicado en la Gaceta Oficial de esa Entidad Federativa el treinta de abril de dos mil ocho, en los términos precisados en el último considerando de la presente resolución.
 
-**Transitorio Primero.**
+TERCERO. Publíquese esta resolución en el Diario Oficial de la Federación, en la Gaceta Oficial del Gobierno del Estado de Veracruz de Ignacio de la Llave, y en el Semanario Judicial de la Federación y su Gaceta.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+LOS DATOS DEL EXPEDIENTE Y LA SENTENCIA PUEDEN SER CONSULTADOS EN LA PAGINA OFICIAL WEB DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, EN LA LIGA ELECTRONICA SIGUIENTE:
 
-**Transitorio Segundo.**
+http://www2.scjn.gob.mx/ConsultaTematica/PaginasPub/DetallePub.aspx?AsuntoID=99923
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+DECRETO 249. G.O. 11 DE JUNIO DE 2008.
 
-G.O. 7 DE OCTUBRE DE 2010.
+Tomo CLXXVIII, Núm. Ext. 189.
 
-**Transitorio Primero.**
+ARTICULO UNICO. QUE REFORMA Y ADICIONA LOS ARTÍCULOS 222 Y 223 DEL CÓDIGO NÚMERO 586 PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Reforma TRANSITORIOS
 
-**Transitorio Segundo.**
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 23 del estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 18 DE OCTUBRE DE 2010.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2008-
 
-**Artículo primero.**
+189%20Miercoles%2011%C2%A0TOMO%C2%A0I%C2%A0Ext.pdf&anio=2008&mes=6
 
-El presente Decreto entrará en vigor a partir de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+DECRETO 264. G.O. 10 DE JULIO DE 2008.
 
-**Artículo segundo.**
+Tomo CLXXVIII, Núm. Ext. 225.
 
-Se señala un término de cuatro meses para el cumplimiento de las disposiciones señaladas en los artículos 46 y 67 fracción IV de la Ley de Tránsito y Transporte para el estado.
+ARTICULO UNICO. QUE REFORMA EL ARTÍCULO 196 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Artículo tercero.**
+TRANSITORIOS Reforma Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 5 DE NOVIEMBRE DE 2010.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2008-
 
-**Transitorio Primero.**
+0225%20Jueves%2010%C2%A0TOMO%C2%A0I%C2%A0Ext.pdf&anio=2008&mes=7
 
-La presente Ley entrará en vigor a partir del día siguiente a su publicación en la Gaceta Oficial del estado.
+DECRETO 281. G.O. 7 DE AGOSTO DE 2008.
 
-**Transitorio Segundo.**
+Tomo CLXXVIII, Núm. Ext. 254.
 
-Se derogan los artículos 243 Bis, 250 y 293 del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, así como todas las disposiciones que se opongan a la presente Ley.
+ARTICULO UNICO. QUE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 220 Y ADICIONA EL ARTÍCULO 220 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE Reforma VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 29 DE AGOSTO DE 2011.
+Numero
 
-DECRETO NÚMERO 291 POR EL QUE SE REFORMA EL ARTÍCULO 339 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+TRANSITORIOS 25
 
-**Transitorio Primero.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+Segundo. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2008- 0254%20Jueves%2007%C2%A0TOMO%C2%A0I%C2%A0Ext.pdf&anio=2008&mes=8
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 283. G.O. 15 DE AGOSTO DE 2008.
 
-G.O. 29 DE AGOSTO DE 2011.
+Tomo CLXXVIII, Núm. Ext. 265.
 
-DECRETO NÚMERO 292 POR EL QUE SE REFORMAN LOS ARTÍCULOS 56, FRACCIONES II, III Y IV, Y 329, PÁRRAFOS SEGUNDO Y TERCERO; SE ADICIONAN UNA FRACCIÓN V AL ARTÍCULO 56, UN PÁRRAFO TERCERO AL ARTÍCULO 93, LOS PÁRRAFOS SEGUNDO Y TERCERO AL ARTÍCULO 104, UN PÁRRAFO CUARTO AL ARTICULO 137, UN PÁRRAFO SEGUNDO AL ARTÍCULO 319, UN PÁRRAFO QUE SERÁ EL SEGUNDO AL ARTICULO 329, CON EL CORRIMIENTO DE LOS ACTUALES SEGUNDO Y TERCERO, UN CAPÍTULO VII BIS, QUE SE DENOMINARÁ FEMINICIDIO, AL TÍTULO XXI DELITOS DE VIOLENCIA DE GÉNERO Y UN ARTÍCULO 367 BIS; Y SE DEROGA EL ARTÍCULO 368 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+ARTICULO UNICO. QUE REFORMA LA FRACCIÓN I DEL ARTÍCULO 45, EL PRIMER PÁRRAFO DEL ARTÍCULO 48, Y LOS ARTÍCULOS 88, 89, 130, 132 Y 163, DEL CÓDIGO NÚMERO 586 PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Primero.**
+Reforma TRANSITORIOS
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, 26 órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio Segundo.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2008- 0265%20Viernes%2015%C2%A0TOMO%C2%A0I%C2%A0Ext.pdf&anio=2008&mes=8
 
-G.O. 20 DE SEPTIEMBRE DE 2011.
+DECRETO 285 G.O. 26 DE SEPTIEMBRE DE 2008.
 
-**Transitorio Único.**
+Tomo CLXXVIII, Núm. Ext. 318.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+ARTICULO UNICO. QUE DEROGA LA FRACCIÓN V DEL ARTÍCULO 25 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 14 DE DICIEMBRE DE 2011.
+Reforma TRANSITORIOS
 
-DECRETO NÚMERO 312 POR EL QUE SE REFORMA EL ARTÍCULO 290, FRACCIÓN V, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, 27 órgano del Gobierno del Estado.
 
-**Transitorio Primero.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2008- 0318%20Viernes%2026%C2%A0TOMO%C2%A0I%C2%A0Ext.pdf&anio=2008&mes=9
 
-**Transitorio Segundo.**
+DECRETO 524. G.O. 7 DE ENERO 2009.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tomo CLXXVIII, Núm. Ext. 6.
 
-G.O. 14 DE DICIEMBRE DE 2011.
+ARTICULO UNICO. QUE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 233 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-DECRETO NÚMERO 314 POR EL REFORMAN LOS ARTÍCULOS 183, FRACCIÓN II, Y 185, FRACCIÓN II, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+Reforma TRANSITORIOS
 
-**Transitorio Primero.**
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial del estado.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2009-
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+06%20Miercoles%2007%20Ext.pdf&anio=2009&mes=1
 
-G.O. 2 DE ENERO DE 2012.
+DECRETO 554. G.O. 24 DE JUNIO DE 2009.
 
-**Transitorio PRIMERO.**
+Tomo CLXXIX, Núm. Ext. 201.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+ARTICULO UNICO. QUE ADICIONA LOS ARTÍCULOS 258 BIS Y 258 TER AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio SEGUNDO.**
+TRANSITORIOS Reforma Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 29 del Estado de Veracruz de Ignacio de la Llave.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-G.O. 9 DE MAYO DE 2012.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2009-
 
-**Artículo primero.**
+201%20Miercoles%2024%20Ext.pdf&anio=2009&mes=6
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+DECRETO 579. G.O 2 DE NOVIEMBRE DE 2009.
 
-**Artículo segundo.**
+Tomo CLXXX, Núm. Ext. 340.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTICULO UNICO. SE REFORMAN LOS ARTÍCULOS 147, PÁRRAFOS PRIMERO Y SEGUNDO, Y 276, PÁRRAFOS PRIMERO Y SEGUNDO, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DEVERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 22 DE NOVIEMBRE DE 2012.
+Reforma TRANSITORIOS
 
-**Transitorio Único.**
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 30 del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 21 DE DICIEMBRE DE 2012.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2009-
 
-**Transitorio Primero.**
+340%20Lunes%2002%20Ext.pdf&anio=2009&mes=11
 
-El presente Decreto entrará en vigor el día primero de enero de dos mil trece, previa publicación en la Gaceta Oficial del Estado.
+DECRETO 581 G.O. 12 DE NOVIEMBRE DE 2009.
 
-**Transitorio Segundo.**
+Tomo CLXXX, Núm. 351.
 
-A partir del inicio de la vigencia de este Decreto, la Secretaría proporcionará a las sociedades de información crediticia autorizadas, conforme a la ley de la materia, los datos de adeudos de ejercicios fiscales anteriores que a esa fecha no hayan sido cubiertos dentro de los plazos legalmente establecidos y hayan quedado firmes.
+ARTICULO UNICO. QUE REFORMA LOS ARTÍCULOS 210 Y 231 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 7 DE FEBRERO DE 2013.
+Reforma TRANSITORIOS
 
-**Transitorio Único.**
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, 31 órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 9 DE JULIO DE 2013.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2009-
 
-**Artículo primero.**
+351%20Jueves%2012.pdf&anio=2009&mes=11
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+DECRETO 589. G.O. 4 DE DICIEMBRE DE 2009.
 
-**Artículo segundo.**
+Tomo CLXXX, Núm. Ext. 379. ARTICULO UNICO. REFORMA EL ARTÍCULO 150 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+TRANSITORIOS Reforma Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-G.O. 14 DE AGOSTO DE 2013.
+32
 
-**Transitorio PRIMERO.**
+Segundo. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2009-
 
-**Transitorio SEGUNDO.**
+379%20Viernes%2004%20Ext.pdf&anio=2009&mes=12
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+DECRETO 824 G.O. 2 DE ABRIL DE 2010.
 
-G.O. 22 DE AGOSTO DE 2013.
+Tomo CLXXXI, Núm. Ext. 107.
 
-**Transitorio Primero.**
+ARTICULO UNICO. SE REFORMAN: LOS ARTÍCULOS 182, 183, 184, 185, 186, 187, 188, 189, 190, 241, 285 PÁRRAFO PRIMERO, 287, 288, 290 Y 292 PÁRRAFO PRIMERO Y FRACCIONES III Y V, ASÍ COMO LAS DENOMINACIONES DE LOS CAPÍTULOS I, II Y IV DEL TÍTULO V, DEL TÍTULO VI Y DEL CAPÍTULO IV DE ÉSTE Y DEL CAPÍTULO III DEL TÍTULO XIV, TODOS DEL LIBRO SEGUNDO; SE ADICIONAN: UN
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+CAPÍTULO VI, DENOMINADO "VIOLENCIA FAMILIAR", CON LOS ARTÍCULOS 154 BIS, 154 TER Y 154 QUÁTER, AL TÍTULO I; UN CAPÍTULO VI, DENOMINADO "ESTERILIDAD FORZADA", CON EL ARTÍCULO 160 BIS, AL TÍTULO II; UN ARTÍCULO 184 BIS; UN CAPÍTULO V, CON EL RUBRO "ACOSO SEXUAL", AL
 
-**Transitorio Segundo.**
+TÍTULO V; LOS ARTÍCULOS 190 BIS Y 190 TER; UNA FRACCIÓN III AL ARTÍCULO 285; UN PÁRRAFO FINAL AL ARTÍCULO 292, Y UN TÍTULO XXI, DENOMINADO "DELITOS DE VIOLENCIA DE GÉNERO",
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Reforma INTEGRADO POR LOS CAPÍTULOS I A VIII Y LOS ARTÍCULOS 361 A 370, TODOS AL LIBRO SEGUNDO; Y Numero SE DEROGAN: EL CAPÍTULO IV DEL TÍTULO III Y SUS ARTÍCULOS 168, 169 Y 170; EL CAPÍTULO II BIS Y SU ARTÍCULO 185 BIS, DEL TÍTULO V; EL CAPÍTULO I DEL TÍTULO VIII, CON SUS ARTÍCULOS 233, 234 Y 33 235; LA FRACCIÓN I DEL ARTÍCULO 285, Y LOS ARTÍCULOS 286 Y 291, TODOS DEL LIBRO SEGUNDO, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 6 DE NOVIEMBRE DE 2013.
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+Primero. El presente decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial del estado.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2010- 107%20Vierners%2002%20Ext.pdf&anio=2010&mes=4
 
-El Ejecutivo del Estado, en un plazo no mayor a ciento ochenta días naturales, efectuará las modificaciones reglamentarias que se requieran para dar cumplimiento al presente Decreto, en la parte relativa a la creación de la Unidad de Policía Científica Preventiva.
+DECRETO 841 G.O. 10 DE AGOSTO DE 2010.
 
-**Transitorio Tercero.**
+Tomo CLXXXII, Núm. Ext. 251. ARTICULO UNICO. SE DEROGAN LOS CAPÍTULOS I, II Y IV, DEL TÍTULO VI, DEL LIBRO SEGUNDO, Y SUS ARTÍCULOS 191 AL 195 Y 197 AL 201; Y SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 196, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+TRANSITORIOS Reforma Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-G.O. 2 DE JUNIO DE 2014.
+Segundo. Se derogan todas las disposiciones legales y reglamentarias que se opongan al presente Decreto.
 
-**Transitorio Primero.**
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac201 0-251%20Martes%2010%20Ext.pdf&anio=2010&mes=8
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+DECRETO 854 G.O. 27 DE AGOSTO DE 2010.
 
-**Transitorio Segundo.**
+Tomo CLXXXII, Núm. Ext. 271.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTICULO UNICO. QUE ADICIONA UN TÍTULO XXII, DENOMINADO DELITOS CONTRA LA SEGURIDAD PÚBLICA, CON UN CAPÍTULO I, BAJO EL RUBRO "ESPIONAJE CONTRA LAS INSTITUCIONES DE SEGURIDAD PÚBLICA", MISMO QUE CONSTA DE UN ARTÍCULO 371, AL
 
-G.O. 13 DE JUNIO DE 2014.
+LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Primero.**
+Reforma
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del Estado de Veracruz de Ignacio de la Llave.
+Numero TRANSITORIOS
 
-**Transitorio Segundo.**
+35 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 18 DE JULIO DE 2014.
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac201 0-271%20Viernes%2027%20Ext.pdf&anio=2010&mes=8
 
-DECRETO NÚMERO 268 POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTICULO 277 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+DECRETO 855. G.O. 8 DE SEPTIEMBRE DE 2010.
 
-**Transitorio Primero.**
+Tomo CLXXXII, Núm. Ext. 284.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+ARTICULO UNICO. QUE ADICIONA UN CAPÍTULO II, DENOMINADO MOVILIZACIÓN DE SERVICIOS DE EMERGENCIA, CON UN ARTÍCULO 372, AL TÍTULO XXII DELITOS CONTRA LA SEGURIDAD PÚBLICA, DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Segundo.**
+Reforma TRANSITORIOS
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 36 del estado.
 
-G.O. 18 DE JULIO DE 2014.
+Segundo. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-DECRETO NÚMERO 272 POR EL QUE SE ADICIONA EL ARTICULO 334 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac201 0-284%20Miercoles%2008%20Ext.pdf&anio=2010&mes=9
 
-**Transitorio Primero.**
+DECRETO 866 G.O. 7 DE OCTUBRE DE 2010.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del Estado de Veracruz de Ignacio de la Llave.
+Tomo CLXXXII, Núm. Ext. 318.
 
-**Transitorio Segundo.**
+ARTICULO UNICO. SE ADICIONA UN ARTÍCULO 206 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Reforma TRANSITORIOS
 
-G.O. 18 DE JULIO DE 2014.
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 37 del estado.
 
-DECRETO NÚMERO 273 POR EL QUE SE ADICIONA EL CAPÍTULO II BIS, AL TÍTULO XVII "DELITOS CONTRA EL SERVICIO PUBLICO" DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE, CON LA DENOMINACIÓN "DESAPARICIÓN FORZADA DE PERSONAS", QUE COMPRENDE LOS ARTÍCULOS 318 BIS, 318 TER, 318 QUATER, 318 QUINQUIES, 318 SEXTIES, 318 SEPTIES Y 318 OCTIES.
+Segundo. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-**Transitorio Primero.**
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac201 0-318%20Jueves%2007%20Ext.pdf&anio=2010&mes=10
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+DECRETO 869. G.O. 18 DE OCTUBRE DE 2010.
 
-**Transitorio Segundo.**
+Tomo CLXXXII, Núm. Ext. 331.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTICULO UNICO. ARTÍCULO PRIMERO. SE REFORMAN LOS ARTÍCULOS 14, FRACCIÓN XX, 19, 56, 67 FRACCIONES II Y III, 96 AL 101, 113 FRACCIÓN II INCISO C), 122 PÁRRAFO SEGUNDO, 132, FRACCIONES X Y XI, Y 163 PÁRRAFO SEGUNDO; SE ADICIONAN LOS ARTÍCULOS 4 CON LAS FRACCIONES VI BIS Y XIV BIS, 14 CON LAS FRACCIONES XXI A LA XXIV, 46 CON LOS PÁRRAFOS SEGUNDO AL SEXTO, 48 CON UN PÁRRAFO SEGUNDO, 54 CON LOS PÁRRAFOS SEGUNDO AL SEXTO, 62 CON UN PÁRRAFO QUE SERÁ EL SEGUNDO, CON EL CORRIMIENTO DEL ACTUAL A TERCERO, 67 CON UNA FRACCIÓN IV, 70 CON LOS PÁRRAFOS SEGUNDO Y TERCERO, 122 CON LOS PÁRRAFOS TERCERO Y CUARTO, 132 CON UNA FRACCIÓN XII, 163 CON UN PÁRRAFO TERCERO, Y 167 CON UN SEGUNDO PÁRRAFO; Y SE DEROGA LA FRACCIÓN XI DEL ARTÍCULO 20 DE LA LEY DE TRÁNSITO Y TRANSPORTE PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 21 DE JULIO DE 2014.
+Reforma
 
-**Transitorio Único.**
+Numero TRANSITORIOS
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+38 Primero. El presente Decreto entrará en vigor a partir de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-G.O. 27 DE AGOSTO DE 2014.
+Segundo. Se señala un término de cuatro meses para el cumplimiento de las disposiciones señaladas en los artículos 46 y 67 fracción IV de la Ley de Tránsito y Transporte para el Estado.
 
-**Transitorio Primero.**
+Tercero. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2010-
 
-**Transitorio Segundo.**
+331%20Lunes%2018%20Ext.pdf&anio=2010&mes=10
 
-La Secretaría de Seguridad Pública contará con un plazo de seis meses, a partir de la entrada en vigor del presente Decreto, para integrar el padrón de choferes de transporte público del Estado de Veracruz.
+DECRETO 291. G.O. 29 DE AGOSTO DE 2011.
 
-**Transitorio Tercero.**
+Tomo CLXXXIV, Núm. Ext. 268.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTICULO UNICO. QUE REFORMA EL ARTÍCULO 339 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 19 DE DICIEMBRE DE 2014.
+Reforma TRANSITORIOS
 
-**Transitorio Primero.**
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 39 del estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial órgano del gobierno del Estado de Veracruz de Ignacio de la Llave.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac201 1-268%20Lunes%2029%20Ext.pdf&anio=2011&mes=8
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 292. G.O 29 DE AGOSTO DE 2011.
 
-G.O. 27 DE ENERO DE 2015.
+Tomo CLXXXIV, Núm. Ext. 268.
 
-(F. DE E., G.O. 20 DE FEBRERO DE 2015)
+ARTICULO UNICO. SE REFORMAN LOS ARTÍCULOS 56, FRACCIONES II, III Y IV, Y 329, PÁRRAFOS SEGUNDO Y TERCERO; SE ADICIONAN UNA FRACCIÓN V AL ARTÍCULO 56, UN PÁRRAFO TERCERO AL ARTÍCULO 93, LOS PÁRRAFOS SEGUNDO Y TERCERO AL ARTÍCULO 104, UN PÁRRAFO CUARTO AL ARTÍCULO 137, UN PÁRRAFO SEGUNDO AL ARTÍCULO 319, UN PÁRRAFO QUE SERÁ EL SEGUNDO AL ARTÍCULO 329, CON EL CORRIMIENTO DE LOS ACTUALES SEGUNDO Y TERCERO, UN CAPÍTULO VII BIS, QUE SE DENOMINARÁ FEMINICIDIO, AL TÍTULO XXI DELITOS DE VIOLENCIA DE GÉNERO Y UN ARTÍCULO 367 BIS; Y SE DEROGA EL ARTÍCULO 368 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y Reforma SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Primero.**
+Numero
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+**TRANSITORIOS**
 
-**Transitorio Segundo.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 20 DE ABRIL DE 2015.
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac201 1-268%20Lunes%2029%20Ext.pdf&anio=2011&mes=8
 
-**Transitorio Primero.**
+DECRETO 296. G.O. 20 DE SEPTIEMBRE DE 2011.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+Tomo CLXXXIV, Núm. Ext. 298.
 
-**Transitorio Segundo.**
+ARTICULO UNICO. POR EL QUE SE ADICIONA UN CAPÍTULO III AL TÍTULO XXII DEL LIBRO SEGUNDO Y EL ARTÍCULO 373 AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se deroga cualquier disposición que contravenga el presente Decreto.
+Reforma
 
-G.O. 19 DE MAYO DE 2015.
+Numero TRANSITORIO
 
-**Transitorio Único.**
+41 Único. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+http://www.editoraveracruz.gob.mx/gacetas/2011/09/Gac2011-298%20Martes%2020%20Ext.pdf NOTA DEL EDITOR: A CONTINUACION SE TRASCRIBEN LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DE ACCION DE INCONSTITUCIONALIDAD DEL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, NUMERO 29/2011, POR EL QUE DECLARA LA INVALIDEZ DEL ARTICULO 373.
 
-G.O. 20 DE JULIO DE 2015.
+“ACCIÓN DE INCONSTITUCIONALIDAD 29/2011.
 
-**Transitorio Primero.**
+PROMOVENTE: COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+VISTO BUENO SR. MINISTRO PONENTE: MINISTRO JORGE MARIO PARDO REBOLLEDO.
 
-**Transitorio Segundo.**
+SECRETARIA: NÍNIVE ILEANA PENAGOS ROBLES.
 
-El Ejecutivo del Estado deberá adecuar el Reglamento sobre Bebidas Alcohólicas para el Estado de Veracruz de Ignacio de la Llave, en un plazo no mayor a noventa días, a partir de la publicación del presente Decreto.
+México, Distrito Federal. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al día veinte de junio de dos mil trece.
 
-**Transitorio Tercero.**
+V I S T O S para resolver la acción de inconstitucionalidad 29/2011, promovida por el Presidente de la Comisión Nacional de Derechos Humanos, y”
 
-Se deroga cualquier disposición que se contraponga al presente Decreto.
+PUNTO RESOLUTIVO
 
-G.O. 7 DE AGOSTO DE 2015.
+20/06/2013 PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad.
 
-DECRETO NÚMERO 586 POR EL QUE SE REFORMAN EL SEGUNDO PÁRRAFO DEL ARTÍCULO 220, EL SEGUNDO PÁRRAFO DEL ARTÍCULO 322; Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 172, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+SEGUNDO. Se declara la invalidez del artículo 373 del Código Penal de Veracruz, reformado mediante el Decreto número 296 publicado el veinte de septiembre de dos mil once, en la Gaceta Oficial de la entidad, en la inteligencia de que dicha declaración de invalidez tendrá efectos retroactivos a partir del veintiuno de septiembre de dos mil once.
 
-**Transitorio PRIMERO.**
+TERCERO. Publíquese esta sentencia en el Diario Oficial de la Federación, en la Gaceta Oficial, Órgano del Gobierno de del Estado de Veracruz de Ignacio de la Llave y en el Semanario Judicial de la Federación y su Gaceta.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+LOS DATOS DEL EXPEDIENTE Y LA SENTENCIA PUEDEN SER CONSULTADOS EN LA PAGINA OFICIAL WEB DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, EN LA LIGA ELECTRONICA SIGUIENTE:
 
-**Transitorio SEGUNDO.**
+http://www2.scjn.gob.mx/ConsultaTematica/PaginasPub/DetallePub.aspx?AsuntoID=132774
 
-Se otorga un término de noventa días al Ejecutivo del Estado para la adecuación de sus reglamentos y demás disposiciones conducentes.
+DECRETO 312. G.O. 14 DE DICIEMBRE DE 2011.
 
-**Transitorio TERCERO.**
+Tomo CLXXXIV, Núm. Ext. 405. ARTICULO UNICO. QUE REFORMA EL ARTÍCULO 290, FRACCIÓN V, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se derogan todas las disposiciones que se contrapongan al presente Decreto.
+**TRANSITORIOS**
 
-**Transitorio CUARTO.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial,
 
-El Secretario de Seguridad Pública del Estado, en términos de la normativa aplicable, presentará un reporte trimestral al Ejecutivo del Estado, sobre el estado que guarden los procedimientos de quejas ciudadanas y denuncias instauradas ante la Comisión de Honor y Justicia a que hace referencia la Ley del Sistema Estatal de Seguridad Pública.
+*Reforma Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.*
 
-G.O. 7 DE AGOSTO DE 2015.
+Numero
 
-DECRETO NÚMERO 590 POR EL QUE SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 319 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio PRIMERO.**
+42
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+http://www.editoraveracruz.gob.mx/gacetas/2011/12/Gac2011-405%20Miercoles%2014%20Ext.pdf
 
-**Transitorio SEGUNDO.**
+DECRETO 314. G.O. 14 DE DICIEMBRE DE 2011.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tomo CLXXXIV, Núm. Ext. 405.
 
-G.O. 1 DE DICIEMBRE DE 2015
+ARTICULO UNICO. QUE REFORMA LOS ARTÍCULOS 183, FRACCIÓN II, Y 185, FRACCIÓN II, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio PRIMERO.**
+Reforma
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+Numero TRANSITORIOS
 
-**Transitorio SEGUNDO.**
+43 Primero. El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-G.O. 13 DE ENERO DE 2016.
+http://www.editoraveracruz.gob.mx/gacetas/2011/12/Gac2011-405%20Miercoles%2014%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 611 QUE REFORMA EL ARTÍCULO 249 Y QUE ADICIONA UN CAPÍTULO I BIS, CON UN ARTÍCULO 249 BIS, AL TÍTULO IX DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 316 G.O. 2 DE ENERO DE 2012
 
-**Transitorio PRIMERO.**
+Tomo CLXXXV, Núm. Ext. 2. ARTICULO UNICO. QUE REFORMA LOS ARTÍCULOS 210, 211 PÁRRAFO PRIMERO Y 212 PÁRRAFO PRIMERO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Reforma TRANSITORIOS
 
-**Transitorio SEGUNDO.**
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 44 del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 1 DE FEBRERO DE 2016.
+http://www.editoraveracruz.gob.mx/gacetas/2012/01/Gac2012-002%20Lunes%2002%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 610 QUE REFORMA LAS FRACCIONES IX Y X Y ADICIONA LA FRACCIÓN XI AL ARTÍCULO 259 DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 550. G.O. 9 DE MAYO DE 2012.
 
-**Transitorio Primero.**
+Tomo CLXXXV, Núm. Ext. 153. ARTICULO UNICO. POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 80 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+TRANSITORIOS Reforma Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-**Transitorio Segundo.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+http://www.editoraveracruz.gob.mx/gacetas/2012/05/Gac2012-153%20Miercoles%2009%20Ext.pdf
 
-G.O. 5 DE FEBRERO DE 2016.
+DECRETO 585. G.O. 22 DE NOVIEMBRE DE 2012.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 615 QUE REFORMA LA DENOMINACIÓN DEL CAPÍTULO III DEL TÍTULO V DELITOS CONTRA LA LIBERTAD Y LA SEGURIDAD SEXUAL, DEL LIBRO SEGUNDO Y LOS ARTÍCULOS 196 Y 236 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Tomo CLXXXVI, Núm. Ext. 405.
 
-**Transitorio Primero.**
+ARTÍCULO ÚNICO. SE REFORMA EL ARTÍCULO 373 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Reforma TRANSITORIO
 
-**Transitorio Segundo.**
+Numero Único. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del 46 Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2012-
 
-G.O. 29 DE ABRIL DE 2016.
+405%20Jueves%2022%20Ext.pdf&anio=2012&mes=11
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 865 QUE REFORMA EL ARTÍCULO 86 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+DECRETO 808. G.O. 21 DE DICIEMBRE DE 2012
 
-**Transitorio Primero.**
+Tomo CLXXXVI, Núm. Ext. 446. ARTÍCULO SEGUNDO. SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 323 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+**TRANSITORIOS**
 
-**Transitorio Segundo.**
+Primero. El presente Decreto entrará en vigor el día primero de enero de dos mil trece, previa publicación en la Gaceta Oficial del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+*Reforma Numero Segundo. A partir del inicio de la vigencia de este Decreto, la Secretaría proporcionará a las sociedades de información crediticia autorizadas, conforme a la ley de la materia, los datos de 47 adeudos de ejercicios fiscales anteriores que a esa fecha no hayan sido cubiertos dentro de los plazos legalmente establecidos y hayan quedado firmes.*
 
-G.O. 3 DE AGOSTO DE 2016.
+http://www.editoraveracruz.gob.mx/gacetas/2012/12/Gac2012-446%20Viernes%2021%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 897 QUE ADICIONA EL ARTÍCULO 206 TER, AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+DECRETO 816. G.O. 7 DE FEBRERO DE 2013.
 
-**Transitorio PRIMERO.**
+Tomo CLXXXVII, Núm. Ext. 049. ARTICULO UNICO. POR EL QUE SE REFORMA EL ARTÍCULO 163 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+TRANSITORIO Reforma Numero Único. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-**Transitorio SEGUNDO.**
+48
 
-Se deroga cualquier disposición que contravenga el presente Decreto.
+http://www.editoraveracruz.gob.mx/gacetas/2013/02/Gac2013-049%20Jueves%2007%20Ext.pdf
 
-G.O. 30 DE DICIEMBRE DE 2016.
+DECRETO 845. G.O. 9 DE JULIO DE 2013.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 231 POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Tomo CLXXXVIII, Núm. 263. ARTÍCULO ÚNICO. SE REFORMAN LOS ARTÍCULOS: 205 FRACCIÓN III INCISOS A) Y B), 217 FRACCIONES X Y XI, Y 280 FRACCIONES I Y II; SE ADICIONAN A LOS ARTÍCULOS: 205 UN INCISO C) EN LA FRACCIÓN III, 217 LAS FRACCIONES XII Y XIII, Y 280 UNA FRACCIÓN III, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Primero.**
+TRANSITORIOS Reforma Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Segundo.**
+http://www.editoraveracruz.gob.mx/gacetas/2013/07/Gac2013-263%20Martes%2009.pdf
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 859. G.O. 14 DE AGOSTO DE 2013.
 
-G.O. 3 DE ENERO DE 2017.
+Tomo CLXXXVIII, Núm. Ext. 316.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 6 QUE REFORMA EL ARTÍCULO 156 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+ARTICULO UNICO. QUE REFORMA LOS ARTÍCULOS 33, 35 Y 87 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-**Transitorio Primero.**
+Reforma TRANSITORIOS
 
-El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial del estado.
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 50 del Estado.
 
-**Transitorio Segundo.**
+Segundo. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+http://www.editoraveracruz.gob.mx/gacetas/2013/08/Gac2013-316%20Miercoles%2014%20Ext.pdf
 
-G.O. 20 DE FEBRERO DE 2017.
+DECRETO 867 G.O. 22 DE AGOSTO DE 2013.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 241 QUE ADICIONA EL INCISO D) A LA FRACCIÓN III DEL ARTÍCULO 205 Y UN SEGUNDO PÁRRAFO AL ARTÍCULO 229 DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Tomo CLXXXVIII, Núm. 327.
 
-**Transitorio Primero.**
+ARTÍCULO ÚNICO. SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 154 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+TRANSITORIOS Reforma Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial Numero del estado.
 
-**Transitorio Segundo.**
+51
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 20 DE FEBRERO DE 2017.
+http://www.editoraveracruz.gob.mx/gacetas/2013/08/Gac2013-327%20Jueves%2022.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 242 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE, EN MATERIA DE DELITOS DE VIOLACIÓN Y PEDERASTIA”.]*
+DECRETO 877 G.O. 6 DE NOVIEMBRE DE 2013
 
-**Transitorio Primero.**
+Tomo CLXXXVIII, Núm. 435.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+ARTICULO PRIMERO. QUE REFORMA LAS FRACCIONES XIX Y XX Y ADICIONA LA FRACCIÓN XXI AL ARTÍCULO 18 TER DE LA LEY ORGÁNICA DEL PODER EJECUTIVO; QUE ADICIONA UN
 
-**Transitorio Segundo.**
+CAPÍTULO V BIS Y UN ARTÍCULO 27 TER A LA LEY DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA; Y QUE REFORMA LAS FRACCIONES II Y IIII Y ADICIONA LA FRACCIÓN IV AL ARTÍCULO 183 Y ADICIONA UN PÁRRAFO SEGUNDO AL ARTÍCULO 295 DEL CÓDIGO PENAL, ORDENAMIENTOS TODOS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se deroga cualquier disposición que contravenga al presente Decreto.
+TRANSITORIOS Reforma Numero Primero. El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-G.O. 4 DE JULIO DE 2017.
+52
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 295 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE."]*
+Segundo. El Ejecutivo del Estado, en un plazo no mayor a ciento ochenta días naturales, efectuará las modificaciones reglamentarias que se requieran para dar cumplimiento al presente Decreto, en la parte relativa a la creación de la Unidad de Policía Científica Preventiva.
 
-**Transitorio Primero.**
+Tercero. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+http://www.editoraveracruz.gob.mx/gacetas/2013/11/Gac2013-435%20Miercoles%2006.pdf
 
-**Transitorio Segundo.**
+DECRETO 257. G.O. 2 DE JUNIO DE 2014.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tomo CLXXXIX, Núm. 217.
 
-G.O. 15 DE AGOSTO DE 2017.
+ARTÍCULO ÚNICO. SE REFORMA EL ARTÍCULO 156 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 320 QUE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 319 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Reforma TRANSITORIOS
 
-**Transitorio Primero.**
+Numero 53 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Segundo.**
+http://www.editoraveracruz.gob.mx/gacetas/2014/06/Gac2014-217%20Lunes%2002.pdf
 
-En la aplicación del presente Decreto de reforma se empleará el principio de sucesión de normas penales sustantivas.
+DECRETO 274. G.O. 13 DE JUNIO DE 2014.
 
-G.O. 23 DE NOVIEMBRE DE 2017.
+Tomo CLXXXIX, Núm. Ext.236 ARTÍCULO PRIMERO. SE ADICIONA UN CAPÍTULO VI BIS AL TÍTULO III DEL LIBRO SEGUNDO Y EL ARTÍCULO 173 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 296 QUE REFORMA EL ARTÍCULO 190 QUÁTER Y LA DENOMINACIÓN DEL TÍTULO V BIS; ADICIONA EL CAPÍTULO III BIS AL TÍTULO V BIS Y EL ARTÍCULO 190 UNDECIES Y RECORRE LA NUMERACIÓN DE LOS ARTÍCULOS DEL CAPÍTULO IV DEL TÍTULO V BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+TRANSITORIOS Reforma Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, 54 órgano del gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio Primero.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+http://www.editoraveracruz.gob.mx/gacetas/2014/06/Gac2014-236%20Viernes%2013%20Ext.pdf
 
-**Transitorio Segundo.**
+DECRETO 268. G.O. 18 DE JULIO DE 2014.
 
-Se deroga cualquier disposición que contravenga el presente Decreto.
+Tomo CXC, Núm. 285.
 
-G.O. 23 DE NOVIEMBRE DE 2017.
+ARTÍCULO ÚNICO. SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 277 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 305 POR EL QUE SE REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA LA FRACCIÓN V AL ARTÍCULO 196 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+*Reforma Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Numero órgano del Gobierno del Estado.*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+55
 
-**Transitorio Segundo.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-En la aplicación de la presente reforma al tipo penal de discriminación de personas, se empleará el principio de sucesión de normas penales sustantivas.
+http://www.editoraveracruz.gob.mx/gacetas/2014/07/Gac2014-285%20Viernes%2018.pdf
 
-G.O. 23 DE NOVIEMBRE DE 2017.
+DECRETO 272. G.O. 18 DE JULIO DE 2014.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 314 QUE REFORMA LA FRACCIÓN TERCERA DEL ARTÍCULO 205 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+Tomo CXC, Núm. 285.
 
-**Transitorio Primero.**
+ARTÍCULO PRIMERO. SE ADICIONA EL ARTÍCULO 334 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+TRANSITORIOS Reforma Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Numero órgano del gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio Segundo.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-En la aplicación de la presente reforma, se empleará el principio de su sucesión de normas penales sustantivas.
+http://www.editoraveracruz.gob.mx/gacetas/2014/07/Gac2014-285%20Viernes%2018.pdf
 
-**Transitorio Tercero.**
+DECRETO 273. G.O. 18 DE JULIO DE 2014.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tomo CXC, Núm. 285.
 
-G.O. 1 DE DICIEMBRE DE 2017.
+ARTÍCULO ÚNICO. SE ADICIONA EL CAPÍTULO II BIS, AL TÍTULO XVII “DELITOS CONTRA EL SERVICIO PÚBLICO” DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE, CON LA DENOMINACIÓN “DESAPARICIÓN FORZADA DE PERSONAS”, QUE COMPRENDE LOS ARTÍCULOS 318 BIS, 318 TER, 318 QUÁTER, 318 QUINQUIES, 318 SEXTIES, 318 SEPTIES Y 318 OCTIES.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 358 QUE REFORMA LA FRACCIÓN III DEL ARTÍCULO 25 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+Reforma
 
-**Transitorio Primero.**
+Numero TRANSITORIOS
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+57 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio Segundo.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+http://www.editoraveracruz.gob.mx/gacetas/2014/07/Gac2014-285%20Viernes%2018.pdf
 
-G.O. 1 DE DICIEMBRE DE 2017.
+DECRETO 294. G.O. 27 DE AGOSTO DE 2014.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 359 QUE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 144 Y QUE ADICIONA UNA FRACCIÓN II BIS AL ARTÍCULO 367 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+Tomo CXC, Núm. 341.
 
-**Transitorio Primero.**
+ARTÍCULO SEGUNDO. SE ADICIONA UN PÁRRAFO SEGUNDO AL ARTÍCULO 344 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+TRANSITORIOS Reforma Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-**Transitorio Segundo.**
+58
 
-En la aplicación del presente Decreto de reforma se empleará el principio de sucesión de normas penales sustantivas.
+Segundo. La Secretaría de Seguridad Pública contará con un plazo de seis meses, a partir de la entrada en vigor del presente Decreto, para integrar el padrón de choferes de transporte público del Estado de Veracruz.
 
-**Transitorio Tercero.**
+Tercero. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto
+http://www.editoraveracruz.gob.mx/gacetas/2014/08/Gac2014-341%20Miercoles%2027.pdf
 
-G.O. 19 DE DICIEMBRE DE 2017.
+DECRETO 311. G.O 19 DE DICIEMBRE DE 2014.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 368 QUE ADICIONA EL CAPÍTULO IX DENOMINADO "DELITOS COMETIDOS POR SERVIDORES PÚBLICOS", CON LOS ARTÍCULOS 348 BIS, 348 TER, 348 QUATER Y 348 QUINQUIES, AL TÍTULO XVIII "DELITOS CONTRA LA PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA" DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+Tomo CXC, Núm. Ext. 506.
 
-**Transitorio Primero.**
+ARTÍCULO ÚNICO. SE REFORMA EL ARTÍCULO 352 Y SE DEROGAN LOS ARTÍCULOS 353, 354, 355, 356, 357 Y 358 DEL CAPÍTULO PRIMERO DEL TÍTULO XX DEL LIBRO SEGUNDO Y EL
 
-El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+CAPÍTULO SEGUNDO DEL MISMO TÍTULO, CON SUS ARTÍCULOS 359 Y 360, DEL CÓDIGO NÚMERO 586 PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Segundo.**
+Reforma
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Numero TRANSITORIOS
 
-G.O. 21 DE DICIEMBRE DE 2017.
+59 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial órgano del gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 379 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Primero.**
+http://www.editoraveracruz.gob.mx/gacetas/2014/12/Gac2014-506%20Viernes%2019%20Ext.pdf
 
-El presente Decreto entrará en vigor el día primero de enero del año dos mil dieciocho, previa publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+DECRETO 534. G.O. 27 DE ENERO DE 2015.
 
-**Transitorio Segundo.**
+Tomo CXCI, Núm. 037.
 
-Los procedimientos iniciados antes de la vigencia del presente Decreto continuarán su sustanciación de conformidad con la legislación aplicable al momento de ser iniciados.
+ARTÍCULO ÚNICO. SE ADICIONA EL CAPÍTULO VI BIS, CON UN ARTÍCULO 173 BIS, AL
 
-**Transitorio Tercero.**
+TÍTULO TERCERO DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Las personas sentenciadas continuarán cumpliendo la pena de conformidad con lo establecido en la legislación vigente en el momento en que la misma haya quedado firme.
+Reforma TRANSITORIOS
 
-**Transitorio Cuarto.**
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 60 órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-En la aplicación del presente Decreto se tendrá presente el principio de sucesión de normas sustantivas penales.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Quinto.**
+http://www.editoraveracruz.gob.mx/gacetas/2015/01/Gac2015-037%20Martes%2027.pdf
 
-A la fecha de entrada en vigor del presente Decreto, todas las menciones al salario mínimo como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía de las obligaciones y supuestos previstos en el Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, se entenderán referidas a la Unidad de Medida y Actualización.
+DECRETO 537. G.O. 20 DE ABRIL DEL 2015.
 
-G.O. 22 DE FEBRERO DE 2018.
+Tomo CXCI, Núm. Ext. 156.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 614 QUE ADICIONA UN CAPÍTULO Y UN ARTÍCULO AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+ARTÍCULO ÚNICO. SE REFORMA EL ARTÍCULO 206 DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Primero.**
+Reforma TRANSITORIOS
 
-El presente Decreto entrará en vigor a los noventa días siguientes de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, 61 órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio Segundo.**
+Segundo. Se deroga cualquier disposición que contravenga el presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+http://www.editoraveracruz.gob.mx/gacetas/2015/04/Gac2015-156%20Lunes%2020%20Ext.pdf
 
-G.O. 28 DE MAYO DE 2018.
+DECRETO 538. G.O. 19 DE MAYO DE 2015.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 638 QUE ADICIONA LA FRACCIÓN VII AL ARTÍCULO 144 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Tomo CXCI, Núm. Ext. 198.
 
-**Transitorio Primero.**
+ARTÍCULO ÚNICO. SE REFORMA EL ARTÍCULO 241 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+Reforma
 
-**Transitorio Segundo.**
+Numero TRANSITORIO
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+62 Único. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-G.O. 28 DE MAYO DE 2018.
+http://www.editoraveracruz.gob.mx/gacetas/2015/05/Gac2015-198%20Martes%2019%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 639 QUE ADICIONA LOS ARTÍCULOS 283 BIS Y 283 TER, ASÍ COMO EL CAPÍTULO V, AL TÍTULO XIII DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 580. G.O. 20 DE JULIO DE 2015.
 
-**Transitorio Primero.**
+Tomo CXCII, Núm. Ext. 286.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+ARTÍCULO PRIMERO. SE ADICIONAN LAS FRACCIONES IX Y X AL ARTÍCULO 4, ASÍ COMO UN SEGUNDO, TERCERO, CUARTO Y QUINTO PÁRRAFOS AL ARTÍCULO 174, Y UN CAPÍTULO III BIS AL TÍTULO DÉCIMO PRIMERO, REFERENTE A LA SALUBRIDAD LOCAL, QUE COMPRENDE LOS ARTÍCULOS 177 BIS, 177 TER, 177 QUATER, 177 QUINQUIES, 177 SEXIES, 177 SEPTIES, 177 OCTIES, 177 NONIES Y 177 DECIES A LA LEY DE SALUD DEL ESTADO DE Reforma VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Segundo.**
+Numero ARTÍCULO SEGUNDO. SE REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 285 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+**TRANSITORIOS**
 
-G.O. 16 DE AGOSTO DE 2018.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 650 QUE REFORMA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 181, Y ADICIONA LOS ARTÍCULOS 181 BIS, 181 TER, 181 QUÁTER, 181 QUINQUIES Y 181 SEXIES AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Segundo. El Ejecutivo del Estado deberá adecuar el Reglamento sobre Bebidas Alcohólicas para el Estado de Veracruz de Ignacio de la Llave, en un plazo no mayor a noventa días, a partir de la publicación del presente Decreto.
 
-**Transitorio Primero.**
+Tercero. Se deroga cualquier disposición que se contraponga al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+http://www.editoraveracruz.gob.mx/gacetas/2015/07/Gac2015-286%20Lunes%2020%20Ext.pdf
 
-**Transitorio Segundo.**
+DECRETO 586. G.O. 7 DE AGOSTO DE 2015.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tomo CXCII, Núm. Ext. 314.
 
-G.O. 20 DE AGOSTO DE 2018.
+ARTÍCULO PRIMERO. SE REFORMAN EL SEGUNDO PÁRRAFO DE LA FRACCIÓN VI DEL ARTÍCULO 53, EL PRIMER PÁRRAFO DEL ARTÍCULO 55, LOS ARTÍCULOS 59, 62 Y 63; Y SE ADICIONAN LOS INCISOS A), B) Y C) A LA FRACCIÓN VI DEL ARTÍCULO 53; TODOS DE LA LEY DE RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 687 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+ARTÍCULO SEGUNDO. SE REFORMAN LA FRACCIÓN III DEL ARTÍCULO 123, EL PRIMER PÁRRAFO DEL ARTÍCULO 125, LOS ARTÍCULOS 128, 148 Y 150; Y SE ADICIONAN UN SEGUNDO PÁRRAFO A LA FRACCIÓN III DEL ARTÍCULO 123 Y UN SEGUNDO PÁRRAFO AL ARTÍCULO 132, TODOS DE LA LEY DEL SISTEMA ESTATAL DE SEGURIDAD PÚBLICA PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Primero.**
+*Reforma Numero ARTÍCULO TERCERO. SE REFORMAN EL SEGUNDO PÁRRAFO DEL ARTÍCULO 220, EL SEGUNDO PÁRRAFO DEL ARTÍCULO 322; Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 172, DEL 64 CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+**TRANSITORIOS**
 
-**Transitorio Segundo.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
-En la aplicación del presente Decreto se empleará el principio de sucesión de normas penales sustantivas.
+Segundo. Se otorga un término de noventa días al Ejecutivo del Estado para la adecuación de sus reglamentos y demás disposiciones conducentes.
 
-G.O. 23 DE AGOSTO DE 2018.
+Tercero. Se derogan todas las disposiciones que se contrapongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 666 QUE REFORMA LOS PÁRRAFOS PRIMERO Y SEGUNDO Y ADICIONA UN PÁRRAFO CUARTO AL ARTÍCULO 154 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Cuarto. El Secretario de Seguridad Pública del Estado, en términos de la normativa aplicable, presentará un reporte trimestral al Ejecutivo del Estado, sobre el estado que guarden los procedimientos de quejas ciudadanas y denuncias instauradas ante la Comisión de Honor y Justicia a que hace referencia la Ley del Sistema Estatal de Seguridad Pública.
 
-**Transitorio Primero.**
+http://www.editoraveracruz.gob.mx/gacetas/2015/08/Gac2015-314%20Viernes%2007%20Ext.pdf
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+DECRETO 590. G.O. 7 DE AGOSTO DE 2015.
 
-**Transitorio Segundo.**
+Tomo CXCII, Núm. Ext. 314.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTÍCULO PRIMERO. SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 319 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 23 DE AGOSTO DE 2018.
+Reforma TRANSITORIOS
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 667 POR EL QUE SE REFORMA EL ARTÍCULO 177 Y SE ADICIONAN LOS ARTÍCULOS 177 BIS Y 177 TER AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, 65 órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio Primero.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+http://www.editoraveracruz.gob.mx/gacetas/2015/08/Gac2015-314%20Viernes%2007%20Ext.pdf
 
-**Transitorio Segundo.**
+DECRETO 594. G.O. 1 DE DICIEMBRE DE 2015.
 
-En la aplicación del presente Decreto se empleará el principio de sucesión de normas penales sustantivas.
+Tomo CXCII, Núm. Ext. 478.
 
-*[N. DE E. DECRETO NÚMERO 678 ABROGADO POR EL DECRETO NÚMERO 762, PUBLICADO EN LA G.O. DEL 27 DE SEPTIEMBRE DE 2018]*
+QUE ADICIONA, REFORMA Y DEROGA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE EN MATERIA DE LOS DELITOS CONTRA LA VIDA Y LA SALUD PERSONAL, DE LOS DELITOS DE PELIGRO PARA LA VIDA O LA SALUD PERSONAL, DE LOS DELITOS CONTRA LA LIBERTAD Y LA SEGURIDAD SEXUAL, DE LOS DELITOS CONTRA LA FAMILIA, DE LOS DELITOS CONTRA LA MORAL PÚBLICA Y DE LOS DELITOS DE VIOLENCIA DE GÉNERO Reforma Numero Articulo Primero. Se adiciona el TÍTULO V Bis, denominado: Delitos Contra el Libre Desarrollo de la Personalidad, y se incorporan en este título los Capítulos I, Artículos 190 Quater, 190 Quinquies; 66
 
-G.O. 4 DE SEPTIEMBRE DE 2018.
+Capítulo II, Artículos 190 Sexies, 190 Septies, 190 Octies y 190 Nonies; Capítulo III, Artículo 190 Decies y Capítulo IV, Artículos 190 Undecies, 190 Duodecies y 190 Terdecies, al Libro Segundo del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 678 POR EL QUE SE DEROGA EL CAPÍTULO II TER DEL TÍTULO XVII DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+Articulo Segundo. Se reforma el párrafo segundo y se adiciona un párrafo tercero al Artículo 154 Bis del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
 
-**Transitorio Primero.**
+Articulo Tercero. Se reforma el Artículo158 del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
 
-El presente Decreto entrará en vigor treinta días posteriores a su publicación en la Gaceta Oficial, órgano de Gobierno del Estado.
+Articulo Cuarto. Se reforma el párrafo tercero del Artículo 184, del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
 
-**Transitorio Segundo.**
+Articulo Quinto. Se reforma la Fracción II del Artículo185 del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Articulo Sexto. Se reforma el párrafo segundo y se adiciona un párrafo tercero al Artículo 367 Bis del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
 
-G.O. 11 DE SEPTIEMBRE DE 2018.
+Artículo Séptimo. Se derogan: el Capítulo I, artículos182 y 183, del Título V de los Delitos Contra la Libertad y la Seguridad Sexual; Capítulo II, artículos 285, 287, 288 y 289; Capítulo III, artículo 290;
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 719 POR EL QUE SE ADICIONA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 241 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Capítulo IV, artículo 292, y el Capítulo V, artículos 294 y 295, todos del Título XIV de los Delitos contra la Moral Pública, del Libro Segundo del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
 
-**Transitorio Primero.**
+TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Segundo. Se derogan todas las disposiciones legales que se opongan al presente Decreto.
 
-**Transitorio Segundo.**
+http://www.editoraveracruz.gob.mx/gacetas/2015/12/Gac2015-478%20Martes%2001%20Ext.pdf
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+*NOTA DEL EDITOR: A CONTINUACION SE TRASCRIBEN LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DE ACCION DE INCONSTITUCIONALIDAD DEL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, NUMERO 139/2015, POR EL QUE DECLARA LA INVALIDEZ DEL ARTICULO 158 EN LA PORCION NORMATIVA “INFECCIONES DE TRANSMISION SEXUAL U OTRAS.*
 
-G.O. 11 DE SEPTIEMBRE DE 2018.
+“ACCIÓN DE INCONSTITUCIONALIDAD 139/2015 PROMOVENTE: COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 720 QUE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 154 BIS DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ”.]*
+MINISTRO PONENTE: JOSÉ RAMÓN COSSÍO DÍAZ SECRETARIOS: LAURA PATRICIA ROJAS ZAMUDIO Y RAÚL MANUEL MEJÍA GARZA
 
-**Transitorio Primero.**
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al día treinta de abril de dos mil dieciocho por el que se emite la siguiente”
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+PUNTO RESOLUTIVO
 
-**Transitorio Segundo.**
+30/04/2018 “PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad promovida por la Comisión Nacional de los Derechos Humanos.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+SEGUNDO. Se declara la invalidez del artículo 158, en la porción normativa ‘infecciones de transmisión sexual u otras’, del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, la cual será retroactiva en términos de lo precisado en el último apartado de esta ejecutoria, en la inteligencia de que dichos efectos se surtirán con motivo de la notificación de los puntos resolutivos de este fallo al Congreso del Estado de Veracruz de Ignacio de la Llave.
 
-G.O. 27 DE SEPTIEMBRE DE 2018.
+TERCERO. Publíquese esta resolución en el Diario Oficial de la Federación, en la Gaceta Oficial del Estado de Veracruz y en el Semanario Judicial de la Federación y su Gaceta”.
 
-*[N. DE E. DEBIDO A SU IMPORTANCIA, SE TRANSCRIBE EL "DECRETO NÚMERO 762 QUE ABROGA EL DECRETO 678 POR EL QUE SE DEROGA EL CAPÍTULO II TER DEL TÍTULO XVII DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ".]*
+LOS DATOS DEL EXPEDIENTE Y LA SENTENCIAPUEDEN SER CONSULTADOS EN LA PAGINA WEB DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN , EN LA LIGA ELECTRONICA SIGUIENTE:
 
-DECRETO NÚMERO 762
+http://www2.scjn.gob.mx/ConsultaTematica/PaginasPub/DetallePub.aspx?AsuntoID=192027
 
-Que abroga el Decreto número 678 por el que se deroga el capítulo II ter del Título XVII del Libro Segundo del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
+DECRETO 611. G.O. 13 DE ENERO DE 2016.
 
-**Artículo primero.**
+Tomo CXCIII, Núm. Ext. 018.
 
-Se abroga el Decreto número 678 por el que se deroga el Capítulo II Ter del Título XVII del Libro Segundo del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
+ARTÍCULO ÚNICO. SE REFORMA EL ARTÍCULO 249 Y SE ADICIONA UN CAPÍTULO I BIS, CON UN ARTÍCULO 249 BIS, AL TÍTULO IX DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Artículo segundo.**
+TRANSITORIOS Reforma Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-Las disposiciones señaladas en el artículo anterior continuarán aplicándose en aquellos procedimientos iniciados antes de la entrada en vigor de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas; igualmente, en aquellos casos en que la continuidad de la conducta delictiva hubiera cesado antes de la entrada en vigor de dicho ordenamiento y en los procesos en etapa de ejecución anteriores a este inicio de vigencia, siempre que no se realice la traslación del tipo penal, conforme a la Ley General citada.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Primero.**
+http://www.editoraveracruz.gob.mx/gacetas/2016/01/Gac2016-018%20Miercoles%2013%20Ext.pdf
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+DECRETO 610 G.O. 1 DE FEBRERO DE 2016.
 
-**Transitorio Segundo.**
+Tomo CXCIII, Núm. Ext. 044.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTÍCULO ÚNICO. SE REFORMAN LAS FRACCIONES IX Y X Y SE ADICIONA LA FRACCIÓN XI AL ARTÍCULO 259 DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 29 DE NOVIEMBRE DE 2018.
+Reforma
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 718 POR EL QUE REFORMA EL ARTÍCULO 45 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE; ASÍ COMO POR EL QUE SE REFORMA EL ARTÍCULO 8° DE LA LEY DE VÍCTIMAS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, ADICIONÁNDOSE UN ARTÍCULO 64 BIS A LA LEY DE VÍCTIMAS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+Numero TRANSITORIOS
 
-**Transitorio Primero.**
+68 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano de Gobierno del Estado.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Segundo.**
+http://www.editoraveracruz.gob.mx/gacetas/2016/02/Gac2016-044%20Lunes%2001%20Ext.pdf
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+*NOTA DEL EDITOR: A CONTINUACION SE TRANSCRIBEN LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DE ACCION DE INCONSTITUCIONALIDAD DEL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, NUMERO 18/2016, POR EL QUE DECLARA LA INVALIDEZ DEL ARTICULO 259 FRACCION X.*
 
-G.O. 3 DE JUNIO DE 2019.
+“ACCIÓN DE INCONSTITUCIONALIDAD 18/2016 PROMOVENTE: PROCURADORA GENERAL DE LA REPÚBLICA
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 243 QUE REFORMA EL ARTÍCULO 298 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+PONENTE: MINISTRA NORMA LUCÍA PIÑA HERNÁNDEZ MINISTRO ENCARGADO DEL ENGROSE: JUAN LUIS GONZÁLEZ ALCÁNTARA CARRANCÁ.
 
-**Transitorio Primero.**
+SECRETARIOS: ROSALBA RODRÍGUEZ MIRELES
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+HORACIO VITE TORRES.
 
-**Transitorio Segundo.**
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión correspondiente al diecinueve de marzo de dos mil diecinueve emite la siguiente”
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+PUNTO RESOLUTIVO
 
-G.O. 4 DE JUNIO DE 2019.
+19/03/2019 “PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 251 QUE ADICIONA UN CAPÍTULO V, DENOMINADO "VIOLACIÓN A LA INTIMIDAD SEXUAL", QUE COMPRENDE LOS ARTÍCULOS 190 QUINDECIES, 190 SEXDECIES Y 190 SEPTENDECIM AL TÍTULO V BIS DEL LIBRO SEGUNDO Y DEROGA LOS ARTÍCULOS 177 BIS Y 177 TER, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+SEGUNDO. Se declara la invalidez del artículo 259, fracción X, del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, publicado mediante Decreto número 610, el primero de febrero de dos mil dieciséis, en la Gaceta Oficial de dicha entidad federativa; la cual surtirá sus efectos, en términos del último apartado de este fallo, a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio PRIMERO.**
+TERCERO. Publíquese esta sentencia en el Diario Oficial de la Federación, en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave, así como en el Semanario Judicial de la Federación y su Gaceta”.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+LOS DATOS DEL EXPEDIENTE Y LA SENTENCIAPUEDEN SER CONSULTADOS EN LA PAGINA WEB DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN , EN LA LIGA ELECTRONICA SIGUIENTE:
 
-**Transitorio SEGUNDO.**
+http://www2.scjn.gob.mx/consultatematica/paginaspub/detallepub.aspx?asuntoid=195161
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 615. G.O. 5 DE FEBRERO DE 2016.
 
-G.O. 5 DE JULIO DE 2019.
+Tomo CXCIII, Núm. Ext. 052.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 264 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+ARTÍCULO PRIMERO. SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO III DEL TÍTULO V DELITOS CONTRA LA LIBERTAD Y LA SEGURIDAD SEXUAL, DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Primero.**
+ARTÍCULO SEGUNDO. SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO196 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+*Reforma ARTÍCULO TERCERO. SE REFORMA EL PÁRRAFO TERCERO DEL ARTÍCULO 236 DEL Numero CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA 69 LLAVE.*
 
-**Transitorio Segundo.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-G.O. 8 DE AGOSTO DE 2019.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 280 QUE REFORMA EL ARTÍCULO 220 DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ”.]*
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac201 6-052%20Viernes%2005%20Ext.pdf&anio=2016&mes=2
 
-**Transitorio Primero.**
+DECRETO 865. G.O. 29 DE ABRIL DE 2016.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Tomo CXCIII, Núm. Ext. 172.
 
-**Transitorio Segundo.**
+ARTÍCULO ÚNICO. SE REFORMA EL ARTÍCULO 86 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Reforma
 
-G.O. 26 DE NOVIEMBRE DE 2019.
+Numero TRANSITORIOS
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 297 QUE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 154 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, 70 órgano del Gobierno del Estado.
 
-**Transitorio Primero.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2016- 172%20Viernes%2029%20Ext.pdf&anio=2016&mes=4
 
-**Transitorio Segundo.**
+DECRETO 897. G.O. 3 DE AGOSTO DE 2016.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tomo CXCIV, Núm. Ext. 308.
 
-G.O. 7 DE MAYO DE 2020.
+ÚNICO. SE ADICIONA EL ARTÍCULO 206 TER AL CAPÍTULO I, DEL TÍTULO VII DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 558 QUE ADICIONA LOS PÁRRAFOS TERCERO Y CUARTO DEL ARTÍCULO 157 DEL CÓDIGO CIVIL Y SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 329 DEL CÓDIGO PENAL AMBOS PARA EL ESTADO DE VERACRUZ”.]*
+Reforma TRANSITORIOS
 
-**Transitorio PRIMERO.**
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, 71 órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Segundo. Se deroga cualquier disposición que contravenga el presente Decreto.
 
-**Transitorio SEGUNDO.**
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2016-
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+308%20Miercoles%2003%20Ext.pdf&anio=2016&mes=8 NOTA DEL EDITOR: A CONTINUACION SE TRANSCRIBEN LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DE ACCION DE INCONSTITUCIONALIDAD DEL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, NUMERO 78/2016, POR EL QUE DECLARA LA INVALIDEZ DEL ARTICULO 206 TER.
 
-G.O. 3 DE JUNIO DE 2020.
+“ACCIÓN DE INCONSTITUCIONALIDAD 78/2016.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 563 QUE REFORMA EL ARTÍCULO 154 QUÁTER DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+PROMOVENTE: PROCURADORA GENERAL DE LA REPÚBLICA.
 
-**Transitorio Primero.**
+PONENTE:
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+MINISTRO ALBERTO PÉREZ DAYÁN.
 
-**Transitorio Segundo.**
+SECRETARIA:
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+IRMA GÓMEZ RODRÍGUEZ.
 
-G.O. 3 DE JULIO DE 2020.
+Vo. Bo.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 572 QUE REFORMA LOS ARTÍCULOS 190, 190 BIS Y 190 TER DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ”.]*
+Sr. Ministro.
 
-**Artículo Primero.**
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al día cuatro de julio de dos mil diecinueve.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Cotejó.
 
-**Artículo Segundo.**
+VISTOS, para resolver la acción de inconstitucionalidad identificada al rubro; y”
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+PUNTO RESOLUTIVO
 
-G.O. 3 DE JULIO DE 2020.
+04/07/2019 “PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 571 QUE ADICIONA UN INCISO C) AL PÁRRAFO CUARTO DEL ARTÍCULO 137, UN PÁRRAFO SEGUNDO, RECORRIÉNDOSE LOS SUBSECUENTES AL ARTÍCULO 196, UN PÁRRAFO SEGUNDO, RECORRIÉNDOSE LOS SUBSECUENTES AL ARTÍCULO 226 Y EL ARTÍCULO 331 BIS AL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ”.]*
+SEGUNDO. Se declara la invalidez del artículo 206 Ter del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, adicionado mediante Decreto Número 897, publicado en la Gaceta Oficial de dicha entidad el tres de agosto de dos mil dieciséis; en la inteligencia de que esta declaración de invalidez con efectos retroactivos surtirá sus efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Poder Legislativo del Estado de Veracruz de Ignacio de la Llave.
 
-**Artículo Primero.**
+TERCERO. Publíquese esta resolución en el Diario Oficial de la Federación, en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave, así como en el Semanario Judicial de la Federación y su Gaceta”.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+LOS DATOS DEL EXPEDIENTE Y LA SENTENCIAPUEDEN SER CONSULTADOS EN LA PAGINA WEB DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN , EN LA LIGA ELECTRONICA SIGUIENTE:
 
-**Artículo Segundo.**
+http://www2.scjn.gob.mx/consultatematica/paginaspub/detallepub.aspx?asuntoid=204091
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 231. G.O 30 DE DICIEMBRE DE 2016.
 
-G.O. 15 DE SEPTIEMBRE DE 2020.
+Tomo CXCIV, Núm. Ext. 522. ARTÍCULO ÚNICO. Se reforman los artículos 186 en sus párrafos primero y tercero, 190 párrafo primero, 190 BIS, 190 Ter, así como el Capitulo Quinto, Del Título Quinto, Del Libro Segundo del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 582 QUE REFORMA, DEROGA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS, LA LEY ORGÁNICA DEL PODER JUDICIAL, LA LEY ORGÁNICA DE LA FISCALÍA GENERAL Y EL CÓDIGO PENAL; ORDENAMIENTOS TODOS DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, EN MATERIA DE PARIDAD DE GÉNERO Y VIOLENCIA POLÍTICA CONTRA LAS MUJERES EN RAZÓN DE GÉNERO”.]*
+**TRANSITORIOS**
 
-**Artículo Primero.**
+*Reforma Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial Numero órgano del gobierno del Estado de Veracruz de Ignacio de la Llave.*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Artículo Segundo.**
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2016-
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+522%20Viernes%2030%20TOMO%20XVI%20Ext.pdf&anio=2016&mes=12
 
-G.O. 13 DE NOVIEMBRE DE 2020.
+DECRETO 6. G.O 3 DE ENERO DE 2017.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 602 QUE REFORMA EL PÁRRAFO TERCERO DEL ARTÍCULO 184 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Tomo CXCV, Núm. Ext. 004.
 
-**Transitorio PRIMERO.**
+ARTÍCULO ÚNICO. Se reforma el artículo 156 del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+TRANSITORIOS Reforma Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 73 órgano del gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio SEGUNDO.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2017-
 
-G.O. 10 DE MARZO DE 2021.
+004%20Martes%2003%20Ext.pdf&anio=2017&mes=1
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 835 QUE REFORMA LOS INCISOS A), B) Y C) DE LA FRACCIÓN III DEL ARTÍCULO 205 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 241. G.O. 20 DE FEBRERO DE 2017.
 
-**Transitorio PRIMERO.**
+Tomo CXCV, Núm. Ext. 072.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+ARTÍCULO ÚNICO. SE ADICIONA EL INCISO D) A LA FRACCIÓN III DEL ARTÍCULO 205 Y UN SEGUNDO PÁRRAFO AL ARTÍCULO 229 DEL CÓDIGO PENAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio SEGUNDO.**
+Reforma
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+Numero TRANSITORIOS
 
-G.O. 11 DE MARZO DE 2021.
+74 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 848 QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA El ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE, EN MATERIA DE EXTORSIÓN, ROBO, DESPOJO, ULTRAJES A LA AUTORIDAD, CONTRA LAS INSTITUCIONES DE SEGURIDAD PÚBLICA Y CONTRA LA SEGURIDAD DE LA COMUNIDAD”.]*
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio PRIMERO.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2017-
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+072%20Lunes%2020%20Ext.pdf&anio=2017&mes=2
 
-**Transitorio SEGUNDO.**
+DECRETO 242. G.O. 20 DE FEBRERO DE 2017.
 
-Los procedimientos iniciados antes de la vigencia del presente Decreto continuarán su sustanciación de conformidad con la legislación aplicable al momento de ser iniciados.
+Tomo CXCV, Núm. Ext. 072.
 
-**Transitorio TERCERO.**
+ARTÍCULO ÚNICO. SE REFORMAN LOS ARTÍCULOS 185 FRACCIONES III Y IV, Y 190 QUINQUIES, FRACCIONES IV Y V; Y SE ADICIONAN LA FRACCIÓN V AL ARTÍCULO 185 Y LA FRACCIÓN VI AL ARTÍCULO 190 QUINQUIES, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Las personas sentenciadas continuarán cumpliendo la pena de conformidad con lo establecido en la legislación vigente en el momento en que la misma haya quedado firme.
+Reforma
 
-**Transitorio CUARTO.**
+Numero TRANSITORIOS
 
-En la aplicación del presente Decreto se tendrá presente el principio de sucesión de normas sustantivas penales.
+75 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
-**Transitorio QUINTO.**
+Segundo. Se deroga cualquier disposición que contravenga al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2017-
 
-G.O. 20 DE JULIO DE 2021.
+072%20Lunes%2020%20Ext.pdf&anio=2017&mes=2
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 857 QUE REFORMA LOS ARTÍCULOS 149,150, 151, 153 Y 154 Y DEROGA EL ARTÍCULO 152 TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 295. G.O. 4 DE JULIO DE 2017.
 
-**Transitorio Primero.**
+Tomo CXCVI, Núm. Ext. 264.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+ARTÍCULO ÚNICO. SE REFORMA EL ARTÍCULO 210 Y SE ADICIONA EL ARTÍCULO 210 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Segundo.**
+Reforma TRANSITORIOS
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, 76 órgano del Gobierno del Estado.
 
-G.O. 15 DE NOVIEMBRE DE 2021.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 871 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES A LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA Y DEL CÓDIGO PENAL, AMBOS PARA EL ESTADO DE VERACRUZ”.]*
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2017-
 
-**Transitorio PRIMERO.**
+264%20Martes%2004%20Ext.pdf&anio=2017&mes=7
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+DECRETO 320. G.O. 15 DE AGOSTO DE 2017.
 
-**Transitorio SEGUNDO.**
+Tomo CXCVI, Núm. Ext. 32.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTÍCULO ÚNICO. SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 319 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-G.O. 28 DE FEBRERO DE 2022.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 233 QUE DEROGA LAS FRACCIONES II Y IV DEL ARTÍCULO 331 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial Reforma Numero del estado.
 
-**Transitorio Primero.**
+77 Segundo. En la aplicación del presente Decreto de reforma se empleará el principio de sucesión de normas penales sustantivas.
 
-El presente Decreto iniciará su vigencia el día de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2017-
 
-**Transitorio Segundo.**
+324%20Martes%2015%20TOMO%20III%20Ext.pdf&anio=2017&mes=8
 
-En la aplicación del presente Decreto se tendrá presente el principio de sucesión de normas sustantivas penales.
+DECRETO 296. G.O. 23 DE NOVIEMBRE DE 2017.
 
-G.O. 7 DE AGOSTO DE 2024.
+Tomo CXCVI, Núm. Ext. 468.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 730 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ESTATAL DE MITIGACIÓN Y ADAPTACIÓN ANTE LOS EFECTOS DEL CAMBIO CLIMÁTICO, DE LA LEY ESTATAL DE PROTECCIÓN AMBIENTAL Y DEL CÓDIGO PENAL, TODOS ORDENAMIENTOS DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+ARTÍCULO ÚNICO. SE REFORMAN EL ARTÍCULO 190 QUATER Y LA DENOMINACIÓN DEL
 
-**Artículo PRIMERO.**
+TÍTULO V BIS; SE ADICIONAN EL CAPÍTULO III BIS AL TÍTULO V BIS Y EL ARTÍCULO 190 UNDECIES Y SE RECORRE LA NUMERACIÓN DE LOS ARTÍCULOS DEL CAPÍTULO IV DEL
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta del Estado.
+TÍTULO V BIS, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Artículo SEGUNDO.**
+Reforma
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Numero TRANSITORIOS
 
-**Artículo TERCERO.**
+78 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-Se concede un plazo de sesenta días, contado a partir del inicio de la vigencia del presente Decreto, a efecto de que realicen las modificaciones necesarias a que haya lugar para el puntual cumplimiento del mismo.
+Segundo. Se deroga cualquier disposición que contravenga el presente Decreto.
 
-G.O. 21 DE AGOSTO DE 2024.
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2017-
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 737 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES A LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA Y DEL CÓDIGO PENAL, AMBOS ORDENAMIENTOS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+468%20Jueves%2023%20Ext.pdf&anio=2017&mes=11
 
-**Transitorio PRIMERO.**
+DECRETO 305. G.O. 23 DE NOVIEMBRE DE 2017.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+Tomo CXCVI, Núm. Ext. 468.
 
-**Transitorio SEGUNDO.**
+ARTÍCULO ÚNICO. SE REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA LA FRACCIÓN V, AL ARTÍCULO 196 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Reforma TRANSITORIOS
 
-G.O. 7 DE MARZO DE 2025.
+Numero 79 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 239 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE VERACRUZ DE IGNACIO DE LLAVE, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, DE LA LEY DE VÍCTIMAS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, DEL CÓDIGO CIVIL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE Y DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Segundo. En la aplicación de la presente reforma al tipo penal de discriminación de personas, se empleará el principio de sucesión de normas penales sustantivas.
 
-**Transitorio PRIMERO.**
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2017-
 
-El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial, Órgano del Estado de Veracruz.
+468%20Jueves%2023%20Ext.pdf&anio=2017&mes=11
 
-**Transitorio SEGUNDO.**
+DECRETO 314. G.O. 23 DE NOVIEMBRE DE 2017.
 
-La Fiscalía General del Estado de Veracruz contará con un plazo de ciento veinte días contados a partir de la entrada en vigor del presente Decreto, para realizar las adecuaciones, adiciones y modificaciones necesarias a su normatividad interna, así como la capacitación a su personal, para garantizar la debida aplicación, investigación y persecución de la Violencia Vicaria.
+Tomo CXCVI, Núm. Ext. 468.
 
-**Transitorio TERCERO.**
+ARTÍCULO ÚNICO. SE REFORMA LA FRACCIÓN TERCERA DEL ARTÍCULO 205 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Reforma TRANSITORIOS
 
-G.O. 31 DE OCTUBRE DE 2025.
+Numero 80 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Segundo. En la aplicación de la presente reforma, se empleará el principio de su sucesión de normas penales sustantivas.
 
-**Transitorio PRIMERO.**
+Tercero. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2017-
 
-**Transitorio SEGUNDO.**
+468%20Jueves%2023%20Ext.pdf&anio=2017&mes=11
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 358. G.O. 1 DE DICIEMBRE DE 2017.
 
-G.O. 11 DE DICIEMBRE DE 2025.
+Tomo CXCVI, Núm. Ext. 480.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 274 POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL, DE LA LEY ÓRGÁNICA DEL PODER EJECUTIVO Y DE LA LEY ÓRGÁNICA DE LA FISCALÍA GENERAL, TODOS ORDENAMIENTOS DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, EN MATERIA DE ARMONIZACIÓN NACIONAL DEL DELITO DE EXTORSIÓN”.]*
+ARTÍCULO ÚNICO. SE REFORMA LA FRACCIÓN III DEL ARTÍCULO 25 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
 
-**Transitorio Primero.**
+Reforma TRANSITORIOS
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+Numero 81 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
-**Transitorio Segundo.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-En los procesos pendientes de dictarse sentencia en primera y segunda instancia, a partir de la entrada en vigor de este Decreto, el órgano jurisdiccional podrá efectuar la traslación del tipo en beneficio de la persona a sentenciar, de conformidad con la conducta delictiva de extorsión, sus modalidades o agravantes que se hayan acreditado.
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2017-
+
+480%20Viernes%2001%20Ext.pdf&anio=2017&mes=12
+
+*NOTA DEL EDITOR: A CONTINUACION SE TRANSCRIBEN LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DE ACCION DE INCONSTITUCIONALIDAD DEL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, NUMERO 1/2018, POR EL QUE DECLARA LA INVALIDEZ DEL ARTICULO 80, SEGUNDO PARRAFO DEL CODIGO PENAL.*
+
+“ACCIÓN DE INCONSTITUCIONALIDAD 1/2018.
+
+PROMOVENTE: COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS.
+
+PONENTE:
+
+MINISTRO ALBERTO PÉREZ DAYÁN.
+
+SECRETARIO:
+
+ISIDRO MUÑOZ ACEVEDO.
+
+Vo.Bo.
+
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al día cinco de noviembre de dos mil diecinueve.”
+
+VISTOS, para resolver el expediente relativo a la acción de inconstitucionalidad identificada al rubro; y
+
+Punto Resolutivo
+
+05/11/2019 “PRIMERO. Es procedente pero infundada la presente acción de inconstitucionalidad.
+
+SEGUNDO. Se reconoce la validez del artículo 25, fracción III, párrafo segundo, en su porción normativa ‘lesión o incluso la privación de la vida’, del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, reformado mediante Decreto Número 358, publicado en la Gaceta Oficial de dicha entidad federativa el primero de diciembre de dos mil diecisiete, en los términos precisados en el considerando quinto de esta ejecutoria.
+
+TERCERO. Publíquese esta resolución en el Semanario Judicial de la Federación y su Gaceta.”
+
+LOS DATOS DEL EXPEDIENTE Y LA SENTENCIA PUEDEN SER CONSULTADOS EN LA PAGINA OFICIAL WEB DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LA LIGA ELECTRONICA SIGUIENTE:
+
+http://www2.scjn.gob.mx/consultatematica/paginaspub/detallepub.aspx?asuntoid=229244
+
+DECRETO 359. G.O. 1 DE DICIEMBRE DE 2017.
+
+Tomo CXCVI, Núm. Ext. 480.
+
+ARTÍCULO ÚNICO. SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 144 Y SE ADICIONA UNA FRACCIÓN II BIS AL ARTÍCULO 367 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+TRANSITORIOS Reforma Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 82 del Estado.
+
+Segundo. En la aplicación del presente Decreto de reforma se empleará el principio de sucesión de normas penales sustantivas.
+
+Tercero. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2017-
+
+480%20Viernes%2001%20Ext.pdf&anio=2017&mes=12
+
+DECRETO 368. G.O. 19 DE DICIEMBRE DE 2017.
+
+Tomo CXCVI, Núm. Ext. 504.
+
+ARTÍCULO ÚNICO. SE ADICIONA EL CAPÍTULO IX, DENOMINADO "DELITOS COMETIDOS POR SERVIDORES PÚBLICOS", CON LOS ARTÍCULOS 348 BIS, 348 TER, 348 QUATER Y 348 QUINQUIES, AL TÍTULO XVIII "DELITOS CONTRA LA PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA", DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y Reforma SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+Numero
+
+83 TRANSITORIOS
+
+Primero. El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2017-
+
+504%20Martes%2019%20TOMO%20I%20Ext.pdf&anio=2017&mes=12
+
+DECRETO 379. G.O. 21 DE DICIEMBRE DE 2017.
+
+Tomo CXCVI, Núm. Ext. 508.
+
+ARTÍCULO ÚNICO. SE REFORMAN LAS DENOMINACIONES DEL CAPÍTULO X DEL TÍTULO II, LA DEL CAPÍTULO XI DEL TÍTULO III, AMBOS DEL LIBRO PRIMERO; LA DENOMINACIÓN DEL
+
+TÍTULO XVII DEL LIBRO SEGUNDO; LOS ARTÍCULOS 42, 73, 315 ÚLTIMO PÁRRAFO, 318 PRIMER PÁRRAFO, 321, 322 Y 327; Y SE ADICIONAN LAS FRACCIONES IV, V Y VI AL ARTÍCULO 315; LAS FRACCIONES VII A XX AL 318; LA FRACCIÓN III AL 322; UN CAPÍTULO II Reforma BIS CON EL ARTÍCULO 318 BIS, RECORRIÉNDOSE EL CAPÍTULO SUBSECUENTE CON LOS Numero ARTÍCULOS 318 TER AL 318 NONIES; UN CAPÍTULO V BIS CON LOS ARTÍCULOS 322 BIS, 322 84 TER Y 322 QUÁTER, DEL TÍTULO XVII DEL LIBRO SEGUNDO, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor el día primero de enero del año dos mil dieciocho, previa publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+
+Segundo. Los procedimientos iniciados antes de la vigencia del presente Decreto continuarán su sustanciación de conformidad con la legislación aplicable al momento de ser iniciados.
+
+Tercero. Las personas sentenciadas continuarán cumpliendo la pena de conformidad con lo establecido en la legislación vigente en el momento en que la misma haya quedado firme.
+
+Cuarto. En la aplicación del presente Decreto se tendrá presente el principio de sucesión de normas sustantivas penales.
+
+Quinto. A la fecha de entrada en vigor del presente Decreto, todas las menciones al salario mínimo como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía de las obligaciones y supuestos previstos en el Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, se entenderán referidas a la Unidad de Medida y Actualización. https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2017-
+
+508%20Jueves%2021%20Ext.pdf&anio=2017&mes=12
+
+*NOTA DEL EDITOR: A CONTINUACION SE TRANSCRIBEN LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DE ACCION DE INCONSTITUCIONALIDAD DEL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, NUMERO 17/2018, POR EL QUE SE DECLARA LA INVALIDEZ DE LOS ARTÍCULOS 42, PÁRRAFO SEGUNDO, FRACCIÓN I, INCISO B), Y 318, FRACCIONES VIII Y XVIII. NOTIFICADOS AL PODER LEGISLATIVO EL 9 DE OCTUBRE DE 2019.*
+
+PUNTO RESOLUTIVO
+
+08/10/2019 “PRIMERO. Son procedentes y fundadas las presentes acciones de inconstitucionalidad.
+
+SEGUNDO. Se declara la invalidez de los artículos 42, párrafo segundo, fracción I, inciso b), y 318, fracciones VIII y XVIII, del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, reformados y adicionados mediante Decreto número 379, publicado en la Gaceta Oficial de dicha entidad federativa el veintiuno de diciembre de dos mil diecisiete, en términos del considerando quinto de esta ejecutoria y para los efectos retroactivos precisados en el considerando sexto de esta decisión.
+
+TERCERO. Se declara la invalidez, por extensión, de los artículos 94, párrafo último, en su porción normativa ‘secuestro’, y del 163 al 167 del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, la cual surtirá sus efectos retroactivos a partir de la entrada en vigor de la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, en los términos precisados en el considerando sexto de esta determinación.
+
+CUARTO. Las declaraciones de invalidez decretadas en este fallo surtirán sus efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso del Estado de Veracruz de Ignacio de la Llave.
+
+QUINTO. Publíquese esta resolución en el Diario Oficial de la Federación, en la Gaceta Oficial Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+LOS DATOS DEL EXPEDIENTE Y LA SENTENCIA PUEDEN SER CONSULTADOS EN LA PAGINA OFICIAL WEB DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LA LIGA ELECTRONICA SIGUIENTE: http://www2.scjn.gob.mx/ConsultaTematica/PaginasPub/DetallePub.aspx?AsuntoID=230106
+
+DECRETO 614 G.O. 22 DE FEBRERO 2018.
+
+Tomo CXCVII, Núm. Ext. 078.
+
+ARTÍCULO ÚNICO. SE ADICIONA EL CAPÍTULO VII TER, CON LA DENOMINACIÓN "VIOLENCIA POLÍTICA" Y, EN ESTE, EL ARTÍCULO 367 TER, AL TÍTULO XXI DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE. Reforma
+
+Numero TRANSITORIOS
+
+85 Primero. El presente Decreto entrará en vigor a los noventa días siguientes de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2018-
+
+078%20Jueves%2022%20TOMO%20I%20Ext.pdf&anio=2018&mes=2
+
+DECRETO 638. G.O. 28 DE MAYO DE 2018.
+
+Tomo CXCVII, Núm. Ext. 212.
+
+ARTÍCULO ÚNICO. SE ADICIONA LA FRACCIÓN VII AL ARTÍCULO 144 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE. Reforma
+
+Numero TRANSITORIOS
+
+86 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2018-
+
+212%20Lunes%2028%20Ext.pdf&anio=2018&mes=5
+
+DECRETO 639. G.O. 28 DE MAYO DE 2018.
+
+Tomo CXCVII, Núm. Ext. 212.
+
+ARTÍCULO ÚNICO. SE ADICIONAN LOS ARTÍCULOS 283 BIS Y 283 TER, ASÍ COMO EL
+
+CAPÍTULO V, AL TÍTULO XIII DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+Reforma TRANSITORIOS
+
+Numero Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial 87 del estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2018-
+
+212%20Lunes%2028%20Ext.pdf&anio=2018&mes=5
+
+DECRETO 650. G.O. 16 DE AGOSTO DE 2018.
+
+Tomo CXCVIII, Núm. Ext. 328.
+
+ARTÍCULO ÚNICO. SE REFORMA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 181; Y SE ADICIONAN LOS ARTÍCULOS 181 BIS, 181 TER, 181 QUATER, 181 QUINQUIES Y 181 SEXIES AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE Reforma Numero
+
+TRANSITORIOS 88
+
+Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://www.pjeveracruz.gob.mx/Tutores/filesSis/ConvocatoriaTutoresCuradores.pdf
+
+DECRETO 687 G.O. 20 DE AGOSTO DE 2018
+
+Tomo CXCVIII, Núm. Ext. 332.
+
+ARTÍCULO ÚNICO. SE REFORMA EL ARTÍCULO 371; Y SE ADICIONAN LOS ARTÍCULOS 371 BIS, 371 TER, 371 QUÁTER Y 371 QUINQUIES, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+Reforma Numero
+
+TRANSITORIOS 89
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+
+Segundo. En la aplicación del presente Decreto se empleará el principio de sucesión de Normas penales sustantivas.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2018-
+
+332%20Lunes%2020%20TOMO%20II%20Ext.pdf&anio=2018&mes=8
+
+DECRETO 666 G.O. 23 DE AGOSTO DE 2018
+
+Tomo CXCVIII, Núm. Ext. 338.
+
+ARTÍCULO ÚNICO. SE REFORMAN LOS PÁRRAFOS PRIMERO Y SEGUNDO Y SE ADICIONA UN PÁRRAFO CUARTO AL ARTÍCULO 154 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+Reforma TRANSITORIOS
+
+Numero 90 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2018-
+
+338%20Jueves%2023%20TOMO%20I%20Ext.pdf&anio=2018&mes=8
+
+DECRETO 667 G.O. 23 DE AGOSTO DE 2018.
+
+Tomo CXCVIII, Núm. Ext. 338.
+
+ARTÍCULO ÚNICO. SE REFORMA EL ARTÍCULO 177 Y SE ADICIONAN LOS ARTÍCULOS 177 BIS Y 177 TER DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+Reforma TRANSITORIOS
+
+Numero 91 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2018-
+
+338%20Jueves%2023%20TOMO%20I%20Ext.pdf&anio=2018&mes=8
+
+DECRETO 678. G.O. 4 DE SEPTIEMBRE DE 2018.
+
+Tomo CXCVIII, Núm. Ext. 354.
+
+ARTÍCULO ÚNICO. SE DEROGA EL CAPÍTULO II TER DEL TÍTULO XVII DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+Reforma
+
+Numero TRANSITORIOS
+
+92 Primero. El presente Decreto entrará en vigor treinta días posteriores a su publicación en la Gaceta Oficial, órgano de Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2018-
+
+354%20Martes%2004%20TOMO%20I%20Ext.pdf&anio=2018&mes=9
+
+*Nota: Con fecha 27 de septiembre de 2018 se publicó en la Gaceta Oficial del Estado de Veracruz el Decreto 762 que abroga el presente decreto 678 y determina la continuación de la aplicación de esas disposiciones en aquellos procedimientos iniciados en los casos especificados en el artículo segundo*
+
+de dicho decreto. Para mayor información ver el contenido de la ficha de reforma No. 95
+
+DECRETO 719. G.O. 11 DE SEPTIEMBRE DE 2018.
+
+Tomo CXCVIII, Núm. Ext. 364.
+
+ARTÍCULO ÚNICO: SE ADICIONA UN PÁRRAFO SEGUNDO AL ARTÍCULO 241 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+Reforma TRANSITORIOS
+
+Numero Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, 93 órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2018-
+
+364%20Martes%2011%20TOMO%20I%20Ext.pdf&anio=2018&mes=9
+
+DECRETO 720. G.O. 11 DE SEPTIEMBRE DE 2018.
+
+Tomo CXCVIII, Núm. Ext. 364.
+
+ARTÍCULO ÚNICO: SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 154 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+Reforma
+
+Numero TRANSITORIOS
+
+94 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2018-
+
+364%20Martes%2011%20TOMO%20I%20Ext.pdf&anio=2018&mes=9
+
+DECRETO 762. G.O. 27 DE SEPTIEMBRE DE 2018.
+
+Tomo CXCVIII, Núm. Ext. 388. QUE ABROGA EL DECRETO NÚMERO 678 POR EL QUE SE DEROGA EL CAPÍTULO II TER DEL TÍTULO XVII DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+*Reforma Artículo primero. Se abroga el Decreto número 678 por el que se deroga el Capítulo II Ter del Título Numero XVII del Libro Segundo del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave.*
+
+95
+
+Artículo segundo. Las disposiciones señaladas en el artículo anterior continuarán aplicándose en aquellos procedimientos iniciados antes de la entrada en vigor de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas; igualmente, en aquellos casos en que la continuidad de la conducta delictiva hubiera cesado antes de la entrada en vigor de dicho ordenamiento y en los procesos en etapa de ejecución anteriores a este inicio de vigencia, siempre que no se realice la traslación del tipo penal, conforme a la Ley General citada.
+
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2018-
+
+388%20Jueves%2027%20TOMO%20IV%20Ext.pdf&anio=2018&mes=9
+
+DECRETO 718 G.O. 29 DE NOVIEMBRE DE 2018.
+
+Tomo CXCVIII, Núm. Ext. 478. ARTÍCULO PRIMERO.- SE ADICIONA LA FRACCIÓN VII DEL ARTÍCULO 45, RECORRIÉNDOSE LAS SUBSECUENTES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+Reforma
+
+Numero TRANSITORIOS
+
+96 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano de Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2018-
+
+478%20Jueves%2029%20TOMO%20II%20Ext.pdf&anio=2018&mes=11
+
+DECRETO 243. G.O. 3 DE JUNIO DE 2019.
+
+Tomo CXCIX, Núm. Ext. 220.
+
+ARTÍCULO ÚNICO. SE REFORMA EL ARTÍCULO 298 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+Reforma
+
+Numero TRANSITORIOS
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2019-
+
+220%20Lunes%2003%20TOMO%20I%20Ext.pdf&anio=2019&mes=6
+
+DECRETO 251 G.O. 4 DE JUNIO DE 2019
+
+Tomo CXCIX, Núm. Ext. 222.
+
+ARTÍCULO ÚNICO. SE ADICIONA UN CAPÍTULO V DENOMINADO “VIOLACIÓN A LA INTIMIDAD SEXUAL”, QUE COMPRENDE LOS ARTÍCULOS 190 QUINDECIES, 190 SEXDECIES Reforma Y 190 SEPTENDECIM AL TÍTULO V BIS DEL LIBRO SEGUNDO Y SE DEROGAN LOS Numero ARTÍCULOS 177 BIS Y 177 TER DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ.
+
+98
+
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2019-
+
+222%20Martes%2004%20TOMO%20Ext.pdf&anio=2019&mes=6
+
+DECRETO 264. G.O. 5 DE JULIO DE 2019.
+
+Tomo CC, Núm. Ext. 268.
+
+ARTÍCULO ÚNICO. SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 190 QUINQUIES; Y SE ADICIONAN LAS FRACCIONES VI, VII, VIII, IX Y X AL ARTÍCULO 185 Y LAS FRACCIONES VII, VIII, IX Y X AL ARTÍCULO 190 QUINQUIES, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y Reforma SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+Numero
+
+99 TRANSITORIOS
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2019-
+
+268%20Viernes%2005%20TOMO%20I%20Ext.pdf&anio=2019&mes=7
+
+DECRETO 280. G.O. 8 DE AGOSTO DE 2019.
+
+Tomo CC, Núm. Ext. 316.
+
+ARTÍCULO ÚNICO. SE REFORMA EL ARTÍCULO 220 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+TRANSITORIOS Reforma Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Numero Órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2019- 316%20Jueves%2008%20TOMO%20I%20Ext.pdf&anio=2019&mes=8
+
+DECRETO 297. G.O. 26 DE NOVIEMBRE DE 2019.
+
+Tomo CC, Núm. Ext. 472.
+
+ARTÍCULO ÚNICO. SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 154 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+Reforma
+
+Numero TRANSITORIOS
+
+101 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2019- 472%20Martes%2026%20TOMO%20II%20Ext.pdf&anio=2019&mes=11
+
+DECRETO 558. G.O. 7 DE MAYO DE 2020.
+
+Tomo CCI, Núm. Ext. 184.
+
+POR EL QUE SE ADICIONAN LOS PÁRRAFOS TERCERO Y CUARTO DEL ARTÍCULO 157 DEL CÓDIGO CIVIL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE Y SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 329 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+ARTÍCULO SEGUNDO. Se adiciona un último párrafo al artículo 329 del Código Penal para el Estado Reforma Libre y Soberano de Veracruz de Ignacio de la Llave, número
+
+TRANSITORIOS 102 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2020- 184%20Jueves%2007%20TOMO%20I.Ext.pdf&anio=2020&mes=5
+
+DECRETO 563. G.O. 3 DE JUNIO DE 2020.
+
+Tomo CCI, Núm. Ext. 222.
+
+QUE REFORMA EL ARTÍCULO 154 QUÁTER DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+Reforma TRANSITORIOS
+
+número Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+103
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2020- 222%20Miercoles%2003%20TOMO%20I%20Ext.pdf&anio=2020&mes=6
+
+DECRETO 571 G.O. 3 DE JULIO DE 2020.
+
+Tomo CCII, Núm. Ext. 266.
+
+QUE ADICIONA UN INCISO C) AL PÁRRAFO CUARTO DEL ARTÍCULO 137, UN PÁRRAFO SEGUNDO, RECORRIÉNDOSE LOS SUBSECUENTES AL ARTÍCULO 196, UN PÁRRAFO SEGUNDO, RECORRIÉNDOSE LOS SUBSECUENTES AL ARTÍCULO 226 Y EL ARTÍCULO 331 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO Reforma DE LA LLAVE número
+
+**TRANSITORIOS**
+
+104 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2020-
+
+266%20Viernes%2003%20TOMO%20II%20Ext.pdf&anio=2020&mes=7
+
+DECRETO 572. G.O. 3 DE JULIO DE 2020.
+
+Tomo CCII, Núm. Ext. 266.
+
+QUE REFORMA LOS ARTÍCULOS 190, 190 BIS Y 190 TER DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+Reforma TRANSITORIOS
+
+número Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+105
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2020- 266%20Viernes%2003%20TOMO%20I%20Ext.pdf&anio=2020&mes=7
+
+DECRETO 582. G.O. 15 DE SEPTIEMBRE DE 2020.
+
+Tomo CCII, Núm. Ext. 370.
+
+QUE REFORMA, DEROGA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS, LA LEY ORGÁNICA DEL PODER JUDICIAL, LA LEY ORGÁNICA DE LA
+
+*Reforma FISCALÍA GENERAL y EL CÓDIGO PENAL; ORDENAMIENTOS TODOS DEL ESTADO DE número VERACRUZ DE IGNACIO DE LA LLAVE, EN MATERIA DE PARIDAD DE GÉNERO Y VIOLENCIA POLÍTICA CONTRA LAS MUJERES EN RAZÓN DE GÉNERO*
+
+106 Artículo Quinto. Se deroga el artículo 367 Ter del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:
+
+**TRANSITORIOS**
+
+Primero. - El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2020-
+
+370%20Martes%2015%20TOMO%20II%20Ext.pdf&anio=2020&mes=9
+
+DECRETO 602. G.O. 13 DE NOVIEMBRE DE 2020.
+
+Tomo CCII, Núm. Ext. 456.
+
+QUE REFORMA EL PÁRRAFO TERCERO DEL ARTÍCULO 184 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+*Reforma Artículo Único. Se reforma el párrafo tercero del artículo 184 del Código Penal para el Estado Libre y número Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:*
+
+TRANSITORIOS 107 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2020- 456%20Viernes%2013%20TOMO%20II%20Ext.pdf&anio=2020&mes=11
+
+DECRETO 835. G.O. 10 DE MARZO DE 2021.
+
+Tomo CCIII, Núm. Ext. 098.
+
+QUE REFORMA LOS INCISOS A), B) Y C) DE LA FRACCIÓN III DEL ARTÍCULO 205 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE ARTÍCULO Reforma número Único. Se reforman los incisos a), b) y c) de la fracción III del artículo 205 del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave; para quedar como sigue:
+
+108 TRANSITORIOS
+
+Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2021- 098%20Miercoles%2010%20TOMO%20I%20Ext.pdf&anio=2021&mes=3
+
+DECRETO 848 G.O. 11 DE MARZO DE 2021.
+
+Tomo CCIII, Núm. Ext. 100. QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE, EN MATERIA DE EXTORSIÓN, ROBO, DESPOJO, ULTRAJES A LA AUTORIDAD, CONTRA LAS INSTITUCIONES DE SEGURIDAD PÚBLICA Y CONTRA LA SEGURIDAD DE LA COMUNIDAD Reforma Artículo Único. Se reforman, la fracción II del artículo 205; el primer párrafo del artículo 222; el número segundo párrafo del artículo 231; el artículo 331; la denominación del Capítulo I del Título XXII, del
+
+Libro Segundo; el artículo 371, y el artículo 371 Quinquies; se adicionan, un Capítulo X denominado “Extorsión” al Título III del Libro Segundo que comprende los artículos 176 Bis, 176 Ter y 176 Quáter; 109 el artículo 222 Bis; un Capítulo IV denominado “Delitos Contra la Seguridad de la Comunidad” al Título XXII del Libro Segundo, que comprende los artículos 374 y 375, y se derogan, el Capítulo VIII denominado “Extorsión, del Título VII del Libro Segundo y sus artículos 220 y 220 Bis y el artículo 371 Bis, todos del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:
+
+TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+Segundo. Los procedimientos iniciados antes de la vigencia del presente Decreto continuarán su sustanciación de conformidad con la legislación aplicable al momento de ser iniciados.
+
+Tercero. Las personas sentenciadas continuarán cumpliendo la pena de conformidad con lo establecido en la legislación vigente en el momento en que la misma haya quedado firme.
+
+Cuarto. En la aplicación del presente Decreto se tendrá presente el principio de sucesión de normas sustantivas penales.
+
+Quinto. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2021- 100%20Jueves%2011%20TOMO%20III%20Ext.pdf&anio=2021&mes=3 NOTA DEL EDITOR: A CONTINUACION SE TRANSCRIBEN LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DE ACCION DE INCONSTITUCIONALIDAD NUMERO 59/2021 Y ACUMULADA 66/2021, DICTADA POR EL TRIBUNAL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, POR EL QUE SE DECLARA LA INVALIDEZ DE LOS ARTÍCULOS 331 y 371 FRACCIÓN II DEL CÓDIGO PENAL, MISMOS QUE FUERON NOTIFICADOS AL PODER LEGISLATIVO DEL ESTADO CON FECHA 2 DE MARZO DE 2022, PARA LOS EFECTOS DEL RESOLUTIVO QUINTO.
+
+02/03/2022 RESOLUTIVOS
+
+“PRIMERO. Se sobresee respecto de la acción de Inconstitucionalidad 59/2021, promovida por diversos integrantes de la Sexagésima Quinta Legislatura del Congreso del Estado de Veracruz, por las razones del considerando tercero de esta decisión.
+
+SEGUNDO. Es procedente y parcialmente fundada la acción de inconstitucionalidad 66/2021, promovida por la Comisión Estatal de Derechos Humanos del Estado de Veracruz.
+
+TERCERO. Se desestima en la acción de inconstitucionalidad 66/2021 respecto del artículo 371 Quinquies del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave,
+
+*reformado mediante el Decreto Número 848, publicado en la Gaceta Oficial de dicha entidad federativa el once de marzo de dos mil veintiuno.*
+
+CUARTO. Se reconoce la validez del artículo 222 Bis. Fracción II, en su porción normativa ´o portando instrumentos peligrosos´ del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, adicionado mediante el Decreto Número 848, publicado en la Gaceta Oficial de dicha entidad federativa el once de marzo de dos mil veintiuno, en términos del considerando sexto de esta decisión.
+
+QUINTO. Se declara la invalidez de los artículos 331 y 371, fracción II, del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, reformados mediante el Decreto Número 848, publicado en la Gaceta Oficial de dicha entidad federativa el once de marzo de dos mil veintiuno, la cual surtirá sus efectos retroactivos a la fecha que se precisa en este fallo a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Veracruz de Ignacio de la Llave, de conformidad con los considerandos séptimo, octavo y décimo de esta determinación.
+
+SEXTO. Publíquese esta resolución en el Diario Oficial de la Federación, en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+Los datos del expediente y la sentencia pueden ser consultados en la siguiente liga del portal oficial web de la Suprema Corte de Justicia de la Nación:
+
+https://www2.scjn.gob.mx/ConsultaTematica/PaginasPub/DetallePub.aspx?AsuntoID=281447
+
+DECRETO 857. G.O. 20 DE JULIO DE 2021.
+
+Tomo CCIV, Núm. Ext. 286.
+
+QUE REFORMA LOS ARTÍCULO 149, 150, 151, 153 Y 154 Y DEROGA EL ARTÍCULO 152 TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE Reforma número Artículo Único. Se reforman los artículos 149, 150, 151, 153 y 154 y se deroga el artículo 152, todos del Código Penal para el Estado Libre y soberano de Veracruz de Ignacio de la Llave, para quedar como sigue: … 110
+
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2021- 286%20Martes%2020%20TOMO%20III%20Ext.pdf&anio=2021&mes=7
+
+DECRETO 871. G.O. 15 DE NOVIEMBRE DE 2021.
+
+Tomo CCIV, Núm. Ext. 454.
+
+POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA Y DEL CÓDIGO PENAL, AMBOS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE Reforma número Artículo Primero. Se reforman las actuales fracciones VII y VIII del artículo 7, el número y denominación del Capítulo IX “DE LA VIOLENCIA DIGITAL” correspondiente al Título Segundo, para cambiar a Capítulo X “DE LA VIOLENCIA DIGITAL Y MEDIÁTICA”, y el artículo 13 Nonies; y se 111 adicionan un párrafo segundo y tercero a la fracción VII, y la fracción VIII (recorriéndose la actual fracción VIII a IX), ambas al artículo 7, y el artículo 7 Bis; todos de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: …
+
+Artículo Segundo. Se reforman los artículos 190 Quindecies y 190 Sexdecies párrafo primero fracciones I y II; y, se adicionan los párrafos segundo y cuarto (recorriéndose el actual párrafo segundo a tercero) al artículo 190 Quindecies, y las fracciones IV, V y VI al artículo 190 Sexdecies; todos del Código Penal del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:…
+
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2021-
+
+454%20Lunes%2015%20TOMO%20I%20Ext.pdf&anio=2021&mes=11
+
+DECRETO 233. G.O. 28 DE FEBRERO DE 2022.
+
+Tomo CCV, Núm. Ext. 082.
+
+QUE DEROGA LAS FRACCIONES II Y IV DEL ARTÍCULO 331 DEL CÓDIGO PENAL PARA EL ESTADO DE LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+*Reforma ARTÍCULO ÚNICO. Se derogan las fracciones II y IV del artículo 331 del Código Penal para el Estado número Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue: …*
+
+TRANSITORIOS 112 Primero. El presente Decreto iniciará su vigencia el día de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+Segundo. En la aplicación del presente Decreto se tendrá presente el principio de sucesión de normas sustantivas penales.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2022-
+
+082%20Lunes%2028%20TOMO%20I%20Ext.pdf&anio=2022&mes=2
+
+*Nota del Editor: El Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez del artículo 331 del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave,*
+
+reformado mediante Decreto número 848, publicado en la Gaceta Oficial de dicha entidad federativa el 11 de marzo de 2021, mediante Sentencia de Acción de Inconstitucionalidad número 59/2021 y acumulada 66/2021, misma que fue notificada al Poder Legislativo del Estado de Veracruz de Ignacio de la Llave el 2 de marzo de 2022, ello para los efectos del resolutivo Quinto de dicha Sentencia. (para mayores datos ver las anotaciones en la ficha 108).
+
+DECRETO 730. G.O. 07 DE AGOSTO DE 2024.
+
+Tomo CCX, Núm. Ext. 316.
+
+POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ESTATAL DE MITIGACIÓN Y ADAPTACIÓN ANTE LOS EFECTOS DEL CAMBIO CLIMÁTICO, DE LA LEY ESTATAL DE PROTECCIÓN AMBIENTAL Y DEL CÓDIGO PENAL, TODOS ORDENAMIENTOS DEL ESTADO DE VERACRUZ DE IGNACIO DE LA Reforma LLAVE.
+
+número Articulo Primero. … 113 Articulo Segundo ….
+
+Artículo Tercero. Se reforma el párrafo primero, los incisos b) y c) de la fracción V, a la cual se
+
+*adiciona el inciso d) del artículo 259 del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:*
+
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+Tercero. Se concede un plazo de sesenta días, contado a partir del inicio de la vigencia del presente Decreto, a efecto de que realicen las modificaciones necesarias a que haya lugar para el puntual cumplimiento del mismo.
+
+http://www.editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2024- 316%20Miercoles%2007%20TOMO%20II%20Ext.pdf&anio=2024&mes=8
+
+DECRETO 737. G.O. 21 DE AGOSTO DE 2024.
+
+Tomo CCX, Núm. Ext. 336.
+
+QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES A LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA Y DEL CÓDIGO PENAL, AMBOS ORDENAMIENTOS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+Artículo Primero. …
+
+*Reforma Artículo Segundo. Se adiciona un Capítulo III Bis, denominado Lesiones por Ataques con Ácido, número Sustancias Químicas o Corrosivas que comprende los artículos 147 Ter, 147 Quater, 147 Quinquies, 147 Sexies y 147 Septies al Título I del Libro Segundo del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:*
+
+114
+
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrara en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+
+Segundo. Se derogan todas las disposiciones que se opongan el presente Decreto.
+
+http://www.editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-1664
+
+DECRETO 239 G.O. 7 DE MARZO DE 2025
+
+Tomo CCXI, Núm. Ext. 096.
+
+QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE VERACRUZ DE IGNACIO DE LLAVE, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, DE LA LEY DE VÍCTIMAS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, DEL CÓDIGO CIVIL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE Y DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE Reforma VERACRUZ DE IGNACIO DE LA LLAVE número Artículo Primero a Cuarto … 115 Artículo Quinto: Se reforma la fracción V del artículo 56 y se adicionan el Capítulo VII Quater, denominado “Violencia Vicaria”, al Título XXI del Libro Segundo y el artículo 367 Quater al Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:
+
+**TRANSITORIOS**
+
+Primero.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial, Órgano del Estado de Veracruz.
+
+Segundo.- La Fiscalía General del Estado de Veracruz contará con un plazo de ciento veinte días contados a partir de la entrada en vigor del presente Decreto, para realizar las adecuaciones, adiciones y modificaciones necesarias a su normatividad interna, así como la capacitación a su personal, para garantizar la debida aplicación, investigación y persecución de la Violencia Vicaria.
+
+Tercero.- Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+http://www.editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-2206
+
+DECRETO 268. G.O. 31 DE OCTUBRE DE 2025.
+
+Tomo CCXII, Núm. Ext. 436.
+
+DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+
+Artículo Único. Se reforman los artículos 26, fracción II; 345, párrafo primero, sus fracciones I y II; se
+
+*Reforma adiciona un párrafo segundo al artículo 345; y se deroga la fracción III del artículo 345, del Código número Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:*
+
+TRANSITORIOS 116 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2025-
+
+436%20Viernes%2031%20TOMO%20IV%20Ext.pdf&anio=2025&mes=10
+
+DECRETO 274. G.O. 11 DE DICIEMBRE DE 2025.
+
+Tomo CCXII, Núm. Ext. 494.
+
+POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA LEY ORGÁNICA DE LA FISCALÍA GENERAL, TODOS ORDENAMIENTOS DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, EN MATERIA DE ARMONIZACIÓN NACIONAL DEL DELITO DE EXTORSIÓN
+
+Reforma Artículo Primero. Se reforma el inciso b) de la fracción II del artículo 42; se adiciona un inciso c), número recorriéndose el subsecuente a la fracción II del artículo 42; y se deroga el Capítulo X “Extorsión” del
+
+Título III “Delitos contra la Libertad” correspondiente al Libro Segundo, con sus artículos 176 Bis, 176 Ter y 176 Quáter, todos del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de 117 la Llave, para quedar como sigue: …
+
+Artículo Segundo …
+
+Artículo Tercero ….
+
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+
+Segundo. En los procesos pendientes de dictarse sentencia en primera y segunda instancia, a partir de la entrada en vigor de este Decreto, el órgano jurisdiccional podrá efectuar la traslación del tipo en beneficio de la persona a sentenciar, de conformidad con la conducta delictiva de extorsión, sus modalidades o agravantes que se hayan acreditado.
 
 Tratándose de persona sentenciada, el juez de ejecución podrá considerar la revisión de las penas que se hayan impuesto para efectuar, en su caso, la traslación del tipo, siempre que la conducta, modalidades o agravantes procedan y resulten en su beneficio.
 
-**Transitorio Tercero.**
-
-Las disposiciones relativas a los delitos de extorsión vigentes antes de la entrada en vigor del presente Decreto seguirán aplicándose por los hechos realizados durante su vigencia. Asimismo, dichos preceptos seguirán aplicándose a las personas procesadas o sentenciadas por el delito de extorsión, sus modalidades, agravantes y sanciones, salvo lo dispuesto en el artículo anterior en lo relativo a la traslación del tipo y adecuación de la pena.
+Tercero. Las disposiciones relativas a los delitos de extorsión vigentes antes de la entrada en vigor del presente Decreto seguirán aplicándose por los hechos realizados durante su vigencia. Asimismo, dichos preceptos seguirán aplicándose a las personas procesadas o sentenciadas por el delito de extorsión, sus modalidades, agravantes y sanciones, salvo lo dispuesto en el artículo anterior en lo relativo a la traslación del tipo y adecuación de la pena.
 
 Los procedimientos penales en materia de extorsión, iniciados antes de la entrada en vigor del presente Decreto, seguirán tramitándose hasta su conclusión conforme a las disposiciones aplicables antes de la vigencia del mismo.
 
-**Transitorio Cuarto.**
+Cuarto. Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado de los sujetos obligados por este instrumento, por lo que no incrementarán su presupuesto regularizable y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
 
-Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado de los sujetos obligados por este instrumento, por lo que no incrementarán su presupuesto regularizable y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+Quinto. En tanto se cree la Unidad Especializada en Atención al Delito de Extorsión, la Fiscalía General del Estado, a través de la Unidad Especializada en Combate al Secuestro dará atención al delito de extorsión.
 
-**Transitorio Quinto.**
+Sexto. En un periodo de ciento ochenta días hábiles, contados a partir de la publicación del presente Decreto, el Ejecutivo del Estado deberá realizar las adecuaciones reglamentarias necesarias de conformidad con lo establecido en el presente Decreto.
 
-En tanto se cree la Unidad Especializada en Atención al Delito de Extorsión, la Fiscalía General del Estado, a través de la Unidad Especializada en Combate al Secuestro dará atención al delito de extorsión.
+Séptimo. En un periodo de ciento ochenta días hábiles, contados a partir de la publicación del presente Decreto, la Fiscalía General del Estado deberá realizar las adecuaciones reglamentarias necesarias de conformidad con lo establecido en el presente Decreto.
 
-**Transitorio Sexto.**
+Octavo. Se derogan todas las disposiciones que se opongan al contenido del presente Decreto.
 
-En un periodo de ciento ochenta días hábiles, contados a partir de la publicación del presente Decreto, el Ejecutivo del Estado deberá realizar las adecuaciones reglamentarias necesarias de conformidad con lo establecido en el presente Decreto.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-2974
 
-**Transitorio Séptimo.**
+DECRETO 501 G.O. 6 DE MARZO DE 2026.
 
-En un periodo de ciento ochenta días hábiles, contados a partir de la publicación del presente Decreto, la Fiscalía General del Estado deberá realizar las adecuaciones reglamentarias necesarias de conformidad con lo establecido en el presente Decreto.
+Tomo CCXIII, Núm. Ext. 094.
 
-**Transitorio Octavo.**
+QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL Y DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, AMBOS ORDENAMIENTOS DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-Se derogan todas las disposiciones que se opongan al contenido del presente Decreto.
+Reforma Artículo Primero. Se reforman el primer párrafo del artículo 184; el primer párrafo del artículo 185; el número artículo 186; el artículo 187; el primer párrafo del artículo 190; el artículo 190 Quater; el segundo párrafo del artículo 190 Quinquies; el primer párrafo del artículo 190 Octies; el artículo 190 Nonies; las fracciones II, V y VI del artículo 190 Decies; el artículo 190 Undecies; y el tercer párrafo del artículo 118 190 Quindecies; se adiciona un segundo párrafo al artículo 190 Terdecies; y se deroga el artículo 188; todos del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue: …
 
-G.O. 6 DE MARZO DE 2026.
+Artículo Segundo…
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 501 QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL Y DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, AMBOS ORDENAMIENTOS DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Segundo. Las autoridades encargadas de la procuración e impartición de justicia tendrán un plazo de sesenta días para capacitar a su personal en investigación y atención del delito de abuso sexual con perspectiva de género.
 
-**Transitorio SEGUNDO.**
+Tercero. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Las autoridades encargadas de la procuración e impartición de justicia tendrán un plazo de sesenta días para capacitar a su personal en investigación y atención del delito de abuso sexual con perspectiva de género.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-3223
 
-**Transitorio TERCERO.**
+DECRETO 517 G.O. 2 DE JUNIO DE 2026.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tomo CCXIII, Núm. Ext.218.
 
-G.O. 16 DE ABRIL DE 2026.
+QUE ADICIONA EL TÍTULO VII BIS DENOMINADO “DELITOS CONTRA LA PRODUCCIÓN PECUARIA” Y DEROGA EL CAPÍTULO II DEL TÍTULO VII DEL LIBRO SEGUNDO DEL CÓDIGO Reforma PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE número ARTÍCULO ÚNICO. Se adiciona el Título VII Bis, denominado “Delitos contra la Producción Pecuaria”, integrado por el Capítulo I “Abigeato” con sus artículos 232 Bis, 232 Ter, 232 Quáter y 232 Quinquies, 119 así como con el Capítulo II “Tráfico Ilegal de Ganado” con su artículo 232 Sexies; y se deroga el Capítulo II “Abigeato” del Título VII del Libro Segundo, con sus artículos 210, 210 Bis, 211 y 212, todos del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue: …
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 506 QUE REFORMA EL ARTÍCULO 230 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al presente Decreto.
-
-G.O. 2 DE JUNIO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 517 QUE ADICIONA EL TÍTULO VII BIS DENOMINADO “DELITOS CONTRA LA PRODUCCIÓN PECUARIA” Y DEROGA EL CAPÍTULO II DEL TÍTULO VII DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al presente Decreto.
-
-**Transitorio TERCERO.**
-
-Los procedimientos penales iniciados con anterioridad a la entrada en vigor del presente Decreto, por hechos previstos en los artículos 210, 210 Bis, 211 y 212 del Código Penal para el Estado, continuarán su trámite conforme a las disposiciones vigentes al momento de su comisión, salvo que las nuevas disposiciones contenidas en el Título VII Bis resulten más favorables para la persona imputada, en cuyo caso se aplicarán estas últimas.
+TERCERO. Los procedimientos penales iniciados con anterioridad a la entrada en vigor del presente Decreto, por hechos previstos en los artículos 210, 210 Bis, 211 y 212 del Código Penal para el Estado, continuarán su trámite conforme a las disposiciones vigentes al momento de su comisión, salvo que las nuevas disposiciones contenidas en el Título VII Bis resulten más favorables para la persona imputada, en cuyo caso se aplicarán estas últimas.
 
 La derogación del Capítulo II del Título VII del Libro Segundo no implica la supresión del delito de abigeato, el cual se mantiene previsto en el Título VII Bis del mismo Libro de este Código, por lo que las referencias contenidas en otros ordenamientos o actos de autoridad a las disposiciones derogadas se entenderán hechas a las que las sustituyen.
 
-**Transitorio CUARTO.**
+CUARTO. La Fiscalía General del Estado y la Secretaría de Finanzas y Planeación, por conducto de la Unidad de Inteligencia Patrimonial, Económica y Fiscal, suscribirán dentro de los ciento veinte días naturales siguientes a la entrada en vigor del presente Decreto un convenio de colaboración para la investigación de los delitos previstos en el Título VII Bis del Libro Segundo del Código Penal. Asimismo, el convenio contemplará los mecanismos de coordinación institucional para el rastreo de la trazabilidad ganadera mediante el acceso a los sistemas de identificación oficial, así como los lineamientos para la capacitación continua del personal ministerial y pericial en materia de análisis patrimonial y sanidad animal.
 
-La Fiscalía General del Estado y la Secretaría de Finanzas y Planeación, por conducto de la Unidad de Inteligencia Patrimonial, Económica y Fiscal, suscribirán dentro de los ciento veinte días naturales siguientes a la entrada en vigor del presente Decreto un convenio de colaboración para la investigación de los delitos previstos en el Título VII Bis del Libro Segundo del Código Penal. Asimismo, el convenio contemplará los mecanismos de coordinación institucional para el rastreo de la trazabilidad ganadera mediante el acceso a los sistemas de identificación oficial, así como los lineamientos para la capacitación continua del personal ministerial y pericial en materia de análisis patrimonial y sanidad animal.
+https://editoraveracruz.gob.mx/gacetas/2026/06/Gac2026- 218%20Martes%2002%20TOMO%20VII%20Ext.pdf
 
-G.O. 2 DE JULIO DE 2026.
+DECRETO 525 G.O. 2 DE JULIO DE 2026.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 525 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Tomo CCXIV, Núm. Ext.262. POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-**Transitorio PRIMERO.**
+Artículo Único. Se reforman la fracción VII del artículo 144; el segundo párrafo del artículo 154 Bis; el primer párrafo y la fracción VI del artículo 364; y el artículo 367; y se adicionan una fracción VII al artículo 364, todos del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Reforma Llave, para quedar como sigue:
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+número …
 
-**Transitorio SEGUNDO.**
+TRANSITORIOS 120
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-G.O. 2 DE JULIO DE 2026.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 526 QUE ADICIONA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE Y DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?id=GAC-3571
 
-**Transitorio PRIMERO.**
+DECRETO 526. G.O. 2 DE JULIO DE 2026.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Tomo CCXIV, Núm. Ext.262.
 
-**Transitorio SEGUNDO.**
+POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE Y DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+*Reforma Artículo Primero. Se adiciona el Capítulo XI, denominado ―ACECHO‖, al Título III del Libro Segundo número del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, que comprende*
 
-G.O. 10 DE JULIO DE 2026.
+los artículos 176 Quinquies, 176 Sexies y 176 Septies, para quedar como sigue:…
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 529 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE, Y DE LA LEY ESTATAL DE PROTECCIÓN AMBIENTAL DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+121 Artículo Segundo. Se adiciona la fracción XII al artículo 7 de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: …
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio SEGUNDO.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El Poder Ejecutivo del Estado, en el ámbito de su competencia, contará con un plazo no mayor a noventa días naturales, contado a partir de la entrada en vigor del presente Decreto, para emitir o adecuar las disposiciones reglamentarias que correspondan a las dependencias de la administración pública estatal en materia de prevención y control de la contaminación por agroquímicos, incluyendo la determinación de la amplitud, distancia o proporción de las áreas perimetrales de protección y de las franjas respecto de fuentes de abastecimiento de agua para uso humano a que se refieren el Código Penal y la presente Ley.
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?id=GAC-3571
 
-**Transitorio TERCERO.**
+DECRETO 529. G.O. 10 DE JULIO DE 2026.
 
-Los 212 Ayuntamientos del Estado, en el ámbito de sus atribuciones y con respeto a su autonomía municipal, contarán con un plazo no mayor a ciento veinte días naturales, contado a partir de la entrada en vigor del presente Decreto, para revisar y, en su caso, adecuar sus reglamentos y disposiciones administrativas en materia de protección ambiental, ordenamiento ecológico, uso de suelo, desarrollo urbano y prevención y control de la contaminación por agroquímicos, a fin de armonizarlos con las disposiciones del presente Decreto.
+Tomo CCXIV, Núm. Ext. 274. QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE, Y DE LA LEY ESTATAL DE PROTECCIÓN AMBIENTAL DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-**Transitorio CUARTO.**
+Artículo Primero. Se adiciona un párrafo final al artículo 259, y los artículos 259 Bis y 259 Ter, al Reforma Capítulo I ―Delitos Ambientales‖ del Título XI ―Delitos de Peligro contra la Seguridad Colectiva‖ del número Libro Segundo del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue: … Artículo Segundo. Se reforman las fracciones V Bis y VI del artículo 3; Se adicionan las fracciones V Ter y VI Bis al artículo 3; la fracción IX al artículo 147; y un Capítulo II Bis, denominado ―Prevención y Control de la Contaminación del Suelo y de los Ecosistemas Terrestres‖, con el artículo 163 Bis, al
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Título Quinto ―Protección al Ambiente‖, de la Ley Estatal de Protección Ambiental del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:…
 
-G.O. 10 DE JULIO DE 2026.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 530 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE Y DE LA LEY APÍCOLA PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio PRIMERO.**
+Segundo. El Poder Ejecutivo del Estado, en el ámbito de su competencia, contará con un plazo no mayor a noventa días naturales, contado a partir de la entrada en vigor del presente Decreto, para emitir o adecuar las disposiciones reglamentarias que correspondan a las dependencias de la administración pública estatal en materia de prevención y control de la contaminación por agroquímicos, incluyendo la determinación de la amplitud, distancia o proporción de las áreas perimetrales de protección y de las franjas respecto de fuentes de abastecimiento de agua para uso humano a que se refieren el Código Penal y la presente Ley.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+Tercero. Los 212 Ayuntamientos del Estado, en el ámbito de sus atribuciones y con respeto a su autonomía municipal, contarán con un plazo no mayor a ciento veinte días naturales, contado a partir de la entrada en vigor del presente Decreto, para revisar y, en su caso, adecuar sus reglamentos y disposiciones administrativas en materia de protección ambiental, ordenamiento ecológico, uso de suelo, desarrollo urbano y prevención y control de la contaminación por agroquímicos, a fin de armonizarlos con las disposiciones del presente Decreto.
 
-**Transitorio SEGUNDO.**
+Cuarto. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-La Secretaría de Desarrollo Agropecuario, Rural y Pesca, en el ámbito de sus atribuciones, deberá realizar las adecuaciones a sus reglamentos, emitirá las reglas de operación que se estimen pertinentes y las adecuaciones administrativas necesarias para la aplicación de las disposiciones previstas en el presente Decreto, dentro de un plazo de ciento veinte días naturales contado a partir de su entrada en vigor.
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?id=GAC-3638
 
-**Transitorio TERCERO.**
+DECRETO 530. G.O. 10 DE JULIO DE 2026.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tomo CCXIV, Núm. Ext. 274.
 
-G.O. 7 DE OCTUBRE DE 2026.
+QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE Y DE LA LEY APÍCOLA PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 546 POR EL QUE SE ADICIONAN UN CAPÍTULO VI, DENOMINADO COHABITACIÓN FORZADA Y EL ARTÍCULO 190 OCTODECIES AL TÍTULO V BIS DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Artículo Primero. Se reforma el artículo 206; el párrafo tercero del artículo 226; y se adiciona un
 
-**Transitorio PRIMERO.**
+*Reforma párrafo cuarto al artículo 226, al Código Penal para el Estado Libre y Soberano de Veracruz de número Ignacio de la Llave, para quedar como sigue:…*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Artículo Segundo. Se reforma la fracción II del artículo 32; los artículo 33, 35 y 37; y se adiciona una 123 fracción III y un párrafo segundo al artículo 32, a la Ley Apícola para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: ..
 
-**Transitorio SEGUNDO.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-G.O. 7 DE OCTUBRE DE 2026.
+Segundo. La Secretaría de Desarrollo Agropecuario, Rural y Pesca, en el ámbito de sus atribuciones, deberá realizar las adecuaciones a sus reglamentos, emitirá las reglas de operación que se estimen pertinentes y las adecuaciones administrativas necesarias para la aplicación de las disposiciones previstas en el presente Decreto, dentro de un plazo de ciento veinte días naturales contado a partir de su entrada en vigor.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 547 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES AL ARTÍCULO 264 QUINQUIES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Tercero. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio PRIMERO.**
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?id=GAC-3638
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+DECRETO 546. G.O. 7 DE OCTUBRE DE 2026.
 
-**Transitorio SEGUNDO.**
+Tomo CCXIV, Núm. Ext. 400. POR EL QUE SE ADICIONAN UN CAPÍTULO VI, DENOMINADO COHABITACIÓN FORZADA Y EL ARTÍCULO 190 OCTODECIES AL TÍTULO V BIS DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+ARTÍCULO ÚNICO. Se adicionan un Capítulo VI, denominado Cohabitación Forzada, y el artículo 190 Octodecies al Título V Bis del Libro Segundo del Código Penal para el Estado Libre y Soberano de Reforma Veracruz de Ignacio de la Llave, para quedar como sigue: … número
 
-G.O. 7 DE OCTUBRE DE 2026.
+TRANSITORIOS 124
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 548 QUE ADICIONA EL ARTÍCULO 208 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-3683
 
-**Transitorio SEGUNDO.**
+DECRETO 547. G.O. 7 DE OCTUBRE DE 2026.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tomo CCXIV, Núm. Ext. 400.
 
-G.O. 19 DE OCTUBRE DE 2026.
+POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES AL ARTÍCULO 264 QUINQUIES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 550 QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE, DE LA LEY DE PROTECCIÓN A LOS ANIMALES PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE Y DE LA LEY ESTATAL DE PROTECCIÓN AMBIENTAL".]*
+ARTÍCULO ÚNICO. Se reforman las fracciones III y IV; y se adiciona la fracción V, todas del artículo
 
-**Transitorio PRIMERO.**
+*Reforma 264 Quinquies del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, número para quedar como sigue: …*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+TRANSITORIOS 125
 
-**Transitorio SEGUNDO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-El Ejecutivo del Estado contará con un plazo de ciento ochenta días, contado a partir de la entrada en vigor del presente Decreto, para realizar las adecuaciones necesarias al Reglamento de la Ley de Protección a los Animales para el Estado de Veracruz de Ignacio de la Llave.
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio TERCERO.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-3683
 
-Los Ayuntamientos del Estado contarán con un plazo de ciento ochenta días, contado a partir de la entrada en vigor del presente Decreto, para armonizar sus reglamentos municipales en materia de protección y bienestar animal con las disposiciones del presente ordenamiento.
+DECRETO 548. G.O. 7 DE OCTUBRE DE 2026.
 
-**Transitorio CUARTO.**
+Tomo CCXIV, Núm. Ext. 400.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+QUE ADICIONA EL ARTÍCULO 208 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+ARTÍCULO ÚNICO. Se adiciona el artículo 208 Bis al Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:… Reforma
+
+número TRANSITORIOS
+
+PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta 126 Oficial, Órgano del Gobierno del Estado.
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-3683
+
+DECRETO 550. G.O. 19 DE OCTUBRE DE 2026.
+
+Tomo CCXIV, Núm. Ext. 416.
+
+QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE, DE LA LEY DE PROTECCIÓN A LOS ANIMALES PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE Y DE LA LEY ESTATAL DE PROTECCIÓN AMBIENTAL ARTÍCULO PRIMERO. Se reforman la denominación del Capítulo I Bis del Título XI del Libro Reforma Segundo y los artículos 264 Bis, 264 Ter, 264 Quáter y 264 Quinquies; y se adicionan los artículos número 264 Sexies, 264 Septies y 264 Octies, todos del Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue: … 127 ARTICULO SEGUNDO A TERCERO: …
+
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+
+SEGUNDO. El Ejecutivo del Estado contará con un plazo de ciento ochenta días, contado a partir de la entrada en vigor del presente Decreto, para realizar las adecuaciones necesarias al Reglamento de la Ley de Protección a los Animales para el Estado de Veracruz de Ignacio de la Llave.
+
+TERCERO. Los Ayuntamientos del Estado contarán con un plazo de ciento ochenta días, contado a partir de la entrada en vigor del presente Decreto, para armonizar sus reglamentos municipales en materia de protección y bienestar animal con las disposiciones del presente ordenamiento.
+
+CUARTO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-3849
+
+DECRETO 564. G.O. 27 DE NOVIEMBRE DE 2026.
+
+Tomo CCXIV, Núm. Ext. 474.
+
+QUE ADICIONA EL ARTÍCULO 214 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+ARTÍCULO ÚNICO. Se adiciona el artículo 217 Bis al Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:… Reforma
+
+número TRANSITORIOS
+
+PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta 128 Oficial, Órgano del Gobierno del Estado.
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf?id=GAC-3850
+
+DECRETO 789. G.O. 17 DE DICIEMBRE DE 2026.
+
+Tomo CCXIV, Núm. Ext. 502.
+
+QUE ADICIONA EL CAPÍTULO III TER, CON LOS ARTÍCULOS 147 OCTIES Y 147 NONIES, AL
+
+TÍTULO I DEL LIBRO SEGUNDO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+ARTÍCULO ÚNICO. Se adiciona el Capítulo III Ter al Título I del Libro Segundo del Código Penal para Reforma el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, el cual contendrá los artículos 147 número Octies y 147 Nonies, para quedar como sigue:
+
+TRANSITORIOS 129
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+https://www.editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf?val=Gac2026- 502%20Jueves%2017%20TOMO%20III%20Ext.pdf&anio=2026&mes=12

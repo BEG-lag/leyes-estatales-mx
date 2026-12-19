@@ -12,7 +12,6 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-01-31'
 ---
 
 # Ley de Tránsito Terrestre del Estado y Municipios de Baja California Sur

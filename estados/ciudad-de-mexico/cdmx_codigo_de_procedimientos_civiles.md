@@ -10,9 +10,11 @@ articles: 1184
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=642&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-13'
-audit: sin_confirmar
+audit: mas_reciente
 audit_date: '2026-12-19'
 superseded_by: CNPCF
+congress_last_reform: '2018-07-18'
+audit_note: Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.
 ---
 
 # Código de Procedimientos Civiles para el Distrito Federal

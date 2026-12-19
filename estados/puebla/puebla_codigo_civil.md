@@ -10,8 +10,11 @@ articles: 3569
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7615&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
-audit: sin_confirmar
+audit: coincide
 audit_date: '2026-12-19'
+congress_source: https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_Civil_para_el_Estado_Libre_y_Soberano_de_Puebla.pdf
+corrected_articles:
+- '334'
 ---
 
 # Código Civil para el Estado Libre y Soberano de Puebla
@@ -2028,7 +2031,15 @@ Los cónyuges, durante el matrimonio, podrán ejercitar los derechos y acciones 
 
 ###### Artículo 334.
 
-Ni el marido podrá cobrar a la esposa ni ésta a aquél retribución u honorarios por servicios personales que se prestaren, o por consejos y asistencia que se dieren.
+Se deroga.
+
+*Artículo reformado el 10/nov/2020.*
+
+*Artículo derogado el 28/mar/2016.*
+
+*Artículo reformado el 10/nov/2020.*
+
+*Artículo derogado el 28/mar/2016.*
 
 ###### Artículo 335.
 

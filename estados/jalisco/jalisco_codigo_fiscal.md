@@ -12,7 +12,6 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-13'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-05-14'
 ---
 
 # Código Fiscal del Estado de Jalisco

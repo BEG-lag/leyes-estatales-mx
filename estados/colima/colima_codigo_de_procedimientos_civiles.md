@@ -10,9 +10,12 @@ articles: 1122
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=9881&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
-audit: sin_confirmar
+audit: coincide
 audit_date: '2026-12-19'
 superseded_by: CNPCF
+congress_source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/Codigos/codigo_procedimiento_civiles_17JUL2021.docx
+corrected_articles:
+- '688'
 ---
 
 # Código de Procedimientos Civiles para el Estado de Colima
@@ -6299,7 +6302,15 @@ IV. Contra las demás resoluciones expresamente señaladas en este Código.
 
 ###### Artículo 688.
 
-*REFORMADO, P.O. 19 DE JULIO DE 2008*
+El Recurso de Apelación se concede:
+
+I.- Al litigante contra quien se dictó la resolución, si creyere haber recibido algún agravio.
+
+II.- A los terceros que hayan salido al juicio y a los demás intervinientes a quienes perjudique la resolución judicial.
+
+No puede apelar el que obtuvo todo lo que pidió, a menos que se trate de apelación adhesiva. El vencedor que no obtuvo la restitución de frutos, la indemnización de daños y perjuicios o el pago de costas, podrá apelar en lo que a estos puntos de la resolución se refiere.
+
+*REFORMADO DEC. 341, P.O. 19 DE JULIO DE 2008*
 
 ###### Artículo 688.
 

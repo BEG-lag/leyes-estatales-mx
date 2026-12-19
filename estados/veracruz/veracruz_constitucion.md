@@ -5,58 +5,60 @@ slug: veracruz_constitucion
 kind: constitucion
 jurisdiction: Veracruz
 published: '1917-09-25'
-last_reform: '2026-10-15'
+last_reform: '2026-12-17'
 articles: 88
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6555&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
-audit: sin_confirmar
+source: https://www.legisver.gob.mx/leyes/LeyesPDF/CONSTITUCION17122026.pdf
+publisher: H. Congreso del Estado de Veracruz
+captured: '2026-12-19'
+audit: coincide
 audit_date: '2026-12-19'
 ---
 
 # Constitución Política del Estado de Veracruz de Ignacio de la Llave
 
-### Título PRIMERO · Título PRIMERO
+### TÍTULO PRIMERO
 
-#### Capítulo I · DE LA SOBERANÍA Y DEL TERRITORIO DEL ESTADO
-
-###### Artículo 1.
+#### CAPÍTULO I · DE LA SOBERANÍA Y DEL TERRITORIO DEL ESTADO
 
 *REFORMADO, G.O. 18 DE MARZO DE 2003*
+
+###### Artículo 1.
 
 El Estado de Veracruz de Ignacio de la Llave es parte integrante de la Federación Mexicana, libre y autónomo en su administración y gobierno interiores.
 
 ###### Artículo 2.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 La soberanía reside en el pueblo, el que la ejerce por medio de los Poderes del Estado o directamente a través de las formas de participación que esta Constitución determine.
 
-###### Artículo 3.
+*ADICIONADO, SEGUNDO PÁRRAFO; G.O. 17 DE DICIEMBRE DE 2026*
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
+El pueblo de Veracruz de Ignacio de la Llave, bajo ninguna circunstancia, aceptará intervenciones, intromisiones o cualquier otro acto desde el extranjero, que sea lesivo de la integridad, independencia y soberanía de la Nación, tales como golpes de Estado, injerencias en elecciones o la violación del territorio mexicano, sea ésta por tierra, agua, mar o espacio aéreo.
+
+*ADICIONADO, TERCER PÁRRAFO; G.O. 17 DE DICIEMBRE DE 2026*
+
+Tampoco consentirá intervención en investigación y persecución alguna sin la autorización y colaboración expresa del Estado Mexicano, en el marco de las leyes aplicables.
+
+###### Artículo 3.
 
 El territorio del Estado tiene la extensión y límites que históricamente le corresponden y comprende además los cabos, islas e islotes adyacentes a su litoral en los que ejerce jurisdicción, de conformidad con lo establecido en la Constitución Federal y la ley.
 
 El Estado tiene como base de su división territorial y de su organización política al municipio libre, sin perjuicio de las divisiones que establezcan las leyes de los distintos ramos de la administración. La ley fijará el mínimo de la población y los demás requisitos necesarios para crear o suprimir municipios.
 
-#### Capítulo II · DE LOS DERECHOS HUMANOS
+#### CAPÍTULO II · DE LOS DERECHOS HUMANOS
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE OCTUBRE DE 2026*
 
 ###### Artículo 4.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 15 DE OCTUBRE DE 2026*
-
 El hombre y la mujer son sujetos de iguales derechos y obligaciones ante la ley. El Estado garantizará el goce y ejercicio del derecho a la igualdad sustantiva de las mujeres.
 
-*NOTA: EL 30 DE MAYO DE 2022, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 85/2016, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA PORCIÓN NORMATIVA DEL PÁRRAFO SEGUNDO DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 31 DE MAYO DE 2022 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+*ADICIONADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
-*REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
+El Estado garantizará el derecho a la vida del ser humano y su seguridad humana, desde el momento de la concepción hasta la muerte natural, como valor primordial que sustenta el ejercicio de los demás derechos, salvo las excepciones previstas en las leyes.\*
 
-El Estado garantizará el derecho a la vida del ser humano y su seguridad humana, DESDE EL MOMENTO DE LA CONCEPCIÓN HASTA LA MUERTE NATURAL, COMO VALOR PRIMORDIAL QUE SUSTENTA EL EJERCICIO DE LOS DEMÁS DERECHOS, SALVO LAS EXCEPCIONES PREVISTAS EN LAS LEYES.
+Nota de Editor: A través de la Sentencia de Acción de Inconstitucionalidad número 85/2016, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró en su resolutivo Segundo la invalidez de la porción normativa señalada “desde el momento de la concepción hasta la muerte natural, como valor primordial que sustenta el ejercicio de los demás derechos, salvo las excepciones previstas en las leyes ”; adicionado mediante el Decreto 912 publicado en la Gaceta Oficial del Estado el 23 de agosto de 2016 y, por extensión la de la referida porción normativa, reformada mediante el Decreto 351, publicado en la Gaceta Oficial del 23 de noviembre de 2017. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 31 de mayo de 2022. (Ver las anotaciones a las fichas 43 y 52 contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
 
-*REFORMADO, G.O. 29 DE ENERO DE 2007*
-
-La libertad del hombre y de la mujer no tiene más límite que la prohibición de la ley; por tanto, toda persona tiene el deber de acatar los ordenamientos expedidos por autoridad competente. Las autoridades sólo tienen las atribuciones concedidas expresamente por la ley.
+La libertad del hombre y la mujer no tiene más límite que la prohibición de la ley; por tanto, toda persona tiene el deber de acatar los ordenamientos expedidos por autoridad competente. Las autoridades sólo tienen las atribuciones concedidas expresamente por la ley.
 
 *ADICIONADO, G.O. 9 DE ABRIL DE 2015*
 
@@ -86,39 +88,39 @@ En la conciliación en materia laboral regirán los principios de certeza, indep
 
 En materia de justicia laboral, los principios del proceso son inmediación, inmediatez, continuidad, celeridad, veracidad, concentración, economía y sencillez procesal, publicidad, gratuidad, realidad sobre los elementos formales que lo contradigan, oralidad y conciliación; en tanto los de sus sentencias y resoluciones son legalidad, imparcialidad, transparencia, autonomía e independencia, respetando las disposiciones al respecto en materia de valoración de pruebas y contenido de la Ley Federal del Trabajo.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
+*ADICIONADO, G.O. 20 DE JUNIO DE 2019*
 
-Las autoridades deberán privilegiar la solución del conflicto sobre los formalismos, siempre y cuando no se afecte la igualdad entre las partes, el debido proceso u otros derechos. En los juicios o procedimientos seguidos en forma de juicio en los que se establezca como regla la oralidad, bastará con que quede constancia de ellos en cualquier medio que dé certeza de su contenido.
+Las autoridades deberán privilegiar la solución del conflicto sobre los formalismos, siempre y cuando, no se afecte la igualdad entre las partes, el debido proceso u otros derechos. En los juicios o procedimientos seguidos en forma de juicio en los que se establezca como regla la oralidad, bastará con que quede constancia de ellos en cualquier medio que dé certeza de su contenido.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
+*REFORMADO, G.O. 27 DE DICIEMBRE DE 2018*
 
-En el Estado, todas las personas gozarán de los derechos humanos y garantías para su protección, consagrados en la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales de los que el Estado Mexicano sea parte, esta Constitución y las leyes que de ella emanen; así como aquellos que reconozcan (sic) el Poder Judicial del Estado sin distinción alguna de origen étnico o nacional, sexo, idioma, religión, situación migratoria, opinión política, preferencias sexuales, condición o actividad social. Las normas relativas a los derechos humanos se interpretarán de conformidad con la Constitución General de la República, los tratados internacionales de la materia y esta Constitución, favoreciendo en todo tiempo a las personas la protección más amplia.
+En el Estado, todas las personas gozarán de los derechos humanos y garantías para su protección, consagrados en la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales de los que el Estado Mexicano sea parte, esta Constitución y las Leyes que de ella emanen; así como aquellos que reconozca el Poder Judicial del Estado sin distinción alguna de origen étnico o nacional, sexo, idioma, religión, situación migratoria, opinión política, preferencias sexuales, condición o actividad social. Las normas relativas a los derechos humanos se interpretarán de conformidad con la Constitución General de la República, los tratados internacionales de la materia y esta Constitución, favoreciendo en todo tiempo a las personas la protección más amplia.
 
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL DÉCIMO TERCER PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: "Todas las autoridades del Estado, en su respectiva esfera de atribuciones, tienen el deber de promover, respetar, proteger y garantizar los derechos humanos, privilegiando el enfoque de la seguridad humana, de conformidad con los principios de universalidad interdependencia, indivisibilidad, progresividad y prevención temprana de los problemas del desarrollo, por lo que deberán generar las condiciones necesarias para que las personas gocen de los derechos humanos que establece esta Constitución y prevenir, investigar, sancionar y reparar las violaciones a los mismos; así como proteger los que se reserve el pueblo de Veracruz mediante el juicio de protección de derechos humanos. La violación de los mismos implicará la sanción correspondiente y, en su caso, la reparación del daño, en términos de ley."] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+*REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
 
-*REFORMADO, G.O. 22 DE JUNIO DE 2020*
-
-TODAS LAS AUTORIDADES DEL ESTADO, EN SU RESPECTIVA ESFERA DE ATRIBUCIONES, TIENEN EL DEBER DE PROMOVER, RESPETAR, PROTEGER Y GARANTIZAR LOS DERECHOS HUMANOS, PRIVILEGIANDO EL ENFOQUE DE LA SEGURIDAD HUMANA, OBSERVANDO LA PERSPECTIVA DE GÉNERO, LA NO DISCRIMINACIÓN, LA INCLUSIÓN, LA ACCESIBILIDAD, LA INTERCULTURALIDAD Y UNA CONVIVENCIA LIBRE DE VIOLENCIA, DE CONFORMIDAD CON LOS PRINCIPIOS DE UNIVERSALIDAD, INTERDEPENDENCIA, INDIVISIBILIDAD, PROGRESIVIDAD Y PREVENCIÓN TEMPRANA DE LOS PROBLEMAS DEL DESARROLLO, POR LO QUE DEBERÁN GENERAR LAS CONDICIONES NECESARIAS PARA QUE LAS PERSONAS GOCEN DE LOS DERECHOS HUMANOS QUE ESTABLECE ESTA CONSTITUCIÓN Y PREVENIR, INVESTIGAR, SANCIONAR Y REPARAR LAS VIOLACIONES A LOS MISMOS; ASÍ COMO PROTEGER LOS QUE SE RESERVE EL PUEBLO DE VERACRUZ MEDIANTE EL JUICIO DE PROTECCIÓN DE DERECHOS HUMANOS. LA VIOLACIÓN DE LOS MISMOS IMPLICARÁ LA SANCIÓN CORRESPONDIENTE Y, EN SU CASO, LA REPARACIÓN DEL DAÑO, EN TÉRMINOS DE LEY.
-
-*REFORMADO, G.O. 29 DE ENERO DE 2007*
+Todas las autoridades del Estado, en su respectiva esfera de atribuciones, tienen el deber de promover, respetar, proteger y garantizar los derechos humanos, privilegiando el enfoque de la seguridad humana, de conformidad con los principios de universalidad, interdependencia, indivisibilidad, progresividad y prevención temprana de los problemas del desarrollo, por lo que deberán generar las condiciones necesarias para que las personas gocen de los derechos humanos que establece esta Constitución y prevenir, investigar, sancionar y reparar las violaciones a los mismos; así como proteger los que se reserve el pueblo de Veracruz mediante el juicio de protección de derechos humanos. La violación de los mismos implicará la sanción correspondiente y, en su caso, la reparación del daño, en términos de ley.
 
 Está prohibida la pena de muerte.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
+*ADICIONADO, G.O. 4 DE NOVIEMBRE DE 2016*
 
-Los adolescentes a quienes se les atribuya la comisión o participación en un hecho que la Ley señale como delito, en ningún caso podrán ser juzgados o sancionados como adultos y estarán sujetos a un sistema integral de justicia a cargo de instituciones, tribunales y autoridades especializados en la procuración e impartición de justicia para adolescentes, que garantizarán sus derechos humanos, así como aquellos derechos específicos que por su condición de personas en desarrollo les corresponden. En la aplicación de este sistema deberán observarse, siempre que procedan, formas alternativas de justicia.
+Los adolescentes a quienes se les atribuya la comisión o participación en un hecho que la ley señale como delito, en ningún caso podrán ser juzgados o sancionados como adultos y estarán sujetos a un sistema integral de justicia a cargo de instituciones, tribunales y autoridades especializados en la procuración e impartición de justicia para adolescentes, que garantizarán sus derechos humanos, así como aquellos derechos específicos que por su condición de personas en desarrollo les corresponden. En la aplicación de este sistema deberán observarse, siempre que procedan, formas alternativas de justicia.
 
-*REFORMADO, G.O. 4 DE FEBRERO DE 2020*
+*ADICIONADO, G.O. 4 DE NOVIEMBRE DE 2016*
 
-En cada caso, las medidas de orientación, protección y tratamiento que se impongan a los adolescentes deberán ser racionales y proporcionales al hecho realizado y tendrán como fin la reintegración social y familiar del adolescente, así como el pleno desarrollo de su persona y capacidades, atendiendo en todo momento a la protección integral y al interés superior de la niñez. El proceso en materia de justicia para adolescentes será acusatorio y oral, en el que se observará la garantía del debido proceso legal. El internamiento se utilizará sólo como medida extrema y por el tiempo más breve que proceda y podrá aplicarse únicamente a los adolescentes mayores de catorce años de edad. Los niños y las niñas menores de doce años sólo serán sujetos de asistencia social.
+En cada caso, las medidas de orientación, protección y tratamiento que se impongan a los adolescentes deberán ser racionales y proporcionales al hecho realizado y tendrán como fin la reintegración social y familiar del adolescente, así como el pleno desarrollo de su persona y capacidades atendiendo en todo momento a la protección integral y al interés superior de la niñez. El proceso en materia de justicia para adolescentes será acusatorio y oral, en el que se observará la garantía del debido proceso legal. El internamiento se utilizará sólo como medida extrema y por el tiempo más breve que proceda y podrá aplicarse únicamente a los adolescentes mayores de catorce años de edad. Los niños y las niñas menores de doce años sólo serán sujetos de asistencia social.
+
+*Nota de Editor: A través de la Sentencia de Acción de Inconstitucionalidad número 148/2020 y acumuladas, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez del Decreto 576 por el que se*
+
+reformaron y adicionaron diversas disposiciones de la Constitución Política del Estado de Veracruz (que incluía disposiciones del artículo 4), publicado en la Gaceta Oficial del Estado el 22 de junio de 2020. En el resolutivo tercero de la Sentencia, se determinó como efectos de la invalidez, la reviviscencia de las normas vigentes anteriores a la entrada en vigor del decreto 576 ya invalidado, a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2020. (Ver las anotaciones a la ficha 82 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
 
 *ADICIONADO, G.O. 15 DE OCTUBRE DE 2026*
 
 Toda persona tiene derecho a vivir una vida libre de violencias. El Estado tiene deberes reforzados de protección con las mujeres, adolescentes, niñas y niños. La ley definirá las bases y modalidades para garantizar su realización.
 
-###### Artículo 5.
-
 *REFORMADO, G.O. 11 DE JUNIO DE 2025*
+
+###### Artículo 5.
 
 El Estado de Veracruz de Ignacio de la Llave forma parte de la Nación Mexicana, con asiento en la grandeza de sus pueblos indígenas u originarios y los afromexicanos, y culturas que viven y habitan en su territorio.
 
@@ -140,7 +142,9 @@ II. Aplicar y desarrollar sus propios sistemas normativos en la regulación y so
 
 La jurisdicción indígena o afromexicana se ejercerá por las autoridades comunitarias de acuerdo con los sistemas normativos de los pueblos y comunidades indígenas u originarios y afromexicanos, dentro del marco del orden jurídico vigente, en los términos de la Constitución Federal, esta Constitución y leyes aplicables que de una u otra deriven.
 
-III. Elegir, de acuerdo con sus sistemas normativos, a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, garantizando que las mujeres y los hombres indígenas y afromexicanos disfrutarán y ejercerán su derecho de votar y ser votados en condiciones de igualdad; así como a acceder y desempeñar los cargos públicos y de elección popular para los que hayan sido electos o designados, en un marco que respete el pacto federal y la soberanía del Estado de Veracruz de Ignacio de la Llave. En ningún caso, sus sistemas normativos limitarán los derechos político-electorales de los y las ciudadanas en la elección de sus autoridades municipales.
+III. Elegir, de acuerdo con sus sistemas normativos, a las autoridades o representantes para el ejercicio de sus formas propias de gobierno interno, garantizando que las mujeres y los hombres indígenas y afromexicanos disfrutarán y ejercerán su derecho de votar y ser votados en condiciones de igualdad; así como a acceder y desempeñar los cargos públicos y de elección popular para los que hayan sido electos o designados, en un marco que respete el pacto federal y la soberanía del Estado de Veracruz de Ignacio de la Llave.
+
+En ningún caso, sus sistemas normativos limitarán los derechos políticoelectorales de los y las ciudadanas en la elección de sus autoridades municipales.
 
 IV. Preservar, proteger y desarrollar su patrimonio cultural, material e inmaterial, que comprende todos los elementos que constituyen su cultura e identidad. Se reconoce la propiedad intelectual colectiva respecto de dicho patrimonio, en los términos que dispongan las leyes.
 
@@ -176,7 +180,7 @@ B. El Estado y los Municipios de la Entidad deberán establecer las institucione
 
 Para tal efecto, las autoridades estatales y municipales tienen la obligación de:
 
-I. Impulsar el desarrollo comunitario y regional de los pueblos y comunidades indígenas u originarios y afromexicanos, para mejorar sus condiciones de vida y bienestar común, mediante planes de desarrollo que fortalezcan sus economías y fomenten la agroecología, los cultivos tradicionales, en especial el sistema milpa, las semillas nativas, los recursos agroalimentarios y el óptimo uso de la tierra, libres del uso de sustancias peligrosas y productos químicos tóxicos.
+I. Impulsar el desarrollo comunitario y regional de los pueblos y comunidades indígenas originarios y afromexicanos, para mejorar sus condiciones de vida y bienestar común, mediante planes de desarrollo que fortalezcan sus economías y fomenten la agroecología, los cultivos tradicionales, en especial el sistema milpa, las semillas nativas, los recursos agroalimentarios y el óptimo uso de la tierra, libres del uso de sustancias peligrosas y productos químicos tóxicos.
 
 Lo anterior, de conformidad con las leyes aplicables que establezcan los mecanismos que faciliten la organización y desarrollo de las economías de los pueblos y comunidades indígenas u originarios y afromexicanos, y reconozcan el trabajo comunitario como parte de su organización social y cultural.
 
@@ -200,7 +204,7 @@ V. Asegurar el acceso efectivo a los servicios de salud mediante la participaci�
 
 VI. Garantizar el derecho a la alimentación nutritiva, suficiente y de calidad con pertinencia cultural, en especial para la población infantil.
 
-VII. Mejorar las condiciones de vida de los pueblos y comunidades indígenas u originarios y afromexicanos, y de sus espacios para la convivencia y recreación, mediante acciones que garanticen el acceso al financiamiento para la construcción y mejoramiento de vivienda, así como ampliar la cobertura de los servicios sociales básicos, en armonía con su entorno natural y cultural, sus conocimientos y tecnologías tradicionales.
+VII. Mejorar las condiciones de vida de los pueblos y comunidades indígenas u originarios afromexicanos, y de sus espacios para la convivencia y recreación, mediante acciones que garanticen el acceso al financiamiento para la construcción y mejoramiento de vivienda, así como ampliar la cobertura de los servicios sociales básicos, en armonía con su entorno natural y cultural, sus conocimientos y tecnologías tradicionales.
 
 VIII. Garantizar la participación efectiva de las mujeres indígenas y afromexicanas, en condiciones de igualdad, en los procesos de desarrollo integral de sus pueblos y comunidades; su acceso a la educación, así como a la propiedad y posesión de la tierra; su participación en la toma de decisiones de carácter público, y la promoción y respeto de sus derechos humanos.
 
@@ -212,7 +216,7 @@ XI. Adoptar medidas para que los pueblos y comunidades indígenas u originarios 
 
 XII. Apoyar las actividades productivas y el desarrollo sustentable de las comunidades indígenas u originarios y afromexicanos mediante acciones que permitan alcanzar la suficiencia de sus ingresos económicos, la creación de empleos, la incorporación de tecnologías y sus sistemas tradicionales de producción, para incrementar su propia capacidad productiva, así como para asegurar el acceso equitativo a los sistemas de abasto y comercialización.
 
-XIII. Establecer políticas públicas para proteger a las comunidades y personas indígenas y afromexicanas migrantes, tanto en el territorio estatal como en el de los municipios, en especial, mediante acciones destinadas a:
+XIII. Establecer políticas públicas para proteger a las comunidades y personas indígenas afromexicanas migrantes, tanto en el territorio estatal como en el de los municipios, en especial, mediante acciones destinadas a:
 
 a) Reconocer las formas organizativas de las comunidades indígenas y afromexicanas residentes y de las personas indígenas y afromexicanas migrantes, en sus contextos de destino en el territorio del Estado y de sus municipios;
 
@@ -258,21 +262,17 @@ Lo anterior, de conformidad con la ley general que establezca las normas y mecan
 
 Las leyes del Estado y todos los demás ordenamientos de cualquier jerarquía normativa, que se expidan en el orden estatal y municipal, prevendrán las bases y mecanismos para asegurar la efectiva observancia de todo lo dispuesto en el presente artículo, en los respectivos ámbitos de competencia de las autoridades estatales y municipales, y de conformidad con lo dispuesto por la Constitución Federal, esta Constitución y las leyes aplicables que de una y otra deriven.
 
+(TEXTO VIGENTE POR REVIVISCENCIA DETERMINADA EN SENTENCIA DE LA SCJN)\*
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE NOVIEMBRE DE 2016*
+
 ###### Artículo 6.
 
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DE ESTE ARTÍCULO Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA INVALIDEZ SE DETERMINÓ ES: "Artículo 6. Las autoridades del estado promoverán las condiciones necesarias para el pleno goce de la libertad, igualdad, seguridad y la no discriminación de las personas; asimismo, todas las autoridades en el ámbito de sus competencias, garantizarán el derecho al honor, a la intimidad personal y familiar, y al libre desarrollo de la personalidad dando especial atención a la integración de las personas con discapacidad."] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*REFORMADO PRIMER PÁRRAFO, G.O. 4 DE NOVIEMBRE DE 2016*
-
 Las autoridades del Estado promoverán las condiciones necesarias para el pleno goce de la libertad, igualdad, seguridad y la no discriminación de las personas; asimismo, garantizarán el derecho al honor, a la intimidad personal y familiar y al libre desarrollo de la personalidad, dando especial atención a la integración de las personas con discapacidad.
-
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DE ESTE ARTÍCULO, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA INVALIDEZ SE DETERMINÓ ES: " La ley garantizará que la mujer no sea objeto de discriminación y que tenga los mismos derechos y obligaciones que el hombre en la vida política, social, económica y cultural del estado. asimismo, garantizará que la igualdad entre hombres y mujeres se regule también en las denominaciones correspondientes a los cargos públicos, atendiendo el principio de paridad de género."] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 *REFORMADO, G.O. 11 DE MAYO DE 2020*
 
 La ley garantizará que la mujer no sea objeto de discriminación y que tenga los mismos derechos y obligaciones que el hombre en la vida política, social, económica y cultural del Estado. Asimismo, promoverá que la igualdad entre hombres y mujeres se regule también en las denominaciones correspondientes a los cargos públicos, atendiendo el principio de paridad de género.
-
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE ADICIONA EL TERCER PÁRRAFO DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA INVALIDEZ SE DETERMINÓ ES: "Las autoridades estatales en su ámbito de competencia garantizarán y vigilarán que las personas jóvenes no sean objeto de discriminación y que tengan acceso efectivo a la ciudadanía política, social, económica y cultural del estado, con respeto a sus expresiones de independencia y emancipación en el marco de los derechos humanos que protegen la constitución federal y esta constitución.”] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
 
 *ADICIONADO, G.O. 4 DE NOVIEMBRE DE 2016*
 
@@ -286,8 +286,6 @@ El interés superior de la niñez deberá ser considerado de manera primordial e
 
 Los ascendientes, tutores y custodios tienen la obligación de preservar y exigir el cumplimiento de los derechos y principios reconocidos a las niñas, niños y adolescentes. Este principio deberá guiar el diseño, ejecución, seguimiento y evaluación de las políticas públicas dirigidas a la niñez.
 
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE ADICIONA EL SÉPTIMO PÁRRAFO DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA INVALIDEZ SE DETERMINÓ ES: “Las autoridades estatales y municipales deberán otorgar la protección más amplia e instrumentar todos los recursos que tenga a su alcance para garantizar el acceso a la justicia y la protección de las personas mayores."] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
 *ADICIONADO, G.O. 29 DE AGOSTO DE 2013*
 
 El Estado promoverá, en la medida de los recursos presupuestales disponibles, el acceso universal a internet y otras tecnologías de la información y las comunicaciones emergentes, con un enfoque prioritario a la población con rezago social.
@@ -296,13 +294,13 @@ El Estado promoverá, en la medida de los recursos presupuestales disponibles, e
 
 Toda persona gozará del derecho a la información, así como al de acceso, rectificación, cancelación y oposición al tratamiento de sus datos personales, frente a los sujetos obligados.
 
-(NOTA: EL 13 DE ABRIL DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO CUARTO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 205/2025, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LAS PORCIONES NORMATIVAS DEL PÁRRAFO DÉCIMO (ANTES OCTAVO) DE ESTE ARTÍCULO INDICADAS CON MAYUSCULAS, LA CUAL SURTIÓ EFECTOS EL 22 DE ABRIL DE 2026, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
+*ADICIONADO, PÁRRADO QUINTO; 27 DE ABRIL DE 2016*
 
-*ADICIONADO, G.O. 27 DE ABRIL DE 2016*
+En el Estado, los poderes públicos, organismos autónomos, ayuntamientos o concejos municipales, entidades paraestatales y paramunicipales creadas por uno o más ayuntamientos, organizaciones políticas; los fideicomisos, fondos públicos y sindicatos de cualquiera de éstos, además de toda persona física o moral que reciba y ejerza recursos públicos, así como aquellas que realicen actos de autoridad o que desempeñen funciones o servicios públicos, son sujetos obligados en materia de acceso a la información y de protección de datos personales que obren en su posesión, en los términos de esta Constitución y la ley.
 
-En el Estado, los poderes públicos, organismos autónomos, ayuntamientos o concejos municipales, entidades paraestatales y paramunicipales creadas por uno o más ayuntamientos, ORGANIZACIONES POLÍTICAS; los fideicomisos, fondos públicos Y SINDICATOS DE CUALQUIERA DE ÉSTOS, además de toda persona física o moral que reciba y ejerza recursos públicos, así como aquellas que realicen actos de autoridad o que desempeñen funciones o servicios públicos, son sujetos obligados en materia de acceso a la información y de protección de datos personales que obren en su posesión, en los términos de esta Constitución y la ley.
+Nota de Editor: A través de la Sentencia de la Controversia Constitucionalidad número 205/2025, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, declaró en su resolutivo Cuarto la invalidez por extensión de las porciones normativas “y sindicatos de cualquiera de éstos” y “organizaciones políticas” del párrafo octavo del artículo 6 de la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave. La declaratoria de invalidez surtirá sus efectos partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2026. (Ver las anotaciones contenidas en la parte final de este documento, en la sección de registro de reformas y modificaciones. Ficha # 37))
 
-*REFORMADO, G.O. 11 DE JUNIO DE 2025*
+*REFORMADO, PÁRRAFO NOVENO; 11 DE JUNIO DE 2025*
 
 La información o documentación que los sujetos obligados generen o posean por cualquier título es pública y sólo podrá ser reservada temporalmente por razones de interés público y seguridad nacional, en los términos que fijen las leyes. En la interpretación de este derecho deberá prevalecer el principio de máxima publicidad. Los sujetos obligados deberán documentar todo acto que derive del ejercicio de sus facultades, competencias o funciones, y la ley determinará los supuestos específicos bajo los cuales procederá la declaración de inexistencia de la información.
 
@@ -322,53 +320,53 @@ Los sujetos obligados se regirán por la ley general en materia de transparencia
 
 El Estado y los Ayuntamientos promoverán el derecho al mínimo vital de la población en situación de vulnerabilidad, a través de los presupuestos asignados al rubro respectivo que deberán ministrarse conforme a los términos que establezca la legislación aplicable. El monto presupuestal asignado nunca será inferior al aprobado en el ejercicio inmediato anterior.
 
-###### Artículo 7.
+*Nota de Editor: A través de la Sentencia de Acción de Inconstitucionalidad número 148/2020 y acumuladas, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez del Decreto 576 por el que se*
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
+reformaron y adicionaron diversas disposiciones de la Constitución Política del Estado de Veracruz (que incluía disposiciones del artículo 6), publicado en la Gaceta Oficial del Estado el 22 de junio de 2020. En el resolutivo tercero de la Sentencia, se determinó como efectos de la invalidez, la reviviscencia de las normas vigentes anteriores a la entrada en vigor del decreto 576 ya invalidado, a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2020. (Ver las anotaciones a la ficha 82 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
+
+###### Artículo 7.
 
 Toda persona podrá ejercer el derecho de petición ante las autoridades del Estado, de los municipios, así como de los organismos autónomos, los cuales estarán obligados a dar respuesta escrita, motivada y fundada, en un plazo no mayor de cuarenta y cinco días hábiles.
 
 La ley regulará los casos en los que, ante el silencio de la autoridad administrativa, la respuesta a la petición se considere en sentido afirmativo.
 
-###### Artículo 8.
-
 *REFORMADO, G.O. 3 DE AGOSTO DE 2012*
+
+###### Artículo 8.
 
 Los habitantes del Estado tienen derecho a vivir y crecer en un ambiente saludable, ecológicamente equilibrado y sustentable, para su bienestar y desarrollo humano. Las autoridades desarrollarán planes y programas destinados a la preservación, aprovechamiento racional y mejoramiento de los recursos naturales, de la flora y la fauna existentes en su territorio, así como para la prevención y combate a la contaminación ambiental. Asimismo, realizarán acciones de prevención, adaptación y mitigación frente a los efectos del cambio climático.
 
 Las personas serán igualmente responsables en la preservación, restauración y equilibrio del ambiente, así como en las acciones de prevención, adaptación y mitigación frente al cambio climático, disponiendo para tal efecto del ejercicio de la acción popular ante la autoridad competente, para que atienda la problemática relativa a esta materia.
 
-*ADICIONADO, G.O. 4 DE JULIO DE 2017*
+*ADICIONADO, TERCER PÁRRAFO; G.O. 4 DE JULIO DE 2017*
 
 El Estado garantiza a todas las personas el derecho de acceso a los servicios de agua potable, en cantidad suficiente y en condiciones de seguridad y calidad para satisfacer necesidades personales y domésticas.
 
-*ADICIONADO, G.O. 28 DE ENERO DE 2026*
+*ADICIONADO, CUARTO PÁRRAFO; G.O. 28 DE ENERO DE 2026*
 
 Esta Constitución y las leyes del Estado reconocen a los animales como seres sintientes sujetos de una especial protección, para garantizar su bienestar integral a través de un trato digno y respetuoso, y así procurar las bases para una convivencia armónica entre el ser humano y el resto de las especies.
 
-*ADICIONADO, G.O. 28 DE ENERO DE 2026*
+*ADICIONADO, QUINTO PÁRAFO; G.O. 28 DE ENERO DE 2026*
 
 En el Estado toda persona tiene el deber ético y la obligación jurídica de respetar la vida y la integridad de los animales. las leyes determinarán las medidas de protección de los animales, incluida la atención a aquellos en situación de maltrato, crueldad o abandono. Además, establecerán las bases para regular el trato hacia los animales en todas las actividades humanas, asegurando su bienestar conforme a su naturaleza, así como la implementación de programas de educación y concientización sobre una tutela responsable.
 
-###### Artículo 9.
+*ADICIONADO, PRIMER PÁRRAFO; G.O. 10 DE SEPTIEMBRE DE 2018*
 
-*ADICIONADO PRIMER PÁRRAFO, G.O. 10 DE SEPTIEMBRE DE 2018*
+###### Artículo 9.
 
 Toda familia veracruzana tiene derecho a disfrutar de vivienda digna y decorosa. La ley establecerá los instrumentos y apoyos necesarios a fin de alcanzar tal objetivo.
 
-*[N. DE E. REUBICADO ANTES PRIMER PÁRRAFO DEL ARTÍCULO; G.O. 10 DE SEPTIEMBRE DE 2018]*
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 La propiedad y la posesión tendrán las modalidades y limitaciones señaladas por la Constitución Federal y la Ley.
 
-##### Sección PRIMERA · DE LA EDUCACIÓN
-
-###### Artículo 10.
+##### SECCIÓN PRIMERA · DE LA EDUCACIÓN
 
 *REFORMADO, G.O. 3 DE AGOSTO DE 2020*
 
-Todas las personas tienen derecho a recibir una educación inclusiva y laica. El Estado y los municipios la impartirán en forma pública y gratuita. La inicial, la preescolar, la primaria y la secundaria conforman la educación básica; ésta y la media superior son obligatorias. La educación superior se regirá y será obligatoria en términos del artículo 3° de la Constitución Política de los Estados Unidos Mexicanos.
+###### Artículo 10.
+
+Todas las personas tienen derecho a recibir una educación inclusiva y laica. El Estado y los municipios la impartirán en forma pública y gratuita. La inicial, la preescolar, la primaria y la secundaria conforman la educación básica; ésta y la media superior son obligatorias.
+
+La educación superior se regirá y será obligatoria en términos del artículo 3° de la Constitución Política de los Estados Unidos Mexicanos.
 
 La educación inicial es un derecho de la niñez y será responsabilidad del Estado concientizar sobre su importancia.
 
@@ -408,7 +406,7 @@ II. Las maestras y los maestros son agentes fundamentales del proceso educativo 
 
 III. Los programas educativos podrán ser complementados con aspectos que consideren las realidades y contextos, regionales y locales, incluyendo la investigación de la geografía, historia y cultura de Veracruz, así como su papel en el desarrollo de la nación mexicana y en el contexto internacional; de igual forma, incluirán la promoción del respeto, la tutela responsable, el trato digno y la protección de los animales como parte de una educación ambiental, ética y cívica integral;
 
-IV. Los planteles educativos constituyen un espacio fundamental para el proceso de enseñanza y aprendizaje. El Estado garantizará que los materiales didácticos, la infraestructura educativa, su mantenimiento y las condiciones del entorno sean idóneos y contribuyan a los fines de la educación;
+IV: Los planteles educativos constituyen un espacio fundamental para el proceso de enseñanza y aprendizaje. El Estado garantizará que los materiales didácticos, la infraestructura educativa, su mantenimiento y las condiciones del entorno sean idóneos y contribuyan a los fines de la educación;
 
 V. Llevará a cabo el establecimiento y desarrollo de programas especiales para una mejor integración a la sociedad de personas adultas mayores y con discapacidad;
 
@@ -416,7 +414,9 @@ VI. En educación para personas adultas, se aplicarán estrategias que aseguren 
 
 VII. En los pueblos y comunidades indígenas se impartirá educación plurilingüe e intercultural basada en el respeto, promoción y preservación del patrimonio histórico y cultural, usos y costumbres, etnohistoria y cosmovisión;
 
-VIII. En las escuelas de educación básica de alta marginación, se impulsarán acciones que mejoren las condiciones de vida de los educandos, con énfasis en las de carácter alimentario. Asimismo, se respaldará a estudiantes en vulnerabilidad social, mediante el establecimiento de políticas incluyentes y transversales;
+VIII. En las escuelas de educación básica de alta marginación, se impulsarán acciones que mejoren las condiciones de vida de los educandos, con énfasis en las de carácter alimentario.
+
+Asimismo, se respaldará a estudiantes en vulnerabilidad social, mediante el establecimiento de políticas incluyentes y transversales;
 
 IX. El Estado apoyará la investigación e innovación científica, humanística y tecnológica, y garantizará el acceso abierto a la información que derive de ella. Toda persona tiene derecho a gozar de los beneficios del desarrollo de la ciencia y la innovación tecnológica; y
 
@@ -428,11 +428,9 @@ En el caso de la Universidad Veracruzana, el presupuesto asignado no podrá ser 
 
 Los bienes inmuebles de las instituciones de educación superior del Estado dotadas de autonomía, destinados a la prestación del servicio público educativo, estarán exentos del pago de contribuciones locales y municipales.
 
-#### Capítulo III · DE LOS VERACRUZANOS, DE LOS VECINOS Y DE LOS CIUDADANOS
+#### CAPÍTULO III · DE LOS VERACRUZANOS, DE LOS VECINOS Y DE LOS CIUDADANOS
 
 ###### Artículo 11.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 Son veracruzanos:
 
@@ -442,15 +440,13 @@ I. Los nacidos en el territorio del Estado; y
 
 II. Los hijos de padre o madre nativos del Estado, nacidos en el territorio nacional o en el extranjero.
 
-*NOTA: EL 31 DE ENERO DE 2023 EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 125/2022 Y SUS ACUMULADAS 127/2022 Y 128/2022, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DE LA FRACCIÓN III DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 2 DE FEBRERO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
 *ADICIONADA, G.O. 11 DE AGOSTO DE 2022*
 
-III. Las o los mexicanos nacidos fuera del territorio del estado, CON HIJOS VERACRUZANOS O con una residencia efectiva de cinco años en territorio veracruzano.
+III. Las o los mexicanos nacidos fuera del territorio del estado, con hijos veracruzanos o\* con una residencia efectiva de cinco años en territorio veracruzano.
+
+Nota de Editor: A través de la Sentencia de Acción de Inconstitucionalidad número 125/2020 y sus acumuladas 127/2022 Y 128/2022, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró en su resolutivo Segundo la invalidez de la porción normativa señalada “con hijos veracruzanos o”; del Decreto 240 por el que se reforma la fracción III del artículo 11 de la Constitución Política del Estado de Veracruz, publicado en la Gaceta Oficial del Estado el 11 de agosto de 2022. La declaratoria de invalidez surtirá sus efectos a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 2 de febrero de 2023. (Ver las anotaciones a la ficha 86 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
 
 ###### Artículo 12.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 Son vecinos los domiciliados en el territorio del Estado, con una residencia mínima de un año.
 
@@ -459,8 +455,6 @@ Es obligación de los vecinos inscribirse en el padrón y catastro de la municip
 No se permite la inscripción de vecindad en el municipio al que resida habitualmente en otro.
 
 ###### Artículo 13.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 La vecindad se pierde por:
 
@@ -472,15 +466,15 @@ La vecindad no se pierde por ausencia en el desempeño de algún cargo de elecci
 
 ###### Artículo 14.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Son ciudadanos los mexicanos por nacimiento o por naturalización, que tengan 18 años de edad, un modo honesto de vivir y que sean veracruzanos o vecinos en términos de esta Constitución.
 
 La calidad de ciudadano se pierde, suspende o rehabilita, en los términos señalados por la Constitución y las leyes federales.
 
-###### Artículo 15.
+(TEXTO VIGENTE POR REVIVISCENCIA DETERMINADA EN SENTENCIA DE LA SCJN)\*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 11 DE MAYO DE 2020*
+*REFORMADO, PRIMER PÁRRAFO; 11 DE MAYO DE 2020*
+
+###### Artículo 15.
 
 Son derechos de la ciudadanía:
 
@@ -488,31 +482,15 @@ Son derechos de la ciudadanía:
 
 I. Votar en las elecciones estatales y municipales, y participar en los procesos de plebiscito, referendo e iniciativa popular y poder ser votada en condiciones de paridad para todos los cargos de elección popular, teniendo las calidades que establezca la ley. Sólo podrá votar la ciudadanía que posea credencial de elector y esté debidamente incluida en el listado nominal correspondiente;
 
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE ADICIONA LA FRACCIÓN I BIS DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*ADICIONADA, G.O. 22 DE JUNIO DE 2020*
-
-I Bis. PARTICIPAR EN LA SOLUCIÓN DE PROBLEMAS Y TEMAS DE INTERÉS GENERAL Y EN EL MEJORAMIENTO DE LAS NORMAS, A TRAVÉS DE LOS MECANISMOS DE DEMOCRACIA DIRECTA Y PARTICIPACIÓN CIUDADANA;
-
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE ADICIONA LA FRACCIÓN I TER DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*ADICIONADA, G.O. 22 DE JUNIO DE 2020*
-
-I Ter. ACCIONAR LOS MECANISMOS DE DEMOCRACIA DIRECTA ESTABLECIDOS POR ESTA CONSTITUCIÓN. EL ORGANISMO PÚBLICO LOCAL ELECTORAL DE VERACRUZ VIGILARÁ EL CUMPLIMIENTO Y ACREDITACIÓN DE LOS REQUISITOS Y PLAZOS PARA QUE SE LLEVE A CABO Y SERÁ RESPONSABLE DE LA ORGANIZACIÓN, DESARROLLO, CÓMPUTO Y DECLARACIÓN DE RESULTADOS. LA LEY FIJARÁ EL PORCENTAJE DE PARTICIPACIÓN ASÍ COMO PLAZOS, PROCEDENCIA Y REQUISITOS, Y EN CADA UNO DE LOS CASOS LA VINCULATORIEDAD PROCEDENTE;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 II. Afiliarse libre e individualmente a los partidos políticos u organizaciones políticas;
 
 *REFORMADA, G.O. 11 DE MAYO DE 2020*
 
 III. Estar informada de las actividades que lleven a cabo sus representantes políticos;
 
-(NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA LA FRACCIÓN IV DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “IV. (DEROGADA, G.O. 11 DE MAYO DE 2020).”] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
+*DEROGADA, G.O. 11 DE MAYO DE 2020*
 
-*REFORMADA, G.O. 22 DE JUNIO DE 2020*
-
-IV. LAS AUTORIDADES DEL ESTADO ESTABLECERÁN PROCEDIMIENTOS Y FORMAS DE GOBIERNO ABIERTO QUE GARANTICEN LA PARTICIPACIÓN SOCIAL EFECTIVA, AMPLIA, DIRECTA, EQUITATIVA, PARITARIA, DEMOCRÁTICA Y ACCESIBLE EN EL PROCESO DE PLANEACIÓN, ELABORACIÓN, APROBACIÓN, GESTIÓN, EVALUACIÓN Y CONTROL DE PLANES, PROGRAMAS, POLÍTICAS Y PRESUPUESTOS PÚBLICOS EN LOS TÉRMINOS QUE ESTABLEZCA LA LEY;
+IV. Se deroga
 
 *ADICIONADA, G.O. 1 DE FEBRERO DE 2016*
 
@@ -532,11 +510,7 @@ Con excepción de la hipótesis prevista en el numeral 3 de este inciso, la peti
 
 b) Cuando la participación total corresponda, al menos, al cuarenta por ciento de los ciudadanos inscritos en la lista nominal de electores, el resultado será vinculatorio para los poderes Ejecutivo y Legislativo y para las autoridades competentes;
 
-(NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL INCISO c) DE LA FRACCIÓN V DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “c) No podrán ser objeto de consulta popular la restricción de los derechos humanos reconocidos por la Constitución Federal y la particular del Estado; la desincorporación del Estado de Veracruz de Ignacio de la Llave de la Federación; la materia electoral; los ingresos y gastos del Estado y la seguridad estatal. El Pleno del Tribunal Superior de Justicia, a partir de un proyecto de la Sala Constitucional, resolverá previamente a la convocatoria que realice el Congreso sobre la constitucionalidad de la materia de la consulta, en términos de la ley;”] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
-*REFORMADO, G.O. 22 DE JUNIO DE 2020*
-
-c) NO PODRÁN SER OBJETO DE CONSULTA POPULAR LA RESTRICCIÓN DE LOS DERECHOS HUMANOS RECONOCIDOS POR LA CONSTITUCIÓN FEDERAL, LOS TRATADOS INTERNACIONALES DE LOS QUE EL ESTADO MEXICANO SEA PARTE Y LA CONSTITUCIÓN DEL ESTADO; LA DESINCORPORACIÓN DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE DE LA FEDERACIÓN; LA PERMANENCIA O CONTINUIDAD EN EL CARGO DE LOS SERVIDORES PÚBLICOS DE ELECCIÓN POPULAR; LA MATERIA ELECTORAL; EL SISTEMA FINANCIERO; LOS INGRESOS, GASTOS Y PRESUPUESTO DE EGRESOS DEL ESTADO; Y, LA SEGURIDAD ESTATAL. EL PLENO DEL TRIBUNAL SUPERIOR DE JUSTICIA, A PARTIR DE UN PROYECTO DE LA SALA CONSTITUCIONAL, RESOLVERÁ PREVIAMENTE A LA CONVOCATORIA QUE REALICE EL CONGRESO SOBRE LA CONSTITUCIONALIDAD DE LA MATERIA DE LA CONSULTA, EN TÉRMINOS DE LA LEY;
+c) No podrán ser objeto de consulta popular la restricción de los derechos humanos reconocidos por la Constitución Federal y la particular del Estado; la desincorporación del Estado de Veracruz de Ignacio de la Llave de la Federación; la materia electoral; los ingresos y gastos del Estado y la seguridad estatal. El Pleno del Tribunal Superior de Justicia, a partir de un proyecto de la Sala Constitucional, resolverá previamente a la convocatoria que realice el Congreso sobre la constitucionalidad de la materia de la consulta, en términos de la ley;
 
 d) El organismo público previsto en el Apartado A del artículo 66 de esta Constitución tendrá a su cargo, en forma directa, la verificación del requisito establecido en el numeral 3 del inciso a) de la presente fracción, así como la organización, desarrollo, cómputo y declaración de resultados, de acuerdo con la ley;
 
@@ -546,7 +520,7 @@ f) Las resoluciones del organismo público electoral administrativo podrán ser 
 
 g) Las leyes establecerán lo conducente para hacer efectivo lo dispuesto en la presente fracción.
 
-*REFORMADA [N. DE E. CON SUS INCISOS], G.O. 18 DE NOVIEMBRE DE 2021*
+*REFORMADA, G.O. 18 DE NOVIEMBRE DE 2021*
 
 VI. Participar en los procedimientos de revocación de mandato de la Gobernadora o Gobernador del Estado, acorde a lo siguiente:
 
@@ -572,25 +546,27 @@ i) El Tribunal Electoral del Estado conocerá y resolverá los medios de impugna
 
 j) El procedimiento se regulará en la ley de la materia.
 
-*REFORMADA, G.O. 18 DE NOVIEMBRE DE 2021*
+*REFORMADO, G.O. 18 DE NOVIEMBRE DE 2021*
 
 VII. Participar en el proceso de asignación y ejecución del presupuesto en su municipio; y
 
-*ADICIONADA [N. DE E. REFORMADA], G.O. 18 DE NOVIEMBRE DE 2021*
+*ADICIONADA, G.O. 18 DE NOVIEMBRE DE 2021*
 
-VIII. Los demás que establezca (sic) esta Constitución y la ley.
+VIII. Los demás que establezca esta Constitución y la ley.
+
+*Nota de Editor: A través de la Sentencia de Acción de Inconstitucionalidad número 148/2020 y acumuladas, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez del Decreto 576 por el que se*
+
+reformaron y adicionaron diversas disposiciones de la Constitución Política del Estado de Veracruz (que incluía disposiciones del artículo 15), publicado en la Gaceta Oficial del Estado el 22 de junio de 2020. En el resolutivo tercero de la Sentencia, se determinó como efectos de la invalidez, la reviviscencia de las normas vigentes anteriores a la entrada en vigor del decreto 576 ya invalidado, a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2020. (Ver las anotaciones a la ficha 82 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MAYO DE 2020*
 
 ###### Artículo 16.
-
-*REFORMADO PRIMER PÁRRAFO, G.O. 11 DE MAYO DE 2020*
 
 Son obligaciones de la ciudadanía del Estado:
 
 *REFORMADA, G.O. 18 DE NOVIEMBRE DE 2021*
 
 I. Votar en las elecciones estatales y municipales, plebiscitos, referendos, consultas populares y los procedimientos de revocación de mandato, en los términos que señalen esta Constitución y la ley;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 II. Inscribirse en el padrón y catastro de su municipalidad, manifestando sus propiedades, la industria, profesión o trabajo de que se subsista; así como también inscribirse en el padrón estatal electoral en los términos que determine la ley;
 
@@ -602,31 +578,27 @@ III. Desempeñar los cargos para los que hubiere sido elegida;
 
 IV. Desempeñar las funciones electorales para las que hubiere sido designada; y
 
-*ADICIONADA, G.O. 3 DE AGOSTO DE 2020*
+*ADICIONADA, G.O. 3 DE AGOSTO de 2020*
 
 V. Ser responsables de que sus hijas, hijos o pupilos menores de dieciocho años concurran a las escuelas para recibir la educación obligatoria en los términos de esta Constitución, así como participar en su proceso educativo, al revisar su progreso y desempeño, velando siempre por su bienestar y desarrollo; y
 
-*REFORMADA, G.O. 3 DE AGOSTO DE 2020*
-
 VI. Las demás que establezcan esta Constitución y la Ley.
 
-### Título SEGUNDO · Título SEGUNDO
+### TITULO SEGUNDO
 
-#### Capítulo I · DE LA FORMA DE GOBIERNO
+#### CAPÍTULO I · DE LA FORMA DE GOBIERNO
 
 ###### Artículo 17.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 El Poder Público del Estado es popular, representativo y democrático, y para su ejercicio se divide en Legislativo, Ejecutivo y Judicial. La capital y sede oficial de los poderes del Estado es el municipio de Xalapa-Enríquez.
 
 No podrán reunirse dos o más de estos Poderes en una sola persona, asamblea o corporación, ni depositarse el Legislativo en un solo individuo, salvo lo previsto en las fracciones XXXIII del artículo 33 y III del artículo 65 de esta Constitución.
 
-*REFORMADO, G.O. 18 DE NOVIEMBRE DE 2021*
+*REFORMADO, TERCER, PÁRRAFO; G.O. 18 DE NOVIEMBRE DE 2021*
 
 La ley regulará los procedimientos participativos de referendo, plebiscito, consulta popular y revocación de mandato. En el ámbito estatal, los procedimientos de plebiscito y referendo tendrán como base el proceso legislativo, en tanto la consulta popular y la revocación de mandato el voto universal, libre, directo, secreto, personal e intransferible; y, en el ámbito municipal el procedimiento tendrá como base el procedimiento edilicio del Cabildo.
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
+*REFORMADO, CUARTO, PÁRRAFO; G.O. 4 DE MAYO DE 2026*
 
 Los miembros del Congreso y la persona titular del Poder Ejecutivo tienen derecho de iniciativa en los procedimientos participativos de referendo y plebiscito, así como de solicitar la realización de consultas populares, en términos de esta Constitución y la ley.
 
@@ -640,27 +612,23 @@ b) Para los demás casos que establezcan esta Constitución y la ley.
 
 El plebiscito será obligatorio en los casos que señalen esta Constitución y la ley.
 
-###### Artículo 18.
+*REFORMADO; G.O. 30 DE JUNIO DE 2025*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 30 DE JUNIO DE 2025*
+###### Artículo 18.
 
 Las diputadas, los diputados y los ediles se elegirán por sufragio universal, libre, secreto, directo, personal e intransferible, de acuerdo con los principios de mayoría relativa y de representación proporcional, con las modalidades que establezca la ley, debiendo cumplir para su postulación y permanencia en el cargo con los requisitos de elegibilidad que esta Constitución señala, incluyendo lo dispuesto en el artículo 18 Bis.
 
-*REFORMADO, G.O. 18 DE NOVIEMBRE DE 2021*
-
 La Gobernadora o el Gobernador del Estado se elegirá por el principio de mayoría relativa. El procedimiento de revocación de mandato se realizará bajo el de mayoría absoluta. En ambos casos a través de sufragio universal, libre, secreto, directo, personal e intransferible.
 
-*ADICIONADO, G.O. 27 DE DICIEMBRE DE 2024*
+*ADICIONADO, TERCER PÁRRAFO; G.O. 27 DE DICIEMBRE DE 2024*
 
 Las Magistradas y Magistrados, de los Tribunales Superior de Justicia, de Disciplina Judicial y de Conciliación y Arbitraje, así como las Juezas y Jueces de Primera Instancia del Poder Judicial, se elegirán por el principio de mayoría relativa, a través de sufragio universal, libre, secreto, directo, personal e intransferible.
 
-*REFORMADO, G.O. 18 DE NOVIEMBRE DE 2021*
-
 En los casos a que se refieren los párrafos anteriores, la jornada electoral deberá coincidir con la que tenga por objeto elegir a los poderes federales y tendrá lugar el primer domingo de junio del año que corresponda, con excepción de la revocación de mandato que se realizará conforme lo establecido en esta Constitución.
 
-###### Artículo 18 Bis.
-
 *ADICIONADO, G.O. 30 DE JUNIO DE 2025*
+
+###### Artículo 18 Bis.
 
 Para ocupar cualquier cargo, empleo o comisión en el servicio público, ya sea por elección o por designación, además de los requisitos específicos que esta Constitución o las leyes señalen para cada caso, será indispensable no incurrir en los siguientes impedimentos, condición que deberá acreditarse al momento del registro de la candidatura o de la propuesta para la designación, según corresponda:
 
@@ -684,105 +652,75 @@ f) Contra la intimidad personal.
 
 El impedimento al que se refiere esta fracción subsistirá por un periodo igual al de la pena de prisión impuesta en la sentencia correspondiente, el cual comenzará a computarse a partir del día siguiente a aquel en que se haya compurgado la pena.
 
-###### Artículo 19.
+(TEXTO VIGENTE POR REVIVISCENCIA DETERMINADA EN SENTENCIA DE LA SCJN)\*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 11 DE MAYO DE 2020*
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE MAYO DE 2020*
+
+###### Artículo 19.
 
 Los partidos políticos son entidades de interés público que tienen como finalidad promover la participación del pueblo en la vida democrática, fomentar el principio de paridad de género, y contribuir a la integración de la representación estatal y municipal, en los términos de lo dispuesto por la Constitución General de la República y la Ley General que regula a los partidos políticos nacionales y locales. La ley electoral local reconocerá las disposiciones que rigen en todo el país para los partidos, normará los aspectos que sean de competencia local y regulará otras formas de organización política. En la postulación de sus candidaturas, estas entidades observarán el principio de paridad de género.
 
-*REFORMADO, G.O. 11 DE MAYO DE 2020*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 11 DE MAYO DE 2020*
 
 Los partidos políticos sólo podrán constituirse por ciudadanas y ciudadanos, sin intervención de organizaciones gremiales o con objeto social diferente y sin que haya afiliación corporativa.
 
-*REFORMADO, G.O. 9 DE ENERO DE 2015*
-
 Las autoridades electorales solamente podrán intervenir en los asuntos internos de los partidos en los términos que expresamente señale la ley.
 
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL CUARTO PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “Los partidos políticos contarán, de manera equitativa, con elementos para llevar a cabo sus actividades en la forma y términos que se señalen en la Constitución federal y en la Ley General que los regula. También tendrán derecho de acceder a los tiempos en radio y televisión, conforme a lo previsto en las normas antes señaladas. Los candidatos independientes registrados conforme a la ley tendrán derecho a prerrogativas para las campañas electorales, de acuerdo a las previsiones constitucionales y legales aplicables.”] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+Los partidos políticos contarán, de manera equitativa, con elementos para llevar a cabo sus actividades en la forma y términos que se señalen en la Constitución federal y en la Ley General que los regula. También tendrán derecho de acceder a los tiempos en radio y televisión, conforme a lo previsto en las normas antes señaladas. Los candidatos independientes registrados conforme a la ley tendrán derecho a prerrogativas para las campañas electorales, de acuerdo a las previsiones constitucionales y legales aplicables.
 
-*REFORMADO, G.O. 22 DE JUNIO DE 2020*
-
-LOS PARTIDOS POLÍTICOS CONTARÁN, DE MANERA EQUITATIVA, CON ELEMENTOS PARA LLEVAR A CABO SUS ACTIVIDADES EN LA FORMA Y TÉRMINOS QUE SE SEÑALEN EN LA CONSTITUCIÓN LOCAL Y LA LEY EN LA MATERIA. TAMBIÉN TENDRÁN DERECHO DE ACCEDER A LOS TIEMPOS EN RADIO Y TELEVISIÓN, CONFORME A LO PREVISTO EN LA CONSTITUCIÓN FEDERAL Y EN LA LEY GENERAL QUE LOS REGULA. LAS CANDIDATURAS INDEPENDIENTES REGISTRADAS CONFORME A LA LEY TENDRÁN DERECHO A PRERROGATIVAS PARA LAS CAMPAÑAS ELECTORALES, DE ACUERDO CON LAS PREVISIONES CONSTITUCIONALES Y LEGALES APLICABLES.
-
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE ADICIONA EL QUINTO PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*ADICIONADO [N. DE E. CON SUS INCISOS], G.O. 22 DE JUNIO DE 2020*
-
-LOS PARTIDOS POLÍTICOS NACIONALES Y LOCALES, PARA EFECTOS DE LAS ELECCIONES LOCALES, TENDRÁN DERECHO AL FINANCIAMIENTO PÚBLICO DE SUS ACTIVIDADES, ESTRUCTURA, SUELDOS Y SALARIOS, QUE SE COMPONDRÁ Y OTORGARÁ CONFORME A LO SIGUIENTE Y A LO QUE DISPONGA LA LEY:
-
-A) EL FINANCIAMIENTO PÚBLICO PARA EL SOSTENIMIENTO DE ACTIVIDADES ORDINARIAS PERMANENTES SE FIJARÁ ANUALMENTE, PARA LOS PARTIDOS POLÍTICOS LOCALES EN LOS TÉRMINOS ESTABLECIDOS POR LA LEY GENERAL DE PARTIDOS POLÍTICOS. PARA LOS PARTIDOS POLÍTICOS NACIONALES SE CALCULARÁ MULTIPLICANDO EL NÚMERO TOTAL DE PERSONAS INSCRITAS EN EL PADRÓN ELECTORAL DEL ESTADO, CON CORTE DE JULIO DE CADA AÑO, POR EL TREINTA Y DOS PUNTO CINCO POR CIENTO DEL VALOR DIARIO DE LA UNIDAD DE MEDIDA Y ACTUALIZACIÓN. EL TREINTA POR CIENTO DEL MONTO QUE RESULTE SE DISTRIBUIRÁ DE FORMA IGUALITARIA Y EL SETENTA POR CIENTO RESTANTE SE DISTRIBUIRÁ DE ACUERDO CON EL PORCENTAJE DE VOTOS QUE HUBIEREN OBTENIDO EN LA ELECCIÓN DE DIPUTADOS INMEDIATA ANTERIOR;
-
-B) EL FINANCIAMIENTO PÚBLICO POR ACTIVIDADES ESPECÍFICAS, EQUIVALDRÁ AL TRES POR CIENTO DEL MONTO TOTAL DEL FINANCIAMIENTO PÚBLICO PARA ACTIVIDADES ORDINARIAS DE ESE MISMO AÑO. EL MONTO TOTAL SERÁ DISTRIBUIDO EN FORMA IGUALITARIA ENTRE LOS PARTIDOS POLÍTICOS;
-
-C) EL FINANCIAMIENTO PÚBLICO PARA CAMPAÑAS DURANTE EL AÑO DE LA ELECCIÓN A LA GUBERNATURA, DIPUTACIONES Y AYUNTAMIENTOS, EQUIVALDRÁ AL CINCUENTA POR CIENTO DEL FINANCIAMIENTO PÚBLICO PARA ACTIVIDADES ORDINARIAS DE CADA PARTIDO EN ESE MISMO AÑO; CUANDO SEAN ELECCIONES DE DIPUTACIONES Y AYUNTAMIENTOS, EQUIVALDRÁ AL TREINTA POR CIENTO. LA DISTRIBUCIÓN SERÁ IGUALITARIA ENTRE LAS CANDIDATURAS, POR TIPO DE ELECCIÓN Y CIUDADANOS INSCRITOS EN PADRÓN ELECTORAL; Y
-
-D) EL FINANCIAMIENTO PÚBLICO PARA LOS PARTIDOS POLÍTICOS QUE HUBIERAN OBTENIDO SU REGISTRO CON FECHA POSTERIOR A LA ÚLTIMA ELECCIÓN O QUE HABIENDO CONSERVADO REGISTRO LEGAL NO CUENTEN CON REPRESENTACIÓN ALGUNA EN EL CONGRESO DEL ESTADO, SE OTORGARÁ EL DOS POR CIENTO DEL TOTAL DEL FINANCIAMIENTO PÚBLICO PARA ACTIVIDADES ORDINARIAS DE ESE MISMO AÑO, ESTE MONTO SE OBTENDRÁ DEL FINANCIAMIENTO PÚBLICO PARA ACTIVIDADES ORDINARIAS Y NO SE AUMENTARÁ POR ESTE CONCEPTO. EL MONTO LES SERÁ ENTREGADO EN LA PARTE PROPORCIONAL QUE CORRESPONDA A LA ANUALIDAD, A PARTIR DE LA FECHA EN QUE SURTA EFECTOS EL REGISTRO.
-
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL SEXTO PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “Durante el tiempo que comprendan las campañas electorales y hasta el día de la jornada electoral, las autoridades estatales y municipales cesarán toda campaña publicitaria relativa a obras y programas públicos. A las autoridades electorales corresponderá la vigilancia de lo dispuesto en este párrafo.”] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*REFORMADO, G.O. 22 DE JUNIO DE 2020*
-
-DURANTE EL TIEMPO QUE COMPRENDAN LAS CAMPAÑAS ELECTORALES Y HASTA EL DÍA DE LA JORNADA ELECTORAL, LAS AUTORIDADES ESTATALES Y MUNICIPALES CESARÁN TODA CAMPAÑA PUBLICITARIA RELATIVA A OBRAS Y PROGRAMAS PÚBLICOS. A LAS AUTORIDADES ELECTORALES CORRESPONDERÁ LA VIGILANCIA Y SANCIÓN A LAS VIOLACIONES DE LO DISPUESTO EN ESTE PÁRRAFO.
-
-*REFORMADO, G.O. 9 DE ENERO DE 2015*
+Durante el tiempo que comprendan las campañas electorales y hasta el día de la jornada electoral, las autoridades estatales y municipales cesarán toda campaña publicitaria relativa a obras y programas públicos. A las autoridades electorales corresponderá la vigilancia de lo dispuesto en este párrafo.
 
 Se exceptúan de lo anterior las campañas de información de las autoridades electorales, las relativas a servicios educativos y de salud y las necesarias para la protección civil en casos de emergencia.
 
-*REFORMADO, G.O. 9 DE ENERO DE 2015*
-
 Al partido político local que no obtenga al menos el tres por ciento del total de la votación válida emitida en cualquiera de las elecciones que se celebren para la renovación del Poder Ejecutivo o Legislativo locales, le será cancelado el registro.
 
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL NOVENO PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “Los partidos políticos tienen el derecho de registrar candidatas y candidatos a cargos de elección popular, sin perjuicio del derecho de la ciudadanía a registrar candidaturas independientes. La ley fijará las condiciones y requisitos para registrar una candidatura independiente.”] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+*REFORMADO, OCTAVO PÁRRAFO; 11 DE MAYO DE 2020*
 
-*REFORMADO, G.O. 22 DE JUNIO DE 2020*
+Los partidos políticos tienen el derecho de registrar candidatas y candidatos a cargos de elección popular, sin perjuicio del derecho de la ciudadanía a registrar candidaturas independientes. La ley fijará las condiciones y requisitos para registrar una candidatura independiente.
 
-LOS PARTIDOS POLÍTICOS TIENEN EL DERECHO DE REGISTRAR CANDIDATAS Y CANDIDATOS A CARGOS DE ELECCIÓN POPULAR, ADOPTANDO LAS REGLAS PARA GARANTIZAR LA PARIDAD ENTRE LOS GÉNEROS EN LAS CANDIDATURAS QUE MARQUE LA LEY EN LA MATERIA, SIN PERJUICIO DEL DERECHO DE LA CIUDADANÍA A REGISTRAR CANDIDATURAS INDEPENDIENTES. LA LEY FIJARÁ LAS CONDICIONES Y REQUISITOS PARA REGISTRAR UNA CANDIDATURA INDEPENDIENTE.
-
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL DÉCIMO PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “Las reglas para las precampañas y las campañas electorales se señalarán en la ley.”] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*REFORMADO, G.O. 22 DE JUNIO DE 2020*
-
-LAS REGLAS PARA LAS PRECAMPAÑAS Y LAS CAMPAÑAS ELECTORALES SE SEÑALARÁN EN LA LEY. PARA LOS PROCESOS INTERNOS DE SELECCIÓN DE CANDIDATURAS, NO SE DESTINARÁ RECURSO PÚBLICO ADICIONAL MÁS QUE EL FINANCIAMIENTO ORDINARIO DESTINADO A CADA PARTIDO POLÍTICO.
-
-*REFORMADO, G.O. 9 DE ENERO DE 2015*
+Las reglas para las precampañas y las campañas electorales se señalarán en la ley.
 
 La duración de las campañas y precampañas se regulará en la ley de la materia, en el marco de lo establecido en el artículo 116 de la Constitución federal.
 
-*REFORMADO, G.O. 9 DE ENERO DE 2015*
-
 La violación a estas disposiciones será sancionada conforme a la ley.
 
-#### Capítulo II · DEL PODER LEGISLATIVO
+*Nota de Editor: A través de la Sentencia de Acción de Inconstitucionalidad número 148/2020 y acumuladas, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez del Decreto 576 por el que se*
+
+reformaron y adicionaron diversas disposiciones de la Constitución Política del Estado de Veracruz (que incluía disposiciones del artículo 19), publicado en la Gaceta Oficial del Estado el 22 de junio de 2020. En el resolutivo tercero de la Sentencia, se determinó como efectos de la invalidez, la reviviscencia de las normas vigentes anteriores a la entrada en vigor del decreto 576 ya invalidado, a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2020. (Ver las anotaciones a la ficha 82 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
+
+#### CAPÍTULO II · DEL PODER LEGISLATIVO
 
 ###### Artículo 20.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 El Poder Legislativo se deposita en una asamblea denominada Congreso del Estado.
 
-*ADICIONADO, G.O. 15 DE MAYO DE 2026*
+(ADICI0NADO, SEGUNDO PÁRRAFO; G.O. 15 DE MAYO DE 2026) En la integración y funcionamiento del Congreso del Estado deberán observarse los principios de paridad, igualdad sustantiva y perspectiva de género.
 
-En la integración y funcionamiento del Congreso del Estado deberán observarse los principios de paridad, igualdad sustantiva y perspectiva de género.
+*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE JULIO DE 2019*
 
 ###### Artículo 21.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 29 DE JULIO DE 2019*
+El Congreso del Estado se integrará por cincuenta diputados y diputadas bajo el principio de paridad de los cuales treinta se elegirán por el principio de mayoría relativa en los distritos electorales uninominales y veinte por el principio de representación proporcional, conforme a las listas que presenten los partidos políticos en la circunscripción plurinominal que se constituya en el territorio del Estado.
 
-El Congreso del Estado se integrará por cincuenta diputados y diputadas bajo el principio de paridad, de los cuales treinta se elegirán por el principio de mayoría relativa en los distritos electorales uninominales y veinte por el principio de representación proporcional, conforme a las listas que presenten los partidos políticos en la circunscripción plurinominal que se constituya en el territorio del Estado.
-
-*REFORMADO, G.O. 14 DE OCTUBRE DE 2024*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 14 DE OCTUBRE DE 2024*
 
 El Congreso se renovará en su totalidad cada tres años y se instalará el día primero de septiembre inmediato posterior a las elecciones.
 
-*REFORMADO, G.O. 11 DE MAYO DE 2020*
+“NOTA DE EDITOR: La reforma al artículo 21, párrafo segundo, de esta Constitución entrará en vigor noventa días antes del inicio del proceso electoral en que se elijan diputaciones al Congreso del Estado en el año 2030, por lo que el período de las y los diputados elegidos el primer domingo de junio de 2027 iniciará el día cinco de noviembre posterior a la elección y concluirá el treinta y uno de agosto de 2030, de conformidad con el artículo Segundo transitorio del Decreto de reforma número 741, publicada en la Gaceta Oficial N°Ext. 412 Tomo III del 14 de octubre de 2024.”
+
+TEXTO ANTERIOR:
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE JULIO DE 2019*
+
+Artículo 21. … El Congreso se renovará en su totalidad cada tres años y se instalará el día cinco de noviembre inmediato posterior a las elecciones.
+
+*REFORMADO, TERCER PÁRRAFO; G.O. 11 DE MAYO DE 2020*
 
 La ley desarrollará la fórmula de asignación de diputadas y diputados electos por el principio de representación proporcional, con base en lo previsto en este artículo. La demarcación de los distritos electorales uninominales estará a cargo del Instituto Nacional Electoral, como lo dispone el artículo 41, apartado B, de la Constitución federal.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 11 DE MAYO DE 2020*
+*REFORMADO, CUARTO PÁRRAFO; G.O. 11 DE MAYO DE 2020*
 
-La elección de diputadas y diputados según el principio (sic) representación proporcional y el sistema de asignación se sujetarán a las siguientes bases y a lo que disponga la ley, considerando en este proceso la paridad de género:
-
-*REFORMADA, G.O. 23 DE JULIO DE 2012*
+La elección de diputadas y diputados según el principio representación proporcional y el sistema de asignación se sujetarán a las siguientes bases y a lo que disponga la ley, considerando en este proceso la paridad de género:
 
 I. Un partido político, para obtener el registro de sus listas, deberá acreditar que participa con candidatos a diputados por mayoría relativa en por lo menos veinte de los distritos uninominales;
 
@@ -790,11 +728,7 @@ I. Un partido político, para obtener el registro de sus listas, deberá acredit
 
 II. Sólo los partidos políticos que alcancen por lo menos el tres por ciento del total de la votación válida emitida para las listas tendrán derecho a participar en la asignación de diputados según el principio de representación proporcional;
 
-*REFORMADA, G.O. 23 DE JULIO DE 2012*
-
 III. Al partido político que cumpla con las dos bases anteriores, independiente y adicionalmente a las constancias de mayoría relativa que hubieren obtenido sus candidatos, le serán asignados por el principio de representación proporcional, de acuerdo con su porcentaje de la votación estatal emitida, el número de diputados de su lista que le correspondan;
-
-*REFORMADA, G.O. 23 DE JULIO DE 2012*
 
 IV. Ningún partido político podrá contar con más de treinta diputados por ambos principios;
 
@@ -802,37 +736,31 @@ IV. Ningún partido político podrá contar con más de treinta diputados por am
 
 V. En ningún caso, un partido político podrá contar con un número de diputados por ambos principios que represente un porcentaje del total del Congreso que exceda en ocho puntos a su porcentaje de votación estatal emitida. Esta base no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total del Congreso superior a la suma del porcentaje de su votación estatal emitida más el ocho por ciento. El porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales, y
 
-*REFORMADA, G.O. 23 DE JULIO DE 2012*
-
 VI. En los términos de lo establecido en las bases contenidas en las fracciones III, IV y V anteriores, las diputaciones de representación proporcional que resten después de asignar las que correspondan al partido político que se halle en los supuestos de las fracciones IV o V, se adjudicarán a los demás partidos con derecho a ello, en proporción directa con las respectivas votaciones estatales efectivas de estos últimos. La ley desarrollará las reglas y fórmulas para estos efectos.
 
-*REFORMADO, G.O. 2 DE JULIO DE 2026*
+*REFORMADO, QUINTO PÁRRAFO; G.O. 2 DE JULIO DE 2026*
 
-Las personas diputadas no podrán ser reelectas para el periodo inmediato posterior al ejercicio de su mandato. Las personas diputadas suplentes podrán ser electas para el período inmediato con el carácter de propietarias, siempre que no hubieren estado en ejercicio, pero las personas diputadas propietarias no podrán ser electas para el período inmediato con el carácter de suplentes.
+Las personas diputadas no podrán ser reelectas para el periodo inmediato posterior al ejercicio de su mandato. Las personas diputadas suplentes podrán ser electas para el periodo inmediato con el carácter de propietarios, siempre que no hubieren estado en ejercicio, pero las personas diputadas propietarias no podrán ser electas para el periodo inmediato con el carácter de suplentes.
 
 ###### Artículo 22.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Por cada diputado propietario se elegirá a un suplente. En ambos casos se requiere:
 
-*REFORMADA, G.O. 14 DE OCTUBRE DE 2008*
+*REFORMADA; G.O. 14 DE OCTUBRE DE 2008*
 
 I. Ser ciudadano mexicano por nacimiento, en pleno ejercicio de sus derechos;
 
 II. Saber leer y escribir y;
 
-*REFORMADA, G.O. 14 DE OCTUBRE DE 2008*
+*REFORMADA; G.O. 14 DE OCTUBRE DE 2008*
 
 III. Residir en el distrito que corresponda o en la circunscripción del Estado, por lo menos tres años antes del día de la elección.
 
 ###### Artículo 23.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 No podrán ser diputados:
 
-*REFORMADA, G.O. 4 DE MAYO DE 2026*
+(REFROMADA, G.O. 4 DE MAYO DE 2026)
 
 I. La persona titular del Poder Ejecutivo;
 
@@ -850,31 +778,33 @@ VI. Quienes tengan antecedentes penales por la comisión de delitos realizados c
 
 VII. Quienes incurran en alguno de los impedimentos señalados en el artículo 18 Bis de esta Constitución.
 
-*ADICIONADA, G.O. 2 DE JULIO DE 2026*
+*ADICIONADO, G.O. 2 DE JULIO DE 2026*
 
-VIII. Quienes tengan o hayan tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o unión de hecho, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de alguna diputación del Congreso del Estado.
+VIII. Quienes tengan o hayan tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o unión de hecho, o de parentesco por consanguinidad o civil en línea recta si limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que esta ejerciendo la titularidad de alguna diputación del Congreso del Estado.
 
 La prohibición para los servidores públicos mencionados en las fracciones II, III y IV, no surtirá efectos si se separan de sus cargos noventa días naturales anteriores al día de la elección.
 
 ###### Artículo 24.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 El Congreso no podrá abrir sus sesiones ni ejercer su función sin la concurrencia de más de la mitad del número total de diputados; pero los presentes deberán reunirse el día señalado por la ley y compeler a los ausentes a que concurran dentro de los ocho días siguientes, con la advertencia de que si no lo hicieren se entenderá, por ese solo hecho, excepto causa justificada, que no aceptan el cargo, llamándose desde luego a los suplentes, los que deberán presentarse en un plazo igual; y si tampoco lo hicieren, se declarará vacante el cargo y se convocará a nuevas elecciones, si se trata de diputados electos por mayoría relativa. Si fuesen diputados electos por el principio de representación proporcional, se llamará al siguiente en el orden que corresponda, según las listas presentadas por los partidos políticos.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 14 DE OCTUBRE DE 2024*
 
 ###### Artículo 25.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 14 DE OCTUBRE DE 2024*
-
 El Congreso se reunirá a partir del primer día de septiembre de cada año para celebrar un primer periodo de sesiones ordinarias, que concluirá el día quince de diciembre, pero que podrá prorrogarse hasta quince días más el año de renovación de la gubernatura del Estado, y a partir del día primero de abril de cada año, para celebrar un segundo período de sesiones ordinarias, que terminará el día último del mes de junio.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
+“NOTA DE EDITOR: La reforma al párrafo primero del artículo 25 de esta Constitución iniciará su vigencia a partir del primero de febrero de 2025, con las salvedades descritas posteriormente y, por tanto, será aplicable para la celebración del segundo periodo de sesiones ordinarias del primer año de ejercicio constitucional de la LXVII Legislatura del Congreso del Estado y para los subsecuentes de esa misma Legislatura.
+
+En el caso de la LXVIII Legislatura del Congreso del Estado, por excepción, el primer periodo de sesiones ordinarias de su primer año de ejercicio constitucional iniciará el cinco de noviembre de 2027 y concluirá el treinta y uno de enero de 2028, para posteriormente celebrar sus períodos de sesiones ordinarias conforme a lo previsto en el presente Decreto., de conformidad con el artículo Tercero Transitorio del Decreto de reforma número 741, publicada en la Gaceta Oficial N°Ext. 412 Tomo III del 14 de octubre de 2024.”
+
+TEXTO ANTERIOR:
+
+Artículo 25. El Congreso se reunirá a partir del 5 de noviembre de cada año para celebrar un primer período de sesiones ordinarias, el cual concluirá el día último del mes de enero del año siguiente; y a partir del 2 de mayo de cada año, para celebrar un segundo período de sesiones ordinarias que terminará, el día último del mes de julio.
 
 Las sesiones del Congreso y de sus comisiones serán públicas; pero cuando se trate de asuntos que exijan reserva, serán privadas, de conformidad con lo establecido por su normatividad interior.
 
 ###### Artículo 26.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 El Congreso tendrá como asuntos de atención preferente:
 
@@ -888,29 +818,29 @@ a) Examinar, discutir y, en su caso, modificar y aprobar el presupuesto que, en 
 
 b) Examinar, discutir y aprobar las leyes de ingresos de los municipios, que sean presentadas en las fechas que indique la ley respectiva; y
 
-c) (DEROGADO, G.O. 17 DE JULIO DE 2015)
+*DEROGADO; G.O. 17 DE JULIO DE 2015*
+
+c) Se deroga
 
 *REFORMADO, G.O. 4 DE MAYO DE 2026*
 
 d) Recibir el informe anual de la persona titular del Poder Ejecutivo sobre el estado general que guarda la administración pública estatal.
 
-II. (DEROGADA, G.O. 17 DE JULIO DE 2015)
+*DEROGADA; G.O. 17 DE JULIO DE 2015*
+
+II. Se deroga
 
 ###### Artículo 27.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Cuando los diputados falten a tres sesiones consecutivas, sin causa justificada o sin permiso del Presidente de la Mesa Directiva, se entenderá que renuncian a concurrir hasta el período siguiente, llamándose de inmediato a los suplentes.
 
-###### Artículo 28.
-
 *REFORMADO, G.O. 8 DE OCTUBRE DE 2018*
+
+###### Artículo 28.
 
 El Congreso podrá cambiar su sede provisionalmente, si para ello existe el acuerdo de las dos terceras partes del total de los diputados presentes, notificándose de dicha determinación a los otros dos Poderes.
 
 ###### Artículo 29.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 El Congreso se reunirá en sesiones extraordinarias cada vez que:
 
@@ -918,15 +848,11 @@ I. Fuera convocado por la Diputación Permanente; y
 
 *REFORMADA, G.O. 4 DE MAYO DE 2026*
 
-II. A petición de la persona titular del Poder Ejecutivo, con acuerdo de la Diputación Permanente;
+II. A petición de la persona titular del Poder Ejecutivo, con acuerdo de la Diputación Permanente; Durante estas sesiones, se ocupará exclusivamente de los asuntos comprendidos en la convocatoria y en los que se califiquen de urgentes por el voto de las dos terceras partes de los Diputados presentes.
 
-Durante estas sesiones, se ocupará exclusivamente de los asuntos comprendidos en la convocatoria y en los que se califiquen de urgentes por el voto de las dos terceras partes de los Diputados presentes.
-
-##### Sección PRIMERA · DE LAS PRERROGATIVAS DE LOS DIPUTADOS
+##### SECCIÓN PRIMERA · DE LAS PRERROGATIVAS DE LOS DIPUTADOS
 
 ###### Artículo 30.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 Los diputados gozarán de inmunidad por las opiniones que manifiesten en el ejercicio de su cargo, y sólo podrán ser procesados por delitos del orden común cometidos durante el mismo, previa declaración del Congreso de haber lugar a formación de causa.
 
@@ -934,23 +860,17 @@ El Presidente del Congreso o, en su caso, el de la Diputación Permanente, velar
 
 ###### Artículo 31.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Los diputados no podrán desempeñar ninguna otra comisión o empleo público por el que disfruten retribución económica, sin licencia previa del Congreso o, en su caso, de la Diputación Permanente; pero concedida la licencia, cesarán definitivamente en sus funciones. No estarán comprendidas en esta disposición las actividades docentes o de beneficencia.
 
 La infracción de esta disposición será castigada con la pérdida del cargo de diputado.
 
 ###### Artículo 32.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Los diputados deberán rendir en su distrito electoral, un informe anual de sus funciones legislativas, de control, de representación y de gestoría, y entregar un ejemplar del mismo al Congreso. Para el caso de los electos por el principio de representación proporcional, deberán entregar su informe al Congreso y lo harán del conocimiento público conforme la ley respectiva.
 
-##### Sección SEGUNDA · DE LAS ATRIBUCIONES DEL CONGRESO
+##### SECCIÓN SEGUNDA · DE LAS ATRIBUCIONES DEL CONGRESO
 
 ###### Artículo 33.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 Son atribuciones del Congreso:
 
@@ -968,7 +888,7 @@ V. Darse su Ley Orgánica, y la demás normatividad interior necesaria para el a
 
 *REFORMADA, G.O. 24 DE JUNIO DE 2009*
 
-VI. Expedir la ley que regule la estructura y atribuciones del Órgano de Fiscalización Superior del Estado; así como emitir la convocatoria para elegir a su titular, mismo que será electo por las dos terceras partes de los diputados presentes;
+VI. Expedir la ley que regule la organización y atribuciones del Órgano de Fiscalización Superior del Estado; así como emitir la convocatoria para elegir a su titular, mismo que será electo por las dos terceras partes de los diputados presentes;
 
 VII. Coordinar y evaluar, sin perjuicio de la autonomía técnica y de gestión, el desempeño de las funciones del Órgano de Fiscalización Superior del Estado, en términos de la ley;
 
@@ -982,7 +902,7 @@ b) La declaración de que éstos han desaparecido; y
 
 c) La suspensión o revocación del mandato a uno o más ediles, previo cumplimiento de la garantía de audiencia, por alguna de las causas previstas por la ley.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 20 DE JUNIO DE 2019*
+*REFORMADA, G.O. 20 DE JUNIO DE 2019*
 
 X. Designar, con la aprobación de las dos terceras partes de sus integrantes, de entre los vecinos de un municipio, a los que integrarán un Concejo Municipal. Éste se conformará con un número de concejales idéntico al de ediles que corresponderían al Ayuntamiento de acuerdo a lo dispuesto en la Ley, en los siguientes casos:
 
@@ -994,9 +914,9 @@ b) Se presentare la renuncia o falta absoluta de la mayoría de los ediles, si c
 
 *REFORMADO, G.O. 20 DE JUNIO DE 2019*
 
-c) No se hubiere hecho la declaración de validez respectiva, el día último del mes de diciembre inmediato a la elección de los ayuntamientos.
+c) No se hubiere hecho la declaración de validez respectiva el día último del mes de diciembre inmediato a la elección de los ayuntamientos.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 4 DE MAYO DE 2026*
+*REFORMADA, G.O. 4 DE MAYO DE 2026*
 
 XI. Aprobar, por el voto de las dos terceras partes de sus integrantes, previa opinión del o los ayuntamientos interesados y de la persona titular del Poder Ejecutivo, conforme a los requisitos que establezca la ley:
 
@@ -1022,7 +942,7 @@ XIV. Crear y suprimir congregaciones, autorizar el traslado de un Ayuntamiento a
 
 XV. Aprobar, con el voto de las dos terceras partes de sus integrantes:
 
-*REFORMADO G.O. 25 DE JULIO DE 2014*
+*REFORMADO, G.O. 25 DE JULIO DE 2014*
 
 a) El número de ediles, con base en el Censo General de Población de cada diez años o, en su caso, el Conteo de Población y Vivienda, antes de la elección que corresponda, escuchando la opinión de los ayuntamientos respectivos;
 
@@ -1034,37 +954,23 @@ c) La calificación de las causas graves o justificadas para que los ediles renu
 
 XVI. Autorizar, en su caso, a los ayuntamientos:
 
-(NOTA: EL 9 DE MAYO DE 2024, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 111/2020, DECLARÓ LA OMISIÓN LEGISLATIVA INCONSTITUCIONAL EN LA QUE INCURRE EL PODER LEGISLATIVO DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, AL NO ADECUAR LA CONSTITUCIÓN LOCAL Y LEGISLACIÓN SECUNDARIA A LO ESTABLECIDO EN EL ARTÍCULO 115, FRACCIÓN II, INCISO b), DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN RELACIÓN CON EL ARTÍCULO TRANSITORIO SEGUNDO ‘DEL DECRETO POR EL QUE SE DECLARA REFORMADO Y ADICIONADO EL ARTÍCULO 115 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS’, PUBLICADO EN EL DIARIO OFICIAL DE LA FEDERACIÓN EL VEINTITRÉS DE DICIEMBRE DE MIL NOVECIENTOS NOVENTA Y NUEVE, LA CUAL SURTIÓ EFECTOS EL 6 DE MARZO DE 2025 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
 a) La contratación de obras y servicios públicos, cuando produzcan obligaciones que excedan al período constitucional del Ayuntamiento contratante;
 
-b) (DEROGADO, G.O. 23 DE NOVIEMBRE DE 2017)
+*DEROGADA, G.O. 23 DE NOVIEMBRE DE 2017*
+
+b) Derogada.
 
 *REFORMADO, G.O. 20 DE JUNIO DE 2019*
 
-c) Por el voto de las dos terceras partes de sus miembros presente (sic), los montos máximos para la contratación de empréstitos y obligaciones en las mejores condiciones del mercado, previo análisis de su destino, capacidad de pago y, en su caso, el otorgamiento de garantía o el establecimiento de la fuente de pago;
-
-(NOTA: EL 9 DE MAYO DE 2024, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 111/2020, DECLARÓ LA OMISIÓN LEGISLATIVA INCONSTITUCIONAL EN LA QUE INCURRE EL PODER LEGISLATIVO DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, AL NO ADECUAR LA CONSTITUCIÓN LOCAL Y LEGISLACIÓN SECUNDARIA A LO ESTABLECIDO EN EL ARTÍCULO 115, FRACCIÓN II, INCISO b), DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN RELACIÓN CON EL ARTÍCULO TRANSITORIO SEGUNDO ‘DEL DECRETO POR EL QUE SE DECLARA REFORMADO Y ADICIONADO EL ARTÍCULO 115 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS’, PUBLICADO EN EL DIARIO OFICIAL DE LA FEDERACIÓN EL VEINTITRÉS DE DICIEMBRE DE MIL NOVECIENTOS NOVENTA Y NUEVE, LA CUAL SURTIÓ EFECTOS EL 6 DE MARZO DE 2025 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+c) Por el voto de las dos terceras partes de sus miembros presente, los montos máximos para la contratación de empréstitos y obligaciones en las mejores condiciones del mercado, previo análisis de su destino, capacidad de pago y, en su caso, el otorgamiento de garantía o el establecimiento de la fuente de pago;
 
 d) La enajenación, gravamen, transmisión de la posesión o dominio de bienes, participaciones, impuestos, derechos, aprovechamientos, contribuciones o cualquier tipo de ingreso fiscal que forme la hacienda municipal;
 
-(NOTA: EL 9 DE MAYO DE 2024, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 111/2020, DECLARÓ LA OMISIÓN LEGISLATIVA INCONSTITUCIONAL EN LA QUE INCURRE EL PODER LEGISLATIVO DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, AL NO ADECUAR LA CONSTITUCIÓN LOCAL Y LEGISLACIÓN SECUNDARIA A LO ESTABLECIDO EN EL ARTÍCULO 115, FRACCIÓN II, INCISO b), DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN RELACIÓN CON EL ARTÍCULO TRANSITORIO SEGUNDO ‘DEL DECRETO POR EL QUE SE DECLARA REFORMADO Y ADICIONADO EL ARTÍCULO 115 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS’, PUBLICADO EN EL DIARIO OFICIAL DE LA FEDERACIÓN EL VEINTITRÉS DE DICIEMBRE DE MIL NOVECIENTOS NOVENTA Y NUEVE, LA CUAL SURTIÓ EFECTOS EL 6 DE MARZO DE 2025 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
 e) La transmisión en forma gratuita o donación de la propiedad, así como el uso o disfrute de los bienes del municipio;
-
-(NOTA: EL 9 DE MAYO DE 2024, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 111/2020, DECLARÓ LA OMISIÓN LEGISLATIVA INCONSTITUCIONAL EN LA QUE INCURRE EL PODER LEGISLATIVO DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, AL NO ADECUAR LA CONSTITUCIÓN LOCAL Y LEGISLACIÓN SECUNDARIA A LO ESTABLECIDO EN EL ARTÍCULO 115, FRACCIÓN II, INCISO b), DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN RELACIÓN CON EL ARTÍCULO TRANSITORIO SEGUNDO ‘DEL DECRETO POR EL QUE SE DECLARA REFORMADO Y ADICIONADO EL ARTÍCULO 115 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS’, PUBLICADO EN EL DIARIO OFICIAL DE LA FEDERACIÓN EL VEINTITRÉS DE DICIEMBRE DE MIL NOVECIENTOS NOVENTA Y NUEVE, LA CUAL SURTIÓ EFECTOS EL 6 DE MARZO DE 2025 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
 
 f) Las concesiones de prestación de servicios públicos que les corresponda a los municipios, sus prórrogas y cancelaciones;
 
-*REFORMADO, G.O. 23 DE NOVIEMBRE DE 2017*
+*REFORMADA, G.O. 23 DE NOVIEMBRE DE 2017*
 
 g) La celebración de convenios de coordinación con municipios de otras entidades federativas, así como con el Estado, en este último caso cuando tengan por objeto lo señalado en las fracciones III y X del artículo 71 de esta Constitución y aquellos por los que el Estado se haga cargo de algunas de las funciones relacionadas con la administración de las contribuciones sobre la propiedad inmobiliaria, de su fraccionamiento, división, consolidación, traslación y mejora, y las que tengan por base el cambio de valor de los inmuebles; y
 
@@ -1124,7 +1030,11 @@ Al señalar las remuneraciones de servidores públicos deberá sujetarse a las b
 
 Los poderes Legislativo, Ejecutivo y Judicial, así como los organismos autónomos del Estado, deberán incluir, dentro de sus proyectos de presupuestos, los tabuladores desglosados de las remuneraciones que se propone que perciban sus servidores públicos. Estas propuestas deberán observar el mismo procedimiento que para la aprobación del presupuesto de egresos del estado.
 
-Este presupuesto considerará igualmente las partidas necesarias para el desarrollo de las funciones de los organismos autónomos de estado, debiendo éstos rendir cuentas anualmente al Congreso del Estado acerca de su ejercicio.
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
+
+Este presupuesto considerará igualmente las partidas necesarias para el desarrollo de las funciones de los organismos autónomos de estado, debiendo estos rendir cuentas anualmente al Congreso del Estado acerca de su ejercicio.
+
+*REFORMADO, G.O. 7 DE OCTUBRE DE 2010*
 
 Si al 31 de diciembre no se ha aprobado el presupuesto de egresos para el año siguiente, el gasto público a ejercer en dicho período se limitará a cubrir las partidas correspondientes a las remuneraciones de los servidores públicos y al gasto corriente de los servicios de salud, educación, seguridad pública, procuración e impartición de justicia, funcionamiento del Poder Legislativo, así como para los organismos autónomos de estado, para lo cual se ejercerá en cada mes una doceava parte del último presupuesto aprobado, en tanto se aprueba el nuevo.
 
@@ -1132,7 +1042,7 @@ Si al 31 de diciembre no se ha aprobado el presupuesto de egresos para el año s
 
 El presupuesto anual del Congreso del Estado no podrá exceder del cero punto setenta por ciento del Presupuesto de Egresos del Estado aprobado para el ejercicio fiscal correspondiente.
 
-*REFORMADA, G.O. 2 DE OCTUBRE DE 2017*
+*REFORMADA; G.O. 2 DE OCTUBRE DE 2017*
 
 XXIX. Revisar las Cuentas Públicas de los entes fiscalizables del año anterior, con el objeto de evaluar los resultados de su gestión financiera, comprobar si se ha ajustado a los criterios señalados por el presupuesto y verificar el cumplimiento de los objetivos contenidos en los programas.
 
@@ -1142,13 +1052,13 @@ La revisión de las cuentas públicas la realizará el Congreso, con el apoyo de
 
 Los entes fiscalizables deberán presentar las Cuentas Públicas del año anterior al Congreso del Estado, a más tardar el día treinta de abril. Sólo se podrá ampliar el plazo de presentación de la Cuenta Pública del Gobierno del Estado, hasta por treinta días naturales, mediante solicitud de la persona titular del Poder Ejecutivo y con autorización del Congreso, pudiendo, en su caso, comparecer el Secretario de Despacho correspondiente;
 
-*REFORMADA, G.O. 2 DE OCTUBRE DE 2017*
+*REFORMADA; G.O. 2 DE OCTUBRE DE 2017*
 
 XXX. Aprobar las Cuentas Públicas, con base en el análisis de su contenido y en las conclusiones técnicas del Informe del Resultado, entregado por el Órgano de Fiscalización Superior del Estado en términos de lo establecido por esta Constitución y la legislación aplicable, a más tardar, el último día del mes de octubre del año que corresponda, sin menoscabo que el trámite de las observaciones, recomendaciones y acciones promovidas por dicho órgano seguirá su curso en términos de lo dispuesto en las leyes respectivas.
 
 Para la aprobación de las Cuentas Públicas correspondientes, la Diputación Permanente podrá citar al Congreso a las sesiones extraordinarias a las que haya lugar;
 
-*REFORMADA, G.O. 2 DE OCTUBRE DE 2017*
+*REFORMADA; G.O. 2 DE OCTUBRE DE 2017*
 
 XXXI. Establecer las bases conforme a las cuales el Poder Ejecutivo y los ayuntamientos podrán contraer obligaciones o empréstitos, de conformidad con lo dispuesto por el artículo 117, fracción VIII, de la Constitución Política de los Estados Unidos Mexicanos; aprobar dichas obligaciones y empréstitos, así como reconocer y mandar a pagar la deuda del Estado;
 
@@ -1156,47 +1066,47 @@ XXXI. Establecer las bases conforme a las cuales el Poder Ejecutivo y los ayunta
 
 XXXI Bis. Autorizar al Poder Ejecutivo y a los ayuntamientos a contratar deuda pública y afectar como garantía, fuente de pago o de cualquier otra forma, los ingresos que les correspondan, en los términos establecidos en las leyes correspondientes.
 
-*REFORMADA, G.O. 17 DE JULIO DE 2015*
+*REFORMADA; G.O. 17 DE JULIO DE 2015*
 
 XXXII. Autorizar al Ejecutivo del Estado a enajenar, a título oneroso o gratuito, o a conceder el uso y disfrute de bienes de propiedad estatal, en los términos que fije la ley;
 
-*REFORMADA, G.O. 16 DE OCTUBRE DE 2017*
+*REFORMADA; G.O. 16 DE OCTUBRE DE 2017*
 
 XXXIII. Revisar y fiscalizar las cuentas y demás documentos que presenten o se soliciten a los organismos autónomos de Estado; y recibir la comparecencia de sus titulares con motivo del informe anual de actividades, sobre el estado que guarda su gestión, conforme al formato que establezca la Ley Orgánica del Poder Legislativo y su respectivo Reglamento;
 
-*REFORMADA, G.O. 17 DE JULIO DE 2015*
+*REFORMADA; G.O. 17 DE JULIO DE 2015*
 
 XXXIV. Conceder al Ejecutivo, por un tiempo limitado y con aprobación de las dos terceras partes de sus integrantes, las facultades extraordinarias que necesite para salvar la situación en caso de alteración del orden o peligro público;
 
-*REFORMADA, G.O. 17 DE JULIO DE 2015*
+*REFORMADA; G.O. 17 DE JULIO DE 2015*
 
 XXXV. Conceder amnistía en circunstancias extraordinarias y con aprobación de las dos terceras partes de los diputados presentes, por delitos cuyo conocimiento sea de la competencia de los tribunales del Estado;
 
-*REFORMADA, G.O. 17 DE JULIO DE 2015*
+*REFORMADA; G.O. 17 DE JULIO DE 2015*
 
 XXXVI. Conceder dispensas de ley por causas justificadas o por razones de utilidad pública;
 
-*REFORMADA, G.O. 17 DE JULIO DE 2015*
+*REFORMADA; G.O. 17 DE JULIO DE 2015*
 
 XXXVII. Conceder cartas de ciudadanía honoraria a los vecinos de otros Estados que fueren acreedores a ello por sus méritos; otorgar premios o recompensas a los que hayan prestado servicios de importancia a la humanidad, al país o al Estado; y declarar beneméritos a los que se hayan distinguido por servicios eminentes a Veracruz;
 
-*REFORMADA, G.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADA; G.O. 27 DE DICIEMBRE DE 2024*
 
 XXXVIII. Recibir del o la Gobernadora, de diputadas, diputados, Magistradas, Magistrados, integrantes del órgano de administración judicial y titulares de los organismos autónomos de Estado la protesta de guardar y hacer guardar la Constitución Federal, la del Estado y las leyes que de ambas emanen;
 
-*REFORMADA [N. DE E. ADICIONADA], G.O. 17 DE JULIO DE 2015*
+*REFORMADA; G.O. 17 DE JULIO DE 2015*
 
 XXXIX. Reclamar ante la Suprema Corte de Justicia de la Nación cuando alguna ley constituya un ataque a la soberanía o autonomía del Estado, o de la Constitución Federal;
 
 *REFORMADA, G.O. 10 DE SEPTIEMBRE DE 2018*
 
-XXXIX BIS. Aprobar el Plan Veracruzano de Desarrollo, y conocer la evaluación que haga el titular del Poder Ejecutivo anualmente de su avance, en los términos de la ley respectiva.
+XXXIX Bis. Aprobar el Plan Veracruzano de Desarrollo, y conocer la evaluación que haga el titular del Poder Ejecutivo anualmente de su avance, en los términos de la ley respectiva.
 
-*REFORMADA, G.O. 4 DE NOVIEMBRE DE 2016*
+*REFORMADA; G.O. 4 DE NOVIEMBRE DE 2016*
 
 XL. Llamar, a solicitud de la Comisión Estatal de Derechos Humanos, a las autoridades o servidores públicos responsables para que comparezcan ante este órgano legislativo, a efecto de que expliquen el motivo de su negativa a aceptar o cumplir las recomendaciones emitidas por dicha Comisión Estatal;
 
-*ADICIONADA, G.O. 17 DE JULIO DE 2015*
+*ADICIONADA; G.O. 17 DE JULIO DE 2015*
 
 XLI. Llevar a cabo actividades preventivas de revisión, análisis, control, evaluación y vigilancia de la correcta y oportuna aplicación de los recursos públicos durante el ejercicio presupuestal en curso de los entes fiscalizables del Estado; y
 
@@ -1218,21 +1128,19 @@ XLIV. Aprobar la propuesta de nombramiento de la persona Titular de la Fiscalía
 
 *ADICIONADA, G.O. 4 DE FEBRERO DE 2020*
 
-XLV. Expedir la ley que disponga la organización, atribuciones y funcionamiento del Centro de Conciliación local en materia laboral, el cual es un organismo descentralizado, dotado de autonomía técnica, operativa, presupuestaria, de decisión y de gestión, así como de personalidad jurídica y patrimonio propio, responsable de la función conciliatoria a que se refiere la Constitución Política de los Estados Unidos Mexicanos y la Ley Federal del Trabajo; y
+XLV. Expedir la ley que disponga la organización, atribuciones y funcionamiento del Centro de Conciliación local en materia laboral, el cual es un organismo descentralizado, dotado de autonomía técnica presupuestaria, de decisión y de gestión, así como de personalidad jurídica y patrimonio propio, responsable de la función conciliatoria a que se refiere la Constitución Política de los Estados Unidos Mexicanos y la Ley Federal del Trabajo; y
 
-*REFORMADA [N. DE E. ADICIONADA], G.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADA, G.O. 27 DE DICIEMBRE DE 2024*
 
 XLVI. Emitir la convocatoria para la elección de Magistradas y Magistrados del Tribunal Superior de Justicia, del Tribunal de Disciplina Judicial y de Conciliación y Arbitraje, así como para Juezas y Jueces de Primera Instancia del Poder Judicial del Estado de Veracruz;
 
-*ADICIONADA [N. DE E. REUBICADA], G.O. 27 DE DICIEMBRE DE 2024*
+*ADICIONADA, G.O. 27 DE DICIEMBRE DE 2024*
 
 XLVII. Las demás que le confieren la Constitución Federal, esta Constitución y las que sean necesarias para hacer efectivas sus atribuciones.
 
-##### Sección TERCERA · DEL PROCESO LEGISLATIVO
+##### SECCIÓN TERCERA · DEL PROCESO LEGISLATIVO
 
 ###### Artículo 34.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 El derecho de iniciar leyes o decretos compete:
 
@@ -1254,21 +1162,15 @@ VI. A los organismos autónomos de Estado, en lo relativo a la materia de su com
 
 VII. A la Universidad Veracruzana, en todo lo relacionado a su autonomía, organización y funcionamiento; y
 
-*REFORMADA, G.O. 1 DE FEBRERO DE 2016*
+VIII.A los ciudadanos del Estado, en un número equivalente, por lo menos, al cero punto trece por ciento de la lista nominal de electores, mediante iniciativa ciudadana, en los términos que señale la ley.
 
-VIII. A los ciudadanos del Estado, en un número equivalente, por lo menos, al cero punto trece por ciento de la lista nominal de electores, mediante iniciativa ciudadana, en los términos que señale la ley.
+*REFORMADO, PRIMER PÁRRAFO; G.O. 18 DE MARZO DE 2003*
 
 ###### Artículo 35.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 18 DE MARZO DE 2003*
-
 Las iniciativas de ley o decreto se sujetarán a los trámites siguientes:
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 I. Turno a Comisiones;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 II. Dictamen de comisiones;
 
@@ -1276,31 +1178,23 @@ II. Dictamen de comisiones;
 
 III. Discusión del dictamen en el pleno del Congreso, a la cual podrá asistir la persona titular del Poder Ejecutivo, o quien ésta designe, para hacer las aclaraciones que considere necesarias;
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 IV. Votación nominal; y
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 V. Aprobación por la mayoría que, según el caso, exija esta Constitución y la ley.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Aprobada la ley o decreto, se turnará al Titular del Poder Ejecutivo para su promulgación y publicación en la Gaceta Oficial del Estado.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 En el caso de urgencia u obviedad, calificado por el voto de las dos terceras partes de los diputados presentes, o cuando esté por terminar algún período de sesiones, el Congreso podrá dispensar los trámites reglamentarios.
 
-###### Artículo 36.
-
 *REFORMADO, G.O. 8 DE OCTUBRE DE 2018*
+
+###### Artículo 36.
 
 Se considerará aprobado por el Ejecutivo la Ley o Decreto no devuelto con observaciones totales o parciales al Congreso dentro de los diez días hábiles siguientes a su recepción. Al término de este plazo, si no hubiere observaciones, el Ejecutivo deberá mandar a publicar la ley o decreto dentro de los tres días hábiles siguientes. Transcurrido este segundo plazo, la ley o decreto será considerado promulgado y el Presidente del Congreso ordenará inmediatamente su publicación en la Gaceta Oficial, y si ésta no se realizare por responsabilidad del servidor público titular de ese órgano de difusión, éste será sancionado conforme al procedimiento establecido en la Ley.
 
 Los plazos a que se refiere el párrafo anterior no se interrumpirán si el Congreso hubiere cerrado o suspendido sus sesiones, en cuyo caso la devolución deberá hacerse a la Diputación Permanente.
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
+*REFORMADO, TERCER PÁRRAFO; G.O. 4 DE MAYO DE 2026*
 
 La Ley o Decreto devuelto con observaciones formuladas por el Ejecutivo será discutido nuevamente por el Congreso en un plazo no mayor a quince días, contado a partir de su recepción. En este debate podrá intervenir la persona titular del Poder Ejecutivo o quien ésta designe, para motivar y fundar las observaciones y responder a las cuestiones que sobre el particular formulen los diputados. Si la Ley o el Decreto son confirmados por el voto de las dos terceras partes de los diputados presentes, será reenviado al Ejecutivo para su promulgación y publicación.
 
@@ -1308,39 +1202,27 @@ Si las observaciones del Ejecutivo contuvieren una propuesta modificatoria a la 
 
 ###### Artículo 37.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Desechada alguna iniciativa de ley o decreto, no podrá ser propuesta de nuevo en el mismo período de sesiones, pero esto no impedirá que alguno de sus artículos formen parte de otra. Esta disposición no regirá tratándose de la Ley de Ingresos y del Presupuesto de Egresos.
-
-###### Artículo 38.
 
 *REFORMADO, G.O. 18 DE MARZO DE 2003*
 
+###### Artículo 38.
+
 Las resoluciones del Congreso tendrán el carácter de ley, decreto, acuerdo o iniciativa ante el Congreso de la Unión.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE MAYO DE 2026*
 
 ###### Artículo 39.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 4 DE MAYO DE 2026*
-
 La persona titular del Poder Ejecutivo no podrá hacer observaciones a las siguientes resoluciones del Congreso:
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 I. Las que dicte como integrante del Constituyente Permanente en el orden federal o cuando ejerza funciones de Colegio Electoral;
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 II. La declaratoria de reformas a esta Constitución;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 III. Acuerdos;
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 IV. Las pronunciadas en un juicio político o en declaración de procedencia para acusar a algún servidor público como presunto responsable de la comisión de algún delito;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 V. Al decreto de convocatoria de la Diputación Permanente a período de sesiones extraordinarias; y
 
@@ -1348,29 +1230,25 @@ V. Al decreto de convocatoria de la Diputación Permanente a período de sesione
 
 VI. Las relativas a la licencia temporal o renuncia de la persona titular del Poder Ejecutivo o de los magistrados del Poder Judicial.
 
-##### Sección CUARTA · DE LA DIPUTACIÓN PERMANENTE
+##### SECCIÓN CUARTA · DE LA DIPUTACIÓN PERMANENTE
 
 ###### Artículo 40.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 La víspera del día en que concluyan los períodos de sesiones ordinarias, el Congreso del Estado, mediante votación secreta y por mayoría de los diputados presentes, elegirá una Diputación Permanente compuesta por el cuarenta por ciento del total de los integrantes del Congreso, de los cuales la mitad actuarán como propietarios y los demás como sustitutos.
 
 *REFORMADO, G.O. 18 DE MARZO DE 2003*
 
-La Diputación Permanente funcionará durante los recesos del Congreso y, en el año de su renovación, hasta la instalación del sucesivo, debiendo integrarse proporcionalmente según el número de diputados pertenecientes a los diversos grupos legislativos, en los términos que establezca la ley.
+La Diputación Permanente funcionará durante los recesos del Congreso y, en el año de su renovación, hasta la instalación del sucesivo, debiendo integrarse proporcionalmente según el número de diputados pertenecientes a los diversos grupos legislativos, en los términos que establezcan la ley.
 
 ###### Artículo 41.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Son atribuciones de la Diputación Permanente:
 
-*REFORMADA, G.O. 4 DE MAYO DE 2026*
+*REFORMADO, G.O. 4 DE MAYO DE 2026*
 
 I. Acordar por sí misma o a solicitud de la persona titular del Poder Ejecutivo, la convocatoria al Congreso para llevar a cabo períodos de sesiones extraordinarias;
 
-*ADICIONADO, G.O. 17 DE JULIO DE 2015*
+*ADICIONADO; G.O. 17 DE JULIO DE 2015*
 
 Para efectos de la discusión y, en su caso, aprobación de los dictámenes de las cuentas públicas podrá convocar de manera extraordinaria cuantas veces sean necesarias.
 
@@ -1384,10 +1262,6 @@ IV. Presidir la sesión pública y solemne convocada para el solo efecto de decl
 
 V. Conceder o negar las solicitudes de licencia o renuncia que le sometan las Magistradas y Magistrados del Poder Judicial, así como de las y los integrantes del órgano de administración judicial, cuando la licencia exceda de un mes;
 
-(NOTA: EL 9 DE MAYO DE 2024, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 111/2020, DECLARÓ LA OMISIÓN LEGISLATIVA INCONSTITUCIONAL EN LA QUE INCURRE EL PODER LEGISLATIVO DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, AL NO ADECUAR LA CONSTITUCIÓN LOCAL Y LEGISLACIÓN SECUNDARIA A LO ESTABLECIDO EN EL ARTÍCULO 115, FRACCIÓN II, INCISO b), DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN RELACIÓN CON EL ARTÍCULO TRANSITORIO SEGUNDO 'DEL DECRETO POR EL QUE SE DECLARA REFORMADO Y ADICIONADO EL ARTÍCULO 115 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS', PUBLICADO EN EL DIARIO OFICIAL DE LA FEDERACIÓN EL VEINTITRÉS DE DICIEMBRE DE MIL NOVECIENTOS NOVENTA Y NUEVE, LA CUAL SURTIÓ EFECTOS EL 6 DE MARZO DE 2025 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
-[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SOLO TENDRÁ EFECTOS PARA LAS PARTES". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249); y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA". (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
-
 VI. Autorizar, con el voto de las dos terceras partes de los diputados presentes, al Ejecutivo del Estado o a los Ayuntamientos, a enajenar a título oneroso o gratuito, o conceder el uso y disfrute, de bienes propiedad del Estado o de los municipios, dando cuenta al Congreso en la primera sesión de éste, concluido el receso. Las enajenaciones o concesiones sólo podrán hacerse cuando medie interés social;
 
 VII. Convocar a elecciones extraordinarias, si faltaren a la vez un diputado propietario y su suplente en el distrito electoral que corresponda, cuando dicha falta ocurra antes de un año para que las elecciones ordinarias se efectúen;
@@ -1396,9 +1270,11 @@ VII. Convocar a elecciones extraordinarias, si faltaren a la vez un diputado pro
 
 VII Bis. Llamar, en cualquier momento, cuando se trate de diputados elegidos por el principio de representación proporcional, al siguiente en el orden que corresponda, según las listas presentadas por los partidos políticos, si ocurriere la falta del propietario y del suplente;
 
-VIII. (DEROGADA, G.O. 27 DE DICIEMBRE DE 2024)
+*DEROGADA, G.O. 27 DE DICIEMBRE DE 2024*
 
-*ADICIONADA, G.O. 14 DE NOVIEMBRE DE 2008*
+VIII. Se deroga.
+
+*ADICIONADO, G.O. 14 DE NOVIEMBRE DE 2008*
 
 VIII bis. Designar provisionalmente a quien sustituya al Contralor General del Instituto Electoral Veracruzano, en caso de renuncia, inhabilitación, ausencia o muerte, informando al Congreso en la primera sesión que lleve a cabo tras concluir el receso, para que se proceda a la designación definitiva;
 
@@ -1412,17 +1288,17 @@ X. Conocer de las negativas a las recomendaciones emitidas por la Comisión Esta
 
 XI. Las demás que le confiera expresamente esta Constitución.
 
-#### Capítulo III · DEL PODER EJECUTIVO
-
-###### Artículo 42.
+#### CAPÍTULO III · DEL PODER EJECUTIVO
 
 *REFORMADO, G.O. 4 DE MAYO DE 2026*
 
+###### Artículo 42.
+
 El Poder Ejecutivo se deposita en una sola persona, denominada: Gobernadora o Gobernador del Estado.
 
-###### Artículo 43.
+*REFORMADO, PRIMER PÁRRAFO; G.O. 4 DE MAYO DE 2026*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 4 DE MAYO DE 2026*
+###### Artículo 43.
 
 Para ser Gobernadora o Gobernador del Estado se requiere:
 
@@ -1430,11 +1306,7 @@ Para ser Gobernadora o Gobernador del Estado se requiere:
 
 I. Ser veracruzana o veracruzano en pleno ejercicio de sus derechos;
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 II. Contar con residencia efectiva en la Entidad de cinco años inmediatos anteriores al día de la elección;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 III. Tener por lo menos treinta años cumplidos al día de la elección;
 
@@ -1442,11 +1314,7 @@ III. Tener por lo menos treinta años cumplidos al día de la elección;
 
 IV. No ser persona servidora pública del Estado o de la Federación en ejercicio de autoridad. Este requisito no se exigirá a quien ejerza la titularidad del Poder Ejecutivo con carácter de interino o sustituto;
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 V. No ser militar en servicio activo o con mando de fuerzas;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 VI. No pertenecer al estado eclesiástico, ni ser ministro de algún culto religioso, a menos que se separe de su ministerio conforme a lo establecido por la Constitución Federal y la ley de la materia; y
 
@@ -1462,39 +1330,51 @@ VIII. No incurrir en alguno de los impedimentos señalados en el artículo 18 Bi
 
 IX. No tener o haber tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o unión de hecho, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que está ejerciendo la titularidad de la gubernatura.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
+*ADICIONADA, G.O. 4 DE DICIEMBRE DE 2026*
+
+X. No tener ni adquirir otra nacionalidad y, en caso de tenerla, renunciar a ella previo a solicitar su registro como candidato o candidata en los términos que establezca la ley.
+
+Quien ejerza el cargo no podrá adquirir ni solicitar otra nacionalidad, ni invocar ante autoridad extranjera una nacionalidad distinta de la mexicana. Quedan comprendidos en esta prohibición, entre otros supuestos, el uso de pasaporte o documento de identidad expedido por un Estado extranjero, el ejercicio de los derechos políticos inherentes a la ciudadanía ante este y el acogerse a su protección diplomática. La contravención de esta disposición se sancionará en los términos del Título Cuarto de la Constitución Política de los Estados Unidos Mexicanos y del Título Quinto de esta Constitución.
 
 La prohibición para los servidores públicos mencionados en las fracciones IV y V, no surtirá efectos si se separan de sus cargos noventa días naturales anteriores al día de la elección, o a partir del quinto día posterior a la publicación de la convocatoria para la elección extraordinaria.
 
-###### Artículo 44.
+*REFORMADO, PÁRRAFO PRIMERO; G.O. 14 DE OCTUBRE DE 2024*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 14 DE OCTUBRE DE 2024*
+###### Artículo 44.
 
 La Gobernadora o el Gobernador del Estado durará en su cargo seis años, con excepción del caso en que sea declarada procedente la revocación de mandato, en los términos de esta Constitución. Comenzará a ejercer sus funciones el día treinta de septiembre siguiente a la fecha de su elección.
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
+“NOTA DE EDITOR: La reforma al artículo 44, párrafo primero, de esta Constitución entrará en vigor el primero de diciembre del año 2030, por lo que el período de gubernatura comprendido entre los años 2030 y 2036 iniciará el primer día de diciembre de 2030 y concluirá el día veintinueve de septiembre de 2036, de conformidad con el artículo Cuarto Transitorio del Decreto de reforma número 741, publicada en la Gaceta Oficial N°Ext. 412 Tomo III del 14 de octubre de 2024.”
+
+TEXTO ANTERIOR:
+
+*REFORMADO, G.O. 18 DE NOVIEMBRE DE 2021*
+
+Artículo 44. El Gobernador del Estado durará en su cargo seis años, con excepción del caso en que sea declarada procedente la revocación de mandato en los términos de esta Constitución. Comenzará a ejercer sus funciones el primero de diciembre siguiente a la fecha de su elección.
+
+*REFORMADO, SEGUNDO PÁRRAFO, G.O. 4 DE MAYO DE 2026*
 
 La persona titular del Poder Ejecutivo del Estado cuyo origen sea la elección popular, ordinaria o extraordinaria, en ningún caso y por ningún motivo podrá volver a ocupar ese cargo, ni aun con el carácter de interinato, provisionalidad, sustitución o encargo del despacho.
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
+*REFORMADO, TERCER PÁRRAFO, G.O. 4 DE MAYO DE 2026*
 
 El cargo de la persona titular del Poder Ejecutivo del Estado sólo es renunciable por causa grave, que calificará el Congreso del Estado.
 
-###### Artículo 45.
-
 *REFORMADO, G.O. 4 DE MAYO DE 2026*
 
-La persona titular del Poder Ejecutivo, en el acto de toma de posesión de su cargo, rendirá formal protesta ante el Congreso del Estado, ante la Diputación Permanente en los recesos de aquél, o, en su caso, ante el Presidente del Tribunal Superior de Justicia, en los términos siguientes: "Protesto guardar y hacer guardar la Constitución Política de los Estados Unidos Mexicanos, la del Estado y las Leyes que de ambas emanen, y desempeñar leal y patrióticamente el cargo de Gobernadora o Gobernador que el pueblo me ha conferido, mirando en todo por el bien y prosperidad de la Nación y del Estado de Veracruz de Ignacio de la Llave; y si así no lo hiciere, que la Nación y el Estado me lo demanden".
+###### Artículo 45.
+
+La persona titular del Poder Ejecutivo, en el acto de toma de posesión de su cargo, rendirá formal protesta ante el Congreso del Estado, ante la Diputación Permanente en los recesos de aquél, o, en su caso, ante el Presidente del Tribunal Superior de Justicia, en los términos siguientes: "Protesto guardar y hacer guardar la Constitución Política de los Estados Unidos Mexicanos, la del Estado y las Leyes que de ambas emanen, y desempeñar leal y patrióticamente el cargo de Gobernadora o Gobernador que el pueblo me ha conferido, mirando en todo por el bien y prosperidad de la Nación y del Estado de Veracruz de Ignacio de la Llave; y si así no lo hiciere, que la Nación y el Estado me lo demanden"
+
+*REFORMADO, G.O. 4 DE MAYO DE 2026*
 
 ###### Artículo 46.
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
-
 Si al iniciar el período constitucional no se presentare la persona titular del Poder Ejecutivo electa o la elección no estuviere hecha o declarada válida, cesará en sus funciones la persona titular del Poder Ejecutivo cuyo período haya concluido, encargándose desde luego del Poder Ejecutivo; en calidad de Gobernadora interina o Gobernador interino, la persona que designe el Congreso, y éste convocará de inmediato a elecciones extraordinarias, las cuales deberán realizarse en un plazo no mayor de doce meses a partir del inicio del período constitucional.
 
-###### Artículo 47.
-
 *REFORMADO, G.O. 18 DE NOVIEMBRE DE 2021*
+
+###### ARTÍCULO 47.
 
 En caso de falta absoluta de la Gobernadora o Gobernador del Estado, ocurrida en los dos primeros años del período respectivo, si el Congreso estuviere en funciones, se constituirá en Colegio Electoral inmediatamente, y concurriendo, cuando menos, las dos terceras partes del número total de sus miembros, nombrará, en escrutinio secreto y por mayoría absoluta de votos, una Gobernadora o Gobernador; el mismo Congreso expedirá la convocatoria a elecciones, procurando que la fecha señalada coincida, si es posible, con la de las próximas elecciones a Diputados.
 
@@ -1504,51 +1384,41 @@ Cuando la falta de Gobernadora o Gobernador ocurriese en los cuatro últimos añ
 
 La Gobernadora o Gobernador provisional podrá ser elegible por el Congreso como sustituta o sustituto, respectivamente.
 
-La persona que hubiere sido designada Gobernadora o Gobernador provisional para convocar a elecciones, en el caso de falta de (sic) absoluta a que se refiere este artículo, en los dos primeros años del período respectivo, no podrá ser elegible en las elecciones que se celebren con motivo de la falta de Gobernadora o Gobernador, para cubrir a la cual fue designado.
+La persona que hubiere sido designada Gobernadora o Gobernador provisional para convocar a elecciones, en el caso de falta de absoluta a que se refiere este artículo, en los dos primeros años del período respectivo, no podrá ser elegible en las elecciones que se celebren con motivo de la falta de Gobernadora o Gobernador, para cubrir a la cual fue designado.
 
 La Gobernadora sustituta o Gobernador sustituto, la interina o interino, la o el provisional o la persona, que bajo cualquier denominación hubiere sido designada Gobernadora o Gobernador, para concluir el período en caso de falta absoluta del Constitucional o que supla las faltas temporales de éste, no podrá ser elegible para el período inmediato siempre que desempeñe el cargo los dos últimos años del período.
 
-###### Artículo 48.
+*REFORMADO, PRIMER PÁRRAFO; 4 DE MAYO DE 2026*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 4 DE MAYO DE 2026*
+###### Artículo 48.
 
 En las ausencias o faltas temporales de la persona titular del Poder Ejecutivo, se observarán las disposiciones siguientes:
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 I. Podrá ausentarse hasta por diez días naturales, sin necesidad de dar aviso al Congreso, quedando encargado del despacho el Secretario de Gobierno;
 
-*REFORMADA, G.O. 4 DE MAYO DE 2026*
+*REFORMADA, 4 DE MAYO DE 2026*
 
 II. Si la ausencia excediere de diez días, pero no de treinta, la persona titular del Poder Ejecutivo deberá dar aviso al Congreso o, en los recesos de éste, a la Diputación Permanente, en cuyo caso quedará encargado del despacho el Secretario de Gobierno;
 
-*REFORMADA, G.O. 4 DE MAYO DE 2026*
+*REFORMADA, 4 DE MAYO DE 2026*
 
 III. Si la ausencia es mayor de treinta días naturales, la persona titular del Poder Ejecutivo deberá obtener la licencia correspondiente del Congreso o, en los recesos de éste, de la Diputación Permanente, quienes designarán, según el caso, una Gobernadora interina o un Gobernador interino para que funcione durante el tiempo que dure dicha ausencia;
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
-IV. Si la falta, de temporal se convirtiere en absoluta, se procederá como lo dispone el artículo 47; y
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
+IV. Si la falta, de temporal se convirtiere en absoluta, se procederá como lo dispone el articulo 47; y
 
 V. Nunca se concederá al Ejecutivo licencia con el carácter de indefinida, ni tampoco por un tiempo mayor de noventa días naturales.
 
+*REFORMADO, PRIMER PÁRRAFO; 4 DE MAYO DE 2026*
+
 ###### Artículo 49.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 4 DE MAYO DE 2026*
-
 Son atribuciones de la persona titular del Poder Ejecutivo:
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 I. Cumplir y hacer cumplir la Constitución y las leyes federales, los tratados internacionales, esta Constitución y las leyes que de ella emanen;
 
 *REFORMADA, G.O. 18 DE MARZO DE 2003*
 
 II. Promulgar, publicar y ejecutar las leyes o decretos aprobados por el Congreso;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 III. Expedir los reglamentos necesarios para la ejecución y cumplimiento de las leyes y decretos aprobados por el Congreso;
 
@@ -1564,31 +1434,17 @@ V. Promover y fomentar, por todos los medios posibles, la educación pública, l
 
 VI. Presentar al Congreso del Estado el presupuesto de egresos del año siguiente, proponiendo los ingresos necesarios para cubrirlos, atendiendo a los términos establecidos por el artículo 26, fracción I, inciso a) de esta Constitución;
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 VII. Realizar las gestiones necesarias ante el Gobierno Federal a fin de que las transferencias de recursos que se le otorguen al Estado sean proporcionales y acordes a su densidad poblacional y extensión territorial, a efecto de lograr la equidad en la distribución de las mismas;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 VIII. Cuidar de que los fondos públicos estén bien asegurados, y que su recaudación y distribución se hagan con arreglo a la ley;
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 IX. Solicitar a la Diputación Permanente que convoque al Congreso a sesiones extraordinarias, expresando el objeto de ellas;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 X. Planear y conducir el desarrollo integral del Estado en la esfera de su competencia; establecer los procedimientos de consulta popular para formular, instrumentar, ejecutar, controlar y evaluar el Plan Veracruzano de Desarrollo y los programas que de éste se deriven;
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 XI. Convocar, en los términos que establezcan esta Constitución y la ley, a referendo o plebiscito, cuyos resultados serán obligatorios para las autoridades del Estado;
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 XII. Disponer en caso de alteración del orden o peligro público, con autorización del Congreso o, en su caso, de la Diputación Permanente, con la aprobación de las dos terceras partes del total de los diputados, las medidas extraordinarias que fueren necesarias para hacer frente a la situación;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 XIII. Hacer cumplir los fallos y sentencias de los tribunales y prestar a éstos el auxilio que necesiten para el ejercicio expedito de sus funciones;
 
@@ -1596,27 +1452,15 @@ XIII. Hacer cumplir los fallos y sentencias de los tribunales y prestar a éstos
 
 XIV. Nombrar, considerando para ello el principio de paridad de género, y remover libremente a las y los servidores públicos de la administración pública, cuyo nombramiento o remoción no estén determinados en otra forma por esta Constitución y por las leyes.
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 XV. Proponer al Congreso la suspensión o revocación del mandato de uno o más ediles, así como la suspensión o desaparición de uno o más Ayuntamientos;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 XVI. Vigilar que los recursos naturales sean utilizados en forma racional, estableciendo en la esfera de su competencia políticas adecuadas y las normas tendientes a su cuidado, preservación y óptimo aprovechamiento;
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 XVII. Celebrar, en su calidad de representante del Gobierno del Estado y con observancia de lo dispuesto en la ley, convenios y contratos en los diversos ramos de la administración pública, con los gobiernos federal, estatales o municipales, así como con entidades descentralizadas de estos niveles de gobierno y personas físicas o morales de carácter público o privado;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 XVIII. Representar al Estado, para efectos de lo dispuesto por la fracción I del Artículo 105 de la Constitución Federal;
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 XIX. Convenir con los municipios, previo acuerdo de sus respectivos Ayuntamientos, para que el Estado se haga cargo de alguna o algunas de las funciones relacionadas con la administración y recaudación de los impuestos, derechos, aprovechamientos, participaciones, contribuciones o cualquier otro tipo de ingresos fiscales que deban recibir los municipios; o para la ejecución y operación de obras y la prestación de servicios públicos que deban suministrar los Ayuntamientos; y convenir para que éstos se hagan cargo de alguna o algunas de las funciones, o de la ejecución y operación de obras y la prestación de servicios públicos que correspondan al Estado;
-
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
 
 XX. Conceder el indulto a los reos sentenciados por los tribunales del Estado, conforme a la ley;
 
@@ -1626,11 +1470,19 @@ XXI. Presentar ante el Congreso del Estado, el día diez de septiembre de cada a
 
 Concluida la comparecencia de las y los secretarios de despacho o equivalentes, la Gobernadora o el Gobernador comparecerá ante el Pleno del Congreso a responder las preguntas que le formulen las y los diputados.
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
+“NOTA DE EDITOR: La reforma al artículo 49, fracción XXI, de esta Constitución iniciará su vigencia a partir del primero de septiembre de 2036, de conformidad con el artículo Cuarto Transitorio del Decreto de reforma número 741, publicada en la Gaceta Oficial N°Ext. 412 Tomo III del 14 de octubre de 2024.”
+
+TEXTO ANTERIOR:
+
+*REFORMADA, G.O. 23 DE OCTUBRE DE 2018*
+
+XXI. Presentar ante el Congreso del Estado, el 15 de noviembre de cada año, un informe escrito acerca del estado que guarda la administración pública. El Congreso realizará el análisis del informe, y citará a los secretarios del despacho o equivalente, quienes comparecerán y rendirán informes bajo protesta de decir verdad.
+
+Concluida la comparecencia de los secretarios de despacho o equivalente, el Gobernador comparecerá ante el Pleno del Congreso a responder las preguntas que le formulen los diputados.
 
 XXII. Comprometer el crédito del Estado, previa autorización del Congreso, en los términos de esta Constitución y la ley; y
 
-*REFORMADA [N. DE E. ADICIONADA], G.O. 4 DE DICIEMBRE DE 2025*
+*REFORMADA, G.O. 4 DE DICIEMBRE DE 2025*
 
 XXIII. Remitir al Congreso del Estado, la propuesta de nombramiento de la persona titular de la Fiscalía General del Estado;
 
@@ -1638,59 +1490,59 @@ XXIII. Remitir al Congreso del Estado, la propuesta de nombramiento de la person
 
 XXIV. Remover y ratificar a la persona titular de la Fiscalía General del Estado, notificándole al Congreso del Estado su determinación; y
 
-*ADICIONADA [N. DE E. REUBICADA], G.O. 4 DE DICIEMBRE DE 2025*
+*ADICIONADA, G.O. 4 DE DICIEMBRE DE 2025*
 
 XXV. Las demás que la Constitución Federal, esta Constitución, las leyes federales y las del Estado le otorguen.
 
-##### Sección PRIMERA · DE LA ADMINISTRACIÓN PÚBLICA
+##### SECCIÓN PRIMERA · DE LA ADMINISTRACIÓN PÚBLICA
 
 ###### Artículo 50.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 El Poder Ejecutivo, para el despacho de los asuntos de su competencia, tendrá las dependencias centralizadas y entidades paraestatales que señale la ley, con las atribuciones y organización que ésta determine.
 
 La ley establecerá las bases generales de creación de las entidades de la administración pública descentralizada y la intervención del Ejecutivo en su operación; así como las relaciones entre dichas entidades y el Ejecutivo, o entre aquéllas y los órganos de la administración pública centralizada.
 
-*REFORMADO, G.O. 30 DE JUNIO DE 2025*
+*REFORMADO, TECER PÁRRAFO; G.O. 30 DE JUNIO DE 2025*
 
 Los titulares de las dependencias y entidades de la administración pública deberán ser veracruzanas o veracruzanos, y contar con título profesional expedido por autoridad o institución legalmente facultada para ello, no incurrir en los impedimentos establecidos en el artículo 18 Bis de esta Constitución, y cumplir con los demás requisitos que establezca la ley.
 
-*ADICIONADO, G.O. 11 DE MAYO DE 2020*
+*ADICIONADO, CUARTO PÁRRAFO; G.O. 11 DE MAYO DE 2020*
 
 Para el nombramiento o designación de las personas titulares de las dependencias y entidades de la Administración Pública se deberá observar el principio de paridad de género, de conformidad con las formas y modalidades que determine la ley.
 
-*REFORMADO, G.O. 11 DE MAYO DE 2020*
-
-Los titulares de las dependencias y entidades de la administración pública podrán, con autorización escrita del Ejecutivo, celebrar acuerdos y convenios en el ámbito de su competencia
-
-###### Artículo 51.
+Los titulares de las dependencias y entidades de la administración pública podrán, con autorización escrita del Ejecutivo, celebrar acuerdos y convenios en el ámbito de su competencia.
 
 *REFORMADO, G.O. 4 DE MAYO DE 2026*
 
+###### Artículo 51.
+
 Los titulares de las dependencias y entidades de la administración pública comparecerán ante el Congreso, a convocatoria expresa de éste, por conducto de la persona titular del Poder Ejecutivo, para dar cuenta del estado que guardan las dependencias y entidades a su cargo, así como cuando se discuta una ley o se estudie un negocio concerniente a sus respectivos ramos o actividades.
 
-##### Sección SEGUNDA · DEL MINISTERIO PÚBLICO
-
-###### Artículo 52.
+##### SECCIÓN SEGUNDA · DEL MINISTERIO PÚBLICO
 
 *REFORMADO, G.O. 9 DE ENERO DE 2015*
 
+###### Artículo 52.
+
 El Ministerio Público en el Estado está a cargo de un órgano constitucional autónomo en los términos del artículo 67 fracción I de esta Constitución.
+
+*DEROGADO, G.O. 9 DE ENERO DE 2015*
 
 ###### Artículo 53.
 
-(DEROGADO, G.O. 9 DE ENERO DE 2015)
+DEROGADO.
+
+*DEROGADO, G.O. 9 DE ENERO DE 2015*
 
 ###### Artículo 54.
 
-(DEROGADO, G.O. 9 DE ENERO DE 2015)
+DEROGADO
 
-#### Capítulo IV · DEL PODER JUDICIAL
-
-###### Artículo 55.
+#### CAPÍTULO IV · DEL PODER JUDICIAL
 
 *REFORMADO, G.O. 27 DE DICIEMBRE DE 2024*
+
+###### Artículo 55.
 
 El Poder Judicial se deposita en los Tribunales Superior de Justicia, de Disciplina Judicial y de Conciliación y Arbitraje, así como en los juzgados que señale la ley Orgánica de la materia.
 
@@ -1698,31 +1550,35 @@ En la elección de Magistradas, Magistrados, Juezas y Jueces de Primera Instanci
 
 ###### Artículo 56.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 El Poder Judicial del Estado tendrá las siguientes atribuciones:
 
-I. Garantizar la supremacía y control de esta Constitución mediante su interpretación y anular las leyes o decretos contrarios a ella;
+I. Garantizar la supremacía y control de esta Constitución mediante su interpretación y anular las leyes o decretos contrarios a ella,
 
-*REFORMADA, G.O. 4 DE NOVIEMBRE DE 2016*
+*REFORMADA, G.O. 4 DE NOVIEMBRE 2016*
 
 II. Proteger y salvaguardar los derechos humanos reconocidos por la Constitución General de la República, los tratados internacionales de los que el Estado Mexicano sea parte y esta Constitución, así como los que el pueblo de Veracruz se reserve, mediante el juicio de protección correspondiente;
 
 III. Interpretar y aplicar las leyes del fuero común y las federales en jurisdicción concurrente;
 
-IV. (DEROGADA, G.O. 9 DE ENERO DE 2015)
+*DEROGADA, G.O. 9 DE ENERO DE 2015*
 
-V. (DEROGADA, G.O. 9 DE ENERO DE 2015)
+IV. DEROGADA
 
-VI. (DEROGADA, G.O. 2 DE OCTUBRE DE 2017)
+*DEROGADA, G.O. 9 DE ENERO DE 2015*
 
-*REFORMADA [N. DE E. CON SUS INCISOS], G.O. 4 DE FEBRERO DE 2020*
+V. DEROGADA
+
+*DEROGADA, G.O. 2 DE OCTUBRE DE 2017*
+
+VI. Derogada.
+
+*REFORMADA, G.O. 4 DE FEBRERO DE 2020*
 
 VII. En materia laboral conocer y resolver:
 
-a) A través de los jueces laborales, los conflictos que se susciten entre trabajadores y patrones, sólo entre aquellos o sólo entre éstos, derivados de las relaciones de trabajo o de hechos relacionados con ellas, conforme al apartado A del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos y la Ley Federal del Trabajo y, de igual forma, los conflictos laborales de las universidades e instituciones de educación superior dotadas de autonomía en el Estado en términos de la Constitución Política de los Estados Unidos Mexicanos. De forma previa deberá agotarse la instancia conciliatoria correspondiente, conforme lo establecen la Constitución Política de los Estados Unidos Mexicanos y la Ley Federal del Trabajo; y
+a) A través de los jueces laborales, los conflictos que se susciten entre los trabajadores y patrones, sólo entre aquellos o sólo entre éstos, derivados de las relaciones de trabajo o de hechos relacionado con ellas, conforme al apartado A del artículo 123 de la constitución Política de los Estados Unidos Mexicanos y la Ley Federal del Trabajo y, de igual forma, los conflictos laborales de las universidades e instituciones de educación superior dotadas de autonomía en el estado en términos de la Constitución Política de los Estados Unidos Mexicanos. De forma previa deberá agotarse la instancia conciliatoria correspondiente, conforme lo establecen la Constitución política de los Estados Unidos Mexicanos y la Ley Federal del trabajo y,
 
-b) Por conducto del Tribunal de Conciliación y Arbitraje, las controversias laborales que se susciten entre los Poderes Judicial o Legislativo y sus trabajadores, así como entre la administración pública estatal o municipales con sus empleados en los términos que fije la ley.
+b) Por conducto del Tribunal de Conciliación y Arbitraje, las controversias laborales que se susciten entre los Poderes Judicial o Legislativo y sus trabajadores, así como entre la administración pública estatal o municipales con sus empleados en los términos que fije la Ley.
 
 VIII. Tramitar y resolver, mediante los procedimientos que señale la ley, los asuntos de los menores infractores;
 
@@ -1732,7 +1588,7 @@ X. Conocer del juicio político como órgano de sentencia, cuando los servidores
 
 *REFORMADA, G.O. 27 DE DICIEMBRE DE 2024*
 
-XI. Conocer, en los términos que fije la ley, respectivo (sic) de los juicios de responsabilidad civil derivada del ejercicio del cargo, que se instauren a instancia de parte agraviada o de sus causahabientes, en contra de Magistradas y Magistrados del Poder Judicial, integrantes del órgano de administración judicial, Fiscal General del Estado, Secretarios de Despacho, y demás servidores públicos de los Poderes Ejecutivo y Judicial;
+XI. Conocer, en los términos que fije la ley, respectivo de los juicios de responsabilidad civil derivada del ejercicio del cargo, que se instauren a instancia de parte agraviada o de sus causahabientes, en contra de Magistradas y Magistrados del Poder Judicial, integrantes del órgano de administración judicial, Fiscal General del Estado, Secretarios de Despacho, y demás servidores públicos de los Poderes Ejecutivo y Judicial;
 
 XII. Determinar y publicar los precedentes obligatorios, sustentados en cinco resoluciones consecutivas en el mismo sentido en la materia, que vinculen a todas las autoridades del Estado, en los términos que señale la ley;
 
@@ -1740,31 +1596,33 @@ XIII. Resolver los conflictos de competencia que surjan entre los tribunales y j
 
 XIV. Adscribir a los magistrados a las salas correspondientes; y
 
-XV. (DEROGADA, G.O. 27 DE DICIEMBRE DE 2024)
+*DEROGADA, G.O. 27 DE DICIEMBRE DE 2024*
 
-XVI. Las demás atribuciones que le señale esta Constitución y la ley.
+XV. Se deroga.
 
-###### Artículo 57.
+XVI. Las demás atribuciones que le señale esta Constitución y la Ley.
 
 *REFORMADO, G.O. 11 DE MAYO DE 2020*
 
-El Tribunal Superior de Justicia se compondrá por el número de magistradas y magistrados que determine la ley, y será presidido por alguna o alguno de ellos, que no integrará (sic) sala, sino en los casos expresamente establecidos en la propia ley.
+###### Artículo 57.
 
-*REFORMADO, G.O. 13 DE ENERO DE 2025*
+El Tribunal Superior de Justicia se compondrá por el número de magistradas y magistrados que determine la ley, y será presidido por alguna o alguno de ellos, que no integrará sala, sino en los casos expresamente establecidos en la propia ley.
+
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 13 DE ENERO DE 2025*
 
 La Presidencia del Tribunal Superior de Justicia se renovará cada tres años de manera rotatoria en función del número de votos que obtenga cada candidatura en la elección respectiva, correspondiendo la Presidencia a quienes alcancen mayor votación.
 
 El Tribunal Superior de Justicia funcionará en Pleno y en Salas, de conformidad con lo dispuesto en la Ley. El Pleno se integrará por la Presidenta o el Presidente del Tribunal Superior de Justicia, quien lo presidirá, y por quienes presidan cada una de sus Salas, a excepción de la Sala de Responsabilidad Juvenil.
 
-*ADICIONADO, G.O. 27 DE DICIEMBRE DE 2024*
+*ADICIONADO, CUARTO PÁRRAFO; G.O. 27 DE DICIEMBRE DE 2024*
 
 Las Magistradas y Magistrados durarán en el ejercicio de su encargo nueve años, podrán ser reelectos y si lo fueren solo podrán ser privados de sus cargos en términos del Título Quinto de esta Constitución, o por retiro forzoso.
 
-*ADICIONADO, G.O. 27 DE DICIEMBRE DE 2024*
+*ADICIONADO, QUINTO PÁRRAFO; G.O. 27 DE DICIEMBRE DE 2024*
 
 Las Juezas y Jueces durarán en el ejercicio de su encargo nueve años, podrán ser reelectos y si lo fueren solo podrán ser privados de sus cargos en caso de que sean inhabilitados de sus cargos o destituidos por el Tribunal de Disciplina Judicial o en términos del Título Quinto de esta Constitución, o por retiro forzoso.
 
-*ADICIONADO [N. DE E. CON SUS FRACCIONES], G.O. 27 DE DICIEMBRE DE 2024*
+*ADICIONADO, SEXTO PÁRRAFO; G.O. 27 DE DICIEMBRE DE 2024*
 
 Será motivo de retiro forzoso:
 
@@ -1772,9 +1630,9 @@ I. Haber cumplido nueve años en el cargo sin obtener la reelección correspondi
 
 II. Haber cumplido setenta años.
 
-###### Artículo 58.
-
 *REFORMADO, G.O. 27 DE DICIEMBRE DE 2024*
+
+###### Artículo 58.
 
 Para ser Magistrada, Magistrado, Juez o Jueza de Primera Instancia, se requiere:
 
@@ -1790,17 +1648,19 @@ V. No haber ocupado el cargo de Gobernador, Gobernadora, Secretario de Estado o 
 
 VI. Los demás requisitos que señale la ley.
 
-*REFORMADO, G.O. 30 DE JUNIO DE 2025*
+*REFORMADO, ÚLTIMO PÁRRAFO; G.O. 30 DE JUNIO DE 2025*
 
 No podrá ser Magistrada, Magistrado, Jueza o Juez de Primera Instancia del Poder Judicial, quien incurra en alguno de los impedimentos señalados en el artículo 18 Bis de esta Constitución.
 
+*DEROGADO, G.O. 27 DE DICIEMBRE DE 2024*
+
 ###### Artículo 58 Bis.
 
-(DEROGADO, G.O. 27 DE DICIEMBRE DE 2024)
+Derogado.
+
+*REFORMADO; G.O. 27 DE DICIEMBRE DE 2024*
 
 ###### Artículo 59.
-
-*REFORMADO, G.O. 27 DE DICIEMBRE DE 2024*
 
 Las Magistradas y Magistrados de los Tribunales Superior de Justicia, Disciplina Judicial y de Conciliación y Arbitraje, así como Juezas y Jueces de Primera Instancia del Poder Judicial del Estado de Veracruz, serán elegidos de manera libre, directa y secreta por la ciudadanía el día que se realicen las elecciones estatales ordinarias que corresponda conforme el siguiente procedimiento:
 
@@ -1816,11 +1676,11 @@ Para la evaluación y selección de sus postulaciones, observarán lo siguiente:
 
 *REFORMADO, G.O. 24 DE JULIO DE 2026*
 
-a) Los Poderes establecerán mecanismos públicos, abiertos, transparentes, inclusivos, accesibles y paritarios de evaluación y selección, que garanticen la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes, presenten un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas que respalden su idoneidad para desempeñar el cargo, emitidas por personas de prestigio, asociaciones civiles relacionadas con la actividad jurídica, escuelas de derecho públicas o privadas, barras o colegios de abogacía.
+a. Los Poderes establecerán mecanismos públicos, abiertos, transparentes, inclusivos, accesibles y paritarios de evaluación y selección, que garanticen la participación de todas las personas interesadas que acrediten los requisitos establecidos en esta Constitución y en las leyes, presenten un ensayo de tres cuartillas donde justifiquen los motivos de su postulación y remitan cinco cartas que respalden su idoneidad para desempeñar el cargo, emitidas por personas de prestigio, asociaciones civiles relacionadas con la actividad jurídica, escuelas de derecho públicas o privadas, barras o colegios de abogacía.
 
 *REFORMADO, G.O. 24 DE JULIO DE 2026*
 
-b) Cada Poder integrará un Comité de Evaluación conformado por cinco personas honorables de reconocido prestigio en el ámbito de la actividad jurídica, quienes elegirán de entre sus integrantes a la persona que coordine sus trabajos.
+b. Cada Poder integrará un Comité de Evaluación conformado por cinco personas honorables de reconocido prestigio en el ámbito de la actividad jurídica, quienes elegirán de entre sus integrantes a la persona que coordine sus trabajos.
 
 Las personas coordinadoras de los tres Comités integrarán una Comisión Coordinadora, responsable de verificar el cumplimiento de los requisitos constitucionales y legales de las personas participantes, establecer criterios y metodologías homologadas de evaluación, selección y exámenes de conocimientos, y emitir acuerdos que regulen los trabajos de los tres Comités.
 
@@ -1828,7 +1688,7 @@ Cada Comité seleccionará, conforme a los criterios definidos por la Comisión 
 
 *REFORMADO, G.O. 24 DE JULIO DE 2026*
 
-c) Los Comités de Evaluación integrarán un listado de las cuatro personas mejor evaluadas para cada cargo correspondiente a los integrantes de los Tribunales Superior de Justicia, de Disciplina Judicial y de Conciliación y Arbitraje, así como de las Juezas y los Jueces de Primera Instancia. Posteriormente, depurarán dicho listado mediante insaculación pública para ajustarlo a dos personas para cada cargo. Los Comités garantizarán la paridad de género en el listado de personas a insacular por especialidad, de ser aplicable. Asimismo, observarán la paridad de género en el listado de propuestas posterior a la insaculación. Ajustados los listados, los Comités los remitirán a la autoridad que represente a cada Poder del Estado para su aprobación y envío al Congreso del Estado.
+c. Los Comités de Evaluación integrarán un listado de las cuatro personas mejor evaluadas para cada cargo correspondiente a los integrantes de los Tribunales Superior de Justicia, de Disciplina Judicial y de Conciliación y Arbitraje, así como de las Juezas y los Jueces de Primera Instancia. Posteriormente, depurarán dicho listado mediante insaculación pública para ajustarlo a dos personas para cada cargo. Los Comités garantizarán la paridad de género en el listado de personas a insacular por especialidad, de ser aplicable. Asimismo, observarán la paridad de género en el listado de propuestas posterior a la insaculación. Ajustados los listados, los Comités los remitirán a la autoridad que represente a cada Poder del Estado para su aprobación y envío al Congreso del Estado.
 
 Para los efectos del párrafo anterior, cada uno de los Poderes del Estado postulará dos personas para cada cargo: el Poder Ejecutivo lo hará por conducto de la Gobernadora o Gobernador del Estado; el Poder Legislativo mediante votación calificada de dos tercios de sus integrantes presentes; y el Poder Judicial del Estado, por conducto del Pleno del Tribunal Superior de Justicia, por mayoría de sus integrantes.
 
@@ -1836,7 +1696,7 @@ Para los efectos del párrafo anterior, cada uno de los Poderes del Estado postu
 
 III. El Congreso del Estado recibirá las postulaciones y remitirá los listados al Organismo Público Local Electoral en los plazos que refiera la convocatoria, a efecto de que organice el proceso electivo. Las personas candidatas podrán ser postuladas simultáneamente por uno o varios Poderes del Estado siempre que aspiren al mismo cargo. Precluirá la facultad de los Poderes que no remitan sus postulaciones al término del plazo previsto en la convocatoria; y
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 24 DE JULIO DE 2026*
+*REFORMADO, G.O. 24 DE JULIO DE 2026*
 
 IV. El Organismo Público Local Electoral efectuará los cómputos de la elección, declarará la validez de la elección, publicará los resultados, entregará las constancias de mayoría a las candidaturas que obtengan el mayor número de votos. El Tribunal Electoral de Veracruz, resolverá las impugnaciones conforme a las leyes aplicables, antes de que el Congreso del Estado instale el primer periodo ordinario de sesiones del año de la elección que corresponda, fecha en que las personas aspirantes electas tomarán protesta de su encargo ante dicho órgano legislativo. Las autoridades electorales no podrán modificar los resultados de la elección ni la asignación de cargos después de esa fecha. Dentro de los tres días hábiles siguientes, el órgano de administración judicial sesionará para determinar las adscripciones de las Juezas y los Jueces electos, y el Tribunal Superior de Justicia hará lo propio respecto de las personas Magistradas.
 
@@ -1884,9 +1744,9 @@ Las Presidencias del Tribunal Superior de Justicia, del Tribunal de Disciplina J
 
 En ningún caso los votos obtenidos para integrar un determinado Tribunal podrán ser considerados, transferidos o hechos valer para reclamar la Presidencia, adscripción o cargo alguno en otro distinto.
 
-###### Artículo 60.
+*REFORMADO; G.O. 27 DE DICIEMBRE DE 2024*
 
-*REFORMADO, G.O. 27 DE DICIEMBRE DE 2024*
+###### Artículo 60.
 
 El Poder Judicial administrará con autonomía su presupuesto, por conducto de su órgano de administración judicial, y destinará, en renglones separados, los recursos para los Tribunales, juzgados y órganos que lo integran, debiendo rendir cuentas anualmente al Congreso acerca de su ejercicio.
 
@@ -1898,25 +1758,23 @@ En el ámbito del Poder Judicial no podrán crearse ni mantenerse en operación 
 
 ###### Artículo 61.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Los jueces deberán ordenar la ejecución de las sentencias y demás resoluciones que pronuncien y causen estado. Cuando sea necesario el auxilio de la fuerza pública, lo solicitarán directamente, por escrito, a quienes tengan el mando de la misma.
 
 Será causa de responsabilidad para quienes tengan el mando de la fuerza pública, no proporcionar oportunamente el auxilio requerido.
 
-###### Artículo 62.
-
 *REFORMADO, G.O. 27 DE DICIEMBRE DE 2024*
+
+###### Artículo 62.
 
 El Tribunal de Disciplina Judicial será el órgano del Poder Judicial del Estado con independencia técnica y de gestión para el ejercicio de sus funciones, encargado de conducir la vigilancia y disciplina de todos sus miembros, incluyendo Magistradas, Magistrados, Juezas y Jueces de Primera Instancia, y garantizará la independencia judicial en su actuar.
 
 Lo anterior, mediante los procedimientos de evaluación del desempeño jurisdiccional y seguimiento de resultados, así como de responsabilidad administrativa, a través de los cuales se podrán investigar y sancionar las conductas denunciadas.
 
-*REFORMADO, G.O. 13 DE ENERO DE 2025*
+*REFORMADO, TERCER PÁRRAFO; G.O. 13 DE ENERO DE 2025*
 
 El Tribunal de Disciplina Judicial se integrará por cinco Magistraturas, conforme al procedimiento establecido en la ley.
 
-*REFORMADO, G.O. 13 DE ENERO DE 2025*
+*REFORMADO, CUARTO PÁRRAFO; G.O. 13 DE ENERO DE 2025*
 
 Para ser elegibles Magistradas y Magistrados del Tribunal de Disciplina Judicial, las personas deberán reunir los requisitos señalados en el artículo 58 de esta Constitución y haberse distinguido por su capacidad profesional, honestidad y honorabilidad en el ejercicio de sus actividades. Durarán seis años en su encargo, serán sustituidos de manera escalonada y no podrán ser electos para un nuevo periodo. Cada tres años se renovará la presidencia del Tribunal de manera rotatoria en función del número de votos que obtenga cada candidatura en la elección respectiva, correspondiendo la presidencia a quienes alcancen mayor votación.
 
@@ -1926,7 +1784,7 @@ El Tribunal de Disciplina Judicial funcionará en Pleno y en Comisiones unitaria
 
 Las Comisiones conocerán de los asuntos en primera instancia. El Pleno conocerá de los asuntos en segunda instancia. La ley establecerá los procedimientos respectivos.
 
-Las Comisiones serán las autoridades substanciadoras y resolutoras de los asuntos de su competencia en primera instancia. Sus resoluciones podrán ser impugnadas ante el Pleno:
+Las Comisiones serán las autoridades substanciadoras y resolutoras de los asuntos de su competencia en primera instancia. Sus resoluciones podrán ser impugnadas ante el Pleno.
 
 El Pleno será la autoridad substanciadora de los asuntos en segunda instancia. Las decisiones del Pleno se tomarán por mayoría de votos en los términos que señale la ley. Las decisiones del Pleno serán definitivas e inatacables y, por lo tanto, no procede juicio ni recurso alguno en contra de estas.
 
@@ -1946,13 +1804,15 @@ El Tribunal podrá dar vista al ministerio público competente ante la posible c
 
 El Tribunal evaluará el desempeño de las Juezas y Jueces que resulten electas en la elección estatal que corresponda durante su primer año de ejercicio y aplicará programas de capacitación y actualización permanente, para lo cual podrá coordinarse con la Escuela Judicial Veracruzana o su equivalente. La ley establecerá los métodos, criterios e indicadores aplicables a los procesos de evaluación que correspondan.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 24 DE JULIO DE 2026*
+*REFORMADO, G.O. 24 DE JULIO DE 2026*
 
 La ley señalará los criterios, metodologías, etapas, áreas intervinientes en los procesos de evaluación y seguimiento de resultados, garantizando la transparencia, imparcialidad y objetividad de los procesos de evaluación y de las personas evaluadoras, así como los procedimientos para ordenar las siguientes medidas correctivas o sancionadoras cuando la evaluación correspondiente resulte insatisfactoria:
 
 a. Medidas de fortalecimiento, consistentes en actividades de capacitación y otras tendientes a reforzar los conocimientos o competencias de la persona evaluada, a cuyo término se aplicará una nueva evaluación, y
 
-b. Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución. Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
+b. Cuando la persona servidora pública no acredite favorablemente la evaluación que derive de las medidas correctivas ordenadas o se niegue a acatarlas, el Tribunal podrá ordenar su suspensión de hasta un año y determinar las acciones y condiciones para su restitución.
+
+Transcurrido el año de suspensión sin acreditar satisfactoriamente la evaluación, el Tribunal resolverá de manera fundada y motivada la destitución de la persona servidora pública, sin responsabilidad para el Poder Judicial.
 
 El órgano de administración judicial contará con independencia técnica y de gestión, y será responsable de la administración y carrera judicial del Poder Judicial. Tendrá a su cargo la determinación del número, división en distritos judiciales, adscripción de Juezas y Jueces de Primera Instancia, competencia territorial, así como especialización por materias de los órganos jurisdiccionales del Poder Judicial; el ingreso y ascenso del personal de carrera, así como su formación, promoción y evaluación de desempeño; y las demás que establezcan las leyes.
 
@@ -1984,25 +1844,23 @@ Las personas juzgadoras que aspiren a un cargo de elección distinto al que oste
 
 ###### Artículo 63.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Toda persona en el Estado tiene derecho, en la forma y términos establecidos por la ley, a resolver sus diferencias mediante la intervención de árbitros o mediadores, la que podrá tener lugar antes de iniciarse un juicio o durante su tramitación.
 
-##### Sección PRIMERA · DEL CONTROL CONSTITUCIONAL
+(SE SUPRIME DENOMINACIÓN; “SECCION PRIMERA”; G.O. 9 DE ENERO DE 2015)
+
+DEL CONTROL CONSTITUCIONAL
 
 ###### Artículo 64.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Para el cumplimiento de las atribuciones señaladas en las fracciones I y II del artículo 56 de esta Constitución, el Tribunal Superior de Justicia contará con una Sala Constitucional, integrada por tres magistrados, que tendrá competencia para:
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 4 DE NOVIEMBRE DE 2016*
+*REFORMADA, G.O. 4 DE NOVIEMBRE DE 2016*
 
 I. Conocer y resolver, en los términos de la ley respectiva, del juicio de protección de derechos humanos, por actos o normas de carácter general que conculquen derechos humanos que el pueblo de Veracruz se reserve y reparar, en los términos que establezca la ley respectiva, las violaciones a dichos derechos provenientes de:
 
 a) El Congreso del Estado;
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
+*REFORMADA, G.O. 4 DE MAYO DE 2026*
 
 b) La persona titular del Poder Ejecutivo; y
 
@@ -2019,8 +1877,6 @@ IV. Dar respuesta fundada y motivada a las peticiones formuladas por los demás 
 V. Conocer, sustanciar los procedimientos y resolver, en los términos de la ley respectiva, de los asuntos indígenas.
 
 ###### Artículo 65.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 El pleno del Tribunal Superior de Justicia conocerá, en los términos que establezca la ley, de los asuntos siguientes.
 
@@ -2054,17 +1910,19 @@ b) Cuando menos la tercera parte de los ayuntamientos.
 
 La omisión legislativa surtirá sus efectos a partir de su publicación en la Gaceta Oficial del Estado. En dicha resolución se determinará un plazo que comprenda dos períodos de sesiones ordinarias del Congreso del Estado, para que éste expida la ley o decreto de que se trate la omisión. Si transcurrido este plazo no se atendiere la resolución, el Tribunal Superior de Justicia dictará las bases a que deban sujetarse las autoridades, en tanto se expide dicha ley o decreto.
 
-##### Sección SEGUNDA · DEL CONTROL DE LA LEGALIDAD EN MATERIA ELECTORAL
+*REFORMADA SU DENOMINACIÓN; G.O. 9 DE ENERO DE 2015*
 
-#### Capítulo V · DE LAS FUNCIONES EN MATERIA ELECTORAL
+#### CAPÍTULO V · DE LAS FUNCIONES EN MATERIA ELECTORAL
 
-###### Artículo 66.
+(TEXTO VIGENTE POR REVIVISCENCIA DETERMINADA EN SENTENCIA DE LA SCJN)\*
 
 *REFORMADO, G.O. 9 DE ENERO DE 2015*
 
+###### Artículo 66.
+
 La función electoral en el Estado se regirá por las disposiciones siguientes:
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 18 DE NOVIEMBRE DE 2021*
+*REFORMADO, PRIMER PÁRRAFO; G.O. 18 DE NOVIEMBRE DE 2021*
 
 APARTADO A. La organización, desarrollo y vigilancia de las elecciones, plebiscitos, referendos y procedimientos de revocación de mandato la realizará un organismo público cuya denominación establecerá la ley y que ejercerá la autoridad electoral en el Estado conforme a las siguientes bases:
 
@@ -2072,21 +1930,13 @@ a) Funcionará de manera autónoma y se regirá por los principios de legalidad,
 
 b) Tendrá las atribuciones que para los organismos públicos locales en materia electoral dispone el Apartado C del artículo 41 de la Constitución federal con las características y salvedades que en dicho apartado se indican. Asimismo ejercerá las funciones señaladas en la Ley General de Instituciones y Procedimientos Electorales y las previstas en las leyes estatales aplicables.
 
-c) Su órgano superior de dirección será el Consejo General, el cualse (sic) integrará por un Presidente Consejero y seis Consejeros Electorales, con derecho a voz y voto en las sesiones del Consejo General, y representantes por cada uno de los partidos políticos con registro nacional o estatal, con derecho a voz pero sin voto en las sesiones. El Secretario Ejecutivo concurrirá a las sesiones sólo con derecho a voz.
+c) Su órgano superior de dirección será el Consejo General, el cual se integrará por un Presidente Consejero y seis Consejeros Electorales, con derecho a voz y voto en las sesiones del Consejo General, y representantes por cada uno de los partidos políticos con registro nacional o estatal, con derecho a voz pero sin voto en las sesiones. El Secretario Ejecutivo concurrirá a las sesiones sólo con derecho a voz.
 
 Los Consejeros Electorales estatales serán designados por el Consejo General del Instituto Nacional Electoral en los términos previstos en la Constitución federal y en la Ley General de Instituciones y Procedimientos Electorales; durarán en su cargo siete años y no podrán ser reelectos.
 
-(NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL INCISO d) DEL APARTADO A DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “d) Contará con una Contraloría General, que tendrá a su cargo con autonomía técnica y de gestión, la fiscalización de todos los ingresos y egresos del Instituto.”] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
+d) Contará con una Contraloría General, que tendrá a su cargo con autonomía técnica y de gestión, la fiscalización de todos los ingresos y egresos del Instituto.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 22 DE JUNIO DE 2020*
-
-d) CONTARÁ CON UN ÓRGANO INTERNO DE CONTROL, QUE TENDRÁ A SU CARGO CON AUTONOMÍA TÉCNICA Y DE GESTIÓN, LA FISCALIZACIÓN DE TODOS LOS INGRESOS Y EGRESOS DEL INSTITUTO.
-
-(NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DEL INCISO d) DEL APARTADO A DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “El titular de la Contraloría General del Instituto durará seis años en el cargo; podrá ser reelecto por una sola vez y sólo podrá ser removido por el Congreso del Estado con el voto de las dos terceras partes de sus miembros presentes.”] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
-*REFORMADO, G.O. 22 DE JUNIO DE 2020*
-
-LA PERSONA TITULAR DEL ÓRGANO INTERNO DE CONTROL DEL ORGANISMO PÚBLICO LOCAL ELECTORAL DEL ESTADO DE VERACRUZ DURARÁ SEIS AÑOS EN EL CARGO; PODRÁ SER REELECTA POR UNA SOLA VEZ Y SÓLO PODRÁ SER REMOVIDA POR EL CONGRESO DEL ESTADO CON EL VOTO DE LAS DOS TERCERAS PARTES DE SUS MIEMBROS PRESENTES.
+El titular de la Contraloría General del Instituto durará seis años en el cargo; podrá ser reelecto por una sola vez y sólo podrá ser removido por el Congreso del Estado con el voto de las dos terceras partes de sus miembros presentes.
 
 Estará adscrito administrativamente a la presidencia del Consejo General y mantendrá la coordinación técnica necesaria con el Órgano de Fiscalización Superior de la entidad.
 
@@ -2094,45 +1944,13 @@ e) Contará con el personal ejecutivo y técnico necesario para el cumplimiento 
 
 f) Efectuará la fiscalización de las finanzas de las organizaciones políticas en los términos que en su caso le delegue el Instituto Nacional Electoral y los que, en el marco de su competencia, le señale la ley.
 
-(NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE ADICIONA EL INCISO g) DEL APARTADO A DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
+APARTADO B. Para garantizar que los actos y resoluciones en materia electoral se sujeten invariablemente al principio de legalidad, se establecerá un sistema de medios de impugnación de los cuales conocerán, en los términos que señale la ley, el organismo a que alude el apartado inmediato anterior y el Tribunal Electoral del Estado.
 
-*ADICIONADO, G.O. 22 DE JUNIO DE 2020*
-
-g) LA CREACIÓN DE UNIDADES ADMINISTRATIVAS DEBERÁ ATENDER A LOS PRINCIPIOS DE AUSTERIDAD Y EFICIENCIA DEL GASTO PÚBLICO.
-
-(NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE ADICIONA EL INCISO h) DEL APARTADO A DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
-*ADICIONADO, G.O. 22 DE JUNIO DE 2020*
-
-h) CONTARÁ CON CONSEJOS DISTRITALES, QUE SE INSTALARÁN DURANTE LOS PROCESOS ELECTORALES, EN CADA UNO DE LOS DISTRITOS UNINOMINALES LOCALES Y TENDRÁN COMO ATRIBUCIÓN REALIZAR LOS CÓMPUTOS DISTRITALES DE LAS ELECCIONES DE GUBERNATURA, DIPUTACIONES Y AYUNTAMIENTOS, ADEMÁS DE LOS MECANISMOS DE DEMOCRACIA DIRECTA, PARTICIPACIÓN CIUDADANA, PARIDAD DE GÉNERO Y EDUCACIÓN CÍVICA EN EL ÁMBITO TERRITORIAL DE SU COMPETENCIA; SERÁN CONFORMADOS POR PERSONAS MAYORES DE 18 AÑOS Y QUE DESEEN PARTICIPAR COMO FUNCIONARIADO ELECTORAL, EN LOS TÉRMINOS QUE DISPONGA LA LEY EN LA MATERIA.
-
-(NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE ADICIONA EL INCISO i) DEL APARTADO A DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).
-
-*ADICIONADO, G.O. 22 DE JUNIO DE 2020*
-
-i) DURANTE LOS PROCESOS ELECTORALES LOCALES DE AYUNTAMIENTOS, EL ORGANISMO PÚBLICO LOCAL ELECTORAL DEL ESTADO DE VERACRUZ DEBERÁ INSTALAR CONSEJOS MUNICIPALES ESPECIALES, EN LOS MUNICIPIOS DONDE CONCURRAN LAS ACTIVIDADES DE DOS O MÁS DISTRITOS UNINOMINALES LOCALES; TENDRÁN COMO ATRIBUCIÓN REALIZAR LOS CÓMPUTOS DE LA ELECCIÓN DE AYUNTAMIENTO; SERÁN CONFORMADOS POR PERSONAS MAYORES DE 18 AÑOS Y QUE DESEEN PARTICIPAR COMO FUNCIONARIOS ELECTORALES EN LOS TÉRMINOS QUE DISPONGA LA LEY EN LA MATERIA.
-
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL APARTADO B DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “APARTADO B. Para garantizar que los actos y resoluciones en materia electoral se sujeten invariablemente al principio de legalidad, se establecerá un sistema de medios de impugnación de los cuales conocerán, en los términos que señale la ley, el organismo a que alude el apartado inmediato anterior y el Tribunal Electoral del Estado.”] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO CON SUS INCISOS], G.O. 22 DE JUNIO DE 2020*
-
-APARTADO B. LAS AUTORIDADES ELECTORALES ADMINISTRATIVAS Y JURISDICCIONALES TENDRÁN A SU CARGO LA RESOLUCIÓN Y REVISIÓN DE LOS PROCEDIMIENTOS ORDINARIOS SANCIONADORES EN LOS TÉRMINOS DE LAS LEYES APLICABLES A LA MATERIA. PARA GARANTIZAR QUE LOS DIVERSOS ACTOS Y RESOLUCIONES EN MATERIA ELECTORAL SE SUJETEN INVARIABLEMENTE AL PRINCIPIO DE LEGALIDAD, SE ESTABLECERÁ UN SISTEMA DE MEDIOS DE IMPUGNACIÓN DE LOS CUALES CONOCERÁN EN LOS TÉRMINOS QUE SEÑALE LA LEY, EL ORGANISMO A QUE ALUDE EL APARTADO INMEDIATO ANTERIOR Y EL TRIBUNAL ELECTORAL DEL ESTADO, LOS CUALES SERÁN:
-
-I. RECURSO ADMINISTRATIVO;
-
-II. JUICIO DE DEFENSA CIUDADANA; Y
-
-III. JUICIO ELECTORAL.
-
-*REFORMADO, G.O. 27 DE DICIEMBRE DE 2024*
+*REFORMADO, SEGUNDO PÁRRAFO, G.O. 27 DE DICIEMBRE DE2024*
 
 El Tribunal Electoral de Veracruz es el órgano jurisdiccional especializado en materia electoral que, aplicando la legislación estatal, tendrá a su cargo la resolución de las controversias que se susciten con motivo de los procesos electorales locales por los que se renueven los poderes ejecutivo, legislativo y judicial, así como de las y los integrantes de los Ayuntamientos del Estado, también de las derivadas de los actos y resoluciones que emitan las autoridades electorales locales.
 
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL TERCER PÁRRAFO DEL APARTADO B DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “El Tribunal deberá cumplir sus funciones bajo los principios de certeza, imparcialidad, objetividad, legalidad y probidad. Gozará de autonomía técnica y de gestión en su funcionamiento e independencia en sus decisiones en los términos y condiciones que establezca la ley. Se integrará con tres Magistrados que durarán en su cargo siete años y serán nombrados por el Senado de la República de acuerdo a lo previsto en la Constitución federal y en la Ley General de Instituciones y Procedimientos Electorales.”] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*REFORMADO, G.O. 22 DE JUNIO DE 2020*
-
-EL TRIBUNAL DEBERÁ CUMPLIR SUS FUNCIONES BAJO LOS PRINCIPIOS DE CERTEZA, IMPARCIALIDAD, OBJETIVIDAD, LEGALIDAD, PROFESIONALISMO, EQUIDAD, MÁXIMA PUBLICIDAD Y PROBIDAD. GOZARÁ DE AUTONOMÍA TÉCNICA Y DE GESTIÓN EN SU FUNCIONAMIENTO E INDEPENDENCIA EN SUS DECISIONES EN LOS TÉRMINOS Y CONDICIONES QUE ESTABLEZCA LA LEY. SE INTEGRARÁ CON TRES MAGISTRADOS QUE DURARÁN EN SU CARGO SIETE AÑOS Y SERÁN NOMBRADOS POR EL SENADO DE LA REPÚBLICA DE ACUERDO CON LO PREVISTO EN LA CONSTITUCIÓN FEDERAL Y EN LA LEY GENERAL DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES.
+El Tribunal deberá cumplir sus funciones bajo los principios de certeza, imparcialidad, objetividad, legalidad y probidad. Gozará de autonomía técnica y de gestión en su funcionamiento e independencia en sus decisiones en los términos y condiciones que establezca la ley. Se integrará con tres Magistrados que durarán en su cargo siete años y serán nombrados por el Senado de la República de acuerdo a lo previsto en la Constitución federal y en la Ley General de Instituciones y Procedimientos Electorales.
 
 El magistrado presidente será designado por votación mayoritaria de los magistrados del Tribunal. La ley dispondrá lo necesario para garantizar que la presidencia sea rotatoria.
 
@@ -2144,29 +1962,11 @@ El Tribunal contará con el personal jurídico y administrativo necesario para s
 
 El sistema de medios de impugnación dará certeza y definitividad a las distintas etapas de los procesos electorales estatales y municipales, incluidos los de agentes y subagentes municipales, así como de los procedimientos de plebiscito, referendo, consulta popular y revocación de mandato.
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
+*REFORMADO, OCTAVO PÁRRAFO; G.O. 4 DE MAYO DE 2026*
 
-La ley fijará las causas de nulidad de las elecciones de la persona titular del Poder Ejecutivo, diputados y ediles, así como los plazos para el desahogo de todas las instancias impugnativas.
+La ley fijará las causas de nulidad de las elecciones la persona titular del Poder Ejecutivo, diputados y Ediles, así como los plazos para el desahogo de todas las instancias impugnativas.
 
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE ADICIONA EL NOVENO PÁRRAFO DEL APARTADO B DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*ADICIONADO, G.O. 22 DE JUNIO DE 2020*
-
-SE CONSIDERARÁN VIOLACIONES GRAVES, DOLOSAS Y DETERMINANTES LOS CASOS SIGUIENTES:
-
-A) SE EXCEDA EL GASTO DE CAMPAÑA EN UN CINCO POR CIENTO DEL MONTO TOTAL AUTORIZADO;
-
-B) SE COMPRE O ADQUIERA COBERTURA INFORMATIVA O TIEMPOS EN RADIO Y TELEVISIÓN, FUERA DE LOS SUPUESTOS PREVISTOS EN LA LEY; Y
-
-C) SE RECIBAN O UTILICEN RECURSOS DE PROCEDENCIA ILÍCITA O RECURSOS PÚBLICOS EN LAS CAMPAÑAS.
-
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE ADICIONA EL DÉCIMO PÁRRAFO DEL APARTADO B DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*ADICIONADO, G.O. 22 DE JUNIO DE 2020*
-
-DICHAS VIOLACIONES DEBERÁN ACREDITARSE DE MANERA OBJETIVA Y MATERIAL. SE PRESUMIRÁ QUE LAS VIOLACIONES SON DETERMINANTES CUANDO LA DIFERENCIA ENTRE LA VOTACIÓN OBTENIDA ENTRE EL PRIMERO Y EL SEGUNDO LUGAR SEA MENOR AL CINCO POR CIENTO. EN CASO DE NULIDAD DE LA ELECCIÓN, SE CONVOCARÁ A UNA ELECCIÓN EXTRAORDINARIA, EN LA QUE NO PODRÁ PARTICIPAR LA PERSONA SANCIONADA.
-
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
+*REFORMADO, NOVENO PÁRRAFO; G.O. 4 DE MAYO DE 2026*
 
 Asimismo, los supuestos y las reglas para la realización, en los ámbitos administrativo y jurisdiccional, de recuentos totales o parciales de votación y, en su caso, la declaración de validez y el otorgamiento de constancias en las elecciones de diputados y ediles, así como el cómputo de la elección de la persona titular del Poder Ejecutivo.
 
@@ -2176,31 +1976,35 @@ El Tribunal Electoral sólo podrá declarar la nulidad de un proceso electoral, 
 
 *REFORMADO, G.O. 1 DE FEBRERO DE 2016*
 
-Las autoridades estatales y municipales están obligadas a coadyuvar en todo aquello que les sea requerido por el organismo público al que alude este artículo o el Tribunal Electoral. Los servicios notariales que cualquiera de estos organismos soliciten con motivo de los procesos electorales, plebiscitarios, de referendo o de consulta popular, y de elección de agentes y subagentes municipales, serán gratuitos, sin perjuicio de que los organismos electorales cuenten con un área de fedatarios públicos en los términos que fije la ley.
+Las autoridades estatales y municipales están obligadas a coadyuvar en todo aquello que les sea requerido por el organismo público al que alude este artículo o el Tribunal Electoral. Los 0servicios notariales que cualquiera de estos organismos soliciten con motivo de los procesos electorales, plebiscitarios, de referendo o de consulta popular, y de elección de agentes y subagentes municipales, serán gratuitos, sin perjuicio de que los organismos electorales cuenten con un área de fedatarios públicos en los términos que fije la ley.
 
 Las leyes establecerán los procedimientos y sanciones en materia electoral que corresponda aplicar a los organismos electorales locales.
+
+*Nota de Editor: A través de la Sentencia de Acción de Inconstitucionalidad número 148/2020 y acumuladas, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez del Decreto 576 por el que se*
+
+reformaron y adicionaron diversas disposiciones de la Constitución Política del Estado de Veracruz (que incluía disposiciones del artículo 66), publicado en la Gaceta Oficial del Estado el 22 de junio de 2020. En el resolutivo tercero de la Sentencia, se determinó como efectos de la invalidez, la reviviscencia de las normas vigentes anteriores a la entrada en vigor del decreto 576 ya invalidado, a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2020. (Ver las anotaciones a la ficha 82 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
 
 *ADICIONADO, G.O. 15 DE MAYO DE 2026*
 
 Las remuneraciones de las personas consejeras electorales, las magistradas y magistrados electorales, titulares de las secretarías de órganos administrativos y titulares de áreas ejecutivas y técnicas u homólogos del Organismo Público Local Electoral y del Tribunal Electoral de Veracruz, no excederán el límite establecido en el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos y no podrán adquirir o contratar con recursos públicos seguros de gastos médicos, de vida o de pensiones privadas, seguros de separación individualizados, cajas de ahorro especiales, regímenes especiales de retiro u otras prestaciones que no estén previstas por la ley, decreto, disposición general, contrato colectivo o condiciones generales de trabajo.
 
-#### Capítulo VI · DE LOS ORGANISMOS AUTÓNOMOS DEL ESTADO
+*REFORMADA SU DENOMINACIÓN; G.O. 9 DE ENERO DE 2015*
+
+#### CAPÍTULO VI · DE LOS ORGANISMOS AUTÓNOMOS DEL ESTADO
+
+*REFORMADO, G.O. 24 DE JUNIO DE 2009*
 
 ###### Artículo 67.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 24 DE JUNIO DE 2009*
-
 Conforme a esta Constitución y la ley, los Organismos Autónomos del Estado contarán con personalidad jurídica y patrimonio propios, tendrán autonomía técnica, presupuestal, de gestión y para emitir las reglas conforme a las cuales sistematizarán la información bajo su resguardo, y sólo podrán ser fiscalizados por el Congreso del Estado.
 
-*REFORMADO, G.O. 3 DE OCTUBRE DE 2019*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 3 DE OCTUBRE DE 2019*
 
 Para efectos de que los Organismos Autónomos del Estado rindan cuentas sobre el estado que guarda su gestión, deberán presentar anualmente un informe de actividades a los Poderes Legislativo y Ejecutivo dentro de los primeros quince días del mes de diciembre, y sus titulares comparecer ante el Poder Legislativo en sesión pública en la última quincena del mes de enero, conforme al formato que establezca la Ley Orgánica del Poder Legislativo y su respectivo Reglamento. El Tribunal Estatal de Justicia Administrativa sólo estará obligado a presentar el informe de actividades.
 
-*REFORMADO, G.O. 30 DE JUNIO DE 2025*
+*REFORMADO, TERCER PÁRRAFO; G.O. 30 DE JUNIO DE 2025*
 
 En la designación de las personas titulares o de los órganos colegiados que forman parte de los Organismos Autónomos, se observará en lo conducente, el principio de paridad en los términos de la ley y su normatividad interna, y no deberán encontrarse en ninguno de los supuestos previstos en el artículo 18 Bis de esta Constitución.
-
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 11 DE MAYO DE 2020*
 
 Estos organismos desarrollarán las actividades Estatales siguientes:
 
@@ -2208,19 +2012,17 @@ Estos organismos desarrollarán las actividades Estatales siguientes:
 
 I. La procuración de justicia y la vigilancia del cumplimiento de las leyes, de acuerdo con las disposiciones de la Constitución federal que rigen la actuación del ministerio público, para ejercer las acciones correspondientes en contra de los infractores de la ley, así como las que tengan por objeto la efectiva reparación del daño causado y la protección de los derechos de la víctima del acto ilícito.
 
-*REFORMADO, G.O. 27 DE JUNIO DE 2016*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 27 DE JUNIO DE 2016*
 
 Esta actividad estará a cargo del organismo autónomo del Estado denominado Fiscalía General, que para su estricto cumplimiento contará con una autonomía presupuestaria que podrá ser mayor pero no menor al uno punto cinco por ciento del total del presupuesto general del Estado previsto para el ejercicio anual respectivo y que deberá ministrarse conforme al calendario autorizado en los términos que establezca la ley.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 15 DE OCTUBRE DE 2026*
+*REFORMADO, 15 DE OCTUBRE DE 2026*
 
 La función de procurar justicia encomendada a la Fiscalía General, se regirá por los principios de autonomía, eficiencia, imparcialidad, legalidad, objetividad, profesionalismo, responsabilidad, perspectiva de género y respeto a los derechos humanos, de acuerdo con las siguientes bases:
 
 *REFORMADO, G.O. 4 DE DICIEMBRE DE 2025*
 
 a) La titularidad de la función del Ministerio Público ejercida por este órgano autónomo será de la persona que ocupe el cargo de Fiscal General del Estado quien, para el ejercicio de sus funciones, contará con fiscales auxiliares, agentes, policía ministerial y demás personal, que estará bajo su autoridad y mando directo, en los términos que establezca la ley, la cual señalará los requisitos y, en su caso, el procedimiento para los nombramientos, sustituciones y remociones.
-
-*REFORMADO, G.O. 4 DE DICIEMBRE DE 2025*
 
 b) La persona Titular de la Fiscalía General del Estado, deberá, al momento de su designación, cumplir con los siguientes requisitos:
 
@@ -2282,7 +2084,7 @@ El Fiscal Especial será nombrado por las dos terceras partes de los diputados p
 
 Una vez concluido el proceso establecido en la convocatoria pública emitida, la propuesta será presentada al Pleno del Congreso del Estado para su votación. En caso de no obtener el voto aprobatorio a que hace referencia el párrafo anterior, se observará el procedimiento establecido en dicha convocatoria.
 
-*ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
+*REFORMADO, G.O. 2 DE OCTUBRE DE 2017*
 
 El Fiscal Especializado en Combate a la Corrupción durará en su encargo cinco años, sin perjuicio de que pueda ser removido a solicitud del Fiscal General o por el propio Congreso, por el voto de las dos terceras partes de los diputados presentes, cuando se actualice alguna de las causales que se establezcan en la ley para tal efecto.
 
@@ -2290,11 +2092,9 @@ El Fiscal Especializado en Combate a la Corrupción durará en su encargo cinco 
 
 La Fiscalía General contará con una Fiscalía Especializada en Delitos de Violencia de Género Contra las Mujeres, cuya organización y funcionamiento estarán establecidos en la ley.
 
-*REFORMADA, G.O. 3 DE FEBRERO DE 2000*
-
 II. El conocimiento y sustanciación de las quejas en contra de los actos u omisiones de naturaleza administrativa que violen derechos humanos, provenientes de cualquier autoridad o servidor público, la realizará la Comisión Estatal de Derechos Humanos, conforme a las siguientes bases:
 
-*REFORMADO, G.O. 4 DE NOVIEMBRE DE 2016*
+*REFORMADA, G.O. 4 DE NOVIEMBRE DE 2016*
 
 a) La Comisión estará a cargo de un presidente que será nombrado por el Congreso del Estado, con la aprobación de las dos terceras partes de sus integrantes. En sus recesos, la Diputación Permanente hará el nombramiento con carácter provisional, en tanto aquél se reúne y da la aprobación definitiva.
 
@@ -2302,11 +2102,11 @@ La Comisión tendrá un consejo consultivo, nombrado por el Congreso en los tér
 
 La Ley determinará los procedimientos a seguir para la presentación de las propuestas al Congreso del Estado;
 
-*REFORMADO, G.O. 4 DE NOVIEMBRE DE 2016*
+*REFORMADA, GO. 4 DE NOVIEMBRE DE 2016*
 
 b) La Comisión formulará recomendaciones públicas, no vinculatorias, así como denuncias y quejas ante las autoridades respectivas; este organismo no será competente en asuntos electorales ni jurisdiccionales;
 
-*REFORMADO, G.O. 4 DE NOVIEMBRE DE 2016*
+*REFORMADA, GO. 4 DE NOVIEMBRE DE 2016*
 
 c) Todo servidor público está obligado a responder las recomendaciones que le presente la Comisión. Cuando las recomendaciones emitidas no sean aceptadas o cumplidas por las autoridades o servidores públicos, éstos deberán fundar, motivar y hacer pública su negativa.
 
@@ -2330,7 +2130,7 @@ Los informes de auditoría que emita tendrán carácter público.
 
 Sin perjuicio de lo anterior, el Órgano de Fiscalización Superior del Estado tendrá a su cargo:
 
-1\. Fiscalizar en forma posterior los ingresos, egresos y deuda pública; el manejo, la custodia y la aplicación de los fondos y recursos públicos estatales y municipales, la ejecución de obra pública, así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los programas estatales y municipales, a través del Informe del Resultado que se rendirá en los términos que disponga la ley.
+1.- Fiscalizar en forma posterior los ingresos, egresos y deuda pública; el manejo, la custodia y la aplicación de los fondos y recursos públicos estatales y municipales, la ejecución de obra pública, así como realizar auditorías sobre el desempeño en el cumplimiento de los objetivos contenidos en los programas estatales y municipales, a través del Informe del Resultado que se rendirá en los términos que disponga la ley.
 
 En el caso de que el Estado y sus municipios celebren empréstitos y obligaciones de pago, con independencia del origen de los recursos afectados como garantía, el Órgano de Fiscalización Superior del Estado podrá fiscalizar el destino y ejercicio de los recursos correspondientes. Asimismo, fiscalizará los recursos estatales y municipales que se destinen y se ejerzan por cualquier entidad, persona física o moral, pública o privada, y los transferidos a fideicomisos, fondos y mandatos, públicos o privados, o cualquier otra figura jurídica, entidad o institución a la que esta Constitución o las leyes del Estado les den el carácter de ente fiscalizable, de conformidad con los procedimientos establecidos en las leyes y sin perjuicio de la competencia de otras autoridades y de los derechos de los usuarios del sistema financiero.
 
@@ -2360,15 +2160,17 @@ El Órgano de Fiscalización entregará al Congreso el Informe General Ejecutivo
 
 Para tal efecto, de manera previa a la presentación del Informe General Ejecutivo y de los informes individuales de auditoría, se dará a conocer a los entes fiscalizables la parte que les corresponda de los resultados de su revisión, a efecto de que éstos presenten las justificaciones y aclaraciones que correspondan, las cuales deberán ser valoradas por el Órgano de Fiscalización Superior para la elaboración de los informes individuales de auditoría.
 
-El Órgano de Fiscalización deberá entregar al Congreso, los primeros cinco días de marzo y septiembre de cada año, un informe de seguimiento sobre la situación que guardan las observaciones, recomendaciones y acciones promovidas, correspondientes a cada uno de los informes individuales de auditoría que haya presentado en los términos de este numeral. En dicho informe, el cual tendrá carácter público, el Órgano incluirá los montos efectivamente resarcidos a la Hacienda Pública o al patrimonio de los entes públicos, como consecuencia de sus acciones de fiscalización, las denuncias penales presentadas y los procedimientos de cualquier otra índole.
+El Órgano de Fiscalización deberá entregar al Congreso, los primeros cinco días de marzo y septiembre de cada año, un informe de seguimiento sobre la situación que guardan las observaciones, recomendaciones y acciones promovidas, correspondientes a cada uno de los informes individuales de auditoría que haya presentado en los términos de este numeral.
+
+En dicho informe, el cual tendrá carácter público, el Órgano incluirá los montos efectivamente resarcidos a la Hacienda Pública o al patrimonio de los entes públicos, como consecuencia de sus acciones de fiscalización, las denuncias penales presentadas y los procedimientos de cualquier otra índole.
 
 El Órgano de Fiscalización deberá guardar reserva de sus actuaciones y observaciones hasta que rinda los informes individuales de auditoría y el Informe General Ejecutivo al Congreso a que se refiere este numeral; la ley establecerá las sanciones aplicables a quienes infrinjan esta disposición.
 
 El Congreso designará al titular del Órgano de Fiscalización Superior, por el voto de las dos terceras partes de los diputados presentes, de conformidad con el procedimiento que determine la ley. El titular del Órgano durará en su encargo siete años, no podrá ser reelegido y sólo se le podrá remover por las causas graves que la ley señale, con la misma votación requerida para su nombramiento, o por las causas y conforme a los procedimientos previstos en el Título Quinto de esta Constitución.
 
-*REFORMADO [N. DE E. CON SUS INCISOS], G.O. 13 DE AGOSTO DE 2026*
+*REFORMADO, G.O. 13 DE AGOSTO DE 2026*
 
-Durante el ejercicio de su cargo no podrá formar parte de ningún partido politico, ni desempeñar otro empleo, cargo o comisión, salvo los no remunerados en asociaciones científicas, docentes, artísticas o de beneficiencia. Para ser titular del Órgano de Fiscalización Superior del Estado, se debe cumplir, además de los requisitos previstos en la ley que no se opongan a lo dispuesto en este artículo, con los siguientes:
+Durante el ejercicio de su cargo no podrá formar parte de ningún partido politico, ni desempeñar otro empleo, cargo o comisión, salvo los no remunerados en asociaciones científicas, docentes, artísticas o de beneficencia. Para ser titular del Órgano de Fiscalización Superior del Estado, se debe cumplir, además de los requisitos previstos en la ley que no se opongan a lo dispuesto en este artículo, con los siguientes:
 
 a) Poseer, al día del nombramiento, título profesional de contaduría pública, licenciatura en derecho, licenciatura en economía o licenciatura en administración pública, expedido por autoridad o institución legalmente facultada para ello, con una antigüedad mínima de cinco años;
 
@@ -2376,7 +2178,9 @@ b) No pertenecer al estado eclesiástico, ni ser ministro de algún culto religi
 
 c) No haber ocupado la titularidad del Poder Ejecutivo del Estado; de alguna Secretaría de Despacho; de la Fiscalía General del Estado, Senaduría, Diputación Local o Federal, ni Presidencia Municipal, durante el año previo al de su nombramiento.
 
-IV. (DEROGADA, G.O. 11 DE JUNIO DE 2025)
+*DEROGADO, G.O. 11 DE JUNIO DE 2025*
+
+IV. Se Deroga.
 
 *ADICIONADA, G.O. 9 DE NOVIEMBRE DE 2012*
 
@@ -2386,39 +2190,39 @@ a) La Comisión estará facultada para:
 
 1\. Resolver sobre la atención y el otorgamiento de medidas de protección a los periodistas que lo soliciten, así como disponer los recursos y apoyos de orden material, económico o funcional que se requieran para la ejecución de sus determinaciones, así como dictar los criterios y lineamientos de orden sustantivo para su efectivo cumplimiento.
 
-2\. Presentar denuncias y quejas ante las instituciones de procuración y administración de justicia, o de defensa de los derechos humanos, cuando la esfera jurídica de los periodistas esté sujeta a amenazas, agresiones o riesgo inminente, como consecuencia del ejercicio de su profesión, y tramitar ante las autoridades competentes la adopción de medidas inmediatas de atención y protección.
+2\. Presentar denuncias y quejas ante las instituciones de procuración y administración de justicia, o de defensa de los derechos humanos, cuando la esfera jurídica de los periodistas esté sujeta a amenazas, agresiones o riesgo inminente, como consecuencia del ejercicio de su profesión, y tramitar ante las autoridades competentes la adopción de
 
-b) La Comisión se integrará por: Cuatro periodistas; dos propietarios o directivos de medios de comunicación; dos representantes de organizaciones no gubernamentales y un académico dedicado a tareas de enseñanza, difusión o investigación, quienes tendrán el carácter de comisionados; y un secretario ejecutivo, que participará en las sesiones de la misma con voz pero sin voto, al igual que los titulares de las dependencias responsables de la comunicación social y de la procuración de justicia en la administración pública estatal.
+medidas inmediatas de atención y protección.
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
+b) La Comisión se integrará por: cuatro periodistas; dos propietarios o directivos de medios de comunicación; dos representantes de organizaciones no gubernamentales y un académico dedicado a tareas de enseñanza, difusión o investigación, quienes tendrán el carácter de comisionados; y un secretario ejecutivo, que participará en las sesiones de la misma con voz pero sin voto, al igual que los titulares de las dependencias responsables de la comunicación social y de la procuración de justicia en la
 
-c) Los comisionados y el secretario ejecutivo serán nombrados por el Congreso del Estado, con el voto de las dos terceras partes de los diputados presentes, a propuesta de la persona titular del Poder Ejecutivo, y durarán en su encargo cuatro años con posibilidad de reelección por una sola vez. La Ley señalará el procedimiento para la designación del Presidente de la Comisión, así como las atribuciones de éste, de los demás comisionados y del secretario ejecutivo.
+administración pública estatal.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2022*
+(REORMADO, G.O. 4 DE MAYO DE 2026)
+
+c) Los comisionados y el secretario ejecutivo serán nombrados por el Congreso del Estado, con el voto de las dos terceras partes de los diputados presentes, a propuesta de la persona titular del Poder Ejecutivo, y durarán en su encargo cuatro años con posibilidad de reelección por una sola vez. La Ley señalará el procedimiento para la designación del Presidente de la Comisión, así como las atribuciones de éste, de los demás
+
+comisionados y del secretario ejecutivo.
+
+*REFORMADA, G.O. 19 DE DICIEMBRE DE 2022*
 
 VI. El Tribunal de Justicia Administrativa del Estado de Veracruz es un organismo dotado de plena autonomía para dictar sus fallos, la ley establecerá su organización, funcionamiento, procedimientos y, en su caso, recursos contra sus resoluciones; tiene personalidad jurídica y patrimonio propios, independencia en sus decisiones, y será la máxima autoridad en la materia, con la jurisdicción y competencia que determine esta Constitución, su Ley Orgánica y demás legislación relativa. Asimismo, formará parte del Sistema Estatal Anticorrupción.
 
-*ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
-
 Será competente para dirimir las controversias que se susciten entre la administración pública estatal y municipal y los particulares; imponer, en los términos que disponga la ley, las sanciones a los servidores públicos estatales o municipales por las responsabilidades administrativas que la ley determine como graves y a los particulares que incurran en actos vinculados con faltas administrativas graves; fincar a los responsables el pago de las indemnizaciones y sanciones pecuniarias que deriven de los daños y perjuicios que afecten a la Hacienda Pública Estatal o Municipal o al patrimonio de los entes públicos estatales y municipales y a los particulares afectados por los hechos o actos de servidores públicos.
-
-*ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
 
 El Tribunal ejercerá sus funciones bajo los principios de autonomía, legalidad, plena jurisdicción, honestidad, responsabilidad, austeridad, transparencia, independencia jurisdiccional, imparcialidad, objetividad, profesionalismo, excelencia, motivación y fundamentación, vocación de servicio y responsabilidad en el uso de los elementos materiales.
 
-*REFORMADO, G.O. 19 DE DICIEMBRE DE 2022*
+*REFORMADA, G.O. 19 DE DICIEMBRE DE 2022*
 
 El Tribunal funcionará con un Pleno, una Sala Superior y Salas Regionales Unitarias, de conformidad con lo dispuesto en la Ley, y se integrará por seis magistraturas.
 
-*REFORMADO, G.O. 4 DE MAYO DE 2026*
+*REFORMADO, QUINTO PÁRRAFO; G.O. 4 DE MAYO DE 2026*
 
 Los Magistrados del Tribunal serán nombrados por el Congreso a propuesta de la persona titular del Poder Ejecutivo, durarán en su encargo diez años improrrogables y sólo serán removidos de conformidad con lo dispuesto por esta Constitución y la ley.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], G.O. 19 DE DICIEMBRE DE 2022*
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2022*
 
 Para ser magistrado del Tribunal de Justicia Administrativa del Estado de Veracruz, se deberá de cumplir con los requisitos siguientes, que en ningún caso podrán ser dispensados:
-
-*ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
 
 a) Ser veracruzano y haber residido en la entidad durante los dos años anteriores al día de la designación; o mexicano por nacimiento con vecindad mínima de cinco años en el Estado; en ambos casos, ser ciudadano, en pleno ejercicio de sus derechos;
 
@@ -2430,15 +2234,11 @@ b) Tener, cuando menos, treinta y cinco años cumplidos al día de la designaci�
 
 c) Poseer, al día del nombramiento, título de Licenciado en Derecho expedido por autoridad o institución legalmente facultada, con una antigüedad mínima de diez años, y contar, preferentemente, con estudios de posgrado, o con experiencia profesional en la judicatura o ejercicio de la profesión no menor de ese lapso;
 
-*ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
-
 d) Gozar de buena reputación, y no haber sido condenado por delito que amerite pena corporal de más de un año de prisión; pero si se tratare de robo, fraude, falsificación, abuso de confianza u otro que lastime seriamente su buena fama, lo inhabilitará para el cargo, cualquiera que haya sido la pena;
-
-*ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
 
 e) No pertenecer al estado eclesiástico, ni ser ministro de algún culto religioso, a menos que se separe conforme a lo establecido en la Constitución Federal y la ley de la materia; y
 
-*REFORMADO [N. DE E. REPUBLICADO], G.O. 19 DE DICIEMBRE DE 2022*
+*REFORMADO, G.O. 19 DE DICIEMBRE DE 2022*
 
 f) Los demás requisitos que señale la ley.
 
@@ -2450,11 +2250,13 @@ No podrán ser magistrados del Tribunal de Justicia Administrativa del Estado de
 
 El Tribunal de Justicia Administrativa del Estado de Veracruz, contará con un Órgano Interno de Control, de conformidad con las leyes aplicables, cuyo titular debe de ser elegido por el Congreso del Estado con la aprobación de las dos terceras partes de sus miembros presentes.
 
-#### Capítulo VII · DEL SISTEMA ESTATAL ANTICORRUPCIÓN
+*ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
 
-###### Artículo 67 Bis.
+#### CAPÍTULO VII · DEL SISTEMA ESTATAL ANTICORRUPCIÓN
 
 *ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
+
+###### Artículo 67 Bis.
 
 El Sistema Estatal Anticorrupción es la instancia de coordinación entre las autoridades estatales y municipales competentes en la prevención, detección y sanción de responsabilidades administrativas y hechos de corrupción, así como en la fiscalización y control de recursos públicos y mantendrá una adecuada coordinación con el Comité Coordinador del Sistema Nacional Anticorrupción; asimismo, participará, colaborará y asistirá en sus funciones al Sistema Nacional Anticorrupción, en los términos previstos por la ley.
 
@@ -2480,23 +2282,19 @@ e) La elaboración de un informe anual que contenga los avances y resultados del
 
 Derivado de este informe, podrá emitir recomendaciones no vinculantes a las autoridades, con el objeto de que adopten medidas dirigidas al fortalecimiento institucional para la prevención de faltas administrativas y hechos de corrupción, así como al mejoramiento de su desempeño y del control interno. Las autoridades destinatarias de las recomendaciones informarán al Comité sobre la atención que brinden a éstas, en los términos previstos en la ley.
 
-### Título TERCERO · Título TERCERO
+### TITULO TERCERO
 
-#### Capítulo I · DEL MUNICIPIO
+#### CAPÍTULO I · DEL MUNICIPIO
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE MAYO DE 2026*
 
 ###### Artículo 68.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 15 DE MAYO DE 2026*
-
 Cada municipio será gobernado por un Ayuntamiento de elección popular, libre, directa y secreta, integrado por una presidenta o presidente, una síndica o síndico y hasta quince regidurías, de conformidad con los principios de paridad de género en sus vertientes vertical y horizontal, igualdad sustantiva y perspectiva de género, y no habrá autoridad intermedia entre éste y el Gobierno del Estado. Sólo los ayuntamientos, o en su caso, los concejos municipales, podrán ejercer las facultades que esta Constitución les confiere.
-
-*REFORMADO, G.O. 11 DE MAYO DE 2020*
 
 En la elección de los ayuntamientos, el partido político o la candidatura independiente que alcance mayor número de votos obtendrán la presidencia y la sindicatura. Las regidurías serán asignadas a cada partido y a la candidatura independiente, incluyendo a aquel que obtuvo la mayor votación, de acuerdo con el principio de representación proporcional, en los términos que señale la legislación del Estado. Los agentes y subagentes municipales se elegirán de acuerdo con lo establecido por esta Constitución y la Ley Orgánica del Municipio Libre, la que señalará sus atribuciones y responsabilidades.
 
 ###### Artículo 69.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 Para ser edil se requiere:
 
@@ -2518,21 +2316,19 @@ V. No incurrir en alguno de los impedimentos señalados en el artículo 18 Bis d
 
 VI. En ningún caso podrá participar en la elección para la presidencia municipal, la sindicatura y las regidurías, la persona que tenga o haya tenido en los últimos tres años anteriores al día de la elección un vínculo de matrimonio o concubinato o unión de hecho, o de parentesco por consanguinidad o civil en línea recta sin limitación de grado y en línea colateral hasta el cuarto grado o de afinidad hasta el segundo grado, con la persona que esté ejerciendo la titularidad del cargo para el que se postula.
 
+(TEXTO VIGENTE POR REVIVISCENCIA DETERMINADA EN SENTENCIA DE LA SCJN)\*
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 09 DE ENERO DE 2012*
+
 ###### Artículo 70.
-
-*[N. DE E. EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA ESTE ARTÍCULO, PUBLICADO EN LA G.O. EL 22 DE JUNIO DE 2020, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR.]*
-
-*REFORMADO PRIMER PÁRRAFO, G.O. 9 DE ENERO DE 2012*
 
 Los ediles durarán en su cargo cuatro años, debiendo tomar posesión el día primero de enero inmediato a su elección; si alguno de ellos no se presentare o dejare de desempeñar su cargo, será sustituido por el suplente, o se procederá según lo disponga la ley.
 
-*REFORMADO, G.O. 2 DE JULIO DE 2026*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 2 DE JULIO DE 2026*
 
-Queda prohibida la reelección consecutiva para el mismo cargo de las personas ediles; la misma prohibición se aplicará a los integrantes de los Concejos Municipales. Las personas ediles, cuando tengan el carácter de propietarias, no podrán ser electas para el período inmediato con el carácter de suplentes; pero las que tengan el carácter de suplentes, sí podrán ser electas para el período inmediato como propietarias a menos que hayan estado en ejercicio.
+Queda prohibida la reelección consecutiva para el mismo cargo de las personas ediles; la misma prohibición se aplicará a los integrantes de los Concejos Municipales. Las personas ediles, cuando tengan el carácter de propietarias, no podrán ser electas para el período inmediato con el carácter de suplentes; pero las que tengan el carácter de suplentes, sí podrán ser electas para el período inmediato como propietarias menos que hayan estado en ejercicio.
 
 ###### Artículo 71.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 Los ayuntamientos estarán facultados para aprobar, de acuerdo con las leyes que expida el Congreso del Estado, los bandos de policía y gobierno; los reglamentos, circulares y disposiciones administrativas de observancia general dentro de sus respectivas jurisdicciones que organicen la administración pública municipal, regulen las materias, procedimientos, funciones y servicios públicos de su competencia y aseguren la participación ciudadana y vecinal.
 
@@ -2608,23 +2404,21 @@ XVII. En los nombramientos o designaciones de las personas titulares de las depe
 
 *ADICIONADA, G.O. 28 DE ENERO DE 2026*
 
-XVIII. Los Ayuntamientos deberán establecer políticas, reglamentos y programas para la especial protección y bienestar de los animales, garantizando su trato digno y respetuoso, así como promover la educación y cultura de respeto hacia todas las especies, en coordinación con las autoridades competentes del Estado y la Federación, conforme a las leyes aplicables.
+XVIII. Los Ayuntamientos deberán establecer políticas, reglamentos y programas para la especial protección y bienestar de los animales, garantizando su trato digno y respetuoso, así como promover la educación y cultura de respeto hacia todas las especies, en coordinación con las autoridades competentes del Estado y la Federación, conforme a las leyes aplicables..
 
-### Título CUARTO · Título CUARTO
+### TITULO CUARTO
 
-#### Capítulo I · DE LA HACIENDA Y CREDITO DEL ESTADO
+#### CAPÍTULO I · DE LA HACIENDA Y CREDITO DEL ESTADO
 
 ###### Artículo 72.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 La Hacienda del Estado se compone de los edificios públicos del mismo; de las herencias, legados, donaciones y bienes vacantes que estén dentro de su territorio; de los bienes y derechos a favor del Estado; de los bienes mostrencos; de los créditos que tenga a su favor; de las rentas que deba percibir y de las contribuciones decretadas por el Congreso.
 
-*REFORMADO, G.O. 17 DE SEPTIEMBRE DE 2020*
+*REFORMADO, PRIMER PÁRRAFO; G.O. 17 DE SEPTIEMBRE DE 2020*
 
 Todos los caudales públicos pertenecientes al Estado ingresarán a la Secretaría del despacho del Poder Ejecutivo competente en materia de finanzas y planeación, salvo en los casos que establezcan esta Constitución y las leyes. Los ingresos estatales derivados de impuestos, derechos, aprovechamientos, productos y otros que tengan las dependencias centralizadas o entidades paraestatales en ejercicio de sus atribuciones, se recaudarán a través de la oficina virtual de hacienda de la misma Secretaría.
 
-*REFORMADO [N. DE E. CON SUS FRACCIONES], G.O. 17 DE SEPTIEMBRE DE 2020*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 17 DE SEPTIEMBRE DE 2020*
 
 Las finanzas públicas del Estado deberán estar apegadas a un criterio de racionalidad y de estricta disciplina fiscal, de manera que para cada año el nivel de gasto que se establezca en el presupuesto de egresos sea igual o inferior a los ingresos previstos para el mismo ejercicio fiscal, con el propósito de observar los principios de balance presupuestario y el de balance presupuestario de recursos disponibles, atendiendo a las reglas especiales siguientes:
 
@@ -2640,27 +2434,23 @@ V. Las dependencias centralizadas y entidades paraestatales de la administració
 
 VI. Con la finalidad de responder al cuidado y equilibrio de los caudales públicos y adoptar las medidas necesarias para su debida preservación, el Congreso del Estado podrá emitir las disposiciones de disciplina financiera que resulten adecuadas para guardar el orden de la hacienda del Estado, en concordancia con las disposiciones financieras federales aplicables.
 
-*ADICIONADO, G.O. 29 DE ENERO DE 2007*
+*ADICIONADO, CUARTO PÁRRAFO; G.O. 29 DE ENERO DE 2007*
 
 Los contratos administrativos se adjudicarán a través del procedimiento administrativo que disponga la ley, con base en los principios de legalidad, publicidad, igualdad, concurrencia y transparencia. Cuando las condiciones no sean idóneas, los entes públicos podrán adjudicarlos bajo los supuestos de excepción que les garanticen las mejores condiciones de contratación.
 
 ###### Artículo 73.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Las contribuciones serán decretadas en cantidad suficiente para solventar los gastos públicos, tanto los ordinarios como los extraordinarios.
 
-*REFORMADO, G.O. 2 DE OCTUBRE DE 2017*
+*REFORMADO, SEGUNDO PÁRRAFO. G.O. 2 DE OCTUBRE DE 2017*
 
 El Gobierno del Estado y los municipios únicamente podrán contraer obligaciones o empréstitos cuando se destinen a inversiones públicas productivas y a su refinanciamiento o reestructura, mismas que deberán realizarse bajo las mejores condiciones del mercado, inclusive los que contraigan empresas públicas y fideicomisos y, en el caso del Estado, adicionalmente para otorgar garantías respecto al endeudamiento de los municipios. Lo anterior, conforme a las bases que establezca el Congreso del Estado, en el marco de lo previsto en la Constitución Federal, y por los conceptos y hasta por los montos que el mismo apruebe. El Ejecutivo informará de su ejercicio al rendir la cuenta pública. En ningún caso podrán destinar empréstitos para cubrir gasto corriente.
 
 Los bienes del dominio público de la Federación, del Estado o los Municipios, estarán exentos del pago de impuesto o contribución alguna.
 
-#### Capítulo II · DEL DESARROLLO ECONÓMICO, DEL FOMENTO AL TRABAJO Y DE LA SEGURIDAD SOCIAL EN EL ESTADO
+#### CAPÍTULO II · DEL DESARROLLO ECONÓMICO, DEL FOMENTO AL TRABAJO Y DE LA SEGURIDAD SOCIAL EN EL ESTADO
 
 ###### Artículo 74.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 Corresponde a las autoridades del Estado impulsar, coordinar y orientar el desarrollo económico, para lo cual llevarán al cabo, dentro del marco de libertades que otorgan la Constitución Federal, esta Constitución y las leyes que de ellas emanen, la regulación y fomento de las distintas áreas productivas, empresariales, comerciales y de servicios en su territorio.
 
@@ -2670,37 +2460,37 @@ Al desarrollo económico concurrirán, responsablemente, los sectores público, 
 
 Por su contribución al desarrollo, el turismo es una actividad prioritaria, por lo que deberá realizarse en un marco de sustentabilidad, considerando el patrimonio histórico, cultural y natural, con el fin de elevar el nivel de vida de los veracruzanos.
 
-*ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
+*ADICIONADO, QUINTO PÁRRAFO; 2 DE OCTUBRE DE 2017*
 
 Asimismo, corresponde a las autoridades del Estado velar por la estabilidad de las finanzas públicas y del sistema financiero para coadyuvar a generar condiciones favorables para el crecimiento económico y el empleo. El Plan Estatal de Desarrollo y los planes municipales deberán observar dicho principio.
 
-###### Artículo 75.
+*REFORMADO, G.O. 4 DE MAYO DE 2026*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 4 DE MAYO DE 2026*
+###### Artículo 75.
 
 La persona titular del Poder Ejecutivo organizará un sistema de planeación democrática para el desarrollo integral del Estado, que aliente y proteja la actividad económica de los particulares y del sector social, en los términos de esta Constitución y las leyes.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Las autoridades participarán en la regulación, definición y determinación de los derechos de propiedad, así como de la posesión, con base en los principios de interés público y beneficio social; tales acciones tendrán como finalidad primordial el desarrollo económico equitativo y productivo en el Estado.
 
-### Título QUINTO · Título QUINTO
+*REFORMADA SU DENOMINACIÓN, G.O. 2 DE OCTUBRE DE 2017*
 
-#### Capítulo I · DE LAS RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS, PARTICULARES VINCULADOS CON FALTAS ADMINISTRATIVAS GRAVES O HECHOS DE CORRUPCIÓN, Y PATRIMONIAL DEL ESTADO.
+### TÍTULO QUINTO
 
-###### Artículo 76.
+#### CAPÍTULO I · DE LAS RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS, PARTICULARES VINCULADOS CON FALTAS ADMINISTRATIVAS GRAVES O HECHOS DE CORRUPCIÓN, Y PATRIMONIAL DEL ESTADO.
 
 *REFORMADO, G.O. 2 DE OCTUBRE DE 2017*
 
+###### Artículo 76.
+
 Para los efectos de las responsabilidades a que alude este Título se reputará como servidor público a los representantes de elección popular, a los miembros del Poder Judicial del Estado, los funcionarios y empleados y, en general, a toda persona que desempeñe un empleo, cargo o comisión de cualquier naturaleza en el Congreso del Estado o en la Administración Pública Estatal o Municipal, Organismos Descentralizados, Empresas de Participación Estatal, Fideicomisos Públicos, Sociedades y Asociaciones asimiladas a éstos; Fideicomisos; así como a los servidores públicos de los organismos a los que esta Constitución otorgue autonomía, quienes serán responsables por los actos u omisiones en que incurran en el desempeño de sus respectivas funciones. Dichos servidores públicos serán responsables por el manejo indebido de recursos públicos y de la deuda pública.
 
-*REFORMADO, G.O. 9 DE OCTUBRE DE 2018*
+*REFORMADO, SEGUNDO PÁRRAFO; G.O. 9 DE OCTUBRE DE 2018*
 
 Los servidores públicos a que se refiera este artículo estarán obligados a presentar, bajo protesta de decir la verdad, su declaración patrimonial y de interés, ante el órgano interno de control que corresponda, en los términos que determine la Ley. Todo servidor público será responsable por la comisión de delitos en el ejercicio de su encargo.
 
-###### Artículo 76 Bis.
-
 *ADICIONADO, G.O. 2 DE OCTUBRE DE 2017*
+
+###### Artículo 76 Bis.
 
 Se aplicarán sanciones administrativas a los servidores públicos por los actos u omisiones que afecten la legalidad, honradez, lealtad, imparcialidad y eficiencia que deban observar en el desempeño de sus empleos, cargos o comisiones. Dichas sanciones consistirán en amonestaciones, suspensión, destitución e inhabilitación, así como en sanciones económicas y deberán establecerse de acuerdo con los beneficios económicos que, en su caso, haya obtenido el responsable y con los daños y perjuicios patrimoniales causados por los actos u omisiones. La ley establecerá los procedimientos para la investigación y sanción de dichos actos u omisiones.
 
@@ -2720,113 +2510,93 @@ Cualquier ciudadano, bajo su más estricta responsabilidad y mediante la present
 
 En el cumplimiento de sus atribuciones, a los órganos responsables de la investigación y sanción de responsabilidades administrativas y hechos de corrupción no les serán oponibles las disposiciones dirigidas a proteger la secrecía de la información en materia fiscal o la relacionada con operaciones de depósito, administración, ahorro e inversión de recursos monetarios. La ley establecerá los procedimientos para que les sea entregada dicha información.
 
-###### Artículo 77.
+*REFORMADO, PRIMER PÁRRAFO; G.O. 11 DE JUNIO DE 2025*
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 11 DE JUNIO DE 2025*
+###### Artículo 77.
 
 Podrán ser sujetos de juicio político, por los actos u omisiones que conforme a la ley afecten a los intereses públicos fundamentales y a su correcto despacho: las y los Diputados; la persona titular del Ejecutivo del Estado; las y los Secretarios de Despacho; la persona titular de la Contraloría General; la persona titular de la Fiscalía General del Estado; las personas juzgadoras del Tribunal Superior de Justicia, del Tribunal de Conciliación y Arbitraje, y del Tribunal de Disciplina Judicial; las personas integrantes del Pleno del Órgano de Administración Judicial; las Juezas y los Jueces de Primera Instancia; las y los Presidentes Municipales o de Concejos Municipales, así como las y los Síndicos; la persona titular de la Contraloría General del organismo público que ejerza la autoridad electoral administrativa; y las y los titulares, o sus equivalentes, de las entidades de la administración pública estatal y municipal.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Las sanciones consistirán en la destitución del servidor público y en su inhabilitación hasta por diez años para desempeñar funciones, empleos, cargos o comisiones de cualquier naturaleza en el servicio público del Estado o de los municipios.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 Para la aplicación de las sanciones antes mencionadas, el Congreso del Estado procederá a la acusación respectiva ante el pleno del Tribunal Superior de Justicia del Estado, previa declaración de las dos terceras partes del total de los integrantes del Congreso, después de haber substanciado el procedimiento y con audiencia del inculpado.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 El Pleno del Tribunal Superior de Justicia, erigido en Jurado de Sentencia, previo desahogo del proceso respectivo, y con audiencia del inculpado, resolverá lo procedente. En caso de resultar culpable, la sanción correspondiente se impondrá mediante resolución aprobada por las dos terceras partes del número total de sus integrantes.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 La responsabilidad política se exigirá durante el período en el cual el servidor público ejerza el empleo, cargo o comisión, o dentro del año siguiente a partir de que concluya su mandato. La sentencia respectiva, deberá pronunciarse dentro del año de iniciado el procedimiento.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Las declaraciones y resoluciones del Congreso y del Tribunal Superior de Justicia no admitirán recurso alguno.
+
+*REFORMADO, PRIMER PÁRRAFO; G.O. 15 DE OCTUBRE DE 2026*
 
 ###### Artículo 78.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 15 DE OCTUBRE DE 2026*
-
 El Congreso del Estado, por las dos terceras partes de los votos de la totalidad de sus integrantes, declarará si ha lugar a proceder por la comisión de delitos durante el tiempo de su cargo, en contra de: las y los Diputados; la persona titular del Ejecutivo del Estado; las y los titulares de las Secretarías de Despacho y de la Contraloría General; la persona titular de la Fiscalía General del Estado; las personas juzgadoras del Tribunal Superior de Justicia, del Tribunal de Conciliación y Arbitraje, y del Tribunal de Disciplina Judicial; las personas integrantes del Pleno del Órgano de Administración Judicial; las Juezas y los Jueces de Primera Instancia; quien presida el Consejo, así como las y los Consejeros Electorales y la persona titular de la Secretaría Ejecutiva del organismo público que ejerza la autoridad electoral administrativa; y la persona titular de la presidencia de la Comisión Estatal de Derechos Humanos. En el procedimiento que se siga, se respetarán las garantías de audiencia y legalidad.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 Si el Congreso declara que ha lugar a proceder, el servidor público quedará suspendido de su cargo y a disposición de las autoridades competentes para que actúen con arreglo a la ley. Cuando el proceso penal culmine en sentencia absolutoria, el inculpado podrá reasumir su función. Si la sentencia fuese condenatoria y se trata de un delito cometido durante el ejercicio de su cargo, no se concederá al reo la gracia del indulto.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Si se declara que no ha lugar a proceder, se suspenderá todo proceso, pero ello no será obstáculo para que la denuncia se presente ante las autoridades competentes cuando el acusado haya concluido su encargo, pues la resolución no prejuzga los fundamentos de la imputación.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 La responsabilidad por delitos cometidos durante el tiempo del encargo por cualquier servidor público, será exigible de acuerdo con los plazos de prescripción consignados en la ley penal, que nunca serán inferiores a tres años. Los plazos de prescripción se interrumpen en tanto el servidor público desempeñe alguno de los cargos a que hace referencia este artículo.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 No se requiere declaración de procedencia por parte del Congreso, cuando alguno de los servidores públicos mencionados, se encuentre separado de su cargo. Tampoco se requiere dicha declaración cuando se trate de servidores públicos que tengan el carácter de suplente, salvo que se encuentre en el ejercicio del cargo.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 En demandas del orden civil que se entablen contra cualquier servidor público, no se requerirá declaración de procedencia.
 
+(TEXTO VIGENTE POR REVIVISCENCIA DETERMINADA EN SENTENCIA DE LA SCJN)\*
+
+*ADICIONADO, G.O. 14 DE NOVIEMBRE DE 2008*
+
 ###### Artículo 79.
 
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, Y DETERMINÓ LA REVIVISCENCIA DE SU TEXTO ANTERIOR, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. [EL TEXTO CUYA REVIVISCENCIA SE DETERMINÓ ES: “Artículo 79. Los servidores públicos tienen en todo tiempo la obligación de aplicar con imparcialidad los recursos públicos que están bajo su responsabilidad, sin influir en la equidad de la competencia entre los partidos políticos.”] DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
-
-*REFORMADO PRIMER PÁRRAFO, G.O. 22 DE JUNIO DE 2020*
-
-LAS PERSONAS SERVIDORAS PÚBLICAS TIENEN EN TODO TIEMPO LA OBLIGACIÓN DE APLICAR CON IMPARCIALIDAD LOS RECURSOS PÚBLICOS QUE ESTÁN BAJO SU RESPONSABILIDAD, SIN INFLUIR EN LA EQUIDAD DE LA COMPETENCIA ENTRE LOS PARTIDOS POLÍTICOS O LA CIUDADANÍA CONTENDIENTES EN LOS PROCESOS ELECTORALES.
+Los servidores públicos tienen en todo tiempo la obligación de aplicar con imparcialidad los recursos públicos que están bajo se responsabilidad, sin influir en la equidad de la competencia entre los partidos políticos.
 
 *ADICIONADO, G.O. 14 DE NOVIEMBRE DE 2008*
 
-La propaganda, bajo cualquier modalidad de comunicación social, que difundan como tales, los poderes públicos, los órganos autónomos, las dependencias y entidades de la administración pública, del Estado y de los municipios, deberán tener carácter institucional y fines informativos, educativos o de orientación social. En ningún caso esta propaganda incluirá nombres, imágenes, voces o símbolos que impliquen promoción personalizada de cualquier servidor público.
+La propaganda, bajo cualquier modalidad de comunicación social, que difunda como tales, los poderes públicos, los órganos autónomos, las dependencias y entidades de la administración pública del Estado y de los municipios, deberá tener carácter institucional y fines informativos, educativos o de orientación social. En ningún caso esta propaganda incluirá nombres, imágenes, voces o símbolos que impliquen promoción personalizada de cualquier servidor público.
+
+Nota de Editor: A través de la Sentencia de Acción de Inconstitucionalidad número 69/2021, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró en su resolutivo segundo, la invalidez por extensión del artículo 79 párrafo segundo, de la Constitución Política del estado Libre y soberano de Veracruz de Ignacio de la Llave, en los términos del apartado VIII de la resolución; a partir de la notificación de los puntos resolutivos de dicha Sentencia al Congreso del Estado, la cual tuvo verificativo el día 30 de octubre de 2026. (Ver las anotaciones a la ficha 14 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
 
 *ADICIONADO, G.O. 14 DE NOVIEMBRE DE 2008*
 
-Las leyes garantizarán el estricto cumplimiento de lo previsto en los párrafos anteriores, incluyendo el régimen de sanciones a que haya lugar.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
+Las Leyes garantizarán el estricto cumplimiento de lo previsto en los párrafos anteriores, incluyendo el régimen de sanciones a que haya lugar.
 
 Se aplicarán sanciones administrativas consistentes en suspensión, destitución e inhabilitación, así como de carácter pecuniario en los términos que establezca la ley, a los servidores públicos que incurran en actos u omisiones contrarios a la legalidad, honradez, lealtad, imparcialidad y eficiencia que deben caracterizar al desempeño de sus funciones, cargos, empleos o comisiones.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 Las sanciones económicas que señale la ley, deberán establecerse de acuerdo con los beneficios económicos obtenidos por el responsable y con los daños y perjuicios causados por sus actos u omisiones, pero no podrán ser mayores a tres tantos de los beneficios obtenidos o de los daños y perjuicios causados.
 
-*REFORMADO, G.O. 2 DE OCTUBRE DE 2017*
+*REFORMADO, SEXTO PÁRRAFO; G.O. 2 DE OCTUBRE DE 2017*
 
 La legislación determinará las obligaciones de los servidores públicos, los procedimientos, las sanciones y las autoridades encargadas de aplicarlas, tomando en cuenta la naturaleza y consecuencia de los actos y omisiones. En la responsabilidad administrativa, cuando dichos actos u omisiones fuesen graves, los plazos de prescripción no serán inferiores a siete años.
 
-### Título SEXTO · Título SEXTO
+*Nota de Editor: A través de la Sentencia de Acción de Inconstitucionalidad número 148/2020 y acumuladas, el Tribunal Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez del Decreto 576 por el que se*
 
-#### Capítulo I · DE LA SUPREMACÍA DE LA CONSTITUCIÓN
+reformaron y adicionaron diversas disposiciones de la Constitución Política del Estado de Veracruz (que incluía disposiciones del artículo 79), publicado en la Gaceta Oficial del Estado el 22 de junio de 2020. En el resolutivo tercero de la Sentencia, se determinó como efectos de la invalidez, la reviviscencia de las normas vigentes anteriores a la entrada en vigor del decreto 576 ya invalidado, a partir de la notificación de los puntos resolutivos de dicha Sentencia al Poder Legislativo del Estado, la cual tuvo verificativo el día 24 de noviembre de 2020. (Ver las anotaciones a la ficha 82 contenida en la parte final de este documento, en la sección de registro de reformas y modificaciones.)
+
+### TITULO SEXTO
+
+#### CAPÍTULO I · DE LA SUPREMACÍA DE LA CONSTITUCIÓN
 
 ###### Artículo 80.
 
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
-
 En el Estado de Veracruz, la Constitución y leyes federales, los tratados internacionales y esta Constitución será la ley suprema.
 
-#### Capítulo II · DISPOSICIONES GENERALES
-
-###### Artículo 81.
+#### CAPÍTULO II · DISPOSICIONES GENERALES
 
 *REFORMADO, G.O. 4 DE MAYO DE 2026*
 
+###### Artículo 81.
+
 Cuando por circunstancias imprevistas no pueda instalarse el Congreso o, la persona titular del Poder Ejecutivo no pueda tomar posesión de su cargo el día fijado por esta Constitución, el Congreso que esté funcionando o la Diputación Permanente, señalará el nuevo día en que deban verificarse dichos actos.
 
-Si el día que la persona titular del Poder Ejecutivo deba iniciar el ejercicio de sus funciones el Congreso del Estado no estuviere instalado, rendirá protesta de inmediato ante el Presidente del Tribunal Superior de Justicia del Estado.
-
-###### Artículo 82.
+Si el día que la persona titular del Poder Ejecutivo deba iniciar el ejercicio de sus funciones el Congreso del Estado no estuviere instalado, aquél rendirá protesta de inmediato ante el Presidente del Tribunal Superior de Justicia del Estado.
 
 *REFORMADO, G.O. 20 DE MAYO DE 2011*
 
-Los cargos públicos del Estado durarán el tiempo señalado por las leyes, y los que los obtengan no generarán derecho alguno a su favor para conservarlos.
+###### Artículo 82.
 
-Los servidores públicos del Estado, de sus municipios, de sus entidades y dependencias, así como de sus administraciones paraestatales y paramunicipales, fideicomisos públicos, instituciones y organismos autónomos, y de cualquier otro ente público, recibirán una remuneración adecuada e irrenunciable por el desempeño de su función, empleo, cargo o comisión, que deberá ser proporcional a sus responsabilidades.
+Los cargos públicos del Estado durarán el tiempo señalado por las leyes, y los que obtengan no generarán derecho alguno a su favor para conservarlos.
+
+Los servidores públicos del Estado, de sus municipios, de sus entidades y dependencias, así como de sus administraciones paraestatales y paramunicipales, fideicomisos públicos, instituciones y organismos autónomos, y de cualquier otro ente público, recibirán una remuneración adecuada e irrenunciable por el desempeño de su función, empleo cargo o comisión, que deberá ser proporcional a sus responsabilidades.
 
 Dicha remuneración será determinada anual y equitativamente en los presupuestos de egresos correspondientes, bajo las siguientes bases:
 
@@ -2840,17 +2610,15 @@ II. Ningún servidor público podrá recibir remuneración, en términos de la f
 
 III. Ningún servidor público podrá tener una remuneración igual o mayor que su superior jerárquico, salvo que el excedente sea consecuencia del desempeño de varios empleos públicos, que su remuneración sea producto de las condiciones generales de trabajo, derivada de un trabajo técnico calificado o por especialización en su función; la suma de dichas retribuciones no deberá exceder la mitad de la remuneración establecida para la persona titular del Poder Ejecutivo Federal ni de la mitad de la señalada para la persona titular del Poder Ejecutivo del Estado, en los presupuestos correspondientes.
 
-IV. No se concederán ni cubrirán jubilaciones, pensiones o haberes de retiro, ni liquidaciones por servicios prestados, como tampoco préstamos o créditos, sin que se encuentren asignados por la ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo. Estos conceptos no formarán parte de la remuneración. Quedan excluidos los servicios de seguridad que requieran los servidores públicos por razón del cargo desempeñado.
+IV. No se concederán ni cubrirán jubilaciones, pensiones o haberes de retiro, ni liquidaciones por servicios prestados, como tampoco préstamos o créditos sin que se encuentren asignados por la ley, decreto legislativo, contrato colectivo o condiciones generales de trabajo. Estos conceptos no formarán parte de la remuneración. Quedan excluidos los servicios de seguridad que requieran los servidores públicos por razón del cargo desempeñado.
 
 V. Las remuneraciones y sus tabuladores serán públicos, y deberán especificar y diferenciar la totalidad de sus elementos fijos y variables, tanto en efectivo como en especie.
 
-No podrán reunirse en una sola persona dos o más cargos de carácter remunerado del Estado, de éste y la Federación, del Estado y el municipio, y de este último y la Federación, salvo previa autorización del Congreso o la Diputación Permanente en los términos que señale la ley. Quedan exceptuados de esta disposición los empleos del ramo de la enseñanza y las consejerías o representaciones ante órganos colegiados, así como aquellos cargos que por efectos de un convenio de coordinación o alguna disposición legal, requieran para su ejercicio que el servidor público ostente simultáneamente dos nombramientos de diferentes ámbitos de gobierno. En tal caso, bastará que dicho servidor público informe al Congreso que se encuentra en tal circunstancia y éste podrá disponer la verificación necesaria.
+No podrán reunirse en una sola persona dos o más cargos de carácter remunerado del Estado, de este y la Federación, del Estado y el municipio, y de éste último y la Federación, salvo previa autorización del Congreso o la Diputación Permanente en los términos que señale la ley. Quedan exceptuados de esta disposición los empleos del ramo de la enseñanza y las consejerías o representaciones ante órganos colegiados, así como aquellos cargos que por efectos de un convenio de coordinación o alguna disposición legal, requieran para su ejercicio que el servidor público ostente simultáneamente dos nombramientos de diferentes ámbitos de gobierno. En tal caso, bastará que dicho servidor público informe al Congreso que se encuentra en tal circunstancia y éste podrá disponer la verificación necesaria.
 
-Todos los servidores públicos del Estado y los municipios, al entrar a desempeñar sus cargos, harán la protesta formal de guardar y cumplir con la Constitución Federal, esta Constitución y las leyes que de ellas emanen.
+Todos los servidores públicos del Estado y los municipios, al entrar a desempeñar sus cargos, harán la protesta formal de guardar y cumplir con la Constitución Federal, ésta Constitución y las leyes que de ellas emanen.
 
 ###### Artículo 83.
-
-*REFORMADO, G.O. 3 DE FEBRERO DE 2000*
 
 En caso de declaratoria de desaparición de Poderes por el Senado de la República, si este no designare a quien asumirá el Poder Ejecutivo con el carácter de provisional, lo hará alguno de los individuos que fungieron como servidores públicos en los Poderes inmediato anteriores a los que se declaran desaparecidos, en el orden siguiente:
 
@@ -2860,15 +2628,15 @@ II. El Presidente de la última Diputación Permanente;
 
 III. El último Presidente del Tribunal Superior de Justicia.
 
-#### Capítulo III · DE LAS REFORMAS A LA CONSTITUCIÓN
+#### CAPÍTULO III · DE LAS REFORMAS A LA CONSTITUCIÓN
+
+*REFORMADO, PÁRRAFO PRIMERO; 9 DE OCTUBRE DE 2018*
 
 ###### Artículo 84.
 
-*REFORMADO PRIMER PÁRRAFO, G.O. 9 DE OCTUBRE DE 2018*
-
 Esta Constitución podrá ser reformada en todo o en parte por el Congreso del Estado. Las reformas deberán ser aprobadas por el voto de las dos terceras partes de los miembros del Congreso.
 
-*REFORMADO, G.O. 9 DE OCTUBRE DE 2018*
+*REFORMADO, PÁRRAFO SEGUNDO; 9 DE OCTUBRE DE 2018*
 
 Para que las reformas formen parte de esta Constitución será necesaria la aprobación de la mayoría de los ayuntamientos, la que deberá darse en sesión extraordinaria de Cabildo y comunicarse al Congreso o a la Diputación Permanente dentro de los treinta días naturales siguientes a aquel en que reciban el proyecto. Se tendrán por aprobadas las reformas por parte de los ayuntamientos si, transcurrido el plazo referido, no hubieren comunicado su acuerdo. No será necesaria la aprobación de los ayuntamientos, cuando las reformas tengan como propósito efectuar adecuaciones derivadas de un mandato de la Constitución Política de los Estados Unidos Mexicanos; de disposiciones emanadas de leyes nacionales, únicas o generales expedidas por el Congreso de la Unión, o de declaratorias de invalidez emitidas por la Suprema Corte de Justicia de la Nación; en estos casos, el Congreso declarará previamente que se trata de un procedimiento especial.
 
@@ -2880,2141 +2648,1741 @@ Para la reforma total o la abrogación de las disposiciones contenidas en esta C
 
 El Congreso o la Diputación Permanente hará el cómputo de los votos de los ayuntamientos y, en su caso, la declaratoria de que han sido aprobadas las reformas.
 
-*ADICIONADO, G.O. 7 DE OCTUBRE DE 2010*
+*ADICIONADO, PÁRRAFO QUINTO; 7 DE OCTUBRE DE 2010*
 
 El procedimiento para las reformas constitucionales se reglamentará en la ley.
 
 ## TRANSITORIOS
 
-**Artículo 1°.**
+PRIMERO. La presente Ley iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
-Estas reformas comenzarán a surtir sus efectos desde el momento de su publicación en la "Gaceta Oficial", y se publicarán por Bando solemne en todas las poblaciones del Estado, para conocimiento general.
+SEGUNDO. A partir de la entrada en vigor de esta Ley y en tanto se modifica la legislación ordinaria, continuarán aplicándose las disposiciones legales vigentes, incluidas las relativas a las autoridades e instancias competentes, siempre que no se opongan a lo establecido en esta Ley.
 
-**Artículo 2º.**
+TERCERO. Para los efectos de lo dispuesto en el anterior artículo transitorio, las actuales denominaciones de las instituciones y autoridades establecidas en las leyes del Estado, en términos de las atribuciones que les corresponden, se entenderán de acuerdo a lo previsto en esta Ley.
 
-El actual Procurador General del Estado, cesará en sus funciones inmediatamente que otorgue la protesta legal el que nombre el Ejecutivo conforme a las facultades que se le conceden en estas reformas.
+CUARTO. Las disposiciones contenidas en la fracción III del artículo 65 se aplicarán a partir del día uno de enero del año 2001.
 
-G.O. 8 DE NOVIEMBRE DE 1924.
+QUINTO. La ley que regulará la iniciativa popular, el plebiscito y el referendo, así como la reglamentaria del Juicio de Protección a los Derechos Humanos, deberán expedirse en un plazo no mayor a 180 días naturales a partir del día siguiente al que entre en vigencia la presente Ley.
 
-La presente Ley entrará en vigor, tan luego como sea publicada en la "Gaceta Oficial".
+SEXTO. Se llevará a cabo la redistritación electoral del Estado, en el lapso de los tres meses posteriores a la entrega de los estudios técnicos realizados por la autoridad electoral, que tendrán como base los resultados del XII Censo General de Población y Vivienda.
 
-El período de funcionamiento de los Magistrados del H. Tribunal, comenzará el día primero de diciembre próximo y el del Procurador General de Justicia el primero de enero del año entrante. A este efecto, las próximas elecciones de dichos funcionarios se efectuarán cuando lo estime conveniente la H. Legislatura, la que deberá procurar verificarlas con la oportunidad necesaria para que, en las fechas antes expresadas tomen posesión de sus puestos los nuevos Magistrados y Procurador General electos ya de acuerdo con esta Ley.
-
-G.O. 30 DE OCTUBRE DE 1926.
-
-**Transitorio UNICO.**
-
-Esta reforma comenzará a surtir sus efectos, desde el momento de su publicación en la Gaceta Oficial del Estado, y se publicará por Bando Solemne en todas las poblaciones del Estado.
-
-G.O. 10 DE NOVIEMBRE DE 1931.
-
-La presente Ley entrará en vigor tan luego como sea publicada en la "Gaceta Oficial" del Estado.
-
-G.O. 13 DE AGOSTO DE 1932.
-
-**Transitorio UNICO.**
-
-Estas reformas comenzarán a regir desde la fecha en que sean publicadas, por Bando Solemne, en las poblaciones del Estado.
-
-G.O. 10 DE DICIEMBRE DE 1932.
-
-Estas reformas comenzarán a regir desde la fecha de su publicación, por Bando Solemne, en las poblaciones del Estado.
-
-G.O. 1 DE NOVIEMBRE DE 1938.
-
-SE REFORMAN LOS ARTÍCULOS 38, 68, 82, 87, 97, 98, 99, 101, 102, 103 Y 105 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO.
-
-Las presentes reformas entrarán en vigor desde la fecha de su publicación por Bando Solemne en todas las poblaciones del Estado.
-
-G.O. 1 DE NOVIEMBRE DE 1938.
-
-SE REFORMA EL ARTÍCULO 91 DE LA CONSTITUCIÓN POLÍTICA LOCAL.
-
-Esta reforma surtirá sus efectos a partir de la fecha de su publicación, por Bando Solemne, en todas las poblaciones del Estado.
-
-G.O. 1 DE DICIEMBRE DE 1938.
-
-Las presentes reformas surtirán sus efectos a partir de la fecha de su publicación por BANDO SOLEMNE en todas las poblaciones del Estado.
-
-G.O. 28 DE ENERO DE 1943.
-
-REPUBLICADO, G.O. 31 DE AGOSTO DE 1943.
-
-La presente Ley surtirá efectos a partir de la fecha de su publicación, por Bando Solemne.
-
-G.O. 21 Y 23 DE NOVIEMBRE DE 1944.
-
-I. Esta Ley entrará en vigor a partir de la fecha en que se dé a conocer al público por Bando Solemne.
-
-II. Al concluir el 30 de noviembre de 1946 el período para el cual fueron designados los Magistrados pares del actual Tribunal Superior de Justicia, el Gobernador hará, con aprobación de la Legislatura, la designación de los Magistrados que deberán cubrir esas vacantes, por el término de cuatro años, hasta finalizar el sexenio respectivo, de manera que pueda renovarse totalmente el Tribunal a partir del período que comenzará el 1° de diciembre de 1950.
-
-III. Los actuales Jueces de Primera Instancia cesarán en sus funciones el 30 de noviembre de 1944, siempre que no hubieren sido removidos antes por el Tribunal Superior, de acuerdo con sus facultades.
-
-IV. Las presentes reformas entrarán en vigor desde la fecha de su publicación por Bando Solemne en todas las poblaciones del Estado, señalándose al efecto para tal acto el día 26 del mes en curso.
-
-G.O. 13 DE DICIEMBRE DE 1947.
-
-**Transitorio UNICO.**
-
-La presente Ley surtirá sus efectos a partir de la fecha de su publicación por Bando Solemne.
-
-G.O. 7 DE NOVIEMBRE DE 1950.
-
-**Artículo 1°.**
-
-La Legislatura que esté en funciones al entrar en vigor la presente Ley, prorrogará su período hasta el 30 de septiembre del año en que aquél deba concluir.
-
-**Artículo 2°.**
-
-El Ayuntamiento que esté funcionando al entrar en vigor esta Ley, terminará su gestión el 30 de noviembre del año en que finalice su período.
-
-ECONOMICO.- Publíquese la presente Ley en la "Gaceta Oficial" del Estado, y por Bando Solemne, el día 12 del mes de noviembre entrante.
-
-G.O. 6 DE NOVIEMBRE DE 1956.
-
-**Artículo UNICO.**
-
-Las reformas mencionadas al principio, entrarán en vigor desde la fecha de su publicación, por Bando Solemne, en todas las poblaciones del Estado.
-
-G.O. 13 DE OCTUBRE DE 1959.
-
-**Artículo UNICO.**
-
-Las reformas mencionadas al principio, entrarán en vigor desde la fecha de su publicación, por Bando Solemne, en todas las poblaciones del Estado.
-
-G.O. 1 DE JULIO DE 1971.
-
-**Transitorio UNICO.**
-
-Resérvese esta reforma para conocimiento de la próxima XLIX Legislatura del Estado, para los efectos del artículo 130 de la Constitución Política Local.
-
-G.O. 27 DE NOVIEMBRE DE 1971.
-
-**Artículo PRIMERO.**
-
-Esta Ley entrará en vigor el día 1°. de enero de 1972.
-
-**Artículo SEGUNDO.**
-
-Envíese al Ejecutivo del Estado para su publicación en la "Gaceta Oficial" del Estado.
-
-G.O. 28 DE DICIEMBRE DE 1971.
-
-**Artículo PRIMERO.**
-
-Envíese al Ejecutivo del Estado para su publicación en la "Gaceta Oficial".
-
-**Artículo SEGUNDO.**
-
-La presente Ley comenzará a surtir sus efectos legales a partir de su publicación en la "Gaceta Oficial" del Estado.
-
-G.O. 30 DE DICIEMBRE DE 1976.
-
-**Artículo PRIMERO.**
-
-Esta ley entrará en vigor el día primero de enero de 1977.
-
-**Artículo SEGUNDO.**
-
-Envíese al Ejecutivo del Estado para su publicación en la "Gaceta Oficial" órgano del Gobierno de la Entidad.
-
-G.O. 22 DE DICIEMBRE DE 1977.
-
-**Transitorio UNICO.**
-
-Esta Ley entrará en vigor a partir de la fecha de su publicación en la 'Gaceta Oficial', órgano del Gobierno del Estado.
-
-G.O. 10 DE OCTUBRE DE 1978.
-
-LEY No. 318.
-
-**Artículo UNICO.**
-
-Publíquese en la 'Gaceta Oficial', órgano del Gobierno del Estado, surtiendo sus efectos al día siguiente de su publicación.
-
-G.O. 10 DE OCTUBRE DE 1978.
-
-LEY No. 326.
-
-**Transitorio UNICO.**
-
-Esta Ley entrará en vigor al día siguiente al de su publicación en la 'Gaceta Oficial' del Estado.
-
-G.O. 18 DE ENERO DE 1979.
-
-**Artículo UNICO.**
-
-Esta Ley entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial', órgano del Gobierno del Estado.
-
-G.O. 24 DE JUNIO DE 1980.
-
-**Artículo UNICO.**
-
-La presente Ley entrará en vigor, al día siguiente de su publicación en la "Gaceta Oficial" órgano del Gobierno del Estado.
-
-G.O. 30 DE SEPTIEMBRE DE 1980.
-
-**Artículo UNICO.**
-
-La presente reforma Constitucional entrará en vigor el día siguiente de su publicación en la 'Gaceta Oficial' del Gobierno del Estado.
-
-G.O. 29 DE OCTUBRE DE 1981.
-
-**Artículo UNICO.**
-
-La presente Ley entrará en vigor, al día siguiente de su publicación en la 'Gaceta Oficial', órgano del Gobierno del Estado.
-
-G.O. 30 DE DICIEMBRE DE 1982.
-
-LEY No. 403.
-
-**Artículo UNICO.**
-
-Esta Ley surtirá sus efectos a partir del día de su publicación en la 'Gaceta Oficial' del Estado.
-
-G.O. 30 DE DICIEMBRE DE 1982.
-
-LEY No. 404.
-
-**Artículo UNICO.**
-
-La presente Ley entrará en vigor el día de su publicación en la 'Gaceta Oficial' del Estado.
-
-G.O. 10 DE NOVIEMBRE DE 1983.
-
-**Artículo UNICO.**
-
-Esta Ley entrará en vigor el día siguiente de su publicación en la 'Gaceta Oficial', órgano del Gobierno del Estado.
-
-G.O. 31 DE DICIEMBRE DE 1983.
-
-**Transitorio UNICO.**
-
-La presente Ley entrará en vigor al siguiente día de su publicación en la 'Gaceta Oficial' órgano del Gobierno del Estado.
-
-G.O. 21 DE ENERO DE 1984.
-
-**Artículo UNICO.**
-
-La presente Ley entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial' del Estado.
-
-G.O. 9 DE FEBRERO DE 1984.
-
-LEY No. 34.
-
-**Artículo Primero.**
-
-La presente Ley entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial' del Estado.
-
-**Artículo Segundo.**
-
-Se derogan todas las disposiciones legales que se opongan a la misma.
-
-G.O. 9 DE FEBRERO DE 1984.
-
-LEY No. 39.
-
-**Artículo Primero.**
-
-La presente Ley entrará en vigor al siguiente día de su publicación en la 'Gaceta Oficial' órgano del Gobierno del Estado.
-
-**Artículo Segundo.**
-
-Se derogan las disposiciones legales que se opongan a la misma.
-
-G.O. 5 DE ABRIL DE 1984.
-
-**Artículo PRIMERO.**
-
-Las funciones de los Magistrados integrantes del actual Tribunal Superior de Justicia, concluirán el día treinta de noviembre de 1986.
-
-**Artículo SEGUNDO.**
-
-La presente Ley entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial' órgano del Gobierno del Estado.
-
-G.O. 11 DE ABRIL DE 1985.
-
-**Artículo UNICO.**
-
-La presente Ley entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial', órgano del Gobierno del Estado.
-
-G.O. 6 DE SEPTIEMBRE DE 1986.
-
-**Artículo PRIMERO.**
-
-Se derogan las disposiciones que se opongan a esta Ley.
-
-**Artículo SEGUNDO.**
-
-La presente Ley entrará en vigor al día siguiente a la fecha de su publicación en la 'Gaceta Oficial' órgano del Gobierno del Estado.
-
-G.O. 16 DE DICIEMBRE DE 1986.
-
-**Artículo PRIMERO.**
-
-La presente Ley entrará en vigor, al día siguiente de su publicación en la "Gaceta Oficial" del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Los Jueces de Primera Instancia que se encuentren en ejercicio, concluirán su encargo el 6 de abril de 1987, en caso de haber iniciado el desempeño de su función con anterioridad al 6 de abril de 1984, fecha en que entró en vigor la reforma al artículo 99 de esta Constitución. De éstos, los que sean ratificados en sus cargos, adquirirán la inmovilidad.
-
-**Artículo TERCERO.**
-
-Los Jueces de Primera Instancia que se encuentren en ejercicio y que hayan sido designados con posterioridad al 6 de abril de 1984, concluirán su encargo el día en que se cumplan tres años de ejercicio, a partir de la fecha de su designación, a cuyo término, si son ratificados, adquirirán la inamovilidad.
-
-**Artículo CUARTO.**
-
-La reforma del primer párrafo del artículo 98, entrará en vigor a partir del día 7 de abril de 1987; pero no será aplicable para los casos a que se refiere el Artículo Tercero Transitorio anterior.
-
-G.O. 19 DE ENERO DE 1988.
-
-**Artículo PRIMERO.**
-
-La presente Ley entrará en vigor, al día siguiente de su publicación en la 'Gaceta Oficial', órgano del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se deroga cualquier disposición legal que se oponga a la presente.
-
-G.O. 11 DE FEBRERO DE 1989.
-
-**Artículo PRIMERO.**
-
-Las presentes reformas entrarán en vigor a (sic) día siguiente de su publicación en la "Gaceta Oficial" del Estado.
-
-**Artículo SEGUNDO.**
-
-Los Magistrados integrantes del Tribunal de lo Contencioso Administrativo, que designen antes del día 30 de noviembre de 1992, en esa fecha concluirán sus funciones.
-
-G.O. 30 DE DICIEMBRE DE 1989.
-
-**Artículo PRIMERO.**
-
-La presente Ley entrará en vigor al día siguiente de su publicación en la "Gaceta Oficial " órgano del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan las disposiciones que se opongan al presente ordenamiento.
-
-G.O. 3 DE MAYO DE 1990.
-
-**Artículo PRIMERO.**
-
-La presente Ley entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial' órgano del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan a la presente Ley.
-
-G.O. 16 DE FEBRERO DE 1991.
-
-**Artículo PRIMERO.**
-
-La presente Ley entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial' órgano del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Los Ayuntamientos y Concejos Municipales que estén en funciones concluirá su gestión el 31 de diciembre de 1991.
-
-**Artículo TERCERO.**
-
-Se derogan todas las disposiciones que se opongan a la presente Ley.
-
-G.O. 23 DE JULIO DE 1991.
-
-**Artículo PRIMERO.**
-
-La presente reforma entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial' del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan a la presente reforma.
-
-G.O. 1 DE FEBRERO DE 1992.
-
-**Artículo PRIMERO.**
-
-La presente Ley entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial' del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan a este ordenamiento.
-
-**Artículo TERCERO.**
-
-En tanto se expide la Ley que regule las atribuciones del Organismo a que se refiere la presente adición, esta función estará encomendada a la Comisión de Derechos Humanos del estado de Veracruz, creada mediante Decreto del Ejecutivo del Estado, de fecha 14 de diciembre de 1990, con la organización y funciones que en el mismo se consignan.
-
-G.O. 31 DE DICIEMBRE DE 1992.
-
-**Artículo UNICO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en la "Gaceta Oficial" del Estado.
-
-G.O. 5 DE ENERO DE 1993.
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial' del estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan a este ordenamiento.
-
-G.O. 12 DE OCTUBRE DE 1993.
-
-**Artículo PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en la "Gaceta Oficial", Órgano del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan a las reformas a que se refiere el presente decreto.
-
-G.O. 16 DE DICIEMBRE DE 1993.
-
-**Artículo PRIMERO.**
-
-El presente decreto entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial', órgano del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente ordenamiento.
-
-G.O. 22 DE SEPTIEMBRE DE 1994.
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial' del Estado.
-
-**Transitorio SEGUNDO.**
-
-En el órgano superior de dirección establecido en el segundo párrafo del artículo 44 reformado, participarán con voz y voto, hasta el 1 de enero de 1995, un representante del Poder Ejecutivo, que lo presidirá, y dos representantes del Poder Legislativo, correspondiendo estos últimos respectivamente, a la mayoría y a la primera minoría de la Legislatura del Estado.
-
-**Transitorio TERCERO.**
-
-El trámite de los asuntos que actualmente conoce el Tribunal de lo Contencioso Electoral, así como el personal, los documentos, expedientes y recursos materiales de éste, pasarán al Tribunal Estatal de Elecciones, manteniendo su integración con los Magistrados ya designados por la Legislatura del Estado en el mes de abril próximo pasado.
-
-G.O. 22 DE OCTUBRE DE 1994.
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial', Organo del Gobierno del Estado.
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente ordenamiento.
-
-G.O. 25 DE MAYO DE 1995.
-
-DECRETO No. 87.
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial' del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente ordenamiento.
-
-G.O. 25 DE MAYO DE 1995.
-
-DECRETO No. 88.
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial' del Estado.
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente ordenamiento.
-
-G.O. 9 DE NOVIEMBRE DE 1996.
-
-**Transitorio UNICO.**
-
-La presente Ley entrará en vigor al día siguiente de su publicación en la "Gaceta Oficial" del Estado.
-
-G.O. 26 DE NOVIEMBRE DE 1996.
-
-**Transitorio UNICO.**
-
-La presente ley entrará en vigor al día siguiente de su publicación en la "Gaceta Oficial" del Estado.
-
-G.O. 17 DE DICIEMBRE DE 1996.
-
-DECRETO No. 29.
-
-**Transitorio UNICO.**
-
-La presente Ley entrará en vigor al día siguiente de su publicación en la 'Gaceta Oficial' del Estado.
-
-G.O. 17 DE DICIEMBRE DE 1996.
-
-DECRETO No. 30.
-
-**Artículo PRIMERO.**
-
-LA PRESENTE LEY ENTRARA EN VIGOR AL DIA SIGUIENTE DE SU PUBLICACIÓN EN LA 'GACETA OFICIAL' DEL ESTADO.
-
-G.O. 20 DE MARZO DE 1997.
-
-DECRETO No. 57.
-
-**Artículo PRIMERO.**
-
-La presente ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
-
-**Artículo SEGUNDO.**
-
-El Presidente del Tribunal Superior, continuará en funciones y ejercerá las atribuciones que esta Constitución le otorga hasta en tanto se elige al Presidente de acuerdo con lo dispuesto en el artículo décimo tercero transitorio.
-
-**Artículo TERCERO.**
-
-Los Magistrados adscritos antes de esta reforma a la Primera, Tercera y Quinta Salas en Materia Penal y a la Segunda y Cuarta Salas en Materia Civil, del tribunal superior de Justicia, quedan adscritos en la misma forma, en el Primero, Tercero y Quinto Tribunales Colegiados en Materia Penal y Segundo y Cuarto Tribunales Colegiados en Materia Civil, hasta en tanto el Consejo de la Judicatura, ratifica o modifica dicha adscripción.
-
-**Artículo CUARTO.**
-
-El Presidente de la Sala Superior del Tribunal de lo contencioso Administrativo, así como los Magistrados que integran dicha Sala, continuarán adscritos en el Tribunal de lo Contencioso Administrativo, hasta en tanto el consejo de la Judicatura resuelva lo procedente, respecto a su integración y adscripción.
-
-**Artículo QUINTO.**
-
-Los Magistrados adscritos antes de esta reforma, a las Salas Regionales del Tribunal de lo Contencioso Administrativo, serán adscritos a los Tribunales Regionales Unitarios, hasta en tanto el Consejo de la Judicatura resuelva lo procedente.
-
-**Artículo SEXTO.**
-
-Los Magistrados adscritos al Tribunal Estatal de Conciliación y Arbitraje, incluido el Presidente del mismo, continuarán con la misma adscripción y si el Consejo de la Judicatura lo determina, podrá asumir dicho Tribunal el carácter de Mixto.
-
-**Artículo SEPTIMO.**
-
-Los Magistrados del Tribunal Estatal de Conciliación y Arbitraje que actualmente se encuentran en funciones, si tienen más de tres años de servicio y son ratificados por la Legislatura del Estado o la Diputación Permanente, a propuesta del Consejo de la Judicatura, del titular del Poder Ejecutivo y por la Federación Mayoritaria de Sindicatos registrada o, en su caso, por el Poder Legislativo, sólo podrán ser privados de sus cargos por la violación de lo dispuesto en los artículos 99, 100 y 105 de esta Constitución. Los Magistrados que no sean ratificados, continuarán en ejercicio hasta el término para el que fueron designados, que vence el día último de diciembre de 1998.
-
-**Artículo OCTAVO.**
-
-El Gobernador del Estado y la Legislatura o la Diputación Permanente, en su caso, designarán dentro de los primeros cinco días a partir de la vigencia de esta Ley, a un Consejero de la Judicatura, respectivamente.
-
-**Artículo NOVENO.**
-
-El Pleno del Tribunal Superior se reunirá dentro de los cinco primeros días a partir de la vigencia de esta Ley, a efecto de que insaculen a un Magistrado y a un Juez de Primera Instancia del total de ellos como integrantes del Consejo de la Judicatura.
-
-**Artículo DECIMO.**
-
-Los integrantes del Consejo de la Judicatura, durarán en su encargo, por esta única vez, hasta el 30 de noviembre de 1998.
-
-**Artículo DECIMO PRIMERO.**
-
-El Consejo de la Judicatura expedirá el acuerdo correspondiente para erigir e integrar los Tribunales y determinar su competencia territorial, así como la adscripción de los Magistrados que integrarán cada uno de ellos, con excepción de los Tribunales Electorales y Laboral, dentro de los treinta días siguientes a la entrada en vigor de esta ley.
-
-**Artículo DECIMO SEGUNDO.**
-
-Una vez que el Consejo de la Judicatura determine la adscripción de los Magistrados a los distintos Tribunales, los integrantes de cada uno de ellos procederán a la elección de su Presidente, que estará en funciones hasta que se publique la Ley Orgánica del Poder Judicial, en donde se determinen las reglas de elección y duración de dichos Presidentes, a excepción de los que presidan el Tribunal Estatal de Elecciones y el Tribunal Estatal de Conciliación y Arbitraje.
-
-**Artículo DECIMO TERCERO.**
-
-El Pleno del Tribunal Superior del Estado, se reunirá a los treinta días siguientes, a la entrada en vigor de este Decreto, para elegir al Presidente de dicho Tribunal, que durará en su cargo hasta el 2 de diciembre de 1998, fecha en la que deberá rendir el informe respectivo.
-
-**Artículo DECIMO CUARTO.**
-
-El Presupuesto de Egresos del Estado, se reformará a electo de que los recursos asignados a los Tribunales de lo Contencioso Administrativo, de Conciliación y Arbitraje, Estatal de Elecciones y las partidas destinadas al Consejo Tutelar de Menores, en lo que corresponde a la función jurisdiccional, pasen a formar parte del Presupuesto de Egresos del Poder Judicial y asimismo, para señalar las ampliaciones a las partidas correspondientes para instrumentar la reforma del Poder Judicial a que se refiere esta Ley.
-
-**Artículo DECIMO QUINTO.**
-
-Las partidas contempladas en los planes de arbitrios del ejercicio 1997 para el pago de los empleados de los Juzgados Menores y de los Jueces, Secretarios y Empleados de los Juzgados Municipales, que mediante esta reforma se transforman en Juzgados de Paz, se transferirán al Presupuesto de Egresos del Poder Judicial, para que las ejerza de manera directa, conforme a los fines a que están destinadas.
-
-**Artículo DECIMO SEXTO.**
-
-La Secretaría de Finanzas y Planeación entregará al Consejo de la Judicatura, en el término de los treinta días posteriores a la iniciación de la vigencia de este Decreto, el monto que corresponda hasta la fecha de los depósitos en dinero o valores que se hayan efectuado ante los tribunales judiciales, por concepto de multas, cauciones o por cualquier otra prestación autorizada por la Ley, con objeto de que se constituya de inmediato el fondo auxiliar para la impartición de justicia.
-
-**Artículo DECIMO SEPTIMO.**
-
-La legislación vigente sobre materia penal, civil, administrativa, laboral, electoral, de menores infractores y de organización de Tribunales, deberá ser reformada en un plazo no mayor de nueve meses a partir de la entrada en vigor de este Decreto, para hacerla concordante con las nuevas disposiciones constitucionales. En tanto entran en vigor las citadas reformas, los Tribunales y Juzgados tendrán las atribuciones que a continuación se determinan.
-
-I. El Tribunal de lo Contencioso Administrativo seguirá conociendo de dicha materia de acuerdo con las disposiciones vigentes aplicables y también tendrá competencia para conocer de materia civil o penal en los términos que señalen los acuerdos que expida el Consejo de la Judicatura, sobre el particular, en cuyo caso, aplicarán los Códigos y Leyes de la materia;
-
-II. El Tribunal Estatal de Conciliación y Arbitraje, seguirá conociendo de la materia laboral, de acuerdo a las disposiciones vigentes y tendrá competencia para conocer de la materia civil o penal en los términos que señalen los acuerdos que expida el Consejo de la Judicatura, sobre el particular, en cuyo caso, aplicarán los Códigos y Leyes de la materia.
-
-Las demandas laborales planteadas con anterioridad a la vigencia de esta reforma por los trabajadores, en contra de los Tribunales que integran el Tribunal Superior de Justicia y los Juzgados del Estado, continuarán su trámite en el Tribunal Estatal de Conciliación y Arbitraje, hasta su resolución definitiva y el laudo correspondiente cause estado.
-
-Las demandas y asuntos en materia laboral entre el Tribunal Estatal de Elecciones y sus empleados, que se encuentran en trámite, continuarán desahogándose en el propio Tribunal hasta su resolución final.
-
-Las demandas y asuntos en materia laboral que presenten los trabajadores en forma individual o su Sindicato en contra del Poder Judicial, o en contra del Tribunal Estatal de Elecciones, que se inicien después de la entrada en vigor de esta Reforma y hasta antes de la instalación del nuevo órgano jurisdiccional que le competa resolver estos asuntos, se tramitarán en el Tribunal Estatal de Conciliación y Arbitraje, o en el Tribunal Estatal de Elecciones, según corresponda, hasta su resolución final;
-
-III. Los Tribunales o Juzgados de competencia civil, penal o mixta que actualmente funcionan, seguirán conociendo de sus respectivas materias y podrán conocer de asuntos administrativos, según lo resuelva el Consejo de la Judicatura, en cuyo caso, aplicarán los códigos y leyes de la materia; y
-
-IV. Los Tribunales Unitarios Regionales continuarán conociendo de los asuntos de su materia y podrán también conocer de los recursos interpuestos contra las resoluciones interlocutorias en materia penal, civil y mercantil dictadas por los Jueces de Primera Instancia, según lo resuelva el Consejo de la Judicatura, de acuerdo a las necesidades del servicio y al número de asuntos radicados.
-
-**Artículo DECIMO OCTAVO.**
-
-El apartado A.3 del Artículo 96 de esta Constitución, entrará en vigor en la fecha que disponga la Ley. Los Tribunales Regionales Colegiados se establecerán en forma gradual, en una circunscripción territorial determinada por las necesidades del servicio y en base a la disponibilidad presupuestaria.
-
-**Artículo DECIMO NOVENO.**
-
-En relación a las facultades del Pleno del Poder Judicial para propiciar la unificación de criterios, por lo que se refiere a la materia laboral esta disposición entrará en vigor hasta que se constituyan los Tribunales Regionales en materia laboral.
-
-**Artículo VIGESIMO.**
-
-Toda referencia en las disposiciones legales que atribuyen competencia al Tribunal de lo Contencioso Administrativo o al Tribunal Estatal de Conciliación y Arbitraje, se entenderá referida dicha competencia al Tribunal de lo Contencioso Administrativo o al Tribunal Estatal de Conciliación y Arbitraje, integrantes del Tribunal Superior de Justicia, hasta en tanto se expidan las reformas correspondientes en las Leyes que reglamenten dichas materias.
-
-**Artículo VIGESIMO.**
-
-PRIMERO. El desahogo de los asuntos administrativos, laborales, penales, civiles, mercantiles y electorales que se encuentran en trámite continuarán con su desarrollo en términos de los Códigos y Leyes aplicables, en los Tribunales competentes, en donde se encuentren.
-
-**Artículo VIGESIMO.**
-
-SEGUNDO. Hasta que entren en vigor las Leyes o reformas, que reglamenten las nuevas disposiciones constitucionales, se continuarán aplicando la Ley Orgánica del Poder Judicial, el Reglamento Interior del Poder Judicial, la Ley de Justicia Administrativa, la Ley del Servicio Civil, el Código de Elecciones y Derechos de los Ciudadanos y las Organizaciones Políticas del Estado, y demás ordenamientos legales aplicables, en lo que no se opongan a las presentes reformas.
-
-**Artículo VIGESIMO.**
-
-TERCERO. Las quejas en contra de Servidores Públicos Judiciales que a la fecha de la entrada en vigor de la presente reforma, se encuentren en trámite, serán resueltas aplicando las disposiciones que se encontraban vigentes en el momento de la presentación de la queja y por el Pleno de Magistrados integrado de acuerdo con las mencionadas disposiciones legales.
-
-**Artículo VIGESIMO.**
-
-CUARTO. Los recursos humanos y materiales de los Tribunales Contencioso Administrativo, Estatal de Elecciones y Estatal de Conciliación y Arbitraje, pasarán al Poder Judicial. La entrega y recepción de dichos recursos se hará con todas las formalidades del caso, levantando las actas correspondientes. Los Tribunales en materia Electoral, Administrativa y Laboral, continuarán funcionando en los inmuebles destinados a dichos órganos jurisdiccionales.
-
-**Artículo VIGESIMO.**
-
-QUINTO. Los derechos laborales de los trabajadores de base de dichos Tribunales, no sufrirán ninguna afectación.
-
-**Artículo VIGESIMO.**
-
-SEXTO. Los Jueces municipales que se encuentran en ejercicio quedan designa dos provisionalmente Jueces de Paz, y cualquier referencia en las Leyes aplicables a las atribuciones de los primeros se entenderán ahora referidas a los segundos.
-
-**Artículo VIGESIMO.**
-
-SEPTIMO. Los Juzgados de Paz, funcionarán en los locales que ocupan los Juzgados Municipales. El Consejo de la Judicatura, llevará al cabo los trámites necesarios para que los Juzgados de Paz cuenten con locales propios.
-
-**Artículo VIGESIMO.**
-
-OCTAVO. Los Jueces de Paz o los Jueces Menores procederán a designar a los Jueces de Comunidad en base a lo dispuesto en esta Constitución.
-
-**Artículo VIGESIMO.**
-
-NOVENO. Los actuales integrantes del Consejo Tutelar de Menores, a partir de la entrada en vigor de esta reforma, quedan designados como miembros de la Comisión Jurisdiccional de Menores Infractores, que ejercerán únicamente las facultades relativas al procedimiento jurisdiccional que prevé la Ley de Adaptación Social y de los Consejos Tutelares para Menores Infractores, respecto de las demás prevenciones sobre tratamiento y adaptación social, la autoridad competente continuará aplicando lo que dispone la Ley antes citada.
-
-G.O. 20 DE MARZO DE 1997.
-
-DECRETO No. 59.
-
-**Transitorio PRIMERO.**
-
-La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-A efecto de garantizar el desahogo de los medios de impugnación previstos en la Constitución local y en la federal, los Ayuntamientos del Estado que iniciarán su período constitucional el día 1º de enero de 1998 serán electos el domingo 19 de octubre de 1997, debiendo ajustarse en este sentido el calendario y los términos electorales correspondientes, dentro del marco de la Ley de la materia.
-
-**Transitorio TERCERO.**
-
-A partir del año 2000, las elecciones de Diputados y de Ayuntamientos, así como, cuando corresponda, la de Gobernador del Estado, se realizarán en la misma jornada electoral, el primer domingo de septiembre del año electoral respectivo. Para este efecto, se establecen las siguientes bases:
-
-I. Por única vez, y en relación con lo dispuesto por el artículo 51 de esta Constitución, los Diputados que integrarán la LVIII Legislatura del Estado durarán en su encargo dos años y dos meses, debiendo dicha Legislatura comenzar sus funciones el día 1º de octubre de 1998, para concluirlas el día 30 de noviembre del año 2000.
-
-Los Diputados que integrarán la LVIII Legislatura serán electos el domingo 2 de agosto de 1998, en la misma jornada electoral en que se realizarán elecciones de Gobernador del Estado para el período constitucional comprendido del día 1º de diciembre de 1998 al día 30 de noviembre del año 2004;
-
-II. Por única vez, y en relación con lo dispuesto por el artículo 51 de esta Constitución, los Diputados que integrarán la LIX Legislatura del Estado durarán en su encargo cuatro años, debiendo esta misma Legislatura comenzar sus funciones el día 1º de diciembre del año 2000, para concluirlas el día 30 de noviembre del año 2004. Al efecto, las elecciones se desarrollarán el domingo 3 de septiembre del año 2000;
-
-III. Por única vez, y en relación con lo dispuesto por el artículo 113 de esta Constitución, los Ayuntamientos cuyo período constitucional se inicia el día 1º de enero del año 2001 serán electos el domingo 3 de septiembre del año 2000 y durarán en su encargo cuatro años, concluyendo su período el día 31 de diciembre del año 2004, y
-
-IV. El domingo 5 de septiembre del año 2004 se elegirán en la misma jornada electoral Gobernador, Diputados y Ayuntamientos del Estado, que iniciarán sus funciones en las fechas establecidas en la presente Constitución.
-
-**Transitorio CUARTO.**
-
-En relación con lo dispuesto por el artículo 41 reformado de esta Constitución, el financiamiento público a los partidos políticos en los procesos electorales que tendrán lugar para la renovación de los Ayuntamientos del estado, en 1997, y para las elecciones de Gobernador y Diputados, en 1998, se sujetarán a lo siguiente:
-
-I. En el año electoral de 1997, el financiamiento público ordinario y extraordinario a los partidos políticos que tengan derecho a ello se calculará mediante la división entre doce del monto total anual que les corresponda conforme a las disposiciones del artículo mencionado, otorgando mensualmente a cada partido, a partir de abril, la cantidad resultante de dicha operación.
-
-La misma regla se seguirá para calcular y otorgar el financiamiento público que corresponda a los partidos que hubiesen obtenido su registro con fecha posterior a la última elección de Diputados o los que no hubieren alcanzado en la misma el dos por ciento de la votación total emitida en el estado; y,
-
-II. En el año electoral de 1998, se tomará como base para el cálculo del financiamiento público que corresponda a cada partido político el resultado de las elecciones de Ayuntamientos que se celebrarán en el año de 1997.
-
-G.O. 29 DE SEPTIEMBRE DE 1997.
-
-**Transitorio Primero.**
-
-Esta ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado, órgano del Gobierno del Estado.
-
-**Transitorio Segundo.**
-
-La LVII Legislatura del Estado mantendrá su periodo de sesiones ordinarias entre el 1º de octubre y el 31 de diciembre, prorrogable por treinta días, conforme a la Legislación en vigor al momento de su instalación.
-
-G.O. 10 DE MARZO DE 1998.
-
-**Transitorio Primero.**
-
-Se derogan todas las disposiciones que se opongan a la presente ley.
-
-**Transitorio Segundo.**
-
-La disposición contenida en el artículo 52 entrará en vigor a partir del 5 de noviembre del año 2000.
-
-**Transitorio Tercero.**
-
-La LVIII Legislatura del Estado que resulte electa el 2 de agosto de 1998, empezará su ejercicio constitucional el 1º. de octubre del propio año y lo concluirá el 4 de noviembre del año 2000. Por consiguiente, su primer período de sesiones ordinarias terminará el 31 de diciembre, pudiendo prorrogarlo por treinta días más. Su segundo período de sesiones ordinarias se llevará a cabo del 1º de junio al 15 de julio como máximo del año correspondiente.
-
-**Transitorio Cuarto.**
-
-En relación con lo dispuesto en la adición a la fracción XV del artículo 68, la Contaduría Mayor de Hacienda de la H. Legislatura del Estado empezará a funcionar en tiempo y forma una vez que entre en vigor la Ley Orgánica respectiva y su Reglamento Interior.
-
-**Transitorio Quinto.**
-
-La composición de la Diputación Permanente, en los términos del artículo 80 de esta reforma, se aplicará a partir de la LVIII Legislatura. La actual conservará la estructura anterior.
-
-**Transitorio Sexto.**
-
-La presente ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado, previo cumplimiento de lo establecido en el artículo 130 de la Constitución Política del Estado Libre y Soberano de Veracruz-Llave.
-
-G.O. 1 DE OCTUBRE DE 1998.
-
-**Artículo primero.**
-
-La presente ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
-
-**Artículo segundo.**
-
-Se derogan todas las disposiciones que se opongan al presente ordenamiento.
-
-G.O. 3 DE FEBRERO DE 2000.
-
-**Transitorio PRIMERO.**
-
-La presente Ley iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial del Estado.
-
-**Transitorio SEGUNDO.**
-
-A partir de la entrada en vigor de esta Ley y en tanto se modifica la legislación ordinaria, continuarán aplicándose las disposiciones legales vigentes, incluidas las relativas a las autoridades e instancias competentes, siempre que no se opongan a lo establecido en esta Ley.
-
-**Transitorio TERCERO.**
-
-Para los efectos de lo dispuesto en el anterior artículo transitorio, las actuales denominaciones de las instituciones y autoridades establecidas en las leyes del Estado, en términos de las atribuciones que les corresponden, se entenderán de acuerdo a lo previsto en esta Ley.
-
-**Transitorio CUARTO.**
-
-Las disposiciones contenidas en la fracción III del artículo 65 se aplicarán a partir del día uno de enero del año 2001.
-
-**Transitorio QUINTO.**
-
-La ley que regulará la iniciativa popular, el plebiscito y el referendo, así como la reglamentaria del Juicio de Protección a los Derechos Humanos, deberán expedirse en un plazo no mayor a 180 días naturales a partir del día siguiente al que entre en vigencia la presente Ley.
-
-**Transitorio SEXTO.**
-
-Se llevará a cabo la redistritación electoral del Estado, en el lapso de los tres meses posteriores a la entrega de los estudios técnicos realizados por la autoridad electoral, que tendrán como base los resultados del XII Censo General de Población y Vivienda.
-
-**Transitorio SÉPTIMO.**
-
-Dentro del plazo de 4 meses se expedirá el Código Electoral, que atenderá a los principios generales que en materia de representación política establecen la Constitución General de la República y esta Constitución.
+SÉPTIMO. Dentro del plazo de 4 meses se expedirá el Código Electoral, que atenderá a los principios generales que en materia de representación política establecen la Constitución General de la República y esta Constitución.
 
 Las disposiciones en materia electoral contenidas en la presente Ley entrarán en vigor al día siguiente a aquel en el que se tenga por concluido el proceso electoral del año 2000.
 
-G.O. 18 DE MARZO DE 2003.
+Manuel Bernal Rivera a favor, Carlos Brito Gómez a favor, Carlos Carballal Valero a favor, Valentín Casas Cortés a favor, Clemente Condado Mortera a favor, Alejandro Cossío Hernández en contra, Edmundo Cristóbal Cruz a favor, Abel Ignacio Cuevas Melo en contra, Pascual Abel Chávez Fernández a favor, Jesús de la Torre Sánchez a favor, Gabriel Miguel Domínguez Portilla a favor, Jorge José Elías Rodríguez a favor, Ezequiel Flores Rodríguez a favor, Manuel Jaime Garcés Veneroso a favor, Víctor Joaquín Garrido Cárdenas a favor, Guillermo Gerónimo Hernández a favor, Octavio Antonio Gil García a favor, Jesús González Arellano en contra, Nora Lucila Guerrero Córdoba a favor, Fidel Kuri Grajales a favor, Víctor Lara González a favor, Jaime Mantecón Rojo a favor, José Delfino Martínez Juárez a favor, Carlos Alberto Mejía Covarrubias en contra, Óscar Moncayo Quiroz a favor, Adolfo Mota Hernández a favor, Gloria Olivares Pérez en contra, Francisco Ríos Alarcón a favor, Flavino Ríos Alvarado a favor, María del Pilar Rodríguez Ibáñez a favor, Enrique Romero Aquino a favor, Trinidad San Román Vera a favor, Fernando Santamaría Prieto en contra, Guadalupe Sirgo Martínez a favor, Tomás Antonio Trueba Gracián en contra, Alberto Uscanga Escobar a favor, Orlando Uscanga Muñoz a favor, José Sergio Rodolfo Vaca Betancourt Bretón en contra, Hugo Vega Morales a favor, Juan Vergel Pacheco a favor, Eugenio Virgen Quintana a favor, Guillermo Zorrilla Fernández a favor.
 
-DECRETO No. 547 DE REFORMA CONSTITUCIONAL.
+Acajete a favor, Acatlán a favor, Acayucan a favor, Actopan a favor, Acula a favor, Acultzingo a favor, Agua Dulce a favor, Alpatláhuac a favor, Alto Lucero a favor, Altotonga a favor, Alvarado a favor, Amatitlán a favor, Amatlán de los Reyes a favor, Angel R. Cabada a favor, La Antigua en contra, Apazapan a favor, Aquila a favor, Astacinga a favor, Atlahuilco a favor, Atoyac a favor, Atzacan a favor, Atzalan a favor, Ayahualulco a favor, Banderilla a favor, Benito Juárez a favor, Boca del Río en contra, Calcahualco a favor, Camarón de Tejeda a favor, Camerino Z. Mendoza a favor, Carlos A. Carrillo a favor, Carrillo Puerto a favor, Castillo de Teayo a favor, Catemaco a favor, Cazones de Herrera a favor, Cerro Azul a favor, Citlaltépetl en contra, Coacoatzintla a favor, Coahuitlán a favor, Coatepec a favor, Coatzacoalcos en contra, Coatzintla a favor, Coetzala a favor, Colipa a favor, Comapa a favor, Córdoba en contra, Cosamaloapan a favor, Cosautlán de Carvajal a favor, Coscomatepec a favor, Cosoleacaque a favor, Cotaxtla a favor, Coxquihui a favor, Coyutla a favor, Cuichapa a favor, Cuitláhuac a favor, Chacaltianguis a favor, Chalma a favor, Chiconamel a favor, Chiconquiaco en contra, Chicontepec a favor, Chinameca a favor, Chinampa de Gorostiza a favor, Las Choapas a favor, Chocamán a favor, Chontla a favor, Chumatlán a favor, Emiliano Zapata a favor, Espinal a favor, Filomeno Mata a favor, Fortín a favor, Gutiérrez Zamora a favor, Hidalgotitlán a favor, El Higo a favor, Huatusco a favor, Huayacocotla a favor, Hueyapan de Ocampo a favor, Huiloapan de Cuauhtémoc a favor, Ignacio de la Llave a favor, Ilamatlán a favor, Isla a favor, Ixcatepec a favor, Ixhuacán de los Reyes a favor, Ixhuatlán de Madero a favor, Ixhuatlán del Café a favor, Ixhuatlán del Sureste a favor, Ixhuatlancillo a favor, lxmatlahuacan en contra, lxtaczoquitlán a favor, Jalacingo a favor, Jalcomulco a favor, Jáltipan a favor, Jamapa a favor, Jesús Carranza a favor, Jilotepec a favor, José Azueta a favor, Juan Rodríguez Clara en contra, Juchique de Ferrer a favor, Landero y Coss a favor, Lerdo de Tejada a favor, Magdalena a favor, Maltrata a favor, Manlio Fabio Altamirano a favor, Mariano Escobedo a favor, Martínez de la Torre a favor, Mecatlán a favor, Mecayapan a favor, Medellín a favor, Miahuatlán a favor, Las Minas a favor, Minatitlán a favor, Misantla a favor, Mixtla de Altamirano a favor, Moloacán a favor, Nanchital de Lázaro Cárdenas a favor, Naolinco a favor, Naranjal a favor, Naranjos-Amatlán en contra, Nautla a favor, Nogales a favor, Oluta a favor, Omealca a favor, Orizaba en contra, Otatitlán a favor, Oteapan a favor, Ozuluama a favor, Pajapan a favor, Pánuco a favor, Papantla a favor, Paso de Ovejas a favor, Paso del Macho a favor, La Perla a favor, Perote a favor, Platón Sánchez a favor, Playa Vicente en contra, Poza Rica de Hidalgo a favor, Pueblo Viejo a favor, Puente Nacional a favor, Rafael Delgado a favor, Rafael Lucio a favor, Los Reyes a favor, Río Blanco a favor, Saltabarranca a favor, San Andrés Tenejapan a favor, San Andrés Tuxtla a favor, San Juan Evangelista a favor, Santiago Tuxtla a favor, Sayula de Alemán a favor, Soconusco a favor, Sochiapa a favor, Soledad Atzompa a favor, Soledad de Doblado a favor, Soteapan a favor, Tamalín a favor, Tamiahua a favor, Tampico Alto a favor, Tancoco a favor, Tantima a favor, Tantoyuca en contra, Tatahuicapan de Juárez a favor, Tatatila a favor, Tecolutla a favor, Tehuipango a favor, Temapache a favor, Tempoal a favor, Tenampa a favor, Tenochtitlán a favor, Teocelo a favor, Tepatlaxco en contra, Tepetlán a favor, Tepetzintla a favor, Tequila a favor, Texcatepec a favor, Texhuacán a favor, Texistepec a favor, Tezonapa a favor, Tierra Blanca a favor, Tihuatlán a favor, Tlacojalpan a favor, Tlacolulan a favor, Tlacotalpan a favor, Tlacotepec de Mejía a favor, Tlachichilco a favor, Tlalixcoyan a favor, Tlaltetela a favor, Tlalnelhuayocan a favor, Tlapacoyan a favor, Tlaquilpa a favor, Tlilapan a favor, Tomatlán en contra, Tonayán a favor, Totutla en contra, Tres Valles a favor, Tuxpan a favor, Tuxtilla a favor, Úrsulo Galván a favor, Uxpanapa a favor, Vega de Alatorre a favor, Veracruz a favor, Las Vigas de Ramírez a favor, Villa Aldan favor, Xalapa en contra, Xico a favor, Xoxocotla a favor, Yanga a favor, Yecuatla a favor, Zacualpan a favor, Zaragoza a favor, Zentla a favor, Zongolica a favor, Zontecomatlán a favor, y Zozocolco de Hidalgo a favor.
 
-**Transitorio PRIMERO.**
+Dando un total de 194 ayuntamientos que emitieron su voto en sentido aprobatorio; de los cuales 185 hicieron llegar por escrito su voto y 9 que por no emitirlo en el término legal, se considera aprobatorio, y 16 ayuntamientos que emitieron su voto en contra.
 
-El presente Decreto iniciará su vigencia a los treinta días naturales siguientes al de su publicación, excepto en lo dispuesto por los artículos 1 y 45, que comenzarán su vigencia al día siguiente al de su publicación en la Gaceta Oficial del Estado.
+Dada en la sala de sesiones de la Diputación Permanente de la Honorable Quincuagésima Octava Legislatura del Estado Libre y Soberano de Veracruz-Llave; en la ciudad de Xalapa- Enríquez, Veracruz, a los dos días del mes de febrero del año dos mil. Carlos Brito Gómez, diputado presidente.- Rúbrica. FIavino Ríos Alvarado, diputado secretario.- Rúbrica.
 
-**Transitorio SEGUNDO.**
+Por tanto, en cumplimiento de lo dispuesto por los artículos 87, fracción I, y 131 de la Constitución Política del Estado Libre y Soberano de Veracruz-Llave, y para su debida publicación y observancia, expido el presente decreto en la residencia oficial del Poder Ejecutivo Estatal, en la ciudad de Xalapa-Enríquez, Veracruz, a los tres días del mes de febrero del año dos mil. Miguel Alemán Velazco, Gobernador del Estado.- Rúbrica. Nohemí Quirasco Hernández, Secretaria General de Gobierno.- Rúbrica.
 
-A partir del inicio de la entrada en vigor del presente Decreto, toda publicación oficial de la Constitución Local tendrá la denominación de "Constitución Política del Estado de Veracruz de Ignacio de la Llave".
+NOTA DEL EDITOR:
 
-**Transitorio TERCERO.**
+A CONTINUACIÓN SE CITAN EN ORDEN CRONOLÓGICO LOS DIVERSOS DECRETOS DE REFORMAS A LA CONSTITUCIÓN DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, A PARTIR DE SU REFORMA INTEGRAL DEL AÑO 2000; PRESENTADOS EN FICHAS DONDE SE INDICA EL NÚMERO DE DECRETO, LA FECHA DE SU PUBLICACIÓN EN LA GACETA OFICIAL, EL SENTIDO DEL DECRETO, LOS ARTÍCULOS TRANSITORIOS DEL MISMO, NOTAS (CUANDO ASÍ PROCEDA) Y A PARTIR DEL AÑO 2010 EL LINK A LA VERSIÓN ELECTRÓNICA DE LA GACETA OFICIAL DEL ESTADO EN LA CUAL SE PUBLICÓ EL DECRETO CORRESPONDIENTE.
 
-En todas las leyes, decretos, códigos u ordenamientos estatales de observancia general que se expidan, promulguen o publiquen con posterioridad al inicio de la vigencia del presente Decreto de Reforma Constitucional, se añadirá la expresión: "...Estado de Veracruz de Ignacio de la Llave".
+EN TÉRMINOS DE LO DISPUESTO POR LOS ARTÍCULOS 2 Y 6 DE LA LEY DE LA GACETA OFICIAL DEL GOBIERNO DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE Y 2º DEL CÓDIGO CIVIL DEL ESTADO DE VERACRUZ, LA VERSIÓN DE ESTA CONSTITUCIÓN NO REPRESENTA UNA VERSIÓN OFICIAL CON VALIDEZ, CONTENIDO, NI EFECTOS JURÍDICOS, YA QUE LA ÚNICA VERSIÓN VÁLIDA PARA ESOS EFECTOS DE DERECHO, ES LA VERSIÓN DE DICHA CONSTITUCIÓN Y SUS DECRETOS DE MODIFICACIÓN PUBLICADOS EN LA GACETA OFICIAL DEL ESTADO.
 
-**Transitorio CUARTO.**
+Cabe señalar que la enumeración de la reforma que se presenta en la columna izquierda de cada ficha, solo tiene efectos didácticos para una mejor apreciación del número de modificaciones a la Constitución del Estado, a partir de su reforma integral del año 2000.
 
-Para los efectos constitucionales y legales procedentes, todas las leyes, decretos, códigos u ordenamientos estatales de observancia general, vigentes al momento de la entrada en vigor del presente Decreto y que en su denominación contengan la expresión "...Estado de Veracruz-Llave", se entenderán referidas al "...Estado de Veracruz de Ignacio de la Llave".
+DECRETOS
 
-**Transitorio QUINTO.**
+DECRETO 547 G.O. 18 DE MARZO DE 2003
 
-Los poderes del Estado, los organismos autónomos, los ayuntamientos y las entidades de su administración pública que a la entrada en vigor del presente Decreto contaren con recursos materiales y técnicos con la leyenda "...del Estado Libre y Soberano de Veracruz-Llave", agotarán su existencia antes de ordenar su reabastecimiento.
+Reforma SE REFORMAN LOS ARTÍCULOS 1; 10, ÚLTIMO PÁRRAFO; 17, PÁRRAFO QUINTO, número INCISO A); 33 FRACCIONES XXIII; 35 PÁRRAFO PRIMERO, 38, 45; 49; FRACCIÓN II; 56, FRACCIÓN XI; 66, PÁRRAFO SEGUNDO; 67, FRACCIÓN III, INCISO B); 69, 1 FRACCIÓN IV; Y 84, PÁRRAFO TERCERO Y CUARTO; SE ADICIONA CON UN INCISO C) LA FRACCIÓN I DEL ÁRTICULO 26 Y SE DEROGA EL INCISO A) DE LA FRACCIÓN II DEL MISMO ARTÍCULO, TODOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ LLAVE.
 
-**Transitorio SEXTO.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+PRIMERO. El presente Decreto iniciará su vigencia a los treinta días naturales siguientes al de su publicación, excepto en lo dispuesto por los artículos 1 y 45, que comenzarán su vigencia al día siguiente al de su publicación en la Gaceta Oficial del Estado.
 
-**Transitorio SÉPTIMO.**
+SEGUNDO. A partir del inicio de la entrada en vigor del presente Decreto, toda publicación oficial de la Constitución Local tendrá la denominación de “Constitución Política del Estado de Veracruz de Ignacio de la Llave”.
 
-El Congreso del Estado, dentro de los seis meses siguientes a la entrada en vigor de este Decreto, adecuará las leyes relativas al contenido del mismo.
+TERCERO. En todas las leyes, decretos, códigos u ordenamientos estatales de observancia general que se expidan, promulguen o publiquen con posterioridad al inicio de la vigencia del presente Decreto de Reforma Constitucional, se añadirá la expresión: “. . . Estado de Veracruz de Ignacio de la Llave”.
 
-**Transitorio OCTAVO.**
+CUARTO. Para los efectos constitucionales y legales procedentes, todas las leyes, decretos, códigos u ordenamientos estatales de observancia general, vigentes al momento de la entrada en vigor del presente Decreto y que en su denominación contengan la expresión “... Estado de Veracruz – Llave”, se entenderán referidas al “... Estado de Veracruz de Ignacio de la Llave”.
 
-Publíquese en la Gaceta Oficial, órgano del Gobierno del Estado.
+QUINTO. Los poderes del Estado, los organismos autónomos, los ayuntamientos y las entidades de su administración pública que a la entrada en vigor del presente Decreto contaren con recursos materiales y técnicos con la leyenda “. . . del Estado Libre y Soberano de Veracruz-Llave”, agotarán su existencia antes de ordenar su reabastecimiento.
 
-G.O. 18 DE MARZO DE 2003.
+SEXTO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-DECRETO No. 548 DE REFORMA CONSTITUCIONAL.
+SÉPTIMO. El Congreso del Estado, dentro de los seis meses siguientes a la entrada en vigor de este Decreto, adecuará las leyes relativas al contenido del mismo.
 
-**Transitorio PRIMERO.**
+OCTAVO. Publíquese en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+DECRETO:
 
-**Transitorio SEGUNDO.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2003-
 
-Publíquese en la Gaceta Oficial, órgano del Gobierno del Estado.
+55%20Martes%2018.pdf&anio=2003&mes=3
 
-G.O. 18 DE MARZO DE 2003.
+DECRETO 548 G.O. 18 DE MARZO DE 2003
 
-DECRETO No. 549 DE REFORMA CONSTITUCIONAL.
+*Reforma número SE REFORMAN LOS ARTÍCULOS 43, FRACCIÓN VII, Y 68 PÁRRAFO SEGUNDO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ LLAVE.*
 
-**Transitorio ÚNICO.**
+2
 
-La presente resolución entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+**TRANSITORIOS**
 
-G.O. 17 DE OCTUBRE DE 2005.
+PRIMERO. El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-**Transitorio Primero.**
+SEGUNDO. Publíquese en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
+DECRETO:
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2003-
 
-Las reformas a las Leyes complementarias iniciarán su vigencia en la misma fecha que las reformas a la Constitución.
+55%20Martes%2018.pdf&anio=2003&mes=3
 
-G.O. 22 DE DICIEMBRE DE 2006.
+DECRETO 549 G.O. 18 DE MARZO DE 2003
 
-DECRETO No. 602 DE REFORMA CONSTITUCIONAL.
+*Reforma número SE REFORMA EL ARTÍCULO 40, PÁRRAFO SEGUNDO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ LLAVE.*
 
-**Transitorio Primero.**
+3
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
+**TRANSITORIOS**
 
-**Transitorio Segundo.**
+ÚNICO. La presente resolución entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2003-
 
-G.O. 22 DE DICIEMBRE DE 2006.
+55%20Martes%2018.pdf&anio=2003&mes=3
 
-DECRETO No. 603 DE REFORMA CONSTITUCIONAL.
+DECRETO 246 G.O. 17 DE OCTUBRE DE 2005
 
-(F. DE E., G.O. 9 DE FEBRERO DE 2007) (F. DE E., G.O. 26 DE FEBRERO DE 2007)
+SE REFORMAN LOS ARTÍCULOS 26, FRACCIÓN I INCISO A) Y 49 FRACCIÓN VI DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.
 
-**Transitorio Primero.**
+**TRANSITORIOS**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
+Primero. El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
 
-**Transitorio Segundo.**
+Segundo. Las reformas a las Leyes complementarias iniciarán su vigencia en al misma fecha que las reformas a la Constitución.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tercero. Publíquese en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-G.O. 22 DE DICIEMBRE DE 2006.
+DECRETO:
 
-DECRETO No. 604 DE REFORMA CONSTITUCIONAL.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2005-
 
-**Transitorio Primero.**
+187%20Lunes%2017.pdf&anio=2005&mes=10
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
+DECRETO 602 G.O. 22 DE DICIEMBRE DE 2006
 
-**Transitorio Segundo.**
+*Reforma número SE ADICIONAN UN TERCERO Y CUARTO PÁRRAFOS AL ARTÍCULO 5, Y SE CORRE LOS ACTUALES PÁRRAFOS TERCERO Y CUARTO QUE PASARÁN A SER QUINTO Y 5 SEXTO DE DICHO ARTÍCULO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-Se derogan las disposiciones que se opongan al presente decreto.
+**TRANSITORIOS**
 
-G.O. 29 DE ENERO DE 2007.
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
 
-DECRETO No. 838 DE REFORMA CONSTITUCIONAL.
+Segundo.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Primero.**
+DECRETO:
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2006-
 
-**Transitorio Segundo.**
+305%20Viernes%2022%20Ext.pdf&anio=2006&mes=12
 
-Se derogan las disposiciones que se opongan al presente decreto.
+DECRETO 603 G.O. 22 DE DICIEMBRE DE 2006
 
-G.O. 29 DE ENERO DE 2007.
+*Reforma número SE ADICIONA UN TERCER PARRAFO AL ARTÍCULO 19, CON EL CORRIMIENTO DE LOS PÁRRAFOS SUBSECUENTES, Y SE REFORMA EL INCISO B), DE LA FRACCIÓN 6 I DEL ARTÍCULO 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-DECRETO No. 839 DE REFORMA CONSTITUCIONAL.
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
 
-Este decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial.
+Segundo.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2006-
 
-Por única vez, para el primer período de ejercicio, un consejero será nombrado por dos años, otro por cuatro años y el tercero por seis años, todos improrrogables. El consejero que sea nombrado para el período de dos años, presidirá inicialmente el Organismo, posteriormente el de cuatro años, y enseguida el de seis años.
+305%20Viernes%2022%20Ext.pdf&anio=2006&mes=12
 
-G.O. 29 DE ENERO DE 2007.
+*NOTA: CON FECHAS 9 DE FEBRERO DE 2007, SE PUBLICO EN LA GACETA OFICIAL DEL ESTADO, FE DE ERRATAS AL DECRETO 603.*
 
-DECRETO No. 840 DE REFORMA CONSTITUCIONAL.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-**Transitorio Primero.**
+44%20Viernes%2009%20Ext.pdf&anio=2007&mes=2
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado
+DECRETO 604 G.O. 22 DE DICIEMBRE DE 2006
 
-**Transitorio Segundo.**
+*Reforma número SE REFORMA EL ARTÍCULO 33 FRACCIÓN XVI INCISO C) DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ 7*
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+**TRANSITORIOS**
 
-G.O. 21 DE MARZO DE 2007.
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
 
-**Transitorio Primero.**
+Segundo.- Se derogan todas las disposiciones que se opongan al presente Decreto. DECRETO:https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2006-
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano de gobierno del estado.
+305%20Viernes%2022%20Ext.pdf&anio=2006&mes=12
 
-**Transitorio Segundo.**
+DECRETO 838 G.O. 29 DE ENERO DE 2007
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+*Reforma número SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 10 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-G.O. 14 DE OCTUBRE DE 2008.
+8
 
-DECRETO NÚMERO 292, POR EL QUE SE REFORMA LA FRACCIÓN XXI DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Segundo. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-**Transitorio Segundo.**
+DECRETO:
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-G.O. 14 DE OCTUBRE DE 2008.
+31%20Lunes%2029%20Ext.pdf&anio=2007&mes=1
 
-DECRETO NÚMERO 293, POR EL QUE REFORMAN LAS FRACCIONES I Y III DEL ARTÍCULO 22 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+DECRETO 839 G.O. 29 DE ENERO DE 2007
 
-**Artículo primero.**
+*Reforma SE ADICIONA UN PÁRRAFO AL ARTÍCULO 6, SE REFORMA EL ARTÍCULO 33 número FRACCIÓN XIX, SE ADICIONA LA FRACIÓN IV AL ARTÍCULO 67, SE ADICIONA EL CUARTO PÁRRAFO AL ARTÍCULO 72 Y SE REFORMA EL PRIMER PÁRRAFO DE LOS 9 ARTÍCULOS 77 Y 78 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+**TRANSITORIOS**
 
-**Artículo segundo.**
+Primero. Este decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Por única vez, para el primer periodo de ejercicio, un consejero será nombrado por dos años, otro por cuatro años y el tercero por seis años, todos improrrogables. El consejero que sea nombrado para el período de dos años, presidirá inicialmente el Organismo, posteriormente el de cuatro años, y enseguida el de seis años.
 
-G.O. 14 DE NOVIEMBRE DE 2008.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-**Transitorio Primero.**
+31%20Lunes%2029%20Ext.pdf&anio=2007&mes=1
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+DECRETO 840 G.O. 29 DE ENERO DE 2007
 
-**Transitorio Segundo.**
+SE REFORMA EL ARTÍCULO 4 Y SE ADICIONA UN PÁRRAFO SEGUNDO AL ARTÍCULO 6 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+**TRANSITORIOS**
 
-G.O. 24 DE JUNIO DE 2009.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
 
-DECRETO No. 555, POR EL QUE SE REFORMAN LOS ARTÍCULOS 55, 57, 59 Y 66 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+Segundo. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-**Transitorio PRIMERO.**
+DECRETO:
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-**Transitorio SEGUNDO.**
+31%20Lunes%2029%20Ext.pdf&anio=2007&mes=1
 
-El Titular del Poder Ejecutivo, el Pleno del Tribunal Superior de Justicia y el H. Congreso del Estado promoverán y efectuarán las adecuaciones que correspondan en las leyes secundarias, en un plazo máximo de cuarenta y cinco días naturales, contados a partir del inicio de la vigencia del presente Decreto.
+DECRETO 863 G.O. 21 DE MARZO DE 2007
 
-**Transitorio TERCERO.**
+*Reforma número SE REFORMA EL INCISO A) DE LA FRACCIÓN XV DEL ARTÍCULO 33 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+11
 
-**Transitorio CUARTO.**
+**TRANSITORIOS**
 
-En tanto se realizan las reformas legales conducentes, cuando se haga referencia a la Sala Electoral del Tribunal Superior de Justicia del Estado en el Código Electoral para el Estado de Veracruz de Ignacio de la Llave o cualquier otro ordenamiento estatal, deberá entenderse que se alude al Tribunal Electoral del Poder Judicial del Estado.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano de gobierno del estado.
 
-**Transitorio QUINTO.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Dentro de un plazo de treinta días, contados a partir de la publicación del presente Decreto, a propuesta del Tribunal Superior de Justicia, el Honorable Congreso del Estado designará a los Magistrados que integrarán el Tribunal Electoral del Poder Judicial del Estado, los que por corresponder a una etapa de adecuación de estructuras jurisdiccionales, deberán tener ya previamente la condición de Magistrados del citado Poder, con antecedentes en materia electoral.
+DECRETO:
 
-**Transitorio SEXTO.**
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2007-
 
-El Poder Judicial del Estado y la Secretaría de Finanzas y Planeación del Gobierno del Estado propondrán las adecuaciones al presupuesto que correspondan, en atención a los cambios orgánicos que conlleva el presente Decreto, en la estructura del Poder Judicial, sin que por el ejercicio fiscal en curso se incrementen las partidas originalmente asignadas a la Sala Electoral, las que corresponderá ejercer al Tribunal Electoral del Poder Judicial del Estado.
+84%20Miercoles%2021%20Ext.pdf&anio=2007&mes=3
 
-G.O. 24 DE JUNIO DE 2009.
+DECRETO 292 G.O. 14 DE OCTUBRE DE 2008
 
-DECRETO No. 556, POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 26, 33 Y 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+*Reforma número SE REFORMA LA FRACCIÓN XXI DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ 12*
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-**Transitorio SEGUNDO.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan las disposiciones que se opongan al presente decreto.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2008- 0339%20Martes%2014%C2%A0TOMO%C2%A0I%C2%A0Ext.pdf&anio=2008&mes=10
 
-G.O. 23 DE SEPTIEMBRE DE 2010.
+DECRETO 293 G.O. 14 DE OCTUBRE DE 2008
 
-**Transitorio Primero.**
+SE REFORMAN LAS FRACCIONES I Y III DEL ARTÍCULO 22 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+**TRANSITORIOS**
 
-**Transitorio Segundo.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 7 DE OCTUBRE DE 2010.
+DECRETO:
 
-DECRETO NÚMERO 861, SE REFORMAN LOS PÁRRAFOS PRIMERO Y SEGUNDO, Y SE ADICIONA UN PÁRRAFO QUINTO, AL ARTÍCULO 84 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2008- 0339%20Martes%2014%C2%A0TOMO%C2%A0I%C2%A0Ext.pdf&anio=2008&mes=10
 
-**Transitorio Primero.**
+DECRETO 298 G.O.14 DE NOVIEMBRE DE 2008
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Reforma número SE REFORMAN LOS ARTÍCULOS 6 PÁRRAFO TERCERO, 19, 33 FRACCIÓN XVIII, 46,67, FRACCIÓN I, INCISOS B), C) Y D), 77 PÁRRAFO PRIMERO; Y SE ADICIONAN 14 UN PÁRRAFO TERCERO AL ARTÍCULO 18, UNA FRACCIÓN VIII BIS AL ARTÍCULO 41, DOS PÁRRAFOS AL ARTÍCULO 66, QUE SERÁN CUARTO Y QUINTO, CON EL CORRIMIENTO DE LOS ACTUALES PARA SER SEXTO Y SÉPTIMO, UN INCISO E) A LA FRACCIÓN I, DEL ARTÍCULO 67 Y TES PÁRRAFOS AL ARTÍCULO 79, QUE SERÁN PRIMERO, SEGUNDO Y TERCERO, CON EL CORRIMIENTO DE LOS ACTUALES PARA SER CUARTO, QUINTO Y SEXTO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ
 
-**Transitorio Segundo.**
+**TRANSITORIOS**
 
-Dentro de los sesenta días naturales siguientes a la entrada en vigor del presente Decreto, el Congreso del Estado expedirá la ley reglamentaria correspondiente; en tanto ello no ocurra, continuará aplicándose, en lo que no se oponga a este Decreto, la Ley Número 556 Reglamentaria del Artículo 84 de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, en Materia de Reformas Constitucionales Parciales, publicada en la Gaceta Oficial del estado el 12 de julio de 2006.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-**Transitorio Tercero.**
+Segundo. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-Los proyectos de reformas constitucionales que, al entrar en vigor el presente Decreto, aún no estén aprobados por el Congreso del Estado en un segundo período de sesiones ordinarias o, en su caso, por los ayuntamientos, dentro del plazo constitucional correspondiente, se tramitarán y concluirán conforme a las disposiciones vigentes al momento de la primera aprobación por parte del Congreso.
+DECRETO:
 
-G.O. 7 DE OCTUBRE DE 2010.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2008- 0378%20Viernes%2014%C2%A0TOMO%C2%A0I%C2%A0Ext.pdf&anio=2008&mes=11
 
-DECRETO NÚMERO 862, POR EL QUE SE REFORMAN LA FRACCIÓN IV DEL ARTÍCULO 71 Y EL PÁRRAFO PRIMERO DEL ARTÍCULO 82; Y SE ADICIONAN DOS PÁRRAFOS, SEGUNDO Y TERCERO, A LA FRACCIÓN XXVIII DEL ARTÍCULO 33, RECORRIÉNDOSE EN SU ORDEN LOS ACTUALES SEGUNDO Y TERCERO; Y LOS PÁRRAFOS SEGUNDO Y TERCERO, ESTE ÚLTIMO CON CINCO FRACCIONES, AL ARTÍCULO 82, RECORRIÉNDOSE EN SU ORDEN LOS ACTUALES SEGUNDO Y TERCERO, DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE.
+ACCION DE INCONSTITUCIONALIDAD 30 DE OCTUBRE DE 2026
 
-**Transitorio Primero.**
+Nota de editor:
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+El Congreso del Estado de Veracruz fue notificado de la invalidez de la presente Ley, el día 30 de octubre del 2026:
 
-**Transitorio Segundo.**
+El Tribunal Pleno, en sesión pública ordinaria celebrada el veintisiete de octubre de dos mil veintiséis, resolvió la acción de inconstitucionalidad 69/2021, promovida por la Comisión Nacional de los Derechos Humanos, en los términos siguientes:
 
-Se derogan todas las disposiciones que contravengan el presente Decreto.
+“PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad.
 
-**Transitorio Tercero.**
+SEGUNDO. Se declara la invalidez total de la Ley 841 de Comunicación Social para el Estado de Veracruz de Ignacio de la Llave, publicada en la Gaceta oficial local el 15 de marzo de 2021.
 
-Las remuneraciones que en el actual ejercicio sean superiores a la máxima establecida en el presente Decreto, deberán ser ajustadas o disminuidas en los presupuestos de egresos correspondientes al ejercicio fiscal del año siguiente a aquel en que haya entrado en vigor este Decreto.
+TERCERO. Se declara la invalidez, por extensión, del artículo 79 párrafo segundo, de la constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, en los términos apartado VIII de esta resolución.
 
-**Transitorio Cuarto.**
+CUARTO. Las declaratorias de invalidez decretadas surtirán sus efectos a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Veracruz de Ignacio de la Llave.
 
-A partir del ejercicio fiscal del año siguiente a aquel en que haya entrado en vigor el presente Decreto, las percepciones de los magistrados y jueces del Poder Judicial del Estado, que actualmente estén en funciones, se sujetarán a lo siguiente:
+QUINTO. Publíquese esta resolución en el Diario Oficial de la Federación, en la Gaceta oficial del Estado de Veracruz de Ignacio de la Llave, así como en el Semanario Judicial de la Federación y su Gaceta.”
+
+https://www2.scjn.gob.mx/ConsultasTematica/detalle/282011
+
+DECRETO 555 G.O. 24 DE JUNIO DE 2009
+
+*Reforma número SE REFORMAN LOS ARTÍCULOS 55, 57, EN SU PÁRRAFO TERCERO, 59 EN SU PÁRRAFO PRIMERO Y 66 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE 15 VERACRUZ.*
+
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+
+SEGUNDO. El Titular del Poder Ejecutivo, el Pleno del Tribunal Superior de Justicia y el H. Congreso del Estado, promoverán y efectuarán las adecuaciones que correspondan en las leyes secundarias, en un plazo máximo de cuarenta y cinco días naturales, contados a partir del inicio de la vigencia del presente Decreto.
+
+TERCERO. Se derogan todas las disposiciones que se opongan a este Decreto.
+
+CUARTO. En tanto se realizan las reformas legales conducentes, cuando se haga referencia a la Sala Electoral del Tribunal de Justicia del Estado en el Código Electoral para el Estado de Veracruz de Ignacio de la Llave o cualquier otro ordenamiento estatal, deberá entenderse que se alude al Tribunal Electoral del Poder Judicial del Estado.
+
+QUINTO. Dentro de un plazo de treinta días, contados a partir de la publicación del presente Decreto, a propuesta del Tribunal Superior de Justicia, el Honorable Congreso del Estado designará a los Magistrados que integrarán el Tribunal Electoral del Poder Judicial del Estado, los que por corresponder a una etapa de adecuación de estructuras jurisdiccionales, deberán tener ya previamente la condición de Magistrados del citado Poder, con antecedentes en material electoral.
+
+SEXTO. El Poder Judicial del Estado y la Secretaría de Finanzas y Planeación del Gobierno del Estado propondrá las adecuaciones al presupuesto que correspondan, en atención a los cambios orgánicos que conlleva el presente Decreto, e la estructura del Poder Judicial, sin que por el ejercicio fiscal en curso se incrementen las partidas originales asignadas a la Sala Electoral, o las que corresponderá ejercer al Tribunal Electoral del Poder Judicial del Estado.
+
+DECRETO: https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2009-
+
+201%20Miercoles%2024%20Ext.pdf&anio=2009&mes=6
+
+DECRETO 556 G.O. 24 DE JUNIO DE 2009
+
+SE REFORMA EL INCISO C), FRACCIÓN I, DEL ARTÍCULO 26, LA FRACCIÓN VI DEL ARTÍCULO 33, ASÍ COMO EL PÁRRAFO PRIMERO Y LA FRACIÓN III DEL ARTÍCULO 16 67; SE ADICIONA EL INCISO A), FRACCIÓN II, DEL ARTÍCULO 26 TODOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ
+
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.
+
+DECRETO: https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2009-
+
+201%20Miercoles%2024%20Ext.pdf&anio=2009&mes=6
+
+DECRETO 860 G.O. 23 DE SEPTIEMBRE DE 2010
+
+*Reforma número SE REFORMA EL ARTÍCULO 33, FRACCIÓN XV, INCISO C) DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
+
+17
+
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+DECRETO:
+
+https://editoraveracruz.gob.mx/gacetas/2010/09/Gac2010-302%20Jueves%2023%20Ext.pdf
+
+DECRETO 861 G.O. 7 DE OCTUBRE DE 2010
+
+*Reforma número SE REFORMAN LOS PÁRRAFOS PRIMERO Y SEGUNDO, Y SE ADICIONA UN PÁRRAFO QUINTO, AL ARTÍCULO 84 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO 18 DE VERACRUZ.*
+
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+
+Segundo. Dentro de los sesenta días naturales siguientes a la entrada en vigor del presente Decreto, el Congreso del Estado expedirá la ley reglamentaria correspondiente; en tanto ello no ocurra, continuará aplicándose, en lo que no se oponga a este Decreto, la Ley Número 556 Reglamentaria del Artículo 84 de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, en Materia de Reformas Constitucionales Parciales, publicada en la Gaceta Oficial del estado el 12 de julio de 2006.
+
+Tercero. Los proyectos de reformas constitucionales que, al entrar en vigor el presente Decreto, aún no estén aprobados por el Congreso del Estado en un segundo período de sesiones ordinarias o, en su caso, por los ayuntamientos, dentro del plazo constitucional correspondiente, se tramitarán y concluirán conforme a las disposiciones vigentes al momento de la primera aprobación por parte del Congreso.
+
+http://www.editoraveracruz.gob.mx/gacetas/2010/10/Gac2010-318.pdf
+
+DECRETO 862 G.O. 7 DE OCTUBRE DE 2010
+
+SE REFORMAN LA FRACCIÓN IV DEL ARTÍCULO 71 Y EL PÁRRAFO PRIMERO DEL ARTÍCULO 82; Y SE ADICIONAN DOS PÁRRAFOS, SEGUNDO Y TERCERO, A LA 19 FRACCIÓN XXVIII DEL ARTÍCULO 33, RECORRIÉNDOSE EN SU ORDEN LOS ACTUALES SEGUNDO Y TERCERO; Y LOS PÁRRAFOS SEGUNDO Y TERCERO, ESTE ÚLTIMO CON CINCO FRACCIONES, AL ARTÍCULO 82, RECORRIÉNDOSE EN SU ORDEN LOS ACTUALES, SEGUNDO Y TERCERO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.
+
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+
+Segundo. Se derogan todas las disposiciones que contravengan el presente Decreto.
+
+Tercero. Las remuneraciones que en el actual ejercicio sean superiores a la máxima establecida en el presente Decreto, deberán ser ajustadas o disminuidas en los presupuestos de egresos correspondientes al ejercicio fiscal del año siguiente a aquel en que haya entrado en vigor este Decreto.
+
+Cuarto. A partir del ejercicio fiscal del año siguiente a aquel en que haya entrado en vigor el presente Decreto, las percepciones de los magistrados y jueces del Poder Judicial del Estado, que actualmente estén en funciones, se sujetarán a lo siguiente:
 
 a) Las retribuciones nominales señaladas en los presupuestos vigentes superiores al monto máximo previsto en la base II del artículo 82 de la Constitución Política del Estado, se mantendrán durante el tiempo de su encargo.
 
 b) Las remuneraciones adicionales a las nominales, tales como gratificaciones, premios, recompensas, bonos, estímulos, comisiones, compensaciones, o cualquier remuneración en dinero o especie, sólo se podrán mantener en la medida en que la remuneración total no exceda los máximos establecidos en las bases II y III del artículo 82 de la Constitución Política del Estado.
 
-c) Los incrementos a las retribuciones nominales o adicionales sólo podrán realizarse si la remuneración total no excede los montos máximos antes referidos.
+c) Los incrementos a las retribuciones nominales o adicionales solo podrán realizarse si la remuneración total no excede los montos máximos antes referidos.
 
-**Transitorio Quinto.**
+Quinto. El Congreso del Estado deberá expedir o adecuar la legislación, de conformidad con los términos del presente Decreto, dentro de un plazo de sesenta días naturales siguientes a su entrada en vigor.
 
-El Congreso del Estado deberá expedir o adecuar la legislación, de conformidad con los términos del presente Decreto, dentro de un plazo de sesenta días naturales siguientes a su entrada en vigor.
+Sexto. El Congreso del Estado deberá tipificar y sancionar penal y administrativamente las conductas de los servidores públicos cuya finalidad sea eludir lo dispuesto en el presente Decreto, dentro de un plazo de sesenta días naturales siguientes a su entrada en vigor.
 
-**Transitorio Sexto.**
+DECRETO:
 
-El Congreso del Estado deberá tipificar y sancionar penal y administrativamente las conductas de los servidores públicos cuya finalidad sea eludir lo dispuesto en el presente Decreto, dentro de un plazo de sesenta días naturales siguientes a su entrada en vigor.
+http://www.editoraveracruz.gob.mx/gacetas/2010/10/Gac2010-318.pdf
 
-G.O. 11 DE MAYO DE 2011.
+DECRETO 246 G.O. 11 DE MAYO DE 2011
 
-**Artículo Primero.**
+*Reforma número SE ADICIONAN CUATRO PÁRRAFOS AL ARTÍCULO 4 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ, QUE SERÁN EL TERCERO, CUARTO, 20 QUINTO Y SEXTO CON EL CORRIMIENTO DE LOS PÁRRAFOS SUBSECUENTES.*
 
-El presente Decreto iniciará su vigencia veinticuatro meses después de su publicación en la Gaceta Oficial del estado.
+**TRANSITORIOS**
 
-**Artículo Segundo.**
+Artículo Primero. El presente Decreto iniciará su vigencia veinticuatro meses después de su publicación en la Gaceta Oficial del estado.
 
-El Poder Legislativo del Estado deberá aprobar subsecuentemente las modificaciones, adiciones y derogaciones de los ordenamientos que contravengan el texto constitucional ya reformado, así como emitir la legislación procesal y orgánica acorde con las nuevas disposiciones federales y de la presente Constitución, referentes al procedimiento acusatorio oral, sin que exceda del término previsto en el artículo segundo transitorio del decreto de reforma constitucional federal en materia penal, publicado en el Diario Oficial de la Federación el 18 de junio del 2008. Asimismo, deberá destinar los recursos necesarios para la reforma del sistema de justicia penal del Estado.
+Artículo Segundo. El Poder Legislativo del Estado deberá aprobar subsecuentemente las modificaciones, adiciones y derogaciones de los ordenamientos que contravengan el texto constitucional ya reformado, así como emitir la legislación procesal y orgánica acorde con las nuevas disposiciones federales y de la presente Constitución, referentes al procedimiento acusatorio oral, sin que exceda del término previsto en el artículo segundo transitorio del decreto de reforma constitucional federal en materia penal, publicado en el Diario Oficial de la Federación el 18 de junio del 2008. Asimismo, deberá destinar los recursos necesarios para la reforma del sistema de justicia penal del Estado.
 
-**Artículo Tercero.**
+Artículo Tercero. Los procedimientos penales iniciados con anterioridad a la entrada en vigor del sistema penal acusatorio-oral en Veracruz de Ignacio de la Llave, serán concluidos conforme a las disposiciones vigentes con anterioridad a dicho acto.
 
-Los procedimientos penales iniciados con anterioridad a la entrada en vigor del sistema penal acusatorio-oral en Veracruz de Ignacio de la Llave, serán concluidos conforme a las disposiciones vigentes con anterioridad a dicho acto.
+Artículo Cuarto. En caso de existir duda o contradicción fundada sobre la constitucionalidad de una norma o acto de autoridad relacionado con el presente decreto, se solventará en el siguiente orden de prelación: recurriendo a la interpretación auténtica de la Constitución del Estado en términos del artículo 33 fracción II de la misma y, si eventualmente persistiere la controversia o sus efectos, ésta se resolverá por la Sala Constitucional del Tribunal Superior de Justicia del Poder Judicial del Estado, siempre que se den los supuestos señalados en el artículo 64 de la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
 
-**Artículo Cuarto.**
+DECRETO:
 
-En caso de existir duda o contradicción fundada sobre la constitucionalidad de una norma o acto de autoridad relacionado con el presente decreto, se solventará en el siguiente orden de prelación: recurriendo a la interpretación auténtica de la Constitución del Estado en términos del artículo 33 fracción II de la misma y, si eventualmente persistiere la controversia o sus efectos, ésta se resolverá por la Sala Constitucional del Tribunal Superior de Justicia del Poder Judicial del Estado, siempre que se den los supuestos señalados en el artículo 64 de la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave.
+http://www.editoraveracruz.gob.mx/gacetas/2011/05/Gac2011-140%20%20Miercoles%2011%20Ext.pdf
 
-G.O. 18 DE MAYO DE 2011.
+DECRETO 255 G.O. 18 DE MAYO DE 2011
 
-**Transitorio Único.**
+*Reforma número SE REFORMAN LOS ARTÍCULOS 53 PÁRRAFO SEGUNDO Y 62 PÁRRAFO PRIMERO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+21
 
-G.O. 20 DE MAYO DE 2011.
+TRANSITORIOS Único. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-**Transitorio Primero.**
+DECRETO:
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+http://www.editoraveracruz.gob.mx/gacetas/2011/05/Gac2011-150%20Miercoles%2018%20Ext.pdf
 
-**Transitorio Segundo.**
+DECRETO 256 G.O. 20 DE MAYO DE 2011
 
-Se derogan todas las disposiciones permanentes o transitorias que contravengan el presente Decreto.
+*Reforma número SE REFORMA Y ADICIONA EL ARTÍCULO 82 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-**Transitorio Tercero.**
+22
 
-El Congreso del Estado deberá expedir o adecuar la legislación, de conformidad con los términos del presente Decreto, a más tardar durante el segundo período ordinario de sesiones posterior a la entrada en vigor de la presente reforma.
+TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-G.O. 10 DE NOVIEMBRE DE 2011.
+Segundo. Se derogan todas las disposiciones permanentes o transitorias que contravengan el presente Decreto.
 
-**Artículo primero.**
+Tercero. El Congreso del Estado deberá expedir o adecuar la legislación de conformidad con los términos del presente Decreto, a más tardar durante el segundo período ordinario de sesiones posterior a la entrada en vigor de la presente reforma.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+DECRETO:
 
-**Artículo segundo.**
+http://www.editoraveracruz.gob.mx/gacetas/2011/05/Gac2011-153%20Viernes%2020%20Ext.pdf
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 310 G.O. 10 DE NOVIEMBRE DE 2011
 
-G.O. 9 DE ENERO DE 2012.
+*Reforma número SE REFORMA LA FRACCIÓN XXI DEL ARTICULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ 23*
 
-**Artículo primero.**
+TRANSITORIOS Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial del estado de Veracruz de Ignacio de la Llave.
+Artículo segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Artículo segundo.**
+DECRETO:
 
-Los presidentes municipales, regidores y síndicos de los ayuntamientos elegidos en el año 2010 y que entraron en funciones a partir del 1 de enero de 2011 durarán en su encargo los tres años para los que fueron elegidos. Los presidentes municipales, regidores y síndicos de los ayuntamientos que se elijan en el año 2013, para iniciar sus funciones el 1 de enero de 2014, durarán en su encargo cuatro años.
+http://www.editoraveracruz.gob.mx/gacetas/2011/11/Gac2011-363%20Jueves%2010%20Ext.pdf
 
-**Artículo tercero.**
+DECRETO 542 G.O. 9 DE ENERO DE 2012
 
-El ejercicio constitucional de cuatro años para el periodo de gobierno de los ayuntamientos del Estado iniciará a partir de la renovación de los ayuntamientos del 1 de enero del año 2014.
+*Reforma número SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 70 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ 24*
 
-**Artículo cuarto.**
+**TRANSITORIOS**
 
-En todos los ordenamientos estatales que se señale el período de gobierno de tres años para los ayuntamientos del Estado, se entenderá referido al período de cuatro años, en términos de lo dispuesto en los artículos Segundo y Tercero Transitorios del presente Decreto.
+Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado de Veracruz de Ignacio de la Llave.
 
-**Artículo quinto.**
+Artículo segundo. Los presidentes municipales, regidores y síndicos de los ayuntamientos elegidos en el 2010 y que entraron en funciones a partir del 1 de enero de 2011 durarán en su encargo los tres años para los que fueron elegidos. Los presidentes municipales, regidores y síndicos de los ayuntamientos que se elijan en el 2013, para iniciar sus funciones el 1 de enero de 2014, durarán en su encargo cuatro años.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Artículo tercero. El ejercicio constitucional de cuatro años para el periodo de gobierno de los ayuntamientos del Estado iniciarán a partir de la renovación de los ayuntamientos del 1 de enero del año 2014.
 
-G.O. 9 DE MARZO DE 2012.
+Artículo cuarto. En todos los ordenamientos estatales que se señale el período de gobierno de tres años para los ayuntamientos del Estado, se entenderá referido el período de cuatro años, en términos de lo dispuesto en los artículos Segundo y Tercero transitorios del presente Decreto.
 
-**Artículo Primero.**
+Artículo quinto. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+DECRETO:
 
-**Artículo Segundo.**
+https://editoraveracruz.gob.mx/gacetas/2012/01/Gac2012-010%20Lunes%2009%20Ext.pdf
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 548 G.O. 9 DE MARZO DE 2012
 
-G.O. 23 DE JULIO DE 2012.
+*Reforma SE ADICIONA LA FRACCIÓN V AL ARTÍCULO 64 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ*
 
-**Transitorio Primero.**
+25 TRANSITORIOS
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
-**Transitorio Segundo.**
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El Congreso del Estado realizará las adecuaciones correspondientes en las leyes secundarias en un plazo máximo de treinta días naturales, contado a partir del inicio de la vigencia del presente Decreto.
+DECRETO:
 
-**Transitorio Tercero.**
+https://editoraveracruz.gob.mx/gacetas/2012/03/Gac2012-083%20Viernes%2009%20Ext.pdf
 
-Al término del periodo de los Consejeros Electorales que concluye en enero de dos mil trece, el Congreso del Estado designará a dos Consejeros, uno, por única ocasión, para cubrir un periodo de tres años y otro para cubrir el periodo de cuatro años. El Congreso procederá de la misma manera al finalizar el periodo de los Consejeros que concluyen su función en el año dos mil dieciocho.
+DECRETO 566 G.O. 23 DE JULIO DE 2012
 
-**Transitorio Cuarto.**
+*Reforma SE REFORMAN LOS ARTICULOS 21, 33 FRACCIÓN XVIII, 56 FRACCIÓN V Y 67 número FRACCIÓN I INCISO C), PÁRRAFOS SEGUNDO Y TERCERO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+26
 
-G.O. 3 DE AGOSTO DE 2012.
+**TRANSITORIOS**
 
-**Transitorio Único.**
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en la Gaceta Oficial del estado.
+Segundo.- El Congreso del Estado realizará las adecuaciones correspondientes en las leyes secundarias en un plazo máximo de treinta días naturales, contado a partir del inicio de la vigencia del presente Decreto.
 
-G.O. 9 DE NOVIEMBRE DE 2012.
+Tercero.- Al término del periodo de los Consejeros Electorales que concluye en enero de dos mil trece, el Congreso del Estado designará a dos Consejeros, uno, por única ocasión, para cubrir un periodo de tres años y otro para cubrir el periodo de cuatro años. El Congreso procederá de la misma manera al finalizar el periodo de los Consejeros que concluyen su función en el año dos mil dieciocho.
 
-**Transitorio Primero.**
+Cuarto.- Se derogan todas las disposiciones que se opongan a este Decreto.
 
-El presente Decreto iniciará su vigencia el día siguiente al de su publicación en la Gaceta Oficial del estado.
+DECRETO:
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/gacetas/2012/07/Gac2012-244%20Martes%2023%20Ext.pdf
 
-La ley que establezca la organización y funcionamiento de la Comisión Estatal para la Atención y Protección de los Periodistas se expedirá en un plazo no mayor a sesenta días, contado a partir del inicio de la vigencia del presente Decreto.
+DECRETO 571 G.O. 3 DE AGOSTO DE 2012
 
-**Transitorio Tercero.**
+*Reforma SE REFORMA EL ARTÍCULO 8 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE número VERACRUZ.*
 
-Por única ocasión, el Congreso del Estado, al aprobar por primera vez el nombramiento de los integrantes de la Comisión, señalará también, de entre ellos, a quien ejercerá la Presidencia de la misma.
+27 TRANSITORIOS
 
-**Transitorio Cuarto.**
+Único. El presente Decreto entrará en vigor al día siguiente al de su publicación en la Gaceta Oficial del estado.
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+DECRETO:
 
-G.O. 29 DE AGOSTO DE 2013.
+https://editoraveracruz.gob.mx/gacetas/2012/08/Gac2012-260%20Viernes%2003%20Ext.pdf
 
-**Transitorio PRIMERO.**
+DECRETO 583 G.O. 9 DE NOVIEMBRE DE 2012
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+*Reforma SE ADICIONA LA FRACCIÓN V AL ARTÍCULO 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-**Transitorio SEGUNDO.**
+28 TRANSITORIOS
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+PRIMERO.- El presente Decreto iniciará su vigencia el día siguiente al de su publicación en la Gaceta Oficial del Estado.
 
-G.O. 20 DE JUNIO DE 2014.
+SEGUNDO.- La ley que establezca la organización y funcionamiento de la Comisión Estatal para la Atención y Protección de los Periodistas se expedirá en un plazo no mayor a sesenta días, contado a partir del inicio de la vigencia del presente Decreto.
 
-**Transitorio Primero.**
+TERCERO.- Por única ocasión, el Congreso del Estado, al aprobar por primera vez el nombramiento de los integrantes de la Comisión, señalará también, de entre ellos, a quien ejercerá la Presidencia de la misma.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+CUARTO.- Se derogan todas las disposiciones que se opongan a este Decreto.
 
-**Transitorio Segundo.**
+DECRETO:
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+https://editoraveracruz.gob.mx/gacetas/2012/11/Gac2012-387%20Viernes%2009%20Ext.pdf
 
-G.O. 23 DE JUNIO DE 2014.
+DECRETO 871 G.O. 29 DE AGOSTO DE 2013
 
-**Transitorio Primero.**
+*Reforma número SE ADICIONA UN PARRAFO TERCERO AL ARTÍCULO 6, CON EL CORRIMIENTO DEL ACTUAL A PÁRRAFO CUARTO; Y SE REFORMA LA FRACCIÓN IV, DEL ARTÍCULO 29 33, AMBOS PRECEPTOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+**TRANSITORIOS**
 
-**Transitorio Segundo.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-El deber de garantizar la educación media superior se cumplirá de manera gradual y creciente a partir del ciclo escolar 2013-2014 y hasta lograr la cobertura total en sus diversas modalidades a más tardar en el ciclo escolar 2021-2022, con la concurrencia presupuestal de la Federación.
+SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-**Transitorio Tercero.**
+DECRETO:
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+https://editoraveracruz.gob.mx/gacetas/2013/08/Gac2013-338%20Jueves%2029%20Ext.pdf
 
-G.O. 25 DE JULIO DE 2014.
+DECRETO 264 G.O. 20 DE JUNIO DE 2014
 
-**Transitorio PRIMERO.**
+*Reforma número SE REFORMA LA FRACCIÓN II DEL ARTICULO 11 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ*
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+30
 
-**Transitorio SEGUNDO.**
+**TRANSITORIOS**
 
-El Congreso del Estado, en un plazo de sesenta días a partir del inicio de la vigencia del presente Decreto, realizará las reformas correspondientes a la Ley Orgánica del Municipio Libre y al Código Electoral para el Estado.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-**Transitorio TERCERO.**
+Segundo. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+https://editoraveracruz.gob.mx/gacetas/2014/06/Gac2014-245%20Viernes%2020.pdf
 
-G.O. 9 DE ENERO DE 2015.
+DECRETO 263 G.O. 23 DE JUNIO DE 2014
 
-**Transitorio PRIMERO.**
+número SE REFORMA EL PÁRRAFO PRIMERO DEL ARTICULO 10 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado sin perjuicio de lo dispuesto en los siguientes artículos.
+**TRANSITORIOS**
 
-**Transitorio SEGUNDO.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-Los diputados al Congreso del Estado que se elijan el primer domingo de junio de 2016 durarán en su encargo dos años. Los diputados a la LXV Legislatura serán electos excepcionalmente el primer domingo de julio de 2018 y tomarán posesión el 5 de noviembre del mismo año. Asimismo, el primer domingo de julio de 2018 se elegirá al Gobernador del Estado, para cubrir el período del 1 de diciembre de 2018 al 30 de noviembre de 2024.
+Segundo. El deber de garantizar la educación media superior se cumplirá de manera gradual y creciente a partir del ciclo escolar 2013-2014 y hasta lograr la cobertura total en sus diversas modalidades a más tardar en el ciclo escolar 2021-2022, con la concurrencia presupuestal de la Federación.
 
-**Transitorio TERCERO.**
+Tercero. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-La reforma al artículo 21, relativa a la elección consecutiva de diputados, será aplicable a los diputados que sean electos a partir del proceso electoral de 2016.
+DECRETO:
 
-**Transitorio CUARTO.**
+http://www.editoraveracruz.gob.mx/gacetas/2014/06/Gaceta-23%20Junio.pdf
 
-El Gobernador electo el primer domingo de junio de 2016 entrará a ejercer su encargo el primero de diciembre de 2016 y concluirá el treinta de noviembre de 2018.
+DECRETO 265 G.O. 25 DE JULIO DE 2014
 
-**Transitorio QUINTO.**
+*Reforma número SE REFORMA EL INCISO A) DE LA FRACCIÓN XV DEL ARTÍCULO 33 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-El Procurador General de Justicia del Estado que se encuentre en funciones al entrar en vigor la autonomía constitucional de la Fiscalía General, quedará designado a partir de ese momento, Fiscal General del Estado por el tiempo previsto en el artículo 67, fracción I, inciso c) de esta Constitución.
+32
 
-**Transitorio SEXTO.**
+**TRANSITORIOS**
 
-Las medidas y resoluciones tomadas por las autoridades electorales del Estado con base en las disposiciones contenidas en los párrafos séptimo y octavo del artículo 19 en materia de financiamiento y recursos de los partidos políticos, que se derogan en este decreto, se continuarán aplicando durante el año 2014.
+PRIMERO. El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio SÉPTIMO.**
+SEGUNDO. El Congreso del Estado, en un plazo de sesenta días a partir del inicio de la vigencia del presente Decreto, realizará las reformas correspondientes a la Ley Orgánica del Municipio Libre y al Código Electoral para el Estado.
 
-En tanto no se realicen los nuevos nombramientos por el Consejo General del Instituto Nacional Electoral, los consejeros que actualmente integran el Instituto Electoral Veracruzano, continuarán en su encargo. Asimismo, los magistrados del Tribunal Electoral del Estado continuarán en sus funciones hasta en tanto el Senado de la República no realice los nuevos nombramientos.
+TERCERO. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-**Transitorio OCTAVO.**
+DECRETO:
 
-En caso de que la legislación ordinaria modifique la denominación del actual Instituto Electoral Veracruzano, ello no implicará la discontinuidad de su personalidad jurídica ni afectará lo (sic) derechos laborales del personal que en él labora. Tampoco tendrá ningún efecto sobre los procedimientos y trámites que ante dicho instituto se estén realizando. Todas las referencias que en disposiciones legales o administrativas se hagan al Instituto Electoral Veracruzano, se entenderán hechas al organismo que ejerza la autoridad electoral administrativa en el estado cualquiera que sea la denominación que la ley le otorgue.
+http://www.editoraveracruz.gob.mx/gacetas/2014/07/N%C3%83%C2%BAm.%20Extraordinario%202 96.pdf
+
+DECRETO 536 G.O. 9 DE ENERO 2015
+
+Reforma número SE REFORMAN LOS ARTÍCULOS 18 PÁRRAFO TERCERO, 19, 21 PÁRRAFO TERCERO Y QUINTO Y FRACCIONES II Y V, 33 FRACCIONES XVIII Y XX, 52, 55, 56 33 FRACCIÓN XI, 58 ÚLTIMO PÁRRAFO, 59, 66, 67 FRACCIÓN I, 77 PÁRRAFO PRIMERO Y 78 PÁRRAFO PRIMERO; Y SE DEROGAN LA FRACCIÓN XXXIX DEL ARTÍCULO 33, Y LOS ARTÍCULOS 53 Y 54. Y SE SUPRIMEN LAS DENOMINACIONES “SECCIÓN PRIMERA” Y “SECCIÓN SEGUNDA” INCLUIDAS EN EL CAPITULO IV; SE INCORPORA UN CAPITULO V DENOMINADO “DE LAS FUNCIONES EN MATERIA ELECTORAL” QUE COMPRENDE EL ARTÍCULO 66. EL CAPITULO V VIGENTE HASTA ANTES DE LA ENTRADA EN VIGOR DE ESTE DECRETO, QUE COMPREDE EL ARTÍCULO 67, PASA A SER CAPITULO VI. EN TODOS LOS CASOS, LOS CAPITULOS REFERIDOS EN ÉSTE ARTÍCULO CORRESPONDEN AL TITULO SEGUNDO, TODO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.
+
+TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado sin perjuicio de lo dispuesto en los siguientes artículos.
+
+SEGUNDO. Los diputados al Congreso del Estado que se elijan el primer domingo de junio de 2016 durarán en su encargo dos años. Los diputados a la LXV Legislatura serán electos excepcionalmente el primer domingo de julio de 2018 y tomarán posesión el 5 de noviembre del mismo año. Asimismo, el primer domingo de julio de 2018 se elegirá al Gobernador del Estado, para cubrir el período del 1 de diciembre de 2018 al 30 de noviembre de 2024.
+
+TERCERO. La reforma al artículo 21, relativa a la elección consecutiva de diputados, será aplicable a los diputados que sean electos a partir del proceso electoral de 2016.
+
+CUARTO. El Gobernador electo el primer domingo de junio de 2016 entrará a ejercer su encargo el primero de diciembre de 2016 y concluirá el treinta de noviembre de 2018.
+
+QUINTO. El Procurador General de Justicia del Estado que se encuentre en funciones al entrar en vigor la autonomía constitucional de la Fiscalía General, quedará designado a partir de ese momento, Fiscal General del Estado por el tiempo previsto en el artículo 67, fracción I, inciso c) de esta Constitución.
+
+SEXTO. Las medidas y resoluciones tomadas por las autoridades electorales del Estado con base en las disposiciones contenidas en los párrafos séptimo y octavo del artículo 19 en materia de financiamiento y recursos de los partidos políticos, que se derogan en este decreto, se continuarán aplicando durante el año 2014.
+
+SÉPTIMO. En tanto no se realicen los nuevos nombramientos por el Consejo General del Instituto Nacional Electoral, los consejeros que actualmente integran el Instituto Electoral Veracruzano, continuarán en su encargo. Asimismo, los magistrados del Tribunal Electoral del Estado continuarán en sus funciones hasta en tanto el Senado de la República no realice los nuevos nombramientos.
+
+OCTAVO. En caso de que la legislación ordinaria modifique la denominación del actual Instituto Electoral Veracruzano, ello no implicará la discontinuidad de su personalidad jurídica ni afectará lo derechos laborales del personal que en él labora. Tampoco tendrá ningún efecto sobre los procedimientos y trámites que ante dicho instituto se estén realizando. Todas las referencias que en disposiciones legales o administrativas se hagan al Instituto Electoral Veracruzano, se entenderán hechas al organismo que ejerza la autoridad electoral administrativa en el estado cualquiera que sea la denominación que la ley le otorgue.
 
 Toda alusión hecha en cualquier instrumento normativo al Procurador General de Justicia del Estado o a la Procuraduría General de Justicia del Estado, se entenderá hecha al Fiscal General del Estado y a la Fiscalía General del Estado, respectivamente.
 
-**Transitorio NOVENO.**
-
-Las reformas y derogaciones previstas para los artículos 52, 53, 54, 56, 58, 67, fracción I; 77 y 78, entrarán en vigor en la misma fecha en que lo hagan las leyes secundarias que expida el Congreso del Estado, necesarias para el funcionamiento de la Fiscalía General. El Congreso del Estado emitirá una declaratoria expresa de entrada en vigor de la autonomía constitucional de la Fiscalía General.
+NOVENO. Las reformas y derogaciones previstas para los artículos 52, 53, 54, 56, 58, 67, fracción I; 77 y 78, entrarán en vigor en la misma fecha en que lo hagan las leyes secundarias que expida el Congreso del Estado, necesarias para el funcionamiento de la Fiscalía General. El Congreso del Estado emitirá una declaratoria expresa de entrada en vigor de la autonomía constitucional de la Fiscalía General.
 
 Los recursos humanos, presupuestales, financieros y materiales de la Procuraduría General de Justicia del Estado pasarán a la Fiscalía General a partir de la declaratoria prevista en el párrafo anterior.
 
-**Transitorio DÉCIMO.**
+DÉCIMO. Se deroga cualquier disposición que contravenga el presente Decreto.
 
-Se deroga cualquier disposición que contravenga el presente Decreto.
+https://editoraveracruz.gob.mx/gacetas/2015/01/Gac2015-014%20Viernes%2009%20Ext.pdf
 
-G.O. 9 DE ABRIL DE 2015.
+*NOTA: CON FECHA 28 DE MAYO DE 2015 SE PUBLICÓ EN LA GACETA OFICIAL DEL ESTADO FE DE ERRATAS AL DECRETO 536.*
 
-**Transitorio Primero.**
+https://editoraveracruz.gob.mx/gacetas/2015/05/Gac2015-212%20Jueves%2028%20Ext.pdf
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio (sic) la Llave.
+DECRETO 560 G.O. 9 DE ABRIL DE 2015
 
-**Transitorio Segundo.**
+*Reforma SE ADICIONA UN PÁRRAFO TERCERO, RECORRIÉNDOSE EN SU ORDEN LOS número SUBSECUENTES, AL ARTÍCULO 4 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ 34*
 
-Se deroga cualquier disposición que contravenga el presente Decreto.
+**TRANSITORIOS**
 
-G.O. 17 DE JULIO DE 2015.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio la Llave.
 
-**Transitorio Primero.**
+Segundo. Se deroga cualquier disposición que contravenga el presente Decreto.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+DECRETO:
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/gacetas/2015/04/Gac2015-142%20Jueves%2009%20Ext.pdf
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 578 G.O. 17 DE JULIO DE 2015
 
-**Transitorio Tercero.**
+*Reforma SE DEROGAN EL INCISO C) DE LA FRACCIÓN I Y LA FRACCIÓN II DEL ARTÍCULO número 26; SE REFORMA EL ARTÍCULO 33 FRACCIONES XXIX A XL, ADICIONÁNDOSE LAS FRACCIONES XLI Y XLII; Y SE ADICIONA UN PÁRRAFO A LA FRACCIÓN I DEL 35 ARTÍCULO 41 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-Dentro del plazo de treinta días hábiles, contado a partir de la entrada en vigor de este Decreto, el Congreso del Estado deberá llevar a cabo la adecuación normativa requerida para su plena aplicación.
+**TRANSITORIOS**
 
-G.O. 1 DE FEBRERO DE 2016.
+Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 853 QUE ADICIONA Y REFORMA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio PRIMERO.**
+Tercero. Dentro del plazo de treinta días hábiles, contado a partir de la entrada en vigor de este Decreto, el Congreso del Estado deberá llevar a cabo la adecuación normativa requerida para su plena aplicación.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, órgano de Gobierno del Estado de Veracruz de Ignacio de la Llave.
+DECRETO:
 
-**Transitorio SEGUNDO.**
+http://www.editoraveracruz.gob.mx/gacetas/2015/07/Gac2015-284%20Viernes%2017%20Ext.pdf
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+DECRETO 853 G.O. 1 DE FEBRERO DE 2016
 
-G.O. 27 DE ABRIL DE 2016.
+*Reforma SE ADICIONA LA FRACCIÓN V, CON LOS INCISOS A) AL G), AL ARTÍCULO 15; Y SE número REFORMAN LOS ARTÍCULOS 16, FRACCIÓN I, 17, PÁRRAFOS TERCERO Y CUARTO, 34 FRACCIÓN VII, Y 66, APARTADO B, PÁRRAFOS SÉPTIMO, DÉCIMO Y DÉCIMO 36 PRIMERO, DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 867 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE, EN MATERIA DE TRANSPARENCIA, ACCESO A LA INFORMACIÓN PÚBLICA Y PROTECCIÓN DE DATOS PERSONALES”.]*
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+PRIMERO. El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, órgano de Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial. Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-**Transitorio Segundo.**
+http://www.editoraveracruz.gob.mx/gacetas/2016/02/Gac2016-044%20Lunes%2001%20Ext.pdf
 
-Los ciudadanos que a la entrada en vigor del presente Decreto se desempeñen como Consejeros del Instituto Veracruzano de Acceso a la Información formarán parte, con el cargo de Comisionados, del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, únicamente por el tiempo que reste al nombramiento del que fueron objeto en el Instituto que se extingue.
+DECRETO 867 G.O. 27 DE ABRIL DE 2016
 
-**Transitorio Tercero.**
+SE REFORMAN LOS ARTÍCULOS 6, PÁRRAFO CUARTO; 33, FRACCIÓN IV; 67, FRACCIÓN IV; Y 77, PÁRRAFO PRIMERO; Y SE ADICIONAN LOS PÁRRAFOS QUINTO Y SEXTO AL ARTÍCULO 6, DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ, EN MATERIA DE TRASPARENCIA, ACCESO A LA INFORMACIÓN PÚBLICA Y PROTECCIÓN DE DATOS PERSONALES
 
-Los recursos humanos, materiales y financieros con que cuente el Instituto Veracruzano de Acceso a la Información se transferirán, al iniciar su vigencia este Decreto, al Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, previsto en el artículo 67, fracción IV, de la Constitución Política del Estado.
+TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial. Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio Cuarto.**
+SEGUNDO. Los ciudadanos que a la entrada en vigor del presente Decreto se desempeñen como Consejeros del Instituto Veracruzano de Acceso a la Información formarán parte, con el cargo de Comisionados, del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, únicamente por el tiempo que reste al nombramiento del Reforma que fueron objeto en el Instituto que se extingue.
 
-El Congreso del Estado expedirá la ley secundaria correspondiente, en la que se desarrollarán las disposiciones contenidas en este Decreto, conforme al plazo previsto en el artículo quinto transitorio de la Ley General de Transparencia y Acceso a la Información Pública, publicada el cuatro de mayo de dos mil quince en el Diario Oficial de la Federación.
+número TERCERO. Los recursos humanos, materiales y financieros con que cuente el Instituto 37 Veracruzano de Acceso a la Información se transferirán, al iniciar su vigencia este Decreto, al Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, previsto en el artículo 67, fracción IV, de la Constitución Política del Estado.
 
-**Transitorio Quinto.**
+CUARTO. El Congreso del Estado expedirá la ley secundaria correspondiente, en la que se desarrollarán las disposiciones contenidas en este Decreto, conforme al plazo previsto en el artículo quinto transitorio de la Ley General de Transparencia y Acceso a la Información Pública, publicada el cuatro de mayo de dos mil quince en el Diario Oficial de la Federación.
 
-En tanto el Congreso del Estado expide la ley a que se refiere el artículo transitorio anterior, el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, previsto en el artículo 67, fracción IV, de la Constitución Política del Estado, ejercerá sus atribuciones y competencias conforme a lo dispuesto por el presente Decreto, la Ley de Transparencia y Acceso a la Información Pública y la Ley para la Tutela de Datos Personales, ambos ordenamientos del Estado de Veracruz de Ignacio de la Llave.
+QUINTO. En tanto el Congreso del Estado expide la ley a que se refiere el artículo transitorio anterior, el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, previsto en el artículo 67, fracción IV, de la Constitución Política del Estado, ejercerá sus atribuciones y competencias conforme a lo dispuesto por el presente Decreto, la Ley de Transparencia y Acceso a la Información Pública y la Ley para la Tutela de Datos Personales, ambos ordenamientos del Estado de Veracruz de Ignacio de la Llave.
 
 Al efecto, los asuntos que se encuentren en trámite o pendientes de resolución a la entrada en vigor del presente Decreto, se sustanciarán ante el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales.
 
-**Transitorio Sexto.**
+SEXTO. Las menciones que en la Constitución Política del Estado, la legislación secundaria y demás normativa se hagan al Instituto Veracruzano de Acceso a la Información y a sus Consejeros, se entenderán referidas al Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales y a sus Comisionados.
 
-Las menciones que en la Constitución Política del Estado, la legislación secundaria y demás normativa se hagan al Instituto Veracruzano de Acceso a la Información y a sus Consejeros, se entenderán referidas al Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales y a sus Comisionados.
+SEPTIMO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Séptimo.**
+DECRETO:
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+https://editoraveracruz.gob.mx/gacetas/2016/04/Gac2016-168%20Miercoles%2027%20Ext.pdf
 
-*NOTA: EL 5 DE SEPTIEMBRE DE 2016, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 56/2016, DECLARÓ LA INVALIDEZ TOTAL DEL DECRETO 880 PUBLICADO EL DIEZ DE JUNIO DE DOS MIL DIECISÉIS, EN EL PERIÓDICO OFICIAL DEL ESTADO DE VERACRUZ, POR EL QUE SE REFORMARON DIVERSOS ARTÍCULOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, LA CUAL SURTIÓ EFECTOS DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+*NOTA: EL 10 DE MAYO DE 2016 SE PUBLICÓ EN G.O. FE DE ERRATAS AL DECRETO*
 
-G.O. 10 DE JUNIO DE 2016.
+https://editoraveracruz.gob.mx/gacetas/2016/05/Gac2016-186%20Martes%2010%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 880 QUE ADICIONA DOS FRACCIONES, Y RECORRE LA FRACCIÓN XLII PARA CONVERTIRSE EN LA FRACCIÓN XLIV, DEL ARTÍCULO 33, Y REFORMA LA FRACCIÓN XIV DEL ARTÍCULO 49, TODOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ”.]*
+Nota de Editor:
 
-**Artículo Primero.**
+En sesión de trece de abril de dos mil veintiséis, el Pleno de la Suprema Corte de Justicia de la Nación declaró la invalidez de diversas disposiciones de la Ley Número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, notificando el día 24 de noviembre de 2026 los resolutivos siguientes:
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+“PRIMERO. Es procedente y parcialmente fundada la presente controversia constitucional.
 
-**Artículo Segundo.**
+SEGUNDO. Se reconoce la validez del artículo séptimo transitorio de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la Gaceta Oficial de dicha entidad el treinta de junio del dos mil veinticinco.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+TERCERO. Se declara la invalidez de los artículos 2, fracción I, en las porciones normativas “partidos políticos” y “o sindicato”; 3, fracción XIX, en las porciones normativas “partidos políticos” y “o sindicatos”, 61, 149, primer párrafo, en las porciones normativas “partidos políticos” y “o a las y los miembros de los sindicatos”; y 162, párrafo primero y de la porción normativa “sindicatos” del párrafo segundo, todos de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave, publicada en la respectiva Gaceta Oficial el treinta de junio del dos mil veinticinco.
 
-*NOTA: EL 5 DE SEPTIEMBRE DE 2016, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 56/2016, DECLARÓ LA INVALIDEZ TOTAL DEL DECRETO 881 PUBLICADO EL DIEZ DE JUNIO DE DOS MIL DIECISÉIS, EN EL PERIÓDICO OFICIAL DEL ESTADO DE VERACRUZ, POR EL QUE SE ADICIONARON DIVERSOS ARTÍCULOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, LA CUAL SURTIÓ EFECTOS DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+CUARTO. Se declara la invalidez por extensión de las porciones normativas “y sindicatos de cualquiera de éstos” y “organizaciones políticas” del párrafo octavo del artículo 6 de la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, así como de los artículos 6, en las porciones normativas “partidos políticos” y “o sindicato”, 58, todos de la Ley número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave y 2, fracción IV, en su porción normativa “partidos políticos”, y 3, fracción XXVII, en su porción normativa “partidos políticos”, de la Ley Número 251 de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Veracruz de Ignacio de la Llave, publicadas en la Gaceta Oficial de dicha entidad el treinta de junio del dos mil veinticinco.
 
-G.O. 10 DE JUNIO DE 2016.
+QUINTO. La declaratoria de invalidez surtirá efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso del Estado de Veracruz de Ignacio de la Llave.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 881 QUE ADICIONA CUATRO PÁRRAFOS AL FINAL DE LA FRACCIÓN I DEL ARTÍCULO 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ”.]*
+SEXTO. Publíquese esta resolución en el Diario Oficial de la Federación, en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave, así como en el Semanario Judicial de la Federación y su Gaceta.”
 
-**Artículo Primero.**
+https://www2.scjn.gob.mx/ConsultasTematica/detalle/355091
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+DECRETO 880 G.O. 10 DE JUNIO DE 2016
 
-**Artículo Segundo.**
+Reforma SE ADICIONAN DOS FRACCIONES QUE SERÁN LA XLII Y XLIII, Y SE RECORRE LA FRACCIÓN XLII PARA CONVERTIRSE EN FRACCIÓN XLIV DEL ARTÍCULO 33 Y SE
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+*REFORMA LA FRACCIÓN XIV DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA 38 DEL ESTADO DE VERACRUZ.*
 
-**Artículo Tercero.**
+TRANSITORIOS Artículo Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-El Ejecutivo del Estado dispondrá la asignación de los recursos necesarios para el cumplimiento de lo establecido en el presente Decreto, conforme a la disponibilidad presupuestal en el ejercicio fiscal correspondiente al del inicio de vigencia de esta resolución.
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Artículo Cuarto.**
+DECRETO:
 
-El Congreso del Estado y la Fiscalía General del Estado, en el ámbito de sus competencias, tendrán un plazo de treinta días naturales, contado a partir de la entrada en vigor del presente Decreto, para expedir o adaptar la normativa correspondiente, conforme a las previsiones de este Decreto.
+https://editoraveracruz.gob.mx/gacetas/2016/06/Gac2016-232%20Viernes%2010%20Ext.pdf
 
-**Artículo Quinto.**
+*Nota: La Suprema Corte de Justicia de la Nación declaró la invalidez constitucional del Decreto 880, mediante sentencia de fecha 5 de septiembre de 2016, en la Acción de Inconstitucionalidad número 56/2016, notificada al Congreso del Estado el 3 de octubre de 2016 y publicada en el Diario Oficial de la Federación el 6 de octubre de 2016.*
 
-En el plazo de treinta días a partir de la entrada en vigor de este Decreto, el Fiscal General del Estado deberá expedir el Acuerdo de creación de la Fiscalía Especializada en Combate a la Corrupción.
+La Sentencia puede ser consultada en la siguiente liga:
 
-*NOTA: EL 5 DE SEPTIEMBRE DE 2016, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 56/2016, DECLARÓ LA INVALIDEZ TOTAL DEL DECRETO 882 PUBLICADO EL TRECE DE JUNIO DE DOS MIL DIECISÉIS, EN EL PERIÓDICO OFICIAL DEL ESTADO DE VERACRUZ, POR EL QUE SE ADICIONARON DIVERSOS ARTÍCULOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, LA CUAL SURTIÓ EFECTOS DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+https://www.dof.gob.mx/nota\_detalle.php?codigo=5455810&fecha=06/10/2016
 
-G.O. 13 DE JUNIO DE 2016.
+https://editoraveracruz.gob.mx/gacetas/2016/10/Gac2016-394%20Lunes%2003%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 882 QUE DEROGA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 76 Y REFORMA EL ARTÍCULO 78, AMBOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 881 G.O. 10 DE JUNIO DE 2016
 
-**Artículo Primero.**
+Reforma SE ADICIONAN CUATRO PÁRRAFOS AL FINAL DE LA FRACCIÓN I DEL ARTÍCULO número
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.
 
-**Artículo Segundo.**
+39 TRANSITORIOS
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Artículo Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-G.O. 27 DE JUNIO DE 2016.
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 890 QUE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 60 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Artículo Tercero. El Ejecutivo del Estado dispondrá la asignación de los recursos necesarios para el cumplimiento de lo establecido en el presente Decreto, conforme a la disponibilidad presupuestal en el ejercicio fiscal correspondiente al del inicio de vigencia de esta resolución.
 
-**Artículo Primero.**
+Artículo Cuarto. El Congreso del Estado y la Fiscalía General del Estado, en el ámbito de sus competencias, tendrán un plazo de treinta días naturales, contado a partir de la entrada en vigor del presente Decreto, para expedir o adaptar la normativa correspondiente, conforme a las previsiones de este Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Artículo Quinto. En el plazo de treinta días a partir de la entrada en vigor de este Decreto, el Fiscal General del Estado deberá expedir el Acuerdo de creación de la Fiscalía Especializada en Combate a la Corrupción.
 
-**Artículo Segundo.**
+https://editoraveracruz.gob.mx/gacetas/2016/06/Gac2016-232%20Viernes%2010%20Ext.pdf
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+*Nota: La Suprema Corte de Justicia de la Nación declaró la invalidez constitucional del Decreto 881, mediante sentencia de fecha 5 de septiembre de 2016, en la Acción de Inconstitucionalidad número 56/2016, notificada al Congreso del Estado el 3 de octubre de 2016 y publicada en el Diario Oficial de la Federación el 6 de octubre de*
 
-G.O. 27 DE JUNIO DE 2016.
+La Sentencia puede ser consultada en la siguiente liga:
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 891 QUE REFORMA EL SEGUNDO PÁRRAFO DE LA FRACCIÓN I DEL ARTÍCULO 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+https://www.dof.gob.mx/nota\_detalle.php?codigo=5455810&fecha=06/10/2016
 
-**Artículo Primero.**
+https://editoraveracruz.gob.mx/gacetas/2016/10/Gac2016-394%20Lunes%2003%20Ext.pdf
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial. Órgano del Gobierno del Estado.
+DECRETO 882 G.O. 13 DE JUNIO DE 2016
 
-**Artículo Segundo.**
+Reforma número
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+SE DEROGA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 76 Y SE REFORMA EL ARTÍCULO 78, AMBOS, DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE
 
-**Artículo Tercero.**
+40 VERACRUZ
 
-Se otorga un plazo de ciento ochenta días naturales para adecuar la legislación secundaria a la presente reforma.
+**TRANSITORIOS**
 
-G.O. 23 DE AGOSTO DE 2016.
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente al de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 912 QUE ADICIONA UN PÁRRAFO QUE SERÁ EL SEGUNDO AL ARTÍCULO 4 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto. DECRETO:
 
-**Artículo Primero.**
+https://editoraveracruz.gob.mx/gacetas/2016/06/Gac2016-232%20Viernes%2010%20Ext.pdf
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+*Nota: La Suprema Corte de Justicia de la Nación declaró la invalidez constitucional del Decreto 882, mediante sentencia de fecha 5 de septiembre de 2016, en la Acción de Inconstitucionalidad número 56/2016, notificada al Congreso del Estado el 3 de octubre de 2016 y publicada en el Diario Oficial de la Federación el 6 de octubre de 2016.*
 
-**Artículo Segundo.**
+La Sentencia puede ser consultada en la siguiente liga:
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+https://www.dof.gob.mx/nota\_detalle.php?codigo=5455810&fecha=06/10/2016
 
-G.O. 13 DE OCTUBRE DE 2016.
+https://editoraveracruz.gob.mx/gacetas/2016/10/Gac2016-394%20Lunes%2003%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 879 QUE ADICIONA UNA FRACCIÓN XXXIX BIS AL ARTÍCULO 33 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+A CONTINUACIÓN SE TRANSCRIBEN PARA PRONTA REFERENCIA LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DE ACCIÓN DE INCONSTITUCIONALIDAD NÚMERO 56/2016, DICTADA POR EL TRIBUNAL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, PROMOVIDA POR LA PROCURADURÍA GENERAL DE LA REPÚBLICA.
 
-**Artículo Primero.**
+ACCIÓN DE INCONSTITUCIONALIDAD 56/2016 PROMOVENTE: PROCURADORA GENERAL DE LA REPÚBLICA MINISTRO PONENTE: JAVIER LAYNEZ POTISEK SECRETARIO: ALEJANDRO CRUZ RAMÍREZ COLABORÓ: MIGUEL ÁNGEL ANTEMATE MENDOZA
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al cinco de septiembre de dos mil dieciséis.
 
-**Artículo Segundo.**
+VISTOS Y RESULTANDO PRIMERO a SÉPTIMO. ……….
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+CONSIDERANDO PRIMERO a QUINTO. ……….
 
-**Artículo Tercero.**
+39\. SEXTO. Efectos de la Sentencia. En razón de las consideraciones vertidas en la presente resolución. De conformidad con los artículos 73 y 41 de la Ley Reglamentaria(31), la invalidez decretada surtirá sus efectos a partir de la notificación de los puntos resolutivos de la presente ejecutoria al Congreso del Estado de Veracruz.
 
-El Congreso del Estado, en un plazo no mayor de treinta días, contado a partir del inicio de vigencia de este Decreto, adecuará la legislación de la materia a lo previsto en esta resolución.
+Por lo expuesto y fundado, se:
 
-**Artículo Cuarto.**
+RESUELVE
 
-Para los fines a que se refiere el presente Decreto, la persona que sea elegida para ocupar el cargo de Gobernador del Estado durante el periodo comprendido del día primero de diciembre de dos mil dieciséis al treinta de noviembre de dos mil dieciocho dispondrá de cuatro meses, contados a partir de que le sea entregada la constancia de mayoría correspondiente, para elaborar y someter a la aprobación del Congreso del Estado el Plan Veracruzano de Desarrollo de su administración. Dicho Plan deberá ser aprobado y publicado a más tardar el primero de diciembre de dos mil dieciséis.
+PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad 56/2016, promovida por la Procuradora General de la República.
+
+SEGUNDO. Se declara la invalidez total de los Decretos 880, 881 y 882 publicados -los dos primeros- el diez de junio de dos mil dieciséis y -el tercero- el trece del mismo mes y año, en el Periódico Oficial del Estado de Veracruz, por los que se adicionaron, reformaron y derogaron diversos artículos de la Constitución Política de esa entidad federativa; de los Decretos 883 y 887, publicados en el citado medio de difusión local el veintiocho de junio de dos mil dieciséis, a través de los que se reformaron y adicionaron, respectivamente, diversos numerales de la Ley de Fiscalización Superior y Rendición de Cuentas y de la Ley Orgánica de la Fiscalía General, ambos ordenamientos del Estado de Veracruz; así como del Decreto 892 publicado en el citado Periódico Oficial el primero de julio de dos mil dieciséis, por el que se reformaron y adicionaros diversos preceptos de la Ley Orgánica del Poder Judicial del Estado de Veracruz; en la inteligencia de que las declaraciones de invalidez decretadas en este fallo, surtirán sus efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso del Estado Veracruz.
+
+TERCERO. Publíquese esta resolución en el Diario Oficial de la Federación, en el Periódico Oficial del Estado de Veracruz y en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación.
+
+DECRETO 890 G.O. 27 DE JUNIO DE 2016
+
+*Reforma número SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 60 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
+
+41
+
+**TRANSITORIOS**
+
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial. Órgano del Gobierno del Estado.
+
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto. DECRETO:
+
+https://editoraveracruz.gob.mx/gacetas/2016/06/Gac2016-254%20Lunes%2027%20Ext.pdf
+
+DECRETO 891 G.O. 27 DE JUNIO DE 2016
+
+*Reforma número SE REFORMA EL SEGUNDO PÁRRAFO DE LA FRACCIÓN I DEL ARTÍCULO 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
+
+42
+
+**TRANSITORIOS**
+
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial. Órgano del Gobierno del Estado.
+
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+Artículo Tercero. Se otorga un plazo de ciento ochenta días naturales para adecuar la legislación secundaria a la presente reforma.
+
+https://editoraveracruz.gob.mx/gacetas/2016/06/Gac2016-254%20Lunes%2027%20Ext.pdf
+
+DECRETO 912 G.O. 23 DE AGOSTO DE 2016
+
+*Reforma SE ADICIONA UN PÁRRAFO QUE SERÁ EL SEGUNDO AL ARTÍCULO 4 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ Y SE RECORREN LOS SUBSECUENTES PÁRRAFOS.*
+
+**TRANSITORIOS**
+
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+DECRETO:
+
+https://editoraveracruz.gob.mx/gacetas/2016/08/Gac2016-336%20Martes%2023%20Ext.pdf
+
+Nota de Editor.
+
+31/05/2022
+
+El Tribunal Pleno, en su sesión celebrada el treinta de mayo de dos mil veintidós, resolvió la acción de inconstitucionalidad 85/2016, promovida por la Comisión Nacional de los Derechos Humanos, en los términos siguientes:
+
+PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad.
+
+SEGUNDO. Se declara la invalidez del artículo 4, párrafo segundo, en su porción normativa ´desde el momento de la concepción hasta la muerte natural, como valor primordial que sustenta el ejercicio de los demás derechos; salvo las excepciones previstas en las leyes´, de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, adicionado mediante el Decreto Número 912, publicado en la Gaceta Oficial de dicha entidad federativa el veintitrés de agosto de dos mil dieciséis y, por extensión, la de la referida porción normativa, reformada mediante el Decreto 351, publicado en el citado medio oficial el veintitrés de noviembre de dos mi diecisiete, las cuales surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Veracruz de Ignacio de la Llave, de conformidad con los apartados VI y VII de esta decisión.
+
+TERCERO. Publíquese esta resolución en el Diario Oficial de la Federación, en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave, así como en el Semanario Judicial de la Federación y su Gaceta
+
+Ver ficha 52
+
+https://www2.scjn.gob.mx/ConsultaTematica/PaginasPub/DetallePub.aspx?AsuntoID=205 007
+
+DECRETO 879 G.O. 13 DE OCTUBRE DE 2016
+
+*Reforma número SE ADICIONA UNA FRACCIÓN XXXIX BIS AL ARTÍCULO 33 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ 44*
+
+**TRANSITORIOS**
+
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto. Artículo Tercero. El Congreso del Estado, en un plazo no mayor de treinta días, contado a partir del inicio de vigencia de este Decreto, adecuará la legislación de la materia a lo previsto en esta resolución.
+
+Artículo Cuarto. Para los fines a que se refiere el presente Decreto, la persona que sea elegida para ocupar el cargo de Gobernador del Estado durante el periodo comprendido del día primero de diciembre de dos mil dieciséis al treinta de noviembre de dos mil dieciocho dispondrá de cuatro meses, contados a partir de que le sea entregada la constancia de mayoría correspondiente, para elaborar y someter a la aprobación del Congreso del Estado el Plan Veracruzano de Desarrollo de su administración.
+
+Dicho Plan deberá ser aprobado y publicado a más tardar el primero de diciembre de dos mil dieciséis.
 
 Al efecto, el Gobernador Electo podrá convocar a ciudadanos, servidores públicos y asesores expertos en la materia, para la realización de los trabajos necesarios para la elaboración del Plan Veracruzano de Desarrollo.
 
-G.O. 4 DE NOVIEMBRE DE 2016.
+DECRETO:
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 917 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+https://editoraveracruz.gob.mx/gacetas/2016/10/Gac2016-409%20Jueves%2013.pdf
 
-**Artículo Primero.**
+*NOTA: Con fecha 13 de octubre de 2016, se publicó el Acuerdo por el que la Diputación Permanente de la Sexagésima Tercera Legislatura mandó publicar directamente en la Gaceta Oficial del Estado, el Decreto 879 que adiciona una fracción XXXIX Bis al artículo 33 de la Constitución del Estado.*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+https://editoraveracruz.gob.mx/gacetas/2016/10/Gac2016-409%20Jueves%2013.pdf
 
-**Artículo Segundo.**
+DECRETO 917 G.O.4 DE NOVIEMBRE DE 2016
 
-Se deroga cualquier disposición que contravenga al presente Decreto.
+Reforma número SE REFORMAN LOS ARTÍCULOS 4, EN SUS PÁRRAFOS NOVENO Y DÉCIMO; 10 EN SU PÁRRAFO TERCERO, INCISO C), 33 EN SU FRACCIÓN XL; 41, EN SU FRACCIÓN IX; 56 , EN SU FRACCIÓN II; 64, EN SU FRACCIÓN I; 67, EN SU FRACCIÓN II INCISOS A), B) Y C); Y SE 45 ADICIONAN UNA FRACCIÓN, COMO LA X, AL ARTÍCULO 41, RECORRIÉNDOSE LA ACTUAL PARA PASAR A SER LA XI; Y UN INCISO, COMO D), A LA FRACCIÓN II DEL ARTÍCULO 67 TODOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.
 
-G.O. 4 DE NOVIEMBRE DE 2016.
+**TRANSITORIOS**
 
-[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 918 QUE ADICIONA DIVERSOS PÁRRAFOS A LOS ARTÍCULOS 4 Y 6 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Artículo Primero.**
+Artículo Segundo. Se deroga cualquier disposición que contravenga al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+DECRETO:
 
-**Artículo Segundo.**
+https://editoraveracruz.gob.mx/gacetas/2016/11/Gac2016-442%20Viernes%2004%20Ext.pdf
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 918 G.O. 4 DE NOVIEMBRE DE 2016
 
-G.O. 4 DE NOVIEMBRE DE 2016.
+*Reforma número SE ADICIONAN LOS PÁRRAFOS DECIMOSEGUNDO Y DECIMOTERCERO AL ARTÍCULO 4 Y SE ADICIONAN TRES PÁRRAFOS, QUE SERÁN TERCERO , CUARTO 46 Y QUINTO, RECORRIÉNDOSE EN SU ÓRDEN LOS ACTUALES TERCERO, CUARTO Y QUINTO Y SEXTO A SEXTO, SÉPTIMO, OCTAVO Y NOVENO, RESPECTIVAMENTE, AL ARTÍCULO 6, AMBOS, DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 919 QUE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 6 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+TRANSITORIOS Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Artículo Primero.**
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+DECRETO:
 
-**Artículo Segundo.**
+https://editoraveracruz.gob.mx/gacetas/2016/11/Gac2016-442%20Viernes%2004%20Ext.pdf
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 919 G.O.4 DE NOVIEMBRE DE 2016
 
-G.O. 4 DE JULIO DE 2017.
+*Reforma número SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 6 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ 47*
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 289 QUE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 8 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+Artículo Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Segundo.**
+DECRETO:
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+https://editoraveracruz.gob.mx/gacetas/2016/11/Gac2016-442%20Viernes%2004%20Ext.pdf
 
-G.O. 2 DE OCTUBRE DE 2017.
+DECRETO 289 G.O. 4 DE JULIO DE 2017
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 343 QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+*Reforma número SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 8 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ 48*
 
-**Transitorio Primero.**
+**TRANSITORIOS**
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave, con excepción de lo dispuesto en los artículos transitorios siguientes.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio Segundo.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO:
 
-**Transitorio Tercero.**
+https://editoraveracruz.gob.mx/gacetas/2017/07/Gac2017-264%20Martes%2004%20Ext.pdf
 
-Para garantizar los derechos adquiridos de los Magistrados del Tribunal de lo Contencioso Administrativo del Poder Judicial del Estado, continuarán como Magistrados en el Poder Judicial del Estado exclusivamente por el tiempo que hayan sido nombrados.
+DECRETO 343 G.O. 2 DE OCTUBRE DE 2017
 
-**Transitorio Cuarto.**
+Reforma número SE REFORMAN LOS ARTÍCULOS 33, FRACCIÓN IV, XIX, XXIX, XXX, XXXI, XLII, XLIII Y XLIV; 55; 62; 67, FRACCIÓN I, PÁRRAFOS CUARTO, QUINTO, SEXTO Y SÉPTIMO, 49 ASÍ COMO LA FRACCIÓN III; 73 SEGUNDO PÁRRAFO; 76, ASÍ COMO LA DENOMINACIÓN AL CAPÍTULO I DEL TÍTULO V; 78, PRIMER PÁRRAFO, 79, PÁRRAFO SEXTO; SE ADICIONAN LAS FRACCIONES XXXI BIS; Y XLI BIS AL ARTÍCULO 33; EL PÁRRAFO OCTAVO A LA FRACCIÓN I, Y UNA FRACCIÓN VI, AL ARTÍCULO 67, UN CAPÍTULO VII AL TITULO SEGUNDO, CON UN ARTÍCULO 67 BIS; UN PÁRRAFO, QUE SERÁ EL QUINTO, AL ARTÍCULO 74; UN ARTÍCULO 76 BIS; Y SE DEROGA LA FRACCIÓN VI DEL ARTÍCULO 56, TODOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.
 
-Los recursos humanos, materiales, financieros y presupuestales con que cuenta el Tribunal de lo Contencioso Administrativo del Poder Judicial del Estado, incluyendo todos los bienes y los derechos derivados de fondos o fideicomisos vigentes, quedarán a disposición del Consejo de la Judicatura del Estado, una vez que entre en vigor la Ley a que se refiere el artículo 33 fracción XLII de la Constitución.
+TRANSITORIOS Primero. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave, con excepción de lo dispuesto en los artículos transitorios siguientes.
 
-**Transitorio Quinto.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El Congreso del Estado deberá adecuar y emitir las leyes relativas, conforme a lo dispuesto en este Decreto, dentro de los noventa días naturales siguientes al inicio de su vigencia.
+Tercero. Para garantizar los derechos adquiridos de los Magistrados del Tribunal de lo Contencioso Administrativo del Poder Judicial del Estado, continuarán como Magistrados en el Poder Judicial del Estado exclusivamente por el tiempo que hayan sido nombrados.
 
-**Transitorio Sexto.**
+Cuarto. Los recursos humanos, materiales, financieros y presupuestales con que cuenta el Tribunal de lo Contencioso Administrativo del Poder Judicial del Estado, incluyendo todos los bienes y los derechos derivados de fondos o fideicomisos vigentes, quedarán a disposición del Consejo de la Judicatura del Estado, una vez que entre en vigor la Ley a que se refiere el artículo 33 fracción XLII de la Constitución.
 
-El Congreso del Estado emitirá las convocatorias para la designación de los titulares de los Órganos Internos de Control de los Organismos Autónomos del Estado dentro de los sesenta días posteriores a la entrada en vigor de las reformas a que se refiere el transitorio anterior.
+Quinto. El Congreso del Estado deberá adecuar y emitir las leyes relativas, conforme a lo dispuesto en este Decreto, dentro de los noventa días naturales siguientes al inicio de su vigencia.
+
+Sexto. El Congreso del Estado emitirá las convocatorias para la designación de los titulares de los Órganos Internos de Control de los Organismos Autónomos del Estado dentro de los sesenta días posteriores a la entrada en vigor de las reformas a que se refiere el transitorio anterior.
 
 Los titulares de los Órganos Internos de Control de los Organismos Autónomos del Estado, que se encuentren en funciones a la entrada en vigor del presente Decreto, cesarán en su encargo una vez que hayan sido designados los nuevos titulares a que hace referencia el párrafo anterior.
 
-**Transitorio Séptimo.**
+Séptimo. Las disposiciones relacionadas con las atribuciones de fiscalización y revisión a cargo del Órgano de Fiscalización Superior del Estado, previstas en el presente Decreto, entrarán en vigor para la fiscalización de la Cuentas Públicas correspondientes al ejercicio fiscal del año 2017. Lo anterior, una vez que se hayan armonizado las leyes aplicables en la materia.
 
-Las disposiciones relacionadas con las atribuciones de fiscalización y revisión a cargo del Órgano de Fiscalización Superior del Estado, previstas en el presente Decreto, entrarán en vigor para la fiscalización de la (sic) Cuentas Públicas correspondientes al ejercicio fiscal del año 2017. Lo anterior, una vez que se hayan armonizado las leyes aplicables en la materia.
+Octavo. El Tribunal de lo Contencioso Administrativo del Poder Judicial del Estado se extinguirá al día siguiente de la entrada en vigor de la ley a la que hace referencia la fracción XLII del artículo 33 de la Constitución. Hasta en tanto no entre en vigor la referida Ley, el Tribunal de lo Contencioso Administrativo del Poder Judicial del Estado continuará funcionando con su organización y facultades actuales, substanciando los asuntos que se encuentren en trámite. Al iniciar la vigencia de la Ley referida, los asuntos del Tribunal de lo Contencioso Administrativo pasarán a la competencia del Tribunal Estatal de Justicia Administrativa.
 
-**Transitorio Octavo.**
+Noveno. Los Magistrados que integrarán el Tribunal Estatal de Justicia Administrativa serán nombrados por el Congreso del Estado. Para tal efecto, el Gobernador remitirá las propuestas respectivas, en un plazo no mayor a sesenta días contado a partir de la entrada en vigor del presente Decreto.
 
-El Tribunal de lo Contencioso Administrativo del Poder Judicial del Estado se extinguirá al día siguiente de la entrada en vigor de la ley a la que hace referencia la fracción XLII del artículo 33 de la Constitución. Hasta en tanto no entre en vigor la referida Ley, el Tribunal de lo Contencioso Administrativo del Poder Judicial del Estado continuará funcionando con su organización y facultades actuales, substanciando los asuntos que se encuentren en trámite. Al iniciar la vigencia de la Ley referida, los asuntos del Tribunal de lo Contencioso Administrativo pasarán a la competencia del Tribunal Estatal de Justicia Administrativa.
+DECRETO:
 
-**Transitorio Noveno.**
+https://editoraveracruz.gob.mx/gacetas/2017/10/Gac2017-392%20Lunes%2002%20Ext.pdf
 
-Los Magistrados que integrarán el Tribunal Estatal de Justicia Administrativa serán nombrados por el Congreso del Estado. Para tal efecto, el Gobernador remitirá las propuestas respectivas, en un plazo no mayor a sesenta días contado a partir de la entrada en vigor del presente Decreto.
+DECRETO 290 G.O. 16 DE OCTUBRE DE 2017
 
-G.O. 16 DE OCTUBRE DE 2017.
+*Reforma SE REFORMA LA FRACCIÓN XXXIII DEL ARTÍCULO 33, SE ADICIONA UN SEGUNDO PÁRRAFO Y RECORRE EL SUBSECUENTE DEL ARTÍCULO 67 Y SE REFORMA EL INCISO E) DE LA FRACCIÓN I DEL MISMO NUMERAL, TODOS, DE LA CONSTITUCIÓN 50 POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 290 QUE REFORMA LA FRACCIÓN XXXIII DEL ARTÍCULO 33; ADICIONA UN SEGUNDO PÁRRAFO Y RECORRE EL SUBSECUENTE DEL ARTÍCULO 67 Y REFORMA EL INCISO E) DE LA FRACCIÓN I DEL MISMO NUMERAL, TODOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz.
+Segundo. Se derogan cualquier disposición que contravenga al presente Decreto.
 
-**Transitorio Segundo.**
+DECRETO:
 
-Se derogan cualquier disposición que contravenga al presente Decreto.
+https://editoraveracruz.gob.mx/gacetas/2017/10/Gac2017-412%20Lunes%2016%20Ext.pdf
 
-G.O. 13 DE NOVIEMBRE DE 2017.
+NOTA: Con fecha 23 de junio de 2017, se publicó el Acuerdo por el que el que se autoriza al Secretario General del Congreso del Estado a realizar en vía administrativa las correcciones necesarias al decreto número 290, que reforma la fracción XXXII del artículo 33; adiciona un segundo párrafo y recorre el subsecuente del artículo 67 y reforma el inciso e) de la fracción I del numeral, de la constitución política del estado aprobado por el H. Congreso del Estado en la Sesión celebrada el día 13 de junio de dos mil diecisiete.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 350 QUE REFORMA EL ARTÍCULO 10 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+https://editoraveracruz.gob.mx/gacetas/2017/06/Gac2017-250%20Viernes%2023%20Ext.pdf
 
-**Transitorio Primero.**
+DECRETO 350 G.O.13 DE NOVIEMBRE DE 2017
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+*Reforma SE REFORMA EL CUARTO PÁRRAFO DEL ARTÍCULO 10 DE LA CONSTITUCIÓN número POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-**Transitorio Segundo.**
+51 TRANSITORIOS
 
-Para cumplir con el objeto del presente Decreto, el Presupuesto de la Universidad Veracruzana para el año 2017 será del 2.58% del total del Presupuesto de Egresos del Estado de Veracruz de Ignacio de la Llave para dicho Ejercicio Fiscal, para 2018 se le fijará un Presupuesto del 3% del total del Presupuesto General del Estado, a partir del cual se incrementará gradualmente de forma anual hasta llegar al mínimo establecido para el Ejercicio 2023.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio Tercero.**
+Segundo. Para cumplir con el objeto del presente Decreto, el Presupuesto de la Universidad Veracruzana para el año 2017 será del 2.58% del total del Presupuesto de Egresos del Estado de Veracruz de Ignacio de la Llave para dicho Ejercicio Fiscal, para 2018 se le fijará un Presupuesto del 3% del total del Presupuesto General del Estado, a partir del cual se incrementará gradualmente de forma anual hasta llegar al mínimo establecido para el Ejercicio 2023.
 
-Se deroga cualquier disposición que se oponga al presente Decreto.
+Tercero. Se deroga cualquier disposición que se oponga al presente Decreto.
 
-G.O. 23 DE NOVIEMBRE DE 2017.
+DECRETO:
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 351 POR EL QUE SE REFORMAN LOS PÁRRAFOS SEGUNDO Y DÉCIMO DEL ARTÍCULO 4, EL INCISO C) DEL TERCER PÁRRAFO DEL ARTÍCULO 10, LA FRACCIÓN IV DEL ARTÍCULO 33 Y LA FRACCIÓN V DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+https://editoraveracruz.gob.mx/gacetas/2017/11/Gac2017-452%20Lunes%2013%20TOMO%20I%20Ext.pdf
 
-**Transitorio Primero.**
+DECRETO 351 G.O. 23 DE NOVIEMBRE DE 2017
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+Reforma SE REFORMAN LOS PÁRRAFOS SEGUNDO Y DÉCIMO DEL ARTÍCULO 4, EL INCISO número
 
-**Transitorio Segundo.**
+C) DEL TERCER PÁRRAFO DEL ARTÍCULO 10, LA FRACCIÍN IV DEL ARTÍCULO 33 Y LA FRACCIÓN V DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO 52 DE VERACRUZ
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-G.O. 23 DE NOVIEMBRE DE 2017.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 352 POR EL QUE SE ADICIONA LA FRACCIÓN VI AL ARTÍCULO 15 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+DECRETO:https://editoraveracruz.gob.mx/gacetas/2017/11/Gac2017- 468%20Jueves%2023%20Ext.pdf Nota de Editor.
 
-**Transitorio Primero.**
+31/05/2022
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+El Tribunal Pleno, en su sesión celebrada el treinta de mayo de dos mil veintidós, resolvió la acción de inconstitucionalidad 85/2016, promovida por la C omisión Nacional de los Derechos Humanos, en los términos siguientes:
 
-**Transitorio Segundo.**
+PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+SEGUNDO. Se declara la invalidez del artículo 4, párrafo segundo, en su porción normativa ´desde el momento de la concepción hasta la muerte natural, como valor primordial que sustenta el ejercicio de los demás derechos; salvo las excepciones previstas en las leyes´, de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, adicionado mediante el Decreto Número 912, publicado en la Gaceta Oficial de dicha entidad federativa el veintitrés de agosto de dos mil dieciséis y, por extensión, la de la referida porción normativa, reformada mediante el Decreto 351, publicado en el citado medio oficial el veintitrés de noviembre de dos mi diecisiete, las cuales surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Veracruz de Ignacio de la Llave, de conformidad con los apartados VI y VII de esta decisión.
 
-G.O. 23 DE NOVIEMBRE DE 2017.
+TERCERO. Publíquese esta resolución en el Diario Oficial de la Federación, en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave, así como en el Semanario Judicial de la Federación y su Gaceta.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 353 QUE REFORMA Y DEROGA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+Ver ficha 43
 
-**Transitorio Primero.**
+https://www2.scjn.gob.mx/ConsultaTematica/PaginasPub/DetallePub.aspx?Asunt oID=205007
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+DECRETO 352 G.O. 23 DE NOVIEMBRE DE 2017
 
-**Transitorio Segundo.**
+*Reforma número SE ADICIONA LA FRACCIÓN VI AL ARTÍCULO 15 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-El Congreso del Estado deberá adecuar las leyes relativas, conforme a lo dispuesto en este Decreto, dentro de los sesenta días naturales siguientes al inicio de su vigencia.
+53 TRANSITORIOS
 
-G.O. 26 DE DICIEMBRE DE 2017.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 606 QUE REFORMA LOS ARTÍCULOS 58 Y 59 Y ADICIONA EL ARTÍCULO 58 BIS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Primero.**
+DECRETO:
 
-El presente Decreto entrará en vigor al día siguiente de su publicación.
+https://editoraveracruz.gob.mx/gacetas/2017/11/Gac2017-468%20Jueves%2023%20Ext.pdf
 
-**Transitorio Segundo.**
+DECRETO 353 G.O. 23 DE NOVIEMBRE DE 2017
 
-Se derogan todas las disposiciones que lo contravengan y se harán los ajustes necesarios en las leyes respectivas para su correcta implementación.
+*Reforma número SE REFORMA EL INCISO G) DE LA FRACCIÓN XVI; Y SE DEROGA EL INCISO B) DE LA FRACCIÓN XVI, DEL ARTÍCULO 33 DE LA CONSTITUCIÓN POLÍTICA DEL*
 
-**Transitorio Tercero.**
+ESTADO DE VERACRUZ.
 
-Todos los magistrados del Poder Judicial del Estado continuarán en el desempeño de su cargo por el plazo que para cada uno corresponda de acuerdo a su nombramiento, acatando las normas establecidas en la propia Constitución, con la calidad de magistrados propietarios y en igualdad de derechos y condiciones.
+54
 
-G.O. 29 DE MAYO DE 2018.
+TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 646 QUE ADICIONA UN PÁRRAFO SÉPTIMO AL ARTÍCULO 5 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+Segundo. El Congreso del Estado deberá adecuar las leyes relativas, conforme a lo dispuesto en este Decreto, dentro de los sesenta días naturales siguientes al inicio de su vigencia.
 
-**Transitorio Único.**
+https://editoraveracruz.gob.mx/gacetas/2017/11/Gac2017-468%20Jueves%2023%20Ext.pdf
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+DECRETO 606 G.O.26 DE DICIEMBRE DE 2017
 
-G.O. 6 DE SEPTIEMBRE DE 2018.
+*Reforma REFORMA LA FRACCIÓN II DEL ARTÍCULO 58 Y EL ARTÍCULO 59 Y SE ADICIONA EL ARTÍCULO 58 BIS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 758 QUE ADICIONA LA FRACCIÓN VII, RECORRIÉNDOSE LA ACTUAL EN SU ORDEN PARA CONVERTIRSE EN LA FRACCIÓN VIII, AL ARTÍCULO 34 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO”.]*
+55 TRANSITORIOS
 
-**Transitorio Primero.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Segundo. Se derogan todas las disposiciones que lo contravengan y se harán los ajustes necesarios en las leyes respectivas para su correcta implementación.
 
-**Transitorio Segundo.**
+Tercero. Todos los magistrados del Poder Judicial del Estado continuarán en el desempeño de su cargo por el plazo que para cada uno corresponda de acuerdo a su nombramiento, acatando las normas establecidas en la propia Constitución, con la calidad de magistrados propietarios y en igualdad de derechos y condiciones.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO:
 
-**Transitorio Tercero.**
+https://editoraveracruz.gob.mx/gacetas/2017/12/Gac2017-514%20Martes%2026%20TOMO%20IV%20Ext.pdf
 
-El Congreso del Estado deberá adecuar las leyes relativas, conforme a lo dispuesto en este Decreto, dentro de los sesenta días naturales siguientes al inicio de su vigencia.
+DECRETO 646 G.O.29 DE MAYO DE 2018
 
-G.O. 10 DE SEPTIEMBRE DE 2018.
+*Reforma número SE ADICIONA UN PÁRRAFO, QUE SERÁ EL SÉPTIMO AL ARTÍCULO 5 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 746 QUE ADICIONA UN PRIMER PÁRRAFO AL ARTÍCULO 9 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+56
 
-**Transitorio Único.**
+**TRANSITORIOS**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+Único. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-G.O. 10 DE SEPTIEMBRE DE 2018.
+DECRETO:
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 748 QUE REFORMA LA FRACCIÓN XXXIX BIS DEL ARTÍCULO 33 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ”.]*
+https://editoraveracruz.gob.mx/gacetas/2018/05/Gac2018-214%20Martes%2029%20Ext.pdf
 
-**Transitorio Primero.**
+DECRETO 758 G.O. 6 DE SEPTIEMBRE DE 2018
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+*Reforma número SE ADICIONA LA FRACCIÓN VII, RECORRIÉNDOSE LA ACTUAL EN SU ORDEN PARA CONVERTIRSE EN LA FRACCIÓN VIII, AL ARTÍCULO 34 DE LA CONSTITUCIÓN 57 POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-**Transitorio Segundo.**
+**TRANSITORIOS**
 
-Dentro de los noventa días siguientes a la entrada en vigor del presente Decreto, el Congreso del Estado deberá hacer las adecuaciones legales correspondientes para dar cumplimiento al mismo.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-**Transitorio Tercero.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Tercero. El Congreso del Estado deberá adecuar las leyes relativas, conforme a lo dispuesto en este Decreto, dentro de los sesenta días naturales siguientes al inicio de su vigencia.
 
-G.O. 8 DE OCTUBRE DE 2018.
+https://editoraveracruz.gob.mx/gacetas/2018/09/Gac2018- 358%20Jueves%2006%20TOMO%20II%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 747 QUE REFORMA EL ARTÍCULO 36 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ”.]*
+DECRETO 746 G.O.10 DE SEPTIEMBRE 2018
 
-**Transitorio Primero.**
+SE ADICIONA UN PRIMER PÁRRAFO AL ARTÍCULO 9 DE LA CONSTITUCIÓN
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+POLÍTICA DEL ESTADO DE VERACRUZ.
 
-**Transitorio Segundo.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones que se opongan a lo previsto en este Decreto.
+Único. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-**Transitorio Tercero.**
+DECRETO:
 
-Dentro de los sesenta días siguientes a la entrada en vigor del presente Decreto, el Congreso del Estado deberá hacer las adecuaciones a las leyes correspondientes para dar cumplimiento al mismo.
+https://editoraveracruz.gob.mx/gacetas/2018/09/Gac2018-362%20Lunes%2010%20TOMO%20I%20Ext.pdf
 
-G.O. 8 DE OCTUBRE DE 2018.
+DECRETO 748 G.O.10 DE SEPTIEMBRE 2018
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 759 QUE REFORMA EL ARTÍCULO 28 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ".]*
+*Reforma número SE REFORMA LA FRACCIÓN XXXIX BIS DEL ARTÍCULO 33 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-**Transitorio Primero.**
+59
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+**TRANSITORIOS**
 
-**Transitorio Segundo.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Dentro de los noventa días siguientes a la entrada en vigor del presente Decreto, el Congreso del Estado deberá hacer las adecuaciones legales correspondientes para dar cumplimiento al mismo.
 
-**Transitorio Tercero.**
+Tercero. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El Congreso del Estado deberá adecuar las leyes relativas, conforme a lo dispuesto en este Decreto, dentro de los sesenta días naturales siguientes al inicio de su vigencia.
+DECRETO
 
-G.O. 9 DE OCTUBRE DE 2018.
+https://editoraveracruz.gob.mx/gacetas/2018/09/Gac2018-362%20Lunes%2010%20TOMO%20I%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 760 QUE REFORMA LA FRACCIÓN XVII DEL ARTÍCULO 33, LA FRACCIÓN IX DEL ARTÍCULO 71 Y EL SEGUNDO PÁRRAFO DEL ARTÍCULO 76 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 747 G.O. 8 DE OCTUBRE DE 2018
 
-**Transitorio Primero.**
+*Reforma número SE REFORMA EL ARTÍCULO 36 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+60
 
-**Transitorio Segundo.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Primero. El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-G.O. 9 DE OCTUBRE DE 2018.
+Segundo. Se derogan todas las disposiciones que se opongan a lo previsto en este Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 761 QUE REFORMA EL ARTÍCULO 84 PÁRRAFOS PRIMERO Y SEGUNDO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ”.]*
+Tercero. Dentro de los sesenta días siguientes a la entrada en vigor del presente Decreto, el Congreso del Estado deberá hacer las adecuaciones a las leyes correspondientes para dar cumplimiento al mismo.
 
-**Transitorio Primero.**
+https://editoraveracruz.gob.mx/gacetas/2018/10/Gac2018-402%20Lunes%2008%20TOMO%20II%20Ext.pdf
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+DECRETO 759 G.O.8 DE OCTUBRE DE 2018
 
-**Transitorio Segundo.**
+SE REFORMA EL ARTÍCULO 28 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.
 
-Dentro de un plazo de sesenta días naturales, contado a partir de la entrada en vigor de este Decreto, el Congreso del Estado realizará las adecuaciones a la legislación secundaria, a efecto de dar cumplimiento a lo previsto en esta resolución.
+**TRANSITORIOS**
 
-**Transitorio Tercero.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-Se derogan las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 23 DE OCTUBRE DE 2018.
+Tercero. El Congreso del Estado deberá adecuar las leyes relativas, conforme a lo dispuesto en este Decreto, dentro de los sesenta días naturales siguientes al inicio de su vigencia.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 778 QUE ADICIONA UN PÁRRAFO ÚLTIMO AL ARTÍCULO 6 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO:
 
-**Transitorio Primero.**
+https://editoraveracruz.gob.mx/gacetas/2018/10/Gac2018-402%20Lunes%2008%20TOMO%20II%20Ext.pdf
 
-El presente Decreto entrará en vigor a los treinta días hábiles posteriores a su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+DECRETO 760 G.O.9 DE OCTUBRE DE 2018
 
-**Transitorio Segundo.**
+*Reforma número SE REFORMA LA FRACCIÓN XVII DEL ARTÍCULO 33, LA FRACCIÓN IX DEL ARTÍCULO 71 Y EL SEGUNDO PÁRRAFO DEL ARTÍCULO 76 DE LA CONSTITUCIÓN 62 POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+**TRANSITORIOS**
 
-G.O. 23 DE OCTUBRE DE 2018.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 779 QUE ADICIONA UN INCISO D) A LA FRACCIÓN I DEL ARTÍCULO 26, Y REFORMA LA FRACCIÓN XXI DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Primero.**
+DECRETO:
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+https://editoraveracruz.gob.mx/gacetas/2018/10/Gac2018-404%20Martes%2009%20Ext.pdf
 
-**Transitorio Segundo.**
+DECRETO 761 G.O.9 DE OCTUBRE DE 2018
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+*Reforma número SE REFORMA EL ARTÍCULO 84, PÁRRAFOS PRIMERO Y SEGUNDO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-G.O. 29 DE NOVIEMBRE DE 2018.
+63
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 749 QUE REFORMA EL INCISO D) DE LA FRACCIÓN I DEL ARTÍCULO 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+Primero. El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Segundo. Dentro de un plazo de sesenta días naturales, contado a partir de la entrada en vigor de este Decreto, el Congreso del Estado realizará las adecuaciones a la legislación secundaria, a efecto de dar cumplimiento a lo previsto en esta resolución.
 
-**Transitorio Segundo.**
+Tercero. Se derogan las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan a lo previsto en este Decreto.
+https://editoraveracruz.gob.mx/gacetas/2018/10/Gac2018-404%20Martes%2009%20Ext.pdf
 
-G.O. 21 DE DICIEMBRE DE 2018.
+DECRETO 778 G.O.23 DE OCTUBRE DE 2018
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 781 QUE REFORMA LA FRACCIÓN III DEL ARTÍCULO 58, Y ADICIONA LA FRACCIÓN XV AL ARTÍCULO 56 RECORRIÉNDOSE LA SUBSECUENTE, AMBOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ”.]*
+SE ADICIONA UN PÁRRAFO ÚLTIMO AL ARTÍCULO 6 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.
 
-**Transitorio Primero.**
+**TRANSITORIOS**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+64 Primero. El presente Decreto entrará en vigor a los treinta días hábiles posteriores a su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio Segundo.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO:
 
-G.O. 21 DE DICIEMBRE DE 2018.
+https://editoraveracruz.gob.mx/gacetas/2018/10/Gac2018-424%20Martes%2023%20TOMO%20I%20Ext.pdf
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 2 QUE REFORMA EL ARTÍCULO 26 FRACCIÓN I, INCISO A) DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 779 G.O.23 DE OCTUBRE DE 2018
 
-**Transitorio Único.**
+SE ADICIONA UN INCISO D) A LA FRACCIÓN I DEL ARTÍCULO 26 Y SE REFORMA LA FRACCIÓN XXI DEL ARTÍCULO 49 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO Reforma DE VERACRUZ.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+número
 
-G.O. 27 DE DICIEMBRE DE 2018.
+TRANSITORIOS 65 Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-[N. DE. E. TRANSITORIOS DEL “DECRETO NÚMERO 7 POR EL QUE SE REFORMAN Y SE ADICIONAN DIVERSOS ARTÍCULOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Primero.**
+DECRETO:
 
-El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+https://editoraveracruz.gob.mx/gacetas/2018/10/Gac2018-424%20Martes%2023%20TOMO%20I%20Ext.pdf
 
-**Transitorio Segundo.**
+DECRETO 749 G.O. 29 DE NOVIEMBRE DE 2018
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+*Reforma SE REFORMA EL INCISO d) DE LA FRACCIÓN I DEL ARTÍCULO 67 DE LA número CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-G.O. 1 DE ENERO DE 2019.
+66
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 6 QUE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 68 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ”.]*
+**TRANSITORIOS**
 
-**Transitorio Primero.**
+Primero.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Segundo.- Se derogan todas las disposiciones que se opongan a lo previsto en este Decreto.
 
-**Transitorio Segundo.**
+https://editoraveracruz.gob.mx/gacetas/2018/11/Gac2018-478%20Jueves%2029%20TOMO%20II%20Ext.pdf
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 781 G.O.21 DE DICIEMBRE DE 2018
 
-G.O. 28 DE ENERO DE 2019.
+*Reforma SE REFORMA LA FRACCIÓN III DEL ARTÍCULO 58, Y SE ADICIONA LA FRACCIÓN XV AL ARTÍCULO 56 RECORRIÉNDOSE LA SUBSECUENTE, AMBOS DE LA DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 228 POR EL QUE SE ADICIONA UNA FRACCIÓN, QUE SERÁ LA XLIV, CON EL CORRIMIENTO DE LA ACTUAL FRACCIÓN XLIV A XLV, AL ARTÍCULO 33 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+**TRANSITORIOS**
 
-**Transitorio PRIMERO.**
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Segundo.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio SEGUNDO.**
+DECRETO:
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+https://editoraveracruz.gob.mx/gacetas/2018/12/Gac2018-510%20Viernes%2021%20Ext.pdf
 
-G.O. 20 DE JUNIO DE 2019.
+DECRETO 2 G.O.21 DE DICIEMBRE DE 2018
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 254 QUE REFORMA EL ARTÍCULO 4 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+*Reforma SE REFORMA EL ARTÍCULO 26 FRACCIÓN I, INCISO a) DE LA CONSTITUCIÓN número POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-**Transitorio Primero.**
+68 TRANSITORIOS
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio Segundo.**
+DECRETO:
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+https://editoraveracruz.gob.mx/gacetas/2018/12/Gac2018-510%20Viernes%2021%20Ext.pdf
 
-G.O. 20 DE JUNIO DE 2019.
+DECRETO 7 G.O.27 DE DICIEMBRE DE 2018
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 255 SE REFORMA EL PÁRRAFO SEXTO DEL ARTÍCULO 5 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+*Reforma SE REFORMA EL PÁRRAFO NOVENO DEL ARTÍCULO 4 Y SE ADICIONA UN número PÁRRAFO OCTAVO AL ARTÍCULO 5, AMBOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-**Transitorio Primero.**
+69
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+**TRANSITORIOS**
 
-**Transitorio Segundo.**
+Primero. El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 20 DE JUNIO DE 2019.
+DECRETO:
 
-N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 256 QUE REFORMA EL ARTÍCULO 33, FRACCIÓN XVI, INCISO C) DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ”.]
+https://editoraveracruz.gob.mx/gacetas/2018/12/Gac2018-518%20Jueves%2027%20Ext.pdf
 
-**Transitorio Primero.**
+DECRETO 6 G.O.1 DE ENERO DE 2019
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+*Reforma número SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 68 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-**Transitorio Segundo.**
+70
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+**TRANSITORIOS**
 
-**Transitorio Tercero.**
+Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-En un plazo no mayor de sesenta días posteriores al inicio de vigencia de este Decreto, el Congreso del Estado adecuará la legislación secundaria conforme a lo previsto en el mismo.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 20 DE JUNIO DE 2019.
+https://editoraveracruz.gob.mx/gacetas/2019/01/Gac2019-002%20Martes%2001%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 257 QUE REFORMA LA FRACCIÓN X DEL ARTÍCULO 33 Y QUE ADICIONA LAS FRACCIONES XXIV BIS Y XXIV TER AL ARTÍCULO 33 Y LA FRACCIÓN VII BIS AL ARTÍCULO 41 TODOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 228 G.O. 28 DE ENERO DE 2019
 
-**Transitorio Primero.**
+Reforma SE ADICIONA UNA FRACCIÓN, QUE SERÁ LA XLIV, CON EL CORRIMIENTO DE LA ACTUAL FRACCIÓN XLIV A XLV, AL ARTÍCULO 33.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+71 TRANSITORIOS
 
-**Transitorio Segundo.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Tercero.**
+DECRETO:
 
-El Congreso del Estado deberá adecuar las leyes relativas, conforme a lo dispuesto en este Decreto, dentro de los sesenta días naturales siguientes al inicio de su vigencia.
+https://editoraveracruz.gob.mx/gacetas/2019/01/Gac2019-040%20Lunes%2028%20TOMO%20I%20Ext.pdf
 
-G.O. 29 DE JULIO DE 2019.
+DECRETO 254 G.O. 20 DE JUNIO DE 2019
 
-[N. DE E TRANSITORIOS DEL “DECRETO NÚMERO 269 QUE REFORMA EL ARTÍCULO 21 PÁRRAFO PRIMERO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]
+Reforma SE ADICIONA EL PÁRRAFO NOVENO RECORRIENDO LOS PÁRRAFOS SUCESIVOS número
 
-**Transitorio Primero.**
+AL ARTÍCULO 4 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+72 TRANSITORIOS
 
-**Transitorio Segundo.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto. DECRETO:
 
-G.O. 3 DE OCTUBRE DE 2019.
+https://editoraveracruz.gob.mx/gacetas/2019/06/Gac2019-246%20Jueves%2020%20TOMO%20I%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 291 QUE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+DECRETO 255 G.O.20 DE JUNIO DE 2019
 
-**Transitorio Primero.**
+*Reforma SE REFORMA EL PÁRRAFO SEXTO DEL ARTÍCULO 5 DE LA CONSTITUCIÓN número POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+73 TRANSITORIOS
 
-**Transitorio Segundo.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 4 DE FEBRERO DE 2020.
+DECRETO:
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 531 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE EN MATERIA DE IMPLEMENTACIÓN A NIVEL LOCAL DE LA REFORMA FEDERAL AL SISTEMA DE JUSTICIA LABORAL”.]*
+https://editoraveracruz.gob.mx/gacetas/2019/06/Gac2019-246%20Jueves%2020%20TOMO%20I%20Ext.pdf
 
-**Transitorio Primero.**
+DECRETO 256 G.O. 20 DE JUNIO DE 2019
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+*Reforma REFORMA EL ARTÍCULO 33, FRACCIÓN XVI, INCISO C) DE LA CONSTITUCIÓN número POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-**Transitorio Segundo.**
+74 TRANSITORIOS
 
-El Congreso del Estado, dentro de los ciento ochenta días siguientes al inicio de vigencia de este Decreto, deberá expedir y reformar las leyes necesarias para su cumplimiento.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio Tercero.**
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Una vez entrado en vigor el presente Decreto, se realizarán en su caso, los ajustes al Presupuesto de Egresos del Estado, tendentes a la implementación, infraestructura y capacitación de la reforma al Sistema de Justicia Laboral en el Estado.
+Tercero. En un plazo no mayor a sesenta días posteriores al inicio de vigencia de este Decreto, el Congreso del Estado adecuará la legislación secundaria conforme a lo previsto en el mismo.
 
-**Transitorio Cuarto.**
+https://editoraveracruz.gob.mx/gacetas/2019/06/Gac2019-246%20Jueves%2020%20TOMO%20I%20Ext.pdf
 
-Los jueces laborales y el centro de conciliación laboral a que se refieren los artículos 33 fracción XLV y 56 fracción VII inciso a) del presente Decreto iniciarán sus funciones de manera simultánea en la fecha que el H. Congreso del Estado lo disponga en la declaratoria respectiva, una vez que concluyan en el Estado los trabajos de armonización e implementación de la reforma al Sistema de Justicia Laboral, lo cual deberá ser publicado en la Gaceta Oficial del Estado. En tanto, continuarán conociendo y resolviendo las diferencias o conflictos a que se refiere el apartado A del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos la Honorable Junta Local de Conciliación y Arbitraje del Estado y sus Juntas Especiales, en los términos de las disposiciones aplicables.
+DECRETO 257 G.O. 20 DE JUNIO DE 2019
 
-**Transitorio Quinto.**
+SE REFORMA LA FRACCIÓN X DEL ARTÍCULO 33 Y SE ADICIONAN LAS FRACCIONES XXIV BIS Y XXIV TER AL ARTÍCULO 33 Y LA FRACCIÓN VII BIS AL 75 ARTÍCULO 41, TODOS, DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.
 
-El Gobierno del Estado de Veracruz de Ignacio de la Llave dispondrá lo necesario para garantizar los derechos laborales de quienes trabajen en la Honorable Junta de Conciliación y Arbitraje del Estado y sus Juntas Especiales, al concluir éstas sus funciones en los términos previstos en la Constitución General de la República y la Ley Federal del Trabajo al respecto.
+**TRANSITORIOS**
 
-**Transitorio Sexto.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 4 DE MARZO DE 2020.
+Tercero. El Congreso del Estado deberá adecuar las leyes relativas, conforme a lo dispuesto en este Decreto, dentro de los sesenta días naturales siguientes al inicio de su vigencia.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 551 QUE REFORMA EL PÁRRAFO SÉPTIMO DEL ARTÍCULO 5 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ”.]*
+DECRETO:
 
-**Transitorio Primero.**
+https://editoraveracruz.gob.mx/gacetas/2019/06/Gac2019-246%20Jueves%2020%20TOMO%20I%20Ext.pdf
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial del Estado.
+DECRETO 269 G.O. 29 DE JULIO DE 2019
 
-**Transitorio Segundo.**
+*Reforma número SE REFORMA EL ARTÍCULO 21 PÁRRAFO PRIMERO DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ.*
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+76
 
-G.O. 14 DE ABRIL DE 2020.
+TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 553 QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Primero.**
+DECRETO:
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+https://editoraveracruz.gob.mx/gacetas/2019/07/Gac2019-300%20Lunes%2029%20TOMO%20I%20Ext.pdf
 
-**Transitorio Segundo.**
+DECRETO 291 G.O. 3 DE OCTUBRE DE 2019
 
-Dentro de un plazo de noventa días naturales, contado a partir del inicio de la vigencia del presente Decreto, el Congreso del Estado realizará las adecuaciones derivadas del mismo a la Ley Orgánica del Poder Judicial del Estado de Veracruz de Ignacio de la Llave.
+*Reforma número QUE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE*
 
-**Transitorio Tercero.**
+77 TRANSITORIOS
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-G.O. 11 DE MAYO DE 2020.
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 311 QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO:
 
-**Transitorio PRIMERO.**
+https://editoraveracruz.gob.mx/gacetas/2019/10/Gac2019-96%20Jueves%2003%20TOMO%20II%20Ext.pdf
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la en la (sic) Gaceta Oficial, Órgano del Gobierno del Estado.
+DECRETO 531 G.O. 4 DE FEBRERO DE 2020
 
-**Transitorio SEGUNDO.**
+*Reforma número QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE EN MATERIA DE IMPLEMENTACIÓN A NIVEL LOCAL DE LA REFORMA FEDERAL AL SISTEMA DE JUSTICIA LABORAL*
 
-El Congreso del Estado deberá, en un plazo improrrogable de noventa días contado a partir de la entrada en vigor del presente Decreto, realizar las adecuaciones legislativas correspondientes a efecto de observar el principio de paridad de género establecido en esta Constitución, en los términos del presente decreto.
+**TRANSITORIOS**
 
-**Transitorio TERCERO.**
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-Los Ayuntamientos, en el ámbito de su competencia, deberán realizar las modificaciones correspondientes en su reglamentación, para la observancia del principio de paridad de género en los términos del presente Decreto.
+Segundo. El congreso del Estado, dentro de los ciento ochenta días siguientes al inicio de vigencia de este Decreto, deberá expedir y reformar las leyes necesarias para su cumplimiento.
 
-**Transitorio CUARTO.**
+Tercero. Una vez entrado en vigor el presente Decreto, se realizarán en su caso, los ajustes al Presupuesto de Egresos del Estado, tendentes a la implementación, infraestructura y capacitación de la reforma al sistema de Justicia Laboral en el Estado.
 
-La observancia del principio de paridad de género a que se refiere el presente Decreto, será aplicable a quiénes tomen posesión de su encargo, a partir del proceso electoral Estatal o Municipal siguiente a la entrada en vigor del presente Decreto, según corresponda. Por lo que hace a las autoridades que no se renuevan mediante procesos electorales, su integración y designación bajo el principio de paridad de género, habrá de realizarse de manera progresiva a partir de las nuevas designaciones y nombramientos que correspondan en los términos del presente Decreto, de conformidad con la Ley.
+Cuarto. Los jueces laborales y el centro de conciliación laboral a que se refieren los artículos 33 fracción XLV y 56 fracción VII inciso a) del presente Decreto iniciarán sus funciones de manera simultánea en la fecha que el H. Congreso del estado lo disponga en la declaratoria respectiva, una vez que concluyan en el estado los trabajos de armonización e implementación de la reforma al Sistema de Justicia Laboral, lo cual deberá ser publicado en la Gaceta Oficial del Estado. En tanto, continuarán conociendo y resolviendo las diferencia so conflictos a que se refiere el apartado A del artículo 123 de la Constitución Política de lo sestados Unidos Mexicanos la Honorable Junta Local de Conciliación y Arbitraje de Estado y sus Juntas Especiales, en los términos de las disposiciones aplicables.
 
-**Transitorio QUINTO.**
+Quinto. El Gobierno del estado de Veracruz de Ignacio de la Llave, dispondrá lo necesario para garantizar los derechos laborales de quienes trabajen en la Honorable Junta de Conciliación y Arbitraje del estado y sus Juntas Especiales, al concluir éstas sus funciones en los términos previstos en la Constitución General de la República y la Ley Federal del Trabajo al respecto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Sexto. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*NOTA: EL 23 DE NOVIEMBRE DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VIII Y IX, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020, DECLARÓ LA INVALIDEZ DEL DECRETO NÚMERO 576 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE, PUBLICADO EN LA GACETA OFICIAL DE DICHA ENTIDAD FEDERATIVA, LA CUAL SURTIÓ EFECTOS EL 24 DE NOVIEMBRE DE 2020 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/*
+DECRETO:
 
-G.O. 22 DE JUNIO DE 2020.
+https://editoraveracruz.gob.mx/gacetas/2020/02/Gac2020-050%20Martes%2004%20TOMO%20II%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 576 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ”.]*
+DECRETO 551 G.O. 4 DE MARZO DE 2020
 
-**Artículo PRIMERO.**
+*Reforma número QUE REFORMA EL PÁRRAFO SÉPTIMO DEL ARTÍCULO 5 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA 79 LLAVE.*
 
-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+**TRANSITORIOS**
 
-**Artículo SEGUNDO.**
+Primero. El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
-La reforma y adición al artículo 70 de esta Constitución será aplicable a los ediles que sean electos a partir del proceso electoral del año dos mil veintiuno.
+Segundo. Se derogan todas las disposiciones que se opongan a este Decreto.
 
-**Artículo TERCERO.**
+DECRETO:
 
-El Congreso del Estado de Veracruz deberá actualizar normativamente, de inmediato al inicio de vigencia del presente decreto en la Gaceta Oficial del Estado, el Código Electoral para el Estado de Veracruz de Ignacio de la Llave y la Ley Orgánica del municipio libre de Veracruz de Ignacio de la Llave, en lo que corresponda, en términos de lo previsto en el presente Decreto. Las modificaciones legales deberán publicarse a más tardar el último día del mes de julio del año dos mil veinte y se aplicarán para el proceso electoral local 2020-2021.
+https://editoraveracruz.gob.mx/gacetas/2020/03/Gac2020- 092%20Miercoles%2004%20TOMO%20I%20Ext.pdf A CONTINUACIÓN SE TRASCRIBEN LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DE ACCIÓN DE INCONSTITUCIONALIDAD NÚMERO 210/2020, DICTADOS POR EL TRIBUNAL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, POR MEDIO DE LA CUAL SE DECLARÓ LA INVALIDEZ DEL DECRETO 551 QUE REFORMÓ EL ARTÍCULO 5 DE ESTA CONSTITUCIÓN.
 
-**Artículo CUARTO.**
+LOS PUNTOS RESOLUTIVOS DE DICHA SENTENCIA FUERON NOTIFICADOS AL CONGRESO DEL ESTADO DE VERACRUZ CON FECHA 8 DE JUNIO DE 2022, PARA EFECTOS DEL RESOLUTIVO CUARTO.
 
-El Congreso del Estado deberá reformar, a más tardar el 31 de enero del año 2021, las normas legales que estipulan lo relativo a la observancia del principio de paridad de género a que se refiere el artículo 41 de la Constitución Política de los Estados Unidos Mexicanos y será aplicable a quienes tomen posesión de su encargo a partir del proceso electoral local siguiente a la entrada en vigor del Decreto federal publicado el seis de junio del año dos mil diecinueve.
+8/06/2022
 
-G.O. 3 DE AGOSTO DE 2020.
+El Tribunal Pleno, en su sesión celebrada el siete de junio de dos mil veintidós, resolvió la acción de inconstitucionalidad 210/2020, promovida por la Comisión Nacional de los Derechos Humanos, en los términos siguientes:
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 577 POR EL QUE SE REFORMA Y ADICIONA (SIC) DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+“PRIMERO. Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
 
-**Transitorio PRIMERO.**
+SEGUNDO. Se desestima en la presente acción de inconstitucionalidad respecto del artículo 5, párrafo séptimo, en su porción normativa ´Esta Constitución reconoce a los pueblos y comunidades afroamericanas, cualquiera que sea su autodenominación, como parte de la composición pluricultural de Veracruz´ de la constitución Política del Estado de Veracruz de Ignacio de la Llave, reformado mediante el Decreto Número 551, publicado en la Gaceta Oficial de dicha entidad federativa el cuatro de marzo de dos mil veinte.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+TERCERO. Se declara la invalidez del artículo 5, párrafo séptimo, en su porción normativa ´Tendrán en lo conducente los derechos señalados en el presente artículo en los términos que establezcan las leyes, a fin de garantizar su libre determinación, autonomía, desarrollo e inclusión´, de la Constitución Política del Estado de Veracruz de Ignacio de la Llave,
 
-**Transitorio SEGUNDO.**
+*reformado mediante el Decreto Número 551, publicado en la Gaceta oficial de dicha entidad federativa el cuatro de marzo de dos mil veinte, tal como se establece en el considerando quinto de esta determinación.*
 
-En un plazo que no exceda los sesenta días hábiles, contado a partir de la vigencia de este Decreto, el Congreso del Estado deberá armonizar la legislación secundaria aplicable conforme a lo previsto en esta resolución, en materia educativa.
+CUARTO. La declaratoria de invalidez decretada surtirá sus efectos a los doce meses siguientes a la notificación de estos puntos resolutivos al congreso del Estado de Veracruz de Ignacio de la Llave, en la inteligencia de que, dentro del referido plazo, previo desarrollo de la respectiva consulta indígena y afromexicana, ese Congreso deberá legislar en los términos precisados en los considerandos quinto y sexto de esta ejecutoria.
 
-**Transitorio TERCERO.**
+QUINTO. Publíquese esta resolución en el Diario oficial de la Federación, en la Gaceta oficial del Estado de Veracruz, así como en el Semanario Judicial de la Federación y su Gaceta.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Cabe señalar que el tribunal Pleno determinó que la declaratoria de invalidez decretada en este fallo surtirá sus efectos a los doce meses siguientes a partir de la notificación de estos puntos resolutivos al congreso del Estado de Veracruz de Ignacio de la Llave, por lo que le solicito que gire instrucciones para que, a la brevedad se practique la citada notificación, inclusive al Titular del Poder Ejecutivo de dicha entidad federativa.
 
-G.O. 17 DE SEPTIEMBRE DE 2020.
+Publicación en la Gaceta Oficial https://editoraveracruz.gob.mx/gacetas/2023/02/Gac2023-060%20Viernes%2010%20TOMO%20II%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 593 POR EL QUE SE REFORMAN LOS PÁRRAFOS SEGUNDO Y TERCERO DEL ARTÍCULO 72 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 553 G.O. 14 DE ABRIL DE 2020
 
-**Transitorio Primero.**
+*Reforma número QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE 80 IGNACIO DE LA LLAVE.*
 
-Publíquese en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+TRANSITORIOS Primero. El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio Segundo.**
+Segundo. Dentro de un plazo de noventa días naturales, contados a partir del inicio de la vigencia del presente Decreto, El congreso del Estado realizará las adecuaciones derivadas del mismo a la Ley Orgánica del poder Judicial del Estado de Veracruz de Ignacio de la Llave.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+Tercero. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio Tercero.**
+DECRETO:
 
-Tratándose de la Universidad Veracruzana, continuará en vigor lo dispuesto en el artículo 10 penúltimo párrafo de esta Constitución en relación con su presupuesto anual; por lo que, para el cálculo y progresividad de éste seguirá surtiendo efectos lo previsto en el Artículo Segundo Transitorio del Decreto número 350 publicado en la Gaceta Oficial, Órgano del Gobierno del Estado de fecha 13 de noviembre de 2017.
+https://editoraveracruz.gob.mx/gacetas/2020/04/Gac2020-150%20Martes%2014%20TOMO%20III%20Ext.pdf
 
-**Transitorio Cuarto.**
+DECRETO 311 G.O. 11 DE MAYO DE 2020
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+Reforma número QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE 81 ARTÍCULO ÚNICO. Se reforman los artículos 5, párrafo cuarto; 6, párrafo segundo; 15, párrafo primero, y fracciones I, III y VI; 16, párrafo primero, y fracciones III y IV; 18 párrafos primero y segundo; 19, párrafos primero, segundo y octavo; 21, párrafos tercero, cuarto y quinto, 33 fracción XIX; 49, fracciones IV y XIV; 50, párrafo tercero; 57; 58, párrafo primero y fracción I, 67, fracción IV, numeral 1, párrafos primero, tercero y cuarto; 68; 71 fracciones XV y XVI; se adicionan la fracción VII al artículo 15; un cuarto párrafo, recorriéndose el subsecuente, al artículo 50; un segundo párrafo, al artículo 55; un tercer párrafo, recorriéndose el subsecuente, al artículo 67; y una fracción XVII al artículo 71; se deroga la fracción IV del artículo 15, todos de la Constitución Política del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio Quinto.**
+**TRANSITORIOS**
 
-El Congreso del Estado a iniciativa del Poder Ejecutivo, deberá armonizar todas las disposiciones legales de carácter financiero así como desarrollar aquellas que con motivo del mismo resulten necesarias.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio Sexto.**
+SEGUNDO. El Congreso del Estado deberá, en un plazo improrrogable de noventa días contado a partir de la entrada en vigor del presente Decreto, realizar las adecuaciones legislativas correspondientes a efecto de observar el principio de paridad de género establecido en esta Constitución, en los términos del presente decreto.
 
-El Congreso del Estado, el Titular del Poder Ejecutivo, la Secretaría de Finanzas y Planeación del Gobierno del Estado así como todas las unidades presupuestales de la entidad, deberán tomar en consideración las disposiciones del presente Decreto al elaborar, formular, presentar o aprobar sus respectivos proyectos y anteproyectos de Presupuestos correspondientes al ejercicio fiscal 2021, en las fechas o plazos establecidos en los artículos 158, 159 párrafo segundo, 163 y 164 del Código Financiero para el Estado.
+TERCERO. Los Ayuntamientos, en el ámbito de su competencia, deberán realizar las modificaciones correspondientes en su reglamentación, para la observancia del principio de paridad de género en los términos del presente Decreto.
 
-G.O. 18 DE NOVIEMBRE DE 2021.
+CUARTO. La observancia del principio de paridad de género a que se refiere el presente Decreto, será aplicable a quiénes tomen posesión de su encargo, a partir del proceso electoral Estatal o Municipal siguiente a la entrada en vigor del presente Decreto, según corresponda. Por lo que hace a las autoridades que no se renuevan mediante procesos electorales, su integración y designación bajo el principio de paridad de género, habrá de realizarse de manera progresiva a partir de las nuevas designaciones y nombramientos que correspondan en los términos del presente Decreto, de conformidad con la Ley.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 867 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE, EN MATERIA DE INCORPORACIÓN DE REVOCACIÓN DE MANDATO”.]*
+QUINTO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio PRIMERO.**
+https://editoraveracruz.gob.mx/gacetas/2020/05/Gac2020-188%20Lunes%2011%20TOMO%20I%20Ext.pdf
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+DECRETO 576 G.O. 22 DE JUNIO DE 2020
 
-**Transitorio SEGUNDO.**
+POR EL QUE SE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE 82 IGNACIO DE LA LLAVE
 
-Dentro de los 180 días posteriores a la entrada en vigor del presente Decreto, el Congreso del Estado deberá expedir la normatividad procedimental en materia de revocación de mandato a que se refieren los artículos 15 fracción VI inciso j) y 17 párrafo tercero; así mismo emitirá las adecuaciones a la legislación que resulten necesarias a efecto de armonizar el contenido del presente Decreto al orden jurídico veracruzano.
+ARTÍCULO ÚNICO. Se reforman el primer y décimo tercer párrafos del artículo 4; el primer párrafo del artículo 5; el primer y segundo párrafos del artículo 6; las fracciones IV, V inciso c), VI y VII del artículo 15; los párrafos cuarto, quinto, octavo y noveno del artículo 19; el párrafo introductorio, los párrafos primero y segundo del inciso d) del Apartado A) y los párrafos primero, tercero y séptimo del Apartado B del artículo 66; el artículo 70; así como el primer párrafo del artículo 79; se adicionan un párrafo tercero al artículo 5 recorriéndose los subsecuentes; los párrafos tercero y séptimo al artículo 6 recorriéndose los subsecuentes; las fracciones I Bis, I Ter y VIII al artículo 15; un párrafo quinto al artículo 19 recorriéndose los subsecuentes; los incisos g), h), e i) al Apartado A) así como los párrafos noveno y décimo al Apartado B) recorriéndose los subsecuentes, del artículo 66; así como un párrafo tercero al artículo 70; todos de la Constitución Política para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-G.O. 11 DE AGOSTO DE 2022.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 240 POR EL QUE SE ADICIONA LA FRACCIÓN III AL ARTÍCULO 11 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+ARTÍCULO PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
-**Transitorio Primero.**
+ARTÍCULO SEGUNDO. La reforma y adición al artículo 70 de esta Constitución será aplicable a los ediles que sean electos a partir del proceso electoral del año dos mil veintiuno.
 
-El presente Decreto entrará en vigor al día hábil siguiente de su publicación en la Gaceta Oficial.
+ARTÍCULO TERCERO. El Congreso del Estado de Veracruz deberá actualizar normativamente, de inmediato al inicio de vigencia del presente decreto en la Gaceta Oficial del Estado, el Código Electoral para el Estado de Veracruz de Ignacio de la Llave y la Ley Orgánica del municipio libre de Veracruz de Ignacio de la Llave, en lo que corresponda, en términos de lo previsto en el presente Decreto. Las modificaciones legales deberán publicarse a más tardar el último día del mes de julio del año dos mil veinte y se aplicarán para el proceso electoral local 2020-2021.
 
-**Transitorio Segundo.**
+ARTÍCULO CUARTO. El Congreso del Estado deberá reformar, a más tardar el 31 de enero del año 2021, las normas legales que estipulan lo relativo a la observancia del principio de paridad de género a que se refiere el artículo 41 de la Constitución Política de los Estados Unidos Mexicanos y será aplicable a quienes tomen posesión de su encargo a partir del proceso electoral local siguiente a la entrada en vigor del Decreto federal publicado el seis de junio del año dos mil diecinueve
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO:
 
-G.O. 19 DE DICIEMBRE DE 2022.
+https://editoraveracruz.gob.mx/gacetas/2020/06/Gac2020-248%20Lunes%2022%20TOMO%20III%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 247 POR EL QUE SE REFORMA LA FRACCIÓN VI DEL ARTÍCULO 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+NOTA DE EDITOR:
 
-**Transitorio PRIMERO.**
+A CONTINUACIÓN SE TRANSCRIBEN LOS RESOLUTIVOS DE LA ACCIÓN DE INCONSTITUCIONALIDAD 148/2020 Y SUS ACUMULADAS 150/2020, 152/2020, 153/2020, 154/2020, 229/2020, 230/2020 Y 252/2020 POR LA QUE, EL TRIBUNAL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN DECLARÓ LA INVALIDEZ DEL DECRETO 576 POR EL QUE SE REFORMARON Y ADICIONARON DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ (QUE INCLUÍA DISPOSICIONES DEL ARTÍCULO 19), PUBLICADO EN LA GACETA OFICIAL DEL ESTADO EL 22 DE JUNIO DE 2020. EN EL RESOLUTIVO TERCERO DE LA SENTENCIA, SE DETERMINÓ COMO EFECTOS DE LA INVALIDEZ, LA REVIVISCENCIA DE LAS NORMAS VIGENTES ANTERIORES A LA ENTRADA EN VIGOR DEL DECRETO 576 YA INVALIDADO, A PARTIR DE LA NOTIFICACIÓN DE LOS PUNTOS RESOLUTIVOS DE DICHA SENTENCIA AL PODER LEGISLATIVO DEL ESTADO, LA CUAL TUVO VERIFICATIVO EL DÍA 24 DE NOVIEMBRE DE 2020.
 
-El presente Decreto entrará en vigor al día hábil siguiente de su publicación en la Gaceta Oficial Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+“PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad y sus acumuladas.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. Se declara la invalidez del Decreto Número 576 por el que se reforman y
 
-Queda extinto el Tribunal Estatal de Justicia Administrativa de Veracruz. Se derogan todas las disposiciones que se opongan al presente Decreto. A partir de la entrada en funcionamiento del Tribunal de Justicia Administrativa del Estado de Veracruz (TRIJAEV), todas las leyes en que se haga mención al Tribunal extinto se interpretarán referidas al nuevo Tribunal que entra en funciones.
+*adicionan diversas disposiciones de la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, publicado en la Gaceta Oficial de dicha entidad federativa el veintidós de junio de dos mil veinte, en los términos del apartado VIII de la presente decisión.*
 
-**Transitorio TERCERO.**
+TERCERO. La declaratoria de invalidez decretada surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Veracruz de Ignacio de la Llave, dando lugar a la reviviscencia de las normas de la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, previas a la expedición del referido Decreto Número 576, en la inteligencia de que la consulta respectiva y la legislación correspondiente deberán realizarse y emitirse, a más tardar, dentro del año siguiente a la conclusión del proceso electoral en el Estado, cuya jornada electoral inicia la primera semana de enero de dos mil veintiuno, tal como se precisa en el apartado IX de esta determinación.
 
-La LXVI Legislatura del H. Congreso del Estado, deberá de realizar las adecuaciones a la Ley Orgánica del Tribunal Estatal de Justicia Administrativa y a los demás ordenamientos jurídicos aplicables derivadas del presente Decreto, a más tardar dentro de los 30 días posteriores a la entrada en vigor del mismo. En dichos ajustes se podrá establecer la sección especializada en materia de responsabilidad administrativa.
+CUARTO. Publíquese esta resolución en el Diario Oficial de la Federación, en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave, así como en el Semanario Judicial de la Federación y su Gaceta”.
 
-**Transitorio CUARTO.**
+Los datos y la sentencia de la Acción de Inconstitucionalidad 148/2020 y acumuladas, pueden ser consultadas en el portal web de la Suprema Corte de Justicia de la Nación en la liga electrónica siguiente:
 
-Las y los Magistrados del Tribunal Estatal de Justicia Administrativa estarán a lo dispuesto por el presente Decreto. Asimismo, se les otorgará una indemnización por terminación de funciones equivalente a tres meses de percepciones ordinarias.
+https://www2.scjn.gob.mx/ConsultaTematica/PaginasPub/DetallePub.aspx?AsuntoID=272600
 
-**Transitorio QUINTO.**
+Publicación den la Gaceta Oficial
 
-En un plazo no mayor a 60 días posteriores a la fecha de la publicación de la reforma a la Ley Orgánica, se deberán iniciar los procesos constitucionales para dar cumplimiento al presente Decreto. El Congreso del Estado emitirá la convocatoria para la designación del titular del Órgano Interno de Control, dentro de los sesenta días posteriores a la entrada en vigor de las reformas aludidas.
+https://editoraveracruz.gob.mx/gacetas/2021/07/Gac2021-274%20Lunes%2012%20TOMO%20I%20Ext.pdf
 
-**Transitorio SEXTO.**
+Publicación en la Gaceta Oficial del Acuerdo del OPLE https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2021- 024%20Lunes%2018%20TOMO%20II%20Ext.pdf&anio=2021&mes=1
 
-Los recursos materiales, financieros y presupuestales con que cuenta el Tribunal Estatal de Justicia Administrativa, incluyendo todos los bienes, se transferirán al Tribunal de Justicia Administrativa del Estado de Veracruz, al entrar en funciones. Por cuanto al recurso humano se estará a lo dispuesto en (sic) ley. Los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, continuarán tramitándose hasta su resolución final de conformidad con la integración del nuevo Tribunal.
+DECRETO 577 G.O. 3 DE AGOSTO DE 2020
 
-**Transitorio SÉPTIMO.**
+*Reforma número POR EL QUE SE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA*
 
-En términos del artículo 17 de la Constitución Política de los Estados Unidos Mexicanos, hasta en tanto se nombren magistraturas, se suspenderán los plazos procesales, sin que ello implique denegación de la justicia administrativa.
+CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ
 
-**Transitorio OCTAVO.**
+83 DE IGNACIO DE LA LLAVE
 
-Dadas las circunstancias sobre el posible trastorno al funcionamiento del órgano autónomo extinto, dese inicio al procedimiento que en derecho proceda.
+ARTÍCULO ÚNICO. Se reforma el artículo 10; y se adiciona una fracción V con el corrimiento de la actual V a la VI del artículo 16; ambos de la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-G.O. 16 DE AGOSTO DE 2023.
+**TRANSITORIOS**
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 487 QUE REFORMA EL PÁRRAFO SÉPTIMO Y QUE ADICIONA LOS PÁRRAFOS OCTAVO Y NOVENO, CON EL CORRIMIENTO DEL ACTUAL OCTAVO A DÉCIMO, AL ARTÍCULO 5 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ”.]*
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio PRIMERO.**
+SEGUNDO. En un plazo que no exceda los sesenta días hábiles, contado a partir de la vigencia de este Decreto, el Congreso del Estado deberá armonizar la legislación secundaria aplicable conforme a lo previsto en esta resolución, en materia educativa.
 
-El presente Decreto iniciará su vigencia el día de su publicación en la Gaceta Oficial del Estado.
+TERCERO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio SEGUNDO.**
+DECRETO:
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+https://editoraveracruz.gob.mx/gacetas/2020/08/Gac2020-308%20Lunes%2003%20TOMO%20II%20Ext.pdf
 
-G.O. 3 DE NOVIEMBRE DE 2023.
+DECRETO 593 G.O. 17 DE SEPTIEMBRE DE 2020
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 494 QUE REFORMA EL PÁRRAFO PRIMERO Y QUE ADICIONA UN PÁRRAFO TERCERO, CON EL CORRIMIENTO DE LOS SUBSECUENTES, DEL ARTÍCULO 5 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ”.]*
+*Reforma número POR EL QUE SE REFORMAN LOS PÁRRAFOS SEGUNDO Y TERCERO DEL ARTÍCULO 72 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO 84 DE VERACRUZ DE IGNACIO DE LA LLAVE*
 
-**Transitorio PRIMERO.**
+ARTÍCULO ÚNICO. Se reforman los párrafos segundo y tercero del artículo 72 de la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial del Estado.
+**TRANSITORIOS**
 
-**Transitorio SEGUNDO.**
+Primero. Publíquese en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-Se derogan todas las disposiciones que se opongan a este Decreto.
+Segundo. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-G.O. 14 DE OCTUBRE DE 2024.
+Tercero. Tratándose de la Universidad Veracruzana, continuará en vigor lo dispuesto en el artículo 10 penúltimo párrafo de esta Constitución en relación con su presupuesto anual; por lo que, para el cálculo y progresividad de éste seguirá surtiendo efectos lo previsto en el Artículo Segundo Transitorio del Decreto número 350 publicado en la Gaceta Oficial, Órgano del Gobierno del Estado de fecha 13 de noviembre de 2017.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 741 QUE REFORMA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ”.]*
+Cuarto. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio PRIMERO.**
+DECRETO:
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, Órgano del gobierno del Estado, excepto en lo dispuesto en los transitorios siguientes.
+https://editoraveracruz.gob.mx/gacetas/2020/09/Gac2020-374%20Jueves%2017%20TOMO%20II%20Ext.pdf
 
-**Transitorio SEGUNDO.**
+DECRETO 867 G.O. 18 DE NOVIEMBRE DE 2021
 
-La reforma al artículo 21, párrafo segundo, de esta Constitución entrará en vigor noventa días antes del inicio del proceso electoral en que se elijan diputaciones al Congreso del Estado en el año 2030, por lo que el período de las y los diputados elegidos el primer domingo de junio de 2027 iniciará el día cinco de noviembre posterior a la elección y concluirá el treinta y uno de agosto de 2030.
+*Reforma número QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA 85 LLAVE, EN MATERIA DE INCORPORACIÓN DE REVOCACIÓN DE MANDATO*
 
-**Transitorio TERCERO.**
+ARTÍCULO ÚNICO. Se reforman las fracciones VI y VII del artículo 15, la fracción I del artículo 16, el párrafo tercero del artículo 17, el artículo 18, el párrafo primero del artículo 44, el artículo 47, así como el párrafo primero del APARTADO A y los párrafos séptimo y décimo del APARTADO B del artículo 66; y, se adiciona la fracción VIII al artículo 15; todos de la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-La reforma al párrafo primero del artículo 25 de esta Constitución iniciará su vigencia a partir del primero de febrero de 2025, con las salvedades descritas posteriormente y, por tanto, será aplicable para la celebración del segundo periodo de sesiones ordinarias del primer año de ejercicio constitucional de la LXVII Legislatura del Congreso del Estado y para los subsecuentes de esa misma Legislatura.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+
+SEGUNDO. Dentro de los 180 días posteriores a la entrada en vigor del presente Decreto, el Congreso del Estado deberá expedir la normatividad procedimental en materia de revocación de mandato a que se refieren los artículos 15 fracción VI inciso j) y 17 párrafo tercero; así mismo emitirá las adecuaciones a la legislación que resulten necesarias a efecto de armonizar el contenido del presente Decreto al orden jurídico veracruzano.
+
+DECRETO:
+
+https://editoraveracruz.gob.mx/gacetas/2021/11/Gac2021-460%20Jueves%2018%20TOMO%20I%20Ext.pdf
+
+DECRETO 240 G.O. 11 DE AGOSTO 2022
+
+*Reforma número POR EL QUE SE ADICIONA LA FRACCIÓN III AL ARTÍCULO 11 DE LA CONSTITUCIÓN*
+
+POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+86 ARTÍCULO ÚNICO. - Se adiciona la fracción III al artículo 11 de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
+
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día hábil siguiente de su publicación en la Gaceta Oficial.
+
+Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+DECRETO:
+
+https://editoraveracruz.gob.mx/gacetas/2022/08/Gac2022-318%20Jueves%2011%20TOMO%20II%20Ext.pdf
+
+A CONTINUACIÓN SE TRASCRIBEN LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DE ACCIÓN DE INCONSTITUCIONALIDAD NÚMERO 125/2020 Y ACUMULADAS 127/2022 y 128/2022, DICTADOS POR EL TRIBUNAL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, POR MEDIO DE LA CUAL SE DECLARÓ LA INVALIDEZ DEL DECRETO 240 QUE REFORMÓ EL ARTÍCULO 11 EN SU FRACCIÓN III DE ESTA CONSTITUCIÓN.
+
+LOS PUNTOS RESOLUTIVOS DE DICHA SENTENCIA FUERON NOTIFICADOS AL CONGRESO DEL ESTADO DE VERACRUZ CON FECHA 2 DE FEBRERO DE 2023, PARA EFECTOS DEL RESOLUTIVO SEGUNDO.
+
+¨PRIMERO. Es procedente y fundada la presente acción de inconstitucionalidad y sus cumuladas.
+
+SEGUNDO. Se declara la invalidez del artículo 11, fracción III, en su porción normativa “con hijos veracruzanos o”, de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, adicionado mediante el Decreto número 240, publicado en la Gaceta oficial de dicha entidad federativa el once de agosto de dos mil veintidós, la cual surtirá sus efectos a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Veracruz de Ignacio de la Llave, de conformidad con lo establecido en los apartados VI y VIII de este decisión.
+
+TERCERO. Publíquese esta resolución en el Diario Oficial de la Federación, en la Gaceta Oficial del Estado de Veracruz, así como en el Semanario Judicial de la Federación y su Gaceta.
+
+Los datos y la sentencia de la Acción de Inconstitucionalidad 125/2020 y acumuladas, pueden ser consultadas en el portal web de la Suprema Corte de Justicia de la Nación en la liga electrónica siguiente:
+
+https://www2.scjn.gob.mx/ConsultasTematica/Resultados/-0-0-19-125-2020
+
+Publicación en la Gaceta Oficial del Estado.
+
+https://editoraveracruz.gob.mx/gacetas/2023/07/Gac2023-270%20Viernes%2007%20TOMO%20IV%20Ext.pdf
+
+DECRETO 247 G.O. 19 DE DICIEMBRE 2022
+
+POR EL QUE SE REFORMA LA FRACCIÓN VI DEL ARTÍCULO 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE 87 ARTÍCULO ÚNICO. Se reforman los párrafos primero, cuarto, sexto en sus incisos b), c) y f), séptimo y octavo de la fracción VI del artículo 67 de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
+
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día hábil siguiente de su publicación en la Gaceta Oficial Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+
+SEGUNDO. Queda extinto el Tribunal Estatal de Justicia Administrativa de Veracruz. Se derogan todas las disposiciones que se opongan al presente Decreto. A partir de la entrada en funcionamiento del Tribunal de Justicia Administrativa del Estado de Veracruz (TRIJAEV), todas las leyes en que se haga mención al Tribunal extinto se interpretarán referidas al nuevo Tribunal que entra en funciones.
+
+TERCERO. La LXVI Legislatura del H. Congreso del Estado, deberá de realizar las adecuaciones a la Ley Orgánica del Tribunal Estatal de Justicia Administrativa y a los demás ordenamientos jurídicos aplicables derivadas del presente Decreto, a más tardar dentro de los 30 días posteriores a la entrada en vigor del mismo. En dichos ajustes se podrá establecer la sección especializada en materia de responsabilidad administrativa.
+
+CUARTO. Las y los Magistrados del Tribunal Estatal de Justicia Administrativa estarán a lo dispuesto por el presente Decreto. Asimismo, se les otorgará una indemnización por terminación de funciones equivalente a tres meses de percepciones ordinarias.
+
+QUINTO. En un plazo no mayor a 60 días posteriores a la fecha de la publicación de la reforma a la Ley Orgánica, se deberán iniciar los procesos constitucionales para dar cumplimiento al presente Decreto. El Congreso del Estado emitirá la convocatoria para la designación del titular del Órgano Interno de Control, dentro de los sesenta días posteriores a la entrada en vigor de las reformas aludidas.
+
+SEXTO. Los recursos materiales, financieros y presupuestales con que cuenta el Tribunal Estatal de Justicia Administrativa, incluyendo todos los bienes, se transferirán al Tribunal de Justicia Administrativa del Estado de Veracruz, al entrar en funciones. Por cuanto al recurso humano se estará a lo dispuesto en ley. Los procedimientos iniciados con anterioridad a la entrada en vigor del presente Decreto, continuarán tramitándose hasta su resolución final de conformidad con la integración del nuevo Tribunal.
+
+SÉPTIMO. En términos del artículo 17 de la Constitución Política de los Estados Unidos Mexicanos, hasta en tanto se nombren magistraturas, se suspenderán los plazos procesales, sin que ello implique denegación de la justicia administrativa.
+
+OCTAVO. Dadas las circunstancias sobre el posible trastorno al funcionamiento del órgano autónomo extinto, dese inicio al procedimiento que en derecho proceda.
+
+https://editoraveracruz.gob.mx/gacetas/2022/12/Gac2022-502%20Lunes%2019%20TOMO%20IV%20Ext.pdf
+
+DECRETO 487 G.O. 16 DE AGOSTO 2023
+
+QUE REFORMA EL PÁRRAFO SÉPTIMO Y QUE ADICIONA LOS PÁRRAFOS OCTAVO Y NOVENO, CON EL CORRIMIENTO DEL ACTUAL OCTAVO A DÉCIMO, AL ARTÍCULO 88 5 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+ARTÍCULO ÚNICO. Se reforma el párrafo séptimo y se adicionan los párrafos octavo y noveno, con el corrimiento del actual octavo a décimo, al artículo 5 de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
+
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto iniciará su vigencia el día de su publicación en la Gaceta Oficial del Estado.
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.
+
+DECRETO:
+
+https://editoraveracruz.gob.mx/gacetas/2023/08/Gac2023- 326%20Miercoles%2016%20TOMO%20III%20Ext.pdf
+
+DECRETO 494 G.O. 3 DE NOVIEMBRE 2023
+
+*Reforma número QUE REFORMA EL PÁRRAFO PRIMERO Y QUE ADICIONA UN PÁRRAFO TERCERO, CON EL CORRIMIENTO DE LOS SUBSECUENTES, DEL ARTÍCULO 5 DE LA 89 CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE*
+
+ARTÍCULO ÚNICO. Se reforma el párrafo primero y se adiciona un párrafo tercero, con el corrimiento de los subsecuentes, al artículo 5 de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
+
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial del Estado.
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.
+
+DECRETO:
+
+https://editoraveracruz.gob.mx/gacetas/2023/11/Gac2023-440%20Viernes%2003%20TOMO%20I%20Ext.pdf
+
+*NOTA: CON FECHA 26 DE MARZO DE 2024 SE PUBLICÓ EN LA GACETA OFICIAL DEL ESTADO FE DE ERRATAS AL DECRETO 494.*
+
+https://editoraveracruz.gob.mx/gacetas/2024/03/Gac2024-124%20Martes%2026%20TOMO%20IV%20Ext.pdf
+
+DECRETO 741 G.O. 14 DE OCTUBRE 2024
+
+QUE REFORMA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+ARTÍCULO ÚNICO. Se reforman los artículos 21, párrafo segundo; 25, párrafo primero; 26, fracción I, inciso a); 44, párrafo primero, y 49, fracción XXI, de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
+
+…..
+
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto iniciará su vigencia al día siguiente de su publicación en la Gaceta Oficial, Órgano del gobierno del Estado, excepto en lo dispuesto en los transitorios siguientes.
+
+SEGUNDO. La reforma al artículo 21, párrafo segundo, de esta Constitución entrará en vigor noventa días antes del inicio del proceso electoral en que se elijan diputaciones al Congreso del Estado en el año 2030, por lo que el período de las y los diputados elegidos el primer domingo de junio de 2027 iniciará el día cinco de noviembre posterior a la elección y concluirá el treinta y uno de agosto de 2030.
+
+TERCERO. La reforma al párrafo primero del artículo 25 de esta Constitución iniciará su vigencia a partir del primero de febrero de 2025, con las salvedades descritas posteriormente y, por tanto, será aplicable para la celebración del segundo periodo de sesiones ordinarias del primer año de ejercicio constitucional de la LXVII Legislatura del Congreso del Estado y para los subsecuentes de esa misma Legislatura.
 
 En el caso de la LXVIII Legislatura del Congreso del Estado, por excepción, el primer periodo de sesiones ordinarias de su primer año de ejercicio constitucional iniciará el cinco de noviembre de 2027 y concluirá el treinta y uno de enero de 2028, para posteriormente celebrar sus períodos de sesiones ordinarias conforme a lo previsto en el presente Decreto.
 
-**Transitorio CUARTO.**
+CUARTO. La reforma al artículo 44, párrafo primero, de esta Constitución entrará en vigor el primero de diciembre del año 2030, por lo que el período de gubernatura comprendido entre los años 2030 y 2036 iniciará el primer día de diciembre de 2030 y concluirá el día veintinueve de septiembre de 2036.
 
-La reforma al artículo 44, párrafo primero, de esta Constitución entrará en vigor el primero de diciembre del año 2030, por lo que el período de gubernatura comprendido entre los años 2030 y 2036 iniciará el primer día de diciembre de 2030 y concluirá el día veintinueve de septiembre de 2036.
+QUINTO. La reforma al artículo 49, fracción XXI, de esta Constitución iniciará su vigencia a partir del primero de septiembre de 2036.
 
-**Transitorio QUINTO.**
+SEXTO. En un plazo no mayor de sesenta días naturales, contado a partir del inicio de vigencia que corresponda a las reformas contenidas en el presente Decreto, el Congreso del Estado realizará las adecuaciones necesarias a la legislación secundaria, a fin de armonizarla a lo dispuesto en el mismo.
 
-La reforma al artículo 49, fracción XXI, de esta Constitución iniciará su vigencia a partir del primero de septiembre de 2036.
+SÉPTIMO. Se derogan todas las disposiciones que se opongan al presente Decreto
 
-**Transitorio SEXTO.**
+DECRETO:
 
-En un plazo no mayor de sesenta días naturales, contado a partir del inicio de vigencia que corresponda a las reformas contenidas en el presente Decreto, el Congreso del Estado realizará las adecuaciones necesarias a la legislación secundaria, a fin de armonizarla a lo dispuesto en el mismo.
+https://editoraveracruz.gob.mx/gacetas/2024/10/Gac2024-412%20Lunes%2014%20TOMO%20III%20Ext.pdf
 
-**Transitorio SÉPTIMO.**
+DECRETO 227 G.O. 27 DE DICIEMBRE 2024
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA 91 LLAVE
 
-G.O. 27 DE DICIEMBRE DE 2024.
+ARTÍCULO ÚNICO. Se reforman los artículos 33, fracciones XIX, XX, XXI, XXII, XXXVIII y XLVI; 41 fracción V; 55; 56 fracción XI; 57 párrafo segundo, 58, 59, 60, 62, 66 Apartado B párrafos segundo y octavo; 67 Bis fracción I; 77 párrafo primero; y 78 párrafo primero; se adicionan un párrafo, que será el tercero, con el corrimiento del actual tercero a cuarto, del artículo 18; una fracción XLVII, al artículo 33; los párrafos cuarto, quinto y sexto al artículo 57; y se derogan la fracción VIII del artículo 41; la fracción XV, del artículo 56; el artículo 58 Bis, todos de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 227 POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+…
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado de Veracruz.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado de Veracruz.
 
-**Transitorio SEGUNDO.**
-
-El Proceso Electoral Extraordinario 2024-2025 dará inicio el día de la entrada en vigor del presente Decreto. En dicha elección se elegirán las magistraturas de los Tribunales de Disciplina Judicial y la mitad de las magistraturas de los Tribunales Superior de Justicia y de Conciliación y Arbitraje.
+SEGUNDO. El Proceso Electoral Extraordinario 2024-2025 dará inicio el día de la entrada en vigor del presente Decreto. En dicha elección se elegirán las magistraturas de los Tribunales de Disciplina Judicial y la mitad de las magistraturas de los Tribunales Superior de Justicia y de Conciliación y Arbitraje.
 
 Para el caso de Juezas y Jueces de primera instancia, la elección también será escalonada. En el Proceso Electoral Extraordinario 2024-2025 se renovarán la mitad de los cargos de cada Distrito Judicial.
 
@@ -5042,9 +4410,13 @@ El Congreso del Estado tendrá un plazo de diez días hábiles posteriores a la 
 
 Dadas las funciones que actualmente ejercen las y los titulares de los Juzgados Municipales, las cuales se traducen prácticamente en el auxilio de la actividad jurisdiccional a través de la realización de notificaciones, dichos cargos no serán contemplados como de elección popular; por tanto, los Poderes Legislativo y Judicial, deberán realizar los procesos correspondientes para la adecuación y cambio de puesto.
 
-El Consejo General del Organismo Público Local Electoral podrá emitir los acuerdos que estime necesarios para la organización, desarrollo, cómputo y vigilancia del Proceso Electoral Extraordinario 2024-2025 y para garantizar el cumplimiento de las disposiciones constitucionales y legales aplicables para los procesos electorales, observando los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad y paridad de género. Las y los representantes de los partidos políticos ante el Consejo General y ante los órganos desconcentrados no podrán participar en las acciones, actividades y sesiones relacionadas a este proceso.
+El Consejo General del Organismo Público Local Electoral podrá emitir los acuerdos que estime necesarios para la organización, desarrollo, cómputo y vigilancia del Proceso Electoral Extraordinario 2024-2025 y para garantizar el cumplimiento de las disposiciones constitucionales y legales aplicables para los procesos electorales, observando los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad y paridad de género.
 
-Las boletas electorales contendrán, entre otros datos, el cargo y, de ser el caso, la materia. Llevarán impresos los nombres completos de las personas candidatas iniciando por el apellido paterno e indicando la especialización por materia cuando corresponda, asimismo en la boleta se distinguirá la autoridad postulante, el diseño de las boletas será competencia exclusiva del Organismo Público Local Electoral. El listado de personas candidatas distinguirá la autoridad postulante y las candidaturas de las personas juzgadoras que estén en funciones en los cargos a renovar y deseen participar en la elección.
+Las y los representantes de los partidos políticos ante el Consejo General y ante los órganos desconcentrados no podrán participar en las acciones, actividades y sesiones relacionadas a este proceso.
+
+Las boletas electorales contendrán, entre otros datos, el cargo y, de ser el caso, la materia.
+
+Llevarán impresos los nombres completos de las personas candidatas iniciando por el apellido paterno e indicando la especialización por materia cuando corresponda, asimismo en la boleta se distinguirá la autoridad postulante, el diseño de las boletas será competencia exclusiva del Organismo Público Local Electoral. El listado de personas candidatas distinguirá la autoridad postulante y las candidaturas de las personas juzgadoras que estén en funciones en los cargos a renovar y deseen participar en la elección.
 
 La etapa de preparación del Proceso Electoral Extraordinario 2024-2025, iniciará con la primera sesión que el Consejo General del Organismo Público Local Electoral lleve a cabo dentro de los siete días posteriores a la entrada en vigor del presente Decreto.
 
@@ -5054,25 +4426,19 @@ El Organismo Público Local Electoral efectuará los cómputos de la elección, 
 
 *REFORMADO, G.O. 24 DE JULIO DE 2026*
 
-Para el Proceso Electoral 2027-2028, la toma de protesta de las personas aspirantes electas ante el Congreso del Estado se llevará a cabo el 1 º de septiembre de 2028 ante la LXVIII Legislatura.
+Para el Proceso Electoral 2027-2028, la toma de protesta de las personas aspirantes electas ante el Congreso del Estado se llevará a cabo el 1° de septiembre de 2028 ante la LXVIII Legislatura.
 
 *REFORMADO, G.O. 24 DE JULIO DE 2026*
 
-**Transitorio TERCERO.**
+TERCERO. Las Magistradas y Magistrados del Tribunal de Disciplina Judicial que resulten electos en el Proceso Electoral Extraordinario 2024-2025, durarán tres y cinco años en el cargo, por lo que su nombramiento vencerá en el dos mil veintiocho para dos de ellos, y en el dos mil treinta para los otros tres, en función del número de votos que obtenga cada candidatura, correspondiendo un periodo mayor a quien alcance la mayor votación.
 
-Las Magistradas y Magistrados del Tribunal de Disciplina Judicial que resulten electos en el Proceso Electoral Extraordinario 2024-2025, durarán tres y cinco años en el cargo, por lo que su nombramiento vencerá en el dos mil veintiocho para dos de ellos, y en el dos mil treinta para los otros tres, en función del número de votos que obtenga cada candidatura, correspondiendo un periodo mayor a quien alcance la mayor votación.
+CUARTO. El Consejo de la Judicatura continuará ejerciendo las facultades y atribuciones de administración, vigilancia y disciplina del Poder Judicial, hasta en tanto sean creados el Tribunal de Disciplina Judicial y el órgano de administración judicial.
 
-**Transitorio CUARTO.**
-
-El Consejo de la Judicatura continuará ejerciendo las facultades y atribuciones de administración, vigilancia y disciplina del Poder Judicial, hasta en tanto sean creados el Tribunal de Disciplina Judicial y el órgano de administración judicial.
-
-El periodo de los nombramientos de las Consejeras y Consejeros de la Judicatura en funciones a la entrada en vigor del presente Decreto que concluyan antes en (sic) el Proceso Electoral Extraordinario 2024-2025, se prorrogarán hasta la fecha que tomen protesta las Magistradas y Magistrados del Tribunal de Disciplina Judicial que emanen de la elección extraordinaria de dos mil veinticinco.
+El periodo de los nombramientos de las Consejeras y Consejeros de la Judicatura en funciones a la entrada en vigor del presente Decreto que concluyan antes en el Proceso Electoral Extraordinario 2024-2025, se prorrogarán hasta la fecha que tomen protesta las Magistradas y Magistrados del Tribunal de Disciplina Judicial que emanen de la elección extraordinaria de dos mil veinticinco.
 
 Las Consejeras y Consejeros de la Judicatura que se encuentran en funciones a la entrada en vigor del presente Decreto podrán postularse y participar en el Proceso Electoral Extraordinario 2024-2025, para ocupar cualquier cargo de elección popular del Poder Judicial siempre que cumplan con los requisitos constitucionales y legales aplicables.
 
-**Transitorio QUINTO.**
-
-El Tribunal de Disciplina Judicial y el órgano de administración judicial iniciarán sus funciones en la fecha en que tomen protesta las Magistradas y Magistrados del Tribunal de Disciplina Judicial que emanen del Proceso Electoral Extraordinario 2024-2025. En esta misma fecha, el Consejo de la Judicatura quedará extinto.
+QUINTO. El Tribunal de Disciplina Judicial y el órgano de administración judicial iniciarán sus funciones en la fecha en que tomen protesta las Magistradas y Magistrados del Tribunal de Disciplina Judicial que emanen del Proceso Electoral Extraordinario 2024-2025. En esta misma fecha, el Consejo de la Judicatura quedará extinto.
 
 Durante el periodo de transición referido en el párrafo anterior, el Consejo de la Judicatura implementará un plan de trabajo para la transferencia de los recursos materiales, humanos y financieros al Tribunal de Disciplina Judicial en lo que respecta a las funciones de disciplina y vigilancia de los integrantes del Poder Judicial; y al órgano de administración judicial en lo que corresponde a sus funciones administrativas y de carrera judicial.
 
@@ -5082,13 +4448,9 @@ El Consejo de la Judicatura continuará la substanciación de los procedimientos
 
 Las personas que integren el Pleno del órgano de administración judicial deberán ser designadas para iniciar sus funciones el mismo día en que tomen protesta las Magistradas y Magistrados del Tribunal de Disciplina Judicial.
 
-**Transitorio SEXTO.**
+SEXTO. El Congreso del Estado tendrá un plazo de treinta días naturales a partir de la entrada en vigor del presente Decreto para realizar las adecuaciones a las leyes que correspondan para dar cumplimiento al mismo. Entre tanto, se aplicarán en lo conducente de manera directa las disposiciones constitucionales en la materia y, supletoriamente, las leyes en materia electoral en todo lo que no se contraponga al presente Decreto.
 
-El Congreso del Estado tendrá un plazo de treinta días. naturales a partir de la entrada en vigor del presente Decreto para realizar las adecuaciones a las leyes que correspondan para dar cumplimiento al mismo. Entre tanto, se aplicarán en lo conducente de manera directa las disposiciones constitucionales en la materia y, supletoriamente, las leyes en materia electoral en todo lo que no se contraponga al presente Decreto.
-
-**Transitorio SÉPTIMO.**
-
-Los derechos laborales de las personas trabajadoras del Poder Judicial del Estado Veracruz serán respetados en su totalidad. El presupuesto de egresos del ejercicio fiscal correspondiente considerará los recursos necesarios para el pago de pensiones complementarias, apoyos médicos y otras obligaciones de carácter laboral, en los términos que establezcan las leyes o las condiciones generales de trabajo aplicables.
+SÉPTIMO. Los derechos laborales de las personas trabajadoras del Poder Judicial del Estado Veracruz serán respetados en su totalidad. El presupuesto de egresos del ejercicio fiscal correspondiente considerará los recursos necesarios para el pago de pensiones complementarias, apoyos médicos y otras obligaciones de carácter laboral, en los términos que establezcan las leyes o las condiciones generales de trabajo aplicables.
 
 Las Magistradas, Magistrados, Juezas y Jueces de Primera Instancia del Poder Judicial que concluyan su encargo por haber declinado su candidatura o no resultar electas por la ciudadanía para un nuevo periodo conforme al artículo Segundo Transitorio de este Decreto, serán acreedoras al pago de un importe equivalente a tres meses de salario integrado y de veinte días de salario por cada año de servicio prestado como persona juzgadora, así como a las demás prestaciones a que tengan derecho, mismas que serán cubiertas con los recursos estatales que correspondan.
 
@@ -5102,9 +4464,7 @@ Los órganos del Poder Judicial llevarán a cabo los actos y procesos necesarios
 
 *REFORMADO, G.O. 13 DE ENERO DE 2025*
 
-**Transitorio OCTAVO.**
-
-En virtud de la modificación al esquema de designación de la Presidencia del Tribunal Superior de Justicia y del Consejo de la Judicatura, se establece que la persona titular de la Presidencia concluirá su cargo el día que tomen protesta las personas que resulten electas en el Proceso Electoral Extraordinario 2024-2025.
+OCTAVO. En virtud de la modificación al esquema de designación de la Presidencia del Tribunal Superior de Justicia y del Consejo de la Judicatura, se establece que la persona titular de la Presidencia concluirá su cargo el día que tomen protesta las personas que resulten electas en el Proceso Electoral Extraordinario 2024-2025.
 
 Para esta ocasión, el periodo de la Presidencia del Tribunal Superior de Justicia será de dos años, asignada a la persona que obtenga el mayor número de votos en el Proceso Electoral Extraordinario 2024-2025.
 
@@ -5116,217 +4476,225 @@ La persona que ocupe la Presidencia y cuya gestión coincida con un proceso elec
 
 Para la interpretación y aplicación de este Decreto, los órganos del Estado y toda autoridad deberán apegarse estrictamente a su literalidad. No habrá lugar a interpretaciones análogas o extensivas que pretendan inaplicar, suspender, modificar o hacer nugatorios sus términos o su vigencia, ya sea de manera total o parcial.
 
-**Transitorio NOVENO.**
+NOVENO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO:
 
-G.O. 13 DE ENERO DE 2025.
+https://editoraveracruz.gob.mx/gacetas/2024/12/Gac2024-520%20Viernes%2027%20TOMO%20II%20Ext.pdf
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 228 POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 228 G.O. 13 DE ENERO 2025
 
-**Transitorio PRIMERO.**
+*Reforma número POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN*
 
-El presente Decreto entrará en vigor a partir de su publicación en la Gaceta Oficial, Órgano de Gobierno del Estado.
+POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-**Transitorio SEGUNDO.**
+92 ARTÍCULO PRIMERO. Se reforman los artículos 57, párrafo segundo; 59, fracción IV en sus párrafos segundo, tercero y sexto; y 62, párrafos tercero, cuarto, décimo noveno y vigésimo; todos de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+…
 
-G.O. 11 DE JUNIO DE 2025.
+ARTÍCULO SEGUNDO. Se reforman los artículos Segundo, en su párrafo décimo primero; Tercero y Octavo, todos Transitorios del Decreto Número 227 por el que se reforman,
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 248 QUE REFORMA EL ARTÍCULO 5 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+*adicionan y derogan diversas disposiciones de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, publicado en la Gaceta Oficial, Órgano del Gobierno del Estado, el veintisiete de diciembre de dos mil veinticuatro, en el número extraordinario 520, para quedar como sigue:*
 
-**Transitorio PRIMERO.**
+…
 
-Publíquese en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+**TRANSITORIOS**
 
-**Transitorio SEGUNDO.**
+PRIMERO. El presente Decreto entrará en vigor a partir de su publicación en la Gaceta Oficial, Órgano de Gobierno del Estado.
 
-El presente Decreto iniciará su vigencia al día siguiente de su publicación.
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio TERCERO.**
+http://www.editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-2042
 
-Se derogan todas las disposiciones de igual o menor jerarquía en el Estado de Veracruz de Ignacio de la Llave, que se opongan al presente Decreto.
+DECRETO 248 G.O. 11 DE JUNIO 2025
 
-G.O. 11 DE JUNIO DE 2025.
+*Reforma QUE REFORMA EL ARTÍCULO 5 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE.*
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 249 POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+93 ARTÍCULO ÚNICO. Se reforma el artículo 5 de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente Decreto entrará en vigor a partir de su publicación en la Gaceta Oficial, Órgano de Gobierno del Estado.
+PRIMERO. Publíquese en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. El presente Decreto iniciará su vigencia al día siguiente de su publicación.
 
-El Congreso del Estado tendrá un plazo máximo de setenta días naturales a partir de la entrada en vigor del presente Decreto para realizar las adecuaciones necesarias a las leyes que correspondan para darle cumplimiento.
+TERCERO. Se derogan todas las disposiciones de igual o menor jerarquía en el Estado de Veracruz de Ignacio de la Llave, que se opongan al presente Decreto.
 
-**Transitorio TERCERO.**
+DECRETO:
 
-Una vez que entre en vigor la legislación a que hace referencia el artículo Segundo Transitorio, se entenderá extinto el Instituto Veracruzano de Acceso a la Información Pública y Protección de Datos Personales.
+http://www.editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-2473
+
+DECRETO 249 G.O. 11 DE JUNIO 2025
+
+Reforma POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES número DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE 94 ARTÍCULO ÚNICO. Se reforman los artículos 6, párrafo noveno; 67 Bis, fracción I; 77, párrafo primero; y 78, párrafo primero; se adicionan los párrafos que serán el décimo, décimo primero y décimo segundo, con el corrimiento del actual décimo para pasar a ser décimo tercero, al artículo 6; y se deroga la fracción IV del artículo 67, todos de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
+
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor a partir de su publicación en la Gaceta Oficial, Órgano de Gobierno del Estado.
+
+SEGUNDO. El Congreso del Estado tendrá un plazo máximo de setenta días naturales a partir de la entrada en vigor del presente Decreto para realizar las adecuaciones necesarias a las leyes que correspondan para darle cumplimiento.
+
+TERCERO. Una vez que entre en vigor la legislación a que hace referencia el artículo Segundo Transitorio, se entenderá extinto el Instituto Veracruzano de Acceso a la Información Pública y Protección de Datos Personales.
 
 Los Comisionados del Instituto Veracruzano de Acceso a la Información Pública y Protección de Datos Personales que a la entrada en vigor del presente Decreto continúen en su encargo, concluirán sus funciones al iniciar vigencia la legislación a que alude el artículo Segundo Transitorio.
 
-**Transitorio CUARTO.**
-
-Los derechos laborales de las personas servidoras públicas del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales serán respetados en términos de la legislación aplicable. Los recursos humanos con que cuente el referido Instituto pasarán a formar parte de la Contraloría General del Estado. El Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales transferirá los recursos correspondientes al valor del inventario o plantilla de plazas a la Secretaría de Finanzas y Planeación del Gobierno del Estado de Veracruz de Ignacio de la Llave, dentro de los veinte días hábiles siguientes contados a partir de la entrada en vigor de la legislación a que hace referencia el artículo Segundo Transitorio, a fin de que esa dependencia realice las acciones que correspondan, conforme a las disposiciones jurídicas aplicables.
+CUARTO. Los derechos laborales de las personas servidoras públicas del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales serán respetados en términos de la legislación aplicable. Los recursos humanos con que cuente el referido Instituto pasarán a formar parte de la Contraloría General del Estado. El Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales transferirá los recursos correspondientes al valor del inventario o plantilla de plazas a la Secretaría de Finanzas y Planeación del Gobierno del Estado de Veracruz de Ignacio de la Llave, dentro de los veinte días hábiles siguientes contados a partir de la entrada en vigor de la legislación a que hace referencia el artículo Segundo Transitorio, a fin de que esa dependencia realice las acciones que correspondan, conforme a las disposiciones jurídicas aplicables.
 
 Las personas servidoras públicas del Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales que dejen de prestar sus servicios en el mencionado Instituto y que estén obligadas a presentar declaración patrimonial y de intereses, de conformidad con las disposiciones jurídicas aplicables, lo realizarán en los sistemas de la Contraloría General del Estado habilitados para tal efecto. Lo anterior también es aplicable a las personas que se hayan desempeñado como servidoras públicas en el mencionado Instituto y que a la fecha de entrada en vigor del presente Decreto aún tengan pendiente cumplir con dicha obligación.
 
-**Transitorio QUINTO.**
-
-Los recursos materiales con que cuente el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales serán transferidos a la Contraloría General del Estado, dentro de los veinte días hábiles siguientes a la entrada en vigor de la legislación a que hace referencia el artículo Segundo Transitorio.
+QUINTO. Los recursos materiales con que cuente el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales serán transferidos a la Contraloría General del Estado, dentro de los veinte días hábiles siguientes a la entrada en vigor de la legislación a que hace referencia el artículo Segundo Transitorio.
 
 El Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales transferirá los recursos financieros a la Secretaría de Finanzas y Planeación, de conformidad con las disposiciones jurídicas aplicables.
 
 Asimismo, el referido Instituto deberá entregar a la citada dependencia la información y formatos necesarios para integrar la Cuenta Pública y demás informes correspondientes, de conformidad con las disposiciones jurídicas aplicables, dentro de los diez días hábiles siguientes a la entrada en vigor de la legislación referida en el artículo Segundo Transitorio.
 
-**Transitorio SEXTO.**
+SEXTO. Los registros, padrones, sistemas informáticos y claves de acceso, tanto internos como externos, que eran utilizados por el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, incluso los que ya no se utilicen pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Contraloría General del Estado dentro de los veinte días hábiles siguientes a la entrada en vigor de la legislación referida en el artículo Segundo Transitorio.
 
-Los registros, padrones, sistemas informáticos y claves de acceso, tanto internos como externos, que eran utilizados por el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales, incluso los que ya no se utilicen pero contengan registros históricos, incluida su documentación y titularidad, serán transferidos a la Contraloría General del Estado dentro de los veinte días hábiles siguientes a la entrada en vigor de la legislación referida en el artículo Segundo Transitorio.
+SÉPTIMO. Hasta en tanto no se realicen las adecuaciones necesarias a la legislación que dispone el artículo Segundo Transitorio, el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales continuará operando y realizará las atribuciones que le son conferidas a las autoridades garantes locales en términos de la Ley General de Transparencia y Acceso a la Información Pública.
 
-**Transitorio SÉPTIMO.**
+OCTAVO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Hasta en tanto no se realicen las adecuaciones necesarias a la legislación que dispone el artículo Segundo Transitorio, el Instituto Veracruzano de Acceso a la Información y Protección de Datos Personales continuará operando y realizará las atribuciones que le son conferidas a las autoridades garantes locales en términos de la Ley General de Transparencia y Acceso a la Información Pública.
+DECRETO:
 
-**Transitorio OCTAVO.**
+http://www.editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-2473
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO 252 G.O. 30 DE JUNIO 2025
 
-G.O. 30 DE JUNIO DE 2025.
+*Reforma número QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN*
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 252 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-**Transitorio PRIMERO.**
+95 ARTÍCULO ÚNICO. Se reforman los artículos 18, párrafo primero; 50, párrafo tercero; 58, último párrafo; 67, párrafo tercero; y Se adicionan un artículo 18 Bis; una fracción VII al artículo 23; una fracción VIII al artículo 43; y una fracción V al artículo 69; todos de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al presente Decreto.
+DECRETO:
 
-G.O. 4 DE DICIEMBRE DE 2025.
+http://www.editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2025-
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 273 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+258%20Lunes%2030%20TOMO%20IV%20Ext.pdf&anio=2025&mes=6
 
-**Transitorio PRIMERO.**
+DECRETO 273 G.O. 4 DE DICIEMBRE 2025
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+Reforma número POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE 96 ARTÍCULO ÚNICO. Se reforma la fracción XLIV del artículo 33; la fracción XXIII del artículo 49; la fracción I incisos a), b), c) y d) del artículo 67; y se adicionan las fracciones XXIV y XXV al artículo 49, todos de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-**Transitorio SEGUNDO.**
+TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
-El Congreso del Estado, dentro de un plazo de ciento veinte días naturales siguientes a la entrada en vigor del presente decreto, realizará las adecuaciones a la Ley Orgánica de la Fiscalía General del Estado de Veracruz de Ignacio de la Llave.
+SEGUNDO. El Congreso del Estado, dentro de un plazo de ciento veinte días naturales siguientes a la entrada en vigor del presente decreto, realizará las adecuaciones a la Ley Orgánica de la Fiscalía General del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio TERCERO.**
+TERCERO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO:
 
-G.O. 28 DE ENERO DE 2026.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-2947
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 497 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 497 G.O. 28 DE ENERO 2026
 
-**Transitorio PRIMERO.**
+*Reforma QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN número*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz.
+POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-**Transitorio SEGUNDO.**
+97 ARTÍCULO ÚNICO. Se reforman la fracción II del párrafo quinto y la fracción III del párrafo sexto del artículo 10; la fracción IV del artículo 33; las fracciones XVI y XVII del párrafo segundo del artículo 71; y se adicionan dos párrafos al artículo 8; y la fracción XVIII al párrafo segundo del artículo 71, todos de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: ,…
 
-Los municipios del Estado de Veracruz de Ignacio de la Llave contarán con un plazo de ciento ochenta días para que sus Ayuntamientos actualicen su normatividad interna, bandos de policía y buen gobierno, reglamentos, y para la capacitación de su personal, garantizando la correcta aplicación del presente Decreto.
+**TRANSITORIOS**
 
-**Transitorio TERCERO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+SEGUNDO. Los municipios del Estado de Veracruz de Ignacio de la Llave contarán con un plazo de ciento ochenta días para que sus Ayuntamientos actualicen su normatividad interna, bandos de policía y buen gobierno, reglamentos, y para la capacitación de su personal, garantizando la correcta aplicación del presente Decreto.
 
-G.O. 4 DE MAYO DE 2026.
+TERCERO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 508 QUE REFORMA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2026- 040%20Miercoles%2028%20TOMO%20V%20Ext.pdf&anio=2026&mes=1
 
-**Transitorio PRIMERO.**
+DECRETO 508 G.O. 4 DE MAYO 2026
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+*Reforma QUE REFORMA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE*
 
-**Transitorio SEGUNDO.**
+98 ARTÍCULO ÚNICO: Se reforman los artículos 15 fracción V inciso a) numeral 1; 17 párrafo cuarto; 23 fracción I; 26 fracción I inciso d); 29 fracción II; 33 fracciones XI, XXIII y XXIX; 34 fracción III; 35 fracción III; 36 párrafo tercero; 39 párrafo primero y fracción VI; 41 fracción I; 42; 43 párrafo primero y fracciones I y IV; 44 párrafos segundo y tercero; 45; 46; 48 párrafo primero y fracciones II y III; 49 párrafo primero; 51; 64 fracción I inciso b); 65 fracciones II inciso a) y III inciso a); 66 apartado B párrafos octavo y noveno; 67 fracción V inciso c), y fracción VI párrafo quinto; 71 fracción XV; 75 párrafo primero; 81; y 82 fracciones II y III, de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+**TRANSITORIOS**
 
-G.O. 15 DE MAYO DE 2026.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 510 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio PRIMERO.**
+DECRETO:
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado de Veracruz, órgano del Gobierno del Estado.
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2026- 176%20Lunes%2004%20TOMO%20VI%20Ext.pdf&anio=2026&mes=5
 
-**Transitorio SEGUNDO.**
+DECRETO 510 G.O. 15 DE MAYO 2026
 
-Se deroga cualquier disposición que se oponga al presente Decreto.
+*Reforma QUE REFORMA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL número ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE*
 
-**Transitorio TERCERO.**
+99 ARTÍCULO ÚNICO. Se reforma el primer párrafo del artículo 68; y se adiciona un párrafo último al artículo 20; un último párrafo a la fracción XXVIII del artículo 33, y un párrafo último al artículo 66, todos de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-El Organismo Público Local Electoral y el Tribunal Electoral de Veracruz revisarán y adecuarán sus disposiciones normativas, administrativas y presupuestarias para garantizar el cumplimiento del presente Decreto.
+**TRANSITORIOS**
 
-**Transitorio CUARTO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado de Veracruz, órgano del Gobierno del Estado.
 
-De conformidad con lo establecido en el segundo párrafo del artículo Sexto Transitorio del Decreto por el que se reforman los artículos 115, fracción I, párrafo primero, y 116, fracción II, párrafo segundo, y se adiciona al artículo 134, un párrafo cuarto, recorriéndose los subsecuentes en su orden, de la Constitución Política de los Estados Unidos Mexicanos, publicado el veintitrés de abril de dos mil veintiséis en el Diario Oficial de la Federación, los ayuntamientos que, a la entrada en vigor del presente Decreto, cuenten con un número de regidurías menor a quince, conservarán su integración actual; únicamente en los casos en que resulte procedente la modificación de la integración de los ayuntamientos, derivado de variaciones poblacionales u otros requisitos, se realizará conforme a lo establecido en esta Constitución y en la ley.
+SEGUNDO. Se deroga cualquier disposición que se oponga al presente Decreto.
 
-**Transitorio QUINTO.**
+TERCERO. El Organismo Público Local Electoral y el Tribunal Electoral de Veracruz revisarán y adecuarán sus disposiciones normativas, administrativas y presupuestarias para garantizar el cumplimiento del presente Decreto.
 
-Los recursos públicos que resulten como economías o ahorros derivados de la aplicación del presente Decreto permanecerán en la hacienda pública correspondiente y, respetando las autonomías hacendarias, se destinarán a obras de infraestructura pública en beneficio de la población, en los términos de la legislación aplicable, garantizando en todo momento los principios de legalidad, honradez, transparencia y austeridad en el ejercicio del gasto público.
+CUARTO. De conformidad con lo establecido en el segundo párrafo del artículo Sexto Transitorio del Decreto por el que se reforman los artículos 115, fracción I, párrafo primero, y 116, fracción II, párrafo segundo, y se adiciona al artículo 134, un párrafo cuarto, recorriéndose los subsecuentes en su orden, de la Constitución Política de los Estados Unidos Mexicanos, publicado el veintitrés de abril de dos mil veintiséis en el Diario Oficial de la Federación, los ayuntamientos que, a la entrada en vigor del presente Decreto, cuenten con un número de regidurías menor a quince, conservarán su integración actual; únicamente en los casos en que resulte procedente la modificación de la integración de los ayuntamientos, derivado de variaciones poblacionales u otros requisitos, se realizará conforme a lo establecido en esta Constitución y en la ley.
 
-**Transitorio SEXTO.**
+QUINTO. Los recursos públicos que resulten como economías o ahorros derivados de la aplicación del presente Decreto permanecerán en la hacienda pública correspondiente y, respetando las autonomías hacendarias, se destinarán a obras de infraestructura pública en beneficio de la población, en los términos de la legislación aplicable, garantizando en todo momento los principios de legalidad, honradez, transparencia y austeridad en el ejercicio del gasto público.
 
-En cumplimiento de lo previsto por el artículo Octavo Transitorio del Decreto por el que se reforman los artículos 115, fracción I, párrafo primero, y 116, fracción II, párrafo segundo, y se adiciona al artículo 134, un párrafo cuarto, recorriéndose los subsecuentes en su orden, de la Constitución Política de los Estados Unidos Mexicanos, publicado el veintitrés de abril de dos mil veintiséis en el Diario Oficial de la Federación, el presupuesto anual del Congreso del Estado de Veracruz de Ignacio de la Llave no podrá autorizarse, aprobarse ni ejercerse en términos que impliquen incrementos presupuestarios reales respecto del monto aprobado para el ejercicio fiscal dos mil veintiséis, ni podrá incrementar la proporción que represente respecto del Presupuesto de Egresos del Estado en los ejercicios fiscales subsecuentes; en consecuencia, dicho presupuesto únicamente podrá actualizarse conforme a la inflación anual.
+SEXTO. En cumplimiento de lo previsto por el artículo Octavo Transitorio del Decreto por el que se reforman los artículos 115, fracción I, párrafo primero, y 116, fracción II, párrafo segundo, y se adiciona al artículo 134, un párrafo cuarto, recorriéndose los subsecuentes en su orden, de la Constitución Política de los Estados Unidos Mexicanos, publicado el veintitrés de abril de dos mil veintiséis en el Diario Oficial de la Federación, el presupuesto anual del Congreso del Estado de Veracruz de Ignacio de la Llave no podrá autorizarse, aprobarse ni ejercerse en términos que impliquen incrementos presupuestarios reales respecto del monto aprobado para el ejercicio fiscal dos mil veintiséis, ni podrá incrementar la proporción que represente respecto del Presupuesto de Egresos del Estado en los ejercicios fiscales subsecuentes; en consecuencia, dicho presupuesto únicamente podrá actualizarse conforme a la inflación anual.
 
 Quedan expresamente prohibidas las ampliaciones presupuestarias, transferencias, reasignaciones, adecuaciones presupuestarias, reclasificaciones administrativas y cualquier otro mecanismo que tenga por objeto o por efecto incrementar directamente el presupuesto del Congreso del Estado por encima del límite previsto en el último párrafo de la fracción XXVIII del artículo 33 de esta Constitución y en el presente artículo transitorio.
 
 Cualquier disposición, determinación presupuestaria o acto de autoridad que contravenga lo establecido en el presente transitorio será nulo de pleno derecho.
 
-G.O. 2 DE JULIO DE 2026.
+DECRETO:
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 524 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, EN MATERIA DE NO REELECCIÓN Y NEPOTISMO ELECTORAL".]*
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?val=Gac2026- 194%20Viernes%2015%20TOMO%20II%20Ext.pdf&anio=2026&mes=5
 
-**Transitorio PRIMERO.**
+DECRETO 524 G.O. 02 DE JULIO 2026
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+*Reforma QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN número*
 
-**Transitorio SEGUNDO.**
+POLÍTICA DEL ESTADO DE VERACRUZ DE IGANCIO DE LA LLAVE.
 
-Las modificaciones a los artículos 23, 43 y 69 contenidas en el presente Decreto, respecto a la prohibición de nepotismo electoral, serán aplicables a partir de los procesos electorales locales, a celebrarse en 2030.
+100 ARTÍCULO UNICO. Se reforma el último párrafo del artículo 21, así como el segundo párrafo del artículo 70; y se adiciona la fracción VIII al primer párrafo del artículo 23, la fracción IX al primer párrafo del artículo 43 y la fracción VI al artículo 69, todos de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: …
 
-**Transitorio TERCERO.**
+**TRANSITORIOS**
 
-Las modificaciones a los artículos 21 y 70 contenidas en el presente Decreto, respecto a la prohibición de reelección de las personas servidoras públicas en ellas mencionadas, serán aplicables a partir de los procesos electorales locales, a celebrarse en 2030. En consecuencia, las personas que en el año 2030 se encuentren ejerciendo los cargos públicos a que hace referencia el presente Decreto, no podrán postularse para procesos de reelección.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado de Veracruz, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio CUARTO.**
+SEGUNDO. Las modificaciones a los artículos 23, 43 y 69 contenidas en el presente Decreto, respecto a la prohibición de nepotismo electoral, serán aplicables a partir de los procesos electorales, a celebrarse en 2030.
 
-Se deroga cualquier disposición que se oponga al presente Decreto.
+TERCERO. Las modificaciones a los artículos 21 y 70 contenidas en el presente Decreto, respecto a la prohibición de reelección de las personas servidoras públicas en ellas mencionadas, serán aplicables a partir de los procesos electorales locales, a celebrarse en 2030. En consecuencia, las personas que en el año 2030 se encuentren ejerciendo los cargos públicos a que hace referencia el presente Decreto, no podrán postularse para procesos de reelección.
 
-G.O. 24 DE JULIO DE 2026.
+CUARTO. Se deroga cualquier disposición que se oponga al presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 531 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO VERACRUZ DE IGNACIO DE LA LLAVE, EN MATERIA DE REFORMA AL PODER JUDICIAL”.]*
+DECRETO:
 
-**Transitorio PRIMERO.**
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2026- 262%20Jueves%2002%20TOMO%20III%20Ext.pdf&anio=2026&mes=7
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+DECRETO 531 G.O. 24 DE JULIO 2026
 
-**Transitorio SEGUNDO.**
+Reforma POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA número CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, EN MATERIA DE REFORMA AL PODER JUDICIAL 101 ARTÍCULO PRIMERO. Se reforman los artículos 59, párrafo primero, en sus fracciones I, II, párrafo primero y los incisos a), b) y c), III y IV, párrafos segundo, tercero y quinto; y 62, párrafos décimo sexto y décimo séptimo; y se adicionan los párrafos décimo, décimo primero, décimo segundo, décimo tercero y décimo cuarto, al artículo 59; así como los párrafos vigésimo quinto, vigésimo sexto y vigésimo séptimo al artículo 62, de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: …
 
-Los cargos de Juezas y Jueces de Primera Instancia, Magistradas y Magistrados del Tribunal Superior de Justicia del Estado y del Tribunal de Conciliación y Arbitraje, que no hayan sido objeto de renovación en la elección judicial del año 2025, así como las vacantes correspondientes, se elegirán sin excepción en la elección judicial del año 2028, conforme a lo previsto en este Decreto.
+ARTÍCULO SEGUNDO. Se reforman los artículos, SEGUNDO, en sus párrafos octavo y último; TERCERO; SÉPTIMO, en su párrafo cuarto y OCTAVO, en su párrafo tercero; todos Transitorios del Decreto Número 227 por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política del Estado de Veracruz de Ignacio de la Llave publicado en la Gaceta Oficial, Órgano del Gobierno del Estado, el veintisiete de diciembre de dos mil veinticuatro, en el número extraordinario 520; y reformados por el Decreto Número 228 por el que se reforman diversas disposiciones de la Constitución Política del Estado de Veracruz de Ignacio de la Llave publicado en la Gaceta Oficial, Órgano del Gobierno del Estado, el trece de enero de dos mil veinticinco, en el número extraordinario 018; para quedar como sigue:…
 
-**Transitorio TERCERO.**
+**TRANSITORIOS**
 
-Las Magistradas y Magistrados del Tribunal Superior de Justicia del Estado y del Tribunal de Conciliación y Arbitraje que se encuentren en funciones a la entrada en vigor del presente Decreto y cuyo encargo concluiría originalmente durante el año 2027, permanecerán en ellas hasta el año 2028, culminando en la fecha en que tomen protesta las personas que emanen de la elección respectiva.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+
+SEGUNDO. Los cargos de Juezas y Jueces de Primera Instancia, Magistradas y Magistrados del Tribunal Superior de Justicia del Estado y del Tribunal de Conciliación y Arbitraje, que no hayan sido objeto de renovación en la elección judicial del año 2025, así como las vacantes correspondientes, se elegirán sin excepción en la elección judicial del año 2028, conforme a lo previsto en este Decreto.
+
+TERCERO. Las Magistradas y Magistrados del Tribunal Superior de Justicia del Estado y del Tribunal de Conciliación y Arbitraje que se encuentren en funciones a la entrada en vigor del presente Decreto y cuyo encargo concluiría originalmente durante el año 2027, permanecerán en ellas hasta el año 2028, culminando en la fecha en que tomen protesta las personas que emanen de la elección respectiva.
 
 Se exceptúan de la permanencia en el cargo de las Magistraturas a que hace alusión el párrafo anterior, los casos de nombramientos cuya vigencia concluya antes de dicho periodo, los cuales se entenderán como retiros programados. Las personas Magistradas comprendidas en estos supuestos cesarán en sus funciones en la fecha originalmente prevista, en los términos que correspondan conforme a la ley.
 
-**Transitorio CUARTO.**
-
-Por única ocasión, dado el carácter extraordinario del periodo de transición para la plena implementación del nuevo sistema judicial, con motivo de la conclusión del periodo de dos años de la Presidencia del Tribunal Superior de Justicia del Estado en el año 2027, su Pleno elegirá, mediante el voto de la mayoría de sus integrantes, a cualquier Magistrada o Magistrado del propio Tribunal, para ocupar dicha Presidencia durante el periodo comprendido del primero de septiembre de 2027 al treinta y uno de agosto de 2028.
+CUARTO. Por única ocasión, dado el carácter extraordinario del periodo de transición para la plena implementación del nuevo sistema judicial, con motivo de la conclusión del periodo de dos años de la Presidencia del Tribunal Superior de Justicia del Estado en el año 2027, su Pleno elegirá, mediante el voto de la mayoría de sus integrantes, a cualquier Magistrada o Magistrado del propio Tribunal, para ocupar dicha Presidencia durante el periodo comprendido del primero de septiembre de 2027 al treinta y uno de agosto de 2028.
 
 Para tal efecto, deberá convocarse a sesión especial del Pleno del Tribunal Superior de Justicia del Estado, a celebrarse cuando menos con sesenta días naturales de anticipación a la conclusión del periodo de la Presidencia en funciones, conforme a las disposiciones aplicables.
 
-**Transitorio QUINTO.**
-
-A partir del primero de septiembre de 2028, con la toma de protesta de las Magistradas y Magistrados electos en el Proceso Electoral 2027-2028, la rotación de la Presidencia del Tribunal Superior de Justicia se aplicará plenamente conforme al principio establecido en el segundo párrafo del artículo 57 de esta Constitución, bajo las siguientes reglas para el inicio de su ciclo:
+QUINTO. A partir del primero de septiembre de 2028, con la toma de protesta de las Magistradas y Magistrados electos en el Proceso Electoral 2027-2028, la rotación de la Presidencia del Tribunal Superior de Justicia se aplicará plenamente conforme al principio establecido en el segundo párrafo del artículo 57 de esta Constitución, bajo las siguientes reglas para el inicio de su ciclo:
 
 I. Al completarse la renovación integral del Tribunal Superior de Justicia del Estado, su Presidencia para el periodo comprendido del año 2028 al 2031, será ocupada por la Magistrada o Magistrado del propio Tribunal, que obtenga el mayor número de votos correspondiente a la elección judicial del año 2028.
 
@@ -5334,98 +4702,144 @@ II. Las subsecuentes Presidencias del Tribunal Superior de Justicia del Estado s
 
 III. Se exceptúa de la asignación de las subsecuentes presidencias a la persona Magistrada que haya obtenido la mayor votación en el proceso electoral 2024-2025, en virtud de haber ejercido ya la Presidencia del Tribunal Superior de Justicia, durante el periodo de transición previo.
 
-**Transitorio SEXTO.**
-
-Para dar cumplimiento a lo dispuesto en el presente Decreto, el órgano de administración judicial tendrá como fecha límite los primeros diez días del mes de abril de dos mil veintisiete para enviar al Congreso del Estado un informe sobre la situación de las Magistraturas del Tribunal Superior de Justicia, del Tribunal de Disciplina, y de Conciliación y Arbitraje; así como de las Juezas y Jueces de Primera Instancia.
+SEXTO. Para dar cumplimiento a lo dispuesto en el presente Decreto, el órgano de administración judicial tendrá como fecha límite los primeros diez días del mes de abril de dos mil veintisiete para enviar al Congreso del Estado un informe sobre la situación de las Magistraturas del Tribunal Superior de Justicia, del Tribunal de Disciplina, y de Conciliación y Arbitraje; así como de las Juezas y Jueces de Primera Instancia.
 
 Dicho informe deberá especificar, respecto de cada cargo: el nombre de la persona titular, género, adscripción, antigüedad, vigencia de su nombramiento o periodo, entre otros que estime de trascendencia, así como cualquier otra información técnica necesaria para que el Congreso del Estado determine las Magistraturas y Juzgados sujetos a los subsecuentes procesos de renovación o asignación que correspondan.
 
-**Transitorio SÉPTIMO.**
-
-El Congreso del Estado deberá expedir la legislación secundaria que se ajuste al presente Decreto antes del 31 de agosto de 2026.
+SÉPTIMO. El Congreso del Estado deberá expedir la legislación secundaria que se ajuste al presente Decreto antes del 31 de agosto de 2026.
 
 Entre tanto, serán aplicables de manera directa las disposiciones constitucionales contenidas en el presente Decreto y, de manera supletoria, las leyes aplicables en todo aquello que no se oponga a su naturaleza y finalidad.
 
-**Transitorio OCTAVO.**
+OCTAVO. El Organismo Público Local Electoral realizará las adecuaciones reglamentarias, administrativas y operativas necesarias para la organización de la elección judicial del año 2028, incluyendo la documentación electoral, integración de listados de candidaturas, diseño de boletas, escrutinio y cómputo de votos, así como las demás necesarias para garantizar el cumplimiento del presente Decreto.
 
-El Organismo Público Local Electoral realizará las adecuaciones reglamentarias, administrativas y operativas necesarias para la organización de la elección judicial del año 2028, incluyendo la documentación electoral, integración de listados de candidaturas, diseño de boletas, escrutinio y cómputo de votos, así como las demás necesarias para garantizar el cumplimiento del presente Decreto.
+NOVENO. Para el Proceso Electoral 2027-2028, la Comisión Coordinadora de los Comités de Evaluación prevista en el artículo 59 de esta Constitución deberá instalarse conforme a los plazos establecidos en la convocatoria respectiva y emitirá los criterios, metodologías y acuerdos necesarios para el desarrollo de sus funciones.
 
-**Transitorio NOVENO.**
+DÉCIMO. El Pleno del Tribunal de Disciplina Judicial deberá emitir las adecuaciones correspondientes a su Reglamento Interior dentro de un plazo no mayor a sesenta días naturales siguientes a la entrada en vigor del presente Decreto, a efecto de armonizarlo con sus competencias, atribuciones, integración, funcionamiento interno, periodicidad de sesiones, facultades de sus órganos auxiliares, procedimientos de responsabilidad administrativa y evaluación del desempeño de la función judicial.
 
-Para el Proceso Electoral 2027-2028, la Comisión Coordinadora de los Comités de Evaluación prevista en el artículo 59 de esta Constitución deberá instalarse conforme a los plazos establecidos en la convocatoria respectiva y emitirá los criterios, metodologías y acuerdos necesarios para el desarrollo de sus funciones.
+DÉCIMO PRIMERO. El periodo de las Magistradas y Magistrados del Tribunal Superior de Justicia, y del Tribunal de Conciliación y Arbitraje, así como de las Juezas y Jueces de Primera Instancia que resulten electos en la elección judicial del año 2028 conforme al presente Decreto, será de ocho años, concluyendo el treinta y uno de agosto del año 2036.
 
-**Transitorio DÉCIMO.**
+DÉCIMO SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El Pleno del Tribunal de Disciplina Judicial deberá emitir las adecuaciones correspondientes a su Reglamento Interior dentro de un plazo no mayor a sesenta días naturales siguientes a la entrada en vigor del presente Decreto, a efecto de armonizarlo con sus competencias, atribuciones, integración, funcionamiento interno, periodicidad de sesiones, facultades de sus órganos auxiliares, procedimientos de responsabilidad administrativa y evaluación del desempeño de la función judicial.
+DECRETO:
 
-**Transitorio DÉCIMO PRIMERO.**
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac2026- 294%20Viernes%2024%20TOMO%20V%20Ext.pdf&anio=2026&mes=7
 
-El periodo de las Magistradas y Magistrados del Tribunal Superior de Justicia, y del Tribunal de Conciliación y Arbitraje, así como de las Juezas y Jueces de Primera Instancia que resulten electos en la elección judicial del año 2028 conforme al presente Decreto, será de ocho años, concluyendo el treinta y uno de agosto del año 2036.
+Ver. ficha # 91
 
-**Transitorio DÉCIMO SEGUNDO.**
+DECRETO 533 G.O. 13 DE AGOSTO 2026
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+*Reforma POR EL QUE SE REFORMA EL ÚLTIMO PÁRRAFO DE LA FRACCIÓN III DEL número*
 
-G.O. 13 DE AGOSTO DE 2026.
+ARTÍCULO 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 533 POR EL QUE SE REFORMA EL ÚLTIMO PÁRRAFO DE LA FRACCIÓN III DEL ARTÍCULO 67 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+DE IGNACIO DE LA LLAVE 102 ARTÍCULO ÚNICO. Se reforma el último párrafo de la fracción III del artículo 67 de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: …
 
-**Transitorio PRIMERO.**
+**TRANSITORIOS**
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de VeraGac 2026-322 Jueves 13 TOMO II Extcruz (sic) de Ignacio de la Llave.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio SEGUNDO.**
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO:
 
-G.O. 28 DE SEPTIEMBRE DE 2026.
+https://editoraveracruz.gob.mx/sigav2/front/views/ver\_gac\_sistema.php?val=Gac20 26-322%20Jueves%2013%20TOMO%20II%20Ext.pdf&anio=2026&mes=8
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 540 POR EL QUE SE REFORMA EL INCISO B) DE LA FRACCIÓN VI DEL ARTÍCULO 15 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]*
+DECRETO 540 G.O. 28 DE SEPTIEMBRE 2026
 
-**Transitorio PRIMERO.**
+*Reforma POR EL QUE SE REFORMA EL INCISO B) DE LA FRACCIÓN VI DEL ARTÍCULO 15 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE*
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+ARTÍCULO ÚNICO. Se reforma el inciso b) de la fracción VI del artículo 15 de la Constitución Política del Estado Libre y Soberano de Veracruz de Ignacio de la Llave, para quedar como sigue: …
 
-**Transitorio SEGUNDO.**
+**TRANSITORIOS**
 
-El Congreso del Estado de Veracruz de Ignacio de la Llave deberá expedir la legislación secundaria en materia de revocación de mandato en un plazo no mayor a 180 días naturales, contados a partir de la entrada en vigor del presente Decreto.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
-**Transitorio TERCERO.**
+SEGUNDO. El Congreso del Estado de Veracruz de Ignacio de la Llave deberá expedir la legislación secundaria en materia de revocación de mandato en un plazo no mayor a 180 días naturales, contados a partir de la entrada en vigor del presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+TERCERO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-G.O. 15 DE OCTUBRE DE 2026.
+DECRETO:
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 549 QUE REFORMA EL ARTÍCULO 4, PÁRRAFO PRIMERO, Y EL ARTÍCULO 67, FRACCIÓN I, PÁRRAFO TERCERO, Y ADICIONA EL PÁRRAFO DÉCIMO SÉPTIMO AL ARTÍCULO 4 Y UN PÁRRAFO NOVENO A LA FRACCIÓN I DEL ARTÍCULO 67, AMBOS DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE".]*
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-3776
 
-**Transitorio PRIMERO.**
+DECRETO 549 G.O. 28 15 OCTUBRE 2026
 
-El presente Decreto iniciará su vigencia el día de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+QUE REFORMA EL ARTÍCULO 4, PÁRRAFO PRIMERO, Y EL ARTÍCULO 67, FRACCIÓN I, PÁRRAFO TERCERO, Y ADICIONA EL PÁRRAFO DÉCIMO SÉPTIMO AL ARTÍCULO 4 Y UN PÁRRAFO NOVENO A LA FRACCIÓN I DEL ARTÍCULO 67, AMBOS
 
-**Transitorio SEGUNDO.**
+*Reforma DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA número LLAVE*
 
-El Congreso del Estado, dentro de los sesenta días posteriores al inicio de la vigencia del presente Decreto, deberá realizar las adecuaciones legislativas que resulten necesarias a efecto de armonizar el orden jurídico veracruzano.
+ARTÍCULO ÚNICO. Se reforman el artículo 4, párrafo primero, y el artículo 67, fracción I, 104 párrafo tercero; y se adicionan el párrafo décimo séptimo al artículo 4 y un párrafo noveno a la fracción I del artículo 67, ambos de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: …
 
-**Transitorio TERCERO.**
+**TRANSITORIOS**
 
-Dentro del plazo referido en el artículo Segundo Transitorio, la Fiscalía General del Estado ajustará su Reglamento y demás normatividad interna, y en su caso la denominación de su estructura especializada en la materia, a fin de dar cumplimiento a lo dispuesto en el párrafo noveno de la fracción I del artículo 67 de la Constitución Política del Estado; dicha estructura conservará sus atribuciones, su personal y los recursos materiales y financieros que tiene asignados, y continuará con el trámite de los asuntos a su cargo.
+PRIMERO. El presente Decreto iniciará su vigencia el día de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
-**Transitorio CUARTO.**
+SEGUNDO. El Congreso del Estado, dentro de los sesenta días posteriores al inicio de la vigencia del presente Decreto, deberá realizar las adecuaciones legislativas que resulten necesarias a efecto de armonizar el orden jurídico veracruzano.
 
-Se derogan todas las disposiciones legales y administrativas que se opongan al presente Decreto.
+TERCERO. Dentro del plazo referido en el artículo Segundo Transitorio, la Fiscalía General del Estado ajustará su Reglamento y demás normatividad interna, y en su caso la denominación de su estructura especializada en la materia, a fin de dar cumplimiento a lo dispuesto en el párrafo noveno de la fracción I del artículo 67 de la Constitución Política del Estado; dicha estructura conservará sus atribuciones, su personal y los recursos materiales y financieros que tiene asignados, y continuará con el trámite de los asuntos a su cargo.
 
-G.O. 15 DE OCTUBRE DE 2026.
+CUARTO. Se derogan todas las disposiciones legales y administrativas que se opongan al presente Decreto.
 
-[N. DE. TRANSITORIOS DEL “DECRETO NÚMERO 553 QUE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 78 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE”.]
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-3842
 
-**Transitorio PRIMERO.**
+DECRETO 553 G.O. 28 15 OCTUBRE 2026
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 78 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-**Transitorio SEGUNDO.**
+ARTÍCULO ÚNICO. Se reforma el primer párrafo del artículo 78 de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:…
 
-Dentro de un plazo de sesenta días naturales, contado a partir de la entrada en vigor del presente Decreto, el Congreso del Estado realizará las adecuaciones necesarias a la legislación secundaria, a efecto de armonizarla con lo dispuesto en el mismo.
+105
 
-**Transitorio TERCERO.**
+**TRANSITORIOS**
 
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+
+SEGUNDO. Dentro de un plazo de sesenta días naturales, contado a partir de la entrada en vigor del presente Decreto, el Congreso del Estado realizará las adecuaciones necesarias a la legislación secundaria, a efecto de armonizarla con lo dispuesto en el mismo.
+
+TERCERO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+DECRETO:
+
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf.php?id=GAC-3842
+
+DECRETO 565 G.O. 4 DE DICIEMBRE 2026
+
+POR EL QUE SE ADICIONA LA FRACCIÓN X AL ARTÍCULO 43 DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+*Reforma número ARTÍCULO ÚNICO. Se adiciona la fracción X al artículo 43 de la Constitución Política del*
+
+Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: …
+
+106
+
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+SEGUNDO. El presente Decreto será aplicable de conformidad con lo dispuesto por los artículos transitorios segundo y tercero del DECRETO por el que se reforman y adicionan los artículos 82, 116 y 122 de la Constitución Política de los Estados Unidos Mexicanos, en materia de nacionalidad única para el ejercicio de la titularidad de los Poderes Ejecutivos Federal y Locales, publicado en el Diario Oficial de la Federación el 7 de octubre de 2026.
+
+TERCERO. El Congreso del Estado deberá realizar las adecuaciones necesarias a la legislación secundaria en materia electoral, a más tardar el 5 de enero del 2027, a fin de armonizarla con lo dispuesto en el presente Decreto.
+
+CUARTO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+DECRETO:
+
+https://editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf?id=GAC-3967
+
+DECRETO 788 G.O. 17 DE DICIEMBRE 2026
+
+QUE ADICIONA LOS PÁRRAFOS SEGUNDO Y TERCERO AL ARTÍCULO 2 DE LA
+
+CONSTITUCIÓN POLÍTICA DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
+
+ARTÍCULO ÚNICO. Se adicionan los párrafos segundo y tercero al artículo 2 de la Constitución Política del Estado de Veracruz de Ignacio de la Llave, para quedar como 107 sigue: …
+
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto iniciará su vigencia a partir del día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+DECRETO:
+
+https://www.editoraveracruz.gob.mx/sigav2/front/views/cargar\_pdf?val=Gac2026- 502%20Jueves%2017%20TOMO%20III%20Ext.pdf&anio=2026&mes=12

@@ -12,7 +12,9 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-10-21'
+congress_source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/10/Ley%20Org%C3%A1nica%20del%20Municipio%20Libre%20del%20Estado%20%28%20al%2021%20de%20octubre%20de%202026%29.pdf
+corrected_articles:
+- '127'
 ---
 
 # Ley Orgánica del Municipio Libre del Estado de San Luis Potosí
@@ -2437,7 +2439,7 @@ Dentro de los dos meses siguientes a su toma de posesión, los ayuntamientos con
 
 ###### Artículo 127.
 
-La aplicación de recursos federales o estatales transferidos al Ayuntamiento según leyes y convenios, a gastos municipales distintos a los previstos, dará lugar a responsabilidad de quienes ordenen la desviación y de los que la consientan.
+\*(DEROGADO, P.O. 04 DE DICIEMBRE DE 2004)
 
 ###### Artículo 128.
 

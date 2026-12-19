@@ -12,7 +12,9 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-04-07'
+congress_source: https://congresogro.gob.mx/legislacion/codigos/ARCHI/CODIGO-CIVIL-DEL-ESTADO-LIBRE-Y-SOBERANO-DE-GUERRERO-358.pdf
+corrected_articles:
+- '431'
 ---
 
 # Código Civil del Estado Libre y Soberano de Guerrero, Número 358
@@ -2507,7 +2509,9 @@ Las personas cónyuges, tendrán capacidad para administrar, contratar o dispone
 
 ###### Artículo 431.
 
-El varón y la mujer casados, menores de edad, tendrán la administración de sus bienes, en los términos del artículo que precede, pero necesitarán autorización judicial para enajenarlos, gravarlos o hipotecarlos y un tutor para sus negocios judiciales.
+Derogado.
+
+*DEROGADO, P.O. EDICIÓN No. 93 ALCANCE I, VIERNES 21 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 432.
 

@@ -12,7 +12,29 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-11-20'
+congress_source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Transito%2020-11-2026.docx
+corrected_articles:
+- '28'
+- '29'
+- '30'
+- '31'
+- '32'
+- '33'
+- '34'
+- '35'
+- '36'
+- '37'
+- '38'
+- '39'
+- '40'
+- '41'
+- '42'
+- '43'
+- '44'
+- '45'
+- '46'
+- '47'
+- '48'
 ---
 
 # Ley de Tránsito del Estado de Tamaulipas
@@ -779,231 +801,93 @@ Los Ayuntamientos, a través de la dependencia competente, podrán autorizar a l
 
 ###### Artículo 28.
 
-Corresponde al Estado la prestación del servicio público de transporte, el cual podrá concesionarlo a los particulares en los casos y con las condiciones que esta Ley señala, estableciendo las modalidades que dicte el interés público.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 29.
 
-El Servicio Público de Transporte Urbano, Suburbano y Foráneo podrá ser:
-
-I. De pasajeros;
-
-II. De carga; y,
-
-III. Mixto.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 30.
 
-Servicio Público de Transporte de Pasajeros y de Carga, es aquel que se presta regular y uniformemente en las vías públicas de jurisdicción Estatal mediante una retribución de los usuarios.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 31.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 1993*
-
-La concesión o permiso del servicio público de transporte de pasajeros, estará sujeta a la ruta, itinerarios, horarios, tarifas, modalidades y restricciones que determine el Reglamento.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 32.
 
-Las concesiones y/o permisos para el servicio público de transporte, se ajustarán a las siguientes modalidades:
-
-I. De personas:
-
-a). - Arrendamiento de vehículos sin chofer;
-
-b). - Vehículos de sitio;
-
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 1993*
-
-c). - Vehículos de alquiler libres;
-
-d). - Vehículos de ruta; y
-
-e). - Servicio exclusivo de turismo.
-
-II. De carga:
-
-a). - Servicio de carga en general;
-
-b). - Servicio express; y
-
-*ADICIONADO, P.O. 29 DE DICIEMBRE DE 1993*
-
-c). - Vehículos en arrendamiento.
-
-d). - Servicio especial.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 33.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 1993*
-
-Las concesiones o permisos para el Servicio Público de Transporte se otorgarán en favor de aquellas personas físicas o morales mexicanas que garanticen una mejor prestación del servicio y se obliguen a respetar la autonomía del usuario para que realice la contratación correspondiente.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 34.
 
-Ninguna persona física podrá disfrutar de más de tres concesiones, sea en el mismo o en diferente servicio.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 35.
 
-Quedan prohibidas las transferencias de concesiones y/o permisos a personas o Sociedades de rutas distintas, o de una población a otra.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 36.
 
-El Gobernador del Estado podrá otorgar concesiones y/o permisos del Servicio Público de Transporte, cuando se reúnan los requisitos siguiente:
-
-I. Que los estudios técnicos y económicos efectuados por la Secretaría, declaren la existencia de una necesidad de transporte y su satisfacción mediante la prestación del servicio a que se refiera;
-
-II. Que los interesados formulen la solicitud correspondiente, que se garantice la prestación del servicio y se cumplan los demás requisitos previstos en el Reglamento;
-
-III. Que la Secretaría declare justificada la aptitud legal y material del solicitante para la prestación del servicio.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 37.
 
-El acuerdo por el cual se otorga una concesión o un permiso de Servicio Público de Transporte, deberá publicarse en el Periódico Oficial del Estado.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 38.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 1993*
-
-Las personas físicas o morales que realicen el servicio de transporte en las modalidades de escolar, de funeraria, de carga o de personal, con vehículos de su propiedad, para la satisfacción de sus necesidades, sólo requerirán de autorización expedida por el Titular de la Secretaría, debiendo acreditar para tal caso, que sus vehículos se encuentran provistos de los equipos y dispositivos para garantizar una eficiente prestación del servicio y que además, reúnen los requisitos de seguridad e higiene previstos en esta Ley y su Reglamento.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 #### Capítulo VII · DE LOS DERECHOS Y OBLIGACIONES DE LOS CONCESIONARIOS
 
 ###### Artículo 39.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 1993*
-
-La concesión o permiso del servicio público de transporte otorga a su titular los derechos siguientes:
-
-I. Operar el servicio público en las condiciones y modalidades autorizadas;
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 1993*
-
-II. Cobrar a los usuarios la retribución correspondiente por la prestación del servicio, en los términos señalados por la Ley;
-
-III. Participar en la Comisión Consultiva de Tránsito y Transporte, cuando para ello sea convocado por el Coordinador General.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 40.
 
-Son obligaciones de los Concesionarios del Servicio Público de Transporte, las siguientes:
-
-I. Prestar el servicio en las condiciones y modalidades de la concesión;
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 1993*
-
-II. Respetar las tarifas, horarios, rutas e itinerarios aprobados por la Secretaría, para el servicio público de transporte de pasajeros;
-
-III. Conservar los vehículos, terminales e instalaciones accesorias en condiciones que garanticen la seguridad, funcionalidad e higiene;
-
-IV. Cubrir a los usuarios y a los terceros, los daños que se les pudiera causar con la prestación del servicio;
-
-V. (DEROGADA, P.O. 29 DE DICIEMBRE DE 1993)
-
-VI. Otorgar las facilidades necesarias a las autoridades de la Secretaría, en la inspección de vehículos, instalaciones y documentos relacionados con la concesión.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 #### Capítulo VIII · DE LA SUSPENSION Y CANCELACION DE LICENCIAS, CONCESIONES Y PERMISOS
 
 ###### Artículo 41.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 1993*
-
-Las concesiones o permisos de servicio público de transporte se cancelarán por el Titular del Poder Ejecutivo por las siguientes causas:
-
-I. Por transferir la concesión sin autorización de la Secretaría;
-
-II. Por carecer de los vehículos, instalaciones y accesorios previstos en esta Ley y su Reglamento;
-
-III. Por no iniciar la prestación del servicio dentro del plazo que fije la autoridad;
-
-IV. Por no cumplir con las condiciones y modalidades en la prestación del servicio, establecidas en la concesión;
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 1993*
-
-V. Por no reunir los vehículos los requisitos exigidos por esta Ley y su Reglamento, para garantizar una eficiente prestación del servicio;
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 1993*
-
-VI. Por no sujetarse a las tarifas e itinerarios autorizados para el servicio público de transporte de pasajeros;
-
-*REFORMADA, P.O. 29 DE DICIEMBRE DE 1993*
-
-VII. Por interrumpir la prestación del servicio concesionado durante treinta días, sin causa justificada, acumulados dentro de un período de ciento ochenta días;
-
-VIII. Por modificar sin autorización las características señaladas en la concesión o permiso;
-
-*ADICIONADA, P.O. 29 DE DICIEMBRE DE 1993*
-
-IX. Por conducir el concesionario el vehículo utilizado para la prestación del servicio en estado de ebriedad o bajo la influencia de estupefacientes, drogas o sustancias similares; o permitir que se conduzca de manera reiterada en las mismas condiciones;
-
-*ADICIONADA, P.O. 29 DE DICIEMBRE DE 1993*
-
-X. Por conducir o permitir que se conduzca el vehículo utilizado en la prestación del servicio con exceso de velocidad en forma reiterada, según criterio de la Secretaría. Para este efecto, la Secretaría recabará las boletas de infracción correspondientes para integrar los expedientes respectivos; o,
-
-*ADICIONADA, P.O. 29 DE DICIEMBRE DE 1993*
-
-XI. Impedir, por vías de hecho, la autonomía de los usuarios en la contratación de los servicios que requieran o, interrumpir el libre tránsito de vehículos o personas;
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 42.
 
-Los permisos se cancelarán:
-
-I. Por el incumplimiento de las condiciones y modalidades exigidas para su otorgamiento; y
-
-II. Por las causas previstas en el Artículo 41, que sean aplicables.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 43.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 1993*
-
-Procede la suspensión de licencia, concesión o permiso hasta por un término de 1 a 6 meses a juicio de la Secretaria:
-
-I. Por conducir o permitir que se conduzca el vehículo utilizado en la prestación del servicio con exceso de velocidad;
-
-II. Por permitir que se conduzca el vehículo utilizado para la prestación del servicio de Transporte, en estado de ebriedad o bajo la influencia de estupefacientes, drogas o sustancias similares;
-
-III. Al que habiendo cometido una infracción se dé a la fuga.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 44.
 
-*REFORMADO, P.O. 29 DE DICIEMBRE DE 1993*
-
-Para la cancelación de una concesión o permiso, se observará el procedimiento siguiente:
-
-I. La Secretaría deberá notificar al concesionario o permisionario las causas que motivan la iniciación del procedimiento, citándolo a una audiencia de pruebas y alegatos, con el apercibimiento de que en caso de que no comparezca sin motivo justificado, se le tendrán por ciertas las causas de cancelación materia del procedimiento.
-
-II. La Secretaría valorará las pruebas aportadas y en un término de 10 días hábiles emitirá el Proyecto de resolución, turnándolo de inmediato al Ejecutivo para su sanción correspondiente.
-
-III. El Ejecutivo, en caso de encontrar procedente la cancelación, emitirá el Acuerdo respectivo, ordenando la notificación al interesado y su publicación en el Periódico Oficial del Estado.
-
-Contra el Acuerdo que decrete la cancelación de la concesión o permiso no procede recurso alguno.
-
-La determinación que cancele una concesión o permiso, se decretará sin perjuicio de que se sancionen otras infracciones en que hayan incurrido los prestadores del servicio.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 45.
 
-El Estado tendrá en todo tiempo la facultad de prestar el servicio público de transporte, cuando así lo exija el interés social.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 #### Capítulo IX · DE LAS COMISIONES CONSULTIVAS DEL TRANSPORTE
 
 ###### Artículo 46.
 
-En aquellos Municipios en los que lo requiera el interés público, se creará una Comisión Consultiva de Tránsito y Transporte, como un organismo técnico y de consulta que promueva la participación social en la consecución de los fines que esta Ley establece.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).).
 
 ###### Artículo 47.
 
-*REFORMADO, P.O. 6 DE SEPTIEMBRE DE 2006*
-
-Cada comisión se integrará por un Coordinador General, que será el Presidente Municipal; un representante del Gobierno del Estado, designado por el Ejecutivo; un representante de la Secretaría; un representante de la Secretaría de Desarrollo Economico y del Empleo, un representante de la Secretaría de Turismo; un representante de la Secretaría de Finanzas, y el número de representantes de los usuarios y de los concesionarios o permisionarios del servicio público del transporte, que determine la Secretaría.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 ###### Artículo 48.
 
-Las Comisiones Consultivas de Tránsito y Transporte tendrán las atribuciones siguientes:
-
-I. Realizar los estudios y emitir su opinión ante las autoridades competentes, en relación a las tarifas, rutas e itinerarios del Servicio Público de Transporte.
-
-II. Promover programas y campañas sobre educación vial, a fin de fomentar la conciencia ciudadana para la estricta observancia de esta Ley y su Reglamento.
-
-III. Recibir y canalizar ante las autoridades competentes, las quejas de la comunidad por anomalías de las autoridades de Tránsito; y
-
-IV. Las demás que a juicio de la Comisión Consultiva cumplan con sus objetivos, siempre que no contravengan las disposiciones de esta Ley y su Reglamento.
+Derogado (Artículo Tercero del Decreto LX-1080, P.O No. 130 del 2 de noviembre de 2010 relativo al Decreto No. 668, del P.O No. 19 del 12 de febrero de 2002).
 
 #### Capítulo X · DE LAS SANCIONES Y MEDIOS DE IMPUGNACIÓN
 

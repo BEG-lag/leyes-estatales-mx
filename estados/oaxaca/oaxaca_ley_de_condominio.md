@@ -12,7 +12,6 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2021-09-18'
 ---
 
 # Ley que Regula el Régimen de Propiedad en Condominio de Inmuebles para el Estado de Oaxaca

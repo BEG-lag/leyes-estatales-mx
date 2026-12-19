@@ -12,8 +12,8 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: atrasado
 audit_date: '2026-12-19'
-congress_last_reform: '2026-12-12'
 audit_note: Esa reforma entra en vigor el 01-01-2027. Hasta el 31-12-2026 rige este texto.
+congress_last_reform: '2026-12-12'
 ---
 
 # Ley de Hacienda del Estado de Tabasco

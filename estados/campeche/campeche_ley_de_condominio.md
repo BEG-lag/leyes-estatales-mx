@@ -12,7 +12,6 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '1980-05-15'
 ---
 
 # Ley de Fraccionamientos, Unidades Habitacionales, Condominios y Uso de Inmuebles en Tiempo Compartido del Estado de Campeche

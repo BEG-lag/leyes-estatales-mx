@@ -12,7 +12,9 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2019-12-13'
+congress_source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-DE-HACIENDA-MUNICIPAL-DEL-ESTADO-DE-GUERRERO-492-2021-03-10.pdf
+corrected_articles:
+- '86'
 ---
 
 # Ley Número 492 de Hacienda Municipal del Estado de Guerrero
@@ -849,13 +851,7 @@ Contribuciones especiales son las prestaciones establecidas en la ley a cargo de
 
 ###### Artículo 86.
 
-Es objeto de la presente contribución, la instalación, mantenimiento y conservación del alumbrado público, que comprende la ampliación, mejora, rehabilitación y reposición de líneas, luminarias, lámparas y accesorios.
-
-Es sujeto pasivo toda persona, física o moral, que obtenga un beneficio directo derivado de la ejecución de obras de la instalación, mantenimiento y conservación del alumbrado público; los que sean contribuyentes del Derecho por Servicio de Alumbrado Público (DSAP), no estarán obligados a cubrir esta contribución.
-
-Para fijar el monto de la contribución se tomarán en cuenta los metros lineales que los predios tengan de frente a la vía pública, de acuerdo a la clasificación y tarifa que se establezca en la respectiva ley de ingresos.
-
-La contribución será semestral y deberá liquidarse en una sola exhibición durante los primeros dos meses de cada período.
+Derogado.
 
 ###### Artículo 87.
 

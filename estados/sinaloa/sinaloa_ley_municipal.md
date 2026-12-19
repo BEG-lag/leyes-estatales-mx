@@ -5,18 +5,18 @@ slug: sinaloa_ley_municipal
 kind: ley
 jurisdiction: Sinaloa
 published: '2001-11-26'
-last_reform: '2026-09-04'
+last_reform: '2026-11-30'
 articles: 141
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=22823&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-10'
-audit: sin_confirmar
+source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_42.doc
+publisher: H. Congreso del Estado de Sinaloa
+captured: '2026-12-19'
+audit: coincide
 audit_date: '2026-12-19'
 ---
 
 # Ley de Gobierno Municipal del Estado de Sinaloa
 
-#### Capítulo I · DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -34,9 +34,7 @@ En ejercicio de esta atribución, estarán facultados para aprobar y expedir los
 
 I. Regular el funcionamiento del ayuntamiento y de la administración pública municipal, así como establecer sus órganos de gobierno interno;
 
-*REFORMADA, P.O. 23 DE SEPTIEMBRE DE 2022*
-
-II. Establecer los procedimientos para el nombramiento y remoción de los servidores públicos, observando siempre el principio de paridad de género, en el entendido de que si las y los servidores públicos correspondientes incumplen con lo estipulado en esta disposición incurrirán en la falta administrativa establecida en la fracción I Bis del artículo 49 de la Ley de Responsabilidades Administrativas del Estado de Sinaloa;
+II. Establecer los procedimientos para el nombramiento y remoción de los servidores públicos, observando siempre el principio de paridad de género, en el entendido de que si las y los servidores públicos correspondientes incumplen con lo estipulado en esta disposición incurrirán en la falta administrativa establecida en la fracción 1 Bis del artículo 49 de la Ley de Responsabilidades Administrativas del Estado de Sinaloa; (Ref. Según Dec. No. 257, publicado en el P.O. No. 115, del 23 de Septiembre de 2022).
 
 III. Regular las materias, procedimientos, funciones y servicios públicos de su competencia;
 
@@ -46,9 +44,7 @@ V. Emitir el Reglamento que señale las demarcaciones que para efectos administr
 
 ###### Artículo 4.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
-
-El territorio del Estado se divide en veinte municipios con las denominaciones siguientes: Ahome, El Fuerte, Choix, Guasave, Juan José Ríos, Sinaloa, Angostura, Salvador Alvarado, Mocorito, Badiraguato, Culiacán, Navolato, Eldorado, Elota, Cosalá, San Ignacio, Mazatlán, Concordia, Rosario y Escuinapa, con la extensión y límites que actualmente les corresponden.
+El territorio del Estado se divide en veinte municipios con las denominaciones siguientes: Ahome, El Fuerte, Choix, Guasave, Juan José Ríos, Sinaloa, Angostura, Salvador Alvarado, Mocorito, Badiraguato, Culiacán, Navolato, Eldorado, Elota, Cosalá, San Ignacio, Mazatlán, Concordia, Rosario y Escuinapa, con la extensión y límites que actualmente les corresponden. (Ref. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
 ###### Artículo 5.
 
@@ -108,7 +104,7 @@ III. Pueblo, el que tenga más de dos mil habitantes o sea Cabecera de Comisarí
 
 IV. Rancho, el que tenga hasta dos mil habitantes.
 
-#### Capítulo II · DE LOS AYUNTAMIENTOS
+#### CAPÍTULO II · DE LOS AYUNTAMIENTOS
 
 ###### Artículo 13.
 
@@ -122,7 +118,7 @@ Los ayuntamientos tendrán su residencia en la población cabecera de cada munic
 
 En representación de los municipios y para el cumplimiento de sus fines, los ayuntamientos tienen plena capacidad jurídica para adquirir, poseer, permutar o enajenar toda clase de bienes, así como para celebrar contratos, obligarse, ejecutar obras y establecer y explotar servicios públicos de naturaleza municipal y realizar todos los actos y ejercitar todas las acciones previstas en las leyes.
 
-El reglamento mediante el cual se otorguen facultades de representación legal y poderes, o el acuerdo de cabildo que las contenga, debidamente certificado por el Secretario del Ayuntamiento y publicado en el Periódico Oficial "El Estado de Sinaloa", tendrá en todo caso la naturaleza de documento público y hará prueba plena en procedimiento administrativo y judicial de cualquier índole, por lo que no se requerirá de su protocolización ante notario público.
+El reglamento mediante el cual se otorguen facultades de representación legal y poderes, o el acuerdo de cabildo que las contenga, debidamente certificado por el Secretario del Ayuntamiento y publicado en el Periódico Oficial “El Estado de Sinaloa”, tendrá en todo caso la naturaleza de documento público y hará prueba plena en procedimiento administrativo y judicial de cualquier índole, por lo que no se requerirá de su protocolización ante notario público.
 
 ###### Artículo 16.
 
@@ -130,19 +126,13 @@ El Presidente Municipal, en su calidad de alcalde de la comuna, será el órgano
 
 ###### Artículo 17.
 
-*REFORMADO, P.O. 1 DE JULIO DE 2016*
+El Presidente Municipal, Síndico Procurador y Regidores de los Ayuntamientos, de elección popular directa, durarán en su cargo tres años y podrán ser electos consecutivamente para los mismos cargos para un periodo adicional. La postulación sólo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición que los hubieren postulado, salvo que hayan renunciado o perdido su militancia antes de la mitad de su mandato. Quienes por elección indirecta, por nombramiento o designación de parte de alguna autoridad, desempeñen las funciones propias de dichos cargos, independientemente de la denominación que se les dé, podrán ser electos para el período inmediato. (Ref. Por Decreto No. 573, de fecha 23 de junio de 2016, publicado en el P.O. No. 080 del 01 de julio de 2016).
 
-El Presidente Municipal, Síndico Procurador y Regidores de los Ayuntamientos, de elección popular directa, durarán en su cargo tres años y podrán ser electos consecutivamente para los mismos cargos para un período adicional. La postulación sólo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición que los hubieren postulado, salvo que hayan renunciado o perdido su militancia antes de la mitad de su mandato. Quienes por elección indirecta, por nombramiento o designación de parte de alguna autoridad, desempeñen las funciones propias de dichos cargos, independientemente de la denominación que se les dé, podrán ser electos para el período inmediato.
-
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2026*
-
-No podrán postularse para los cargos de presidente municipal, sindicaturas de procuración y regidurías de los Ayuntamientos, quienes aparezcan inscritos en el Registro Nacional de Obligaciones Alimentarias, y quienes tengan acreditada la comisión de violencia política contra las mujeres en razón de género ante las autoridades competentes o hayan sido condenados o condenadas mediante resolución firme por delitos contra la familia o por delitos contra la libertad sexual y su normal desarrollo.
+No podrán postularse para los cargos de presidente municipal, sindicaturas de procuración y regidurías de los Ayuntamientos, quienes aparezcan inscritos en el Registro Nacional de Obligaciones Alimentarias, y quienes tengan acreditada la comisión de violencia política contra las mujeres en razón de género ante las autoridades competentes o hayan sido condenados o condenadas mediante resolución firme por delitos contra la familia o por delitos contra la libertad sexual y su normal desarrollo. (Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
 ###### Artículo 18.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE JULIO DE 2016*
-
-Los Ayuntamientos iniciarán sus funciones el día primero de noviembre del año de su elección, previa protesta que otorguen ante el Ayuntamiento saliente en sesión solemne que se celebrará el día anterior.
+Los Ayuntamientos iniciarán sus funciones el día primero de noviembre del año de su elección, previa protesta que otorguen ante el Ayuntamiento saliente en sesión solemne que se celebrará el día anterior. (Ref. Por Decreto No. 573, de fecha 23 de junio de 2016, publicado en el P.O. No. 080 del 01 de julio de 2016).
 
 Cada Ayuntamiento notificará inmediatamente de su toma de posesión a los Poderes del Estado y a los demás ayuntamientos.
 
@@ -154,15 +144,11 @@ La protesta a que se refiere el Artículo anterior se rendirá con las formalida
 
 Las faltas temporales del Presidente Municipal, cuando no excedan de diez días, serán cubiertas por el Secretario del Ayuntamiento con el carácter de encargado del Despacho, bastando solamente el aviso respectivo que dará el Presidente Municipal al propio Ayuntamiento.
 
-*REFORMADO, P.O. 12 DE FEBRERO DE 2018*
-
-Cuando la falta excediere del tiempo señalado en el párrafo anterior, el Presidente Municipal sólo podrá separarse de su puesto previa licencia concedida por el Ayuntamiento, quien elegirá de entre sus miembros a un Presidente Municipal Provisional. El suplente del electo será llamado a sustituirlo como Regidor o Síndico Procurador, según corresponda.
+Cuando la falta excediere del tiempo señalado en el párrafo anterior, el Presidente Municipal sólo podrá separarse de su puesto previa licencia concedida por el Ayuntamiento, quien elegirá de entre sus miembros a un Presidente Municipal Provisional. El suplente del electo será llamado a sustituirlo como Regidor o Síndico Procurador, según corresponda. (Ref. Según Dec. 382, publicado en el P.O. No. 020 del 12 de febrero del 2018).
 
 ###### Artículo 21.
 
-*REFORMADO, P.O. 20 DE FEBRERO DE 2004*
-
-Las ausencias del Presidente Municipal, del territorio del Estado, cuando no excedan de cinco días, no requerirán la previa autorización del Ayuntamiento.
+Las ausencias del Presidente Municipal, del territorio del Estado, cuando no excedan de cinco días, no requerirán la previa autorización del Ayuntamiento. (Ref. por Dec. 475, publicado en el P.O. No. 022 de 20 de febrero de 2004)
 
 ###### Artículo 22.
 
@@ -184,11 +170,7 @@ Los ayuntamientos deberán resolver colectivamente todos los asuntos de su compe
 
 En casos especiales a juicio del Ayuntamiento, podrá sesionarse en lugar diferente al señalado en el párrafo anterior.
 
-*ADICIONADO, P.O. 17 DE JULIO DE 2020*
-
-En los casos de fuerza mayor que impidan la presencia física en las sedes oficiales de quienes integren los Ayuntamientos, sus Comisiones y órganos técnicos, podrán realizar sesiones virtuales o a distancia con el uso de las tecnologías de la información y comunicación.
-
-*ADICIONADO [N. DE E. CON SUS FRACCIONES], P.O. 17 DE JULIO DE 2020*
+En los casos de fuerza mayor que impidan la presencia física en las sedes oficiales de quienes integren los Ayuntamientos, sus Comisiones y órganos técnicos, podrán realizar sesiones virtuales o a distancia con el uso de las tecnologías de la información y comunicación. (Adic. Según Decreto No.482, publicado en el P.O. No. 086 de fecha 17 de julio de 2020).
 
 Se considerarán de fuerza mayor, los supuestos siguientes:
 
@@ -198,33 +180,23 @@ II. Contingencias y emergencias que deriven de fenómenos climatológicos, meteo
 
 III. Las derivadas del acatamiento a medidas y recomendaciones de las autoridades de protección civil.
 
-*ADICIONADO, P.O. 17 DE JULIO DE 2020*
+(Adic. Según Decreto No.482, publicado en el P.O. No. 086 de fecha 17 de julio de 2020).
 
-Se garantizará el derecho de participación y voto en las sesiones de los miembros de los Cabildos.
+Se garantizará el derecho de participación y voto en las sesiones de los miembros de los Cabildos. (Adic. Según Decreto No.482, publicado en el P.O. No. 086 de fecha 17 de julio de 2020).
 
-*ADICIONADO, P.O. 17 DE JULIO DE 2020*
+Para poder sesionar virtualmente, previamente los miembros del Ayuntamiento deberán dejar asentado en actas la acreditación de alguno de los supuestos anteriores. (Adic. Según Decreto No.482, publicado en el P.O. No. 086 de fecha 17 de julio de 2020).
 
-Para poder sesionar virtualmente, previamente los miembros del Ayuntamiento deberán dejar asentado en actas la acreditación de alguno de los supuestos anteriores.
+Asimismo, el Ayuntamiento sesionará en Cabildo abierto cuando menos una vez cada dos meses para recibir directamente de las personas, propuestas, opiniones o proyectos relacionados con temas de interés general, buscando fomentar la participación de los habitantes del municipio. (Se reforma y se recorre en su orden según Decreto No.482, publicado en el P.O. No. 086 de fecha 17 de julio de 2020).
 
-*REFORMADO, P.O. 17 DE JULIO DE 2020*
+De cada sesión se levantará un acta donde se asentarán los acuerdos que se tomen, registrándose en un libro que para tal efecto llevará el Secretario del Ayuntamiento y firmándola en unión de las personas titulares de la Presidencia Municipal, de la Sindicatura de Procuración y de las Regidurías presentes. (Se reforma y se recorre en su orden según Decreto No.482, publicado en el P.O. No. 086 de fecha 17 de julio de 2020).
 
-Asimismo, el Ayuntamiento sesionará en Cabildo abierto cuando menos una vez cada dos meses para recibir directamente de las personas, propuestas, opiniones o proyectos relacionados con temas de interés general, buscando fomentar la participación de los habitantes del municipio.
-
-*REFORMADO, P.O. 17 DE JULIO DE 2020*
-
-De cada sesión se levantará un acta donde se asentarán los acuerdos que se tomen, registrándose en un libro que para tal efecto llevará el Secretario del Ayuntamiento y firmándola en unión de las personas titulares de la Presidencia Municipal, de la Sindicatura de Procuración y de las Regidurías presentes.
-
-*REFORMADO, P.O. 17 DE JULIO DE 2020*
-
-El Reglamento Interior del Ayuntamiento normará pormenorizadamente lo relativo a las sesiones tanto presenciales como virtuales.
+El Reglamento Interior del Ayuntamiento normará pormenorizadamente lo relativo a las sesiones tanto presenciales como virtuales. (Se reforma y se recorre en su orden según Decreto No.482, publicado en el P.O. No. 086 de fecha 17 de julio de 2020).
 
 ###### Artículo 26.
 
 El Ayuntamiento en ningún caso podrá desempeñar, como cuerpo colegiado, las funciones de Presidente Municipal, ni éste, por sí solo, las que correspondan al Ayuntamiento.
 
 ###### Artículo 26 Bis.
-
-*ADICIONADO, P.O. 25 DE OCTUBRE DE 2023*
 
 En los municipios con población reconocida y declarada como pueblos y comunidades indígenas en la Ley que Establece el Catálogo de Pueblos y Comunidades Indígenas del Estado de Sinaloa, el Cabildo emitirá una convocatoria con la finalidad de invitarlos a elegir, de acuerdo con sus normas, procedimientos y prácticas tradicionales, un representante ante el Ayuntamiento.
 
@@ -240,7 +212,9 @@ El representante indígena tendrá el derecho a voz en las sesiones de Cabildo; 
 
 El representante indígena sólo podrá ser removido o privado de la facultad de representación por el pueblo o comunidad que los designó. En estos casos, el pueblo o comunidad indígena deberá informar al Ayuntamiento de la remoción de su representante, para que emita una nueva convocatoria.
 
-#### Capítulo III · DE LAS FACULTADES Y OBLIGACIONES DE LOS AYUNTAMIENTOS
+(Adic. Según Decreto 591, publicado en el P.O. No. 129, de fecha 25 de octubre de 2023).
+
+#### CAPÍTULO III · DE LAS FACULTADES Y OBLIGACIONES DE LOS AYUNTAMIENTOS
 
 ###### Artículo 27.
 
@@ -252,15 +226,13 @@ II. Reglamentar y jerarquizar la prestación de los servicios públicos bajo el 
 
 III. Celebrar convenios de colaboración con el Ejecutivo del Estado, con los demás ayuntamientos y con los organismos públicos paraestatales y paramunicipales, para la prestación de los servicios públicos o la realización de obras municipales;
 
-IV. Expedir su reglamento interior y los relativos a la administración municipal, los que deberán publicarse en el Periódico Oficial "El Estado de Sinaloa";
+IV. Expedir su reglamento interior y los relativos a la administración municipal, los que deberán publicarse en el Periódico Oficial “El Estado de Sinaloa”;
 
-*REFORMADA, P.O. 8 DE MAYO DE 2015*
+V. Vigilar el cabal cumplimiento de las disposiciones aplicables en materia de transparencia y acceso a la información pública; (Ref. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
-V. Vigilar el cabal cumplimiento de las disposiciones aplicables en materia de transparencia y acceso a la información pública;
+VI. Derogada. (Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
-VI. (DEROGADA, P.O. 8 DE MAYO DE 2015)
-
-VII. (DEROGADA, P.O. 8 DE MAYO DE 2015)
+VII. Derogada. (Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
 VIII. Conceder a los particulares los permisos necesarios para el aprovechamiento de la vía pública, los cuales tendrán siempre el carácter de revocables y temporales;
 
@@ -274,21 +246,13 @@ XII. Crear, cuando así lo juzguen conveniente, una comisión de límites;
 
 XIII. Fijar, modificar o sustituir los nombres de los centros poblados del Municipio;
 
-*REFORMADO, P.O. 22 DE JULIO DE 2026*
+XIV. Resolver en revisión, los actos y acuerdos del Presidente Municipal que sean recurribles; (Ref. Según Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
-XIV. Resolver en revisión, los actos y acuerdos del Presidente Municipal que sean recurribles;
+XV. Establecer en su reglamentación interna medidas tendentes a desincentivar la exhibición, comercialización o difusión en lugares públicos de material pornográfico y/o violento; y (Ref. Según Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
-*REFORMADO, P.O. 22 DE JULIO DE 2026*
-
-XV. Establecer en su reglamentación interna medidas tendentes a desincentivar la exhibición, comercialización o difusión en lugares públicos de material pornográfico y/o violento; y
-
-*ADICIONADA, P.O. 22 DE JULIO DE 2026*
-
-XVI. Establecer en la reglamentación interna medidas tendentes a erradicar en la presentación de espectáculos públicos, artísticos o similares, la interpretación y/o reproducción de contenidos musicales, videos, imágenes o cualquier otro similar que promuevan la cultura de la violencia o hagan apología del delito o de autores de hechos ilícitos.
+XVI. Establecer en la reglamentación interna medidas tendentes a erradicar en la presentación de espectáculos públicos, artísticos o similares, la interpretación y/o reproducción de contenidos musicales, videos, imágenes o cualquier otro similar que promuevan la cultura de la violencia o hagan apología del delito o de autores de hechos ilícitos. (Adic. Según Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
 ###### Artículo 27 Bis.
-
-*ADICIONADO, P.O. 8 DE MAYO DE 2015*
 
 Son facultades y obligaciones de los ayuntamientos en materia de Seguridad Pública, las siguientes:
 
@@ -304,9 +268,9 @@ V. Promover el otorgamiento de incentivos para reconocer el buen desempeño de l
 
 VI. Las demás que establezcan otras disposiciones jurídicas aplicables.
 
-###### Artículo 27 Ter.
+(Adic. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
-*ADICIONADO, P.O. 8 DE MAYO DE 2015*
+###### Artículo 27 Ter.
 
 Son facultades y obligaciones de los ayuntamientos en materia de Derechos Humanos, las siguientes:
 
@@ -320,9 +284,9 @@ IV. Promover el respeto, inclusión y atención de los grupos vulnerables; y
 
 V. Las demás que establezcan otras disposiciones jurídicas aplicables.
 
-###### Artículo 27 Quáter.
+(Adic. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
-*ADICIONADO, P.O. 8 DE MAYO DE 2015*
+###### ARTÍCULO 27 Quáter.
 
 Son facultades y obligaciones de los ayuntamientos en materia de pueblos y comunidades indígenas, las siguientes:
 
@@ -352,6 +316,8 @@ XII. Consultar a los pueblos y comunidades indígenas en la elaboración del Pla
 
 XIII. Las demás que establezcan otras disposiciones jurídicas aplicables.
 
+(Adic. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
+
 ###### Artículo 28.
 
 Son facultades y obligaciones de los ayuntamientos en materia de Hacienda, las siguientes:
@@ -362,21 +328,17 @@ II. Proceder a la integración de comisiones mixtas de los sectores público y p
 
 III. Recaudar y administrar los ingresos correspondientes a la hacienda pública municipal, pudiendo celebrar al efecto convenios con el Ejecutivo del Estado respecto a las contribuciones señaladas por el Artículo 123, fracción V, de la Constitución Política del Estado;
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
+IV. Aprobar, ejercer y controlar su presupuesto de egresos conforme a sus ingresos disponibles y aprobar la iniciativa de Ley de Ingresos, sujetándose a lo establecido en el Artículo 124 de la Constitución Estatal, a la Ley de Presupuesto y Responsabilidad Hacendaria, a la Ley de Deuda Pública, a la Ley de Contratos de Colaboración Público Privada, todas del Estado de Sinaloa, y a la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios; (Ref. Según Dec. 332, publicado en el P.O. No. 163 del 27 de diciembre del 2017).
 
-IV. Aprobar, ejercer y controlar su presupuesto de egresos conforme a sus ingresos disponibles y aprobar la iniciativa de Ley de Ingresos, sujetándose a lo establecido en el Artículo 124 de la Constitución Estatal, a la Ley de Presupuesto y Responsabilidad Hacendaria, a la Ley de Deuda Pública, a la Ley de Contratos de Colaboración Público Privada, todas del Estado de Sinaloa, y a la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios;
-
-*REFORMADA, P.O. 12 DE FEBRERO DE 2018*
-
-V. Formular la cuenta pública mensual dentro de los primeros quince días del mes siguiente al que corresponda, que deben presentar al Congreso, la cuenta pública mensual será revisada por el Síndico Procurador en los términos del artículo 59, fracción V de la presente Ley.
+V. Formular la cuenta pública mensual dentro de los primeros quince días del mes siguiente al que corresponda, que deben presentar al Congreso, la cuenta pública mensual será revisada por el Síndico Procurador en los términos del artículo 59, fracción V de la presente Ley. (Ref. Según Dec. 382, publicado en el P.O. No. 020 del 12 de febrero del 2018).
 
 VI. Administrar los bienes del Municipio, manteniendo un inventario para el control y registro de los mismos;
-
-*REFORMADA, P.O. 21 DE JUNIO DE 2013*
 
 VII. Resolver, por acuerdo de las dos terceras partes de sus miembros, sobre la celebración de actos, contratos o convenios que afecten el patrimonio inmobiliario municipal o que impliquen obligaciones que excedan del tiempo para el que fueron electos. Lo anterior, sin perjuicio de las autorizaciones que en los supuestos previstos en el Artículo 125 fracciones XI, XII y XIII de la Constitución Estatal o en otras disposiciones legales aplicables, deban obtener del Congreso del Estado, previamente a la celebración de dichos actos.
 
 Tratándose de contratos de colaboración público privada se resolverá por acuerdo de la mayoría de sus miembros;
+
+(Ref. según Dec. 853, publicado en el P.O. No. 075 del 21 de junio del 2013).
 
 VIII. Otorgar concesiones para la explotación y aprovechamiento de bienes y servicios municipales, requiriéndose la aprobación de las dos terceras partes de sus miembros cuando dichas concesiones se otorguen por un plazo mayor del tiempo para el que fueron electos;
 
@@ -420,29 +382,19 @@ B.- Todo Contrato-Concesión deberá incluir las cláusulas siguientes, que se t
 
 La no observancia de las cláusulas 3, 5, 6, 7, 8 y 9, constituirán causa de rescisión del contrato-concesión, para lo cual deberá oírse previamente al concesionario, así como cuando proceda declarar la nulidad del mismo en caso de que el concesionario no haya ejercitado sus derechos dentro de los tres meses siguientes a la celebración del contrato, sin causa justificada.
 
-Los ayuntamientos fijarán anualmente y publicarán en el Periódico Oficial "El Estado de Sinaloa" y en otro de mayor circulación, los precios y tarifas a que deberán sujetarse los servicios públicos concesionados.
+Los ayuntamientos fijarán anualmente y publicarán en el Periódico Oficial “El Estado de Sinaloa” y en otro de mayor circulación, los precios y tarifas a que deberán sujetarse los servicios públicos concesionados.
 
-*REFORMADA, P.O. 21 DE JUNIO DE 2013*
-
-X. En la administración de los recursos del Municipio, sus dependencias, organismos descentralizados, empresas de participación municipal, fideicomisos en los que el fideicomitente sea el Gobierno Municipal o una entidad paramunicipal, y demás organismos a los que la ley les atribuya el carácter de entidades paramunicipales, así como en la adjudicación de las adquisiciones, arrendamientos y enajenaciones de todo tipo de bienes, prestación de servicios de cualquier naturaleza, incluidos los derivados de contratos de colaboración público privada y de la contratación de obra que realicen, observar el cumplimiento del artículo 155 de la Constitución Política del Estado;
+X. En la administración de los recursos del Municipio, sus dependencias, organismos descentralizados, empresas de participación municipal, fideicomisos en los que el fideicomitente sea el Gobierno Municipal o una entidad paramunicipal, y demás organismos a los que la ley les atribuya el carácter de entidades paramunicipales, así como en la adjudicación de las adquisiciones, arrendamientos y enajenaciones de todo tipo de bienes, prestación de servicios de cualquier naturaleza, incluidos los derivados de contratos de colaboración público privada y de la contratación de obra que realicen, observar el cumplimiento del artículo 155 de la Constitución Política del Estado; (Ref. según Dec. 853, publicado en el P.O. No. 075 del 21 de junio del 2013).
 
 XI. Aceptar donaciones, herencias y legados que se hagan a los municipios, siempre que no resulten onerosos, y en caso de que lo sean, se requerirá la aprobación de las dos terceras partes de sus miembros;
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
+XII. Publicar dentro de los diez primeros días de cada mes, un corte de caja que contendrá los movimientos de ingresos y egresos habidos en el mes anterior; (Ref. Según Dec. 332, publicado en el P.O. No. 163 del 27 de diciembre del 2017).
 
-XII. Publicar dentro de los diez primeros días de cada mes, un corte de caja que contendrá los movimientos de ingresos y egresos habidos en el mes anterior;
+XIII. Velar por la conservación material y mejoramiento de los bienes muebles e inmuebles del Municipio; (Ref. Según Dec. 332, publicado en el P.O. No. 163 del 27 de diciembre del 2017).
 
-*REFORMADA, P.O. 27 DE DICIEMBRE DE 2017*
+XIV. Autorizar al Presidente Municipal a que solicite al Congreso del Estado, la aprobación para contraer obligaciones o contratar y obtener empréstitos, de conformidad con lo estipulado en la Ley de Deuda Pública del Estado, los que en todo caso deberán destinarse a inversiones públicas productivas; y (Adic. Según Dec. 332, publicado en el P.O. No. 163 del 27 de diciembre del 2017).
 
-XIII. Velar por la conservación material y mejoramiento de los bienes muebles e inmuebles del Municipio;
-
-*ADICIONADA, P.O. 27 DE DICIEMBRE DE 2017*
-
-XIV. Autorizar al Presidente Municipal a que solicite al Congreso del Estadola (sic), la aprobación para contraer obligaciones o contratar y obtener empréstitos, de conformidad con lo estipulado en la Ley de Deuda Pública del Estado, los que en todo caso deberán destinarse a inversiones públicas productivas; y
-
-*ADICIONADA, P.O. 27 DE DICIEMBRE DE 2017*
-
-XV. Autorizar los convenios para adherirse al mecanismo de contratación de Deuda Estatal Garantizada, así como suscribir dichos convenios, previa (sic) a la autorización del Congreso del Estado, de conformidad con la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
+XV. Autorizar los convenios para adherirse al mecanismo de contratación de Deuda Estatal Garantizada, así como suscribir dichos convenios, previa a la autorización del Congreso del Estado, de conformidad con la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios. (Adic. Según Dec. 332, publicado en el P.O. No. 163 del 27 de diciembre del 2017).
 
 ###### Artículo 29.
 
@@ -474,9 +426,7 @@ XI. Combatir la tala de árboles en parques, jardines y predios municipales, coa
 
 XII. Dividir en secciones, sectores y manzanas los centros poblados del Municipio, dando a las calles y fincas su nomenclatura y numeración;
 
-*REFORMADA, P.O. 8 DE MAYO DE 2015*
-
-XIII. Promover la elaboración de proyectos sobre sistemas de drenaje pluvial con la finalidad de mejorar su funcionamiento;
+XIII. Promover la elaboración de proyectos sobre sistemas de drenaje pluvial con la finalidad de mejorar su funcionamiento; (Ref. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
 XIV. Proveer al establecimiento y conservación del alumbrado público;
 
@@ -484,15 +434,9 @@ XV. Celebrar convenios con el Ejecutivo del Estado y con los organismos público
 
 Tratándose de obras públicas municipales dichos convenios podrán celebrarlos con el Ejecutivo, con los organismos paraestatales, con los demás ayuntamientos y con los organismos paramunicipales;
 
-*REFORMADA, P.O. 26 DE ENERO DE 2024*
+XVI. Proyectar y ejecutar las obras necesarias para la prestación de servicios públicos, y supervisar las construidas para cubrir los servicios públicos concesionados; (Ref. según Decreto 695, publicado en el P.O. No. 012, de 26 de enero de 2024).
 
-XVI. Proyectar y ejecutar las obras necesarias para la prestación de servicios públicos, y supervisar las construidas para cubrir los servicios públicos concesionados;
-
-*REFORMADA, P.O. 26 DE ENERO DE 2024*
-
-XVII. Prevenir y combatir la contaminación ambiental, dando participación a la sociedad mediante la creación de consejos ciudadanos especializados en la materia; y
-
-*ADICIONADA, P.O. 26 DE ENERO DE 2024*
+XVII. Prevenir y combatir la contaminación ambiental, dando participación a la sociedad mediante la creación de consejos ciudadanos especializados en la materia; y (Ref. según Decreto 695, publicado en el P.O. no. 012, de 26 de enero de 2024).
 
 XVIII. Autorizar, conforme a dictamen emitido por la Comisión correspondiente, la asignación, modificación o sustitución de la nomenclatura de los espacios públicos y vías públicas previa solicitud.
 
@@ -500,13 +444,11 @@ La denominación podrá corresponder a nombres de personas, fechas o eventos, ba
 
 En el caso de denominaciones con nombres de personas, deberán asignarse los de quienes hayan destacado por sus actos en la historia, ciencia, arte, tecnología, política, deporte o cualquier otra actividad de relevancia cultural.
 
-*[N. DE E. PERTENECE A LA FRACCIÓN XVIII, P.O. 26 DE ENERO DE 2024.]*
-
 No podrá establecerse una denominación en honor a personas que desempeñen un empleo, cargo o comisión ya sea de la Federación, del Estado o de los Municipios, ni de sus cónyuges o parientes hasta el cuarto grado durante el periodo de su gestión.
 
-###### Artículo 29 Bis.
+(Adic. según Decreto 695, publicado en el P.O. no. 012, de 26 de enero de 2024).
 
-*ADICIONADO, P.O. 8 DE MAYO DE 2015*
+###### Artículo 29 Bis.
 
 Son facultades y obligaciones de los Ayuntamientos en materia de Agua Potable, Alcantarillado y Tratamiento de Aguas Residuales, las siguientes:
 
@@ -519,6 +461,8 @@ III. Vigilar que el servicio se otorgue con calidad y eficiencia;
 IV. Diseñar políticas públicas que fortalezcan a los organismos operadores en la materia; y
 
 V. Las demás que establezcan otras disposiciones jurídicas aplicables.
+
+(Adic. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
 ###### Artículo 30.
 
@@ -614,9 +558,7 @@ II. Cuidar de la seguridad y el orden en cines, teatros, paseos y centros de rec
 
 III. Fomentar las actividades que propendan a exaltar el espíritu cívico y los sentimientos patrióticos de los habitantes del Municipio, así como el deporte en todas sus manifestaciones;
 
-*REFORMADA, P.O. 8 DE MARZO DE 2021*
-
-IV. Difundir los valores culturales y artísticos del Municipio, nombrándose un cronista que los asesore para el efecto, pudiéndose nombrar otros adjuntos;
+IV. Difundir los valores culturales y artísticos del Municipio, nombrándose un cronista que los asesore para el efecto, pudiéndose nombrar otros adjuntos; (Ref. Según Dec. No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
 
 V. Celebrar ceremonias públicas para conmemorar los hechos históricos de carácter nacional o local;
 
@@ -626,35 +568,27 @@ VII. Editar todo género de publicaciones para la difusión de programas, inform
 
 VIII. Promover la difusión de documentos que exalten los valores cívicos del pueblo mexicano y en particular del sinaloense;
 
-*ADICIONADA, P.O. 17 DE JUNIO DE 2016*
+IX. Procurar la creación del Muro de Honor Municipal dentro de sus instalaciones, inscribiendo en él con letras doradas los nombres de los personajes ilustres que hayan trascendido por su aportación al Municipio en acciones heroicas, así como en los ámbitos político, social, científico y cultural; (Adic. Por Dec. 561 del 2 de junio de 2016, publicado en el P.O. No. 74 del 17 de junio de 2016).
 
-IX. Procurar la creación del Muro de Honor Municipal dentro de sus instalaciones, inscribiendo en él con letras doradas los nombres de los personajes ilustres que hayan trascendido por su aportación al Municipio en acciones heroicas, así como en los ámbitos político, social, científico y cultural;
+X. Coordinarse y colaborar con el Instituto Sinaloense de Cultura, en la realización de los eventos que señala este artículo en las fracciones III, IV, V, VI, VII y en otros de la misma naturaleza; (Se recorre por Dec. 561 del 2 de junio de 2016, publicado en el P.O. No. 74 del 17 de junio de 2016).
 
-*REFORMADA, P.O. 30 DE OCTUBRE DE 2015*
+XI. Colaborar con las autoridades competentes en la lucha por reprimir el charlatanismo; (Se recorre por Dec. 561 del 2 de junio de 2016, publicado en el P.O. No. 74 del 17 de junio de 2016).
 
-X. Coordinarse y colaborar con el Instituto Sinaloense de Cultura, en la realización de los eventos que señala este artículo en las fracciones III, IV, V, VI, VII y en otros de la misma naturaleza;
+XII. Promover la participación de los padres de familia en campañas que favorezcan la educación de sus hijos, el mejoramiento del hogar y de las relaciones familiares; (Se recorre por Dec. 561 del 2 de junio de 2016, publicado en el P.O. No. 74 del 17 de junio de 2016).
 
-XI. Colaborar con las autoridades competentes en la lucha por reprimir el charlatanismo;
+XIII. Constituir el Consejo Municipal para la Atención a la Juventud a efecto de fomentar actividades culturales, sociales, cívicas y deportivas en beneficio de los jóvenes y coadyuvar con los organismos federales y estatales que se propongan la realización de los fines indicados; (Se recorre por Dec. 561 del 2 de junio de 2016, publicado en el P.O. No. 74 del 17 de junio de 2016).
 
-XII. Promover la participación de los padres de familia en campañas que favorezcan la educación de sus hijos, el mejoramiento del hogar y de las relaciones familiares;
+XIV. Integrar el Consejo Local de Tutela, de acuerdo con la Ley; (Se recorre por Dec. 561 del 2 de junio de 2016, publicado en el P.O. No. 74 del 17 de junio de 2016).
 
-XIII. Constituir el Consejo Municipal para la Atención a la Juventud a efecto de fomentar actividades culturales, sociales, cívicas y deportivas en beneficio de los jóvenes y coadyuvar con los organismos federales y estatales que se propongan la realización de los fines indicados;
+XV. Contribuir al sostenimiento del Centro de Internamiento para Adolecentes, proporcionando a los delegados municipales de aquél, el local y demás medios conducentes para el desempeño de sus funciones; (Se recorre por Dec. 561 del 2 de junio de 2016, publicado en el P.O. No. 74 del 17 de junio de 2016).
 
-XIV. Integrar el Consejo Local de Tutela, de acuerdo con la Ley;
+XVI. Favorecer la formación del patrimonio familiar; (Se recorre por Dec. 561 del 2 de junio de 2016, publicado en el P.O. No. 74 del 17 de junio de 2016).
 
-*REFORMADA, P.O. 30 DE OCTUBRE DE 2015*
+XVII. Coadyuvar con las autoridades competentes a la regularización del estado civil de las personas; y (Se recorre por Dec. 561 del 2 de junio de 2016, publicado en el P.O. No. 74 del 17 de junio de 2016).
 
-XV. Contribuir al sostenimiento del Centro de Internamiento para Adolecentes (sic), proporcionando a los delegados municipales de aquél, el local y demás medios conducentes para el desempeño de sus funciones;
-
-XVI. Favorecer la formación del patrimonio familiar;
-
-XVII. Coadyuvar con las autoridades competentes a la regularización del estado civil de las personas; y
-
-XVIII. Intercambiar experiencias y fortalecer relaciones con otros municipios y ciudades u organismos culturales, sociales y deportivos de cualquier nacionalidad, pudiendo designar comités especiales para el efecto.
+XVIII. Intercambiar experiencias y fortalecer relaciones con otros municipios y ciudades u organismos culturales, sociales y deportivos de cualquier nacionalidad, pudiendo designar comités especiales para el efecto. (Se recorre por Dec. 561 del 2 de junio de 2016, publicado en el P.O. No. 74 del 17 de junio de 2016).
 
 ###### Artículo 35 Bis.
-
-*ADICIONADO, P.O. 5 DE AGOSTO DE 2015*
 
 Son facultades y obligaciones de los ayuntamientos en materia de Desarrollo Social, las siguientes:
 
@@ -672,35 +606,21 @@ VI. Concertar acciones con los sectores social y privado en materia de desarroll
 
 VII. Establecer mecanismos para incluir la participación social organizada en los programas y acciones de desarrollo social;
 
-*REFORMADA, P.O. 29 DE JUNIO DE 2018*
+VIII. Informar a la sociedad sobre las acciones en torno al desarrollo social; (Ref. Por Decreto No. 584, de fecha 14 de junio de 2018, publicado en el P.O. No. 081 del 29 de junio de 2018).
 
-VIII. Informar a la sociedad sobre las acciones en torno al desarrollo social;
+IX. Garantizar el derecho de los beneficiarios y de la sociedad a participar de manera activa y corresponsable en la planeación, ejecución, evaluación y supervisión de la política social; (Adic. Según Decreto No. 584, de fecha 14 de junio de 2018, publicado en el P.O. No. 081 del 29 de junio de 2018).
 
-*ADICIONADA, P.O. 29 DE JUNIO DE 2018*
+X. Promover el desarrollo productivo e ingreso en beneficio de las personas, familias y grupos sociales en situación de vulnerabilidad, destinando los recursos presupuestales necesarios y estableciendo metas cuantificables; (Adic. Según Decreto No. 584, de fecha 14 de junio de 2018, publicado en el P.O. No. 081 del 29 de junio de 2018).
 
-IX. Garantizar el derecho de los beneficiarios y de la sociedad a participar de manera activa y corresponsable en la planeación, ejecución, evaluación y supervisión de la política social;
+XI. Hacer del conocimiento público cada año sus programas operativos de desarrollo social, a través de los medios más accesibles a la población, en un plazo máximo de 90 días a partir de la aprobación de sus presupuestos de egresos anuales respectivos; (Ref. Por Decreto No. 584, de fecha 14 de junio de 2018, publicado en el P.O. No. 081 del 29 de junio de 2018).
 
-*ADICIONADA, P.O. 29 DE JUNIO DE 2018*
+XII. Fomentar las actividades productivas para promover la generación de empleos e ingresos de personas, familias, grupos y organizaciones productivas; (Ref. Por Decreto No. 584, de fecha 14 de junio de 2018, publicado en el P.O. No. 081 del 29 de junio de 2018).
 
-X. Promover el desarrollo productivo e ingreso en beneficio de las personas, familias y grupos sociales en situación de vulnerabilidad, destinando los recursos presupuestales necesarios y estableciendo metas cuantificables;
+XIII. Estimular la organización de personas, familias y grupos sociales, destinando recursos públicos para promover proyectos productivos; identificar oportunidades de inversión, y brindar capacitación, asistencia técnica y asesoría para la organización y el diseño de proyectos y apoyo legal para la realización de estas actividades; y (Ref. Por Decreto No. 584, de fecha 14 de junio de 2018, publicado en el P.O. No. 081 del 29 de junio de 2018).
 
-*ADICIONADA, P.O. 29 DE JUNIO DE 2018*
-
-XI. Hacer del conocimiento público cada año sus programas operativos de desarrollo social, a través de los medios más accesibles a la población, en un plazo máximo de 90 días a partir de la aprobación de sus presupuestos de egresos anuales respectivos;
-
-*ADICIONADA, P.O. 29 DE JUNIO DE 2018*
-
-XII. Fomentar las actividades productivas para promover la generación de empleos e ingresos de personas, familias, grupos y organizaciones productivas;
-
-*ADICIONADA, P.O. 29 DE JUNIO DE 2018*
-
-XIII. Estimular la organización de personas, familias y grupos sociales, destinando recursos públicos para promover proyectos productivos; identificar oportunidades de inversión, y brindar capacitación, asistencia técnica y asesoría para la organización y el diseño de proyectos y apoyo legal para la realización de estas actividades; y
-
-XIV. Las demás que establezcan otras disposiciones jurídicas aplicables.
+XIV. Las demás que establezcan otras disposiciones jurídicas aplicables. (Se recorre en su orden según Decreto No. 584, de fecha 14 de junio de 2018, publicado en el P.O. No. 081 del 29 de junio de 2018).
 
 ###### Artículo 35 Ter.
-
-*ADICIONADO, P.O. 5 DE AGOSTO DE 2015*
 
 Son facultades y obligaciones de los ayuntamientos en materia de Participación Ciudadana, las siguientes:
 
@@ -711,6 +631,8 @@ II. Establecer dentro de los planes municipales de desarrollo, las políticas de
 III. Impulsar la participación ciudadana y comunitaria, en la prevención social de la violencia y la delincuencia, en términos de la Ley para la Prevención Social de la Violencia y la Delincuencia, con Participación Ciudadana del Estado; y
 
 IV. Las demás que establezcan otras disposiciones jurídicas aplicables.
+
+(Adic. por Dec. 372, publicado en el P.O. No. 093 de 05 de agosto de 2015).
 
 ###### Artículo 36.
 
@@ -724,11 +646,9 @@ III. Administrar los mercados dependientes del Ayuntamiento, vigilando la observ
 
 ###### Artículo 36 Bis.
 
-*ADICIONADO, P.O. 24 DE JUNIO DE 2016*
+Las solicitudes, dictaminaciones, pagos y emisión de documentos, licencias o constancias que generen los ayuntamientos podrán ser realizados por medios electrónicos sin que sea afectada su validez jurídica. (Adic. Por Decreto No. 562, de fecha 9 de junio de 2016, publicado en el P.O. No. 077 del 24 de junio de 2016).
 
-Las solicitudes, dictaminaciones, pagos y emisión de documentos, licencias o constancias que generen los ayuntamientos podrán ser realizados por medios electrónicos sin que sea afectada su validez jurídica.
-
-#### Capítulo IV · DEL PRESIDENTE MUNICIPAL
+#### CAPÍTULO IV · DEL PRESIDENTE MUNICIPAL
 
 ###### Artículo 37.
 
@@ -738,19 +658,11 @@ Para ser Presidente Municipal además de los requisitos que exige el artículo 4
 
 Son facultades y obligaciones del Presidente Municipal, las siguientes:
 
-*REFORMADA, P.O. 23 DE SEPTIEMBRE DE 2022*
-
-I. Dirigir el gobierno y la administración pública municipal y proponer al Ayuntamiento el nombramiento del Secretario del Ayuntamiento, del Tesorero y del Oficial Mayor, así como nombrar y remover a los demás servidores públicos municipales, con excepción de los servidores públicos adscritos al Síndico Procurador, observando el principio de paridad de género, en el entendido de que si se incumple con lo estipulado en esta disposición, incurrirá en la falta administrativa estipulada en la fracción I Bis del artículo 49 de la Ley de Responsabilidades Administrativas del Estado de Sinaloa;
+I. Dirigir el gobierno y la administración pública municipal y proponer al Ayuntamiento el nombramiento del Secretario del Ayuntamiento, del Tesorero y del Oficial Mayor, así como nombrar y remover a los demás servidores públicos municipales, con excepción de los servidores públicos adscritos al Síndico Procurador, observando el principio de paridad de género, en el entendido de que si se incumple con lo estipulado en esta disposición, incurrirá en la falta administrativa estipulada en la fracción 1 Bis del artículo 49 de la Ley de Responsabilidades Administrativas del Estado de Sinaloa; (Ref. Según Dec. 257, publicado en el P.O. No. 115 del 23 de septiembre del 2022).
 
 II. Presidir las sesiones y dirigir los debates del Ayuntamiento, tomando parte en las deliberaciones con voz y voto;
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 17 DE SEPTIEMBRE DE 2018*
-
-III. Rendir en la primera sesión ordinaria del mes de octubre, un informe por escrito ante el Cabildo sobre la situación que guarda la administración municipal, del cual se enviará copia al Ejecutivo y al Congreso del Estado para su conocimiento.
-
-*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2008*
-
-Las Comisiones del Cabildo realizarán el análisis del informe y podrán solicitar al Presidente Municipal dentro de los quince días siguientes ampliar la información mediante pregunta por escrito y citar a los miembros de la Administración Pública Municipal, quienes comparecerán y rendirán informes bajo protesta de decir verdad. El ejercicio de estas atribuciones se realizará de conformidad con el reglamento que para tal efecto se emita;
+III. Rendir en la primera sesión ordinaria del mes de octubre, un informe por escrito ante el Cabildo sobre la situación que guarda la administración municipal, del cual se enviará copia al Ejecutivo y al Congreso del Estado para su conocimiento. (Ref. Por Decreto No. 830, de fecha 07 de septiembre de 2018, publicado en el P.O. No. 115 del 17 de septiembre de 2018).
 
 IV. Cumplir y hacer cumplir las disposiciones legales de los diversos ordenamientos municipales;
 
@@ -770,9 +682,7 @@ X. Formular las observaciones que estime pertinentes a los acuerdos del Ayuntami
 
 XI. Tomar la protesta de Ley al personal al servicio del Ayuntamiento;
 
-*REFORMADA, P.O. 21 DE JUNIO DE 2013*
-
-XII. Someter a la aprobación del Ayuntamiento el presupuesto anual de egresos y la iniciativa de Ley de Ingresos del ejercicio correspondiente que deberá presentarse al Congreso del Estado, sujetándose a lo previsto en el Artículo 124 de la Constitución del Estado y en las demás disposiciones constitucionales y legales aplicables;
+XII. Someter a la aprobación del Ayuntamiento el presupuesto anual de egresos y la iniciativa de Ley de Ingresos del ejercicio correspondiente que deberá presentarse al Congreso del Estado, sujetándose a lo previsto en el Artículo 124 de la Constitución del Estado y en las demás disposiciones constitucionales y legales aplicables; (Ref. según Dec. 853, publicado en el P.O. No. 075 del 21 de junio del 2013).
 
 XIII. Vigilar que la recaudación en todos los ramos de la hacienda municipal se realice con exactitud, cuidando que los egresos se efectúen con estricto apego al presupuesto;
 
@@ -794,11 +704,9 @@ XXI. Atender la conscripción militar nacional, en auxilio de las autoridades y 
 
 XXII. Las demás que establezcan esta Ley u otras disposiciones legales.
 
-#### Capítulo V · DEL SÍNDICO PROCURADOR Y DE LOS REGIDORES
+#### CAPÍTULO V · DEL SÍNDICO PROCURADOR Y DE LOS REGIDORES
 
 ###### Artículo 39.
-
-*REFORMADO, P.O. 12 DE FEBRERO DE 2018*
 
 El Síndico Procurador tendrá a su cargo la función de contraloría interna, contraloría social y la procuración de la defensa de los intereses del Ayuntamiento. Para el cumplimiento estricto de las facultades mencionadas en la presente Ley, en el presupuesto anual de egresos, los ayuntamientos autorizarán una partida específica para cada ejercicio fiscal del Municipio.
 
@@ -850,7 +758,7 @@ XXII. Vigilar la atención de las recomendaciones que dirijan las comisiones Nac
 
 XXIII. Verificar el cumplimiento de las disposiciones en materia de transparencia y acceso a la información pública;
 
-XXIV. Recibir y dar trámite legal por conducto del órgano interno de control del Ayuntamiento a las denuncias hechas ante el Ayuntamiento sobre la ocupación irregular de los predios, fincas y espacios de propiedad municipal;
+XXIV. Recibir y dar trámite legal por conducto del órgano ínterno de control del Ayuntamiento a las denuncias hechas ante el Ayuntamiento sobre la ocupación irregular de los predios, fincas y espacios de propiedad municipal;
 
 XXV. Resolver los recursos administrativos que se interpongan contra actos de autoridades municipales y cuya resolución no sea competencia de otra autoridad;
 
@@ -872,17 +780,17 @@ XXXIII. Recibir de la dependencia municipal correspondiente, asesoría técnica 
 
 XXXIV. Todas aquéllas que el Ayuntamiento le confiera en el reglamento que regule su estructura orgánica, o en los acuerdos específicos que adopte, con el propósito de que cumpla con las obligaciones y facultades señaladas en las fracciones anteriores.
 
-###### Artículo 39 Bis.
+(Ref. Según Dec. 382, publicado en el P.O. No. 020 del 12 de febrero del 2018).
 
-*ADICIONADO, P.O. 12 DE FEBRERO DE 2018*
+###### Artículo 39 Bis.
 
 El Síndico Procurador tendrá facultades de revisión, supervisión y coordinación de las funciones del órgano interno de control del Ayuntamiento. El órgano interno de control se encargará de revisar el ingreso, egreso, manejo, custodia y aplicación de los recursos públicos, así como investigar, sustanciar y resolver los expedientes en materia de responsabilidades administrativas en los términos del artículo 67 Bis de la presente Ley.
 
 El Síndico Procurador propondrá el nombramiento del Titular del órgano interno de control al Cabildo y revisará su informe anual de resultados, así como su programa de trabajo.
 
-###### Artículo 39 Ter.
+(Adic. Según Dec. 382, publicado en el P.O. No. 020 del 12 de febrero del 2018).
 
-*ADICIONADO, P.O. 12 DE FEBRERO DE 2018*
+###### Artículo 39 Ter.
 
 Para el ejercicio de la función de contraloría social el Síndico Procurador tendrá las siguientes facultades:
 
@@ -891,6 +799,8 @@ I. Promover, en su caso, el establecimiento de Contralorías Sociales dentro de 
 II. Proporcionar apoyos y asistencia técnica a los Contralores Sociales para el cumplimiento de sus funciones; y
 
 III. Recibir y atender el reporte de cualquier irregularidad, queja o denuncia que sea presentada por los contralores sociales.
+
+(Adic. Según Dec. 382, publicado en el P.O. No. 020 del 12 de febrero del 2018).
 
 ###### Artículo 40.
 
@@ -924,7 +834,7 @@ II. Ser originario de la municipalidad que lo elija, o vecino de la misma cuando
 
 III. No tener empleo, cargo o comisión del Gobierno Federal, Estatal o Municipal, ni ser titular, director o su equivalente de sus respectivos organismos públicos paraestatales. Los ciudadanos antes referidos, podrán ser electos siempre que se separen de sus cargos cuando menos noventa días antes de la elección.
 
-#### Capítulo VI · DE LAS COMISIONES
+#### CAPÍTULO VI · DE LAS COMISIONES
 
 ###### Artículo 43.
 
@@ -942,99 +852,53 @@ II. Hacienda;
 
 III. Urbanismo, Ecología y Obras Públicas;
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2003*
+IV. Turismo y Comercio; (Ref. por Dec. 308, publicado en el P.O. No. 093 de 04 de agosto de 2003)
 
-IV. Turismo y Comercio;
+V. Industria y Artesanías; (Ref. por Dec. 308, publicado en el P.O. No. 093 de 04 de agosto de 2003)
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2003*
+VI. Agricultura y Ganadería; (Ref. por Dec. 308, publicado en el P.O. No. 093 de 04 de agosto de 2003)
 
-V. Industria y Artesanías;
+VII. Pesca y Acuacultura; (Ref. por Dec. 308, publicado en el P.O. No. 093 de 04 de agosto de 2003)
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2003*
+VIII. Educación; (Ref. por Dec. 308, publicado en el P.O. No. 093 de 04 de agosto de 2003)
 
-VI. Agricultura y Ganadería;
+IX. Salubridad y Asistencia; (Ref. por Dec. 308, publicado en el P.O. No. 093 de 04 de agosto de 2003)
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2003*
+X. Trabajo y Previsión Social; (Ref. por Dec. 308, publicado en el P.O. No. 093 de 04 de agosto de 2003)
 
-VII. Pesca y Acuacultura;
+XI. Acción Social y Cultural; (Ref. por Dec. 308, publicado en el P.O. No. 093 de 04 de agosto de 2003)
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2003*
+XII. Juventud, Cultura Física y Deporte; (Ref. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
-VIII. Educación;
+XIII. Igualdad, Género, Diversidad Sexual e Inclusión; (Ref. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2003*
+XIV. Rastros, Mercados y Centrales de Abasto; (Ref. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
-IX. Salubridad y Asistencia;
+XV. De Concertación Política; (Ref. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2003*
+XVI. Seguridad Pública y Tránsito; (Adic. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
-X. Trabajo y Previsión Social;
+XVII. Protección Civil; (Adic. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
-*REFORMADA, P.O. 4 DE AGOSTO DE 2003*
+XVIII. Derechos Humanos y Grupos Vulnerables; (Adic. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
-XI. Acción Social y Cultural;
+XIX. Transparencia, Anticorrupción y Participación Ciudadana; (Ref. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
+XX. Comunidades y Asuntos Indígenas; (Ref. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
-XII. Juventud, Cultura Física y Deporte;
+XXI. Bienestar y Desarrollo Sustentable; (Ref. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
+XXII. Desarrollo Económico; (Adic. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
-XIII. Igualdad, Género, Diversidad Sexual e Inclusión;
+XXIII. Atención a la Familia, Niñas, Niños y Adolescentes; y (Adic. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
-*REFORMADA, P.O. 8 DE MAYO DE 2015*
-
-XIV. Rastros, Mercados y Centrales de Abasto;
-
-*REFORMADA, P.O. 8 DE MAYO DE 2015*
-
-XV. De Concertación Política;
-
-*ADICIONADA, P.O. 8 DE MAYO DE 2015*
-
-XVI. Seguridad Pública y Tránsito;
-
-*ADICIONADA, P.O. 8 DE MAYO DE 2015*
-
-XVII. Protección Civil;
-
-*ADICIONADA, P.O. 8 DE MAYO DE 2015*
-
-XVIII. Derechos Humanos y Grupos Vulnerables;
-
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
-
-XIX. Transparencia, Anticorrupción y Participación Ciudadana;
-
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
-
-XX. Comunidades y Asuntos Indígenas;
-
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
-
-XXI. Bienestar y Desarrollo Sustentable;
-
-*ADICIONADA, P.O. 24 DE DICIEMBRE DE 2025*
-
-XXII. Desarrollo Económico;
-
-*ADICIONADA, P.O. 24 DE DICIEMBRE DE 2025*
-
-XXIII. Atención a la Familia, Niñas, Niños y Adolescentes; y
-
-*ADICIONADA, P.O. 24 DE DICIEMBRE DE 2025*
-
-XXIV. Bienestar Animal.
+XXIV. Bienestar Animal. (Adic. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
 Las Comisiones Permanentes tendrán la competencia que se derive de su denominación, en relación a las áreas respectivas de la administración pública municipal y en su caso, a la materia de su conocimiento.
 
-*ADICIONADO, P.O. 8 DE MAYO DE 2015*
+Para el ejercicio de sus funciones, las comisiones permanentes deberán trabajar de manera colegiada al menos una vez al mes, debiendo entregar en la primera sesión mensual de cabildo el informe de las actividades, las resoluciones y observaciones derivadas de los trabajos asignados en el mes inmediato anterior. (Adic. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
-Para el ejercicio de sus funciones, las comisiones permanentes deberán trabajar de manera colegiada al menos una vez al mes, debiendo entregar en la primera sesión mensual de cabildo el informe de las actividades, las resoluciones y observaciones derivadas de los trabajos asignados en el mes inmediato anterior.
-
-*ADICIONADO, P.O. 17 DE JULIO DE 2020*
-
-Las Comisiones podrán realizar reuniones virtuales o a distancia en los términos establecidos en el artículo 25 de esta Ley.
+Las Comisiones podrán realizar reuniones virtuales o a distancia en los términos establecidos en el artículo 25 de esta Ley. (Adic. Según Decreto No.482, publicado en el P.O. No. 086 de fecha 17 de julio de 2020).
 
 ###### Artículo 45.
 
@@ -1042,15 +906,11 @@ Las comisiones transitorias serán designadas por el Ayuntamiento en cualquier t
 
 ###### Artículo 46.
 
-*REFORMADO, P.O. 23 DE SEPTIEMBRE DE 2022*
-
-Las comisiones permanentes o transitorias serán colegiadas y plurales, por lo cual no podrán estar integradas por regidores de un solo partido político y tendrán un máximo de cinco integrantes, en su integración se observará el principio de paridad de género, en el entendido de que si las y los servidores públicos correspondientes incumplen con lo estipulado en esta disposición incurrirán en la falta administrativa establecida en la fracción I Bis del artículo 49 de la Ley de Responsabilidades Administrativas del Estado de Sinaloa.
+Las comisiones permanentes o transitorias serán colegiadas y plurales, por lo cual no podrán estar integradas por regidores de un solo partido político y tendrán un máximo de cinco integrantes, en su integración se observará el principio de paridad de género, en el entendido de que si las y los servidores públicos correspondientes incumplen con lo estipulado en esta disposición incurrirán en la falta administrativa establecida en la fracción 1 Bis del artículo 49 de la Ley de Responsabilidades Administrativas del Estado de Sinaloa. (Ref. por Dec. 257, publicado en el P.O. No. 115 de 23 de septiembre de 2022)
 
 ###### Artículo 47.
 
-*REFORMADO, P.O. 8 DE MAYO DE 2015*
-
-Las comisiones someterán dictámenes, asuntos y disposiciones de sus respectivos ramos a consideración del Ayuntamiento o del Presidente Municipal, según corresponda, de los asuntos tratados en el mes anterior en la primera sesión del mes siguiente para que dicten las resoluciones pertinentes.
+Las comisiones someterán dictámenes, asuntos y disposiciones de sus respectivos ramos a consideración del Ayuntamiento o del Presidente Municipal, según corresponda, de los asuntos tratados en el mes anterior en la primera sesión del mes siguiente para que dicten las resoluciones pertinentes. (Ref. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
 ###### Artículo 48.
 
@@ -1058,13 +918,11 @@ Las comisiones no tendrán por sí solas facultades ejecutivas, salvo que en cas
 
 ###### Artículo 49.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE MAYO DE 2015*
-
-El Presidente Municipal y demás miembros del Ayuntamiento están obligados a aceptar las comisiones que les sean conferidas por el propio Ayuntamiento y a desempeñarlas con eficiencia, eficacia, ética, esmero y responsabilidad.
+El Presidente Municipal y demás miembros del Ayuntamiento están obligados a aceptar las comisiones que les sean conferidas por el propio Ayuntamiento y a desempeñarlas con eficiencia, eficacia, ética, esmero y responsabilidad. (Ref. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
 La Comisión de Concertación Política estará integrada por el Presidente Municipal y un Regidor de cada partido político, tendrá a su cargo las funciones tendientes a la realización de las acciones específicas que propicien el mejor desarrollo de las labores del Ayuntamiento, previo los acuerdos a que lleguen los integrantes de la misma Comisión, los cuales deberán ser siempre por consenso.
 
-#### Capítulo VII · DE LA SECRETARÍA DEL AYUNTAMIENTO
+#### CAPÍTULO VII · DE LA SECRETARÍA DEL AYUNTAMIENTO
 
 ###### Artículo 50.
 
@@ -1098,7 +956,7 @@ VIII. Cumplir y hacer cumplir el Reglamento Interior del Ayuntamiento.
 
 El Secretario del Ayuntamiento en sus faltas temporales que no excedan de treinta días, será suplido por el Oficial Mayor. Faltando éste o siendo la falta por más tiempo del indicado, el Ayuntamiento nombrará a un Secretario Interino.
 
-#### Capítulo VIII · DE LA OFICIALÍA MAYOR DEL AYUNTAMIENTO
+#### CAPÍTULO VIII · DE LA OFICIALÍA MAYOR DEL AYUNTAMIENTO
 
 ###### Artículo 54.
 
@@ -1126,7 +984,7 @@ VI. Cumplir y hacer cumplir el Reglamento Interior del Ayuntamiento.
 
 En caso de que no exista Oficial Mayor, el Presidente Municipal decidirá quien debe ejercer las facultades y obligaciones mencionadas.
 
-#### Capítulo IX · DE LA TESORERÍA MUNICIPAL
+#### CAPÍTULO IX · DE LA TESORERÍA MUNICIPAL
 
 ###### Artículo 57.
 
@@ -1148,25 +1006,19 @@ Corresponde al Tesorero Municipal:
 
 I. Mantener al día los asuntos económicos relacionados con las finanzas del Ayuntamiento, llevando las estadísticas y cuadros comparativos de los ingresos y egresos, a fin de prever los arbitrios y regular los gastos;
 
-*REFORMADA, P.O. 21 DE JUNIO DE 2013*
-
-II. Formular oportunamente los proyectos de ley de ingresos y de presupuesto de egresos del Ayuntamiento, incluyendo los relativos a los organismos, instituciones o dependencias cuyo sostenimiento esté a su cargo, de acuerdo a lo previsto por el Artículo 124 de la Constitución Estatal y en las demás disposiciones constitucionales y legales aplicables;
+II. Formular oportunamente los proyectos de ley de ingresos y de presupuesto de egresos del Ayuntamiento, incluyendo los relativos a los organismos, instituciones o dependencias cuyo sostenimiento esté a su cargo, de acuerdo a lo previsto por el Artículo 124 de la Constitución Estatal y en las demás disposiciones constitucionales y legales aplicables; (Ref. según Dec. 853, publicado en el P.O. No. 075 del 21 de junio del 2013).
 
 III. Custodiar y administrar los ingresos provenientes de los impuestos, derechos, productos, aprovechamientos y otros arbitrios señalados en la Ley de Ingresos del Municipio y en los demás ordenamientos aplicables;
 
 IV. Imponer las sanciones que correspondan por infracciones a los ordenamientos fiscales, cuya aplicación esté encomendada a la propia Tesorería;
 
-*REFORMADA, P.O. 12 DE FEBRERO DE 2018*
-
-V. Llevar la contabilidad del Ayuntamiento, formular la cuenta pública en los primeros diez días del mes que corresponde, remitiéndola de inmediato al Síndico Procurador, para su revisión, contando este último con cinco días para efectuarla. Transcurrido este plazo, deberá ser enviada a la Comisión respectiva.
+V. Llevar la contabilidad del Ayuntamiento, formular la cuenta pública en los primeros diez días del mes que corresponde, remitiéndola de inmediato al Síndico Procurador, para su revisión, contando este último con cinco días para efectuarla. Transcurrido este plazo, deberá ser enviada a la Comisión respectiva. (Ref. Según Dec. 382, publicado en el P.O. No. 020 del 12 de febrero del 2018).
 
 VI. Intervenir en los estudios de planeación financiera del Ayuntamiento, evaluando las necesidades, posibilidades y condiciones de los financiamientos internos y externos de los programas de inversión;
 
 VII. Ejercer el presupuesto de egresos, efectuando los pagos que procedan con cargo a las partidas del mismo. Los comprobantes correspondientes, debidamente requisitados, deberán estar visados por el regidor presidente de la Comisión de Hacienda y aprobados por el Presidente Municipal;
 
-*REFORMADA, P.O. 12 DE FEBRERO DE 2018*
-
-VIII. Remitir al Congreso del Estado, dentro de los primeros veinte días de cada mes, la cuenta pública del mes inmediato anterior, con todos sus anexos, acompañados de los comprobantes respectivos y del acta de aprobación del cabildo correspondiente; y
+VIII. Remitir al Congreso del Estado, dentro de los primeros veinte días de cada mes, la cuenta pública del mes inmediato anterior, con todos sus anexos, acompañados de los comprobantes respectivos y del acta de aprobación del cabildo correspondiente; y (Ref. Según Dec. 382, publicado en el P.O. No. 020 del 12 de febrero del 2018).
 
 IX. Todo lo demás que se relacione con la Hacienda Pública Municipal o que le encomienden las leyes o reglamentos.
 
@@ -1190,9 +1042,11 @@ Cuando el Ayuntamiento o el Presidente Municipal ordenen algún gasto que no re�
 
 Cuando a juicio del Ayuntamiento se considere necesario inspeccionar el manejo o aplicación de los bienes o ingresos que integran la hacienda municipal, se mandará practicar la auditoría correspondiente.
 
-#### Capítulo X · DE LA SECRETARÍA DE LA PRESIDENCIA
+#### CAPÍTULO X · DE LA SECRETARÍA DE LA PRESIDENCIA
 
-##### Sección PRIMERA · DE LA SECRETARÍA DE LA PRESIDENCIA
+##### SECCIÓN PRIMERA · DE LA SECRETARÍA DE LA PRESIDENCIA
+
+(Adic. Según Dec. No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
 
 ###### Artículo 65.
 
@@ -1212,7 +1066,7 @@ II. Llevar un registro de los acuerdos y resoluciones que dicte el Presidente Mu
 
 III. Atender las consultas internas que le formulen las dependencias administrativas del Ayuntamiento, siempre que dicha función no esté encomendada expresamente a otra dependencia;
 
-IV. Controlar y vigilar la compilación de Leyes, Decretos, Reglamentos, Diarios Oficiales de la Federación y Entidades Federativas, el Periódico Oficial "El Estado de Sinaloa", así como las circulares y acuerdos relativos a los distintos ramos de la administración municipal y demás disposiciones que señalen atribuciones al Ayuntamiento;
+IV. Controlar y vigilar la compilación de Leyes, Decretos, Reglamentos, Diarios Oficiales de la Federación y Entidades Federativas, el Periódico Oficial “El Estado de Sinaloa”, así como las circulares y acuerdos relativos a los distintos ramos de la administración municipal y demás disposiciones que señalen atribuciones al Ayuntamiento;
 
 V. Formular los expedientes de trámite de solicitudes para la fijación de las categorías políticas de los centros poblados del Municipio;
 
@@ -1222,11 +1076,11 @@ VII. Las demás que le encomiende el Presidente Municipal.
 
 En los Ayuntamientos que no haya Secretario de la Presidencia, las atribuciones que correspondan a éste se realizarán por el Secretario del Ayuntamiento, por el Oficial Mayor, o por ambos a juicio del Presidente Municipal.
 
-##### Sección SEGUNDA · DEL CRONISTA MUNICIPAL
+##### SECCIÓN SEGUNDA · DEL CRONISTA MUNICIPAL
+
+(Adic. Según Dec. No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
 
 ###### Artículo 67 Bis.
-
-*ADICIONADO, P.O. 8 DE MARZO DE 2021*
 
 Para efectos de la presente Ley, se considera Cronista Municipal, al servidor público de la Administración Pública Municipal que tiene como objetivos fundamentales el registro de sucesos notables acaecidos dentro de la circunscripción territorial del municipio al que pertenezca; así como investigar, rescatar, conservar, difundir y promover su cultura.
 
@@ -1234,9 +1088,9 @@ Será nombrado por la Presidencia Municipal. Durará en su cargo 3 años, y podr
 
 En caso que se requiera se podrá nombrar cronistas adjuntos, quienes tendrán el carácter de honoríficos sin retribución alguna, serán nombrados por el Cronista Municipal.
 
-###### Artículo 67 Bis A.
+(Adic. Según Dec. No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
 
-*ADICIONADO, P.O. 8 DE MARZO DE 2021*
+###### Artículo 67 Bis A.
 
 Para ser Cronista Municipal se requiere:
 
@@ -1244,9 +1098,9 @@ I. Ser ciudadano mexicano por nacimiento, en pleno ejercicio de sus derechos y e
 
 II. Tener conocimiento de la historia, costumbres, tradiciones, desarrollo cultural y demás elementos que le dan identidad al municipio.
 
-###### Artículo 67 Bis B.
+(Adic. Según Dec. No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
 
-*ADICIONADO, P.O. 8 DE MARZO DE 2021*
+###### Artículo 67 Bis B.
 
 El Cronista Municipal tendrá las atribuciones siguientes:
 
@@ -1258,9 +1112,7 @@ III. Elaborar el calendario cívico municipal;
 
 IV. Elaborar el inventario de monumentos arqueológicos, históricos y artísticos que se encuentren en el territorio del municipio;
 
-*REFORMADA, P.O. 26 DE ENERO DE 2024*
-
-V. Proponer al Ayuntamiento la regulación, así como la modificación a la nomenclatura en las calles, avenidas y colonias dentro de la zona urbana y rural del municipio, atendiendo a lo dispuesto en el artículo 29 de la presente Ley.
+V. Proponer al Ayuntamiento la regulación, así como la modificación a la nomenclatura en las calles, avenidas y colonias dentro de la zona urbana y rural del municipio, atendiendo a lo dispuesto en el articulo 29 de la presente Ley; (Ref. Según Decreto 695, publicado en el P.O. No. 012, del 26 de enero del 2024).
 
 VI. Ser órgano de consulta del Ayuntamiento para todo lo relacionado con la cultura, el turismo y el patrimonio cultural del Municipio;
 
@@ -1274,9 +1126,9 @@ X. Proponer la adopción o modificación del escudo, himnos y lema de su Municip
 
 XI. Las demás que le confiera el ayuntamiento, esta Ley y otras disposiciones jurídicas aplicables.
 
-###### Artículo 67 Bis C.
+(Adic. Según Dec. No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
 
-*ADICIONADO, P.O. 8 DE MARZO DE 2021*
+###### Artículo 67 Bis C.
 
 Constituyen causas de remoción del Cronista Municipal, las siguientes:
 
@@ -1288,11 +1140,13 @@ III. Por incumplimiento de las actividades señaladas y las propias de su funci�
 
 IV. Por el cambio de residencia fuera de su Municipio.
 
-#### Capítulo X Bis · DEL ÓRGANO INTERNO DE CONTROL
+(Adic. Según Dec. No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
+
+#### CAPÍTULO X Bis · DEL ÓRGANO INTERNO DE CONTROL
+
+(Adic. según Dec. 158, publicado en el P.O. No. 081 del 26 de junio del 2017).
 
 ###### Artículo 67 Bis D.
-
-*REFORMADA SU NUMERACIÓN, P.O. 8 DE MARZO DE 2021*
 
 Cada Ayuntamiento contará con un órgano interno de control, dotado de autonomía técnica y de gestión para decidir sobre su funcionamiento y resoluciones. Tendrá a su cargo prevenir, corregir, investigar y calificar actos u omisiones que pudieran constituir responsabilidades administrativas de servidores públicos de los Ayuntamientos y de particulares vinculados con faltas graves; para sancionar aquellas distintas a las que son competencia del Tribunal de Justicia Administrativa; revisar el ingreso, egreso, manejo, custodia, aplicación de recursos públicos; así como presentar las denuncias por hechos u omisiones que pudieran ser constitutivos de delito ante la Fiscalía Especializada en Combate a la Corrupción.
 
@@ -1300,37 +1154,37 @@ El órgano interno de control tendrá un titular que lo representará y contará
 
 En el desempeño de su cargo, el titular del órgano interno de control se sujetará a los principios previstos en la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado.
 
-###### Artículo 67 Bis E.
+(Ref. Según Dec. No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
 
-*REFORMADA SU NUMERACIÓN, P.O. 8 DE MARZO DE 2021*
+###### Artículo 67 Bis E.
 
 El titular del órgano interno de control será designado por el Cabildo a propuesta del Síndico Procurador, con el voto de las dos terceras partes de sus miembros presentes.
 
-El titular del órgano interno de control durará en su encargo tres años y podrá ser designado por un periodo inmediato posterior al que se haya desempeñado, previa postulación y cumpliendo de (sic) los requisitos previstos en esta Ley y el procedimiento establecido en su reglamento.
+El titular del órgano interno de control durará en su encargo tres años y podrá ser designado por un periodo inmediato posterior al que se haya desempeñado, previa postulación y cumpliendo de los requisitos previstos en esta Ley y el procedimiento establecido en su reglamento.
 
 Tendrá un nivel jerárquico igual al de un tesorero o su equivalente en la estructura orgánica del Ayuntamiento, y mantendrá la coordinación técnica necesaria con la Auditoría Superior del Estado.
 
 El titular del órgano interno de control deberá rendir informe semestral y anual de actividades al Ayuntamiento.
 
-###### Artículo 67 Bis F.
+(Ref. Según Dec. No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
 
-*REFORMADA SU NUMERACIÓN, P.O. 8 DE MARZO DE 2021*
+###### Artículo 67 Bis F.
 
 El titular del órgano interno de control será sujeto de responsabilidad en términos de la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado; y podrá ser sancionado de conformidad con el procedimiento previsto en la normatividad aplicable.
 
 Tratándose de los demás servidores públicos adscritos al órgano interno de control serán sancionados por su titular o el servidor público en quien delegue la facultad, en términos de la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas del Estado.
 
-###### Artículo 67 Bis G.
+(Ref. Según Dec. No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
 
-*REFORMADA SU NUMERACIÓN, P.O. 8 DE MARZO DE 2021*
+###### Artículo 67 Bis G.
 
 El órgano interno de control deberá inscribir y mantener actualizada la información correspondiente del Sistema de evolución patrimonial, de declaración de intereses y constancia de presentación de declaración fiscal; de todos los servidores públicos del Ayuntamiento, de conformidad con la Ley del Sistema Anticorrupción y la Ley de Responsabilidades Administrativas, ambas del Estado y la Ley General de Responsabilidades Administrativas.
 
 El titular del órgano interno de control se abstendrá de desempeñar cualquier otro empleo, trabajo o comisión públicos o privados, con excepción de los cargos docentes.
 
-###### Artículo 67 Bis H.
+(Ref. Según Dec. No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
 
-*REFORMADA SU NUMERACIÓN, P.O. 8 DE MARZO DE 2021*
+###### Artículo 67 Bis H.
 
 El titular del órgano interno de control deberá reunir los siguientes requisitos:
 
@@ -1342,21 +1196,13 @@ III. Contar al momento de su designación con una experiencia de al menos cinco 
 
 IV. Contar al día de su designación, con antigüedad mínima de cinco años, con título profesional relacionado con las actividades a que se refiere la fracción anterior, expedido por autoridad o institución legalmente facultada para ello;
 
-*REFORMADA, P.O. 17 DE AGOSTO DE 2026*
+V. No pertenecer o haber pertenecido en los cinco años anteriores a su designación, a despachos de consultoría o auditoría que hubieren prestado sus servicios al Ayuntamiento o haber fungido como consultor o auditor externo al Ayuntamiento, en lo individual durante ese periodo; (Ref. Según Decreto No. 500, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 098, de fecha 17 de agosto de 2026.)
 
-V. No pertenecer o haber pertenecido en los cinco años anteriores a su designación, a despachos de consultoría o auditoría que hubieren prestado sus servicios al Ayuntamiento o haber fungido como consultor o auditor externo al Ayuntamiento, en lo individual durante ese periodo;
+VI. No estar inhabilitado para desempeñar un empleo, cargo o comisión en el servicio público; y (Ref. Según Decreto No. 500, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 098, de fecha 17 de agosto de 2026.)
 
-*REFORMADA, P.O. 17 DE AGOSTO DE 2026*
-
-VI. No estar inhabilitado para desempeñar un empleo, cargo o comisión en el servicio público; y
-
-*ADICIONADA, P.O. 17 DE AGOSTO DE 2026*
-
-VII. No haber sido postulado o haber desempeñado cargo de elección popular, de tesorería, secretaría o dirección municipal; o responsable del manejo de los recursos públicos de algún partido político, en los cuatro años anteriores a la propia designación.
+VII. No haber sido postulado o haber desempeñado cargo de elección popular, de tesorería, secretaría o dirección municipal; o responsable del manejo de los recursos públicos de algún partido político, en los cuatro años anteriores a la propia designación. (Adic. Según Decreto No. 500, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 098, de fecha 17 de agosto de 2026.)
 
 ###### Artículo 67 Bis I.
-
-*REFORMADA SU NUMERACIÓN, P.O. 8 DE MARZO DE 2021*
 
 El órgano interno de control tendrá las siguientes atribuciones:
 
@@ -1364,7 +1210,7 @@ I. Las que contempla la Ley General de Responsabilidades Administrativas y la Le
 
 II. Verificar que el ejercicio de gasto del Ayuntamiento se realice conforme a la normatividad aplicable, los programas aprobados y montos autorizados;
 
-III. Presentar al Cabildo los informes de las revisiones y auditorías que se realicen para verificar la correcta y legal aplicación de los recursos y bienes del Ayuntamiento;
+III. Presentar al Cabildo los informes de las revisiones y auditorías que se realicen para verificar la correcta y legal aplicación de los recursos y bienes del Ayuntamiento; los cuales se deberán presentar en un plazo no mayor de treinta días hábiles posteriores a la emisión del informe que contenga los resultados de dichas revisiones y auditorías; (Ref. Según Decreto No. 563, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 143, de fecha 30 de noviembre de 2026.)
 
 IV. Revisar que las operaciones presupuestales que realice el Ayuntamiento, se hagan con apego a las disposiciones legales y administrativas aplicables y, en su caso, determinar las desviaciones de las mismas y las causas que les dieron origen;
 
@@ -1396,31 +1242,29 @@ XVII. Presentar al Cabildo los informes respecto de los expedientes relativos a 
 
 XVIII. Las demás que le confieran otros ordenamientos.
 
+(Ref. Según Dec. No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
+
 ###### Artículo 67 Bis J.
 
-*REFORMADA SU NUMERACIÓN, P.O. 8 DE MARZO DE 2021*
+Los servidores públicos adscritos al órgano interno de control de los Ayuntamientos y en su caso, los profesionales contratados para la práctica de auditorías, deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo del desempeño de sus facultades así como de sus actuaciones y observaciones; de lo contrario serán responsables en los términos de las disposiciones legales aplicables por violación a dicha reserva. (Ref. Según Decreto No. 563, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 143, de fecha 30 de noviembre de 2026.)
 
-Los servidores públicos adscritos al órgano interno de control de los Ayuntamientos y, en su caso, los profesionales contratados para la práctica de auditorías, deberán guardar estricta reserva sobre la información y documentos que conozcan con motivo del desempeño de sus facultades así como de sus actuaciones y observaciones.
-
-#### Capítulo XI · DE LOS SÍNDICOS Y COMISARIOS MUNICIPALES
+#### CAPÍTULO XI · DE LOS SÍNDICOS Y COMISARIOS MUNICIPALES
 
 ###### Artículo 68.
 
 Las Sindicaturas y Comisarías a que se refiere el artículo 11 de esta Ley, serán administradas por Síndicos y Comisarios, respectivamente, nombrados y removidos libremente por el Ayuntamiento mediante consulta popular que se celebrará en Asamblea General convocada para tal efecto en Sindicaturas con menos de siete mil quinientos habitantes y mediante Plebiscito en Sindicaturas con más de siete mil quinientos habitantes.
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+Para tal efecto en el nombramiento de Síndicos y Comisarios, los ayuntamientos deberán observar el principio de paridad de género. (Adic. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
-Para tal efecto en el nombramiento de Síndicos y Comisarios, los ayuntamientos deberán observar el principio de paridad de género.
+Los Ayuntamientos realizarán la consulta popular mediante cualquiera de los siguientes
 
-Los Ayuntamientos realizarán la consulta popular mediante cualquiera de los siguientes medios y de acuerdo a sus bases:
+medios y de acuerdo a sus bases:
 
 I. PLEBISCITO.
 
 A). El Ayuntamiento convocará a los habitantes de la Sindicatura y de las Comisarías con veinte días de anticipación a un Plebiscito para recoger las opiniones de la población sobre la designación de Síndicos y Comisarios Municipales.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
-
-B). A partir de la convocatoria, los vecinos dentro de los diez días siguientes, de conformidad con el principio de paridad, propondrán a personas idóneas para ocupar los cargos de Síndicos y Comisarios Municipales, quienes deberán reunir los requisitos constitucionales para dichos cargos.
+B). A partir de la convocatoria, los vecinos dentro de los diez días siguientes, de conformidad con el principio de paridad, propondrán a personas idóneas para ocupar los cargos de Síndicos y Comisarios Municipales, quienes deberán reunir los requisitos constitucionales para dichos cargos. (Ref. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
 C). Diez días antes de la realización del Plebiscito, las personas propuestas darán a conocer a la población sus planes y programas para el desempeño de sus funciones.
 
@@ -1432,9 +1276,7 @@ A). Los Ayuntamientos convocarán con veinte días de anticipación a la designa
 
 B). La Asamblea General tendrá por objeto conocer las opiniones de los habitantes de la Sindicatura o Comisaría, sobre las personas idóneas para ocupar los cargos de Síndico y Comisario Municipal, respectivamente.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
-
-C). Dentro de los diez días siguientes a la convocatoria, los vecinos de la Sindicatura o Comisarías registrarán ante el propio Ayuntamiento a las personas que consideren idóneas, de conformidad con el principio de paridad, mismos que deben reunir los requisitos establecidos en la Constitución.
+C). Dentro de los diez días siguientes a la convocatoria, los vecinos de la Sindicatura o Comisarías registrarán ante el propio Ayuntamiento a las personas que consideren idóneas, de conformidad con el principio de paridad, mismos que deben reunir los requisitos establecidos en la Constitución. (Ref. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
 D). Dentro de los últimos diez días previos a la Asamblea General, las personas propuestas desarrollarán labor vecinal domiciliaria en búsqueda de apoyo a su designación.
 
@@ -1448,8 +1290,6 @@ H). De la Asamblea General se levantará acta circunstanciada, que contendrá lo
 
 ###### Artículo 69.
 
-*REFORMADO, P.O. 4 DE SEPTIEMBRE DE 2026*
-
 En cada Cabecera de Sindicatura y de Comisaría habrá, respectivamente, un Síndico Municipal y un Comisario Municipal, quienes deberán satisfacer los siguientes requisitos:
 
 I. Los exigidos para ser Secretario del Ayuntamiento;
@@ -1457,6 +1297,8 @@ I. Los exigidos para ser Secretario del Ayuntamiento;
 II. Presentar el Certificado de no inscripción en el Registro Nacional de Obligaciones Alimentarias; y
 
 III. No tener acreditada la comisión de violencia política contra las mujeres en razón de género ante las autoridades competentes o hayan sido condenados o condenadas mediante resolución firme por delitos contra la familia o por delitos contra la libertad sexual y su normal desarrollo.
+
+(Ref. Según Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
 ###### Artículo 70.
 
@@ -1480,13 +1322,11 @@ VIII. Inspeccionar el funcionamiento de las dependencias de la Sindicatura o Com
 
 IX. Las demás que señalen las Leyes y Reglamentos.
 
-#### Capítulo XII · DE LA SEGURIDAD PÚBLICA Y TRÁNSITO MUNICIPAL
+#### CAPÍTULO XII · DE LA SEGURIDAD PÚBLICA Y TRÁNSITO MUNICIPAL
 
 ###### Artículo 71.
 
-*REFORMADA, P.O. 8 DE MAYO DE 2015*
-
-Cada Municipio atenderá el servicio de Seguridad Pública y de Tránsito, en los términos establecidos por esta Ley y demás disposiciones legales en la materia, a través de la dependencia o estructura administrativa que al efecto determine el Ayuntamiento.
+Cada Municipio atenderá el servicio de Seguridad Pública y de Tránsito, en los términos establecidos por esta Ley y demás disposiciones legales en la materia, a través de la dependencia o estructura administrativa que al efecto determine el Ayuntamiento. (Ref. por Dec. 304, publicado en el P.O. No. 055 del 08 de mayo de 2015).
 
 ###### Artículo 72.
 
@@ -1506,7 +1346,7 @@ V. Aprehender a los delincuentes en los casos de flagrante delito.
 
 En materia de tránsito estará facultada para vigilar la circulación de vehículos, peatones y conductores en los centros poblados de su jurisdicción, y en general para ejercer las atribuciones que le confieran las leyes y reglamentos de la materia.
 
-#### Capítulo XIII · DE LA HACIENDA MUNICIPAL
+#### CAPÍTULO XIII · DE LA HACIENDA MUNICIPAL
 
 ###### Artículo 74.
 
@@ -1540,7 +1380,7 @@ Los bienes de dominio público de los Municipios son inalienables, inembargables
 
 ###### Artículo 78.
 
-Tratándose del patrimonio inmobiliario municipal, se requerirá del voto favorable de la (sic) dos terceras partes de los miembros del ayuntamiento, para autorizar los siguientes actos:
+Tratándose del patrimonio inmobiliario municipal, se requerirá del voto favorable de la dos terceras partes de los miembros del ayuntamiento, para autorizar los siguientes actos:
 
 I. La desincorporación del régimen de bienes del dominio público y su incorporación al régimen de dominio privado del municipio, de toda clase de bienes inmuebles que ostenten esta naturaleza conforme a las normas aplicables;
 
@@ -1556,9 +1396,7 @@ Los demás casos se regirán conforme a las disposiciones, condiciones y requisi
 
 ###### Artículo 78 Bis.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2017*
-
-Las iniciativas de las Leyes de Ingresos y los proyectos (sic) Presupuestos de Egresos de los Municipios se deberán elaborar conforme a lo establecido en la Ley de Presupuesto y Responsabilidad Hacendaria del Estado de Sinaloa, en la Ley de Disciplina Financiera de la Entidades Federativas y los Municipios, en la Ley General de Contabilidad Gubernamental, en las normas que emita el Consejo Nacional de Armonización Contable, y demás normatividad aplicable, con base en objetivos, parámetros cuantificables e indicadores del desempeño; deberán ser congruentes con los planes estatales y municipales de desarrollo y los programas derivados de los mismos; e incluirán cuando menos objetivos anuales, estrategias y metas.
+Las iniciativas de las Leyes de Ingresos y los proyectos Presupuestos de Egresos de los Municipios se deberán elaborar conforme a lo establecido en la Ley de Presupuesto y Responsabilidad Hacendaria del Estado de Sinaloa, en la Ley de Disciplina Financiera de la Entidades Federativas y los Municipios, en la Ley General de Contabilidad Gubernamental, en las normas que emita el Consejo Nacional de Armonización Contable, y demás normatividad aplicable, con base en objetivos, parámetros cuantificables e indicadores del desempeño; deberán ser congruentes con los planes estatales y municipales de desarrollo y los programas derivados de los mismos; e incluirán cuando menos objetivos anuales, estrategias y metas.
 
 Las Leyes de Ingresos y los Presupuestos de Egresos de los Municipios deberán ser congruentes con los Criterios Generales de Política Económica y las estimaciones de las participaciones y transferencias federales etiquetadas que se incluyan no deberán exceder a las previstas en la iniciativa de la Ley de Ingresos de la Federación y en el proyecto de Presupuesto de Egresos de la Federación, así como aquellas transferencias del Estado.
 
@@ -1574,25 +1412,19 @@ IV. Un estudio actuarial de las pensiones de sus trabajadores, el cual como mín
 
 Las proyecciones y resultados a que se refieren las fracciones I y II, respectivamente, comprenderán sólo un año para el caso de los Municipios con una población menor a 200,000 habitantes, de acuerdo con el último censo o conteo de población que publique el Instituto Nacional de Estadística y Geografía. Dichos Municipios contarán con el apoyo técnico de la Secretaría de Administración y Finanzas del Estado para cumplir lo previsto en el artículo.
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+(Adic. Según Dec. 332, publicado en el P.O. No. 163 del 27 de diciembre del 2017).
 
-Al elaborar los proyectos de presupuestos de egresos, las dependencias que integran la Administración Pública Municipal deberán tomar en consideración la perspectiva de género, para lo cual incluirán los objetivos anuales, estrategias y metas de sus actividades institucionales, de manera que éstos puedan ser evaluados con indicadores correspondientes a perspectiva de género, con el objetivo de lograr la igualdad sustantiva entre mujeres y hombres en las políticas públicas institucionales que les competen a los municipios, a través de sus presupuestos.
+Al elaborar los proyectos de presupuestos de egresos, las dependencias que integran la Administración Pública Municipal deberán tomar en consideración la perspectiva de género, para lo cual incluirán los objetivos anuales, estrategias y metas de sus actividades institucionales, de manera que éstos puedan ser evaluados con indicadores correspondientes a perspectiva de género, con el objetivo de lograr la igualdad sustantiva entre mujeres y hombres en las políticas públicas institucionales que les competen a los municipios, a través de sus presupuestos. (Adic. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
 ###### Artículo 78 Bis A.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2017*
-
-La Hacienda Municipal será regulada por la Ley de la materia y cuya aplicación corresponderá a las personas autorizadas de acuerdo con las Leyes Fiscales del Municipio y Convenios de Coordinación con la Federación y el Estado.
+La Hacienda Municipal será regulada por la Ley de la materia y cuya aplicación corresponderá a las personas autorizadas de acuerdo con las Leyes Fiscales del Municipio y Convenios de Coordinación con la Federación y el Estado. (Adic. Según Dec. 332, publicado en el P.O. No. 163 del 27 de diciembre del 2017).
 
 ###### Artículo 78 Bis B.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2017*
-
-La inspección de la Hacienda Pública Municipal compete al Ayuntamiento por conducto de la Presidencia, la Sindicatura y la Comisión de Hacienda.
+La inspección de la Hacienda Pública Municipal compete al Ayuntamiento por conducto de la Presidencia, la Sindicatura y la Comisión de Hacienda. (Adic. Según Dec. 332, publicado en el P.O. No. 163 del 27 de diciembre del 2017).
 
 ###### Artículo 78 Bis C.
-
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2017*
 
 Corresponde a los Ayuntamientos la aprobación, ejercicio y vigilancia del Presupuesto de Egresos Municipales.
 
@@ -1602,15 +1434,13 @@ Los Ayuntamientos de los municipios deberán generar balances presupuestarios so
 
 Debido a las razones excepcionales a que se refiere el Artículo 7 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, el Congreso del Estado podrá aprobar un balance presupuestario de recursos disponibles negativo para el Municipio respectivo. Para tal efecto el tesorero municipal o su equivalente, será responsable de cumplir lo previsto en el Artículo 6, párrafos tercero a quinto de la mencionada Ley.
 
+(Adic. Según Dec. 332, publicado en el P.O. No. 163 del 27 de diciembre del 2017).
+
 ###### Artículo 78 Bis D.
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2017*
-
-Los recursos para cubrir los adeudos del ejercicio fiscal anterior, previstos en el Proyecto de Presupuesto de Egresos, podrán ser hasta por el 2.5 por ciento de los Ingresos totales del respectivo Municipio.
+Los recursos para cubrir los adeudos del ejercicio fiscal anterior, previstos en el Proyecto de Presupuesto de Egresos, podrán ser hasta por el 2.5 por ciento de los Ingresos totales del respectivo Municipio. (Adic. Según Dec. 332, publicado en el P.O. No. 163 del 27 de diciembre del 2017).
 
 ###### Artículo 78 Bis E.
-
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2017*
 
 Los Municipios y sus entes públicos deberán observar las disposiciones establecidas en los Artículos 8, 10, 11, 14, 15 y 17 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
 
@@ -1618,9 +1448,9 @@ Adicionalmente, los Municipios y sus entes públicos deberán observar lo previs
 
 Las autorizaciones a las que se hace mención en dichos artículos serán realizadas por las autoridades municipales competentes.
 
-###### Artículo 78 Bis F.
+(Adic. Según Dec. 332, publicado en el P.O. No. 163 del 27 de diciembre del 2017).
 
-*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2017*
+###### Artículo 78 Bis F.
 
 El Ayuntamiento aprobará el Presupuesto de Egresos, cuidando que se justifiquen plenamente:
 
@@ -1628,19 +1458,13 @@ I. El monto de las partidas globales cuya suma será igual a los ingresos progra
 
 II. El gasto en sueldos y prestaciones al personal deberá cuantificarse bajo criterios de racionalidad, a fin de que se destinen recursos suficientes a los servicios y a las inversiones para mejorar los mismos;
 
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
+III. Partidas que se asignen para cumplir prioridades; (Ref. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
-III. Partidas que se asignen para cumplir prioridades;
+IV. El monto total asignado a cada una de sus respectivas Alcaldías; y (Ref. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
+V. Haber sido elaborado con perspectiva de género, incorporando los objetivos anuales, estrategias y metas de sus actividades institucionales, de manera que éstos puedan ser evaluados con indicadores correspondientes a perspectiva de género. (Adic. Por Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025).
 
-IV. El monto total asignado a cada una de sus respectivas Alcaldías; y
-
-*ADICIONADA, P.O. 24 DE DICIEMBRE DE 2025*
-
-V. Haber sido elaborado con perspectiva de género, incorporando los objetivos anuales, estrategias y metas de sus actividades institucionales, de manera que éstos puedan ser evaluados con indicadores correspondientes a perspectiva de género.
-
-#### Capítulo XIV · DE LA POTESTAD REGLAMENTARIA
+#### CAPÍTULO XIV · DE LA POTESTAD REGLAMENTARIA
 
 ###### Artículo 79.
 
@@ -1688,7 +1512,7 @@ XII. Los demás que el Ayuntamiento acuerde, conforme a las necesidades del Muni
 
 Los reglamentos municipales que expidan los ayuntamientos deberán ser aprobados por votación mayoritaria, de conformidad con el reglamento correspondiente y sus normas deberán ser generales, abstractas, impersonales y vinculantes a la aplicación de leyes federales y estatales y al ejercicio de atribuciones de los municipios.
 
-Para su correspondiente publicidad e inicio de vigencia, deberán publicarse en el Periódico Oficial "El Estado de Sinaloa".
+Para su correspondiente publicidad e inicio de vigencia, deberán publicarse en el Periódico Oficial “El Estado de Sinaloa”.
 
 ###### Artículo 83.
 
@@ -1700,7 +1524,7 @@ Son Circulares las disposiciones administrativas de carácter interno de la admi
 
 Los bandos, circulares u otras disposiciones no podrán adicionar, contradecir o variar el contenido de los reglamentos municipales.
 
-#### Capítulo XV · DE LOS SERVICIOS PÚBLICOS
+#### CAPÍTULO XV · DE LOS SERVICIOS PÚBLICOS
 
 ###### Artículo 85.
 
@@ -1774,7 +1598,9 @@ III. Las empresas en las cuales sean representantes o tengan intereses económic
 
 La contravención a este artículo será causa de revocación de la concesión y motivo de responsabilidad oficial.
 
-#### Capítulo XVI · DE LA SUSPENSIÓN Y DESAPARICIÓN DE LOS AYUNTAMIENTOS Y DE LA SUSPENSIÓN Y REVOCACIÓN DEL MANDATO DE MUNÍCIPES
+#### CAPÍTULO XVI · DE LA SUSPENSIÓN Y DESAPARICIÓN DE LOS AYUNTAMIENTOS
+
+Y DE LA SUSPENSIÓN Y REVOCACIÓN DEL MANDATO DE MUNÍCIPES
 
 ###### Artículo 92.
 
@@ -1864,7 +1690,7 @@ Cuando el Congreso esté en receso, la Diputación Permanente lo convocará a pe
 
 En lo no previsto por el presente Capítulo, se aplicarán en forma supletoria, en lo conducente, la Ley de Responsabilidades de los Servidores Públicos y los Códigos Civil, Penal, de Procedimientos Civiles y de Procedimientos Penales, del Estado de Sinaloa.
 
-#### Capítulo XVII · DEL PROCEDIMIENTO ADMINISTRATIVO
+#### CAPÍTULO XVII · DEL PROCEDIMIENTO ADMINISTRATIVO
 
 ###### Artículo 103.
 
@@ -1884,7 +1710,7 @@ IV. Sólo podrá negarse la información o el acceso a los expedientes, cuando e
 
 V. Las actuaciones se verificarán en las oficinas de las dependencias o entidades competentes. En los casos en que la naturaleza de la diligencia así lo requiera y sea necesario o conveniente para agilizar el procedimiento, el desahogo de la diligencia podrá trasladarse a otro sitio, previa constancia debidamente fundada y motivada de esta circunstancia.
 
-#### Capítulo XVIII · DE LOS MEDIOS DE DEFENSA
+#### CAPITULO XVIII · DE LOS MEDIOS DE DEFENSA
 
 ###### Artículo 105.
 
@@ -1904,7 +1730,7 @@ El procedimiento deberá ser expedito y se desarrollará en un plazo no mayor de
 
 Cuando el particular acuda ante el Tribunal de lo Contencioso Administrativo, en los municipios donde no existan Salas Regionales, podrá interponerla por correo certificado en los términos de la Ley de Justicia Administrativa o presentar personalmente la demanda y demás documentos para proseguir el procedimiento, ante el órgano creado por el Ayuntamiento para resolver el recurso administrativo de revisión, quien deberá ser el medio de comunicación entre las partes y la Sala Regional respectiva, lo cual surtirá todos los efectos legales que prevé la Ley de Justicia Administrativa para el Estado de Sinaloa.
 
-#### Capítulo XIX · DE LA ASOCIACIÓN CON FINES DE DERECHO PÚBLICO
+#### CAPITULO XIX · DE LA ASOCIACIÓN CON FINES DE DERECHO PÚBLICO
 
 ###### Artículo 108.
 
@@ -1912,11 +1738,11 @@ Los municipios, previo acuerdo de sus ayuntamientos, podrán asociarse entre sí
 
 I. El objeto del acto, deberá versar sobre la mejora en la prestación de un servicio público, o el ejercicio de una función pública;
 
-II. El convenio de asociación o coordinación deberá constar por escrito, estar firmado por los representantes legales de las partes y publicarse en el Periódico Oficial "El Estado de Sinaloa"; y
+II. El convenio de asociación o coordinación deberá constar por escrito, estar firmado por los representantes legales de las partes y publicarse en el Periódico Oficial “El Estado de Sinaloa”; y
 
 III. El acto deberá prever, causas de rescisión, terminación anticipada, y efectos derivados del incumplimiento de las partes.
 
-En estos mismos términos, los ayuntamientos podrán asociarse con el Ejecutivo del Estado, cuando se actualicen los propósitos y requisitos a que se refiere el párrafo anterior, incluyendo el caso en que el Estado pretenda trasladar a favor de un Ayuntamiento, la facultad de prestar un servicio o el ejercicio de una atribución de carácter supramunicipal propia, o transferida por la Federación en los términos del artículo 116 fracción VII de la Constitución Política de los Estados Unidos Mexicanos.
+En estos mismos términos, los ayuntamientos podrán asociarse con el Ejecutivo del Estado, cuando se actualicen los propósitos y requisitos a que se refiere el párrafo anterior, incluyendo el caso en que el Estado pretenda trasladar a favor de un Ayuntamiento, la facultad de prestar un servicio o el ejercicio de una atribución de carácter supramunicipal propia, o transferida por la Federación en los términos del artículo 116 fracción VII de la Constitución Política de los Estados unidos Mexicanos.
 
 ###### Artículo 109.
 
@@ -1956,25 +1782,15 @@ En caso de que el Congreso del Estado no resuelva la petición del Ayuntamiento 
 
 ## TRANSITORIOS
 
-**Artículo Primero.**
+Artículo Primero.- El presente decreto se publicará en el Periódico Oficial “El Estado de Sinaloa” e iniciará su vigencia el primero de enero del año 2002.
 
-El presente Decreto se publicará en el Periódico Oficial "El Estado de Sinaloa" e iniciará su vigencia el primero de enero del año 2002.
+Artículo Segundo. Se abroga la Ley Orgánica Municipal del Estado de Sinaloa expedida por el Congreso del Estado mediante Decreto de fecha 23 de mayo de 1984, publicada en el Periódico Oficial "El Estado de Sinaloa" número 63 Bis de fecha 25 de mayo de 1984, así como sus reformas y adiciones publicadas en ese mismo medio.
 
-**Artículo Segundo.**
+Artículo Tercero. Las disposiciones de esta Ley relativas a la integración de los ayuntamientos, con un Presidente Municipal, un Síndico Procurador y Regidores, serán aplicables a los Ayuntamientos que inician su ejercicio constitucional a partir del primero de enero de 2005.
 
-Se abroga la Ley Orgánica Municipal del Estado de Sinaloa expedida por el Congreso del Estado mediante Decreto de fecha 23 de mayo de 1984, publicada en el Periódico Oficial "El Estado de Sinaloa" número 63 Bis de fecha 25 de mayo de 1984, así como sus reformas y adiciones publicadas en ese mismo medio.
+Artículo Cuarto. Los municipios del Estado, adecuarán en lo conducente su reglamentación a la presente Ley, en un plazo no mayor de un año, contado a partir de la fecha de su entrada en vigor.
 
-**Artículo Tercero.**
-
-Las disposiciones de esta Ley relativas a la integración de los ayuntamientos, con un Presidente Municipal, un Síndico Procurador y Regidores, serán aplicables a los Ayuntamientos que inician su ejercicio constitucional a partir del primero de enero de 2005.
-
-**Artículo Cuarto.**
-
-Los municipios del Estado, adecuarán en lo conducente su reglamentación a la presente Ley, en un plazo no mayor de un año, contado a partir de la fecha de su entrada en vigor.
-
-**Artículo Quinto.**
-
-Se derogan todas las disposiciones que se opongan a la presente ley.
+Artículo Quinto. Se derogan todas las disposiciones que se opongan a la presente ley.
 
 Es dado en el Palacio del Poder Legislativo del Estado, en la ciudad de Culiacán Rosales, Sinaloa, a los treinta y un días del mes de octubre del año dos mil uno.
 
@@ -1996,368 +1812,212 @@ Es dado en el Palacio del Poder Ejecutivo del Estado, en la ciudad de Culiacán 
 
 El Gobernador Constitucional del Estado
 
-Juan S. Millan Lizárraga
+Juan S.Millán Lizárraga.
 
 El Secretario General de Gobierno
 
 Gonzalo M. Armienta Calderón
 
-*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.]*
+TRANSITORIOS DE LAS REFORMAS:
 
-P.O. 9 DE AGOSTO DE 2002.
+(Del Decreto 117, publicado en el P.O. de 09 de agosto de 2002)
 
-**Artículo ÚNICO.**
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+(Del Dec. 308, publicado en el P.O. No. 093 de 04 de agosto de 2003)
 
-P.O. 4 DE AGOSTO DE 2003.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-**Artículo ÚNICO.**
+(Del Dec. 465, publicado en el P.O. No. 015 de 04 de febrero de 2004)
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-P.O. 4 DE FEBRERO DE 2004.
+(Del Dec. 475, publicado en el P.O. No. 022 de 20 de febrero de 2004)
 
-**Artículo ÚNICO.**
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+(Del Dec. 666, publicado en el P.O. No. 097 de 13 de agosto de 2004)
 
-P.O. 20 DE FEBRERO DE 2004.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-**Artículo ÚNICO.**
+(Del Dec. 198, publicado en el P.O. No. 134 de 07 de noviembre de 2008).
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+ARTÍCULO ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-P.O. 13 DE AGOSTO DE 2004.
+(Del Dec. 853, publicado en el P.O. No. 075 del 21 de junio del 2013).
 
-**Artículo ÚNICO.**
+Artículo Primero.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+Artículo Segundo.- Se derogan todas aquellas disposiciones legales, reglamentarias y administrativas que contravengan lo previsto en el presente Decreto.
 
-P.O. 7 DE NOVIEMBRE DE 2008.
+(Del Dec. 304, publicado en el P.O. No. 055 del 08 de mayo del 2015).
 
-**Artículo ÚNICO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+SEGUNDO. Para el debido cumplimiento del presente Decreto, los Ayuntamientos en un plazo de sesenta días naturales posteriores a su publicación, deberán integrar las Comisiones Permanentes y realizar las adecuaciones normativas correspondientes.
 
-P.O. 21 DE JUNIO DE 2013.
+(Dec. 372, publicado en el P.O. No. 093 de 05 de agosto de 2015).
 
-**Artículo Primero.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+SEGUNDO. Para el debido cumplimiento del presente Decreto, los Ayuntamientos en un plazo de sesenta días naturales posteriores a su publicación, deberán realizar las adecuaciones normativas correspondientes.
 
-**Artículo Segundo.**
+(Dec. 418, publicado en el P.O. No. 130 del 30 de octubre del 2015).
 
-Se derogan todas aquellas disposiciones legales, reglamentarias y administrativas que contravengan lo previsto en el presente Decreto.
+ÚNICO. El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-P.O. 8 DE MAYO DE 2015.
+(Dec. 561 del 2 de junio de 2016, publicado en el P.O. No. 74 del 17 de junio de 2016).
 
-**Transitorio PRIMERO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial "EI Estado de Sinaloa".
+SEGUNDO. Cada Ayuntamiento a través de la Comisión de Acción Social y Cultural decidirá las bases y fundamentos para la selección de los personajes ilustres, en los cuales se incluirán los requisitos para que una persona pueda ser considerada y tener un espacio en el Muro de Honor Municipal.
 
-**Transitorio SEGUNDO.**
+(Decreto No. 562, publicado en el P.O. No. 077 del 24 de junio de 2016).
 
-Para el debido cumplimiento del presente Decreto, los Ayuntamientos en un plazo de sesenta días naturales posteriores a su publicación, deberán integrar las Comisiones Permanentes y realizar las adecuaciones normativas correspondientes.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-P.O. 5 DE AGOSTO DE 2015.
+SEGUNDO. Se derogan todas aquellas disposiciones que contravengan el presente Decreto.
 
-**Transitorio PRIMERO.**
+TERCERO. En un plazo de noventa días se deberán realizar las adecuaciones correspondientes a los Reglamentos de la Ley de Hacienda Municipal, Ley de Catastro, Ley de Agua Potable y Alcantarillado, Ley de Protección Civil, y Ley de Gobierno Municipal, todas del Estado, respectivamente, a efecto de establecer el procedimiento para llevar a cabo las solicitudes, dictaminaciones, pagos y emisión de documentos o constancias que se generen por medios electrónicos.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+(Decreto No. 573, publicado en el P.O. No. 080 del 01 de julio de 2016).
 
-**Transitorio SEGUNDO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-Para el debido cumplimiento del presente Decreto, los Ayuntamientos en un plazo de sesenta días naturales posteriores a su publicación, deberán realizar las adecuaciones normativas correspondientes.
+SEGUNDO. El presente Decreto no será aplicable a los integrantes de los Ayuntamientos que se encuentren en funciones a la fecha de inicio de vigencia del mismo.
 
-P.O. 30 DE OCTUBRE DE 2015.
+(Decreto No. 02, publicado en el P.O. No. 146 del 30 de noviembre de 2016).
 
-**Transitorio ÚNICO.**
+ARTÍCULO PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “EI Estado de Sinaloa”.
 
-El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+ARTÍCULO SEGUNDO. Los Ayuntamientos en un plazo de noventa días posteriores al inicio de vigencia del presente Decreto realizarán las adecuaciones normativas correspondientes para dar cumplimiento al mismo.
 
-P.O. 17 DE JUNIO DE 2016.
+(Decreto No. 158, publicado en el P.O. No. 081 del 26 de junio del 2017).
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 561 QUE ADICIONA LA FRACCIÓN IX AL ARTÍCULO 35 DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE SINALOA".]*
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-**Transitorio PRIMERO.**
+Segundo. El Congreso del Estado, dentro de los 180 días siguientes a la publicación de este Decreto, iniciará los procesos de designación de los titulares de los órganos internos de control de los organismos a los que la Constitución Política del Estado de Sinaloa les otorga autonomía y que ejerzan recursos públicos del Presupuesto de Egresos de la Federación previstos en este Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+Lo anterior, con excepción de aquellos titulares de los órganos internos de control de los organismos a los que la Constitución Política del Estado de Sinaloa les otorga autonomía y que ejercen recursos públicos que se encontraban en funciones a la entrada en vigor del Decreto por el que se reforman, adicionan, y derogan diversas disposiciones de la Constitución Política del Estado de Sinaloa, en materia de combate a la corrupción, publicado en el Periódico Oficial “El Estado de Sinaloa” el 17 de marzo de 2017, los cuales continuarán en su encargo en los términos en los que fueron nombrados.
 
-**Transitorio SEGUNDO.**
+Tercero. Los órganos de gobierno de los organismos a los que la Constitución Política del Estado de Sinaloa les otorga autonomía y que ejercen recursos públicos, tendrán un plazo de ciento ochenta días, a partir de la publicación del presente Decreto, para armonizar su normatividad interna en los términos del presente Decreto.
 
-Cada Ayuntamiento a través de la Comisión de Acción Social y Cultural decidirá las bases y fundamentos para la selección de los personajes ilustres, en los cuales se incluirán los requisitos para que una persona pueda ser considerada y tener un espacio en el Muro de Honor Municipal.
+Cuarto. Los recursos humanos, financieros y materiales que actualmente se encuentran asignados a las Contralorías, se entenderán asignados a los órganos internos de control a que se refiere el presente Decreto.
 
-P.O. 24 DE JUNIO DE 2016.
+Quinto. Las referencias relativas a la Ley General de Responsabilidades Administrativas se entenderán a la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos hasta que este ordenamiento legal se abrogue el 17 de julio de 2017.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 562 QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE GESTIÓN EMPRESARIAL Y REFORMA REGULATORIA, LEY DE FOMENTO A LA INVERSIÓN PARA EL DESARROLLO ECONÓMICO, LEY DE HACIENDA MUNICIPAL, LEY DE CATASTRO, LEY DE AGUA POTABLE Y ALCANTARILLADO, LEY DE PROTECCIÓN CIVIL Y LEY DE GOBIERNO MUNICIPAL, TODAS DEL ESTADO DE SINALOA”.]*
+Sexto. Los Ayuntamientos, dentro de los 180 días siguientes a la publicación de este Decreto, iniciarán los procesos de designación de los titulares de los órganos internos de control que ejerzan recursos públicos, previstos en este Decreto.
 
-**Transitorio PRIMERO.**
+Lo anterior, con excepción de aquellos titulares de los órganos internos de control de los organismos que ejercen recursos públicos que se encontraban en funciones a la entrada en vigor del Decreto por el que se reforman, adicionan, y derogan diversas disposiciones de la Constitución Política del Estado de Sinaloa, en materia de combate a la corrupción, publicado en el Periódico Oficial “El Estado de Sinaloa” el 17 de marzo de 2017, los cuales continuarán en su encargo en los términos en los que fueron nombrados.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+(Decreto No. 332, publicado en el P.O. No. 163 del 27 de diciembre del 2017).
 
-**Transitorio SEGUNDO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-Se derogan todas aquellas disposiciones que contravengan el presente Decreto.
+SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Transitorio TERCERO.**
+(Decreto No. 382, publicado en el P.O. No. 020 del 12 de febrero del 2018).
 
-En un plazo de noventa días se deberán realizar las adecuaciones correspondientes a los Reglamentos de la Ley de Hacienda Municipal, Ley de Catastro, Ley de Agua Potable y Alcantarillado, Ley de Protección Civil, y Ley de Gobierno Municipal, todas del Estado, respectivamente, a efecto de establecer el procedimiento para llevar a cabo las solicitudes, dictaminaciones, pagos y emisión de documentos o constancias qua se generen por medios electrónicos.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-P.O. 1 DE JULIO DE 2016.
+SEGUNDO. Se derogan todas las disposiciones que contravengan lo dispuesto en el presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 573 DEL H. CONGRESO DEL ESTADO.- QUE REFORMA LOS ARTÍCULOS 17 Y 18, PÁRRAFO PRIMERO DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE SINALOA”.]*
+(Decreto No. 584, publicado en el P.O. No. 081 del 29 de junio del 2018).
 
-**Transitorio PRIMERO.**
+PRIMERO. El presente Decreto entrará en vigor a partir del día primero de noviembre del 2018.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+SEGUNDO. Publíquese en el Periódico Oficial "El Estado de Sinaloa".
 
-**Transitorio SEGUNDO.**
+(Decreto No. 830, publicado en el P.O. No. 115 del 17 de septiembre del 2018).
 
-El presente Decreto no será aplicable a los integrantes de los Ayuntamientos que se encuentren en funciones a la fecha de inicio de vigencia del mismo.
+ÚNICO. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-P.O. 30 DE NOVIEMBRE DE 2016.
+(Decreto No. 482, publicado en el P.O. No. 086 del 17 de julio de 2020).
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 2 DEL H. CONGRESO DEL ESTADO.- SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 25, RECORRIÉNDOSE SUBSECUENTEMENTE LOS SIGUIENTES DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE SINALOA".]*
+ÚNICO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-**Artículo PRIMERO.**
+(Del Decreto No. 487, publicado en el P.O. No. 110, Primera Sección del 11 de Septiembre de 2020). NOTA: La reforma inherente a la presente Ley se encuentra contenida en el Artículo Segundo de contenido.
 
-El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa"
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-**Artículo SEGUNDO.**
-
-Los Ayuntamientos en un plazo de noventa días posteriores al inicio de vigencia del presente Decreto realizarán las adecuaciones normativas correspondientes para dar cumplimiento al mismo.
-
-P.O. 26 DE JUNIO DE 2017.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 158 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES, LA LEY DEL SISTEMA DE MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL Y DE PARTICIPACIÓN CIUDADANA, LA LEY ORGÁNICA DE LA COMISIÓN ESTATAL DE LOS DERECHOS HUMANOS, LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA, LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA Y LA LEY DE GOBIERNO MUNICIPAL, TODAS DEL ESTADO DE SINALOA".]*
-
-**Transitorio Primero.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-**Transitorio Segundo.**
-
-El Congreso del Estado, dentro de los 180 días siguientes a la publicación de este Decreto, iniciará los procesos de designación de los titulares de los órganos internos de control de los organismos a los que la Constitución Política del Estado de Sinaloa les otorga autonomía y que ejerzan recursos públicos del Presupuesto de Egresos de la Federación previstos en este Decreto.
-
-Lo anterior, con excepción de aquellos titulares de los órganos internos de control de los organismos a los que la Constitución Política del Estado de Sinaloa les otorga autonomía y que ejercen recursos públicos que se encontraban en funciones a la entrada en vigor del Decreto por el que se reforman, adicionan, y derogan diversas disposiciones de la Constitución Política del Estado de Sinaloa, en materia de combate a la corrupción, publicado en el Periódico Oficial "El Estado de Sinaloa" el 17 de marzo de 2017, los cuales continuarán en su encargo en los términos en los que fueron nombrados.
-
-**Transitorio Tercero.**
-
-Los órganos de gobierno de los organismos a los que la Constitución Política del Estado de Sinaloa les otorga autonomía y que ejercen recursos públicos, tendrán un plazo de ciento ochenta días, a partir de la publicación del presente Decreto, para armonizar su normatividad interna en los términos del presente Decreto.
-
-**Transitorio Cuarto.**
-
-Los recursos humanos, financieros y materiales que actualmente se encuentran asignados a las Contralorías, se entenderán asignados a los órganos internos de control a que se refiere el presente Decreto.
-
-**Transitorio Quinto.**
-
-Las referencias relativas a la Ley General de Responsabilidades Administrativas se entenderán a la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos hasta que este ordenamiento legal se abrogue el 17 de julio de 2017.
-
-**Transitorio Sexto.**
-
-Los Ayuntamientos, dentro de los 180 días siguientes a la publicación de este Decreto, iniciarán los procesos de designación de los titulares de los órganos internos de control que ejerzan recursos públicos, previstos en este Decreto.
-
-Lo anterior, con excepción de aquellos titulares de los órganos internos de control de los organismos que ejercen recursos públicos que se encontraban en funciones a la entrada en vigor del Decreto por el que se reforman, adicionan, y derogan diversas disposiciones de la Constitución Política del Estado de Sinaloa, en materia de combate a la corrupción, publicado en el Periódico Oficial "El Estado de Sinaloa" el 17 de marzo de 2017, los cuales continuarán en su encargo en los términos en los que fueron nombrados.
-
-P.O. 27 DE DICIEMBRE DE 2017.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 332 DEL H. CONGRESO DEL ESTADO.- POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE CONTRATOS DE COLABORACIÓN PÚBLICO PRIVADA, LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA, LEY DE LA AUDITORÍA SUPERIOR Y LEY DE GOBIERNO MUNICIPAL, TODAS DEL ESTADO DE SINALOA".]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-P.O. 12 DE FEBRERO DE 2018.
-
-*[N. DE E. TRANSITORIOS DEL" DECRETO NÚMERO 382 DEL H. CONGRESO DEL ESTADO.- SE REFORMAN LOS ARTÍCULOS 20, PÁRRAFO SEGUNDO; 28, FRACCIÓN V; 38, FRACCIÓN I; 39; Y 59, FRACCIONES V Y VIII; SE ADICIONAN LOS ARTÍCULOS 39 BIS, Y 39 TER DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE SINALOA”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-**Transitorio SEGUNDO.**
-
-Se derogan todas las disposiciones que contravengan lo dispuesto en el presente Decreto.
-
-P.O. 29 DE JUNIO DE 2018.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 584 DEL H. CONGRESO DEL ESTADO.- SE REFORMA LA FRACCIÓN VIII DEL ARTÍCULO 35 BIS, ASÍ COMO LAS XIX Y XX DEL ARTÍCULO 44; Y SE ADICIONAN LAS FRACCIONES IX, X, XI, XII Y XIII, RECORRIÉNDOSE LA SUBSECUENTE DEL ARTÍCULO 35 BIS, Y LA XXI AL ARTÍCULO 44, TODAS DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE SINALOA”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor a partir del día primero de noviembre del 2018.
-
-**Transitorio SEGUNDO.**
-
-Publíquese en el Periódico Oficial "El Estado de Sinaloa".
-
-P.O. 17 DE SEPTIEMBRE DE 2018.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 830 DEL H. CONGRESO DEL ESTADO.- MEDIANTE EL CUAL SE REFORMA EL PRIMER PÁRRAFO DE LA FRACCIÓN III DEL ARTÍCULO 38, DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE SINALOA”.]*
-
-**Transitorio ÚNICO.**
-
-El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
-
-P.O. 17 DE JULIO DE 2020.
-
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO: 482 QUE ADICIONA DIVERSAS DISPOSICIONES A LOS ARTÍCULOS 25 Y 44 DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE SINALOA”.]*
-
-**Transitorio ÚNICO.**
-
-El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-P.O. 11 DE SEPTIEMBRE DE 2020.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 487 DEL H. CONGRESO DEL ESTADO.- QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA, LEY DE GOBIERNO MUNICIPAL, LEY ORGÁNICA DEL PODER JUDICIAL, LEY ORGÁNICA DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA, LEY ORGÁNICA DE LA FISCALÍA GENERAL, LEY ORGÁNICA DE LA COMISIÓN ESTATAL DE LOS DERECHOS HUMANOS, LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES, LEY DEL SISTEMA DE MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL Y DE PARTICIPACIÓN CIUDADANA, LEY DE TRANSFERENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA, LEY DEL SISTEMA ANTICORRUPCIÓN, LEY DE SEGURIDAD PÚBLICA Y LEY ORGÁNICA DEL CONGRESO, TODAS DEL ESTADO DE SINALOA”.]*
-
-**Transitorio PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-**Transitorio SEGUNDO.**
-
-No obstante lo establecido en el artículo anterior, las disposiciones relativas a las reformas de la Ley Orgánica del Congreso del Estado de Sinaloa, entrarán en vigor a partir del momento de que sean aprobadas por el Pleno, toda vez que no requieren de promulgación por parte del Ejecutivo Estatal ni pueden ser objeto de veto en los términos del artículo 8 de dicha Ley.
+SEGUNDO. No obstante lo establecido en el artículo anterior, las disposiciones relativas a las reformas de la Ley Orgánica del Congreso del Estado de Sinaloa, entrarán en vigor a partir del momento de que sean aprobadas por el Pleno, toda vez que no requieren de promulgación por parte del Ejecutivo Estatal ni pueden ser objeto de veto en los términos del artículo 8 de dicha Ley.
 
 En caso de que se hagan observaciones por parte del Ejecutivo Estatal a las otras disposiciones contenidas en el presente Decreto, el Gobernador del Estado deberá publicar en lo inmediato, para conocimiento de la generalidad, la parte relativa a las modificaciones de la Ley Orgánica del Congreso.
 
-**Transitorio TERCERO.**
+TERCERO. Las disposiciones del presente Decreto relativas a las candidaturas de elección popular por las fórmulas de mayoría relativa y de representación proporcional, serán aplicables a partir del proceso electoral del año 2021 atento también a las disposiciones electorales contenidas en la demás legislación de la materia que sea aplicable.
 
-Las disposiciones del presente Decreto relativas a las candidaturas de elección popular por las fórmulas de mayoría relativa y de representación proporcional, serán aplicables a partir del proceso electoral del año 2021 atento también a las disposiciones electorales contenidas en la demás legislación de la materia que sea aplicable.
+(Del Decreto No. 591, publicado en el P.O. No. 029 de fecha 08 de marzo de 2021)
 
-P.O. 8 DE MARZO DE 2021.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-*[N. DE E. TRANSITORIO DEL “DECRETO NÚMERO 591 DEL H. CONGRESO DEL ESTADO.- QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE SINALOA”.]*
+(Decreto No. 257, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 115, del 23 de septiembre del 2022). NOTA: Las adiciones inherentes a la presente Ley se encuentran contenidas en el artículo tercero de contenido).
 
-**Artículo ÚNICO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+ARTÍCULO SEGUNDO. A partir de la entrada en vigor del presente Decreto, los Ayuntamientos de los Municipios del Estado así como los Órganos Constitucionales Autónomos y demás entidades cuyos ordenamientos sufren modificaciones, contarán con un plazo de 60 días para realizar las adecuaciones pertinentes a su normatividad interna para establecer la observancia obligatoria del principio de paridad de género.
 
-P.O. 23 DE SEPTIEMBRE DE 2022.
+ARTÍCULO TERCERO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO: 257 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS, LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA, LEY DE GOBIERNO MUNICIPAL, LEY ORGÁNICA DEL PODER JUDICIAL, LEY ORGÁNICA DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA, LEY ORGÁNICA DE LA FISCALÍA GENERAL, LEY ORGÁNICA DE LA COMISIÓN ESTATAL DE LOS DERECHOS HUMANOS, LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES, LEY DEL SISTEMA DE MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL Y DE PARTICIPACIÓN CIUDADANA, LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA, LEY DEL SISTEMA ANTICORRUPCIÓN, LEY DE SEGURIDAD PÚBLICA, LEY ORGÁNICA DEL CONGRESO, LEY ORGÁNICA DE LA UNIVERSIDAD DE LA POLICÍA, LEY ORGÁNICA DEL CENTRO DE CONCILIACIÓN LABORAL, LEY DE LA AUDITORÍA SUPERIOR, LEY DEL NOTARIADO, LEY DE CIENCIA, TECNOLOGÍA E INNOVACIÓN Y LEY DE ENTIDADES PARAESTATALES, TODAS DEL ESTADO DE SINALOA".]*
+(Decreto No. 379, publicado en el P.O. No. 009, del 20 de enero de 2023). NOTA: Las adiciones inherentes a la presente Ley se encuentran contenidas en el artículo cuarto de contenido).
 
-**Artículo PRIMERO.**
+ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+(Decreto 591, publicado en el P.O. No. 129, de fecha 25 de octubre de 2023).
 
-**Artículo SEGUNDO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-A partir de la entrada en vigor del presente Decreto, los Ayuntamientos de los Municipios del Estado así como los Órganos Constitucionales Autónomos y demás entidades cuyos ordenamientos sufren modificaciones, contarán con un plazo de 60 días para realizar las adecuaciones pertinentes a su normatividad interna para establecer la observancia obligatoria del principio de paridad de género.
+SEGUNDO. En un plazo de sesena días naturales los Ayuntamientos con población reconocida y declarada como pueblos y comunidades indígenas en la Ley que Establece el
 
-**Artículo TERCERO.**
+Catálogo de Pueblos y Comunidades Indígenas del Estado de Sinaloa, deberán emitir las modificaciones a las disposiciones reglamentarias que deriven del presente Decreto.
 
-Se derogan todas las disposiciones que se opongan al presente decreto.
+TERCERO. Los Ayuntamientos con representación indígena deberán facilitar los elementos y recursos materiales que se requieran para el desempeño de las actividades esenciales e
 
-P.O. 20 DE ENERO DE 2023.
+indispensables del representante indígena.
 
-*[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO: 379 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DEL CÓDIGO FAMILIAR, DE LA LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES, DE LA LEY DEL SISTEMA DE MEDIOS DE IMPUGNACIÓN EN MATERIA ELECTORAL Y DE PARTICIPACIÓN CIUDADANA Y DE LA LEY DE GOBIERNO MUNICIPAL, TODAS DEL ESTADO DE SINALOA".]*
+(Decreto 695, publicado en el P.O. No. 012, del 26 de enero del 2024). NOTA: Las reformas incluidas en el Decreto referido, se encuentran incluidas en el Artículo Tercero de contenido.
 
-**Transitorio ÚNICO.**
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+SEGUNDO. Los Ayuntamientos deberán adecuar su reglamentación interna necesaria a efecto de establecer los criterios y el procedimiento para la asignación, modificación o sustitución de la nomenclatura de vías públicas y espacios públicos de los municipios dentro de un plazo de 90 días hábiles a partir de la fecha de la publicación del presente Decreto.
 
-P.O. 25 DE OCTUBRE DE 2023.
+TERCERO. Se derogan todas aquellas disposiciones secundarias que se opongan a lo dispuesto en el presente Decreto.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 591 DEL H. CONGRESO DEL ESTADO.- POR EL QUE SE ADICIONA EL ARTÍCULO 26 BIS A LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE SINALOA”.]*
+(Decreto No. 263, de fecha 24 de diciembre de 2025, publicado en el P.O. No. 155 del 24 de diciembre de 2025.)
 
-**Transitorio PRIMERO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “EI Estado de Sinaloa”.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
+ARTÍCULO SEGUNDO. Para el debido cumplimiento del presente Decreto, los Ayuntamientos en un plazo de noventa días naturales posteriores a su publicación, deberán integrar las Comisiones Permanentes y realizar las adecuaciones normativas correspondientes.
 
-**Transitorio SEGUNDO.**
+(Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
-En un plazo de sesena (sic) días naturales los Ayuntamientos con población reconocida y declarada como pueblos y comunidades indígenas en la Ley que Establece el Catálogo de Pueblos y Comunidades Indígenas del Estado de Sinaloa, deberán emitir las modificaciones a las disposiciones reglamentarias que deriven del presente Decreto.
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-**Transitorio TERCERO.**
+ARTÍCULO SEGUNDO. El Ejecutivo del Estado deberá realizar las adecuaciones pertinentes a las disposiciones reglamentarias correspondientes, en un plazo que no exceda de los 90 días naturales posteriores al inicio de vigencia del presente Decreto.
 
-Los Ayuntamientos con representación indígena deberán facilitar los elementos y recursos materiales que se requieran para el desempeño de las actividades esenciales e indispensables del representante indígena.
+ARTÍCULO TERCERO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-P.O. 26 DE ENERO DE 2024.
+(Decreto No. 500, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 098, de fecha 17 de agosto de 2026.)
 
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO: 695 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE MOVILIDAD SUSTENTABLE, DE LA LEY DE ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO Y DE LA LEY DE GOBIERNO MUNICIPAL, TODAS DEL ESTADO DE SINALOA".]*
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-**Transitorio PRIMERO.**
+ARTÍCULO SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+(Decreto No. 447, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
-**Transitorio SEGUNDO.**
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “EI Estado de Sinaloa”.
 
-Los Ayuntamientos deberán adecuar su reglamentación interna necesaria a efecto de establecer los criterios y el procedimientos (sic) para la asignación, modificación o sustitución de la nomenclatura de vías públicas y espacios públicos de los municipios dentro de un plazo de 90 días hábiles a partir de la fecha de la publicación del presente Decreto.
+ARTÍCULO SEGUNDO. El Poder Ejecutivo del Estado de Sinaloa, deberá realizar las modificaciones reglamentarias pertinentes en un plazo no mayor a 90 días posteriores al inicio de vigencia, para dar cumplimiento al presente Decreto.
 
-**Transitorio TERCERO.**
+ARTÍCULO TERCERO. Los Ayuntamientos de los Municipios del Estado, deberán realizar las adecuaciones reglamentarias pertinentes en un plazo no mayor a 90 días posteriores al inicio de vigencia, para dar cumplimiento al presente Decreto.
 
-Se derogan todas aquellas disposiciones secundarias que se opongan a lo dispuesto en el presente Decreto.
+ARTÍCULO CUARTO. El Poder Judicial del Estado de Sinaloa deberá determinar en un plazo no mayor a 60 días contados a partir del inicio de vigencia, el área administrativa responsable de gestionar la información del Registro Nacional de Obligaciones Alimentarias, para el debido cumplimiento del Decreto.
 
-P.O. 24 DE DICIEMBRE DE 2025.
+ARTÍCULO QUINTO. La Secretaría General de Gobierno del Poder Ejecutivo del Estado a través del Registro Civil deberá realizar las acciones conducentes a efecto de transferir todos los sistemas y bases de datos con las que cuente a efecto de que el Supremo Tribunal de Justicia pueda suministrar, intercambiar, sistematizar, consultar, analizar y actualizar la información que se genere sobre el incumplimiento de las obligaciones alimentarias.
 
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 263 DEL H. CONGRESO DEL ESTADO.- QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE SINALOA”.]*
+ARTÍCULO SEXTO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-**Artículo PRIMERO.**
+(Decreto No. 563, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 143, de fecha 30 de noviembre de 2026.)
 
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “EI Estado de Sinaloa”.
 
-**Artículo SEGUNDO.**
-
-Para el debido cumplimiento del presente Decreto, los Ayuntamientos en un plazo de noventa días naturales posteriores a su publicación, deberán integrar las Comisiones Permanentes y realizar las adecuaciones normativas correspondientes.
-
-P.O. 22 DE JULIO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO 466 DEL H. CONGRESO DEL ESTADO.- POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE EDUCACIÓN, LEY DE GOBIERNO MUNICIPAL, LEY DE MOVILIDAD SUSTENTABLE Y SEGURIDAD VIAL, Y LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, TODAS DEL ESTADO DE SINALOA”.]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico" Oficial "El Estado de Sinaloa".
-
-**Artículo SEGUNDO.**
-
-El Ejecutivo del Estado deberá realizar las adecuaciones pertinentes a las disposiciones reglamentarias correspondientes, en un plazo que no exceda de los 90 días naturales posteriores al inicio de vigencia del presente Decreto.
-
-**Artículo TERCERO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-P.O. 17 DE AGOSTO DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 500 DEL H. CONGRESO DEL ESTADO.- POR EL QUE SE REFORMA Y ADICIONA EL ARTÍCULO 67 BIS H DE LA LEY DE GOBIERNO MUNICIPAL DEL ESTADO DE SINALOA".]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-**Artículo SEGUNDO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-P.O. 4 DE SEPTIEMBRE DE 2026.
-
-*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO: 447 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES; CÓDIGO FAMILIAR; LEY DE GOBIERNO MUNICIPAL; LEY DEL NOTARIADO; CÓDIGO PENAL; LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES Y LEY ORGÁNICA DEL PODER JUDICIAL, TODAS DEL ESTADO DE SINALOA".]*
-
-**Artículo PRIMERO.**
-
-El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
-
-**Artículo SEGUNDO.**
-
-El Poder Ejecutivo del Estado de Sinaloa, deberá realizar las modificaciones reglamentarias pertinentes en un plazo no mayor a 90 días posteriores al inicio de vigencia, para dar cumplimiento al presente Decreto.
-
-**Artículo TERCERO.**
-
-Los Ayuntamientos de los Municipios del Estado, deberán realizar las adecuaciones reglamentarias pertinentes en un plazo no mayor a 90 días posteriores al inicio de vigencia, para dar cumplimiento al presente Decreto.
-
-**Artículo CUARTO.**
-
-El Poder Judicial del Estado de Sinaloa deberá determinar en un plazo no mayor a 60 días contados a partir del inicio de vigencia, el área administrativa responsable de gestionar la información del Registro Nacional de Obligaciones Alimentarias, para el debido cumplimiento del Decreto.
-
-**Artículo QUINTO.**
-
-La Secretaría General de Gobierno del Poder Ejecutivo del Estado a través del Registro Civil deberá realizar las acciones conducentes a efecto de transferir todos los sistemas y bases de datos con las que cuente a efecto de que el Supremo Tribunal de Justicia pueda suministrar, intercambiar, sistematizar, consultar, analizar y actualizar la información que se genere sobre el incumplimiento de las obligaciones alimentarias.
-
-**Artículo SEXTO.**
-
-Se derogan todas las disposiciones que se opongan al presente Decreto.
+\---0o0o0o0o0o0o---

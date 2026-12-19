@@ -10,9 +10,12 @@ articles: 919
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8281&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
-audit: sin_confirmar
+audit: coincide
 audit_date: '2026-12-19'
 superseded_by: CNPCF
+congress_source: https://www.congresozac.gob.mx/65/ley&cual=102&tipo=doc
+corrected_articles:
+- '578'
 ---
 
 # Código de Procedimientos Civiles para el Estado de Zacatecas
@@ -5201,11 +5204,9 @@ El divorcio necesario sólo puede ser demandado por el cónyuge que no haya dado
 
 ###### Artículo 578.
 
-(DEROGADO PRIMER PÁRRAFO, P.O. 29 DE MARZO DE 2017)
-
-*REFORMADO, P.O. 29 DE MARZO DE 2017*
-
 En asuntos de divorcio los cónyuges pueden hacerse representar por procuradores; pero el poder deberá ser especial y expreso.
+
+*Reformado POG 29-03-2017*
 
 ###### Artículo 579.
 

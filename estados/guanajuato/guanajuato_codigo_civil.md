@@ -12,7 +12,9 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-07'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-11-25'
+congress_source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3755/CCG_REF_25Nov2026.doc
+corrected_articles:
+- '473'
 ---
 
 # Código Civil para el Estado de Guanajuato
@@ -3529,15 +3531,13 @@ A falta de quienes ejerzan la representación originaria de niñas, niños y ado
 
 ###### Artículo 473.
 
-(DEROGADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2025)
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2025*
+PRIMER PÁRRAFO DEROGADO, P.O. 18 DE DICIEMBRE DE 2025.
 
 En la adopción plena, la patria potestad se ejerce en los términos señalados en este Código para los hijos consanguíneos.
 
-*REFORMADO, P.O. 30 DE JULIO DE 1996*
-
 La menor o incapacitada que procree un hijo, ejercerá la patria potestad a través de sus padres o tutor que la represente.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 2001*
 
 ###### Artículo 474.
 

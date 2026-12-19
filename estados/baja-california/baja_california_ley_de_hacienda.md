@@ -12,7 +12,37 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-06-18'
+congress_source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_II/20260618_LEYHACES.DOC
+corrected_articles:
+- '115'
+- '117'
+- '118'
+- '120'
+- '151'
+- '1511'
+- '1512'
+- '1513'
+- '1514'
+- '1515'
+- '1518'
+- '15111'
+- '15130'
+- '15131'
+- '15132'
+- '15133'
+- '15134'
+- '15135'
+- '15136'
+- '15137'
+- '15138'
+- '15139'
+- '15140'
+- '15141'
+- '1561'
+- '1562'
+- '1563'
+- '1564'
+- '1565'
 ---
 
 # Ley de Hacienda del Estado de Baja California
@@ -891,7 +921,7 @@ Las operaciones que grava este impuesto no son objeto del de actividades mercant
 
 ###### Artículo 115.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Es objeto del Impuesto Sobre Despepite de Algodón, el servicio de despepite de algodón que se realice en el Estado.
 
 ###### Artículo 116.
 
@@ -899,11 +929,11 @@ N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE
 
 ###### Artículo 117.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Son sujetos de este Impuesto las personas físicas, morales o unidades económicas que presten el servicio de despepite de algodón.
 
 ###### Artículo 118.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Este Impuesto se causará con base en el volumen de algodón despepitado y se pagará conforme a la cuota que fije la Ley de Ingresos del Estado.
 
 ###### Artículo 119.
 
@@ -913,7 +943,9 @@ Los causantes de este impuesto deberán pagarlo mensualmente dentro de los días
 
 ###### Artículo 120.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Las operaciones que grava este impuesto, no causan el de actividades mercantiles e industriales a que se refiere el Capítulo III de esta Ley.
+
+*Artículo Reformado*
 
 ###### Artículo 120-1.
 
@@ -1331,29 +1363,53 @@ Este Impuesto se regulará por las disposiciones que al efecto señala la Ley de
 
 ###### Artículo 151.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Este Impuesto se regulará por las disposiciones que al efecto señala la Ley del Impuesto sobre Alcoholes y Bebidas Alcohólicas vigente en el Estado.
 
 #### Capítulo XIV · Impuesto Sobre Arrendamiento y Subarrendamiento de Bienes Inmuebles
 
 ###### Artículo 151-1.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 84, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1981.
+Son objeto de este Impuesto las percepciones de Ingresos que no paguen el Impuesto al Valor Agregado derivados de la concesión del uso o goce temporal de los siguientes bienes:
+
+I.- El suelo;
+
+II.- Inmuebles destinados o utilizados exclusivamente para casa habitación; y
+
+III.- Fincas dedicadas o utilizadas sólo a fines agrícolas o ganaderos.
+
+*Artículo Adicionado*
+
+*Artículo Reformado*
 
 ###### Artículo 151-2.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 84, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1981.
+Son ingresos para los efectos de este impuesto, las rentas que se devenguen por concepto de arrendamiento y subarrendamiento de bienes inmuebles.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-3.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 84, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1981.
+Son sujetos de este impuesto las personas físicas, jurídicas o unidades económicas que obtengan los ingresos a que se refiere el artículo anterior.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-4.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 84, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1981.
+La base de este impuesto será:
+
+A) El monto de las rentas devengadas mensualmente independientemente de la fecha en que se cobren.
+
+B) El valor de las construcciones realizadas por el arrendatario o subarrendatario sobre el inmueble arrendado que queden en beneficio del arrendador o subarrendador; cuando éstas impliquen un aumento a la superficie construida objeto del contrato original. Este valor será el que figure en la contabilidad del arrendatario o subarrendatario o en su defecto el que determine la Dirección de Catastro del Estado, debiendo dividirse entre el número de meses contratados o entre doce meses si los contratos fueren por tiempo indefinido.
+
+C) Cualquier cantidad que el arrendador o subarrendador cobre al arrendatario o subarrendatario en relación al bien arrendado, como quiera que se le denomine, aún cuando no se encuentre pactada en el contrato.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-5.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 84, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1981.
+Este impuesto se liquidará y pagará trimestralmente durante los meses de Marzo, Junio, Septiembre y Diciembre de cada año por los ingresos devengados en el trimestre correspondiente, conforme a las tasas que fije la Ley de Ingresos del Estado.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-6.
 
@@ -1369,7 +1425,9 @@ Los causantes de este impuesto están obligados a presentar las declaraciones co
 
 ###### Artículo 151-8.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 84, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1981.
+Para los efectos del pago de este impuesto se equipará al arrendamiento, cualquier acto o contrato que con distinta denominación origine el derecho de percibir ingresos por la concesión del uso y goce de un inmueble.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-9.
 
@@ -1399,7 +1457,9 @@ El arrendatario o subarrendatario que hubiese realizado obras de construcción a
 
 ###### Artículo 151-11.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 84, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1981.
+Estarán exentos del pago de este impuesto las personas físicas que perciban como ingreso total por concepto de rentas mensuales hasta \$ 3,000.00 debiendo cumplir con lo dispuesto por el Artículo 151-9 Fracción I.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-12.
 
@@ -1597,51 +1657,149 @@ El período a que debe referirse el por ciento, será como mínimo de un bimestr
 
 ###### Artículo 151-30.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Son causantes del Impuesto Sobre Productos de Capitales las personas físicas, jurídicas o las unidades económicas que obtengan en el Estado o de fuentes ubicadas en el Estado o de créditos garantizados con bienes ubicados en el Estado, ingresos en efectivo, en crédito o en cualquier otra forma, por concepto de:
+
+I.- Intereses sobre toda clase de préstamos;
+
+II.- Intereses sobre cantidades que se adeuden como precio de operaciones de compra-venta, en los casos que no estén gravados por el Impuesto sobre Actividades Mercantiles e Industriales y el Impuesto Federal sobre Ingresos Mercantiles;
+
+III.- Intereses provenientes del contrato de cuenta corriente, cuando el Ingreso no esté gravado por el Impuesto sobre Actividades Mercantiles e Industriales y el Impuesto Federal sobre Ingresos Mercantiles;
+
+IV.- Descuento de títulos o documentos;
+
+V.- Usufructo de capitales impuesto a rédito;
+
+VI.- Premios, primas, regalías y retribuciones de todas clases provenientes de la explotación de patentes o de marcas comerciales o industriales, uso de moldes, matrices, planos y diagramas.
+
+También se consideran como percepciones de las enumeradas en esta Fracción, las que obtengan los titulares de patentes o marcas mediante la fijación de un sobreprecio a las mercancías amparadas por éstas;
+
+VII.- Constitución de depósitos;
+
+VIII.- Otorgamiento de Fianzas; y
+
+IX.- Operaciones o inversiones de capital cualquiera que sea la denominación que se les dé a los ingresos obtenidos, siempre que éstos no sean objeto de algún otro impuesto del Estado o que no estén expresamente exceptuados por una Ley local aplicable.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-31.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+El Impuesto sobre Productos de Capitales, se causa sin deducción alguna, sobre los ingresos que el causante obtenga, por los conceptos señalados en el Artículo anterior, con las tasas que señale la Ley de Ingresos del Estado.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-32.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Si en el documento en que conste cualquier operación de la cual se obtenga alguno de los ingresos comprendidos en las Fracciones I a V, inclusive, VII y IX del Artículo 151-30, no se determina el interés, tipo del descuento o rédito que percibe el acreedor o se señala uno inferior al 12% anual, o se estipula que el acreedor no percibirá interés, salvo prueba en contrario, las autoridades fiscales podrán estimar el ingreso gravable tomando en consideración los siguientes elementos:
+
+A) Importe de la operación realizada.
+
+B) Condiciones económicas de las partes que intervengan en la operación.
+
+C) Todos los elementos que al efecto puedan recabarse.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-33.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+El Impuesto que establece este capítulo es a cargo del acreedor o persona que obtenga a nombre propio los ingresos gravables siendo responsable solidario quien efectúe los pagos a nombre propio, a menos que el acreedor le demuestre haber manifestado la operación en los términos del Artículo siguiente, o el mismo deudor solidario lo ponga en conocimiento de las autoridades fiscales.
+
+Los mandatarios tendrán la obligación de señalar el domicilio del mandante ante la Recaudación de Rentas, cuando efectúen cobros o reciban pagos a nombre de éstos, en el término de 15 días siguientes a la operación.
+
+Quienes los efectúen a través de demandas judiciales, cumplirán con la anterior obligación con el hecho de señalarlo en las mismas.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-34.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Los causantes o los retenedores en su caso, deberán presentar declaración mensual de acuerdo con las formas aprobadas y efectuarán el pago del Impuesto en la Oficina Recaudadora de su jurisdicción, dentro del mes siguiente a aquél en que se hubieren obtenido o pagado los ingresos gravados.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-35.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Cuando los ingresos gravables pertenezcan a causantes domiciliados fuera del Estado, los deudores están obligados a retener el impuesto causado, descontándolo del pago que hagan al acreedor, y a enterar las cantidades retenidas en la Oficina Recaudadora, en los términos que señala el Artículo anterior.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-36.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+El pago del Impuesto sobre Productos de Capitales deberá hacerse mientras el crédito o inversión de capital de que derive el ingreso gravable no se extinga.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-37.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+No causan el Impuesto:
+
+I.- Los intereses que paguen u obtengan las Instituciones de Crédito, de Seguros o de Fianzas, que operen en el país conforme a las Leyes respectivas, siempre que dichos intereses se deriven de operaciones propias del objeto de dichas Instituciones;
+
+II.- Los ingresos gravados por este Impuesto que perciban las entidades públicas y personas comprendidas en el Artículo 33 del Código Fiscal del Estado, en los términos de ese precepto; y
+
+III.- Ingresos por intereses en cajas de ahorro de los empleados, derivados de préstamos que se otorguen a ellos mismos.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-38.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Los causantes de este Impuesto tienen las siguientes obligaciones:
+
+I.- Presentar ante las Oficinas Recaudadoras de su jurisdicción, dentro de los 15 días del mes siguiente a la celebración de las operaciones gravadas, una manifestación con los siguientes datos:
+
+A) Naturaleza de la operación y monto gravado.
+
+B) Fecha de celebración.
+
+C) Fecha de vencimiento.
+
+D) Fecha de las amortizaciones.
+
+E) Tasa de interés.
+
+F) Nombre y domicilio de las partes que intervengan en la operación.
+
+II.- Pagar el Impuesto dentro del siguiente a aquél en que se hayan obtenido los ingresos gravables; y
+
+III.- Dar aviso a la Oficina Recaudadora de Rentas correspondiente a su domicilio, dentro de los 15 días siguientes a la fecha en que ocurra cualquiera de los siguientes hechos:
+
+A) De iniciación de operaciones.
+
+B) De cambio o baja.
+
+1.- Cambio de denominación o razón social.
+
+2.- Cambio de actividad.
+
+3.- Cambio de domicilio.
+
+4.- Traspaso de la negociación.
+
+5.- Suspensión temporal de actividades, y
+
+6.- Clausura definitiva o cesación de actividades.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-39.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Los Notarios y los Jueces que actúen por receptoría, dentro de los quince días siguientes a la fecha en que se autoricen las escrituras en que consten operaciones, actos, contratos de los que se derive el derecho a percibir ingresos gravables con este Impuesto, o los que modifiquen esas escrituras, o por las que se extingan las obligaciones contraídas en dichas operaciones o contratos, darán aviso de su otorgamiento a la Oficina Recaudadora de su residencia.
+
+Estos funcionarios están obligados a permitir la vistas a sus protocolos y archivos conexos, ordenadas por la Autoridad Fiscal competente.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-40.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Los Titulares del Registro Público de la Propiedad y de Comercio no inscribirán los títulos, contratos o documentos en que se haga constar operaciones generadoras de ingresos gravables por este impuesto, si no se les acredita previamente, con la copia sellada por la Autoridad Fiscal competente o con otra constancia expedida por ésta, que tales operaciones fueron manifestadas en los términos de la Fracción I del Artículo 151-33.
+
+Los citados funcionarios no podrán cancelar las inscripciones relativas a esos títulos, contratos o documentos, si no se les acredita con los recibos oficiales, respectivos, o con otra constancia expedida por autoridad fiscal competente, que se está al corriente en el pago de este impuesto. En tratándose del deudor o fiado, bastará que compruebe haber manifestado la operación en los términos de la Fracción I del Artículo 151-33.
+
+*Artículo Adicionado*
 
 ###### Artículo 151-41.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Las Autoridades Judiciales tendrán obligación de dar aviso a la Recaudación de Rentas de su adscripción, de las demandas, reconvenciones, transacciones y convenios judiciales, sentencias ejecutoriadas y de cualquier promoción que implique desistimiento de alguna de las partes, si los actos ocurren dentro de un procedimiento seguido en relación con actos o contratos de los que se derive el derecho a obtener ingresos gravables en relación con este Impuesto.
+
+*Artículo Adicionado*
 
 #### Capítulo XVII · Impuesto Adicional para la Educación Media y Superior
 
@@ -1669,23 +1827,39 @@ N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE
 
 ###### Artículo 156-1.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Es objeto de este impuesto la adquisición de bienes y servicios.
+
+*Artículo Adicionado*
+
+*Artículo Reformado*
 
 ###### Artículo 156-2.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Son sujetos de este impuesto los adquirentes de bienes y servicios.
+
+*Artículo Adicionado*
+
+*Artículo Reformado*
 
 ###### Artículo 156-3.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+La base del impuesto será el 45% del importe del Impuesto sobre Ingresos Mercantiles que resulte de aplicar la tasa general del 4 % y especiales del 5 %, 10 %, 15% y 30% sobre los ingresos que señala la Ley Federal del Impuesto Sobre Ingresos Mercantiles.
+
+*Artículo Adicionado*
+
+*Artículo Reformado*
 
 ###### Artículo 156-4.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Este impuesto se causará y pagará conforme a la tasa que señale la Ley de Ingresos del Estado.
+
+*Artículo Adicionado*
 
 ###### Artículo 156-5.
 
-N. DE E. POR DISPOSICIÓN DEL ARTÍCULO PRIMERO DEL DECRETO No. 164, SE SUSPENDE TOTALMENTE SU APLICACIÓN, P.O. 31 DE DICIEMBRE DE 1979.
+Los causantes de éste impuesto deberán pagarlo al momento de liquidar el importe de los bienes y servicios, siendo solidariamente responsables del pago del impuesto y retenedores del mismo, los que vendan los bienes o servicios señalados en el Artículo 156-1 del presente Capítulo.
+
+*Artículo Adicionado*
 
 ###### Artículo 156-6.
 

@@ -10,8 +10,11 @@ articles: 478
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8288&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
-audit: sin_confirmar
+audit: coincide
 audit_date: '2026-12-19'
+congress_source: https://www.congresozac.gob.mx/65/ley&cual=103&tipo=doc
+corrected_articles:
+- '60'
 ---
 
 # Código Penal para el Estado de Zacatecas
@@ -678,11 +681,11 @@ Cuando a consecuencia de actos u omisiones culposas y con motivo del tránsito d
 
 ###### Artículo 60.
 
-(DEROGADO PRIMER PÁRRAFO, P.O. 31 DE AGOSTO DE 2019)
-
-*REFORMADO, P.O. 31 DE AGOSTO DE 2019*
+*Párrafo derogado POG 31 de agosto de 2019 (Decreto 159*
 
 Siempre que al delito intencional corresponda sanción alternativa que incluya una no privativa de libertad, aprovechará esta situación al responsable por culpa.
+
+*Párrafo reformado POG 31 de agosto de 2019 (Decreto 159*
 
 ###### Artículo 60 Bis.
 

@@ -12,7 +12,6 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-03-13'
 ---
 
 # Ley Número 849 de Movilidad y Seguridad Vial del Estado de Guerrero

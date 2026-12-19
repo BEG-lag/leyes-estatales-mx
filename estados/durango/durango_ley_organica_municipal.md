@@ -10,8 +10,11 @@ articles: 247
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=102041&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
-audit: sin_confirmar
+audit: coincide
 audit_date: '2026-12-19'
+congress_source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DEL%20MUNICIPIO%20LIBRE.docx
+corrected_articles:
+- 36bis
 ---
 
 # Ley Orgánica del Municipio Libre del Estado de Durango
@@ -616,9 +619,11 @@ Para que las sesiones solemnes que se refiere la fracción III del artículo ant
 
 ###### Artículo 36 Bis.
 
-*ADICIONADO, P.O. 23 DE MARZO DE 2023*
+SE DEROGA.
 
-En caso de que el Presidente o el Secretario, no convoquen a las sesiones a que se refiere el artículo 35, sin que exista causa justificada, se procederá de conformidad con lo que dispone la Ley de Responsabilidades de los Servidores Públicos del Estado y sus Municipios en materia de juicio político, declaración de procedencia y el ejercicio de facultades legislativas en materia de enjuiciamiento por responsabilidades públicas.
+*ARTÍCULO ADICIONADO POR DEC. 335, P.O. 24 DE FECHA 23 DE MARZO DE 2023*
+
+*ARTÍCULO DEROGADO POR DEC. 457, P.O. 87 DE FECHA 29 DE OCTUBRE DE 2026.*
 
 ###### Artículo 37.
 

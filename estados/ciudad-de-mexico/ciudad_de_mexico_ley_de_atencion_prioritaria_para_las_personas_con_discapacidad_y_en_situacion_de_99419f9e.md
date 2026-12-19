@@ -1,0 +1,213 @@
+---
+title: Ley de Atención Prioritaria para las Personas con Discapacidad y en Situación de Vulnerabilidad en la Ciudad de México
+slug: ciudad_de_mexico_ley_de_atencion_prioritaria_para_las_personas_con_discapacidad_y_en_situacion_de_99419f9e
+kind: ley
+jurisdiction: Ciudad de México
+last_reform: '2018-02-21'
+articles: 14
+source: https://www.congresocdmx.gob.mx/archivo-cea0b95ab4c9538878044e0655a3d0db2f5b6db4.pdf
+publisher: Congreso de la Ciudad de México
+captured: '2026-12-19'
+audit: coincide
+audit_date: '2026-12-19'
+---
+
+# Ley de Atención Prioritaria para las Personas con Discapacidad y en Situación de Vulnerabilidad en la Ciudad de México
+
+###### Artículo 1.
+
+Las disposiciones contenidas en la presente ley son de orden público, interés social y observancia general en la Ciudad de México, y tienen por objeto normar las medidas y acciones que garanticen a las personas con discapacidad y en situación de vulnerabilidad, la atención preferencial en los trámites y servicios que presta la Administración Pública de la Ciudad de México y de carácter privado, en las modalidades que este orden normativo estipule.
+
+###### Artículo 2.
+
+Son principios rectores de la presente Ley, los siguientes:
+
+I. La progresividad.
+
+II. La equidad;
+
+III. La justicia social;
+
+IV. La igualdad de oportunidades;
+
+V. La participación e inclusión plenas y efectivas en la sociedad;
+
+VI. El respeto por la diferencia y la aceptación de la discapacidad como parte de la diversidad y la condición humanas;
+
+VII. La accesibilidad;
+
+VIII. La no discriminación;
+
+IX. La igualdad entre mujeres y hombres con discapacidad; y
+
+X. Los demás que resulten aplicables, conforme a los Tratados y Convenciones Internacionales en los que los Estados Unidos Mexicanos haya firmado y ratificado
+
+###### Artículo 3.
+
+Para los efectos de esta ley, se entiende por:
+
+I. Ley.- Ley de Atención Prioritaria para las Personas con Discapacidad y en Situación de Vulnerabilidad en la Ciudad de México;
+
+II. Reglamento.- El Reglamento de la Ley de Atención Prioritaria para las Personas con Discapacidad y en Situación de Vulnerabilidad en la Ciudad de México;
+
+III. Persona con Discapacidad.- Todo ser humano que presenta, temporal o permanentemente, alguna o varias deficiencias parciales o totales en sus facultades físicas, intelectuales o sensoriales, que le limiten la capacidad de realizar una o más actividades de la vida diaria, y que puede ser agravada por el entorno económico o social;
+
+IV. Personas en situación de vulnerabilidad.-
+
+a) Adultos Mayores de 60 años;
+
+b) Madres con hijas e hijos menores de 5 años;
+
+c) Mujeres embarazadas; y
+
+d) Mujeres jefas de familia.
+
+V. Secretaría.- Secretaría de Desarrollo Social de la Ciudad de México;
+
+VI. Trámites y servicios públicos.- Los realizados o prestados por Dependencias, Órganos Desconcentrados, Entidades y Órganos Político Administrativos de la Administración Pública de la Ciudad de México.
+
+VII. Trámites y servicios privados.- Los realizados o prestados por los particulares, ya sea en su calidad de personas físicas o morales.
+
+VIII. Catálogo Único de Servicios.- Listado de los servicios y trámites que se realizan en cada una de las Dependencias, Órganos Desconcentrados y Entidades de la Administración Pública de la Ciudad de México, relacionados con materia de esta Ley; y
+
+IX. Diseño Universal.- Diseño de productos, entornos, programas y servicios que puedan utilizar todas las personas, en la mayor medida posible, sin necesidad de adaptación ni diseño especializado. El diseño universal no excluirá las ayudas técnicas para grupos particulares de personas con discapacidad cuando se necesiten.
+
+###### Artículo 4.
+
+Para el acceso a la atención prioritaria en la realización de trámites y la prestación de servicios, la Secretaría expedirá una credencial en los módulos que se instalen para tal efecto, siempre y cuando los solicitantes cumplan con los requisitos que se señalen en la presente Ley y en su Reglamento.
+
+###### Artículo 5.
+
+La Secretaría realizará campañas de difusión y hará del conocimiento público la ubicación de los módulos, así como los días y horarios de atención.
+
+Las Dependencias, Órganos Desconcentrados, Órganos Político-Administrativos y Entidades de la Administración Pública de la Ciudad de México, deberán colocar en un lugar visible el aviso de atención preferencial.
+
+T Í T U L O S E G U N D O
+
+C A P Í T U L O I
+
+D e l a A t e n c i ó n e n l a A d m i n i s t r a c i ó n P ú b l i c a d e l a C i u d a d D e M é x i c o
+
+###### Artículo 6.
+
+Las Dependencias, Órganos Desconcentrados, Órganos Político Administrativos y Entidades de la Administración Pública de la Ciudad de México, se encuentran obligadas a brindar atención preferencial en la realización de trámites y la prestación de servicios a personas con discapacidad y en situación de vulnerabilidad.
+
+###### Artículo 7.
+
+La atención preferencial se otorgará en los trámites y servicios que de manera enunciativa más no limitativa se señalen en el Catálogo Único de Servicios, que será publicado anualmente por la Secretaría, en la Gaceta Oficial de la Ciudad de México.
+
+###### Artículo 8.
+
+A fin de que las personas con discapacidad y en situación de vulnerabilidad tengan la seguridad de la atención preferencial al realizar trámites y solicitud de servicios, se instalará una línea telefónica y una página de internet en cada Dependencia, Órgano Desconcentrado y Entidades de la Administración Pública de la Ciudad de México, a través de la cual de manera inmediata podrán reportar cualquier incumplimiento al presente ordenamiento.
+
+###### Artículo 9.
+
+Los servicios públicos están obligados a dar cumplimiento a lo establecido en la presente Ley, quedando sujetos al procedimiento que derive de la Ley Federal de Responsabilidades de Servidores Públicos, en caso de incumplimiento.
+
+C A P Í T U L O I I
+
+D e l a A t e n c i ó n p o r P e r s o n a s F í s i c a s o M o r a l e s d e C a r á c t e r P r i v a d o
+
+###### Artículo 10.
+
+Las personas físicas o morales que presten servicios de carácter privado en la Ciudad de México, podrán sumarse a las disposiciones establecidas en la presente Ley, a través de convenios celebrados con el Gobierno de la Ciudad de México por conducto de la Secretaría, en el que se establezcan los servicios y trámites brindados a personas con discapacidad y en situación de vulnerabilidad.
+
+###### Artículo 11.
+
+En los convenios que se celebren entre las personas físicas o morales y la Secretaría, para el otorgamiento de atención preferencial en los trámites y servicios, de carácter privado, se describirán los compromisos de los particulares a favor de las personas con discapacidad y en situación de vulnerabilidad, que a continuación se indican:
+
+I. Dar atención y acceso inmediato, con trato digno, respetuoso y no discriminatorio;
+
+II. Contar con espacios apegados al diseño universal, mismos que deberán ser confortables y de fácil acceso;
+
+III. Designar personal capacitado para su atención; y
+
+IV. Otorgar precios y tarifas preferenciales.
+
+T Í T U L O T E R C E R O
+
+C A P Í T U L O Ú N I C O D e l a C r e d e n c i a l
+
+###### Artículo 12.
+
+Para el cumplimiento de la presente Ley y con el objetivo de garantizar a las personas con discapacidad y en situación de vulnerabilidad una atención preferencial en la realización de todos los trámites y la prestación de los servicios públicos, la Secretaría expedirá y entregará a los interesados, una credencial que contará con fotografía y nombre completo del interesado, situación de vulnerabilidad o discapacidad en que se encuentre, así como la vigencia de la misma.
+
+###### Artículo 13.
+
+La Secretaría promoverá la credencialización de las personas con discapacidad y en situación de vulnerabilidad, informando de los beneficios de la misma, con la finalidad de contar con una base de datos confiable para la elaboración de estadísticas.
+
+###### Artículo 14.
+
+La credencial será intransferible y se entregará el mismo día que se solicite en los módulos que al efecto se instalen. Para su otorgamiento se deberá cumplir con los requisitos siguientes:
+
+I. Las mujeres jefas de familia y mujeres con hijos menores de 5 años deberán presentar:
+
+a) Identificación Oficial; y en su caso
+
+b) Copia certificada no mayor a 3 meses de vigencia, del acta de nacimiento de sus hijas o hijos;
+
+II. Las mujeres embarazadas deberán presentar:
+
+a) Identificación Oficial; y
+
+b) Certificado de gravidez, expedido por Institución de Salud Pública;
+
+III. Los adultos mayores de 60 años, deberán presentar;
+
+a) Identificación Oficial; y
+
+b) Copia certificada del acta de nacimiento;
+
+IV. Las personas con discapacidad, deberán presentar:
+
+a) Identificación Oficial; y
+
+b) Acreditar su discapacidad con documento expedido por alguna institución pública de salud de la Ciudad de México.
+
+## TRANSITORIOS
+
+PRIMERO. Publíquese en la Gaceta Oficial del Distrito Federal.
+
+SEGUNDO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
+
+TERCERO.- Se asignarán los recursos suficientes a la Secretaría para la aplicación y cumplimiento de la presente Ley.
+
+Recinto de la Asamblea Legislativa del Distrito Federal, a los treinta días del mes de abril del año dos mil trece.- POR LA MESA DIRECTIVA.- DIP. EFRAÍN MORALES LÓPEZ, PRESIDENTE.- DIP. ROSALÍO ALFREDO PINEDA SILVA, SECRETARIO.- DIP. RUBÉN ERIK ALEJANDRO JIMÉNEZ HERNÁNDEZ, SECRETARIO.- FIRMAS.
+
+En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los doce días del mes de septiembre del año dos mil trece.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA DEL DISTRITO FEDERAL, SIMÓN NEUMANN LADENZON.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DE MEDIO AMBIENTE DEL DISTRITO FEDERAL, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS DEL DISTRITO FEDERAL, LUIS ALBERTO RÁBAGO MARTÍNEZ.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL DEL DISTRITO FEDERAL, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD DEL DISTRITO FEDERAL, RUFINO H. LEÓN TOVAR.- FIRMA.- EL SECRETARIO DE TURISMO DEL DISTRITO FEDERAL, MIGUEL TORRUCO MÁRQUES.- FIRMA.- LA SECRETARIA DE CULTURA DEL DISTRITO FEDERAL, LUCÍA GARCÍA NORIEGA Y NIETO.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL, JESÚS RODRÍGUEZ ALMEIDA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL DEL DISTRITO FEDERAL, FAUSTO LUGO GARCÍA.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL, CARLOS NAVARRETE RUÍZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN DEL DISTRITO FEDERAL, MARA ROBLES VILLASEÑOR.- FIRMA.- EL SECRETARIO DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES DEL DISTRITO FEDERAL, HEGEL CORTÉS MIRANDA.- FIRMA.- EL SECRETARIO DE FINANZAS DEL DISTRITO FEDERAL, EDGAR AMADOR ZAMORA.- FIRMA.-EL SECRETARIO DE SALUD DEL DISTRITO FEDERAL, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.-EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN DEL DISTRITO FEDERAL, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
+
+TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE ATENCIÓN PRIORITARIA PARA LAS PERSONAS CON DISCAPACIDAD Y EN SITUACIÓN DE VULNERABILIDAD EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 05 DE OCTUBRE DE 2017.
+
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
+
+SEGUNDO.- Publíquese en la Gaceta Oficial de la Ciudad de México, para su conocimiento y en el Diario Oficial de la Federación para su mayor difusión.
+
+Recinto de la Asamblea Legislativa del Distrito Federal, a los nueve días del mes de mayo del año dos mil diecisiete.- POR LA MESA DIRECTIVA.- DIP. MAURICIO ALONSO TOLEDO GUTIÉRREZ, PRESIDENTE.- DIP. REBECA PERALTA LEÓN, SECRETARIA.- DIP. LUCIANO JIMENO HUANOSTA, SECRETARIO.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de la Constitución Política de los Estados Unidos Mexicanos; Transitorios Primero y Segundo del Decreto por el que se declaran
+
+reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los tres días del mes de octubre del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
+
+TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE ATENCIÓN PRIORITARIA PARA LAS PERSONAS CON DISCAPACIDAD Y EN SITUACIÓN DE VULNERABILIDAD EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE FEBRERO DE 2018.
+
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
+
+SEGUNDO.- Publíquese en la Gaceta Oficial de la Ciudad de México, para su conocimiento y en el Diario Oficial de la Federación para su mayor difusión.
+
+Recinto de la Asamblea Legislativa del Distrito Federal, a los cuatro días del mes de julio del año dos mil diecisiete.- POR LA MESA DIRECTIVA.- DIP. MAURICIO ALONSO TOLEDO GUTIÉRREZ, PRESIDENTE.- DIP. REBECA PERALTA LEÓN, SECRETARIA.- DIP. LUCIANO JIMENO HUANOSTA, SECRETARIO.- (Firmas).
+
+Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de la Constitución Política de los Estados Unidos Mexicanos; Transitorios Primero y Segundo del Decreto por el que se declaran
+
+reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los nueve días del mes de febrero del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
+
+TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ATENCIÓN PRIORITARIA PARA LAS PERSONAS CON DISCAPACIDAD Y EN SITUACIÓN DE VULNERABILIDAD EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 21 DE FEBRERO DE 2018.
+
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
+
+SEGUNDO.- Publíquese en la Gaceta Oficial de la Ciudad de México, para su conocimiento y en el Diario Oficial de la Federación para su mayor difusión.
+
+TERCERO.- Todas las disposiciones legales que contravengan esta reforma, se entienden como derogadas.
+
+Recinto de la Asamblea Legislativa del Distrito Federal, a los treinta días del mes de noviembre del año dos mil diecisiete.- POR LA MESA DIRECTIVA.- DIP. FERNANDO ZÁRATE SALGADO, PRESIDENTE.- DIP. FRANCIS IRMA PIRIN CIGARRERO, SECRETARIA.- DIP. EVA ELOISA LESCAS HERNÁNDEZ, SECRETARIA. (Firmas)
+
+Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de la Constitución Política de los Estados Unidos Mexicanos; Transitorios Primero y Segundo del Decreto por el que se declaran
+
+reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los diecinueve días del mes de febrero del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.

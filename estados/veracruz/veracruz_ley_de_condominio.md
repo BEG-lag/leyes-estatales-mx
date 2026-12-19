@@ -12,7 +12,6 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2009-04-15'
 ---
 
 # Ley Número 541 que Regula el Régimen de Propiedad en Condominio en el Estado de Veracruz de Ignacio de la Llave

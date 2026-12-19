@@ -12,7 +12,6 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2023-12-26'
 ---
 
 # Código Fiscal para el Estado de Coahuila de Zaragoza

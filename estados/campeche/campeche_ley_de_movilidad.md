@@ -10,8 +10,10 @@ articles: 164
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=167283&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: sin_confirmar
+audit: mas_reciente
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-22'
+audit_note: Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.
 ---
 
 # Ley de Movilidad y Seguridad Vial del Estado de Campeche

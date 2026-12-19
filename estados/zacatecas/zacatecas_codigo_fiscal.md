@@ -10,8 +10,11 @@ articles: 355
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=118122&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
-audit: sin_confirmar
+audit: coincide
 audit_date: '2026-12-19'
+congress_source: https://www.congresozac.gob.mx/65/ley&cual=209&tipo=doc
+corrected_articles:
+- '287'
 ---
 
 # Código Fiscal del Estado de Zacatecas y Sus Municipios
@@ -4808,7 +4811,23 @@ En la intervención de negociaciones serán aplicables, en lo conducente, las se
 
 ###### Artículo 287.
 
-*[N. DE E. DEL ANÁLISIS AL DECRETO 108 PUBLICADO EN EL SUPLEMENTO 16 DEL P.O. 31 DE DICIEMBRE DE 2016, SE ADVIERTE IDÉNTICA DENOMINACIÓN DE LA SECCIÓN IV DEL CAPÍTULO II DEL TÍTULO QUINTO, VÉASE PÁGINAS 158 Y 160.]*
+El depositario, sea administrador o interventor, desempeñará su cargo dentro de las normas jurídicas en vigor, con todas las facultades o responsabilidades inherentes, y tendrá en particular las siguientes obligaciones:
+
+I. Garantizar su manejo a satisfacción de la autoridad fiscal;
+
+II. Manifestar a la autoridad fiscal su domicilio y casa habitación, así como sus cambios;
+
+III. Remitir a la autoridad fiscal inventarios de los bienes o negociaciones objeto del embargo, con excepción de los valores determinados en el momento del embargo, incluso los de arrendamiento si se hicieron constar en la diligencia o, en caso contrario, luego que sean rescatados.
+
+En todo caso, en el inventario se hará constar la ubicación de los bienes o el lugar donde se guarden, a cuyo respecto, todo depositario dará cuenta a la misma oficina de los cambios de localización que se efectuaren;
+
+IV. Recaudar los frutos y productos de los bienes embargados, o los resultados netos de las negociaciones embargadas y, entregar su importe en la caja de la autoridad fiscal diariamente, o a medida que se efectúe la recaudación;
+
+V. Ejercitar ante las autoridades competentes, las acciones y actos de gestión necesarios para hacer efectivos los créditos materia del depósito o incluidos en él, así como las rentas, regalías y cualesquier otro crédito en numerario o en especie;
+
+VI. Erogar los gastos de administración, mediante aprobación de las autoridades fiscales, cuando sean depositarios administradores, o ministrar el importe de tales gastos, previa la comprobación procedente, si sólo fueren depositarios interventores; y
+
+VII. Rendir cuentas mensuales comprobadas a las autoridades fiscales.
 
 ##### Sección V · (eliminar) (SIC)
 

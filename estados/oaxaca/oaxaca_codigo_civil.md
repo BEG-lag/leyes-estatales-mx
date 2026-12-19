@@ -18,6 +18,8 @@ updated_articles:
 - Artículo 52 Ter
 - Artículo 53
 - Artículo 66 Bis
+corrected_articles:
+- '665'
 ---
 
 # Código Civil para el Estado de Oaxaca
@@ -3718,7 +3720,9 @@ En el divorcio por mutuo consentimiento, el cónyuge que estuviere imposibilitad
 
 ###### Artículo 665.
 
-Las obligaciones y facultades del depositario serán las que la ley asigna a los depositarios judiciales.
+Se deroga.
+
+*Derogado mediante decreto número 2831, aprobado por la LXIV Legislatura el 22 de octubre del 2021 y publicado en el Periódico Oficial número 49 Décimo Primera sección de fecha 4 de diciembre del 2021*
 
 ###### Artículo 666.
 

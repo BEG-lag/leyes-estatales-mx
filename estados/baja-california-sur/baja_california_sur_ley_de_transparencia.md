@@ -12,7 +12,6 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2025-11-21'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Baja California Sur

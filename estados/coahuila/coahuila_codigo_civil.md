@@ -10,8 +10,10 @@ articles: 3744
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=15369&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
-audit: sin_confirmar
+audit: mas_reciente
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-27'
+audit_note: Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.
 ---
 
 # Código Civil para el Estado de Coahuila de Zaragoza

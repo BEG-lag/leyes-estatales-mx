@@ -12,7 +12,6 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
-congress_last_reform: '2026-11-23'
 ---
 
 # Ley Orgánica del Gobierno Municipal del Estado de Baja California Sur
