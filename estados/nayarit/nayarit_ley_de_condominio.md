@@ -10,6 +10,9 @@ articles: 70
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=25089&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2016-11-08'
 ---
 
 # Ley que Regula el Régimen de Propiedad en Condominio de Bienes Inmuebles para el Estado de Nayarit

@@ -10,6 +10,9 @@ articles: 1077
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=153298&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
+audit: atrasado
+audit_date: '2026-12-19'
+congress_last_reform: '2026-09-26'
 ---
 
 # Código Familiar para el Estado de Oaxaca

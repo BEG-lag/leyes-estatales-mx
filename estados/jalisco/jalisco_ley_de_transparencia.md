@@ -10,6 +10,9 @@ articles: 149
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=95321&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2023-08-03'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Jalisco y Sus Municipios

@@ -10,6 +10,8 @@ articles: 476
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6370&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-11-23'
+audit: sin_confirmar
+audit_date: '2026-12-19'
 ---
 
 # Código Penal para el Estado de Baja California

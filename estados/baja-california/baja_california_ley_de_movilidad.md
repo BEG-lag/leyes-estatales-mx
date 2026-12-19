@@ -10,6 +10,9 @@ articles: 260
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=142411&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2025-10-03'
 ---
 
 # Ley de Movilidad Sustentable y Transporte del Estado de Baja California

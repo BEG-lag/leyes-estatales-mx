@@ -10,6 +10,10 @@ articles: 1614
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8467&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2018-09-04'
+superseded_by: CNPCF
 ---
 
 # Código de Procedimientos Civiles para el Estado Libre y Soberano de Tlaxcala

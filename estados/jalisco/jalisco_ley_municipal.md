@@ -10,6 +10,9 @@ articles: 183
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=17550&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2026-03-07'
 ---
 
 # Ley del Gobierno y la Administración Pública Municipal del Estado de Jalisco

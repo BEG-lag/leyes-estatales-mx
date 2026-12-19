@@ -10,6 +10,9 @@ articles: 168
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=13181&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2026-11-20'
 ---
 
 # Ley de Hacienda para el Estado de San Luis Potosí

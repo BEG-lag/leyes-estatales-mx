@@ -10,6 +10,8 @@ articles: 44
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=3956&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
+audit: sin_confirmar
+audit_date: '2026-12-19'
 ---
 
 # Ley de Condominios, Reglamentaria del Articulo 947 del Código Civil del Estado de Colima

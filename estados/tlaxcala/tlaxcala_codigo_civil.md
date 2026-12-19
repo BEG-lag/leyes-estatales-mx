@@ -10,6 +10,9 @@ articles: 3139
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8465&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2024-06-18'
 ---
 
 # Código Civil para el Estado Libre y Soberano de Tlaxcala

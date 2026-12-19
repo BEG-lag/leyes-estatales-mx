@@ -10,6 +10,9 @@ articles: 2988
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=2592&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-11-18'
+audit: atrasado
+audit_date: '2026-12-19'
+congress_last_reform: '2026-11-30'
 ---
 
 # Código Civil del Estado de Aguascalientes

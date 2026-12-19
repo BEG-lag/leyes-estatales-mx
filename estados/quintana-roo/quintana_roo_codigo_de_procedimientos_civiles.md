@@ -10,6 +10,9 @@ articles: 1153
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=9895&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
+audit: abrogado
+audit_date: '2026-12-19'
+superseded_by: CNPCF
 ---
 
 # Código de Procedimientos Civiles para el Estado Libre y Soberano de Quintana Roo

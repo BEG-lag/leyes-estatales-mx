@@ -10,6 +10,10 @@ articles: 1066
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=25392&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-13'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2021-05-14'
+superseded_by: CNPCF
 ---
 
 # Código de Procedimientos Civiles del Estado de México

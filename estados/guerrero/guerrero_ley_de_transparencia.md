@@ -10,6 +10,8 @@ articles: 228
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=114558&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
+audit: sin_confirmar
+audit_date: '2026-12-19'
 ---
 
 # Ley Número 207 de Transparencia y Acceso a la Información Pública del Estado de Guerrero

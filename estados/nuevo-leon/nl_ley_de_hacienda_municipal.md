@@ -10,6 +10,9 @@ articles: 172
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7749&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
+audit: atrasado
+audit_date: '2026-12-19'
+congress_last_reform: '2026-12-03'
 ---
 
 # Ley de Hacienda para los Municipios del Estado de Nuevo León

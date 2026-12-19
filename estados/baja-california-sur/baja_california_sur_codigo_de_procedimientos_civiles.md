@@ -10,6 +10,10 @@ articles: 1007
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=11601&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2025-04-30'
+superseded_by: CNPCF
 ---
 
 # Código de Procedimientos Civiles para el Estado de Baja California Sur

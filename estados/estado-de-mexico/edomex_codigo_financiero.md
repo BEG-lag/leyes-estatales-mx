@@ -10,6 +10,9 @@ articles: 654
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=13951&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2026-10-01'
 ---
 
 # Código Financiero del Estado de México y Municipios

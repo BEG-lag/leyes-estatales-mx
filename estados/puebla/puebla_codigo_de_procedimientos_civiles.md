@@ -10,6 +10,9 @@ articles: 889
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=40961&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
+audit: sin_confirmar
+audit_date: '2026-12-19'
+superseded_by: CNPCF
 ---
 
 # Código de Procedimientos Civiles para el Estado Libre y Soberano de Puebla

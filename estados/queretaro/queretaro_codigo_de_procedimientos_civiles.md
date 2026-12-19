@@ -10,6 +10,9 @@ articles: 1032
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=70763&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
+audit: sin_confirmar
+audit_date: '2026-12-19'
+superseded_by: CNPCF
 ---
 
 # Código de Procedimientos Civiles del Estado de Querétaro

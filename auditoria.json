@@ -1,0 +1,1573 @@
+{
+ "revisado": "2026-12-19",
+ "textos": {
+  "aguascalientes_codigo_civil": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-11-02",
+   "congreso": "2026-11-30"
+  },
+  "aguascalientes_codigo_de_procedimientos_civiles": {
+   "estado": "coincide",
+   "ultima_reforma": "2018-11-12",
+   "congreso": "2018-11-12"
+  },
+  "aguascalientes_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-26",
+   "congreso": "2025-12-26"
+  },
+  "aguascalientes_codigo_penal": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-10-12",
+   "congreso": "2026-12-07"
+  },
+  "aguascalientes_constitucion": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-09-07",
+   "congreso": "2026-09-07"
+  },
+  "aguascalientes_ley_de_hacienda": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-05-26",
+   "congreso": "2025-05-26"
+  },
+  "aguascalientes_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-05-22",
+   "congreso": "2026-05-22"
+  },
+  "aguascalientes_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-01-12",
+   "congreso": "2026-01-12"
+  },
+  "aguascalientes_ley_municipal": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-07-03",
+   "congreso": "2026-11-30"
+  },
+  "baja_california_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-13"
+  },
+  "baja_california_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2018-11-30"
+  },
+  "baja_california_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-03-15"
+  },
+  "baja_california_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-13"
+  },
+  "baja_california_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-27"
+  },
+  "baja_california_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2017-04-28",
+   "congreso": "2017-04-28"
+  },
+  "baja_california_ley_de_hacienda": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-06-18",
+   "congreso": "2026-06-18"
+  },
+  "baja_california_ley_de_hacienda_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2024-11-04",
+   "congreso": "2024-11-04"
+  },
+  "baja_california_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-10-03",
+   "congreso": "2025-10-03"
+  },
+  "baja_california_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-09-16",
+   "congreso": "2025-09-16"
+  },
+  "baja_california_ley_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-02-27",
+   "congreso": "2026-02-27"
+  },
+  "baja_california_ley_para_la_familia": {
+   "estado": "coincide",
+   "ultima_reforma": "2023-12-08",
+   "congreso": "2023-12-08"
+  },
+  "baja_california_sur_codigo_civil": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-09-08",
+   "congreso": "2026-09-08"
+  },
+  "baja_california_sur_codigo_de_procedimientos_civiles": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-04-30",
+   "congreso": "2025-04-30"
+  },
+  "baja_california_sur_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2024-12-20",
+   "congreso": "2024-12-20"
+  },
+  "baja_california_sur_codigo_penal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-28",
+   "congreso": "2026-10-28"
+  },
+  "baja_california_sur_constitucion": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-09-08",
+   "congreso": "2026-09-08"
+  },
+  "baja_california_sur_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2016-10-31",
+   "congreso": "2016-10-31"
+  },
+  "baja_california_sur_ley_de_hacienda": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-31",
+   "congreso": "2025-12-31"
+  },
+  "baja_california_sur_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2023-07-26",
+   "congreso": "2023-07-26"
+  },
+  "baja_california_sur_ley_de_transito": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-01-31",
+   "congreso": "2026-01-31"
+  },
+  "baja_california_sur_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-11-21",
+   "congreso": "2025-11-21"
+  },
+  "baja_california_sur_ley_organica_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-23",
+   "congreso": "2026-11-23"
+  },
+  "campeche_codigo_civil": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-07-22",
+   "congreso": "2026-07-22"
+  },
+  "campeche_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2016-03-31"
+  },
+  "campeche_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-29",
+   "congreso": "2025-12-29"
+  },
+  "campeche_codigo_penal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-14",
+   "congreso": "2026-10-14"
+  },
+  "campeche_constitucion": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-12",
+   "congreso": "2026-10-12"
+  },
+  "campeche_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "1980-05-15",
+   "congreso": "1980-05-15"
+  },
+  "campeche_ley_de_hacienda": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-29",
+   "congreso": "2025-12-29"
+  },
+  "campeche_ley_de_hacienda_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2022-04-28",
+   "congreso": "2022-04-28"
+  },
+  "campeche_ley_de_movilidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-06-18"
+  },
+  "campeche_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-22"
+  },
+  "campeche_ley_de_vialidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-06-08"
+  },
+  "campeche_ley_organica_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-28"
+  },
+  "cdmx_codigo_civil": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-08-20",
+   "congreso": "2026-08-20"
+  },
+  "cdmx_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-06"
+  },
+  "cdmx_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-08",
+   "congreso": "2026-10-08"
+  },
+  "cdmx_codigo_penal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-08-21",
+   "congreso": "2026-08-21"
+  },
+  "cdmx_constitucion": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-08",
+   "congreso": "2026-10-08"
+  },
+  "cdmx_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2023-08-04",
+   "congreso": "2023-08-04"
+  },
+  "cdmx_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-08-27",
+   "congreso": "2025-08-27"
+  },
+  "cdmx_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-07-13",
+   "congreso": "2026-07-13"
+  },
+  "cdmx_ley_organica_de_alcaldias": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-08-20",
+   "congreso": "2026-08-20"
+  },
+  "chiapas_codigo_civil": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-07-28",
+   "congreso": "2026-07-28"
+  },
+  "chiapas_codigo_de_procedimientos_civiles": {
+   "estado": "coincide",
+   "ultima_reforma": "2019-01-23",
+   "congreso": "2019-01-23"
+  },
+  "chiapas_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-10",
+   "congreso": "2025-12-10"
+  },
+  "chiapas_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-28"
+  },
+  "chiapas_constitucion": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-09-30",
+   "congreso": "2026-09-30"
+  },
+  "chiapas_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2015-12-31",
+   "congreso": "2015-12-31"
+  },
+  "chiapas_ley_de_hacienda_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2009-12-31",
+   "congreso": "2009-12-31"
+  },
+  "chiapas_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-02-05",
+   "congreso": "2026-02-05"
+  },
+  "chiapas_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-06-17",
+   "congreso": "2026-06-17"
+  },
+  "chiapas_ley_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-09-03",
+   "congreso": "2026-09-03"
+  },
+  "chihuahua_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-08-24"
+  },
+  "chihuahua_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2017-02-22"
+  },
+  "chihuahua_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-01-07"
+  },
+  "chihuahua_codigo_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-08-29"
+  },
+  "chihuahua_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-08-29"
+  },
+  "chihuahua_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-17"
+  },
+  "chihuahua_ley_de_movilidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-21"
+  },
+  "chihuahua_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-01-10"
+  },
+  "chihuahua_ley_de_vialidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-21"
+  },
+  "coahuila_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-04-10"
+  },
+  "coahuila_codigo_de_procedimientos_civiles": {
+   "estado": "coincide",
+   "ultima_reforma": "2019-10-18",
+   "congreso": "2019-10-18"
+  },
+  "coahuila_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2023-12-26",
+   "congreso": "2023-12-26"
+  },
+  "coahuila_codigo_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-05-19",
+   "congreso": "2026-05-19"
+  },
+  "coahuila_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-06"
+  },
+  "coahuila_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-09-01"
+  },
+  "coahuila_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2020-03-27",
+   "congreso": "2020-03-27"
+  },
+  "coahuila_ley_de_hacienda": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-30",
+   "congreso": "2025-12-30"
+  },
+  "coahuila_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-06-27"
+  },
+  "coahuila_ley_de_transporte_y_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-05-20",
+   "congreso": "2025-05-20"
+  },
+  "coahuila_ley_para_la_familia": {
+   "estado": "coincide",
+   "ultima_reforma": "2024-01-30",
+   "congreso": "2024-01-30"
+  },
+  "colima_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-05-17"
+  },
+  "colima_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2021-07-17"
+  },
+  "colima_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-07-12"
+  },
+  "colima_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-10"
+  },
+  "colima_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-21"
+  },
+  "colima_ley_de_condominio": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2023-05-20"
+  },
+  "colima_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-06-30"
+  },
+  "colima_ley_de_movilidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-08-01"
+  },
+  "colima_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-11-10"
+  },
+  "colima_ley_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-08-24"
+  },
+  "durango_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-15"
+  },
+  "durango_codigo_de_procedimientos_civiles": {
+   "estado": "coincide",
+   "ultima_reforma": "2018-05-31",
+   "congreso": "2018-05-31"
+  },
+  "durango_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-14",
+   "congreso": "2025-12-14"
+  },
+  "durango_codigo_penal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-06-07",
+   "congreso": "2026-06-07"
+  },
+  "durango_constitucion": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-05-31",
+   "congreso": "2026-05-31"
+  },
+  "durango_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2022-11-20",
+   "congreso": "2022-11-20"
+  },
+  "durango_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-26"
+  },
+  "durango_ley_de_hacienda_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-06-07",
+   "congreso": "2026-06-07"
+  },
+  "durango_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-10-23",
+   "congreso": "2025-10-23"
+  },
+  "durango_ley_de_transito": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-10-23",
+   "congreso": "2025-10-23"
+  },
+  "durango_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-27",
+   "congreso": "2025-12-27"
+  },
+  "durango_ley_organica_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-06-02"
+  },
+  "edomex_codigo_civil": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-09",
+   "congreso": "2026-11-09"
+  },
+  "edomex_codigo_de_procedimientos_civiles": {
+   "estado": "coincide",
+   "ultima_reforma": "2021-05-14",
+   "congreso": "2021-05-14"
+  },
+  "edomex_codigo_financiero": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-01",
+   "congreso": "2026-10-01"
+  },
+  "edomex_codigo_penal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-24",
+   "congreso": "2026-11-24"
+  },
+  "edomex_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-09-25"
+  },
+  "edomex_ley_de_condominio": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-04-29"
+  },
+  "edomex_ley_de_movilidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-24"
+  },
+  "edomex_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-01",
+   "congreso": "2026-10-01"
+  },
+  "edomex_ley_organica_municipal": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-12-01",
+   "congreso": "2026-12-11"
+  },
+  "guanajuato_codigo_civil": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-25",
+   "congreso": "2026-11-25"
+  },
+  "guanajuato_codigo_de_procedimientos_civiles": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-07-03",
+   "congreso": "2026-07-03"
+  },
+  "guanajuato_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-31",
+   "congreso": "2025-12-31"
+  },
+  "guanajuato_codigo_penal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-05-14",
+   "congreso": "2026-05-14"
+  },
+  "guanajuato_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-06"
+  },
+  "guanajuato_ley_de_condominio": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2022-11-30"
+  },
+  "guanajuato_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-31"
+  },
+  "guanajuato_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-10",
+   "congreso": "2026-11-10"
+  },
+  "guanajuato_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-04-08"
+  },
+  "guerrero_codigo_civil": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-04-07",
+   "congreso": "2026-04-07"
+  },
+  "guerrero_codigo_de_procedimientos_civiles": {
+   "estado": "coincide",
+   "ultima_reforma": "2022-12-30",
+   "congreso": "2022-12-30"
+  },
+  "guerrero_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-23",
+   "congreso": "2025-12-23"
+  },
+  "guerrero_codigo_penal": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-05-22",
+   "congreso": "2026-10-23"
+  },
+  "guerrero_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-04-21"
+  },
+  "guerrero_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-05-27",
+   "congreso": "2025-05-27"
+  },
+  "guerrero_ley_de_hacienda": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-23",
+   "congreso": "2025-12-23"
+  },
+  "guerrero_ley_de_hacienda_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2019-12-13",
+   "congreso": "2019-12-13"
+  },
+  "guerrero_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-03-13",
+   "congreso": "2026-03-13"
+  },
+  "guerrero_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-03-12"
+  },
+  "guerrero_ley_de_transporte": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-23"
+  },
+  "guerrero_ley_organica_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-02-13"
+  },
+  "hidalgo_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-08-22"
+  },
+  "hidalgo_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2017-06-26"
+  },
+  "hidalgo_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-31"
+  },
+  "hidalgo_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-09-25"
+  },
+  "hidalgo_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-08"
+  },
+  "hidalgo_ley_de_condominio": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-04-18"
+  },
+  "hidalgo_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-31"
+  },
+  "hidalgo_ley_de_hacienda_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-31"
+  },
+  "hidalgo_ley_de_movilidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-26"
+  },
+  "hidalgo_ley_de_transito": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-04-14"
+  },
+  "hidalgo_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-06"
+  },
+  "hidalgo_ley_organica_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-20"
+  },
+  "hidalgo_ley_para_la_familia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-08-28"
+  },
+  "jalisco_codigo_civil": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-29",
+   "congreso": "2026-10-29"
+  },
+  "jalisco_codigo_de_procedimientos_civiles": {
+   "estado": "atrasado",
+   "ultima_reforma": "2021-07-06",
+   "congreso": "2023-09-05"
+  },
+  "jalisco_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-05-14",
+   "congreso": "2026-05-14"
+  },
+  "jalisco_codigo_penal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-30",
+   "congreso": "2026-10-30"
+  },
+  "jalisco_constitucion": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-10-29",
+   "congreso": "2026-12-04"
+  },
+  "jalisco_ley_de_hacienda": {
+   "estado": "coincide",
+   "ultima_reforma": "2024-02-24",
+   "congreso": "2024-02-24"
+  },
+  "jalisco_ley_de_hacienda_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-10-16",
+   "congreso": "2025-10-16"
+  },
+  "jalisco_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-29",
+   "congreso": "2026-10-29"
+  },
+  "jalisco_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2023-08-03",
+   "congreso": "2023-08-03"
+  },
+  "jalisco_ley_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-03-07",
+   "congreso": "2026-03-07"
+  },
+  "michoacan_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-04-27"
+  },
+  "michoacan_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2022-09-26"
+  },
+  "michoacan_codigo_familiar": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-09"
+  },
+  "michoacan_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-12-16"
+  },
+  "michoacan_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-07"
+  },
+  "michoacan_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-09-17"
+  },
+  "michoacan_ley_de_condominio": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2011-05-03"
+  },
+  "michoacan_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-03-23"
+  },
+  "michoacan_ley_de_hacienda_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-08-10"
+  },
+  "michoacan_ley_de_movilidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-08-18"
+  },
+  "michoacan_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-05-26"
+  },
+  "michoacan_ley_organica_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-07"
+  },
+  "morelos_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-05-13"
+  },
+  "morelos_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-09-04"
+  },
+  "morelos_codigo_familiar": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-18"
+  },
+  "morelos_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-03-02"
+  },
+  "morelos_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-18"
+  },
+  "morelos_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-01-27"
+  },
+  "morelos_ley_de_condominio": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2015-04-01"
+  },
+  "morelos_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-03-02"
+  },
+  "morelos_ley_de_hacienda_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-02-06"
+  },
+  "morelos_ley_de_movilidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-04-23"
+  },
+  "morelos_ley_de_transito": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2017-03-01"
+  },
+  "morelos_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-10-15"
+  },
+  "morelos_ley_organica_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-18"
+  },
+  "nayarit_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-17"
+  },
+  "nayarit_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2022-06-13"
+  },
+  "nayarit_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2022-12-19",
+   "congreso": "2022-12-19"
+  },
+  "nayarit_codigo_penal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-06",
+   "congreso": "2026-11-06"
+  },
+  "nayarit_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-06"
+  },
+  "nayarit_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2016-11-08",
+   "congreso": "2016-11-08"
+  },
+  "nayarit_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-26"
+  },
+  "nayarit_ley_de_hacienda_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2022-10-07"
+  },
+  "nayarit_ley_de_movilidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-20"
+  },
+  "nayarit_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-01-28"
+  },
+  "nayarit_ley_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-02",
+   "congreso": "2026-10-02"
+  },
+  "nl_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-06-26"
+  },
+  "nl_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2022-06-10"
+  },
+  "nl_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2023-01-13"
+  },
+  "nl_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-13"
+  },
+  "nl_constitucion": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-07-06",
+   "congreso": "2026-07-06"
+  },
+  "nl_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2023-10-11",
+   "congreso": "2023-10-11"
+  },
+  "nl_ley_de_hacienda": {
+   "estado": "coincide",
+   "ultima_reforma": "2023-01-25",
+   "congreso": "2023-01-25"
+  },
+  "nl_ley_de_hacienda_municipal": {
+   "estado": "atrasado",
+   "ultima_reforma": "2023-01-25",
+   "congreso": "2026-12-03"
+  },
+  "nl_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-30",
+   "congreso": "2026-10-30"
+  },
+  "nl_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2022-04-15",
+   "congreso": "2022-04-15"
+  },
+  "nl_ley_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-11-07",
+   "congreso": "2025-11-07"
+  },
+  "oaxaca_codigo_civil": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-08-01",
+   "congreso": "2026-09-05"
+  },
+  "oaxaca_codigo_de_procedimientos_civiles": {
+   "estado": "coincide",
+   "ultima_reforma": "2021-03-13",
+   "congreso": "2021-03-13"
+  },
+  "oaxaca_codigo_familiar": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-08-01",
+   "congreso": "2026-09-26"
+  },
+  "oaxaca_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-10",
+   "congreso": "2025-12-10"
+  },
+  "oaxaca_codigo_penal": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-07-25",
+   "congreso": "2026-10-10"
+  },
+  "oaxaca_constitucion": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-08-01",
+   "congreso": "2026-08-01"
+  },
+  "oaxaca_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2021-09-18",
+   "congreso": "2021-09-18"
+  },
+  "oaxaca_ley_de_hacienda": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-10",
+   "congreso": "2025-12-10"
+  },
+  "oaxaca_ley_de_hacienda_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2023-07-15",
+   "congreso": "2023-07-15"
+  },
+  "oaxaca_ley_de_movilidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-05-23"
+  },
+  "oaxaca_ley_de_transito": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-01-03",
+   "congreso": "2026-01-03"
+  },
+  "oaxaca_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-31"
+  },
+  "oaxaca_ley_organica_municipal": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-08-01",
+   "congreso": "2026-10-17"
+  },
+  "puebla_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-28"
+  },
+  "puebla_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2017-12-29"
+  },
+  "puebla_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-07-31"
+  },
+  "puebla_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-28"
+  },
+  "puebla_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-15"
+  },
+  "puebla_ley_de_condominio": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2021-01-07"
+  },
+  "puebla_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-02-20"
+  },
+  "puebla_ley_de_hacienda_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2023-12-15"
+  },
+  "puebla_ley_de_movilidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-06-18"
+  },
+  "puebla_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-06-30"
+  },
+  "puebla_ley_organica_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-28"
+  },
+  "queretaro_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-03-07"
+  },
+  "queretaro_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-09-20"
+  },
+  "queretaro_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-23"
+  },
+  "queretaro_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-15"
+  },
+  "queretaro_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-15"
+  },
+  "queretaro_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-17"
+  },
+  "queretaro_ley_de_hacienda_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-09-20"
+  },
+  "queretaro_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2021-10-08"
+  },
+  "queretaro_ley_organica_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-08-07"
+  },
+  "quintana_roo_codigo_civil": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-07-23",
+   "congreso": "2026-12-08"
+  },
+  "quintana_roo_codigo_de_procedimientos_civiles": {
+   "estado": "abrogado",
+   "ultima_reforma": "2026-05-28"
+  },
+  "quintana_roo_codigo_fiscal": {
+   "estado": "atrasado",
+   "ultima_reforma": "2025-12-16",
+   "congreso": "2026-12-16"
+  },
+  "quintana_roo_codigo_penal": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-04-10",
+   "congreso": "2026-12-08"
+  },
+  "quintana_roo_constitucion": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-06-22",
+   "congreso": "2026-12-08"
+  },
+  "quintana_roo_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2021-11-12",
+   "congreso": "2021-11-12"
+  },
+  "quintana_roo_ley_de_hacienda": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-16",
+   "congreso": "2025-12-16"
+  },
+  "quintana_roo_ley_de_hacienda_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2024-06-05",
+   "congreso": "2024-06-05"
+  },
+  "quintana_roo_ley_de_movilidad": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-03-05",
+   "congreso": "2026-12-08"
+  },
+  "quintana_roo_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-11-25",
+   "congreso": "2025-11-25"
+  },
+  "quintana_roo_ley_municipal": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-05-29",
+   "congreso": "2026-12-07"
+  },
+  "san_luis_potosi_codigo_civil": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-19",
+   "congreso": "2026-11-19"
+  },
+  "san_luis_potosi_codigo_de_procedimientos_civiles": {
+   "estado": "coincide",
+   "ultima_reforma": "2019-11-12",
+   "congreso": "2019-11-12"
+  },
+  "san_luis_potosi_codigo_familiar": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-03",
+   "congreso": "2026-12-03"
+  },
+  "san_luis_potosi_codigo_fiscal": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-24",
+   "congreso": "2025-12-24"
+  },
+  "san_luis_potosi_codigo_penal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-12-01",
+   "congreso": "2026-12-01"
+  },
+  "san_luis_potosi_constitucion": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-09-28",
+   "congreso": "2026-09-28"
+  },
+  "san_luis_potosi_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-09",
+   "congreso": "2026-10-09"
+  },
+  "san_luis_potosi_ley_de_hacienda": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-20",
+   "congreso": "2026-11-20"
+  },
+  "san_luis_potosi_ley_de_hacienda_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-19",
+   "congreso": "2026-11-19"
+  },
+  "san_luis_potosi_ley_de_transito": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-20",
+   "congreso": "2026-11-20"
+  },
+  "san_luis_potosi_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-10-02"
+  },
+  "san_luis_potosi_ley_organica_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-10-21",
+   "congreso": "2026-10-21"
+  },
+  "sinaloa_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2022-03-11"
+  },
+  "sinaloa_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2016-12-28"
+  },
+  "sinaloa_codigo_familiar": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-09-04"
+  },
+  "sinaloa_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2019-12-25"
+  },
+  "sinaloa_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-07"
+  },
+  "sinaloa_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-30"
+  },
+  "sinaloa_ley_de_condominio": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "1992-01-17"
+  },
+  "sinaloa_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-17"
+  },
+  "sinaloa_ley_de_hacienda_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-06-17"
+  },
+  "sinaloa_ley_de_movilidad": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-22"
+  },
+  "sinaloa_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2022-09-23",
+   "congreso": "2022-09-23"
+  },
+  "sinaloa_ley_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-09-04"
+  },
+  "sonora_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2021-05-14"
+  },
+  "sonora_codigo_de_familia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2023-01-16"
+  },
+  "sonora_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2018-10-01"
+  },
+  "sonora_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-12"
+  },
+  "sonora_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-06-11"
+  },
+  "sonora_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-01"
+  },
+  "sonora_ley_de_condominio": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2018-06-21"
+  },
+  "sonora_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-26"
+  },
+  "sonora_ley_de_hacienda_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2024-07-01"
+  },
+  "sonora_ley_de_transito": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-12"
+  },
+  "sonora_ley_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-13"
+  },
+  "tabasco_codigo_civil": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-09-02",
+   "congreso": "2026-09-02"
+  },
+  "tabasco_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2019-10-16"
+  },
+  "tabasco_codigo_fiscal": {
+   "estado": "atrasado",
+   "ultima_reforma": "2025-12-24",
+   "congreso": "2026-12-12"
+  },
+  "tabasco_codigo_penal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-09-12",
+   "congreso": "2026-09-12"
+  },
+  "tabasco_constitucion": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-08-26",
+   "congreso": "2026-08-26"
+  },
+  "tabasco_ley_de_condominio": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2017-07-05"
+  },
+  "tabasco_ley_de_hacienda": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-04-11",
+   "congreso": "2026-12-12"
+  },
+  "tabasco_ley_de_hacienda_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2020-08-21"
+  },
+  "tabasco_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-09-19",
+   "congreso": "2026-09-19"
+  },
+  "tabasco_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-11-19"
+  },
+  "tabasco_ley_organica_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-05-02",
+   "congreso": "2026-05-02"
+  },
+  "tamaulipas_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-03-30"
+  },
+  "tamaulipas_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2017-12-18"
+  },
+  "tamaulipas_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-16"
+  },
+  "tamaulipas_codigo_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-12"
+  },
+  "tamaulipas_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-12-04"
+  },
+  "tamaulipas_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-12"
+  },
+  "tamaulipas_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2021-12-21",
+   "congreso": "2021-12-21"
+  },
+  "tamaulipas_ley_de_hacienda": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-08-18",
+   "congreso": "2026-08-18"
+  },
+  "tamaulipas_ley_de_movilidad": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-03-30",
+   "congreso": "2026-12-07"
+  },
+  "tamaulipas_ley_de_transito": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-11-20",
+   "congreso": "2026-11-20"
+  },
+  "tamaulipas_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-08-18",
+   "congreso": "2026-08-18"
+  },
+  "tlaxcala_codigo_civil": {
+   "estado": "coincide",
+   "ultima_reforma": "2024-06-18",
+   "congreso": "2024-06-18"
+  },
+  "tlaxcala_codigo_de_procedimientos_civiles": {
+   "estado": "coincide",
+   "ultima_reforma": "2018-09-04",
+   "congreso": "2018-09-04"
+  },
+  "tlaxcala_codigo_financiero": {
+   "estado": "atrasado",
+   "ultima_reforma": "2025-11-28",
+   "congreso": "2026-12-07"
+  },
+  "tlaxcala_codigo_penal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-06-05",
+   "congreso": "2026-06-05"
+  },
+  "tlaxcala_constitucion": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-09-01",
+   "congreso": "2026-09-01"
+  },
+  "tlaxcala_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2016-12-08",
+   "congreso": "2016-12-08"
+  },
+  "tlaxcala_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2024-04-04",
+   "congreso": "2024-04-04"
+  },
+  "tlaxcala_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-03-12",
+   "congreso": "2026-03-12"
+  },
+  "tlaxcala_ley_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-05-15",
+   "congreso": "2026-05-15"
+  },
+  "veracruz_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-04-07"
+  },
+  "veracruz_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2020-07-03"
+  },
+  "veracruz_codigo_financiero": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-01-12"
+  },
+  "veracruz_codigo_hacendario_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-09-18"
+  },
+  "veracruz_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-19"
+  },
+  "veracruz_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-15"
+  },
+  "veracruz_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2009-04-15",
+   "congreso": "2009-04-15"
+  },
+  "veracruz_ley_de_transito": {
+   "estado": "coincide",
+   "ultima_reforma": "2021-03-22",
+   "congreso": "2021-03-22"
+  },
+  "veracruz_ley_de_transparencia": {
+   "estado": "atrasado",
+   "ultima_reforma": "2025-06-30",
+   "congreso": "2026-11-24"
+  },
+  "veracruz_ley_organica_municipal": {
+   "estado": "atrasado",
+   "ultima_reforma": "2026-10-29",
+   "congreso": "2026-12-10"
+  },
+  "yucatan_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-31"
+  },
+  "yucatan_codigo_de_familia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-31"
+  },
+  "yucatan_codigo_de_procedimientos_civiles": {
+   "estado": "coincide",
+   "ultima_reforma": "2016-12-28",
+   "congreso": "2016-12-28"
+  },
+  "yucatan_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-26"
+  },
+  "yucatan_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-03"
+  },
+  "yucatan_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-05"
+  },
+  "yucatan_ley_de_condominio": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-04-17",
+   "congreso": "2025-04-17"
+  },
+  "yucatan_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-31"
+  },
+  "yucatan_ley_de_hacienda_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2020-06-24",
+   "congreso": "2020-06-24"
+  },
+  "yucatan_ley_de_movilidad": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-12-31",
+   "congreso": "2025-12-31"
+  },
+  "yucatan_ley_de_transito": {
+   "estado": "coincide",
+   "ultima_reforma": "2019-12-13",
+   "congreso": "2019-12-13"
+  },
+  "yucatan_ley_de_transparencia": {
+   "estado": "coincide",
+   "ultima_reforma": "2025-08-28",
+   "congreso": "2025-08-28"
+  },
+  "yucatan_ley_municipal": {
+   "estado": "coincide",
+   "ultima_reforma": "2026-07-28",
+   "congreso": "2026-07-28"
+  },
+  "zacatecas_codigo_civil": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-18"
+  },
+  "zacatecas_codigo_de_procedimientos_civiles": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2018-02-21"
+  },
+  "zacatecas_codigo_familiar": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-08-22"
+  },
+  "zacatecas_codigo_fiscal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2025-12-31"
+  },
+  "zacatecas_codigo_penal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-09-16"
+  },
+  "zacatecas_constitucion": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-11-28"
+  },
+  "zacatecas_ley_de_hacienda": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-08-22"
+  },
+  "zacatecas_ley_de_hacienda_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2014-12-03"
+  },
+  "zacatecas_ley_de_transparencia": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-07-18"
+  },
+  "zacatecas_ley_de_transporte": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-09-30"
+  },
+  "zacatecas_ley_organica_municipal": {
+   "estado": "sin_confirmar",
+   "ultima_reforma": "2026-10-31"
+  }
+ }
+}

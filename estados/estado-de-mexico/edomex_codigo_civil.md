@@ -10,6 +10,9 @@ articles: 2377
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=25221&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-11-18'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2026-11-09'
 ---
 
 # Código Civil del Estado de México

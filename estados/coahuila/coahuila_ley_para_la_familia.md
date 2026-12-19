@@ -10,6 +10,9 @@ articles: 655
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=110810&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2024-01-30'
 ---
 
 # Ley para la Familia de Coahuila de Zaragoza

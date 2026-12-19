@@ -10,6 +10,9 @@ articles: 69
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=77618&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2021-11-12'
 ---
 
 # Ley de Propiedad en Condominio de Inmuebles del Estado de Quintana Roo

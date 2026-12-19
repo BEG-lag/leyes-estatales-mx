@@ -10,6 +10,9 @@ articles: 264
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=101763&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2025-08-27'
 ---
 
 # Ley de Movilidad de la Ciudad de México

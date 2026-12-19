@@ -10,6 +10,10 @@ articles: 1022
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=4706&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2018-05-31'
+superseded_by: CNPCF
 ---
 
 # Código de Procedimientos Civiles para el Estado de Durango

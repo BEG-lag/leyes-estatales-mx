@@ -10,6 +10,10 @@ articles: 1222
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=15070&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2019-10-18'
+superseded_by: CNPCF
 ---
 
 # Código Procesal Civil para el Estado de Coahuila de Zaragoza

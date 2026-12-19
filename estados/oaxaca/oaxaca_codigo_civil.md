@@ -10,6 +10,9 @@ articles: 2983
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6907&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
+audit: atrasado
+audit_date: '2026-12-19'
+congress_last_reform: '2026-09-05'
 ---
 
 # Código Civil para el Estado de Oaxaca

@@ -10,6 +10,8 @@ articles: 266
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7448&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-13'
+audit: sin_confirmar
+audit_date: '2026-12-19'
 ---
 
 # Código Fiscal del Estado de Nuevo León

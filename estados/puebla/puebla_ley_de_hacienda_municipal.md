@@ -10,6 +10,8 @@ articles: 115
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=23383&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
+audit: sin_confirmar
+audit_date: '2026-12-19'
 ---
 
 # Ley de Hacienda Municipal del Estado Libre y Soberano de Puebla

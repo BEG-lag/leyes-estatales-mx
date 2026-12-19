@@ -10,6 +10,8 @@ articles: 2962
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=9901&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
+audit: sin_confirmar
+audit_date: '2026-12-19'
 ---
 
 # Código Civil para el Estado de Sinaloa

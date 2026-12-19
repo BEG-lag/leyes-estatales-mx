@@ -10,6 +10,9 @@ articles: 91
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=96941&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2022-11-20'
 ---
 
 # Ley de Condominios del Estado de Durango

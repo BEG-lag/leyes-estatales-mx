@@ -10,6 +10,8 @@ articles: 166
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=188956&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
+audit: sin_confirmar
+audit_date: '2026-12-19'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Michoacán de Ocampo

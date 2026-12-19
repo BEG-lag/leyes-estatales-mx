@@ -10,6 +10,9 @@ articles: 281
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=11897&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
+audit: atrasado
+audit_date: '2026-12-19'
+congress_last_reform: '2026-12-16'
 ---
 
 # Código Fiscal del Estado de Quintana Roo

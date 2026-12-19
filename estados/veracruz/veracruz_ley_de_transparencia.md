@@ -10,6 +10,9 @@ articles: 169
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=180668&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
+audit: atrasado
+audit_date: '2026-12-19'
+congress_last_reform: '2026-11-24'
 ---
 
 # Ley Número 250 de Transparencia y Acceso a la Información Pública del Estado de Veracruz de Ignacio de la Llave

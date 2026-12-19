@@ -10,6 +10,9 @@ articles: 39
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=84489&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
+audit: coincide
+audit_date: '2026-12-19'
+congress_last_reform: '2023-12-08'
 ---
 
 # Ley de la Familia para el Estado de Baja California
