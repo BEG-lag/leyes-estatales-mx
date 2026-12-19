@@ -1,0 +1,7981 @@
+---
+title: Código Penal para el Estado Libre y Soberano de Jalisco
+abbreviation: CP Jalisco
+slug: jalisco_codigo_penal
+kind: codigo
+jurisdiction: Jalisco
+published: '1982-09-02'
+last_reform: '2026-10-30'
+articles: 409
+source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5757&tPub=1
+publisher: Suprema Corte de Justicia de la Nación
+captured: '2026-11-18'
+---
+
+# Código Penal para el Estado Libre y Soberano de Jalisco
+
+## Libro PRIMERO · DE LA PARTE GENERAL N. DE E. EL DECRETO NÚMERO 24986/LX/14, PUBLICADO EN EL P.O. 27 DE SEPTIEMBRE DE 2014, MODIFICÓ DE FORMA SUSTANCIAL LA ESTRUCTURA Y CONTENIDO DEL PRESENTE LIBRO.
+
+### Título PRIMERO · DISPOSICIONES PRELIMINARES
+
+#### Capítulo I · De los Principios y Garantías Penales
+
+###### Artículo 1º.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+A nadie se le impondrá pena o medida de seguridad, sino por la realización de una acción u omisión expresamente prevista como delito en una ley vigente al tiempo de su realización, siempre y cuando concurran los presupuestos que para cada una de ellas señale la ley y la pena o la medida de seguridad se encuentren igualmente establecidas en ésta.
+
+###### Artículo 2º.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+No podrá imponerse pena o medida de seguridad, si no se acredita la existencia de los elementos del tipo penal del delito de que se trate. Queda prohibida la aplicación retroactiva, analógica o por mayoría de razón, de la ley penal en perjuicio de persona alguna.
+
+La ley penal sólo tendrá efecto retroactivo si favorece al imputado, cualquiera que sea la etapa del procedimiento, incluyendo la ejecución de la sanción. En caso de duda, se aplicará la ley más favorable.
+
+###### Artículo 3º.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Para que la acción o la omisión sean penalmente relevantes, deben realizarse en forma dolosa o culposa. La sola causación del resultado no podrá fundamentar, por sí sola, la responsabilidad penal.
+
+Para que la acción o la omisión sean consideradas delictivas, se requiere que lesionen o pongan en peligro, sin causa justa, al bien jurídico tutelado por la ley penal o leyes especiales.
+
+Cuando se cometa un delito no previsto en este Código, pero sí en otra ley especial, se aplicará ésta, observando las disposiciones conducentes de este Código.
+
+###### Artículo 4º.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+No podrá aplicarse pena alguna, si la acción o la omisión no han sido realizadas culpablemente. Igualmente se requerirá la demostración de la culpabilidad del sujeto para la aplicación de una medida de seguridad a imputables, si ésta se impone accesoriamente a la pena, y su duración estará en relación directa con el grado de aquélla.
+
+Para la imposición de medidas de seguridad y en caso de inimputables, será necesaria la existencia, al menos, de un hecho típico y antijurídico, siempre que de acuerdo con las condiciones personales del autor, hubiera necesidad de su aplicación en atención a los fines de prevención del delito que con aquéllas pudieran alcanzarse.
+
+Toda pena y medida de seguridad deberán ser proporcionales al delito que sancione, al grado de culpabilidad del sujeto y al bien jurídico afectado.
+
+La sanción que se aplique por la comisión de un delito no trascenderá de la persona y bienes de los que intervengan en aquél.
+
+###### Artículo 5º.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Las consecuencias jurídicas del delito solo podrán imponerse por resolución de autoridad judicial.
+
+Las disposiciones establecidas en este Código se aplicarán respetando los derechos humanos, fundamentales y garantías de las personas establecidas en la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales en materia de derechos humanos del que el Estado Mexicano sea parte, la Constitución Política del Estado de Jalisco, y toda normatividad que derive de ellos.
+
+###### Artículo 6º.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Las disposiciones establecidas en este Código se aplicarán respetando la dignidad humana de las personas, sin establecerse diferencia alguna por razón de origen étnico, idioma, nacionalidad, género, edad, discapacidad, condición social, condiciones de salud, credo o religión, opiniones, preferencias sexuales, estado civil, cualesquiera otra circunstancia de análoga naturaleza u otros universalmente reconocidos como inaceptables con arreglo al derecho internacional.
+
+###### Artículo 7º.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Toda persona será tratada como ser humano sujeto de derechos y no como objeto, respetando su dignidad, seguridad e integridad física, psíquica y moral.
+
+En caso de que disposiciones normativas aplicables sean contradictorias, o que de su interpretación o de una norma deriven diversos significados, deberá escogerse aquel que beneficie más a la protección y garantía de los derechos fundamentales en favor del acusado. En el supuesto de que se encuentren enfrentados derechos de diversas personas, deberá observarse, además, las reglas de ponderación, necesidad y proporcionalidad para equilibrar los derechos en la medida de lo posible.
+
+#### Capítulo II · De la aplicación territorial del Código
+
+###### Artículo 8º.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Este Código se aplicará a los hechos delictivos cometidos en el Estado de Jalisco que sean de la competencia de sus tribunales.
+
+Asimismo, se aplicará a los delitos que se inicien, preparen o cometan fuera del Estado, cuando produzcan o se pretenda que tengan efectos en el territorio de Jalisco y siempre que no se haya sentenciado definitivamente por ellos al responsable en cualquier otro lugar.
+
+Los delitos continuados y los permanentes iniciados fuera del Estado y que se sigan cometiendo en éste, se perseguirán con arreglo a lo dispuesto por las leyes de la entidad.
+
+#### Capítulo III · De la aplicación temporal del Código
+
+###### Artículo 9º.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Es aplicable la ley penal vigente en el momento de la realización del hecho punible.
+
+Cuando entre la comisión del delito y la extinción de la pena o medida de seguridad correspondiente, entrare en vigor otra ley aplicable al caso, se estará a lo dispuesto en la ley más favorable al imputado, acusado o sentenciado, con excepción de los delitos permanentes y continuados. La autoridad que esté conociendo o haya conocido del procedimiento penal, aplicará de oficio la ley más favorable.
+
+Si después de cometido el hecho constitutivo del delito y antes de que se dicte la sentencia que deba pronunciarse o ésta se haya dictado y no haya causado ejecutoria entrare en vigor una o más leyes que disminuyan la pena o la sustituyan por otra que sea menos grave, se aplicará la nueva ley.
+
+Si una nueva ley deja de considerar una conducta como delito, se sobreseerán los procedimientos y cesarán los efectos de las sentencias, en sus respectivos casos, con excepción de lo relativo a la reparación del daño. En caso de haberse cubierto la reparación del daño no habrá lugar a solicitar la devolución de la misma.
+
+#### Capítulo IV · De la aplicación personal del Código
+
+###### Artículo 10º.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Este Código se aplicará a las personas físicas y jurídicas, sean nacionales o extranjeras, con las excepciones que se establezcan en las leyes especiales.
+
+La conducta antisocial de los menores en conflicto con la ley, se regirá de acuerdo con lo establecido por la Ley de Justicia para Adolescentes del Estado de Jalisco.
+
+#### Capítulo V · Concurso aparente de normas
+
+###### Artículo 11.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Cuando una misma materia aparezca regulada por diversas disposiciones que resulten incompatibles entre sí, se estará a lo siguiente:
+
+La de mayor protección al bien jurídico absorberá a la de menor alcance;
+
+La especial prevalecerá sobre la general; o
+
+La principal excluirá a la subsidiaria.
+
+### Título SEGUNDO · DE LOS DELITOS Y LA RESPONSABILIDAD PENAL
+
+#### Capítulo I · Reglas Generales sobre Delitos y Responsabilidades de los Partícipes
+
+###### Artículo 12.
+
+*REFORMADO, P.O. 29 DE JULIO DE 2023*
+
+Delito es el acto u omisión que concuerda exactamente con la conducta que, como tal, se menciona expresamente en este Código, en las leyes generales o en las leyes especiales.
+
+###### Artículo 13.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Para que puedan aplicarse legalmente las penas y medidas de seguridad previstas en cada una de las figuras típicas reguladas en este Código debe acreditarse en cada hecho punible, para la configuración del delito, la existencia de los siguientes elementos:
+
+La conducta;
+
+La tipicidad;
+
+La antijuridicidad; y
+
+La culpabilidad.
+
+Tratándose de sujetos declarados inimputables, para que se les pueda aplicar la correspondiente medida de seguridad, bastará la acreditación de los elementos descritos en las fracciones I, II y III del presente artículo.
+
+###### Artículo 14.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Los delitos pueden ser:
+
+Dolosos, cuando el agente quiere que se produzca total o parcialmente el resultado o cuando actúa, o deja de hacerlo, pese al conocimiento de la posibilidad de que ocurra otro resultado cualquiera de orden antijurídico; o
+
+Culposos, cuando se comete sin dolo, pero por imprudencia o negligencia
+
+Son delitos graves para los efectos de lo previsto en la Constitución Política de los Estados Unidos Mexicanos, aquellos que afecten de manera importante los valores fundamentales de la sociedad, con acciones u omisiones que generan mayor riesgo o con resultados de mayor peligro para la persona, bienes y familia del ofendido.
+
+###### Artículo 15.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El delito es instantáneo cuando su consumación se agota en el preciso momento en que se realizan todos sus elementos constitutivos; es permanente cuando después de consumado sigue produciendo efectos; y es continuado cuando el hecho que lo constituye implica una pluralidad de acciones u omisiones de la misma naturaleza, procedentes de idéntica intención del sujeto, que violan el mismo precepto legal, en perjuicio del mismo ofendido.
+
+###### Artículo 16.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El delito doloso seguirá operando aunque el acusado pruebe:
+
+Que se propuso ofender a otra persona distinta del pasivo, si en cualquier forma causó daño tipificado como delito por este Código;
+
+Que quiso causar un daño menor del que resultó, si éste fue consecuencia necesaria del hecho u omisión en que consistió el delito;
+
+Que creía que la ley era injusta o moralmente lícito violarla; o
+
+Que creía que era legítimo el fin que se propuso.
+
+###### Artículo 17.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La responsabilidad penal no debe pasar de la persona o bienes de los autores o partícipes, estando prohibidas las penas trascendentales.
+
+Los autores o partícipes del delito responderán cada uno en la medida de su propia culpabilidad.
+
+Los instigadores serán responsables únicamente de los actos de instigación cuando se tenga el dominio del hecho, pero no de los demás que ejecute el instigado, a no ser que éstos fueran racionalmente previsibles o consecuencia inmediata y necesaria del acto instigado.
+
+#### Capítulo II · De la Tentativa
+
+###### Artículo 18.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La tentativa es punible cuando, usando medios eficaces e idóneos, se ejecutan hechos encaminados directa e inmediatamente a la realización de un delito, si éste no se consuma por causas ajenas a la voluntad del agente.
+
+Si el sujeto desiste espontáneamente de la ejecución o impide la consumación del delito, no se impondrá pena o medida de seguridad alguna por lo que a éste se refiere.
+
+#### Capítulo III · De las Personas Responsables de los Delitos
+
+###### Artículo 19.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Son autores o partícipes del delito:
+
+Los que acuerden o preparen su realización;
+
+Los que lo realicen por sí;
+
+Los que lo realicen conjuntamente;
+
+Los que lo lleven a cabo sirviéndose de otro;
+
+Los que induzcan dolosamente a otro a cometerlo;
+
+Los que dolosamente, con conocimiento del delito, presten auxilio a otro para su comisión;
+
+Los que con posteridad a su ejecución auxilien al sujeto activo, en cumplimiento de una promesa anterior al delito; y
+
+Los que sin acuerdo previo, intervengan con otros en su comisión, cuando no se pueda precisar el resultado que cada quien produjo.
+
+Los autores o partícipes a que se refiere el presente artículo responderán cada uno en la medida de su propia culpabilidad.
+
+###### Artículo 20.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Si varios sujetos activos toman parte en la realización de un delito determinado y alguno de ellos comete un delito distinto, sin previo acuerdo con los demás, todos serán responsables de la comisión del nuevo delito, salvo que concurran los requisitos siguientes:
+
+Que el nuevo delito no sirva de medio adecuado para cometer el principal;
+
+Que aquél no sea consecuencia necesaria o natural de éste o de los medios concertados;
+
+Que no hayan sabido antes que se iba a cometer el nuevo delito; y
+
+Que no hayan estado presentes en la ejecución del nuevo delito, o que, habiéndolo estado, hayan hecho cuanto estaba de su parte para impedirlo.
+
+###### Artículo 21.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Sin perjuicio de la responsabilidad en que hubieren incurrido las personas físicas, miembros o representantes de una persona jurídica, con excepción de las instituciones estatales, las personas jurídicas también serán penalmente responsables según sea la clasificación jurídica que se les atribuya, la forma de intervención y la naturaleza dolosa o culposa por la conducta, cuando se cometa un hecho delictivo con los medios que para tal objeto le haya proporcionado la persona jurídica a la persona física o sus representantes, de modo que resulte cometido a nombre, bajo el amparo o en beneficio de aquélla, cuando se haya determinado, que además existió inobservancia del debido control en su organización.
+
+A las personas jurídicas podrán imponérseles alguna o varias consecuencias jurídicas cuando hayan intervenido en la comisión de los siguientes delitos:
+
+Desobediencia o resistencia de particulares previsto en los artículo (sic) 128 y 129;
+
+Oposición a que se ejecute alguna obra o trabajo público previsto en el artículo 131;
+
+Ultrajes a la moral o a las buenas costumbres e incitación a la prostitución previsto en el artículo 135;
+
+Lenocinio previsto en el artículo 139;
+
+Corrupción de menores previsto en el artículo 142-A y 142-B;
+
+Prostitución infantil previsto en los artículos 142-F y 142-G;
+
+Revelación de secretos previsto en el artículo 143;
+
+Obtención ilícita de información electrónica previsto en el artículo 143-Bis;
+
+Utilización ilícita de información confidencial previsto en el artículo 143-Ter;
+
+*ADICIONADA, P.O. 11 DE MAYO DE 2019*
+
+Delitos por hechos de corrupción previstos en el Título Séptimo de este Código.
+
+Falsificación de documentos expedidos por los Poderes del Estado, Organismos Autónomos, Ayuntamientos o de los documentos de crédito previsto en el artículo 162;
+
+Falsificación y uso indebido de sellos, marcas, llaves y troqueles previsto en el artículo 163;
+
+Fraude previsto en los artículos 250 al 252;
+
+Delitos contra el desarrollo urbano previsto en los artículos 253 y 253 Ter;
+
+Administración fraudulenta previsto en el artículo (sic) 254-Bis y 254-Ter;
+
+Delitos relacionados con la capacidad pecuniaria de las personas sujetas a concurso de acreedores previsto en el artículo 255;
+
+*REFORMADA [N. DE E. REPUBLICADA], P.O. 9 DE SEPTIEMBRE DE 2021*
+
+Adquisición ilegítima de bienes materia de un delito o una infracción penal previsto en el artículo 265;
+
+*REFORMADA, P.O. 9 DE SEPTIEMBRE DE 2021*
+
+Defraudación fiscal previsto en los artículos 286 al 288;
+
+*REFORMADA, P.O. 9 DE SEPTIEMBRE DE 2021*
+
+Delitos contra el ambiente previstos en los artículos 289 al 297; y
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 9 DE SEPTIEMBRE DE 2021*
+
+Delitos de Operaciones con Recursos de Procedencia Ilícita previstos en los artículos 310 y 311.
+
+#### Capítulo IV · De las Causas Excluyentes de Responsabilidad
+
+###### Artículo 22.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Excluyen de responsabilidad penal las siguientes:
+
+Causas de ausencia de conducta: cuando el hecho se realice sin la intervención de la voluntad del agente;
+
+Causas de inimputabilidad, que son:
+
+La demencia u otro trastorno mental permanente del infractor;
+
+Encontrarse el activo, al ejecutar el hecho o incurrir en la omisión, bajo la influencia de un trastorno transitorio y grave de la personalidad, producido en forma accidental e involuntaria;
+
+La sordomudez, ceguera de nacimiento o sobrevenida antes de los cinco años de edad, cuando el sujeto carezca totalmente de instrucción, si esto lo privó de los conocimientos indispensables, de orden ético o moral, que le permitan distinguir el bien del mal; y
+
+El miedo grave, cuando éste ofusque el entendimiento de tal manera, que el activo pierda su voluntad de actuar y obre, por ende, sin discernimiento.
+
+Las circunstancias que se mencionan en los cuatro últimos incisos de esta fracción sólo obrarán como causa de inimputabilidad cuando anulen la capacidad del sujeto para comprender la ilicitud de su conducta y poderse determinar conforme a tal comprensión;
+
+Causas de inculpabilidad, que son:
+
+El temor fundado e irresistible de un mal inminente y grave en la persona del contraventor o de alguien ligado a éste por vínculos cercanos de parentesco o por lazos de amor o de estrecha amistad;
+
+Ejecutar un hecho que no es delictuoso, sino por circunstancias del ofendido, si el ejecutor las ignoraba inculpablemente al tiempo de obrar;
+
+Causar un daño por mero accidente, sin dolo ni culpa, ejecutando un hecho lícito;
+
+El error de hecho, esencial e invencible;
+
+El error de derecho, ya sea porque el sujeto desconozca la existencia de la ley o el alcance de la misma, o porque crea que está justificada su conducta;
+
+Obedecer a un superior legítimo en el orden jerárquico, cuando su orden no constituya notoriamente un delito; y
+
+Causas de justificación, que son:
+
+Obrar en cumplimiento de un deber o en el ejercicio de un derecho consignado en la ley;
+
+Contravenir lo dispuesto en la Ley Penal, por un impedimento legítimo o insuperable;
+
+El estado de necesidad, cuando exista la urgencia de salvar bienes jurídicos propios o ajenos en un peligro real, grave e inminente, siempre que no exista otro medio producible y menos perjudicial;
+
+Ocultar al responsable de un delito o los efectos, instrumentos del mismo, cuando no se hiciere por interés bastardo, siempre que se trate de los ascendientes y descendientes consanguíneos, afines o adoptivos, del cónyuge, concubina o concubinario o parientes colaterales por consanguinidad hasta el cuarto grado, o por afinidad hasta el segundo y los que estén ligados con el sujeto activo por amor, respeto, gratitud o estrecha amistad; y
+
+La legítima defensa de la persona, honor, derechos o bienes del activo; así como de la persona, honor, derechos o bienes de otro; entendiéndose que se encuentra en tal hipótesis quien rechace una agresión actual, real, violenta e ilegítima que genere un peligro inminente.
+
+No operará tal excluyente, si el activo provocó dolosa, suficiente e inmediata la agresión o la previó o pudo evitarla fácilmente por otros medios. Operará parcialmente dicha excluyente, si no hubo necesidad racional del medio empleado en la defensa o si el daño que iba a causar el agresor era fácilmente reparable por otro medio o era notoriamente de poca importancia, comparado con el que causó la defensa.
+
+Se presumirá que actúa en legítima defensa quien rechace y dañe a un intruso que realice un escalamiento o fractura de las cercas, paredes o entradas de su casa o departamento habitado o de sus dependencias interiores, y que exista la presunción evidente de cometer una agresión o la comisión de un delito, o revele la posibilidad de penetrar al inmueble o causar daño. La misma presunción favorecerá al que dañe a un intruso que encontrare en la habitación propia o familiar, o de aquella persona a quien tenga obligación de defender, o en lugar donde se encuentren sus bienes propios o ajenos que deba cuidar, siempre que la presencia del extraño ocurra en circunstancias que revelen la posibilidad de una agresión por el intruso. El Ministerio Público en la investigación resolverá de oficio si opera o no la legítima defensa.
+
+En el caso de exceso en la legítima defensa que se menciona en este artículo, se aplicará al infractor la pena de tres días a ocho años de prisión.
+
+Las causas que se mencionan en el presente artículo se harán valer de oficio o a petición de parte.
+
+#### Capítulo V · Del Concurso de Delitos
+
+###### Artículo 23.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Existe concurso real o material, cuando una misma persona comete varios delitos ejecutados en actos distintos, si no se ha pronunciado antes sentencia irrevocable y la acción para perseguirlos no está prescrita. No hay concurso cuando se trate de los delitos continuados o de los permanentes.
+
+Hay concurso ideal o formal cuando, con un solo acto u omisión, se violan varias disposiciones penales.
+
+#### Capítulo VI · De la Reincidencia y Habitualidad
+
+###### Artículo 24.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Hay reincidencia siempre que el condenado por sentencia ejecutoria dictada por cualquier tribunal de la República o del extranjero, cometa un nuevo delito, si no ha transcurrido, desde el cumplimiento de la condena o desde el indulto de la misma, un término igual al de la prescripción de la pena, salvo las excepciones fijadas en la ley.
+
+La condena sufrida en el extranjero se tendrá en cuenta si proviniere de un delito que tenga este carácter en este Código o leyes especiales.
+
+###### Artículo 25.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Será considerado como delincuente habitual al reincidente que comete un nuevo hecho delictuoso del mismo tipo que el anterior por el que haya sido sentenciado.
+
+###### Artículo 26.
+
+(F. DE E., P.O. 11 DE OCTUBRE DE 2016)
+
+En las prevenciones de los artículos anteriores, se comprenden los casos en que una o las dos condenas anteriores hayan sido por tentativa.
+
+### Título TERCERO · DE LA PRISIÓN PREVENTIVA
+
+#### Capítulo UNICO · Capítulo UNICO
+
+###### Artículo 27.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La prisión preventiva será de carácter excepcional y se sujetará a las disposiciones de este artículo y al Código Nacional de Procedimientos Penales.
+
+El Ministerio Público sólo podrá solicitar al Juez de control la prisión preventiva o el resguardo domiciliario cuando otras medidas cautelares no sean suficientes para garantizar la comparecencia del imputado en el juicio, el desarrollo de la investigación, la protección de la víctima, de los testigos o de la comunidad, así como cuando el imputado esté siendo procesado o haya sido sentenciado previamente por la comisión de un delito doloso, siempre y cuando la causa diversa no sea acumulable o conexa en los términos del Código Nacional de Procedimientos Penales.
+
+En el supuesto de que el imputado esté siendo procesado por otro delito distinto de aquel en el que se solicite la prisión preventiva, deberá analizarse si ambos procesos son susceptibles de acumulación, en cuyo caso la existencia de proceso previo no dará lugar por sí sola a la procedencia de la prisión preventiva.
+
+El Juez de control, en el ámbito de su competencia, ordenará la prisión preventiva oficiosamente en los casos de homicidio doloso, violación, secuestro, trata de personas, delitos cometidos con medios violentos como armas y explosivos, así como delitos graves en contra del libre desarrollo de la personalidad y de la salud.
+
+Se consideran delitos que ameritan prisión preventiva oficiosa, los señalados en este Código, que son los siguientes:
+
+Lenocinio, artículo 139;
+
+Corrupción de menores, artículo 142-A, en sus dos últimos párrafos;
+
+(DEROGADA, P.O. 25 DE JULIO DE 2017)
+
+Prostitución infantil artículos 142-F fracción I y 142-G;
+
+(DEROGADA, P.O. 25 DE JULIO DE 2017)
+
+*REFORMADA, P.O. 25 DE JULIO DE 2017*
+
+Abuso sexual infantil, artículos 142-L, 142-M y 142-Ñ;
+
+Desaparición forzada de personas, artículos 154-A, 154-B, 154-D y 154-E;
+
+*REFORMADA, P.O. 25 DE ABRIL DE 2015*
+
+Tortura, artículos 154-H y 154-I;
+
+*REFORMADA, P.O. 25 DE ABRIL DE 2015*
+
+Violación, artículo 175;
+
+(DEROGADA, P.O. 25 DE JULIO DE 2017)
+
+*REFORMADA, P.O. 25 DE JULIO DE 2017*
+
+Robo de infante, artículo 179, párrafo sexto;
+
+*REFORMADA, P.O. 25 DE ABRIL DE 2015*
+
+Tráfico de menores, artículo 179 bis, párrafos primero y quinto;
+
+*REFORMADA, P.O. 25 DE ABRIL DE 2015*
+
+Homicidio, artículos 213, 217 y 219;
+
+*REFORMADA, P.O. 25 DE ABRIL DE 2015*
+
+Parricidio, artículo 223;
+
+(DEROGADA, P.O. 25 DE JULIO DE 2017)
+
+*REFORMADA, P.O. 25 DE JULIO DE 2017*
+
+Aborto, artículo 228, párrafos segundo, tercero y cuarto;
+
+*REFORMADA, P.O. 25 DE JULIO DE 2017*
+
+Feminicidio, artículo 232-Bis.; y
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 25 DE JULIO DE 2017*
+
+Trata de personas, en los términos de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos y de la Ley Estatal para Prevenir, Combatir y Erradicar la Trata de Personas;
+
+El juez no impondrá la prisión preventiva oficiosa y la sustituirá por otra medida cautelar, únicamente cuando lo solicite el Ministerio Público por no resultar proporcional para garantizar la comparecencia del imputado en el proceso, el desarrollo de la investigación, la protección de la víctima y de los testigos o de la comunidad. Dicha solicitud deberá contar con la autorización del titular de la Fiscalía General o el funcionario en el que delegue esa facultad.
+
+### Título SEGUNDO · (SIC)
+
+#### Capítulo I · Disposiciones Generales
+
+###### Artículo 28.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Las sanciones y medidas de seguridad son:
+
+Prisión y trabajo en prisión;
+
+Confinamiento;
+
+Prohibición de ir a lugar determinado o de residir en él;
+
+Reparación del daño;
+
+Multa;
+
+Decomiso o destrucción de cosas peligrosas o nocivas;
+
+Decomiso de los instrumentos y del producto del delito;
+
+Amonestación;
+
+Apercibimiento;
+
+Caución de no ofender;
+
+Suspensión de derechos, oficio o profesión;
+
+Inhabilitación temporal para manejar vehículos, motores o maquinaria;
+
+*REFORMADA, P.O. 25 DE SEPTIEMBRE DE 2018*
+
+Suspensión, destitución e inhabilitación de funciones, cargos o empleos públicos;
+
+Publicación especial de sentencia;
+
+Internamiento o tratamiento en libertad de inimputables y de quienes tengan el hábito o la necesidad de consumir estupefacientes o psicotrópicos;
+
+Vigilancia de la autoridad;
+
+Trabajo en libertad en beneficio de la comunidad;
+
+Trabajo obligatorio para la reparación del daño;
+
+Pérdida definitiva de la patria potestad, tutela o custodia;
+
+Tratamiento psicoterapéutico integral;
+
+Suspensión, disolución, prohibición, remoción e intervención, tratándose de personas jurídicas; y
+
+Las demás que fijen las leyes.
+
+#### Capítulo II · De la Prisión
+
+###### Artículo 29.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La prisión consiste en la privación de la libertad personal, con la posibilidad de imposición de trabajo y estudio obligatorios, y se ejecutará en los establecimientos y con las modalidades que al efecto señale el presente Código y la ley general en materia de ejecución de penas y medidas de seguridad, o en los convenios celebrados con la federación u otras entidades federativas.
+
+*REFORMADO, P.O. 4 DE ABRIL DE 2017*
+
+La prisión podrá durar de tres días a setenta años. En toda pena de prisión que se imponga en una sentencia, se computará el tiempo de la detención.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 2 DE JUNIO DE 2026*
+
+Tratándose del delito de femicidio, cuando la víctima sea mujer menor de edad, embarazada, o mujer con discapacidad, la pena podrá aumentarse hasta en un tercio del máximo previsto para dicho delito.
+
+El trabajo en prisión consiste en la prestación de servicios remunerados, en el centro penitenciario, cuando existan las condiciones necesarias para ello y en los términos de la legislación aplicable.
+
+###### Artículo 30.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La pena de prisión produce la suspensión de los derechos políticos, así como los de tutela, curatela, apoderado, defensor, albacea, perito, depositario, interventor, síndico o representante de ausentes, y dejará de surtir sus efectos al momento en que la autoridad ejecutora dé por cumplida la referida pena de prisión, sea por compurgación total o por obtención de beneficios, y se informará de ello, mediante oficio, a las autoridades que hayan tenido conocimiento de tal situación.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 8 DE ABRIL DE 2017*
+
+Inmediatamente después de dictar auto de libertad, el juez informará del hecho a los titulares de la Fiscalía General, del Instituto Jalisciense de Ciencias Forenses y demás autoridades que corresponda, con la finalidad de restituir los derechos suspendidos en los términos del párrafo anterior y cancelar el registro para efectos de la emisión de la constancia de antecedentes penales.
+
+*DEROGADO TERCER PÁRRAFO, P.O. 2 DE ABRIL DE 2020*
+
+###### Artículo 30 bis.
+
+*REFORMADO, P.O. 2 DE ABRIL DE 2020*
+
+La constancia relativa a los antecedentes penales se expedirá únicamente en los supuestos que establece la Ley Nacional de Ejecución Penal en su artículo 27 fracción IV.
+
+Dicha constancia será una compulsa de la ficha signalética.
+
+###### Artículo 31.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Los imputados sujetos a prisión preventiva, los sentenciados por delitos contra la seguridad interior del Estado, así como los cometidos por servidores públicos, serán recluidos en establecimientos o departamentos especiales.
+
+#### Capítulo III · Del Confinamiento
+
+###### Artículo 32.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El confinamiento consiste en la obligación de residir en determinado lugar y no salir de él. La autoridad judicial hará la designación del lugar, conciliando las exigencias de la tranquilidad pública, con la salud y las necesidades del sentenciado.
+
+Esta pena sólo procederá en los delitos contra la seguridad interior del Estado.
+
+#### Capítulo IV · De la Prohibición de ir a Lugar Determinado o de Residir en él
+
+###### Artículo 33.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La prohibición de ir a lugar determinado, o de residir en él, sólo podrá aplicarse cuando exista peligro para la integridad física o moral de las víctimas de la comisión de un delito intencional.
+
+La prohibición no podrá exceder de cinco años, salvo lo establecido en las leyes especiales.
+
+#### Capítulo V · De la Reparación del Daño
+
+###### Artículo 34.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La víctima o el ofendido por algún delito tienen derecho a que se les satisfaga la reparación del daño, en los casos que ésta proceda. Dicha reparación, que debe ser hecha por el imputado o sentenciado, tiene el carácter de pena pública, y se resolverá de conformidad con el Código Nacional de Procedimientos Penales.
+
+*REFORMADO, P.O. 18 DE JUNIO DE 2026*
+
+Cuando la misma reparación debe exigirse a terceros, tendrá el carácter de responsabilidad civil, debiendo tramitarse en la forma y términos que prescribe el Código Nacional de Procedimientos Civiles y Familiares.
+
+#### Capítulo VI · De la Multa
+
+###### Artículo 35.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014) (F. DE E., P.O. 11 DE OCTUBRE DE 2016*
+
+La multa que se impusiere como sanción es independiente de la reparación del daño. La multa equivale a la percepción neta diaria del sentenciado en el momento de consumar el delito, tomando en cuenta todos sus ingresos. El límite inferior de la multa será el equivalente al valor diario de la Unidad de Medida y Actualización. Por lo que toca al delito continuado se atenderá al valor diario de la Unidad de Medida y Actualización vigente en el momento consumativo de la última conducta. Para el permanente, se considerará el valor diario de la Unidad de Medida y Actualización en vigor en el momento en que cesó la consumación.
+
+(F. DE E., P.O. 11 DE OCTUBRE DE 2016)
+
+La multa se impondrá a razón del valor diario de la Unidad de Medida y Actualización; para calcular el importe de la multa así como cualquier otra cantidad de dinero a que alude esta ley, se tendrá como base el valor diario de la Unidad de Medida y Actualización vigente en la época en que se cometió el delito.
+
+Cuando se acredite que el sentenciado no puede pagar la multa o solamente puede cubrir parte de ella, la autoridad judicial podrá sustituirla, total o parcialmente por prestación de jornadas de trabajo en favor de la comunidad; cada jornada de trabajo saldará un día multa.
+
+Este tipo de sanción se aplicará solamente cuando el tipo penal lo señale expresamente y además, en aquellos en que la multa sea consecuencia de conmutación.
+
+Cuando no sea posible o conveniente la sustitución de la multa por trabajo en favor de la comunidad, la autoridad judicial podrá decretar la libertad bajo vigilancia, cuya duración no excederá del número de días sustituido, sin que este plazo sea mayor al de la prescripción.
+
+Dado el caso de que los supuestos de los tres párrafos anteriores no se cumplan, la autoridad judicial determinará la efectividad de la multa; en este caso la misma adquirirá el carácter de crédito fiscal.
+
+Cuando varias personas cometan el delito, el juez de control o tribunal fijará la multa por cada uno de los sujetos activos, según su participación en el hecho delictuoso y sus condiciones económicas.
+
+#### Capítulo VII · Del Decomiso de los Instrumentos y del Producto del Delito
+
+###### Artículo 36.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Los instrumentos, objetos y cualquiera otra cosa con que se cometa o intente cometer un delito, así como los que sean producto de él, se decomisarán si son de uso prohibido. Los objetos de uso lícito, a que se refiere este artículo, se decomisarán al acusado, solamente cuando fuere condenado por delito doloso. Si pertenecen a terceras personas, sólo se decomisarán cuando hayan sido empleados para fines delictuosos, con conocimiento de su dueño.
+
+###### Artículo 37.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El decomiso de los instrumentos, objetos y productos del delito se hará conforme lo señala el Código Nacional de Procedimientos Penales y la ley de la materia.
+
+#### Capítulo VIII · De la Amonestación
+
+###### Artículo 38.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La amonestación consiste en la advertencia que el juez de control o tribunal hace al sentenciado, en diligencia formal, explicándole las consecuencias del delito que cometió, exhortándole a la enmienda y previniéndolo de las sanciones que se le impondrán en caso de reincidencia. La amonestación se hará en privado o públicamente, a juicio del juez de control o el tribunal.
+
+#### Capítulo IX · Del Apercibimiento y Caución de no Ofender
+
+###### Artículo 39.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El apercibimiento consiste en la conminación que el juez de control o el tribunal hace al sentenciado para que no delinca, cuando se tema con fundamento que está en disposición de cometer otro delito, por su actitud.
+
+###### Artículo 40.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Cuando el juez de control o el tribunal estimen que no es suficiente el apercibimiento, exigirán además, al sentenciado, una caución de no ofender, consistente en hipoteca, depósito o fianza por el tiempo que se le fije, para garantizar el compromiso del sentenciado de que no cometerá el delito que se proponía ni otro semejante, apercibido de que, si quebrantare su promesa, perderá la caución que debe otorgar.
+
+Si desde que causa ejecutoria la sentencia que impuso la caución transcurre un lapso de tres años sin que el sentenciado haya repetido el daño, el órgano jurisdiccional ordenará de oficio, o a solicitud de parte, la cancelación de la garantía.
+
+Si el sentenciado no puede otorgar la garantía, ésta será substituida por vigilancia de la autoridad durante un lapso que no excederá de tres años.
+
+#### Capítulo X · De la Suspensión de Derechos, Oficio o Profesión y Destitución o Suspensión de Funciones o Empleos
+
+###### Artículo 41.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La suspensión consiste en la pérdida temporal de derechos. La destitución consiste en la privación definitiva del empleo, cargo o comisión de cualquier naturaleza en el servicio público. La inhabilitación implica la incapacidad temporal para obtener y ejercer cargos, comisiones o empleos públicos.
+
+La suspensión de los derechos, oficio o profesión y las de manejar vehículos, motores, maquinaria o instrumentos, procederá en los casos expresamente señalados por este Código o leyes relativas.
+
+Lo prevenido en el párrafo anterior, se observará también para la suspensión o destitución en las funciones y en los empleos.
+
+###### Artículo 42.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La suspensión de derechos es de dos clases:
+
+La que por ministerio de la ley resulta de una sanción como consecuencia necesaria de ésta, en cuyo caso, la suspensión comienza y concluye con la sanción de que es consecuencia; y
+
+La que por sentencia formal se impone como sanción.
+
+En este caso, cuando la suspensión se imponga con sanción privativa de la libertad comenzará al terminar ésta y su duración será la señalada en la sentencia; pero si la suspensión se impone sin ir acompañada de otra sanción, empezará a contar desde que cause ejecutoria el fallo, comprendiendo todo el lapso fijado.
+
+###### Artículo 43.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La sanción de prisión por delito doloso produce la suspensión de los derechos políticos y los de tutor, curador, apoderado, albacea, cuando no sea único heredero, perito, depositario, interventor judicial, síndico o interventor en quiebra, árbitro, arbitrador o representante de ausentes. Esta suspensión empezará a contar desde que cause ejecutoria la sentencia y durará todo el tiempo de la condena.
+
+#### Capítulo XI · De la Publicación Especial de Sentencia
+
+###### Artículo 44.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La publicación especial de sentencia consiste en la inserción total o parcial de ella, en uno o dos periódicos que circulen en el Estado. El juez de control o el tribunal escogerá los periódicos y resolverá la forma en que debe hacerse la publicación.
+
+La publicación de la sentencia se hará a costa del sentenciado, del ofendido si éste lo solicitare o del Estado si el juez de control o el tribunal lo estiman necesario.
+
+El juez de control o el tribunal podrán a petición y a costa del ofendido ordenar la publicación de la sentencia en entidad federativa diferente o en algún otro periódico.
+
+La publicación de sentencia se ordenará igualmente a título de reparación y a petición del interesado, cuando éste fuere absuelto, el hecho imputado no constituyere delito o él no lo hubiere cometido.
+
+###### Artículo 45.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Si el delito por el que se impuso la publicación de sentencia, fue cometido por medio de la prensa u otro medio de comunicación, además de la publicación a que se refiere el artículo anterior, se hará también en el periódico o medio de comunicación empleado para cometer el delito, con el mismo tipo de letra, igual color de tinta, en el mismo lugar o con las mismas características utilizadas.
+
+#### Capítulo XII · Del Internamiento o Tratamiento en Libertad de Inimputables y de quienes tengan el Hábito o la Necesidad de Consumir Estupefacientes o Psicotrópicos
+
+###### Artículo 46.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+En el caso de los sujetos con imputabilidad disminuida, la autoridad judicial dispondrá de la medida de tratamiento que corresponda, en internamiento o libertad vigilada, así como las condicionantes para asegurar la defensa social, considerando la peligrosidad del sujeto y las necesidades que se planteen en el curso de su tratamiento. La autoridad judicial podrá resolver sobre la conclusión de la medida en forma condicional o definitiva.
+
+En caso de personas con desarrollo intelectual retardado o trastorno mental, la medida de seguridad tendrá carácter terapéutico en lugar adecuado para su aplicación. Queda prohibido aplicar la medida de seguridad en instituciones de reclusión preventiva o de ejecución de sanciones penales, o sus anexos.
+
+###### Artículo 47.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La autoridad competente podrá entregar al inimputable a sus familiares o a las personas que conforme a la ley tengan la obligación de hacerse cargo de él, siempre y cuando reparen el daño, se obliguen a tomar las medidas adecuadas para el tratamiento y vigilancia del inimputable y garanticen a satisfacción de la autoridad judicial, el cumplimiento de las obligaciones contraídas. Esta medida podrá revocarse cuando se deje de cumplir con las obligaciones contraídas.
+
+La duración del tratamiento para el inimputable en ningún caso excederá del máximo de la pena privativa de libertad que se aplicaría por ese mismo delito a sujetos imputables. Concluido el tiempo del tratamiento, la autoridad competente entregará al inimputable a sus familiares para que se hagan cargo de él o a las autoridades de salud o institución asistencial, para que procedan conforme a las leyes aplicables.
+
+###### Artículo 48.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El tratamiento de deshabituación o desintoxicación es el que procede cuando el sujeto haya sido sentenciado por un delito cuya comisión obedezca a la inclinación o abuso de bebidas alcohólicas, estupefacientes, psicotrópicos o sustancias que produzcan efectos similares, independientemente de otras penas que correspondan.
+
+El tratamiento de deshabituación o desintoxicación podrá cumplirse en organizaciones públicas o privadas propuestas por el sentenciado de conformidad con la ley general en materia de ejecución de penas.
+
+###### Artículo 49.
+
+*REFORMADO, P.O. 1 DE DICIEMBRE DE 2015*
+
+Al responsable del delito de violencia familiar o de un delito cometido contra una persona con quien tenga relación de parentesco, matrimonio, concubinato o análoga se le someterá a un tratamiento psicoterapéutico integral, para su reinserción.
+
+#### Capítulo XIII · De la Pérdida Definitiva de la Patria Potestad, Tutela o Custodia
+
+###### Artículo 50.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+En todos los delitos contra la seguridad y la libertad sexual, el orden de la familia, la vida e integridad corporal y contra el desarrollo de la personalidad, cuando la víctima sea un menor o una persona que no tenga capacidad de comprender el significado de las cosas o de resistir el hecho, al autor del delito se decretará también la pérdida de la patria potestad, de la custodia y de todo derecho a la sucesión de todos los bienes del ofendido y, en su caso, se le inhabilitará para ser tutor o curador.
+
+#### Capítulo XIV · Vigilancia de la autoridad
+
+###### Artículo 51.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La vigilancia de la autoridad consiste en la supervisión y orientación de la conducta del sentenciado, ejercidas por personal especializado dependiente de la autoridad competente, con la finalidad exclusiva de coadyuvar a la reinserción social del sentenciado y a la protección de la comunidad. La autoridad judicial deberá disponer esta supervisión cuando en la sentencia imponga una sanción que restrinja la libertad o derechos, sustituya la privación de libertad por otra sanción o conceda la condena condicional y en los demás casos en los que la ley disponga. Su duración no deberá exceder de la correspondiente a la pena o medida de seguridad impuesta.
+
+#### Capítulo XV · Del Trabajo Obligatorio para la Reparación del Daño
+
+###### Artículo 52.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El trabajo obligatorio como pena tiene como objeto la reparación del daño a la víctima u ofendido. Tendrá lugar como sanción sustitutiva a la privativa de libertad, cuando el sentenciado acredite que con su empleo podrá cubrir el importe decretado por la autoridad judicial, en la forma y términos establecidos en la Ley.
+
+#### Capítulo XVI · Del Trabajo en Libertad en Beneficio de la Comunidad
+
+###### Artículo 53.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El trabajo en libertad en beneficio de la comunidad consiste en la prestación de servicios no remunerados en organismos públicos, institutos educativos, de asistencia o servicio social, en organizaciones privadas, de asistencia no lucrativas, o en programas especialmente diseñados por el Titular del Ejecutivo, en los términos de la legislación y los reglamentos aplicables.
+
+Las jornadas de trabajo serán de cuatro horas cada una y se impondrán de acuerdo a las circunstancias particulares del caso, cuando esta sanción sea contemplada en el tipo penal o a petición del sentenciado por conmutación de multas.
+
+#### Capítulo XVII · De las Personas Jurídicas
+
+###### Artículo 54.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Se podrá imponer a las personas jurídicas las siguientes penas:
+
+Suspensión: consiste en la cesación de la actividad de la persona jurídica durante el tiempo que determine el juez de control o el tribunal, la cual no podrá exceder de dos años;
+
+Disolución: consiste en la conclusión definitiva de toda actividad social de la persona jurídica, además de la imposibilidad de constituir una nueva sociedad con el mismo objeto social e integrantes. La conclusión de toda actividad social se hará sin perjuicio de la realización de los actos necesarios para la disolución y liquidación total. La autoridad judicial designará en el mismo acto un liquidador que procederá a cumplir todas las obligaciones contraídas hasta entonces por la persona jurídica, inclusive las responsabilidades derivadas del delito cometido, observando las disposiciones legales sobre prelación de créditos, conforme a la naturaleza de éstos y de la entidad objeto de la liquidación;
+
+Prohibición de realizar determinados negocios u operaciones: se refiere exclusivamente a los que determine la autoridad judicial, que deberán tener relación directa con el delito cometido y podrá ser hasta por cinco años. Los administradores y el comisario de la sociedad serán responsables ante la autoridad judicial que conozca del caso, del cumplimiento de esta prohibición. Asimismo, a quien con aquella calidad incumpla con dicha prohibición, se le aplicarán las penas que establece este Código por desobediencia a un mandato de autoridad;
+
+Remoción: consiste en la sustitución de los administradores por uno designado por la autoridad judicial, durante un período máximo de tres años. Para hacer la designación, el juez de control o el tribunal podrán atender la propuesta que formulen los socios o asociados que no hubiesen tenido participación en el delito. Cuando concluye el periodo previsto para la administración sustituta, la designación de los nuevos administradores se hará en la forma ordinaria prevista por las normas aplicables a estos actos; e
+
+Intervención: consiste en la vigilancia de las funciones que realizan los órganos de representación de la persona jurídica, intervenir en su funcionamiento y ejercer las atribuciones que la ley confiere al interventor, hasta por tres años.
+
+*REFORMADA, P.O. 27 DE AGOSTO DE 2026*
+
+Inhabilitación temporal, consistente en la suspensión de derechos para participar en adquisiciones, arrendamientos, concesiones, servicios u obras públicas, de manera directa, por interpósita persona o con capital proveniente de persona o personas sancionadas.
+
+El juez de control o el tribunal tomarán las medidas pertinentes para dejar a salvo los derechos de los trabajadores y terceros frente a la persona jurídica, así como aquellos otros derechos que sean exigibles frente a otras personas, derivados de actos celebrados con la persona jurídica sancionada.
+
+### Título TERCERO · (SIC)
+
+#### Capítulo I · Reglas Generales
+
+###### Artículo 55.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Dentro de los límites fijados por la ley, los jueces y tribunales aplicarán las sanciones establecidas para cada delito, teniendo en cuenta las circunstancias exteriores de ejecución, las peculiares del sentenciado y las demás señaladas en el artículo siguiente.
+
+###### Artículo 56.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Para la aplicación de las sanciones penales se estará a lo establecido por el Código Nacional de Procedimientos Penales, y además se tendrá en cuenta:
+
+La naturaleza de la acción u omisión, los medios empleados para ejecutarla, la gravedad del daño causado y el peligro corrido;
+
+La edad, la educación, la ilustración, las costumbres y la conducta precedente del sujeto, los motivos que lo impulsaron o determinaron a delinquir y sus condiciones socioeconómicas. Cuando el procesado perteneciere a algún pueblo o comunidad indígena, se tomarán en cuenta, además, sus usos y costumbres;
+
+Las condiciones especiales en que se encontraba en el momento de la comisión del delito y los demás antecedentes o condiciones personales que estén comprobados;
+
+Los vínculos de parentesco, matrimonio, concubinato, de amistad o nacidos de otras relaciones sociales; y
+
+Las circunstancias de tiempo, lugar, modo y ocasión que demuestren la mayor o menor peligrosidad del sentenciado.
+
+El juez de control o el tribunal deberán de tomar conocimiento directo del sujeto activo, del pasivo y de las circunstancias del hecho, en la medida requerida para cada caso y, en su caso, los dictámenes periciales tendientes a conocer la personalidad del sujeto y los demás elementos conducentes.
+
+En el caso en que el sujeto activo del delito sea delincuente primario y tenga, al cometer la infracción, una edad comprendida entre los dieciocho y veinte años, o mayor de sesenta y cinco, el juez de control o el tribunal podrán disminuir en un tercio las penas que correspondan, fundando y razonando debidamente su resolución.
+
+Cuando por haber sufrido el sujeto activo consecuencias graves en su persona o su precario estado de salud, fuere notoriamente innecesaria e irracional la imposición de una pena privativa de libertad, el juez de control o el tribunal, de oficio o a petición de parte motivando su resolución, podrán prescindir de ella o sustituirla por una medida de seguridad, para lo cual se apoyarán siempre en dictámenes de peritos.
+
+*REFORMADO, P.O. 6 DE AGOSTO DE 2020*
+
+Cuando se cometa un delito en contra de algún miembro de la familia, el juez de control o el tribunal deberá imponer el tratamiento previsto por el delito de violencia familiar, independientemente de las penas relativas al delito.
+
+*REFORMADO, P.O. 6 DE AGOSTO DE 2020*
+
+En los delitos que por cuestiones de género sean cometidos en agravio de mujeres, se aumentará la pena privativa de la libertad en una tercera parte, y se impondrá a los agresores trabajo en beneficio de la comunidad y la asistencia a programas reeducativos, integrales, especializados y gratuitos, en los términos de los artículos 58 y 59 de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Jalisco.
+
+###### Artículo 57.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Además de las circunstancias señaladas en el artículo anterior, entre otras, se tomarán en consideración:
+
+Para agravar el grado de punibilidad del sentenciado, salvo cuando estén previstas en la ley como elementos o calificativas del delito de que se trate:
+
+Cometer el delito con el auxilio de otras personas. Particularmente si se trata de personas menores de edad o con discapacidad;
+
+Cometer el delito con motivo de una catástrofe pública o desgracia privada que hubiera sufrido la víctima;
+
+Haber ocasionado el delito consecuencias sociales graves o haber puesto en peligro o afectado a un grupo o sector de la población;
+
+La utilización para la comisión del delito, por parte del sentenciado, de habilidades o conocimientos obtenidos por haber pertenecido a un cuerpo de seguridad pública o privada;
+
+Para disminuir el grado de punibilidad del sentenciado, salvo cuando hayan sido consideradas como circunstancias atenuantes del delito, entre otras, se tomarán en cuenta las siguientes:
+
+Los estudios sociológicos, económicos, psicológicos y psiquiátricos que se relacionen con la conducta del acusado y el bien jurídico dañado;
+
+Haber tratado espontánea e inmediatamente después de cometido el delito, de disminuir sus consecuencias, prestar auxilio a la víctima, o reparar el daño causado;
+
+Presentarse espontáneamente a las autoridades para facilitar su enjuiciamiento, salvo que esta conducta revele cinismo;
+
+Haberse demostrado plenamente que se causó un resultado mayor al querido o aceptado;
+
+Facilitar el enjuiciamiento, reconociendo judicialmente su autoría o participación;
+
+Proporcionar datos verídicos para la identificación o localización de otros autores o partícipes del delito, siempre que esto no haya sido ya demostrado con pruebas o datos previamente recabados;
+
+Haber reparado espontáneamente el daño hasta antes de la sentencia o haber intentado repararlo en su totalidad; y
+
+Ser mayor de setenta años.
+
+###### Artículo 58.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Al individualizar las sanciones, la autoridad judicial no deberá fundar sus determinaciones sobre la base del origen étnico o nacional, género, edad, discapacidades, condición social, condiciones de salud, religión, opiniones, preferencias sexuales, estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.
+
+###### Artículo 59.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+No es imputable al acusado el aumento de gravedad proveniente de circunstancias particulares del ofendido, si las ignoraba inculpablemente al cometer el delito.
+
+###### Artículo 60.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Las circunstancias calificativas o modificativas de la sanción penal, que tienen relación con el hecho u omisión sancionados, aprovechan o perjudican a todos los que intervengan en cualquier grado en la comisión de un delito.
+
+Las circunstancias personales de alguno o algunos de los sentenciados, cuando sean elemento constitutivo, modificativo o calificativo del delito, solo perjudican a los que lo cometen con conocimiento de ellas.
+
+###### Artículo 61.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Cuando un solo hecho pueda ser considerado bajo dos figuras delictivas distintas, con sanciones diferentes, se aplicará la que corresponda al delito más grave.
+
+###### Artículo 62.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La autoridad judicial, de oficio o a petición de parte, podrá prescindir de la imposición de la pena privativa o restrictiva de la libertad o sustituirla por una menos grave o por una medida de seguridad, cuando la imposición resulte notoriamente innecesaria e irracional, en razón de que el sujeto activo:
+
+Con motivo del delito cometido, haya sufrido consecuencias graves en su persona;
+
+Presente senilidad avanzada;
+
+Padezca enfermedad grave e incurable avanzada o precario estado de salud. En estos casos, la autoridad judicial tomará en cuenta el resultado de los dictámenes médicos y asentará con precisión, en la sentencia, las razones de su determinación.
+
+Se exceptúa la reparación del daño y la sanción económica, por lo que no se podrá prescindir de su imposición; o
+
+*REFORMADA, P.O. 7 DE NOVIEMBRE DE 2020*
+
+Haya cometido el delito durante el lapso en que sufriere en su persona violencia de género producida por la víctima, que pusiere en serio peligro la integridad física del sujeto activo.
+
+#### Capítulo II · De la Aplicación de Sanciones a los Delitos Culposos
+
+###### Artículo 63.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Los delitos culposos se sancionarán con prisión de tres días a ocho años y suspensión hasta de dos años para ejercer profesión u oficio; en su caso, inhabilitación hasta por tres años, para manejar vehículos, motores, maquinaria o elementos relacionados con el trabajo, cuando el delito se haya cometido al usar alguno de esos instrumentos.
+
+Si se causare por culpa grave homicidio, en el que concurra cualquiera de las circunstancias señaladas en la fracción III del presente artículo, se aplicará la sanción de cuatro años un mes a diez años de prisión. Si se causare por culpa grave homicidio, en el que concurran dos o más de las circunstancias señaladas en las fracciones I, II, IV, V y VI de este artículo o las lesiones señaladas en las fracciones IV o V del artículo 207 de este Código, se aplicará la sanción de tres a diez años de prisión. En cualquiera de estos casos se aplicará la inhabilitación para manejar hasta por un tiempo igual al de la duración de la pena privativa de la libertad.
+
+Se considera culpa grave en los homicidios o lesiones a que se refiere el párrafo anterior, si se cometen con motivo del tránsito de vehículos, y se dé una de las siguientes circunstancias:
+
+Cuando conduzca el probable responsable, con exceso de velocidad en más de treinta kilómetros por hora del límite establecido para la zona en donde ocurra el accidente;
+
+Cuando se cometa en hospitales, o zonas de concurrencia de personas tales como escuelas en horarios de entrada o salida, centros comerciales o lugares de culto público siempre que, existan señalamientos de esta circunstancia;
+
+Cuando al sujeto activo:
+
+Se le detecten más de ciento cincuenta miligramos de alcohol por cien mililitros de sangre; o
+
+Conduzca bajo el influjo de estupefacientes o psicotrópicos de los señalados en la Ley General de Salud, cuando conforme a dictamen pericial se pruebe que esas substancias alteren la facultad para conducir; o
+
+Se niegue a proporcionar muestra de sangre o aire espirado, para realizar las pruebas de alcohol o toxicológicas;
+
+Cuando se cometa con vehículos cuya capacidad de carga sea mayor de cuatro toneladas, o más de doce plazas de pasajeros;
+
+Cuando se conduzca un vehículo en sentido contrario a la circulación señalada o invada zonas peatonales; o
+
+Cuando el inculpado ha cometido anteriormente otros delitos culposos con motivo de tránsito de vehículos y conste en sentencia ejecutoriada.
+
+En estos casos, cuando el imputado sea detenido en flagrancia el Ministerio Público podrá imponerle una medida cautelar en los términos del Código Nacional de Procedimientos Penales.
+
+Cuando se cometa el delito de homicidio o lesiones por culpa grave, en accidente de tránsito, el vehículo conducido por el imputado será asegurado por la autoridad competente hasta que se pague la reparación del daño. El pago de la reparación del daño no prejuzga sobre la responsabilidad del conductor.
+
+###### Artículo 64.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La calificación de la culpa queda al prudente arbitrio del juez de control o del tribunal, quienes deberán tomar en consideración las circunstancias generales señaladas en el artículo 56 y las especiales siguientes:
+
+La mayor o menor facilidad de prever y evitar el daño que resultó, si para evitar el daño bastaba una reflexión o atención ordinarias y conocimientos comunes en alguna ciencia, arte u oficio;
+
+Si el inculpado ha delinquido anteriormente en circunstancias semejantes;
+
+Si tuvo tiempo para obrar con la reflexión y cuidado necesarios; y
+
+Tratándose de delitos cometidos con motivo del tránsito de vehículos, del manejo de motores, maquinaria o elementos relacionados con el trabajo, el estado del equipo, vías de comunicación y condiciones de funcionamiento mecánico.
+
+###### Artículo 65.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Cuando por culpa se ocasionen daños en las cosas por cualquier valor, o bien se causen lesiones de las señaladas en las fracciones I, II y III del artículo 207 de este Código, el delito sólo se perseguirá por querella de la parte ofendida.
+
+Lo dispuesto en el párrafo que antecede no se aplicará cuando el inculpado en el momento de ocurrir el hecho, se encontrare en estado de ebriedad o bajo el influjo de estupefacientes u otras sustancias que produzcan efectos similares.
+
+#### Capítulo III · De la Sanción para la Tentativa
+
+###### Artículo 66.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Al responsable de tentativa, se le impondrá a juicio del juez de control o el tribunal, y teniendo en consideración las prevenciones de los artículos 18 y 56 de este Código, de las dos terceras partes del mínimo hasta las dos terceras partes del máximo del ilícito si éste se llegare a consumar, y deberá de tomarse en cuenta las circunstancias del delito.
+
+En los casos de tentativa de delito grave así calificado por este Código, la autoridad judicial impondrá una pena de prisión desde las tres cuartas partes de la pena mínima y podrá llegar hasta las tres cuartas partes de la sanción máxima prevista para el delito consumado.
+
+Para imponer la sanción de la tentativa, la autoridad judicial tendrán (sic) en cuenta la peligrosidad del autor y el grado a que se hubiese llegado en la ejecución del delito.
+
+#### Capítulo IV · De las Sanciones en los Casos de Concurso de Delitos, Reincidencia, Habitualidad y Quebrantamiento de Condena
+
+###### Artículo 67.
+
+(F. DE E., P.O. 11 DE OCTUBRE DE 2016)
+
+En caso de concurso real se impondrá la sanción correspondiente al delito que merezca pena mayor, la que deberá aumentarse hasta la suma de las dos terceras partes de las sanciones de los demás delitos, sin que pueda exceder de cincuenta años.
+
+En caso de concurso ideal se aplicará la sanción correspondiente al delito que merezca pena mayor, la que deberá ser aumentada hasta en una mitad más del máximo de su duración, sin que pueda exceder de la suma de las sanciones de los delitos cometidos.
+
+###### Artículo 68.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+En caso de delito continuado, se aumentará hasta una tercera parte de la pena correspondiente al delito cometido.
+
+En caso de delito continuado grave así calificado por este Código, se aumentará de una mitad hasta las dos terceras partes de la pena que la ley prevea para el delito cometido, sin que exceda del máximo legal.
+
+###### Artículo 69.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+A los reincidentes se les impondrá la sanción que debiere imponérseles por el último delito cometido, aumentada hasta en un tercio de la sanción impuesta a juicio de la autoridad judicial; si la reincidencia fuere por delitos del mismo género, el aumento será de dos tercios. Cuando resulte una sanción mayor que la suma de las que corresponden al primero y segundo delitos, se aplicará esta suma sin que pueda exceder de cincuenta años.
+
+La sanción a los delincuentes habituales no podrá ser menor de la que se les impondría como reincidentes; pero deberá aumentarse hasta otro tanto de la duración de la sanción correspondiente al último delito cometido, sin que pueda exceder de cincuenta años.
+
+###### Artículo 70.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Al sentenciado o imputado que se fugue mientras cumple alguna sanción privativa de la libertad o está en detención o prisión preventiva, no se le contará el tiempo que pase fuera del lugar del que se fugó.
+
+###### Artículo 71.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Al sentenciado a confinamiento que antes de cumplirlo salga injustificadamente del lugar que se le haya fijado como residencia, se le aplicará prisión por el tiempo que falte para extinguir el propio confinamiento. Igual sanción se aplicará a quien sin causa legítima violare la prohibición de ir a determinado lugar.
+
+#### Capítulo V · De la Reclusión para Enfermos Mentales, Sordomudos y Ciegos
+
+###### Artículo 72.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Los sordomudos o ciegos de nacimiento o quienes padezcan ceguera sobrevenida antes de los cinco años de edad y que carezcan totalmente de instrucción o los que sufran alguna enfermedad o enajenación mentales que les altere su capacidad de concientización o de discernir el bien del mal y que hayan ejecutado hechos o incurrido en omisiones, definidos como delitos, contemplados en este Código o demás disposiciones legales, serán recluidos en establecimientos especiales, por todo el tiempo necesario para su mejor adaptación social, curación o ambas, en su caso, sometiéndolos al tratamiento médico adecuado.
+
+En igual forma, y de acuerdo con el Código Nacional de Procedimientos Penales, procederá la autoridad judicial con los imputados detenidos que enloquezcan sin perjuicio de que, si se curaren, sean reintegrados al centro de reclusión, continuándose el proceso.
+
+Procederán en la misma forma las autoridades penitenciarias con los sentenciados que enloquezcan durante el tiempo en que estén sujetos a la privación de su libertad. Si sobreviniere la curación del sentenciado, será reingresado al lugar en que cumpla su condena hasta terminarla; pero se le computará el tiempo que estuvo recluido para su curación.
+
+En los casos señalados en el presente artículo, la autoridad penitenciaria o judicial, enviará a los sentenciados de que se trata a establecimiento hospitalario oficial especializado.
+
+#### Capítulo VI · De la Sustitución y Conmutación de Sanciones
+
+###### Artículo 73.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La pena de prisión podrá ser sustituida por el juez de control o el tribunal considerando lo dispuesto en los artículos 55 y 56 de este Código, en los términos siguientes:
+
+Por trabajo en favor de la comunidad o semilibertad, cuando la pena impuesta no exceda de cuatro años;
+
+Por tratamiento de libertad si la prisión no excede de tres años; o
+
+Por multa si la prisión no excede de dos años.
+
+La semilibertad implica alteración de períodos de privación de la libertad y de tratamiento en libertad. Se aplicará según las circunstancias del caso, del siguiente modo: externación durante la semana de trabajo o educativa, con reclusión de fin de semana, salida de fin de semana, con reclusión durante el resto de ésta; salida diurna, con reclusión nocturna. La duración de la semilibertad no podrá exceder de la correspondiente pena de prisión sustituida.
+
+###### Artículo 74.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La multa podrá ser sustituida por la autoridad judicial por trabajo en favor de la comunidad.
+
+###### Artículo 75.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La sustitución de la sanción privativa de libertad procederá cuando se cubra la reparación del daño, pudiendo la autoridad judicial fijar plazos para ello, de acuerdo a la situación económica del sentenciado.
+
+La sustitución de la pena de prisión no podrá aplicarse por la autoridad judicial cuando se trate de un sujeto al que anteriormente se le hubiere condenado en sentencia ejecutoriada por delito doloso que se investigue de oficio, así como cuando se trate de una trasgresión en perjuicio de la hacienda pública.
+
+###### Artículo 76.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La autoridad judicial podrá dejar sin efecto la sustitución y ordenar que se ejecute la pena de prisión impuesta cuando:
+
+El sentenciado no cumpla con las condiciones que le fueran señaladas, salvo que la autoridad judicial estime conveniente apercibirlo, en cuyo caso, se fijará garantía para asegurar el cumplimiento de las condiciones; o
+
+Al sentenciado se le condene en otro proceso por delito doloso; si el nuevo delito carece de trascendencia social o es culposo, la autoridad judicial resolverá si debe aplicarse la pena sustituida.
+
+En caso de hacerse efectiva la pena de prisión sustituida, se tomará en cuenta el tiempo durante el cual el sentenciado hubiera cumplido la pena sustitutiva.
+
+###### Artículo 77.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La obligación del fiador concluirá al extinguirse la pena impuesta, en caso de habérsele nombrado para el cumplimiento de los deberes inherentes a la sustitución de penas.
+
+Cuando el fiador tenga motivos para no continuar en su desempeño, los expondrá a la autoridad judicial a fin de que ésta, si los estima fundados, prevenga al sentenciado para que presente nuevo fiador dentro del plazo que se le fije, apercibido de que de no hacerlo se le hará efectiva la pena. En este último caso, se estará a lo dispuesto en el artículo anterior.
+
+En caso de muerte o insolvencia del fiador, el sentenciado deberá poner el hecho en conocimiento de la autoridad judicial, para los efectos que se expresan en el párrafo que precede.
+
+### Título CUARTO · CUMPLIMIENTO DE LAS SANCIONES
+
+#### Capítulo I · De la Ejecución de las Sanciones
+
+###### Artículo 78.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Corresponde a las autoridades judiciales y administrativas en materia de ejecución de penas, observar en todo lo no previsto en este Código, la ley general en materia de ejecución de penas.
+
+#### Capítulo II · Trabajo de los Presos
+
+###### Artículo 79.
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2018*
+
+Toda persona privada de su libertad y que no se encuentre enferma o presente algún tipo de discapacidad, se ocupará en el trabajo que le competa en los términos señalados en el Plan de Actividades. El producto de su trabajo se depositará a través de una cuenta que se regirá bajo las condiciones que se establezcan en la Ley Nacional de Ejecución Penal y en las disposiciones aplicables correspondientes.
+
+#### Capítulo III · De la Suspensión Condicional de la Pena
+
+###### Artículo 80.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El juez de control o el tribunal, al dictar sentencia condenatoria, suspenderá motivadamente la ejecución de las penas de acuerdo a lo siguiente:
+
+Podrá suspenderse, a petición de parte o de oficio, si concurren estas condiciones:
+
+Que la sanción privativa de la libertad no exceda de cuatro años;
+
+Que sea la primera vez que delinque el sentenciado;
+
+Que haya observado buena conducta, después del acto u omisión que constituyó su delito;
+
+Que pruebe su modo honesto de vivir;
+
+Que otorgue caución por la cantidad que fije el juez de control o el tribunal, para garantizar que se presentará ante la autoridad cuando fuere requerido; y
+
+Que haya reparado el daño a que fue condenado.
+
+Si durante el término de la sanción, contado a partir de la fecha en que se conceda en definitiva el citado beneficio, el sentenciado no diere lugar a nuevo proceso por delito doloso que concluya con sentencia condenatoria, se considerará extinguida la sanción fijada en aquélla.
+
+En caso contrario, se hará efectiva la primera sentencia, además de la segunda, en la que el sentenciado será considerado como reincidente;
+
+La suspensión comprenderá la prisión y la multa. En cuanto a las demás sanciones impuestas, el juez de control o el tribunal resolverán según las circunstancias del caso. La suspensión tendrá una duración igual a la de la pena suspendida;
+
+A quienes se conceda el beneficio de suspensión condicional, se les hará saber lo dispuesto en las fracciones II y III de este artículo, lo que se asentará por diligencia formal, sin que su falta impida, en su caso, la aplicación de lo prevenido de ellas;
+
+La obligación contraída por el fiador conforme al inciso e) de la fracción I de este artículo, concluirá en seis meses después del término que señala la fracción II, siempre que el sentenciado no diere lugar a nuevo proceso por delito doloso, o cuando se pronuncie sentencia absolutoria;
+
+Cuando el fiador tenga motivos fundados para no continuar desempeñando el cargo, los expondrá al juez de control o al tribunal a fin de que éste, si los estima justos, prevenga al sentenciado que presente nuevo fiador dentro del plazo que prudentemente le fije, apercibido de que se hará efectiva la sanción si no lo hace.
+
+En caso de muerte o insolvencia del fiador, estará obligado el sentenciado a poner el hecho en conocimiento de la autoridad en materia de ejecución de penas para el efecto y bajo el apercibimiento que se expresa en el párrafo que antecede; y
+
+Todo aquél que disfrute del beneficio de la suspensión condicional quedará sujeto a la vigilancia de la autoridad.
+
+###### Artículo 81.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El incumplimiento a cualquiera de las obligaciones impuestas por el juez de control o el tribunal serán motivo de revocación de la suspensión condicional de la pena.
+
+### Título QUINTO · EXTINCIÓN DE LA RESPONSABILIDAD PENAL
+
+#### Capítulo I · De la Muerte del Imputado o Sentenciado
+
+###### Artículo 82.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Por muerte del imputado o sentenciado procederá el sobreseimiento de la acción penal, así como las sanciones que se hubiesen impuesto, a excepción de la reparación del daño y el decomiso de los instrumentos con que se cometió el delito y de las cosas que sean efecto u objeto del mismo, salvo las excepciones que establezcan las leyes.
+
+#### Capítulo II · Del Perdón del Ofendido
+
+###### Artículo 83.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El perdón del ofendido o del legitimado para otorgarlo, extingue la acción penal respecto de los delitos que se persiguen por querella, siempre que se conceda ante el Ministerio Público si éste no ha ejercido la misma o ante la autoridad antes de dictarse sentencia de segunda instancia. Una vez otorgado el perdón, éste no podrá revocarse.
+
+Lo dispuesto en el párrafo anterior es igualmente aplicable a los delitos que sólo pueden ser perseguidos por declaratoria de perjuicio o por algún otro acto equivalente a la querella, siendo suficiente para la extinción de la acción penal la manifestación de quien está autorizado para ello de que el interés afectado ha sido satisfecho.
+
+Cuando sean varios los ofendidos y cada uno pueda ejercer separadamente la facultad de perdonar a los responsables del delito y al encubridor, el perdón solo surtirá efectos por lo que hace a quien lo otorga.
+
+El perdón sólo beneficia al imputado en cuyo favor se otorga a menos que el ofendido o el legitimado para otorgarlo, hubiese obtenido la satisfacción de sus intereses o derechos, caso en el cual beneficiará a todos los inculpados.
+
+#### Capítulo III · Del Reconocimiento de Inocencia e Indulto
+
+###### Artículo 84.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El reconocimiento de inocencia y el indulto se otorgarán únicamente tratándose de sanción impuesta en sentencia irrevocable.
+
+El reconocimiento de inocencia procederá conforme lo señala el Código Nacional de Procedimientos Penales.
+
+El indulto lo concederá el Ejecutivo, cuando el sentenciado haya prestado servicios importantes a la nación o al Estado; pero, tratándose de delitos contra la seguridad interior del Estado, quedará al prudente criterio del Ejecutivo otorgarlo.
+
+###### Artículo 85.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El indulto extingue las sanciones impuestas, con excepción de las de reparación del daño, inhabilitación para ejercer una profesión u oficio, manejar vehículos, motores, maquinaria o elementos relacionados con el trabajo; ejercitar algún derecho civil o político o para desempeñar determinado cargo o empleo.
+
+#### Capítulo IV · De la Reinserción
+
+###### Artículo 86.
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2018*
+
+La reinserción tiene por objeto dotar de herramientas al imputado y al sentenciado que le permitan reinsertarse a la sociedad, mediante los modelos de educación, trabajo penitenciario y capacitación para el mismo, establecidos en la Ley Nacional de Ejecución Penal.
+
+La aplicación de los modelos de reinserción previstos en el Código Nacional de Procedimientos Penales y La Ley Nacional de Ejecución Penal corresponderá a la Autoridad Penitenciaria.
+
+#### Capítulo V · De la Amnistía
+
+###### Artículo 87.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La amnistía extingue la acción penal y las sanciones impuestas en los términos de la ley que la conceda.
+
+#### Capítulo VI · Disposiciones Generales de la Prescripción
+
+###### Artículo 88.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La prescripción extingue la acción penal y la sanción o sanciones impuestas.
+
+La prescripción es personal y para que opere bastará el simple transcurso del tiempo señalado por la ley.
+
+La prescripción será declarada de oficio o a petición de parte, en cualquier estado del procedimiento.
+
+###### Artículo 89.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Los plazos establecidos en este Código conforme a los que opera la prescripción se considerarán suspendidos durante la ejecución del acuerdo reparatorio de conformidad con el título I del Libro Segundo del Código Nacional de Procedimientos Penales y de la ley general en materia de justicia alternativa.
+
+El cumplimiento de los convenios a que se refiere el párrafo anterior dará lugar, en su caso, al archivo definitivo de la carpeta de investigación correspondiente al proceso instaurado. En caso de incumplimiento de las obligaciones contenidas en el convenio final del método alternativo, el procedimiento continuará a partir de la última actuación que conste en el expediente.
+
+No se podrá invocar en el proceso, dar lectura, ni incorporar como medio de prueba ningún antecedente contenido en el procedimiento del método alternativo.
+
+#### Capítulo VII · De la Prescripción del Derecho de Querella
+
+###### Artículo 90.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+El derecho del ofendido para presentar su querella por un delito, sea o no continuo, que sólo pueda perseguirse por querella de parte, prescribirá en seis meses, contado desde el día en que la parte ofendida tenga conocimiento del delito y del imputado; y en tres años, independientemente de esta circunstancia. Presentada la querella, la prescripción se sujetará a las reglas señaladas por este Código para los delitos que se persiguen de oficio.
+
+#### Capítulo VIII · De la Prescripción de la Acción Penal
+
+###### Artículo 91.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Los términos para la prescripción de la acción penal serán continuos y se contarán desde el día en que se cometió el delito, si fuese instantáneo; desde que cesó, si fuere permanente; desde el día en que se hubiese realizado el último acto de ejecución, si fuere continuado; y desde el día en que se hubiese realizado el último acto tendiente a la ejecución, si se tratare de tentativa.
+
+###### Artículo 92.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE NOVIEMBRE DE 2025*
+
+La acción penal prescribirá en un plazo igual al término medio aritmético de la sanción privativa de la libertad que corresponde al delito, aumentada en una cuarta parte más de ese término; si sólo mereciere multa, destitución o suspensión de derechos, (sic) prescripción se consumará en el término de un año.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Para el caso de los delitos culposos que se cometan con motivo del tráfico de vehículos, la acción penal prescribirá en un plazo de seis meses; esta regla se aplicará exclusivamente para los conductores involucrados en el incidente, que permanezcan en el lugar de los hechos hasta que el Ministerio Público tenga conocimiento de los mismos y les tome las declaraciones correspondientes.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Tratándose de delitos fiscales, operará la prescripción en el término de cinco años, mismos que se computarán a partir de la fecha de la comisión del delito.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+En caso de concurso de delitos, las acciones penales prescribirán simultánea y separadamente en los términos señalados para cada uno.
+
+*REFORMADO, P.O. 25 DE NOVIEMBRE DE 2025*
+
+Serán imprescriptibles los delitos previstos en los artículos 142-A fracción III, 142-F, 142-L y 142-M.
+
+*ADICIONADO, P.O. 16 DE FEBRERO DE 2017*
+
+En el caso de aquellas personas que no tengan la capacidad de comprender el significado de las cosas o de resistir el hecho, correrá a partir del momento en que exista evidencia de la comisión de esos delitos ante el Ministerio Público.
+
+###### Artículo 93.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Cuando para deducir una acción penal sea necesario que termine un juicio diverso, civil o penal, no comenzará a correr la prescripción, sino hasta que en el juicio previo se haya pronunciado sentencia irrevocable.
+
+Si para deducir una acción penal exigiere la ley una declaración previa de alguna autoridad, las gestiones que a este fin se practiquen, antes del término señalado en el artículo anterior, interrumpirán la prescripción, siempre que las mismas ocurran en el plazo de un año.
+
+###### Artículo 94.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La prescripción de la acción penal nunca podrá ser inferior a tres años tres meses y sólo podrá interrumpirla la captura del imputado.
+
+#### Capítulo IX · De la Prescripción de las Sanciones
+
+###### Artículo 95.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Los términos para la prescripción de las sanciones serán continuos y principiarán a correr desde el día siguiente a aquél en que el sentenciado se substraiga a la acción de la justicia, si fueren privativas de libertad y, si no lo son, desde la fecha de la sentencia ejecutoria.
+
+###### Artículo 96.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La sanción privativa de libertad prescribirá por el transcurso de un término igual al que debería durar y una mitad más.
+
+###### Artículo 97.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Cuando el reo hubiese compurgado ya una parte de su sanción, se necesitará para la prescripción tanto tiempo como el que falte de la condena y una mitad más de ese término.
+
+###### Artículo 98.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La prescripción de las sanciones privativas de la libertad sólo se interrumpe con la aprehensión del sentenciado, aún cuando se ejecute por delito diverso.
+
+###### Artículo 99.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La sanción consistente en multa prescribirá en un año. Las demás sanciones no previstas especialmente en este capítulo prescribirán por el transcurso de un término igual al de su duración y una cuarta parte más, pero nunca excederá de quince años.
+
+###### Artículo 100.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La sanción consistente en privación de derechos civiles o políticos prescribirá en un año, si se impuso como sanción única, pero cuando sea consecuencia de la pena de prisión prescribirá conjuntamente con ésta. La inhabilitación temporal y la suspensión de cualquier derecho prescribirán en un término igual al señalado por el artículo 96.
+
+###### Artículo 101.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+La sanción consistente en la reparación del daño prescribirá en cinco años, contados a partir de la fecha en que cause ejecutoria la sentencia y sólo se interrumpirá cuando se reclame en los términos de ley ante la autoridad competente, por el Ministerio Público, la parte ofendida, el asesor jurídico o, en su defecto, por quien corresponda conforme a derecho.
+
+### Título SEXTO · REPARACIÓN DEL DAÑO PROVENIENTE DEL DELITO
+
+#### Capítulo ÚNICO · Capítulo ÚNICO
+
+###### Artículo 102.
+
+(F. DE E., P.O. 11 DE OCTUBRE DE 2016)
+
+La reparación del daño a cargo del imputado o sentenciado, deberá tramitarse en la forma y términos que prescribe el Código Nacional de Procedimientos Penales.
+
+La obligación de pagar el importe de la reparación del daño es preferente y se cubrirá primero que cualquiera de las obligaciones que se hubiesen contraído con posterioridad al delito. La reparación del daño comprende, según la naturaleza del delito de que se trate:
+
+El restablecimiento de las cosas en el estado en que se encontraban antes de cometerse el delito;
+
+La restitución de la cosa obtenida por el delito, incluyendo sus frutos y accesorios y, si no fuese posible, el pago de su valor actualizado. Si se trata de bienes fungibles, el juez podrá condenar a la entrega de un objeto igual al que fuese materia del delito sin necesidad de recurrir a prueba pericial; y
+
+La indemnización del daño material y moral causado, así como del perjuicio ocasionado. El daño moral causado a la víctima será determinado, de conformidad a lo que establezca, sobre el particular, el Código Civil del Estado de Jalisco.
+
+En caso de tentativa, la reparación material o moral del daño estará supeditada a la legal demostración de procedencia de la misma.
+
+Si la cosa y sus frutos se hallaren en poder de terceros no sujetos activos del delito, se observará lo dispuesto por el Código Civil del Estado de Jalisco sobre posesión de buena o de mala fe.
+
+###### Artículo 102 Bis.
+
+*ADICIONADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Están obligados a reparar el daño, en los términos de este capítulo, los siguientes:
+
+Los ascendientes, por las infracciones penales de sus descendientes que se hallasen bajo su patria potestad;
+
+Los tutores y los custodios, por los ilícitos de los incapacitados que se hallasen bajo su responsabilidad;
+
+Los dueños, empresarios o encargados de negociaciones o establecimientos mercantiles de cualquier especie, por los delitos que comentan (sic) sus obreros, jornaleros, empleados domésticos y artesanos, con motivo y en el desempeño de su servicio;
+
+Las sociedades y asociaciones, por los delitos cometidos por sus socios, gerentes o directores, en los términos en que, conforme a las leyes, sean responsables por las obligaciones que los segundos contraigan.
+
+Se exceptúa de esta regla a la sociedad legal o conyugal, pues, en todo caso, cada cónyuge responderá con sus bienes propios o con la parte que le corresponda, por el daño que cause;
+
+Los dueños de los mecanismos, instrumentos, aparatos, vehículos o sustancias peligrosas, por delitos que en ocasión de su tenencia, custodia o uso, cometan las personas que legítimamente los manejan o tengan a su cargo; y
+
+Las autoridades estatales o municipales, en forma directa en los términos que establece la ley estatal en materia de responsabilidad patrimonial del Estado.
+
+###### Artículo 103.
+
+*REFORMADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+En orden de preferencia, tienen derecho a exigir la reparación del daño:
+
+El ofendido;
+
+El cónyuge y sus hijos menores de edad o mayores de edad incapacitados;
+
+Los ascendientes;
+
+La concubina o el concubinario;
+
+Los que dependan económicamente del ofendido;
+
+Los demás descendientes del ofendido; y
+
+La asistencia social.
+
+###### Artículo 103 Bis.
+
+*ADICIONADO, P.O. 27 DE SEPTIEMBRE DE 2014) (F. DE E., P.O. 11 DE OCTUBRE DE 2016*
+
+Cuando el daño que se cause al ofendido produzca su muerte, el monto de la pena de indemnización se fijará atendiendo a lo establecido en el artículo 502 de la Ley Federal del Trabajo. Si la víctima no percibe utilidad por salario o no pudiere determinarse éste, el monto de la indemnización se fijará tomando como base el valor diario de la Unidad de Medida y Actualización vigente.
+
+Si el daño produce incapacidad total o parcial, temporal o permanente, el monto de la indemnización se fijará de acuerdo con las tablas que para esta clase de incapacidades establece la Ley Federal del Trabajo, siendo aplicable en lo conducente, lo dispuesto en el párrafo que precede.
+
+###### Artículo 103 Ter.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE AGOSTO DE 2015*
+
+La reparación del daño en casos de abuso sexual infantil y violación, comprenderá además del daño moral a que alude la fracción III del artículo 102 de este Código, el pago de alimentos a la mujer y al hijo, si lo hubiere.
+
+*ADICIONADO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Dicho pago se hará en la forma y términos que fija el Código Civil del Estado de Jalisco.
+
+## Libro SEGUNDO · DE LOS DELITOS EN PARTICULAR
+
+### Título PRIMERO · DELITOS CONTRA LA SEGURIDAD INTERIOR DEL ESTADO
+
+#### Capítulo I · Conspiración
+
+###### Artículo 104.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de quince días a un año de prisión y multa por el importe de cuatro a ciento noventa y seis veces el valor diario de la Unidad de Medida y Actualización, siempre que dos o más personas resuelvan de concierto cometer alguno de los delitos que señalan en los capítulos II, III, y IV de este título y acuerden los medios de llevar a efecto su determinación.
+
+#### Capítulo II · Rebelión
+
+###### Artículo 105.
+
+Se impondrán de tres meses a seis años de prisión a los civiles o militares no en activo, que se alcen en armas contra el Gobierno del Estado, para lograr alguno de los siguientes objetivos:
+
+Abolir o reformar la Constitución Política del Estado o las Instituciones que de ella emanen;
+
+Impedir la integración de nuevas instituciones o el libre ejercicio de las ya existentes;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Separar de su cargo o impedirle el ejercicio del mismo a cualquiera de los servidores estatales que estando comprendidos en la Ley de Responsabilidades de los Servidores Públicos, no lo estén en la hipótesis material del Art. 132, frac. III, parte final del Código Penal Federal; y
+
+Sustraer de la obediencia del Gobierno del Estado, alguna población o fuerza pública.
+
+###### Artículo 106.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de uno a seis años de prisión y multa hasta por el importe de cuarenta veces el valor diario de la Unidad de Medida y Actualización, o de cuatro a seis años de prisión y multa hasta por el importe de ochenta veces el valor diario de la Unidad de Medida y Actualización, en caso de ser extranjero, al que instigue a una rebelión o auxilie a los rebeldes.
+
+###### Artículo 107.
+
+Los rebeldes no serán responsables de las muertes ni de las lesiones inferidas en combate. Pero de todo homicidio que se cometa y toda lesión que se cause fuera de una batalla, serán responsables, tanto el que manda ejecutar el delito como el que lo permita y los que materialmente lo ejecuten.
+
+###### Artículo 108.
+
+No se impondrá sanción a los que depongan las armas, si no hubiesen cometido alguno de los delitos mencionados en el Artículo 107, segundo párrafo.
+
+La excusa absolutoria beneficiará aún a los responsables de cualquier delito, siempre que éste sea cometido en el acto preciso del enfrentamiento.
+
+###### Artículo 109.
+
+Se impondrá sanción de dos a cinco años de prisión al que viole la inmunidad de un parlamentario o la que da un salvoconducto.
+
+#### Capítulo III · Sedición
+
+###### Artículo 110.
+
+Se impondrán de dos meses a tres años de prisión a los que, reunidos tumultuariamente, pero sin armas, resistan a la autoridad o la ataquen para impedir u obstaculizar el libre ejercicio de sus funciones, con alguno de los fines a que se refiere el Artículo 105.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+A quienes patrocinen económicamente a otros para cometer el delito de sedición, se les impondrá, aparte de la sanción corporal que corresponda, una multa equivalente al importe de veinte a ciento noventa y seis veces el valor diario de la Unidad de Medida y Actualización.
+
+En lo que sea aplicable a la sedición, se observará lo dispuesto en el capítulo que antecede.
+
+#### Capítulo IV · Motín
+
+###### Artículo 111.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de quince días a tres meses de prisión y multa hasta por el importe de veinte veces el valor diario de la Unidad de Medida y Actualización, a quienes, para hacer uso de un derecho o pretextando su ejercicio o para evitar el cumplimiento de una ley, se reúnan tumultuariamente y perturben el orden público con el empleo de violencia en las personas o sobre las cosas, o amenacen a la autoridad para intimidarla u obligarla a tomar alguna determinación.
+
+Se impondrá de seis meses a tres años de prisión y multa por el importe de cuatro a cuarenta veces el valor diario de la Unidad de Medida y Actualización, a los que dirijan, organicen, inciten o compelan a otros para cometer el delito de motín. A los que los patrocinen económicamente se les aplicará la misma pena de prisión y multa por el importe de veinte a ciento noventa y seis veces el valor diario de la Unidad de Medida y Actualización. Las sanciones anteriores se impondrán independientemente de las que procedan por otros delitos que se cometan coetáneamente.
+
+#### Capítulo V · Regla general
+
+###### Artículo 112.
+
+Los delitos previstos en este Título se sancionarán además, con suspensión de derechos políticos hasta por tres años.
+
+### Título SEGUNDO · DELITOS CONTRA LA SEGURIDAD PUBLICA
+
+#### Capítulo I · Evasión de presos
+
+###### Artículo 113.
+
+*REFORMADO, P.O. 3 DE JUNIO DE 2023*
+
+Se impondrán de uno a nueve años de prisión al que favoreciere la evasión de algún detenido, procesado o condenado. Si el responsable de la evasión fuese servidor público, se aumentará la pena hasta en una tercera parte y será además destituido de su empleo e inhabilitado de uno a diez años para obtener otro de la misma naturaleza.
+
+Si fuesen dos o más los que favorecieren la evasión, o dos o más los evadidos, la sanción será de dos a doce años de prisión.
+
+###### Artículo 114.
+
+El artículo anterior no comprende a los ascendientes, descendientes, cónyuges o hermanos del prófugo, ni a sus parientes por afinidad hasta el segundo grado, pues están exentos de toda sanción, excepto que hayan proporcionado la fuga por medio de la violencia en las personas o fuerza en las cosas.
+
+###### Artículo 115.
+
+Si la reaprehensión del prófugo se lograre por gestiones del responsable de la evasión, se impondrán a éste de tres días a un año de prisión, pero si la evasión se hubiese efectuado por mera negligencia del responsable y, por gestiones del mismo, se lograre la reaprehensión antes de formuladas las conclusiones en su proceso, no se le impondrá ninguna sanción.
+
+###### Artículo 116.
+
+No se impondrá sanción al preso que se fugue, sino cuando obre de acuerdo con otro u otros presos y se fugue alguno de ellos o cuando ejerza violencia en las personas o en las cosas, en cuyo caso la sanción aplicable será de seis meses a tres años de prisión.
+
+###### Artículo 117.
+
+*REFORMADO, P.O. 3 DE JUNIO DE 2023*
+
+Se impondrán de uno a cuatro años de prisión, destitución del cargo o empleo, a los servidores públicos o agentes de la administración pública, que ordenen o permitan la salida ilegal de detenidos, procesados o sentenciados, para que por cualquier tiempo permanezcan fuera de las prisiones. La misma pena se impondrá a quien facilite la evasión de las medidas cautelares impuestas al imputado.
+
+#### Capítulo II · Quebrantamiento de sanción
+
+###### Artículo 118.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+El reo suspenso en su profesión u oficio o inhabilitado para ejercerlos, o el que esté en el manejo de vehículos, motores o maquinaria, que quebrante su condena, pagará una multa por el importe de veinte a ochenta veces el valor diario de la Unidad de Medida y Actualización. En caso de reincidencia, se le impondrán de veinte a cuarenta jornadas de trabajo a favor de la comunidad.
+
+#### Capítulo III · Armas y objetos prohibidos
+
+###### Artículo 119.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2003*
+
+Se impondrán de diez a cincuenta días de multa o de veinte a cien jornadas de trabajo a favor de la comunidad, a quien fabrique, haga acopio, suministre, regale, compre, venda o porte, sin causa justificada, algún instrumento que comúnmente pueda ser utilizado para agredir, tales como navajas, verduguillos, puñales, dagas o cualquier otro objeto punzocortante así como objetos pirotécnicos o que contengan material inflamable, corrosivo, explosivo o cualquier otro que pueda provocar lesiones o daños a las personas y objetos.
+
+Al reincidente, se le impondrá de uno a tres años de prisión.
+
+(F. DE E., P.O. 12 DE JULIO DE 2003)
+
+No se considerarán como objetos prohibidos los instrumentos, herramientas o utensilios que, comprendidos en el párrafo anterior, normalmente sean utilizados en las labores domésticas, del campo o en cualquier otro oficio, arte, profesión o actividad deportiva, pero su uso se deberá de limitar siempre al local, ruta o área en que su poseedor se aboque o desempeñe tales actividades.
+
+Cuando haya necesidad de transportar los instrumentos o utensilios referidos en el primer párrafo, sea por requerimientos de trabajo o para la práctica de algún deporte, la o las personas que lo realicen quedarán exentas de cualquier responsabilidad penal.
+
+###### Artículo 119 Bis.
+
+(DEROGADO, P.O. 22 DE AGOSTO DE 2015)
+
+#### Capítulo IV · Asociación delictuosa
+
+###### Artículo 120.
+
+*REFORMADO, P.O. 29 DE JULIO DE 1989*
+
+Se impondrán de uno a cuatro años de prisión al que forme parte de una asociación o banda de tres o más personas unidas Con el Propósito de Delinquir, Independientemente de la sanción que corresponda a los delitos que lleguen a cometerse.
+
+Cuando el miembro de la asociación sea o haya sido, en los tres años anteriores a que forme parte de la asociación, servidor público de alguna corporación policíaca, la pena se aumentará hasta en una tercera parte más de la que le corresponda por el o los ilícitos cometidos; y se impondrán, además, destitución del empleo, cargo o comisión públicos, e inhabilitación de uno a seis años, para desempeñar otro.
+
+#### Capítulo V · Pandillismo
+
+###### Artículo 121.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JUNIO DE 2003*
+
+Se impondrán de seis meses a tres años de prisión a los que ejecuten en pandilla uno o más delitos, independientemente de las sanciones que les correspondan por el o los delitos cometidos.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2003*
+
+Se entiende por pandilla la reunión de tres o más personas que, sin estar organizadas con fines delictivos, cometen en común algún delito, si éste no es consecuencia de un acuerdo previo a la reunión.
+
+*ADICIONADO, P.O. 29 DE JULIO DE 1989*
+
+Cuando el miembro de la pandilla sea ó haya sido, en los tres años anteriores a que forme parte de la pandilla, servidor público de alguna corporación policíaca, la pena se aumentará hasta en una tercera parte más de la que le corresponda por el o los ilícitos cometidos; y se impondrán, además, destitución del empleo, cargo o comisión públicos, e inhabilitación de uno a tres años, para desempeñar otro.
+
+#### Capítulo VI · Delitos de tránsito
+
+###### Artículo 122.
+
+*NOTA: EL 19 DE AGOSTO DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 100/2016, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE OCTUBRE DE 2016, FECHA EN LA QUE ENTRÓ EN VIGOR DICHO PRECEPTO, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Al conductor que maneje un vehículo automotor, y se le detecten más de ciento treinta miligramos de alcohol por cien mililitros de sangre o más de 0.65 miligramos de alcohol por litro de aire espirado, o bajo el influjo de estupefacientes o psicotrópicos, que alteren su habilidad para conducirlo; o al que haya sido infraccionado por dos o más ocasiones por no haber acreditado la prueba de alcoholemia aplicada por autoridad, cuando cometa además otra infracción a la normatividad en materia de tránsito y transporte, se le impondrán de sesenta a ciento veinte jornadas de trabajo a favor de la comunidad, multa de ciento cincuenta a doscientos cincuenta unidades de medida y actualización (UMA), e inhabilitación de tres meses a dos años para manejar vehículos de motor, independientemente de las sanciones que correspondan por la comisión de otros delitos.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2003*
+
+Al reincidente en este delito, se le impondrá además de las sanciones señaladas en el párrafo anterior, la obligación de someterse a un tratamiento de deshabituación o desintoxicación.
+
+###### Artículo 123.
+
+*NOTA: EL 19 DE AGOSTO DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 100/2016, DECLARÓ LA INVALIDEZ, EN VÍA DE CONSECUENCIA, DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE OCTUBRE DE 2016, FECHA EN QUE ENTRÓ EN VIGOR DICHO PRECEPTO, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2017*
+
+En caso de habitualidad o si el delito previsto en el artículo anterior es cometido por conductores de vehículos en servicio público, transporte escolar o de servicio turístico, o por servidores públicos conduciendo vehículos oficiales, la sanción deberá elevarse hasta el duplo.
+
+###### Artículo 124.
+
+*NOTA: EL 19 DE AGOSTO DE 2019, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 100/2016, DECLARÓ LA INVALIDEZ, EN VÍA DE CONSECUENCIA, DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE OCTUBRE DE 2016, FECHA EN QUE ENTRÓ EN VIGOR DICHO PRECEPTO, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2017*
+
+Se sancionarán, en los términos del artículo 263 de este código, a los inspectores, cobradores y ayudantes que se encuentren en los vehículos de transporte de personas o de cosas que no tomen las medidas que estén a su alcance para impedir la comisión del delito a que se refiere el artículo 122 o que no lo hagan del conocimiento de la autoridad.
+
+Las mismas sanciones se aplicarán a las personas que sin ser pasajeros o de las mencionadas en el artículo 22, fracción IV, inciso d), acompañen a todo conductor y no tomen las providencias encaminadas a impedir el delito o denunciarlo a la autoridad.
+
+#### Capítulo VII · De la Violencia en Espectáculos Públicos
+
+###### Artículo 124 Bis.
+
+*ADICIONADO, P.O. 22 DE AGOSTO DE 2015*
+
+Se impondrá de seis meses a cuatro años de prisión al que ilegalmente introduzca, guarde, tuviere en su poder o porte en estadios, centros deportivos o de espectáculos públicos, cualquier tipo de objeto o arma de las señaladas en el artículo 119 de este Código. La misma sanción se impondrá al que facilite o permita la realización de cualquiera de las conductas a que se refiere el presente artículo.
+
+###### Artículo 124 Ter.
+
+*ADICIONADO, P.O. 22 DE AGOSTO DE 2015*
+
+Comete el delito de violencia en espectáculos públicos la persona que:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Inicie, participe de manera activa o incite a otros a que cometan delitos de lesiones, daño en las cosas u homicidio, o cualquier otro delito antes, durante o después del evento en estadios, centros deportivos o en espectáculos públicos, dentro de las instalaciones o en los lugares de las mismas, en el trayecto a dichas instalaciones o en los lugares públicos de reunión o festejo, conductas que estén relacionadas con dicho evento, la cual será sancionada con pena de prisión de seis meses a cinco años y multa por el importe de cincuenta a trescientas veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Lance objetos de los señalados en el artículo 119 de este Código que pongan en riesgo o no la vida o integridad física de las personas, en estadios, centros deportivos o en espectáculos públicos, a la cual se le impondrá una pena de seis meses a dos años de prisión y multa por el importe de cuarenta a doscientas veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Entre a los terrenos de juego sin autorización o interrumpa la continuidad del evento y agreda a personas o cause daños en estadios, centros deportivos o en espectáculos públicos, la cual será sancionado (sic) con una pena de seis a tres años de prisión y multa por el importe de cien a quinientas veces el valor diario de la Unidad de Medida y Actualización; o
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Inicie, participe de manera activa o inicie riñas antes, durante o después del evento en estadios, centros deportivos o en espectáculos públicos, dentro de las instalaciones o afuera de las mismas, la cual será sancionada con una pena de seis meses a cinco años de prisión y multa por el importe de cien a quinientas veces el valor diario de la Unidad de Medida y Actualización.
+
+Cuando se comentan (sic) en contra de elementos de seguridad pública la pena se aumentará hasta en una mitad más.
+
+La misma sanción se impondrá al que facilite la realización de cualquiera de las conductas a que se refiere el presente artículo.
+
+###### Artículo 124 Quáter.
+
+*ADICIONADO, P.O. 22 DE AGOSTO DE 2015*
+
+La pena aplicable a los delitos a que se refiere el presente Capítulo, será sin perjuicio de la que corresponda por la comisión de otros delitos.
+
+En caso de reincidencia en cualquiera de los delitos a que se refiere el presente artículo, se suspenderá el derecho a asistir a espectáculos deportivos, por un plazo equivalente al doble de la pena de prisión que le resulte impuesta.
+
+### Título TERCERO · ATENTADOS A LAS COMUNICACIONES
+
+#### Capítulo I · Ataques a las vías de comunicación
+
+###### Artículo 125.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2022*
+
+Se impondrán de un año a seis años de prisión al que por cualquier medio destruya, deteriore, obstaculice o impida el funcionamiento de las vías de comunicación o medios de transporte de uso público de jurisdicción estatal o municipal.
+
+Se impondrá de seis meses a dos años de prisión al que quite, corte, inutilice, apague, cambie o destruya las señales o luces de seguridad de una vía de comunicación estatal o municipal, o coloque en la misma alguna no autorizada, así como cualquier otro objeto o balizamiento con el fin de bloquear la vía de comunicación o medios de transporte, sin la autorización de la autoridad competente.
+
+###### Artículo 125 Bis.
+
+*NOTA: EL 28 DE NOVIEMBRE DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VII Y VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 159/2022, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 20 DE OCTUBRE DE 2022, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 28855/LXIII/22, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+*ADICIONADO, P.O. 19 DE OCTUBRE DE 2022*
+
+Se impondrán de un año a seis años de prisión y multa por el equivalente de doscientas a quinientas veces el valor diario de la Unidad de Medida y Actualización y de cien a quinientas jornadas de trabajo en favor de la comunidad al que organice, incite o promueva o participe en actividades que impliquen el cierre, bloqueo u obstaculización parcial o total de la vía pública de comunicación estatal o municipal, con la finalidad de hacer promoción personal por cualquier medio masivo o redes sociales; afectando la movilidad de terceros en contravención a las disposiciones legales y normativas aplicables.
+
+###### Artículo 126.
+
+(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+
+#### Capítulo II · Reglas generales
+
+###### Artículo 127.
+
+(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+
+### Título CUARTO · DELITOS CONTRA LA AUTORIDAD
+
+#### Capítulo I · Desobediencia o resistencia de particulares
+
+###### Artículo 128.
+
+Se aplicarán de un mes a un año de prisión al que, agotados los medios de apremio, indebidamente se rehuse:
+
+A prestar un servicio de interés público que la Ley le imponga;
+
+A comparecer o a declarar ante la autoridad rindiendo en este caso la protesta de Ley; y
+
+A cumplir un mandato legítimo de autoridad competente.
+
+###### Artículo 129.
+
+Se le aplicará prisión de uno a cinco años, al que empleando la fuerza, el amago o la amenaza, se oponga a que la autoridad competente o sus agentes ejerzan alguna de sus funciones o resista el cumplimiento de un mandato legítimo ejecutado en forma legal.
+
+La misma sanción sufrirá el que, a través de la coacción física o moral, obligue a la autoridad pública a que ejecute un acto oficial, con o sin los requisitos legales o cualquier otro que no esté en sus atribuciones.
+
+*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2020*
+
+Se aplicará de uno a cinco años de prisión al que incumpla, obstaculice, viole o infrinja órdenes de protección o de emergencia de las establecidas en la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Jalisco, así como las medidas y providencias precautorias establecidas en el Código Nacional de Procedimientos Penales.
+
+###### Artículo 130.
+
+(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+
+#### Capítulo II · Oposición a que se ejecute alguna obra o trabajo público (F. DE E., P.O. 28 DE OCTUBRE DE 1982)
+
+###### Artículo 131.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de diez a cincuenta jornadas de trabajo a favor de la comunidad o multa de veinte a cien veces el valor diario de la Unidad de Medida y Actualización, al que entorpezca o se oponga con actos materiales a la ejecución de obras o trabajos públicos, legalmente ordenados por la autoridad competente.
+
+#### Capítulo III · Quebrantamiento de sellos, protección del lugar de los hechos materia del delito y de la cadena de custodia
+
+###### Artículo 132.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de tres meses a tres años de prisión y multa de cuarenta a trescientas veces el valor diario de la Unidad de Medida y Actualización al que quebrante indebidamente los sellos puestos por orden de la autoridad competente.
+
+*REFORMADO, P.O. 17 DE MARZO DE 2011*
+
+La misma pena se impondrá al que:
+
+Viole el acordonamiento y resguardo del lugar de los hechos materia del delito o la cadena de custodia;
+
+Manipule, borre, oculte, sustraiga, altere, sustituya, dañe, contamine o realice cualquier acción relacionada con los indicios, huellas o vestigios encontrados en el lugar de los hecho (sic) materia del delito, y
+
+Manipule, borre, oculte, sustraiga, altere, sustituya, dañe, contamine o realice acción relacionada con los instrumentos, objetos o productos del delito.
+
+*REFORMADO, P.O. 17 DE MARZO DE 2011*
+
+Se excluye de responsabilidad a quien con motivo de prestar servicios periciales, auxilio médico o de rescate a las personas o bienes tutelados por el derecho, modifique estos con motivo de sus funciones legalmente establecidas.
+
+#### Capítulo IV · Delitos cometidos contra representantes de la autoridad
+
+###### Artículo 133.
+
+*REFORMADO, P.O. 5 DE MARZO DE 1998*
+
+Al que cometa un delito en contra de un servidor público en el acto de ejercer sus funciones o con motivo de ellas, se le aplicará de seis meses a tres años de prisión, además de la que le corresponda por el delito cometido.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 23 DE MARZO DE 2019*
+
+Cuando el delito se cometa en contra de persona que desarrolle funciones de seguridad pública, impartición o procuración de justicia, o defensores de derechos humanos se regirá por las agravantes señaladas para el delito en específico.
+
+###### Artículo 134.
+
+(DEROGADO, P.O. 8 DE NOVIEMBRE DE 2022).
+
+###### Artículo 134 Bis.
+
+*ADICIONADO, P.O. 23 DE AGOSTO DE 2012*
+
+Se impondrán de tres a seis años de prisión al que, con fines ilícitos, aceche o vigile o realice actividades de espionaje sobre la ubicación, las actividades, los operativos o, en general, las labores que realicen elementos de instituciones de seguridad pública de persecución o sanción del delito o de ejecución de penas.
+
+Cuando el sujeto activo del delito sea o haya sido servidor público de alguna institución de seguridad pública, la pena se aumentará hasta en una tercera parte más de la que corresponda, y se impondrán además destitución del empleo, cargo o comisión públicos, e inhabilitación para desempeñar otro.
+
+### Título QUINTO · DELITOS CONTRA LA MORAL PUBLICA
+
+#### Capítulo I · Ultrajes a la moral o a las buenas costumbres e incitación a la prostitución
+
+###### Artículo 135.
+
+Se impondrán de tres meses a dos años de prisión:
+
+Al que fabrique, reproduzca o publique libros, escritos, imágenes y objetos obscenos y al que los exponga o, a sabiendas los distribuya, haga circular o transporte;
+
+*REFORMADA, P.O. 14 DE ABRIL DE 2001*
+
+Al que en sitio público y por cualquier medio ejecute, y haga ejecutar por otro u otros, exhibiciones obscenas o al que lo haga en privado, pero de manera que pueda ser visto por el público;
+
+*REFORMADA, P.O. 30 DE ENERO DE 2007*
+
+Al que invite, induzca, promueva, favorezca o facilite a otro a la explotación carnal de su cuerpo; o
+
+*REFORMADA, P.O. 30 DE ENERO DE 2007*
+
+Al que utilice una persona en espectáculos exhibicionistas y pornográficos.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2003*
+
+Cuando el delito se cometa valiéndose de alguna relación de parentesco o autoridad sobre el pasivo, la pena se aumentará en una tercera parte de la que corresponda.
+
+###### Artículo 135 Bis.
+
+(DEROGADO, P.O. 19 DE SEPTIEMBRE DE 2020)
+
+#### Capítulo II · Corrupción de menores y Pornografía Infantil
+
+###### Artículo 136.
+
+(DEROGADO, P.O. 30 DE ENERO DE 2007)
+
+###### Artículo 136 Bis.
+
+(DEROGADO, P.O. 30 DE ENERO DE 2007)
+
+###### Artículo 137.
+
+(DEROGADO, P.O. 30 DE ENERO DE 2007)
+
+###### Artículo 138.
+
+(DEROGADO, P.O. 30 DE ENERO DE 2007)
+
+#### Capítulo II · (SIC)
+
+###### Artículo 139.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JULIO DE 2023*
+
+El delito de lenocinio se sancionará de diez a quince años de prisión y multa por el importe de quinientos a dos mil veces el valor diario de la Unidad de Medida y Actualización y lo comete quien:
+
+*REFORMADA, P.O. 14 DE ABRIL DE 2001*
+
+Explote el cuerpo ajeno por medio del comercio carnal, se mantenga de este comercio u obtenga de él un lucro cualquiera;
+
+*REFORMADA, P.O. 14 DE ABRIL DE 2001*
+
+Induzca, promueva, facilite, medie consiga, entregue o solicite a una persona para que con otra comercie sexualmente con su cuerpo o le facilite los medios para que se entregue a la prostitución; y
+
+*REFORMADA, P.O. 14 DE ABRIL DE 2001*
+
+Regentee, administre o sostenga prostíbulos, casas de citas o lugares de concurrencia en donde se explote la prostitución u obtenga cualquier beneficio con sus productos.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+En cualquiera de los casos anteriores, si el reo tuviere alguna autoridad sobre la persona explotada, se le impondrá la sanción que corresponda al delito, aumentada en una cuarta parte más, multa por el importe de cuatro a ciento noventa y seis veces el valor diario de la Unidad de Medida y Actualización y será privado de todo derecho a la sucesión de los bienes del ofendido, de la patria potestad y de la custodia sobre él o sus descendientes y se le inhabilitará para ser tutor o curador.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 29 DE JULIO DE 2023*
+
+Si en las investigaciones o en cualquier etapa del procedimiento se desprende que existieron acciones u omisiones dolosas de una o varias personas para captar, enganchar, transportar, transferir, retener, entregar, recibir o alojar a una o varias personas con fines de explotación, se estará a lo previsto en la Ley General para Prevenir, Sancionar y Erradicar los delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos.
+
+###### Artículo 140.
+
+(DEROGADO, P.O. 12 DE JUNIO DE 2003)
+
+###### Artículo 141.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de dos a cinco años de prisión y multa por el importe de cien a mil veces el valor diario de la Unidad de Medida y Actualización al que deliberadamente dedique o dé en comodato o arrendamiento cualquier bien mueble o inmueble para ser destinada (sic) al comercio carnal.
+
+#### Capítulo III · Inducción a cometer un Delito o Apología de éste o de algún vicio
+
+###### Artículo 142.
+
+*NOTA: EL 28 DE SEPTIEMBRE DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN LOS RESOLUTIVOS SEGUNDO Y TERCERO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 48/2026, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 8 DE MARZO DE 2026, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 30134/LXIV/26, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA https://www.scjn.gob.mx/).*
+
+*REFORMADO, P.O. 7 DE MARZO DE 2026*
+
+Se impondrán de seis meses a un año de prisión y multa de treinta a sesenta veces el valor diario de la Unidad de Medida y Actualización al que induzca públicamente o en espectáculo público a cometer algún delito o haga apología de éste O DE ALGÚN TIPO DE VICIO, si el delito no se ejecutare; si se ejecuta se aplicará al provocador la sanción que le corresponda por su participación en el delito cometido.
+
+### Título QUINTO BIS · DELITOS CONTRA EL DESARROLLO DE LA PERSONALIDAD
+
+#### Capítulo I · Corrupción de Menores
+
+###### Artículo 142-A.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE NOVIEMBRE DE 2020*
+
+Se impondrá de tres a diez años de prisión y multa de cien a quinientas veces el valor diario de la Unidad de Medida y Actualización a la persona que facilite, provoque, induzca o promueva en persona menor de edad o con quien no tenga capacidad para comprender el significado del hecho:
+
+*ADICIONADA, P.O. 30 DE ENERO DE 2007*
+
+El hábito de la mendicidad;
+
+*ADICIONADA, P.O. 30 DE ENERO DE 2007*
+
+El hábito de consumir alcohol, drogas o sustancias similares;
+
+*REFORMADA, P.O. 10 DE OCTUBRE DE 2017*
+
+La iniciación o práctica de la actividad sexual, la realización de actividades sexuales explícitas, actos con connotación sexual, el envío de imagenes o sonidos de si misma con contenido sexual o a la aceptación de un encuentro sexual, o
+
+*ADICIONADA, P.O. 30 DE ENERO DE 2007*
+
+La comisión de cualquier delito.
+
+*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2020*
+
+Cuando se trate de los actos mencionados y el sujeto activo del delito empleare cualquier tipo de violencia, o se valiese de alguna situación de mando, poder, función pública o autoridad que tuviere, la pena será de cuatro a doce años de prisión y multa de doscientos a setecientas veces el valor diario de la Unidad de Medida y Actualización.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE OCTUBRE DE 2017*
+
+Cuando el acto de corrupción se realice a través de las tecnologías de la información y la comunicación, al responsable se le impondrá de seis a doce años de prisión y multa de doscientos cincuenta a quinientos cincuenta veces el valor diario de la Unidad de Medida y Actualización, sin perjuicio de las penas correspondientes a los demás delitos que en su caso se cometan.
+
+*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2020*
+
+Se aumentará en una tercera parte de la pena que corresponda, cuando la víctima u ofendido de los delitos de este capítulo, sea persona menor de doce años.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE OCTUBRE DE 2017*
+
+Cuando la corrupción de la víctima conlleve un beneficio económico para el corruptor se estará a lo previsto en la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos.
+
+###### Artículo 142-B.
+
+*REFORMADO, P.O. 29 DE JULIO DE 2023*
+
+Se impondrán de un mes a tres años de prisión, multa por el importe de setenta a doscientas veces el valor diario de la Unidad de Medida y Actualización y cierre temporal o definitivo del establecimiento, al que por cualquier prestación en efectivo, especie o gratuitamente, utilice para beneficio propio o del establecimiento, los servicios con persona menor de dieciocho años de edad o con quien no tenga capacidad para comprender el significado del hecho o de resistirlo en cantinas, tabernas o centros de vicio.
+
+###### Artículo 142 C.
+
+(DEROGADO, P.O. 18 DE OCTUBRE DE 2012)
+
+#### Capítulo II · Pornografía Infantil
+
+###### Artículo 142 D.
+
+(DEROGADO, P.O. 1 DE SEPTIEMBRE DE 2012)
+
+#### Capítulo III · Atentados al Pudor
+
+###### Artículo 142 E.
+
+(DEROGADO, P.O. 18 DE OCTUBRE DE 2012)
+
+###### Artículo 142 E Bis.
+
+(DEROGADO, P.O. 18 DE OCTUBRE DE 2012)
+
+#### Capítulo IV · Prostitución Infantil
+
+###### Artículo 142-F.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de cuatro a siete años de prisión, y multa por el equivalente de doscientos a quinientas veces el valor diario de la Unidad de Medida y Actualización, a quien, a cambio de cualquier prestación en dinero, especie o servicios, tenga relaciones sexuales u obtenga la realización de cualquier acto erótico sexual con persona menor de dieciocho años de edad o quien no tenga capacidad para comprender el significado del hecho.
+
+###### Artículo 142-G.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de siete a catorce años de prisión y multa por el equivalente de quinientas veces el valor diario de la Unidad de Medida y Actualización, a quien administre, regentee, induzca, promueva, ofrezca, facilite o lleve a cabo actos tendientes a la utilización con persona menor de dieciocho años de edad o con quien no tenga capacidad para comprender el significado del hecho en prácticas de prostitución o pornografía.
+
+###### Artículo 142 H.
+
+(DEROGADO, P.O. 1 DE SEPTIEMBRE DE 2012)
+
+#### Capítulo V · Estupro
+
+###### Artículo 142 I.
+
+(DEROGADO, P.O. 18 DE OCTUBRE DE 2012)
+
+#### Capítulo VI · De la Gestión de la Adopción Ilegal
+
+###### Artículo 142 J.
+
+(DEROGADO, P.O. 1 DE SEPTIEMBRE DE 2012)
+
+###### Artículo 142 K.
+
+*REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2012*
+
+Al que gestione para que una persona que ejerza la patria potestad o la tutela sobre un menor de dieciocho años de edad o persona que no tenga capacidad para comprender el significado del hecho, preste su consentimiento para la adopción del menor o de quien no tenga la capacidad para comprender el significado del hecho, sin que se cumplan las disposiciones legales o los tratados internacionales de los que México sea parte, se le impondrán de dos a seis años de prisión y de mil a mil quinientos días multa;
+
+#### Capítulo VII · Abuso sexual infantil
+
+###### Artículo 142-L.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+A quien ejecute en una persona menor de edad o en una persona que no tenga la capacidad de comprender el significado de las cosas o de resistir el hecho, un acto erótico-sexual, sin llegar a la cópula, se le impondrá una pena de:
+
+*ADICIONADA, P.O. 18 DE OCTUBRE DE 2012*
+
+De uno a cuatro años de prisión, cuando la víctima tenga entre doce y menos de dieciocho años de edad o cuando sea una persona que no tenga la capacidad de comprender el significado de las cosas o de resistir el hecho, y
+
+*ADICIONADA, P.O. 18 DE OCTUBRE DE 2012*
+
+De tres a seis años de prisión, cuando la víctima sea menor de doce años de edad.
+
+###### Artículo 142-M.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JULIO DE 2022*
+
+A quien tenga cópula o cópula equiparada, con una niña, niño o adolescente, se le impondrá una pena de:
+
+*REFORMADA, P.O. 16 DE JULIO DE 2022*
+
+Tres meses a cinco años de prisión, cuando la víctima tenga entre quince y menos de dieciocho años de edad y el acto se realice con su consentimiento obtenido por medio de engaño;
+
+*REFORMADA, P.O. 16 DE JULIO DE 2022*
+
+Ocho a veinte años de prisión, cuando la víctima tenga entre quince y menos de dieciocho años de edad y el acto se realice sin su consentimiento; y
+
+*REFORMADA, P.O. 7 DE NOVIEMBRE DE 2020*
+
+Doce a veinticinco años de prisión, cuando la víctima sea menor de quince años de edad.
+
+*REFORMADO, P.O. 16 DE JULIO DE 2022*
+
+Los delitos contemplados en este artículo se perseguirán de oficio.
+
+*REFORMADO, P.O. 16 DE JULIO DE 2022*
+
+Se entiende por cópula, la introducción, total o parcial con o sin eyaculación del miembro viril en el cuerpo de la víctima de cualquier sexo, sea por vía vaginal, oral o anal.
+
+*ADICIONADO, P.O. 18 DE OCTUBRE DE 2012*
+
+Se entiende por cópula equiparada, la introducción total o parcial de cualquier objeto distinto al miembro viril, en el cuerpo de la víctima, por vía vaginal en su caso o anal, con fines eróticos sexuales.
+
+#### Capítulo VIII · Maltrato Infantil
+
+###### Artículo 142-N.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE SEPTIEMBRE DE 2022*
+
+Se impondrá una pena de 6 meses a 5 cinco años de prisión a quien, ejerciendo la patria potestad, tutela, custodia, cuidado o vigilancia, infiera maltrato físico o psicológico a una persona menor de edad, causándole a ésta una alteración a su salud, a su integridad física o psicológica.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2020*
+
+Al responsable de este delito se le impondrán, a juicio del Juez, las penas conjuntas o separadas de la pérdida de la custodia que tenga respecto a la víctima, la prohibición de ir a lugar determinado o residir en él y tratamientos psicológicos, reeducativos, integrales, especializados y gratuitos que serán impartidos por instituciones públicas.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2020*
+
+Los agravantes comunes a los delitos contra el desarrollo de la personalidad a que se refiere el artículo 142-Ñ, no son aplicables a este tipo penal.
+
+#### Capítulo IX · Agravantes comunes a los delitos contra el desarrollo de la personalidad
+
+###### Artículo 142-Ñ.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 7 DE NOVIEMBRE DE 2020*
+
+Se incrementarán en dos terceras partes las penas correspondientes a los delitos contra el desarrollo de la personalidad, cuando:
+
+El sujeto pasivo sea una persona menor de doce años;
+
+El sujeto pasivo sea descendiente o pariente consanguíneo hasta el cuarto grado del sujeto activo;
+
+*REFORMADA, P.O. 25 DE ENERO DE 2018*
+
+El sujeto activo tenga la patria potestad, tutela, guarda, custodia o habite ocasional o permanentemente en el mismo domicilio aunque éste no tenga parentesco con la víctima;
+
+*REFORMADA, P.O. 25 DE ENERO DE 2018*
+
+El sujeto activo se aproveche de lazos afectivos, una posición de confianza, autoridad, respeto, influencia o de dependencia para cometer el delito;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2014*
+
+El sujeto activo cometa algún delito contra el desarrollo de la personalidad sobre el mismo sujeto pasivo en más de una ocasión;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2014*
+
+El sujeto activo utilice la violencia física o psicológica para cometer el delito; o
+
+*ADICIONADA, P.O. 20 DE DICIEMBRE DE 2014*
+
+Cuando el delito sea cometido por más de una persona contra el mismo sujeto pasivo.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 7 DE NOVIEMBRE DE 2020*
+
+En los supuestos que establecen las fracciones II y III, de éste artículo, cuando el autor del delito tuviere derechos de tutela, patria potestad o a heredar bienes por sucesión legítima respecto de la víctima, además de la sanción señalada en el primer párrafo, perderá estos derechos; y en su caso el juez resolverá respecto a dar alimentos a la víctima en caso de que sea un acreedor alimenticio al que por ley esté obligado hasta que éste cumpla la mayoría de edad;
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 7 DE NOVIEMBRE DE 2020*
+
+El autor del delito en cualquiera de las circunstancias en que lo haya estará obligado como una parte de la reparación del daño a cubrir los gastos por las terapias psicológicas que la víctima requiera por indicaciones del profesional en la materia.
+
+###### Artículo 142-O.
+
+*REFORMADO, P.O. 16 DE JULIO DE 2022*
+
+A quien tenga con la víctima lazos consanguíneos o de parentesco, lazos afectivos, una posición de confianza, de autoridad, respeto, influencia o de dependencia y tenga conocimiento y no acuda a la autoridad competente para denunciar cualquiera de los delitos señalados en este capítulo, será castigado de dos a cinco años de prisión. Además, el juez decretará la pérdida de la patria potestad en los términos del presente Código.
+
+###### Artículo 142-P.
+
+*ADICIONADO, P.O. 29 DE JULIO DE 2023*
+
+Si en las investigaciones relacionadas con los delitos del presente Título en cualquier etapa del procedimiento se desprende que existieron acciones u omisiones dolosas de una o varias personas para captar, enganchar, transportar, transferir, retener, entregar, recibir o alojar a una o varias personas con fines de explotación, se estará a lo previsto en la Ley General para Prevenir, Sancionar y Erradicar los delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos.
+
+### Título SEXTO · REVELACION DE SECRETOS Y LA OBTENCION ILICITA DE INFORMACION
+
+#### Capítulo I · Revelación de secretos
+
+###### Artículo 143.
+
+Se impondrán de dos meses a un año de prisión al que sin justa causa, con perjuicio de alguien y sin consentimiento, revele algún secreto o comunicación reservada que conoce o ha recibido con motivo de la confianza en él depositada. Estos casos solo se perseguirán por querella de la parte ofendida.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1983*
+
+Cuando la revelación punible sea hecha por cualquier servidor público que preste servicios profesionales o técnicos, o cuando el secreto revelado o publicado sea de carácter industrial, se impondrán de uno a tres años de prisión y suspensión de profesión o cargo, de dos meses a un año.
+
+#### Capítulo II · La Obtención Ilícita de Información Electrónica
+
+###### Artículo 143 Bis.
+
+*ADICIONADO, P.O. 7 DE DICIEMBRE DE 2004*
+
+Al que sin autorización y de manera dolosa, copie, modifique, destruya o provoque pérdida de información contenida en sistemas o equipos de informática, se le impondrán de seis meses a cuatro años de prisión y de cien a seiscientos días de multa.
+
+Las penas previstas en este artículo se incrementarán en una mitad cuando el sujeto pasivo del delito sea una entidad pública o institución que integre el sistema financiero.
+
+#### Capítulo III · Utilización ilícita de información confidencial
+
+###### Artículo 143 Ter.
+
+*ADICIONADO, P.O. 23 DE AGOSTO DE 2012*
+
+Se impondrán de tres a seis años de prisión a la persona que, teniendo acceso a bases de datos con información confidencial de instituciones o personas, emplee esta información para fines ilícitos, o trasmita esta información a terceros para ser empleada con fines ilícitos.
+
+#### Capítulo IV · Suplantación de Identidad
+
+###### Artículo 143-Quáter.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Comete el delito de suplantación de identidad quien suplante con fines ilícitos o de lucro, se atribuya la identidad de otra persona por cualquier medio, u otorgue su consentimiento para llevar la suplantación de su identidad, produciendo con ello un daño moral o patrimonial, u obteniendo un lucro o un provecho indebido para sí o para otra persona. Este delito se sancionará con prisión de tres a ocho años y multa de mil a dos mil veces el valor diario de la Unidad de Medida y Actualización.
+
+*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2013*
+
+Serán equiparables al delito de suplantación de identidad y se impondrán las penas establecidas en este artículo:
+
+Al que por algún uso de medio electrónico, telemático o electrónico obtenga algún lucro indebido para sí o para otro o genere un daño patrimonial a otro, valiéndose de alguna manipulación informática o intercepción de datos de envío, cuyo objeto sea el empleo no autorizado de datos personales o el acceso no autorizado a base de datos automatizados para suplantar identidades;
+
+Al que transfiera, posea o utilice datos identificativos de otra persona con la intención de cometer, favorecer o intentar cualquier actividad ilícita; o
+
+Al que asuma, suplante, se apropie o utilice, a través de internet, cualquier sistema informático o medio de comunicación, la identidad de una persona física o jurídica que no le pertenezca, produciendo con ello un daño moral o patrimonial, u obteniendo un lucro o un provecho indebido para sí o para otra persona.
+
+*ADICIONADO, P.O. 12 DE NOVIEMBRE DE 2013*
+
+Se aumentará hasta en una mitad las penas previstas en el presente artículo, a quien se valga de la homonimia, parecido físico o similitud de la voz para cometer el delito; así como en el supuesto en que el sujeto activo del delito tenga licenciatura, ingeniería o cualquier otro grado académico en el rubro de informática, computación o telemática.
+
+### Título SEPTIMO · DELITOS POR HECHOS DE CORRUPCIÓN
+
+#### Capítulo I · Reglas Generales
+
+###### Artículo 144.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1983*
+
+Para los efectos de este título:
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Son servidores públicos: los que se consideran de tal forma en términos de la ley estatal en materia de responsabilidades de los servidores públicos;
+
+*REFORMADA, P.O. 26 DE SEPTIEMBRE DE 2017*
+
+Para la individualización de las sanciones previstas en este título, el juez tomará en cuenta, en su caso, si el servidor público es trabajador de base o de confianza; el grado de responsabilidad del encargo; su antigüedad en el empleo; sus antecedentes de servicio; sus percepciones; su grado de instrucción; y las circunstancias especiales de los hechos constitutivos del delito. Sin perjuicio de lo anterior, la categoría de servidor público de confianza será una circunstancia que podrá dar lugar a una agravación de la pena;
+
+*REFORMADA, P.O. 26 DE SEPTIEMBRE DE 2017*
+
+Salvo los casos establecidos en el artículo 145, fracción II, excepto que se encuentre suspendido el servidor público, y la V, de este Código, en todos los demás casos, se impondrá al responsable la sanción de destitución de su empleo, cargo o comisión;
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE MAYO DE 2019*
+
+A los responsables de alguno de los delitos a que se refiere este título, independientemente de otras sanciones, se les inhabilitará para trabajar en el servicio público y para participar en adquisiciones, arrendamientos, concesiones, servicios u obras públicas, notificando tal resolución a la Fiscalía Especializada en Combate a la Corrupción, como Órgano encargado del Registro Estatal de Inhabilitaciones, con motivo del dictado de sentencias penales ejecutoriadas de inhabilitación, de acuerdo a los siguientes criterios:
+
+*REFORMADO, P.O. 11 DE MAYO DE 2019*
+
+Será por un plazo de uno hasta diez años cuando no exista daño o perjuicio, ni exista beneficio o lucro alguno, para sí o para diversa persona o cuando el monto de la afectación o beneficio obtenido para sí o para diversa persona por la comisión del delito no exceda de doscientas veces el valor diario de la Unidad de Medida y Actualización; y
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 27 DE AGOSTO DE 2026*
+
+Cuando el monto de la afectación o beneficio obtenido por la comisión del delito exceda el límite señalado en el inciso anterior, se aplicará inhabilitación de uno hasta diez años si el monto de la afectación no excede de doscientas veces el valor diario de la Unidad de Medida y Actualización, y de diez a veinte años si el monto excede de dicho límite. Cuando no se cause daños o perjuicios, ni exista beneficio o lucro alguno, se podrán imponer de tres meses a un año de inhabilitación.
+
+*REFORMADO, P.O. 27 DE AGOSTO DE 2026*
+
+Cuando los delitos a que se refieren los artículos 145, 147, 148, 152 y 153 sean cometidos por servidores públicos electos popularmente o cuyo cargo se encuentre sujeto a ratificación del Congreso del Estado, las penas previstas se aumentarán hasta en un tercio;
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
+
+Cuando los delitos a los que se refiere el presente título, sean cometidos por servidores públicos miembros de alguna corporación policiaca, las penas previstas serán aumentadas hasta en una mitad;
+
+*REFORMADA, P.O. 27 DE AGOSTO DE 2026*
+
+Cuando el responsable tenga el carácter de particular, el juez deberá imponer la sanción de inhabilitación de tres meses a ocho años cuando se trate de persona física, y de tres meses a diez años cuando se trate de persona moral.
+
+#### Capítulo II · Ejercicio Indebido y Abandono del Servicio Público
+
+###### Artículo 145.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE JULIO DE 2019*
+
+Comete el delito de ejercicio indebido y abandono del servicio, el servidor público que incurra en alguno de los casos siguientes:
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Que ejerza las funciones de su empleo cargo o comisión, sin haber tomado posesión legítima o sin satisfacer todos los requisitos legales;
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Que continúen ejerciendo las funciones de su empleo, cargo o comisión, después de haber sido notificado sobre la revocación de su nombramiento o que se le ha suspendido o destituido, por quien tenga facultades para hacerlo;
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Que nombrado por un tiempo determinado, continúe ejerciendo las funciones del empleo cargo o comisión, después de haber cumplido el término por el cual se le nombró;
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Que ejerza algún empleo, cargo o comisión, distinto al que realmente tuviese que ejercer;
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Que sin habérsele admitido la renuncia de su empleo, cargo o comisión, lo abandone sin causa justificada;
+
+*ADICIONADA, P.O. 11 DE JULIO DE 2019*
+
+Que teniendo conocimiento por razón de su empleo, cargo o comisión que pueden resultar gravemente afectados el patrimonio o los intereses de alguna dependencia de los tres órdenes de Gobierno, por cualquier acto u omisión y no informe por escrito a su superior jerárquico o lo evite si está dentro de sus facultades;
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Que teniendo la obligación de estar presente, abandone intencionalmente los servicios de vigilancia, custodia, protección o de dar seguridad a personas, lugares, instalaciones u objetos, incumpliendo con su deber y con ello propiciar daño a las personas, lugares u objetos; o la pérdida o sustracción de objetos que se encuentren bajo su cuidado.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE JULIO DE 2019*
+
+Al servidor público que cometa alguno de los delitos previstos en las fracciones I, II y III, se le impondrá de uno a tres años de prisión y multa de treinta a doscientas veces el valor diario de la Unidad de Medida de (sic) Actualización.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE JULIO DE 2019*
+
+Al infractor de las fracciones IV, V, VI y VII se le impondrá de dos a seis años de prisión y multa de treinta a doscientos (sic) veces el valor diario de la Unidad de Medida de (sic) Actualización.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE JULIO DE 2019*
+
+Además de las penas señaladas en los incisos anteriores se le inhabilitará de conformidad con lo establecido en la fracción IV del artículo 144 de este Código.
+
+#### Capítulo III · Abuso de Autoridad
+
+###### Artículo 146.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE JULIO DE 2019*
+
+Cometen el delito de abuso de autoridad los servidores públicos que incurran en alguno de los siguientes casos:
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Cuando, para impedir la ejecución de una Ley, Decreto o Reglamento, el cobro de un impuesto o el cumplimiento de una resolución judicial, pide auxilio a la fuerza pública o la emplee con este objeto;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Cuando en el ejercicio de sus funciones, o con motivo de ellas, hiciere violencia a una persona, sin causa legítima, o la vejare;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Cuando, indebidamente, retarde o niegue a los particulares la protección o servicio que tenga obligación de prestarles, o impida la presentación o el curso de una solicitud;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Cuando ejecute, autorice o permita cualquier acto atentatorio a los derechos garantizados por la Constitución Política de los Estados Unidos Mexicanos, y por la del Estado;
+
+*ADICIONADA, P.O. 11 DE JULIO DE 2019*
+
+Cuando estando encargado de administrar justicia se niegue injustificadamente a despachar un asunto pendiente dentro de los términos establecidos por la ley, ya sea bajo cualquier pretexto o silencio de la Ley;
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Cuando el encargado o elemento operativo de una fuerza pública o perito requerido legalmente por una autoridad competente para que preste auxilio se niegue a dárselo o lo retrase injustificadamente;
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Cuando obtenga parte o todo el sueldo de un subalterno, o le exija dadivas u otro servicio indebido;
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Cuando aproveche el poder y autoridad propios del empleo, cargo o comisión que desempeñe para satisfacer indebidamente algún interés propio o de cualquier otra persona aún cuando no sea de orden económico;
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Cuando haga que se le entreguen fondos, valores u otras cosas, cuya guarda o administración no le corresponda. Si se los apropiara o dispusiera de ellos los responsables serán acreedores a las sanciones que les correspondan, por cualquier otro delito cometido;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Cuando, estando encargado de cualquier establecimiento destinado a la ejecución de las sanciones privativas de libertad, de instituciones de readaptación social o de custodia, de rehabilitación de menores, de reclusorios preventivos o administrativos, sin los requisitos legales, reciba como presa, detenida, arrestada o interna a una persona, o la mantenga privada de su libertad, sin dar parte del hecho a la autoridad correspondiente, niegue que está detenida, si lo estuviere; o no cumpla la orden de libertad girada por la autoridad competente;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Cuando, en el ejercicio de sus funciones, tenga conocimiento de una privación ilegal de la libertad y no la denunciase inmediatamente a la autoridad competente, o no la haga cesar, también inmediatamente si esto estuviere en sus atribuciones;
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Cuando, a sabiendas, autorice o contrate a quien se encuentre legalmente inhabilitado para desempeñar un empleo, cargo o comisión en el servicio público, o para participar en adquisiciones, arrendamientos, concesiones, servicios u obras públicas;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Cuando otorgue cualquiera identificación que acredite, como servidor público, a quien no lo sea;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Cuando por sí, o por interpósita persona, intimide a otro para evitar a éste o a un tercero que denuncie, formule querella o aporte información relativa a la presunta comisión de una conducta sancionada por la ley; y
+
+*ADICIONADA, P.O. 1 DE SEPTIEMBRE DE 1994*
+
+Cuando se ejecute una orden judicial de aprehensión, sin poner al inculpado a disposición del juez sin dilación alguna;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+No resolver la vinculación a proceso, dentro de las setenta y dos horas siguientes a que el imputado fue puesto a disposición del juez, salvo que se haya solicitado la ampliación del término constitucional, en cuyo caso deberá tomarse en consideración este último, con excepción de los casos en que suspenda el procedimiento;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Ejercer sobre los detenidos, imputados o acusados toda forma de incomunicación, intimidación o tortura;
+
+*REFORMADA, P.O. 6 DE ENERO DE 2005*
+
+Cuando, con motivo de la querella, denuncia o información a que hace referencia la fracción anterior, realice una conducta ilícita u omita una lícita debida, que lesione los intereses de las personas que las presenten o aporten, o de algún tercero con quien dichas personas guarden algún vínculo familiar, de negocios o afectivo; y
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 11 DE DICIEMBRE DE 2018*
+
+Cuando asigne o disponga para su protección o la de terceros, de elementos operativos para que realicen funciones de personal de protección, custodia, guardia o vigilancia personal, sin cumplir con los requisitos previstos en la ley aplicable;
+
+*REFORMADA, P.O. 26 DE SEPTIEMBRE DE 2012*
+
+Cualquier servidor público que, teniendo la obligación de ejecutar créditos fiscales a favor de la institución en que labore, no los ejecute o no realice trámites relativos para su ejecución;
+
+*ADICIONADA, P.O. 26 DE SEPTIEMBRE DE 2012*
+
+A quien apruebe u otorgue un nombramiento supernumerario que trascienda el periodo constitucional del titular de la entidad pública, en el que se otorgó;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2016*
+
+A quien apruebe u otorgue definitivita (sic) en el puesto, empleo, cargo o comisión al servidor público, tenga un nombramiento temporal de carácter interino, provisional o de obra determinada, sin observar lo dispuesto por la legislación y reglamentación relativa al escalafón, servicio civil o la aplicable;
+
+*REFORMADA, P.O. 10 DE NOVIEMBRE DE 2016*
+
+A quien apruebe u otorgue un nombramiento a un servidor público, cuando contravenga lo dispuesto por la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios; o
+
+*REFORMADA, P.O. 8 DE SEPTIEMBRE DE 2026*
+
+A quien apruebe en los presupuestos de egresos, remuneraciones para los servidores públicos que contravengan lo dispuesto en el artículo 111 de la Constitución Política del Estado de Jalisco;
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 8 DE SEPTIEMBRE DE 2026*
+
+Retener o detener de manera ilegal de una persona, con el ánimo de intimidarla, provocarle un daño o perjuicio de carácter patrimonial, o bien para obligarla a dar, hacer, dejar de hacer o tolerar algo obteniendo un beneficio para sí o para otro.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 1983*
+
+Al que cometa el delito de abuso de autoridad se le impondrán las siguientes sanciones:
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Si el monto del beneficio económico que reporte al responsable por los actos que aquí se señalan, no excede del importe de ciento noventa y seis veces el valor diario de la Unidad de Medida y Actualización, se le impondrán de uno a cinco años de prisión y multa de dos a veinte veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADO, P.O. 11 DE JULIO DE 2019*
+
+Si excede del monto a que se refiere el inciso anterior, se impondrán de tres a nueve años de prisión y multa hasta por el importe de ciento noventa y seis veces el valor diario de la Unidad de Medida y Actualización; o
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1983*
+
+Si la comisión del hecho no reporta beneficio económico, se impondrán al responsable, de uno a cinco años de prisión.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 8 DE SEPTIEMBRE DE 2026*
+
+Al infractor de la fracción XXV una pena de tres a ocho años de prisión, destitución e inhabilitación del cargo y multa de cien a quinientas veces el valor diario de la Unidad de Medida y Actualización. Si la intimidación constituye otro delito, se aplicarán las reglas del concurso.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 8 DE SEPTIEMBRE DE 2026*
+
+Si se aplica la violencia en la detención, la pena se aumentará de uno a tres años de prisión.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE JULIO DE 2019*
+
+Además de las penas señaladas en los incisos anteriores se le inhabilitará de conformidad con lo establecido en la fracción IV del artículo 144 de este Código.
+
+#### Capítulo IV · Cohecho
+
+###### Artículo 147.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE JULIO DE 2019*
+
+Comete el delito de cohecho:
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 11 DE JULIO DE 2019*
+
+El servidor público que por sí o por interpósita persona, en cualquier momento solicite o reciba indebidamente dinero o cualquier otra dádiva o servicio, ya sea para sí o para otro, o acepte una promesa para hacer o dejar de hacer algo relacionado a su empleo, cargo o comisión; y
+
+*ADICIONADA, P.O. 11 DE JULIO DE 2019*
+
+La persona física o jurídica que dé, prometa o entregue cualquier beneficio a un servidor público, con la finalidad de que haga u omita un acto justo o injusto relacionado con el ejercicio de sus funciones en su empleo cargo o comisión.
+
+*REFORMADO [N. DE E. ADICIONADO ESTE PÁRRAFO CON SUS INCISOS], P.O. 11 DE JULIO DE 2019*
+
+Al que comete el delito de cohecho se le impondrán las siguientes sanciones:
+
+Si el monto de lo solicitado o entregado no excede del importe de veinte veces el valor diario de la Unidad de Medida y Actualización, se le impondrá al responsable una pena de diez a cincuenta jornadas de trabajo a favor de la comunidad y multa por el importe de veinte a cien veces el valor diario de la Unidad de Medida y Actualización.
+
+Si el monto de lo solicitado o recibido excede del importe señalado en el inciso anterior, pero no excede de doscientas veces el valor diario de la Unidad de Medida y Actualización, se le impondrá una pena de uno a seis años de prisión y multa por el importe de veinte a cien veces el valor diario de la Unidad de Medida y Actualización.
+
+Si excede del monto a que se refiere el inciso anterior, se le impondrá de dos a doce años de prisión y multa hasta por el importe de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización.
+
+Además de las penas señaladas en los incisos anteriores se le inhabilitará de conformidad con lo establecido en la fracción IV del artículo 144 de este Código.
+
+En ningún caso se devolverá a los responsables del delito de cohecho, el dinero o dádivas entregadas, las mismas se aplicarán en beneficio del Estado.
+
+#### Capítulo V · Peculado
+
+###### Artículo 148.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 26 DE SEPTIEMBRE DE 2017*
+
+Comete el delito de peculado:
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Todo servidor público que para su beneficio o el de una tercera persona física o jurídica, distraiga de su objetivo (sic) dinero, valores, fincas o cualquier para (sic) cosa perteneciente al Estado o Municipio, Organismo Público o a un particular, si por razón de su cargo lo hubiere recibido en administración, en depósito, en custodia o por otra causa;
+
+*ADICIONADA, P.O. 11 DE JULIO DE 2019*
+
+El servidor público que autorice o consienta el pago o la inclusión, en nóminas oficiales, de personas que, recibiendo un salario del Estado o de los Municipios, no desempeñe sus servicios, así como al que dolosamente autorice, ejecute el pago, o lo reciba; y
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Cualquier persona física o jurídica que sin tener carácter de servidor público y estando obligada a la custodia, administración o aplicación de recursos públicos, los distraiga de su objetivo para sus usos propios o ajenos o les dé una aplicación diferente a las que se les destinó.
+
+*REFORMADO [N. DE E. ADICIONADO ESTE PÁRRAFO CON SUS INCISOS], P.O. 11 DE JULIO DE 2019*
+
+Al que cometa el delito de peculado se le impondrán las siguientes sanciones:
+
+Si el monto de lo distraído no excede del equivalente a doscientas veces el valor diario de la Unidad de Medida y Actualización, se le impondrá al responsable una pena de tres meses a seis años de prisión; multa por el importe de veinte a cien veces el valor diario de la Unidad de Medida y Actualización.
+
+Si excede el monto a que se refiere el inciso anterior, se impondrá al responsable de dos a doce años de prisión; multa hasta por el importe de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE JULIO DE 2019*
+
+Además de las penas señaladas en los incisos anteriores se le inhabilitará de conformidad con lo establecido en la fracción IV del artículo 144 de este Código.
+
+###### Artículo 149.
+
+(DEROGADO, P.O. 11 DE JULIO DE 2019)
+
+#### Capítulo VI · Concusión
+
+###### Artículo 150.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2019*
+
+Comete el delito de concusión todo servidor público que, en su carácter de tal y a título de impuesto, derecho o contribución, recargo, renta, rédito, salario, cooperación o emolumento, exija por sí o por medio de otro, dinero, valores, servicio o cualquier otra cosa indebida, o en mayor cantidad que la señalada por la ley.
+
+Al que cometa el delito de concusión se le impondrán las siguientes sanciones:
+
+Cuando la cantidad o el valor de lo exigido indebidamente no exceda del importe de ciento noventa y seis veces el valor diario de la Unidad de Medida y Actualización, se impondrá al responsable una pena de tres meses a dos años de prisión y multa por el importe de treinta a cien veces el valor diario de la Unidad de Medida y Actualización.
+
+Si excede del monto a que se refiere el inciso anterior, se impondrá al responsable de dos a doce años de prisión y multa por el importe de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización.
+
+Además de las penas señaladas en los incisos anteriores se le inhabilitará de conformidad con lo establecido en la fracción IV del artículo 144 de este Código.
+
+#### Capítulo VII · Delitos Cometidos en la Custodia o Guarda de Documentos
+
+###### Artículo 151.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE JULIO DE 2019*
+
+Son delitos los cometidos en la custodia o guarda de documentos, por el servidor público que:
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+Sustraiga, destruya, oculte, utilice o inutilice ilícitamente documentos, papeles u objetos que les hayan sido confiados, o a los que tengan acceso por razón de su cargo;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Quebranten o consientan en quebrantar los sellos de documentos o efectos sellados por autoridad competente, que tengan bajo su custodia; y
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Abran, o consientan que se abran sin la autorización correspondiente, papeles o documentos cerrados que tengan bajo su custodia.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2019*
+
+Cuando se sustraigan, destruyan, alteren, oculten o se impida el acceso a la información financiera de las entidades fiscalizadas requerida por la Auditoría Superior del Estado de Jalisco para dictaminar las cuentas públicas, la pena se aumentará en una mitad.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE JULIO DE 2019*
+
+Al que cometa el delito de custodia o guarda de documentos se le impondrán de uno a cuatro años de prisión.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE JULIO DE 2019*
+
+Además de las penas señaladas en el párrafo anterior se le inhabilitará de conformidad con lo establecido en la fracción IV del artículo 144 de este Código.
+
+#### Capítulo VIII · Uso Ilícito de Atribuciones y Facultades
+
+###### Artículo 152.
+
+*[N. DE E. DE CONFORMIDAD CON LAS REFORMAS APROBADAS EN EL DECRETO NÚMERO 27295/LXII/19 PUBLICADO EN EL P.O. DE 11 DE JULIO DE 2019, SE MODIFICÓ DE FORMA SUSTANCIAL LA ESTRUCTURA DEL PRESENTE ARTÍCULO]*
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE JULIO DE 2019*
+
+Comente (sic) el delito de uso ilícito de atribuciones y facultades:
+
+*ADICIONADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE JULIO DE 2019*
+
+1\. El servidor público que ilícitamente:
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Otorgue concesiones de prestación de servicio público o de explotación, aprovechamiento y uso de bienes de dominio del Estado y de los Municipios;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Otorgue permisos, licencias o autorizaciones de contenido económico;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Otorgue franquicias, exenciones, deducciones o subsidios sobre impuestos, derechos, productos, aprovechamientos o aportaciones y cuotas, de seguridad social, en general, sobre los ingresos fiscales, y sobre precios y tarifas de los bienes y servicios producidos o prestados en la Administración Pública Estatal o Municipal;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Otorgue, realice o contrate obras públicas, deuda, adquisiciones, arrendamientos, enajenaciones de bienes o servicios, o colocaciones de fondos y valores, con recursos económicos públicos;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+De los fondos recibidos por razón de su cargo, dolosamente, una aplicación pública distinta de aquélla a que estuvieren destinados, o hiciere un pago ilegal;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Promueva o gestione por sí o por interpósita persona, la tramitación o resolución ilícita de negocios públicos, ajenos a los inherentes a su empleo, cargo o comisión;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Otorgue por sí o por interpósita persona, en el desempeño de su empleo, cargo o comisión, contratos, concesiones, permisos, licencias, autorizaciones, franquicias, exenciones, deducciones o subsidios; efectúe compras o ventas o realice cualquier acto jurídico en beneficio propio, de su cónyuge, descendientes o ascendientes, parientes por consanguinidad o afinidad hasta el cuarto grado, a cualquier tercero con el que tenga vínculos afectivos, económicos o dependencia directa, socios o a sociedades de las que el servidor público o las personas antes referidas formen parte;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Se valga de la información que posea por razón de su empleo cargo o comisión sea o no materia de sus funciones y que no sea de conocimiento público, para hacer por sí, o por interpósita persona, inversiones, enajenaciones o adquisiciones, o cualquier otro acto que le produzca algún beneficio económico indebido, a o cualquiera de las personas mencionadas en la frac. VII.
+
+*ADICIONADA, P.O. 11 DE JULIO DE 2019*
+
+Siendo responsable de administrar o verificar directamente el cumplimiento de los términos de una concesión, permiso, asignación o contrato, se haya abstenido o sido omiso en cumplir con dicha obligación.
+
+*ADICIONADO [N. DE E. CON SUS FRACCIONES], P.O. 11 DE JULIO DE 2019*
+
+2\. La persona física o jurídica que:
+
+En perjuicio del patrimonio o del servicio público de otra persona, solicite, participe o promueva la perpetración de cualquiera de los delitos previstos en este artículo;
+
+En su carácter de contratista, permisionario, asignatario, titular de una concesión de prestación de un servicio público de explotación, aprovechamiento o uso de bienes del dominio del Estado o sus Municipios, con la finalidad de obtener un beneficio para sí o par (sic) un tercero genere o utilice información falsa o alterada respecto de los rendimientos o beneficios que obtenga; o cuando estando legalmente obligado a entregar dicha información la oculte; y
+
+Que en beneficio propio o de terceros, por sí o por interpósita persona intervenga valiéndose de su influencia afectiva, política, laboral, familiar o moral ante los servidores públicos facultados para tomar decisiones en negocios públicos, para promover la resolución de los mismos, a cambio de obtener un beneficio para sí o para otro.
+
+*REFORMADO [N. DE E. CON SUS INCISOS ], P.O. 11 DE JULIO DE 2019*
+
+Al que cometa el delito de uso ilícito de atribuciones y facultades se le impondrán las siguientes sanciones:
+
+Cuando el monto a que asciendan las operaciones a que hace referencia este artículo, no exceda del equivalente de quinientas veces el valor diario de la Unidad de Medida y Actualización, se impondrán de tres meses a dos años de prisión y multa de treinta a trescientas veces el valor de la Unidad de Medida de (sic) Actualización.
+
+Cuando exceda del monto señalado en el inciso anterior, se impondrán de dos a doce años de prisión y multa de treinta a trescientas veces el valor de la Unidad de Medida de (sic) Actualización.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2019*
+
+Además de las penas señaladas en los incisos anteriores se le inhabilitará de conformidad con lo establecido en la fracción IV del artículo 144 de este Código.
+
+#### Capítulo IX · Enriquecimiento Ilícito
+
+###### Artículo 153.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2019*
+
+Existe enriquecimiento ilícito cuando el servidor público durante el tiempo de su encargo, o por motivos del mismo, por sí o por interpósita persona, aumente sustancialmente su patrimonio, adquiera bienes o se conduzca como dueño sobre ellos, cuando no pueda justificar su procedencia lícita; o de los que dispongan su cónyuge y sus dependientes económicos directos, salvo que el servidor público acredite que éstos los obtuvieron con recursos de procedencia lícita.
+
+Al que cometa el delito de enriquecimiento ilícito se le impondrán las siguientes sanciones:
+
+Cuando el monto no exceda del equivalente de quinientas veces el valor diario de la Unidad de Medida y Actualización, se impondrán de tres meses a dos años de prisión, y multa de treinta a cien veces el valor diario de la Unidad de Medida y Actualización;
+
+Cuando el monto exceda de la cantidad que resulte en el inciso anterior, se impondrán de dos a catorce años de prisión y multa de cien a doscientas veces el valor diario de la Unidad de Medida y Actualización; y
+
+En todos los casos, el decomiso de los bienes obtenidos con el ilícito, incluyendo dinero y los intereses que el capital hubiere devengado, será en beneficio del Estado.
+
+Además de las penas señaladas en los incisos anteriores se le inhabilitará de conformidad con lo establecido en la fracción IV del artículo 144 de este Código.
+
+#### Capítulo X · Delitos cometidos en la Administración de Justicia y en otros Ramos del Poder Público
+
+###### Artículo 154.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE JULIO DE 2019*
+
+Son delitos cometidos en la administración pública y en otros Ramos del Poder Público, por el servidor público, los siguientes:
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Conocer a sabiendas de negocios para los cuales tengan impedimento legal, o abstenerse de conocer de los que les corresponden sin tener impedimento para ello;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Desempeñar algún cargo particular que la Ley les prohíba, u otro puesto o empleo oficial, una vez que tenga conocimiento de la resolución de incompatibilidad correspondiente, en los términos de la Ley Reglamentaria del Art. 62 de la Constitución del Estado;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Litigar, por sí o por interpósita persona, cuando tengan impedimento legal para hacerlo;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Dirigir o aconsejar sistemáticamente a las personas que ante ellos litiguen, propiciando con ello alguna ventaja para las partes;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+No cumplir, sin causa fundada para ello, una disposición que legalmente se le comunique por superior competente;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Realizar la detención de un individuo durante la investigación fuera de los casos señalados por la ley, o no poner al detenido a disposición del juez dentro de los plazos señalados en la Constitución Política de los Estados Unidos Mexicanos;
+
+*REFORMADA, P.O. 1 DE SEPTIEMBRE DE 1994*
+
+Ejecutar actos, o incurrir en omisiones, que produzcan un daño o concedan una ventaja indebida a los interesados en un negocio, o a cualquier otra persona;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Abstenerse injustificadamente el agente del Ministerio Público, de ejercer la acción penal que corresponda de una persona que se encuentre detenida a su disposición como imputado de algún delito, cuando esta sea procedente conforme a la Constitución y a las leyes de la materia, en los casos en que la ley les imponga esa obligación; o ejercitar la acción penal cuando no preceda denuncia, acusación o querella;
+
+*REFORMADA, P.O. 1 DE SEPTIEMBRE DE 1994*
+
+Retardar o entorpecer dolosamente o por negligencia, la administración de justicia;
+
+*REFORMADA, P.O. 1 DE SEPTIEMBRE DE 1994*
+
+Concretarse a aceptar el cargo de defensor de oficio de un inculpado, o ya siéndolo, a solicitar la libertad caucional que menciona la frac. I del Art. 20 de la Constitución Política de los Estados Unidos Mexicanos, y no promover injustificadamente, las diligencias conducentes, o no interponer los recursos y medios de defensa procedentes contra las resoluciones en que se adviertan violaciones notorias a la ley;
+
+*REFORMADA, P.O. 1 DE SEPTIEMBRE DE 1994*
+
+Dictar u omitir una resolución de trámite o de fondo o una sentencia definitiva, con violación de algún precepto terminante de la ley o manifiestamente contraria a las constancias de autos, cuando se obre por motivos injustificados y no por simple error de opinión;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Procurar la impunidad de los delitos o faltas de que tenga conocimiento en el ejercicio de sus funciones, abstenerse de hacer denuncia de ellos o entorpecer su investigación;
+
+*ADICIONADA, P.O. 27 DE MAYO DE 2008*
+
+Coaccione a la víctima de un delito a desistirse de procedimientos legales contra el generador o probable responsable de un delito.
+
+*REFORMADA, P.O. 4 DE MARZO DE 2017*
+
+No custodiar o dejar de custodiar injustificadamente el lugar de los hechos materia del delito, hasta su entrega a la autoridad competente o hasta recibir indicación expresa de ésta de dejar de custodiar;
+
+*REFORMADA, P.O. 4 DE MARZO DE 2017*
+
+Manipule, borre, oculte, sustraiga, altere, sustituya, dañe, contamine, modifique los indicios, huellas, vestigios, instrumentos, objetos o productos del delito encontrados en el lugar de los hechos materia del delito;
+
+*ADICIONADA, P.O. 4 DE MARZO DE 2017*
+
+A quien ejerciendo funciones de supervisor de libertad o con motivo de ellas hiciera amenazas, hostigue o ejerza violencia en contra de la persona procesada, sentenciada, su familia o sus posesiones;
+
+*ADICIONADA, P.O. 4 DE MARZO DE 2017*
+
+A quien ejerciendo funciones de supervisor de libertad indebidamente requiera favores, acciones o cualquier transferencia de bienes de la persona procesada, sentenciada o su familia;
+
+*REFORMADA, P.O. 7 DE NOVIEMBRE DE 2020*
+
+A quien ejerciendo funciones de supervisor de libertad falsee informes o reportes al Juez de Ejecución;
+
+*REFORMADA, P.O. 7 DE NOVIEMBRE DE 2020*
+
+Manipule, borre, oculte, sustraiga, altere, sustituya, dañe, contamine, modifique los indicios, huellas, vestigios, instrumentos, objetos o productos del delito encontrados en el lugar de los hechos materia del delito o interfiera de manera indebida en el procedimiento de cadena de custodia; o
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 7 DE NOVIEMBRE DE 2020*
+
+Viole o infrinja una orden de protección preventiva y/o de emergencia de las establecidas en la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Jalisco y/o en el Código Nacional de Procedimientos Penales.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
+
+En los casos en que con motivo de la comisión de estos delitos, se obtenga un beneficio económico que no exceda del importe de ciento noventa veces el valor diario de la Unidad de Medida y Actualización, se impondrán al responsable de uno a cuatro años de prisión y multa de treinta a cien veces el valor diario de la Unidad de Medida y Actualización.
+
+*REFORMADO, P.O. 26 DE SEPTIEMBRE DE 2017*
+
+Si el monto del beneficio obtenido excede del señalado en el párrafo anterior, se impondrá al responsable, de cuatro a diez años de prisión y multa hasta por el importe de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización.
+
+*REFORMADO, P.O. 11 DE JULIO DE 2019*
+
+Al que incurra en las conductas de los delitos cometidos en la Administración de Justicia y en otros Ramos del Poder Público se le impondrán de uno a cuatro años de prisión y multa de treinta a cien veces el valor diario de la Unidad de Medida de (sic) Actualización.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE JULIO DE 2019*
+
+Además de la pena señalada en el párrafo anterior se le inhabilitará de conformidad con lo establecido en la fracción IV del artículo 144 de este Código.
+
+### Título SÉPTIMO BIS · De los Delitos cometidos por Servidores Públicos o Particulares Contra la Integridad Física y Mental de las Personas
+
+#### Capítulo I · De la Desaparición Forzada de Personas
+
+###### Artículo 154-A.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE JULIO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27295/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE JULIO DE 2019*
+
+COMETE EL DELITO DE DESAPARICIÓN FORZADA DE PERSONAS EL SERVIDOR PÚBLICO, EL PARTICULAR ACTUANDO POR ORDEN DE AUTORIDAD O INTEGRANTE DE LOS CUERPOS DE SEGURIDAD PÚBLICA QUE PRIVE DE LA LIBERTAD A UNA O MÁS PERSONAS, CUALQUIERA QUE FUERE SU FORMA, SEGUIDO DE LA NEGATIVA DE RECONOCER DICHA PRIVACIÓN DE LIBERTAD O DE INFORMAR SOBRE LA SUERTE, DESTINO O PARADERO DE LA PERSONA.
+
+*ADICIONADO, P.O. 15 DE OCTUBRE DE 2013*
+
+Es sujeto activo del delito de desaparición forzada de personas quien intervenga actuando con la autorización, la ayuda, la aquiescencia o tolerancia directa o indirecta de servidores públicos o de integrantes de seguridad pública.
+
+*ADICIONADO, P.O. 15 DE OCTUBRE DE 2013*
+
+Serán igualmente considerados como sujeto activo el particular que prive de la libertad a una o más personas, cualquiera que fuere su forma, seguido de la falta de información o de la negativa a reconocer dicha privación de libertad o de informar sobre el paradero de la persona, aunque en ello no participen servidores públicos en ningún grado
+
+*ADICIONADO, P.O. 15 DE OCTUBRE DE 2013*
+
+El delito de desaparición forzada se considera permanente e imprescriptible.
+
+###### Artículo 154-B.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE JULIO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27295/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE JULIO DE 2019*
+
+SE IMPONDRÁ UNA PENA DE CUARENTA A SESENTA AÑOS DE PRISIÓN Y MULTA DE DIEZ MIL A VEINTE MIL VECES EL VALOR DIARIO DE LA UNIDAD DE MEDIDA Y ACTUALIZACIÓN A QUIEN COMETA EL DELITO DE DESAPARICIÓN FORZADA DE PERSONAS.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ DEL PÁRRAFO PRIMERO DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE JULIO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27295/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE JULIO DE 2019*
+
+SE INCREMENTARÁ LA PENA HASTA EN UNA MITAD CUANDO:
+
+(NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL INCISO A) DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 24 DE MARZO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27249/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
+
+*REFORMADO, P.O. 23 DE MARZO DE 2019*
+
+LA VÍCTIMA DEL DELITO SEA MENOR DE EDAD, MUJER, PERSONA CON DISCAPACIDAD, INDÍGENA, PERSONA DE LA TERCERA EDAD, DEFENSOR DE LOS DERECHOS HUMANOS O PERIODISTA, ESTOS DOS ÚLTIMOS CON MOTIVO DE SU ACTIVIDAD COMO TALES; O
+
+(NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL INCISO B) DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 24 DE MARZO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27249/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).
+
+*REFORMADO, P.O. 23 DE MARZO DE 2019*
+
+LA VÍCTIMA DEL DELITO SEA PERSONA QUE DESARROLLE FUNCIONES DE SEGURIDAD PÚBLICA, PROCURACIÓN O IMPARTICIÓN DE JUSTICIA, CON MOTIVO DEL CUMPLIMIENTO DE DICHAS FUNCIONES O POR CONSECUENCIA DEL ENCARGO.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA FRACCIÓN II DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 24 DE MARZO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27249/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADA [N. DE E. ANTES PÁRRAFO CUARTO], P.O. 23 DE MARZO DE 2019*
+
+LAS PENAS PREVISTAS PARA EL DELITO DE DESAPARICIÓN FORZADA SE AUMENTARÁN HASTA EL DOBLE CUANDO LA DESAPARICIÓN FORZADA SEA PERPETRADA COMO PARTE DE UN ATAQUE GENERALIZADO O SISTEMÁTICO CONTRA UNA POBLACIÓN CIVIL; Y
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA FRACCIÓN III DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 24 DE MARZO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27249/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADA [N. DE E. ANTES PÁRRAFO TERCERO], P.O. 23 DE MARZO DE 2019*
+
+SI DENTRO DE LOS CINCO DÍAS SIGUIENTES A SU DETENCIÓN SE DIERA LA LIBERACIÓN DE LA VÍCTIMA, LA PENA APLICABLE SERÁ DE SEIS A DOCE AÑOS DE PRISIÓN, SIN PERJUICIO DEL CONCURSO DE DELITOS.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL PENÚLTIMO PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 24 DE MARZO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27249/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO, P.O. 23 DE MARZO DE 2019*
+
+LAS PENAS PODRÁN SER DISMINUIDAS HASTA EN CINCUENTA POR CIENTO EN BENEFICIO DE AQUEL QUE HUBIERE PARTICIPADO EN LA COMISIÓN DEL DELITO, CUANDO SUMINISTRE INFORMACIÓN QUE PERMITA ESCLARECER LOS HECHOS Y CUANDO CONTRIBUYA A LOGRAR LA APARICIÓN CON VIDA DE LA VÍCTIMA.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DEL ÚLTIMO PÁRRAFO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 24 DE MARZO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27249/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 23 DE MARZO DE 2019*
+
+EL ESTADO PROPORCIONARÁ MEDIDAS DE PROTECCIÓN Y RESGUARDARÁ LA IDENTIDAD DE LA PERSONA O PERSONAS QUE SIRVAN COMO TESTIGOS O QUE PROPORCIONEN INFORMACIÓN QUE CONDUZCA A LA EFECTIVA LOCALIZACIÓN DE LA VÍCTIMA, CON EL FIN DE SALVAGUARDAR SU INTEGRIDAD FÍSICA.
+
+###### Artículo 154-C.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE JULIO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27295/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO, P.O. 11 DE JULIO DE 2019*
+
+Al servidor público o integrante de los cuerpos de seguridad pública que haya sido condenado por el delito de desaparición forzada de personas, además de las penas anteriores, se le destituirá del cargo y se le inhabilitará de manera perpetua para desempeñar cargo, comisión o empleo públicos.
+
+###### Artículo 154-D.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE OCTUBRE DE 2016, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 25840/LXI/16, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se sancionará de cinco a diez años de prisión y multa de mil a cuatro mil veces el valor diario de la Unidad de Medida y Actualización, además de la inhabilitación para el desempeño de cualquier cargo, empleo o comisión públicos de cinco a diez años, al servidor público que teniendo conocimiento de la comisión del delito de desaparición forzada de personas, no adoptare las medidas necesarias y razonables para evitar su consumación.
+
+###### Artículo 154-E.
+
+*ADICIONADO, P.O. 15 DE OCTUBRE DE 2013*
+
+Se impondrá de dos a ocho años de prisión y de doscientos a mil días de multa al que en relación con las conductas sancionadas por los artículos anteriores:
+
+Obstruya la actuación de las autoridades;
+
+Intimide a la víctima, a sus familiares o a sus representantes o gestores durante o después de la desaparición, para que no realicen la denuncia correspondiente o no colaboren con las autoridades competentes; o
+
+Conociendo los planes para la comisión del delito de desaparición forzada de persona, sin ser partícipe, no diere aviso a la autoridad.
+
+###### Artículo 154-F.
+
+*ADICIONADO, P.O. 15 DE OCTUBRE DE 2013*
+
+En ningún caso y bajo ninguna circunstancia serán excluyentes o atenuantes de responsabilidad para cometer el delito de desaparición forzada de persona, la obediencia por razones de jerarquía, así como las órdenes o instrucciones recibidas por superiores.
+
+###### Artículo 154-G.
+
+*ADICIONADO, P.O. 15 DE OCTUBRE DE 2013*
+
+Quien cometa el delito de desaparición forzada de persona no tendrá derecho a gozar de la sustitución de la pena, conmutación de sanciones, remisión parcial de la pena, amnistía, indulto, ni será sujeto a procesos alternativos de impartición de justicia.
+
+El delito de desaparición forzada de personas no será considerado de carácter político para los efectos de la extradición.
+
+#### Capítulo II · De la Tortura
+
+###### Artículo 154-H.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE JULIO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27295/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE JULIO DE 2019*
+
+COMETE EL DELITO DE TORTURA EL SERVIDOR PÚBLICO QUE REALICE CUALQUIER ACTO U OMISIÓN POR EL CUAL SE INFLIJA A UNA PERSONA DOLORES O SUFRIMIENTOS FÍSICOS O MENTALES U OTROS TRATOS CRUELES, INHUMANOS O DEGRADANTES CON EL FIN DE OBTENER INFORMACIÓN O UNA CONFESIÓN, CON FINES DE INVESTIGACIÓN, COMO MEDIO INTIMIDATORIO, COMO CASTIGO PERSONAL, COMO MEDIO DE COACCIÓN, COMO MEDIDA PREVENTIVA, POR RAZONES BASADAS EN DISCRIMINACIÓN, COMO PENA O CON CUALQUIER OTRO FIN.
+
+*ADICIONADO, P.O. 25 DE ABRIL DE 2015*
+
+Se entenderá también como tortura la aplicación sobre una persona de cualquier acto u omisión que persiga o conduzca a disminuir o anular la personalidad de la víctima, su capacidad física o mental, aunque no le cause dolor físico o angustia psíquica.
+
+*ADICIONADO, P.O. 25 DE ABRIL DE 2015*
+
+De igual modo, comete el delito de tortura:
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN I DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE JULIO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27295/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADA, P.O. 11 DE JULIO DE 2019*
+
+EL PARTICULAR QUE CON LA AUTORIZACIÓN, APOYO, CONSENTIMIENTO, POR SOLICITUD, INSTIGACIÓN, INDUCCIÓN U ORDEN DE UN SERVIDOR PÚBLICO, INCURRA EN LAS CONDUCTAS DESCRITAS EN LOS PÁRRAFOS ANTERIORES, INDISTINTAMENTE DEL GRADO DE AUTORÍA O PARTICIPACIÓN DEL PARTICULAR EN SU COMISIÓN; Y
+
+*ADICIONADA, P.O. 25 DE ABRIL DE 2015*
+
+El servidor público que autorice, instigue, induzca, compela, tolere o se sirva de un particular o de un servidor público para la realización de alguna de las conductas descritas en los párrafos anteriores de este artículo.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ DEL PÁRRAFO SEGUNDO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE JULIO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27295/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO, P.O. 11 DE JULIO DE 2019*
+
+AL SERVIDOR PÚBLICO QUE INCURRA EN ALGUNA DE LAS CONDUCTAS PREVISTAS EN ESTE ARTÍCULO SE LE IMPONDRÁ UNA PENA DE DIEZ A VEINTE AÑOS DE PRISIÓN Y MULTA DE QUINIENTOS A MIL VECES EL VALOR DIARIO DE LA UNIDAD DE MEDIDA DE (SIC) ACTUALIZACIÓN, DESTITUCIÓN DE SU CARGO E INHABILITACIÓN PARA EL DESEMPEÑO DE CUALQUIER CARGO, EMPLEO O COMISIÓN PÚBLICOS HASTA POR EL MISMO LAPSO DE LA PENA IMPUESTA, LA CUAL EMPEZARÁ A CORRER UNA VEZ QUE SER (SIC) HAYA CUMPLIDO LA PENA PRIVATIVA DE LA LIBERTAD.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ DEL PÁRRAFO TERCERO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE JULIO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27295/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 11 DE JULIO DE 2019*
+
+TRATÁNDOSE DE PARTICULARES (SIC) INCURRAN EN LAS CONDUCTAS QUE SEÑALA LA FRACCIÓN I DE ESTE ARTÍCULO, SE LE (SIC) IMPONDRÁ UNA PENA DE SEIS A DOCE AÑOS DE PRISIÓN Y MULTA DE TRESCIENTOS A SEISCIENTOS VECES EL VALOR DIARIO DE LA UNIDAD DE MEDIDA DE (SIC) ACTUALIZACIÓN.
+
+*ADICIONADO, P.O. 25 DE ABRIL DE 2015*
+
+El delito de tortura se considera permanente e imprescriptible.
+
+*ADICIONADO, P.O. 25 DE ABRIL DE 2015*
+
+No podrá invocarse como causa de justificación en la comisión del delito de tortura, la orden de un superior jerárquico o de cualquier otra autoridad, la existencia de situaciones excepcionales como inestabilidad política interna, estado de guerra o amenaza de guerra, conmoción o conflicto interior, suspensión de garantías constitucionales, urgencia en las investigaciones, peligrosidad del indiciado, urgencia en las investigaciones o cualquier otra circunstancia análoga o de emergencia pública.
+
+*ADICIONADO, P.O. 25 DE ABRIL DE 2015*
+
+No se considera tortura, los sufrimientos físicos o mentales que sean consecuencia de sanciones penales, medidas incidentales a éstas o derivadas de un acto legítimo de autoridad, siempre que exista proporcionalidad en el uso de la fuerza y no se encuentren dentro de las prohibidas por la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales de los que el Estado mexicano sea parte, la legislación aplicable o los criterios emitidos por el Poder Judicial de la Federación.
+
+###### Artículo 154-I.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ DEL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE JULIO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27295/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE JULIO DE 2019*
+
+LAS PENAS SEÑALADAS EN EL ARTÍCULO ANTERIOR SE AUMENTARÁN EN UNA MITAD CUANDO CONCURRA CUALQUIERA DE LAS SIGUIENTES CIRCUNSTANCIAS:
+
+*ADICIONADA, P.O. 25 DE ABRIL DE 2015*
+
+Que en la comisión del hecho se incluyan actos que impliquen delitos contra la seguridad y la libertad sexual de cualquier especie;
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA FRACCIÓN II DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 24 DE MARZO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27249/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADA, P.O. 23 DE MARZO DE 2019*
+
+QUE LA VÍCTIMA SEA UNA PERSONA QUE PERTENEZCA A UN GRUPO DE POBLACIÓN EN SITUACIÓN DE VULNERABILIDAD EN RAZÓN DE SU EDAD, GÉNERO, PREFERENCIA U ORIENTACIÓN SEXUAL, ETNIA, CONDICIÓN DE DISCAPACIDAD; SE TRATE DE UN MIGRANTE, INDÍGENA, MUJER EN ESTADO DE EMBARAZO, DEFENSOR DE LOS DERECHOS HUMANOS O PERIODISTA, ESTOS DOS ÚLTIMOS CON MOTIVO DE SU ACTIVIDAD COMO TAL;
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ POR EXTENSIÓN DE LA FRACCIÓN III DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 24 DE MARZO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27249/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 23 DE MARZO DE 2019*
+
+LA VÍCTIMA DEL DELITO SEA PERSONA QUE DESARROLLE FUNCIONES DE SEGURIDAD PÚBLICA, IMPARTICIÓN O PROCURACIÓN DE JUSTICIA, CON MOTIVO DEL CUMPLIMIENTO DE DICHAS FUNCIONES O POR CONSECUENCIA DEL ENCARGO;
+
+*REFORMADA [N. DE E. REUBICADA], P.O. 23 DE MARZO DE 2019*
+
+Que la tortura sea ejecutada por más de una persona;
+
+*REFORMADA [N. DE E. REUBICADA], P.O. 23 DE MARZO DE 2019*
+
+Que la conducta sea ejecutada con el propósito de ocultar o asegurar la impunidad de otro delito; o
+
+*REFORMADA [N. DE E. REUBICADA], P.O. 23 DE MARZO DE 2019*
+
+Cuando se cometa al interior de los centros de detención, encarcelamiento, internamiento o custodia de personas.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ DE LA FRACCIÓN VII DE ESTE ARTÍCULO INDICADA CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE JULIO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27295/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*ADICIONADA, P.O. 11 DE JULIO DE 2019*
+
+LOS AUTORES O PARTICIPES COMETAN EL DELITO DE TORTURA, CON EL PROPÓSITO DE OCULTAR INFORMACIÓN O IMPEDIR QUE LAS AUTORIDADES COMPETENTES TENGAN CONOCIMIENTO SOBRE HECHOS QUE CONDUZCAN A LA INVESTIGACIÓN DE OTRO DELITO.
+
+###### Artículo 154-J.
+
+*NOTA: EL 27 DE ABRIL DE 2020, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LOS APARTADOS VI Y VII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA ACCIÓN DE INCONSTITUCIONALIDAD 86/2019, DECLARÓ LA INVALIDEZ DE ESTE ARTÍCULO, LA CUAL SURTIÓ EFECTOS RETROACTIVOS AL 12 DE JULIO DE 2019, FECHA EN LA QUE ENTRÓ EN VIGOR EL DECRETO NÚMERO 27295/LXII/19, DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www2.scjn.gob.mx/).*
+
+*REFORMADO, P.O. 11 DE JULIO DE 2019*
+
+El servidor público que en el ejercicio de sus funciones conozca de un hecho de tortura u otros tratos crueles, inhumanos o degradantes y no lo denuncie de inmediato ante la autoridad correspondiente, se le impondrán de tres a seis años de prisión, de doscientos cincuenta a quinientas veces el valor diario de la Unidad de Medida de (sic) Actualización de multa, e inhabilitación para el desempeño de cualquier empleo, cargo o comisión, hasta por dos tantos del lapso de pena de prisión impuesta, la cual empezará a correr una vez que ser (sic) haya cumplido la pena privativa de la libertad, sin perjuicio de lo que establezcan otras disposiciones aplicables.
+
+###### Artículo 154-K.
+
+*ADICIONADO, P.O. 25 DE ABRIL DE 2015*
+
+Cuando la comisión de las conductas descritas en el artículo 154 H, sean parte de un ataque generalizado, sistemático, indiscriminado o desproporcionado contra un grupo o sector de la población civil, la pena se aumentará hasta en dos terceras partes.
+
+#### Capítulo XIII · Del ocultamiento o falsificación de rendimientos y tráfico de influencias
+
+###### Artículo 154-L.
+
+(DEROGADO, P.O. 11 DE JULIO DE 2019)
+
+###### Artículo 154-M.
+
+(DEROGADO, P.O. 11 DE JULIO DE 2019)
+
+### Título SEPTIMO TER · Delitos Cometidos por Particulares en Contra de la Administración de Justicia y en Otros Ramos del Poder Público
+
+#### Capítulo UNICO · Fraude procesal
+
+###### Artículo 154 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Al que para obtener un beneficio indebido para sí o para otro, simule un acto jurídico, un acto o escrito judicial, o altere y presente elementos de prueba, u ofrezca y presente testigos o documentos falsos, o induzca a testigos, peritos, intérpretes o traductores a faltar a la verdad, o realice cualquier otro acto tendiente a inducir a error a la autoridad jurisdiccional o administrativa, con el fin de obtener sentencia, resolución, laudo o acto administrativo contrario a la ley, se le impondrán de tres años a seis años de prisión y multa de cien a quinientas veces el valor diario de la Unidad de Medida y Actualización.
+
+*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2015*
+
+Si el beneficio es de carácter económico, se impondrán las penas previstas para el delito de fraude.
+
+### Título OCTAVO · RESPONSABILIDAD PROFESIONAL
+
+#### Capítulo I · Delito de abogados, patronos y litigantes
+
+###### Artículo 155.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de tres meses a tres años de prisión e inhabilitación para ejercer la profesión hasta por dos años y multa de veinte a cien veces el valor diario de la Unidad de Medida y Actualización, a los abogados patronos o litigantes que incurran en cualquiera de los casos siguientes:
+
+Patrocinar dolosamente a diversos contendientes o partes, con intereses opuestos en un mismo negocio o en negocios conexos, o cuando en iguales condiciones acepte el patrocinio de alguno y admita después el de la parte contraria;
+
+Abandonar la defensa de un cliente o negocio sin motivo justificado y causando daño;
+
+(DEROGADA, P.O. 12 DE JUNIO DE 2003)
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Destruir, sustraer, ocultar o poseer, aún en forma transitoria, en los casos no comprendidos por la ley, un expediente, actuaciones, documentos y objetos aportados en un procedimiento oficial de cualquier naturaleza y que, por tal motivo, deba estar en poder del tribunal o dependencia oficial; y
+
+(DEROGADA, P.O. 19 DE SEPTIEMBRE DE 2015)
+
+###### Artículo 156.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2003*
+
+Se impondrá de un mes a dos años de prisión y de uno a tres años de suspensión en el ejercicio profesional a los abogados, patronos o litigantes, cuando estos últimos no sean patrocinados por abogados, si incurren en alguno de los casos siguientes:
+
+Alegar a sabiendas hechos falsos;
+
+Alegar a sabiendas de no ser vigentes, normas legales inexistentes o derogadas;
+
+Pedir dolosamente términos para probar lo que notoriamente no puede probarse o no ha de aprovechar a su parte; en igual forma, promover artículos o incidentes, con el fin de crear dilaciones o trámites innecesarios para el normal desarrollo del juicio, o recursos manifiestamente improcedentes, o de cualquier otra manera procurar dilaciones notoriamente ilegales; y
+
+(DEROGADA, P.O. 19 DE SEPTIEMBRE DE 2015)
+
+#### Capítulo II · Responsabilidad médica
+
+###### Artículo 157.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2003*
+
+Se impondrán de uno a dos años de prisión y suspensión en el ejercicio de su profesión hasta por dos años, al médico o a quien válidamente haga sus veces, que, habiendo otorgado responsiva para hacerse cargo de algún lesionado o enfermo, lo abandone en su tratamiento sin causa justificada.
+
+En caso de reincidencia, la pena será de dos a cuatro años de prisión y suspensión de uno a cinco años en el ejercicio profesional.
+
+Cuando para el abandono se tenga causa justificada, deberá darse aviso a la autoridad competente para que esta provea lo relativo a la atención médica del lesionado y, mientras que ello suceda, el facultativo seguirá prestando sus servicios al lesionado, salvo el caso de impedimento personal de orden físico o psíquico. La infracción de esta disposición se castigará con pena de uno a tres años de prisión, aparte de las demás sanciones antes señaladas.
+
+La sanción y suspensión a que se refieren los párrafos primero y segundo de este artículo serán duplicadas al médico o a quien válidamente haga sus veces, que practique una intervención quirúrgica innecesaria.
+
+###### Artículo 157 Bis.
+
+*ADICIONADO, P.O. 30 DE OCTUBRE DE 2026*
+
+Se impondrán de uno a cuatro años de prisión y suspensión en el ejercicio de su profesión hasta por dos años, al médico o a quien haga sus veces, que, realice cirugías estéticas y que por negligencia cause daño físico al paciente.
+
+Al médico o a quien haga sus veces, que introduzca substancias o coloque implantes o prótesis no autorizadas, con fines estéticos, se incrementará la pena hasta en un tercio.
+
+Al médico o a quien haga sus veces, que realice cirugías estéticas sin carácter funcional o reconstructiva a persona menor de edad, lo anterior sin importar si existe consentimiento de los padres o tutores, se le incrementará la pena hasta en una mitad.
+
+A quien obligue a una persona menor de edad a la realización de procedimientos médicos o quirúrgicos con fines meramente estéticos o de alteración de la apariencia física, se le impondrá la misma pena prevista en el párrafo previo, se exceptúan de lo anterior los procedimientos de carácter reconstructivo o funcional.
+
+###### Artículo 158.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Quienes ejerzan la medicina y, sin causa justificada, se nieguen a prestar servicios a un enfermo que lo solicite por notoria urgencia, poniendo en peligro la vida de dicho enfermo, serán sancionados con multa por el importe de veinte a doscientas veces el valor diario de la Unidad de Medida y Actualización.
+
+Si se produjere daño en la salud por falta de intervención, se les impondrán además, de seis meses a dos años de prisión e inhabilitación para el ejercicio profesional, por el término de un mes a dos años.
+
+###### Artículo 159.
+
+Se impondrán de tres meses a dos años de prisión al médico, o a quien haga sus veces que reciba para atender de cualquier manera a un lesionado por un aparente hecho delictuoso y no de aviso inmediato al Ministerio Público.
+
+###### Artículo 160.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrá de un mes a dos años de suspensión en el ejercicio de la profesión y multa por el equivalente de quinientos a mil veces el valor diario de la Unidad de Medida y Actualización, a los médicos, cirujanos y demás profesionistas similares o auxiliares, por el daño físico o moral que causen por dolo o culpa en la práctica de su profesión.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2003*
+
+Las penas señaladas en el párrafo anterior, se aplicarán además de las sanciones fijadas para los delitos que resulten consumados. En caso de reincidencia, la sanción deberá elevarse hasta dos tercios.
+
+###### Artículo 161.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Los directores, administradores, médicos de sanatorios y clínicas o quienes los substituyan, incurrirán en responsabilidad cuando, sin justificación rechacen la admisión y tratamiento médico de urgencia a una persona. En este caso, la pena será de uno a cinco años de prisión y multa por el importe de veinte a ciento noventa y seis veces el valor diario de la Unidad de Medida y Actualización.
+
+#### Capítulo III · Responsabilidad Profesional y Técnica
+
+###### Artículo 161 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JUNIO DE 2003*
+
+Incurre en el delito de responsabilidad profesional o técnica, quien en el ejercicio de su profesión, oficio, disciplina o arte, cause daño corporal, patrimonial o moral al receptor del servicio por dolo o culpa.
+
+*ADICIONADO, P.O. 2 DE FEBRERO DE 1995*
+
+Al responsable de este delito se le impondrán de tres meses a tres años de prisión e inhabilitación para ejercer la profesión, arte u oficio por el doble de la pena privativa de libertad impuesta.
+
+### Título NOVENO · FALSEDAD
+
+#### Capítulo I · Falsificación de Documentos Expedidos por los Poderes del Estado, organismos autónomos, ayuntamientos o de los Documentos de Crédito
+
+###### Artículo 162.
+
+Se impondrán de dos a seis años de prisión:
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Al que falsifique cualquier clase de documento oficial de los Poderes del Estado, organismos autónomos, ayuntamientos y sus dependencias y entidades donde se haga constar alguna obligación a cargo de las propias dependencias o algún derecho o beneficio en favor del falsificador o de tercero. La misma pena sufrirá el que a sabiendas haga uso del o de los documentos falsos; y
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Al que falsifique documentos de crédito, cupones de intereses o dividendos de los mismos, emitidos por personas físicas o jurídicas.
+
+Las mismas sanciones se aplicarán al que, a sabiendas ponga en circulación los documentos falsos a que se refiere este artículo.
+
+#### Capítulo II · Falsificación y uso indebido de sellos, marcas, llaves y troqueles
+
+###### Artículo 163.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de uno a cinco años de prisión y multa de doscientos a quinientas veces el valor diario de la Unidad de Medida y Actualización:
+
+*REFORMADA, P.O. 2 DE FEBRERO DE 1995*
+
+Al que falsifique cualquier molde, placas de circulación, sellos, credencial, contraseña o marca oficial;
+
+Al que, a sabiendas de su falsedad, hiciere uso de los objetos señalados en la fracción anterior;
+
+Al que fabrique cualquier instrumento, a sabiendas de que va a ser destinado para la falsificación de los objetos señalados en el presente capítulo; y
+
+Al que, procurándose los objetos verdaderos que señala el presente artículo, haga uso indebido de ellos.
+
+###### Artículo 164.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de tres meses a dos años de prisión y multa de cincuenta a doscientas veces el valor diario de la Unidad de Medida y Actualización:
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Al que falsifique cualquier molde, sello, marca o contraseña, credencial, ficha o estampilla de un particular, establecimiento o persona jurídica;
+
+Al que falsifique llaves para usarlas, en cualquier cerradura, sin el consentimiento del dueño o poseedor del bien en que esté instalada;
+
+Al que altere alguno de los objetos verdaderos que se mencionan en este artículo y en el anterior;
+
+Al que, a sabiendas, enajene o haga uso indebido de los objetos expresados en las frac. I y II de este artículo; y
+
+Al que, procurándose los objetos verdaderos que señala el presente artículo, haga uso indebido de ellos.
+
+#### Capítulo III · Falsificación de documentos en general
+
+###### Artículo 165.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de seis meses a tres años de prisión y multa por el importe de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización, al que incurra en alguno de los casos siguientes:
+
+Ponga una firma o rúbrica falsa, aunque sea imaginaria, o altere la verdadera;
+
+Aproveche indebidamente una firma o rúbrica ajena en blanco, para extender una obligación, liberación o cualquier otro documento que pueda comprometer los bienes, la honra, la persona o la reputación de otro o causare un perjuicio a la sociedad, al Estado o a un tercero;
+
+Altere el contexto de un documento verdadero, después de concluido y firmado, si esto cambiase su sentido sobre alguna circunstancia o punto sustancial, ya se haga añadiendo, enmendando o borrando, en todo o en parte, una o mas palabras o cláusulas o variando la puntuación;
+
+Varíe la fecha o cualquier otra circunstancia relativa al tiempo de ejecución del acto que se exprese en el documento;
+
+Se atribuya el que extiende el documento o atribuya a la persona en cuyo nombre lo hace, un nombre o una investidura, calidad o circunstancia que no tenga y sea necesaria para la validez del acto;
+
+Redacte un documento en términos que cambien la convención celebrada en otra diversa, que varíe la declaración o disposición del otorgante, las obligaciones que se propuso contraer o los derechos que debió adquirir, si es que tales variaciones quedan inadvertidas por el que resulte o pueda resultar perjudicado con ellas;
+
+Añada o altere cláusulas o declaraciones, o asiente como ciertos hechos falsos, o como confesados los que no lo están, si el documento en que se asientan se extendiere para hacerlos constar como prueba de ellos;
+
+Expida un testimonio supuesto de un documento que no existe, lo expida de otro documento existente que carezca de los requisitos legales, suponiendo falsamente que los tiene, o de otro que no carece de ellos, pero agregando o suprimiendo algo que implique una variación sustancial;
+
+(DEROGADA, P.O. 19 DE SEPTIEMBRE DE 2015)
+
+(DEROGADA, P.O. 19 DE SEPTIEMBRE DE 2015)
+
+(DEROGADA, P.O. 19 DE SEPTIEMBRE DE 2015)
+
+###### Artículo 166.
+
+Para que sea punible el delito a que se refiere el artículo anterior, se necesita que la persona que incurra en alguno de los casos previstos, se proponga obtener algún provecho para sí o para otro, o cause daño material o moral, a cualquier persona o a la sociedad.
+
+#### Capítulo IV · Falsificación de certificaciones
+
+###### Artículo 167.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de seis meses a cinco años de prisión y multa por el importe de doscientas a trescientas veces el valor diario de la Unidad de Medida y Actualización, al que incurra en cualquiera de los siguientes casos:
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+El servidor público que, por engaño o sorpresa hiciera que alguien firme un documento público que no hubiere firmado sabiendo su contenido;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+El notario o cualquier otro servidor público que, en ejercicio de sus funciones, expida constancia, informes, o certificación de hechos que no sean ciertos o dé fe de lo que no aparezca en autos, registros, expedientes, protocolo o documentos;
+
+El que, para eximirse de un servicio debido legalmente o de una obligación impuesta por la Ley, formule una certificación de impedimento que no tenga, sea que la haga aparecer como expedida por un médico cirujano o por otra persona autorizada para expedirla;
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+El médico u otra persona, cuya constancia fuere válida, que certifique falsamente que alguien tiene una enfermedad u otro impedimento bastante para dispensarla de prestar servicio que exige la ley, o de cumplir una obligación que ésta impone, o para adquirir algún derecho; y
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+El que haga uso de una certificación falsa, o de una verdadera expedida para otro como si hubiere sido expedida en su favor, o altere la que a él se le expidió.
+
+#### Capítulo V · Falsedad en declaraciones y en informes dados a una autoridad
+
+###### Artículo 168.
+
+*REFORMADO, P.O. 5 DE ENERO DE 2007*
+
+Comete el delito de falsedad en declaraciones:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Quien al declarar o informar ante cualquier autoridad en ejercicio de sus funciones o con motivo de ellas, faltare dolosamente a la verdad en relación con los hechos que motivan la intervención de una autoridad, será sancionado con pena de uno a cinco años de prisión y multa por el importe de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 25 DE ENERO DE 2018*
+
+A quien con el propósito de exculpar a alguien indebidamente en un proceso penal, simule pruebas o declare falsamente en calidad de testigo ante cualquier autoridad, se aplicará la pena de dos meses a dos años de prisión y multa por el importe de dos a ocho veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 25 DE ENERO DE 2018*
+
+Al que examinado como perito por cualquier autoridad, en el ejercicio de sus funciones, faltare dolosamente a la verdad en su dictamen, se le impondrán de dos a seis años de prisión y multa por el importe de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización; y
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 25 DE ENERO DE 2018*
+
+Al que indebidamente y de manera reiterada denuncie o reporte situaciones falsas de emergencia a la autoridad por medio de línea telefónica o instrumentos tecnológicos, será sancionado de diez a veinte jornadas de trabajo en beneficio de la comunidad.
+
+#### Capítulo VI · Variación del nombre o del domicilio
+
+###### Artículo 169.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de veinte a cincuenta jornadas de trabajo a favor de la comunidad y multa por el importe de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización:
+
+*REFORMADA P.O. 12 DE JUNIO DE 2003*
+
+Al que, con un fin ilícito, oculte su verdadera identidad, modificando su nombre o apellido con el que sea conocido, o cualquiera de los atributos previstos en el Código Civil del Estado de Jalisco; tome otro ficticio, o asuma el de otra persona al declarar ante cualquier autoridad en el ejercicio de sus funciones;
+
+*REFORMADA P.O. 12 DE JUNIO DE 2003*
+
+Al que, para eludir la práctica de una diligencia judicial, ministerial o una notificación de cualquier clase, o citación de una autoridad, oculte su domicilio, o designe otro distinto o niegue de cualquier modo el verdadero; y
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+Al servidor público que, en los actos propios de su cargo, atribuyese a una persona, título o nombre a sabiendas de que no le pertenece.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Al reincidente se le impondrá además de las sanciones señaladas, una pena de seis meses a un año de prisión.
+
+#### Capítulo VII · Usurpación de Funciones Públicas o de Profesión y Uso Indebido de Uniformes o Insignias
+
+###### Artículo 170.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de un mes a tres años de prisión y multa de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización:
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Al que, sin ser servidor público, se atribuya ese carácter e intente ejercer alguna de las funciones correspondientes;
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 30 DE OCTUBRE DE 2026*
+
+Al que, sin tener título, certificación profesional y cédula para ejercer alguna profesión reglamentada, expedidos por autoridad y organismos legalmente capacitados para ello, conforme a las disposiciones reglamentarias del artículo 5o. de la Constitución Política de los Estados Unidos Mexicanos, incurra en cualquiera de los casos siguientes:
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 30 DE OCTUBRE DE 2026*
+
+Se atribuya el carácter de profesionista;
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 30 DE OCTUBRE DE 2026*
+
+Realice actos propios de una actividad profesional;
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 30 DE OCTUBRE DE 2026*
+
+Ofrezca públicamente sus servicios como profesionista; y
+
+*REFORMADO, P.O. 30 DE OCTUBRE DE 2026*
+
+Use un título o autorización para ejercer alguna actividad profesional, sin tener derecho a ello; y
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Al que use cualquier elemento de identificación oficial al que no tenga derecho, que sea exclusivo de servidores públicos o personas que tengan carácter de autoridad.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Al responsable de la comisión de alguno de los delitos señalados en este artículo que, con motivo de estos, ponga en riesgo o peligro la vida o la salud de personas, se le impondrán de tres a ocho años de prisión, independientemente de las penas que correspondan en su caso por los delitos de lesiones u homicidio.
+
+#### Capítulo VIII · Falsificación de medios electrónicos o magnéticos
+
+###### Artículo 170-Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de tres a nueve años de prisión y multa por el equivalente de doscientos a cuatrocientas veces el valor diario de la Unidad de Medida y Actualización vigente en la época y área geográfica en que se cometa el delito, al que, sin consentimiento de quien esté facultado para ello:
+
+Produzca, imprima, enajene, distribuya, altere o falsifique, aún gratuitamente, adquiera, utilice, posea o detente, sin tener derecho a ello, boletos, contraseñas, fichas, tarjetas u otros documentos que no estén destinados a circular y sirvan exclusivamente para identificar a quien tiene derecho a exigir la prestación que en ellos se consigna, siempre que estos delitos no sean de competencia federal;
+
+Altere, copie o reproduzca, indebidamente, los medios de identificación electrónica de boletos, contraseñas, fichas u otros documentos a los que se refiere la fracción I de este artículo;
+
+(F. DE E., P.O. 12 DE JULIO DE 2003)
+
+Acceda, obtenga, posea o detente indebidamente información de los equipos electromagnéticos o sistemas de cómputo de las organizaciones emisoras de los boletos, contraseñas, fichas u otros documentos a los que se refiere la fracción I de este artículo, y los destine a alguno de los supuestos que contempla el presente artículo; y
+
+Adquiera, utilice, posea o detente equipos electromagnéticos o electrónicos para sustraer en forma indebida la información contenida en la cinta magnética de los boletos, contraseñas, fichas u otros documentos a los que se refiere la fracción I del artículo.
+
+Las mismas penas se impondrán a quien utilice o revele indebidamente información confidencial o reservada de la persona física o jurídica que legalmente esté facultada para emitir los boletos, contraseñas, fichas u otros documentos a los que se refiere la fracción I de este artículo, con el propósito de realizar operaciones ilícitas y no autorizadas por la persona emisora, o bien, por los titulares de los boletos, contraseñas, fichas u otros documentos a los que se refiere este artículo. Si el sujeto activo es empleado o dependiente del ofendido, las penas aumentarán en una mitad.
+
+###### Artículo 170 Ter.
+
+(DEROGADO, P.O. 30 DE OCTUBRE DE 2026)
+
+#### Capítulo IX · Reglas generales
+
+###### Artículo 171.
+
+Para los efectos de este Título, se entiende por falsedad toda alteración de la verdad, que se produzca con fines ilícitos.
+
+### Título DECIMO · DELITOS DE PELIGROSIDAD SOCIAL
+
+#### Capítulo UNICO · Explotación e Inducción a la Mendicidad
+
+###### Artículo 172.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JUNIO DE 2003) (F. DE E., P.O. 12 DE JULIO DE 2003*
+
+Este delito lo comete, quien obligue o induzca a una persona a pedir dinero, cosas o valores explotando la caridad pública.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Al autor de este delito se le impondrán de tres a siete años de prisión, y multa por el equivalente de cien a quinientas veces el valor diario de la Unidad de Medida y Actualización y de cien a quinientas jornadas de trabajo en favor de la comunidad.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 1995*
+
+La pena se aumentará al doble de la ya señalada, cuando el inculpado sea integrante de asociación delictuosa, sin perjuicio de la pena que le corresponda por ese ilícito, o cuando al pasivo se le obligue a fingir ante la sociedad ser menesteroso, desvalido o indigente.
+
+### Título DECIMO PRIMERO · DELITOS CONTRA LA SEGURIDAD Y LIBERTAD SEXUAL
+
+#### Capítulo I · Abuso Sexual
+
+###### Artículo 173.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE MARZO DE 2017*
+
+Se impondrán de seis meses a seis años de prisión al que ejecute actos erótico-sexuales, sin el consentimiento de una persona mayor de edad. Si se hiciere uso de violencia física o psicológica la pena aumentará en una mitad.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2022*
+
+La misma pena se aplicará cuando el delito se cometa en un vehículo de transporte por el prestador del servicio de transporte público o privado, cuente o no con autorización y registro correspondiente, durante la prestación de este en los diversos modos de servicio de transporte público previstos en la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco.
+
+#### Capítulo II · Estupro y Prostitución Infantil
+
+###### Artículo 174.
+
+(DEROGADO, P.O. 30 DE ENERO DE 2007)
+
+###### Artículo 174 Bis.
+
+(DEROGADO, P.O. 30 DE ENERO DE 2007)
+
+###### Artículo 174 Ter.
+
+(DEROGADO, P.O. 30 DE ENERO DE 2007)
+
+#### Capítulo III · Violación
+
+###### Artículo 175.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE JULIO DE 2022*
+
+Se impondrán de ocho a veinte años de prisión al que, por medio de la violencia física o moral, tenga cópula con una persona cualquiera que sea su sexo. Se aplicará la misma sanción, a quien tenga cópula con una persona que carezca de capacidad para comprender el significado de las cosas o de resistir el hecho.
+
+*REFORMADO, P.O. 2 DE FEBRERO DE 1995*
+
+Para los efectos de éste capítulo, se entiende por cópula, la introducción, total o parcial con o sin eyaculación del miembro viril en el cuerpo de la víctima de cualquier sexo, sea por vía vaginal, oral o anal.
+
+*REFORMADO, P.O. 23 DE SEPTIEMBRE DE 2000*
+
+Cuando el autor del delito tuviere derechos de tutela, patria potestad o a heredar bienes por sucesión legítima respecto de la víctima, además de la sanción señalada en el primer párrafo, perderá estos derechos.
+
+*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2020*
+
+La violación del padrastro al hijastro y la ejecutada por éste a su padrastro, la del amasio al hijo de su amasia, la del tutor a su pupilo, la efectuada entre ascendientes o descendientes naturales o adoptivos o entre hermanos, la cometida entre cónyuges, concubinos o cualquier otra relación de pareja o persona con cualquier relación de parentesco, será sancionada de nueve a veinticinco años. En estos supuestos, se perderán los derechos de la patria potestad o tutela cuando la ejerciere sobre la víctima.
+
+*REFORMADO, P.O. 16 DE JULIO DE 2022*
+
+Se equipara a la violación, la introducción por vía vaginal o anal con fines eróticos sexuales de cualquier objeto o instrumento distinto del miembro viril, por medio de la violencia física o moral, o realice estos actos en una persona que carezca de capacidad para comprender el significado de las cosas o de resistir el hecho, sea cual fuere el sexo del ofendido. Al responsable de este delito se le impondrá la pena señalada en el primer párrafo de este artículo.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2022*
+
+Las penas previstas para la violación se aumentarán hasta en una tercera parte cuando sea cometida con intervención de dos o más personas o en vehículo de transporte público o privado de personas pasajeras, cuente o no con autorización y registro correspondiente en cualquiera de los modos previstos en la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 7 DE NOVIEMBRE DE 2020) (F. DE E., P.O. 15 DE ABRIL DE 2021*
+
+Si como consecuencia de la violación naciera una persona, el juez podrá decretar como parte de la reparación del daño, una indemnización equivalente a la obligación de dar alimentos a éste y la madre, hasta la mayoría de edad del menor.
+
+###### Artículo 176.
+
+(DEROGADO, P.O. 18 DE OCTUBRE DE 2012)
+
+#### Capítulo IV · Hostigamiento y Acoso Sexual
+
+###### Artículo 176 Bis.
+
+*REFORMADO, P.O. 27 DE MAYO DE 2008*
+
+Comete el delito de hostigamiento sexual el que con fines o móviles lascivos asedie u hostigue sexualmente a otra persona de cualquier sexo, valiéndose de su posición jerárquica o de poder, derivada de sus relaciones laborales, docentes, religiosas, domésticas, o cualquier otra, que implique subordinación de la víctima, al responsable se le impondrán de dos a cuatro años de prisión.
+
+Comete el delito de acoso sexual el que con fines o móviles lascivos asedie o acose sexualmente a otra persona de cualquier sexo, al responsable se le impondrá sanción de uno a cuatro años de prisión.
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 24 DE OCTUBRE DE 2019*
+
+Si el acosador u hostigador presta sus servicios en cualquier institución pública y utiliza medios o circunstancias que el encargo le proporcione, además de la pena prevista en el párrafo anterior, se le destituirá de su cargo y se le podrá inhabilitar hasta por el doble de la pena privativa de libertad impuesta.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE OCTUBRE DE 2019*
+
+Al responsable que cometa este delito en contra de servidores públicos que en el ejercicio de su (sic) funciones estén expuestos al contacto con la ciudadanía, se le podrá aumentar hasta en una mitad la pena prevista.
+
+*REFORMADO, P.O. 24 DE OCTUBRE DE 2019*
+
+Estos delitos sólo serán perseguidos por querella del ofendido o de su legítimo representante, salvo que se trate de un incapaz o menor de edad en cuyo caso se procederá de oficio. Una vez presentada la denuncia el delito se seguirá de oficio.
+
+#### Capítulo V · Del Aprovechamiento Sexual
+
+###### Artículo 176 Bis 1.
+
+*ADICIONADO [N. DE E. REFORMADO], P.O. 7 DE NOVIEMBRE DE 2020*
+
+Comete el delito de Aprovechamiento Sexual la persona que valiéndose de su superioridad, se aproveche de la necesidad o subordinación que tiene sobre otra persona, derivada de sus relaciones laborales, docentes, religiosas o domésticas, obtenga para él, o de un tercero vinculado a éste, la cópula como condición para el ingreso, la conservación, la promoción o la permanencia en una determinada circunstancia.
+
+Al responsable se le impondrá sanción de ocho a quince años de prisión.
+
+Se considera también como aprovechamiento sexual a quien valiéndose de las malas condiciones y necesidades de otra, obtenga para él o para un tercero, la cópula, a cambio de prestar ayuda o beneficio para su situación.
+
+*REFORMADO, P.O. 19 DE OCTUBRE DE 2022*
+
+Cuando el delito fuere cometido por un servidor público, un profesionista o una persona prestadora del servicio de transporte público o privado, cuente o no con autorización y registro correspondiente en cualquiera de los modos previstos en la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco, en ejercicio de sus funciones o con motivo de ellas, además de la pena de prisión antes señalada, será inhabilitada, destituida o suspendida, de su empleo público o profesión por un término igual a la pena impuesta, la cual empezará a correr una vez que se haya cumplido la pena privativa de la libertad.
+
+#### Capítulo VI · Ciberacoso
+
+###### Artículo 176 Bis 2.
+
+*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2020*
+
+Comete el delito de ciberacoso la persona que por medio de las tecnologías de la información y comunicación, hostigue, acose, persiga, moleste o incomode a otra de forma tal que cause un daño en la integridad psicológica y/o en la dignidad personal.
+
+Al responsable se le impondrá una sanción de cien días de trabajo a favor de la comunidad y asistencia a programas de reeducación integral con perspectiva de género.
+
+Si la victima fuese persona defensora de derechos humanos, con discapacidad o con cualquier tipo de vulnerabilidad social, menor de edad o se causare algún daño o sufrimiento grave, a juicio del juez o el tribunal, en perjuicio de la víctima, la sanción será de uno a cuatro años de prisión.
+
+Este delito se perseguirá por querella de la ofendida o de su legítimo representante, salvo que se trate de menor de edad en cuyo caso se procederá de oficio.
+
+#### Capítulo VII · Violación a la intimidad sexual
+
+###### Artículo 176 Bis 3.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE JUNIO DE 2026*
+
+Comete el delito de violación a la intimidad sexual quien, por cualquier medio difunda, exponga, divulgue, almacene, comparta, distribuya, compile, comercie, solicite, haga circular, oferte o publique, o amenace con difundir, imágenes, audios o videos de contenido real, manipulado, alterado o creado por inteligencia artificial, de una persona desnuda parcial o totalmente o cualquier contenido erótico o sexual, ya sea impreso, grabado o digital, sin el consentimiento de la víctima, o que haya sido obtenido bajo engaño o manipulación.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2020*
+
+Esta conducta se sancionará de uno a ocho años de prisión y multa de mil a dos mil Unidades de Medida y Actualización. Este delito se perseguirá por querella.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2020*
+
+Las mismas penas se aumentarán hasta en una mitad cuando:
+
+El delito sea cometido por el cónyuge o por persona con la que esté, o haya estado unida a la víctima por alguna relación de afectividad, aún sin convivencia;
+
+Cuando el sujeto activo mantenga una relación familiar, religiosa, laboral, docente o educativa, o de carácter político;
+
+Cuando aprovechando su condición de responsable o encargado de algún establecimiento de servicio público realice alguna de las conductas establecidas en el presente artículo;
+
+Cuando aprovechando su condición de responsable o encargado de algún medio de comunicación impreso, grabado, digital, radiofónico o televisión en cualquiera de sus modalidades, difunda, compile, publicite, o reproduzca material intimo sin su consentimiento;
+
+El sujeto activo se desempeñe como servidor público o integrante de las instituciones de Seguridad Pública;
+
+Cuando se cometa contra persona menor de 18 años;
+
+VII Se cometa contra una persona en situación de vulnerabilidad social, por su condición cultural y/o indígena;
+
+Cuando medie la violencia física o moral para fabricar el contenido íntimo, sexual o erótico publicado sin consentimiento, y
+
+Si por las características de los espacios de las tecnologías de la información donde se difundió, éste se distribuye masivamente por medios digitales.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2020*
+
+En todos los casos la autoridad judicial, tratándose de sentencia condenatoria, ordenará al infractor a ofrecer disculpa pública, a realizar trabajo a favor de la comunidad, a asistir a programas de reeducación integral con perspectiva de género, y a borrar o eliminar el contenido audiovisual o electrónico cuando la conducta se haya cometido por medio de las tecnologías de la información.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2020*
+
+Para los efectos de las disposiciones anteriores, el Ministerio Público o la autoridad judicial competente ordenará a la empresa de prestación de servicios digitales o informáticos, servidor de internet, red social, administrador o titular de la plataforma digital, medio de comunicación o cualquier otro donde sea publicado o compilado el contenido íntimo no autorizado, el retiro inmediato de la publicación que se realizó sin consentimiento de la víctima, o que este haya sido obtenido bajo engaño o manipulación.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2020*
+
+Se estará a lo previsto en el Código Penal Federal cuando los hechos se adecuen al delito de pornografía de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo.
+
+### Título DECIMO SEGUNDO · DELITOS CONTRA EL ORDEN DE LA FAMILIA
+
+#### Capítulo I · De la Violencia Familiar
+
+###### Artículo 176-Ter.
+
+*REFORMADO [N. DE E. REPUBLICADO PRIMER PÁRRAFO], P.O. 25 DE MAYO DE 2026*
+
+Comete el delito de violencia familiar quien infiera maltrato en contra de una o varias personas con las que se encuentre unida por vínculo matrimonial, parentesco por consanguinidad o afinidad hasta cuarto grado o concubinato dentro o fuera del domicilio familiar.
+
+*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2022*
+
+Asimismo, comete el delito de violencia familiar quien infiera maltrato en contra de una persona, dentro o fuera del domicilio de la víctima, con la que se haya tenido una relación de matrimonio o de concubinato.
+
+*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2022*
+
+Para efectos del párrafo anterior, se entiende por maltrato los actos u omisiones que causen violencia patrimonial, económica o psicológica, o un deterioro a la integridad física, o que afecte la libertad sexual de alguna de las víctimas, independientemente de que se cometa o no otro delito.
+
+*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2022*
+
+Al responsable de este delito se le impondrán de seis meses a cuatro años de prisión, sin perjuicio de la sanción que corresponda por la comisión de cualquier otro delito previsto por este Código aplicándose para ello las reglas de concurso de delitos. Además, se impondrán, a juicio del Juez, las penas conjuntas o separadas de la pérdida de la custodia que tenga respecto de la víctima, la pérdida del derecho de pensión alimenticia, la prohibición de ir a lugar determinado o residir en él, tratamientos psicológicos, reeducativos, integrales, especializados y gratuitos que serán impartidos por instituciones públicas.
+
+*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2022*
+
+Se equipara a violencia familiar el maltrato que se infiera en contra del tutor, curador, pupilo, amasia o amasio, los hijos de éste o aquélla, de quien habite en el domicilio de la persona agresora o hubiera habitado en el mismo, o de la persona a quien la persona agresora le deba dar cuidado o protección; la misma pena se le impondrá a la persona agresora, si la víctima abandonó el domicilio al momento de la realización del hecho y que por dicha situación haya tenido que retirarse del mismo. Al responsable de este delito se le impondrá la pena señalada en el párrafo tercero de este artículo.
+
+*REFORMADO, P.O. 25 DE MAYO DE 2026*
+
+El maltrato que se infiera en contra de un hijo, adoptado, menor de edad, o a quien le deba dar cuidado y protección será considerado maltrato infantil el cual se encuentra previsto en el artículo 142-N del presente Código.
+
+#### Capítulo I BIS · De la Violencia Vicaria
+
+###### Artículo 176-Ter 1.
+
+*REFORMADO, P.O. 25 DE MAYO DE 2026*
+
+Comete delito de violencia vicaria quien, con dolo y por razón de género cause perjuicio o daño físico, psicológico, emocional o patrimonial a una mujer con quien tenga o haya tenido una relación de hecho, matrimonio o concubinato, incluso cuando no cohabiten en el mismo domicilio, a través de inferir maltrato en contra de sus hijas, hijos, familiares, personas allegadas o seres sintientes.
+
+La violencia vicaria se configura cuando la persona agresora realice cualquiera de las conductas establecidas en la fracción VII del artículo 10 de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Jalisco.
+
+En los casos de violencia vicaria las autoridades competentes estatales y municipales deberán juzgar con perspectiva de género, acudir a los parámetros internacionales y constitucionales al respecto, especialmente cuando el sujeto activo presente denuncia, querella, queja, demanda o algún otro procedimiento ante autoridad competente, contra la madre de sus hijas e hijos, debiendo establecer protocolos de atención y preventivos, que garanticen una actuación, tomando en consideración el contexto de los hechos; y deberán acumular las carpetas de investigación y las carpetas administrativas que tengan relación entre sí cuando la ley lo permita, o en su caso ordenar, a partir de que tenga conocimiento de diversas carpetas relacionadas, remitir y enviar copias debidamente compulsadas para resolver, tomando en cuenta el contexto de los hechos.
+
+La motivación de género podrá inferirse del contexto, de la relación previa entre la víctima y la persona agresora, de antecedentes de violencia familiar, de conductas de control, coerción o represalia derivadas de la ruptura de la relación, o de cualquier otro elemento que permita razonablemente acreditar la instrumentalización como forma de violencia contra la mujer.
+
+La violencia vicaria podrá acreditarse mediante dictámenes psicológicos, informes médicos, reportes educativos, testimonios, peritajes en trabajo social, evidencia digital o cualquier medio de prueba lícito que permita identificar la instrumentalización y el daño causado.
+
+Cuando las conductas previstas en este artículo constituyan también otros delitos, las penas serán acumulables, ordenándose la unidad procesal conforme al Código Nacional de Procedimientos Penales, evitando duplicidad indebida y garantizando la integridad de la investigación.
+
+En todas las actuaciones se garantizará el interés superior de la niñez, evitando la exposición repetida de niñas, niños y adolescentes a entrevistas o confrontaciones innecesarias, privilegiando los mecanismos de entrevista única y evaluaciones periciales especializadas.
+
+El juez deberá dictar medidas y órdenes de protección, dentro de un plazo máximo de cuatro horas, de las establecidas en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y la correlativa estatal, incluyendo la suspensión provisional del régimen de visitas o convivencias cuando exista riesgo para la mujer o para las personas instrumentalizadas.
+
+A quien cometa el delito de violencia vicaria se le impondrá de cuatro a ocho años de prisión; y de cien a quinientas jornadas de trabajo comunitario que en ningún caso serán conmutables, sin perjuicio de las sanciones que correspondan por otros delitos cometidos.
+
+Asimismo, el juez deberá decretar, garantizando el interés superior de las y los menores y la seguridad e integridad de la mujer y demás personas afectadas:
+
+Suspensión o pérdida de la patria potestad, así como de la guarda y custodia;
+
+Suspensión, restricción o supervisión del régimen de visitas o convivencias;
+
+Prohibición de acercarse o comunicarse con la víctima o con las víctimas indirectas; o
+
+Cualquier otra medida necesaria para garantizar la seguridad e integridad de la mujer y de quienes estén siendo instrumentalizados, conforme a la Ley de Acceso de las Mujeres a una Vida Libre de Violencia y demás disposiciones aplicables.
+
+Se impondrán las mismas penas del delito de violencia vicaria a quien, sin tener o haber tenido relación de matrimonio, concubinato o relación afectiva de hecho con la mujer, realice cualquiera de las conductas previstas en la fracción VII del artículo 10 de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Jalisco, ya sea por encargo, instrucción, cooperación, consentimiento o beneficio de la persona agresora, con el fin de causarle daño.
+
+*REFORMADO, P.O. 25 DE MAYO DE 2026*
+
+Artí. 176-Ter 2. En los casos de violencia familia (sic), violencia familiar equiparada y violencia vicaria, el Ministerio Público exhortará a la persona imputada para que se abstenga de cualquier conducta que pudiere resultar ofensiva para la víctima, acordará las medidas preventivas y solicitará las medidas precautorias que considere pertinentes para salvaguardar la integridad física o psíquica de la misma y, solicitará las órdenes de protección que establece la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+
+La autoridad administrativa vigilará el cumplimiento de estas medidas en términos de lo dispuesto por la legislación aplicable.
+
+#### Capítulo II · De la suposición y supresión del estado civil
+
+###### Artículo 177.
+
+Se impondrán de uno a tres años de prisión al que, con el fin de alterar el Estado Civil, incurra en alguno de los casos siguientes:
+
+Presentar ante el Registro Civil a un niño, señalándolo como hijo de quien no sea realmente su padre o madre;
+
+Hacer inscribir en las oficinas del Registro Civil un nacimiento o un fallecimiento no ocurrido;
+
+A los padres que no presenten a un hijo suyo al Registro Civil, con el propósito de hacerle perder su Estado Civil, o que declaren falsamente su fallecimiento, o lo presenten ocultando sus nombres o suponiendo que los padres son otras personas;
+
+A los que substituyan a un niño por otro, o lo oculten con la finalidad de alterar su Estado Civil; y
+
+Al que usurpe el estado civil de otro, con el fin de adquirir derechos de familia que no le corresponden.
+
+El responsable de alguno de los delitos señalados en este artículo perderá el derecho de heredar que tuviere, respecto de las personas a quienes por la comisión del delito perjudique en sus derechos de familia.
+
+#### Capítulo III · Exposición de infantes
+
+###### Artículo 178.
+
+Se impondrán de dos a seis años de prisión al que exponga en una casa de expósitos a un menor de siete años que se le hubiese confiado, o lo entregue a otro establecimiento de beneficencia o a cualquiera otra persona, sin anuencia de la que se lo confió o de la autoridad, en su defecto. Si el responsable es ascendiente o tutor, además, perderá los derechos que tenga sobre la persona y bienes del menor.
+
+#### Capítulo IV · Substracción y Robo de Menores
+
+###### Artículo 179.
+
+*REFORMADO, P.O. 29 DE JULIO DE 2023*
+
+Se impondrán de dos a seis años de prisión al que sustraiga a una persona menor de dieciocho años o mayor incapaz sin causa justificada o sin orden de autoridad competente, de la custodia o guarda de quien legítimamente la tenga, o bien que lo retenga u oculte sin voluntad de éste. Si la víctima de este delito es una persona menor de doce años de edad al responsable se le impondrá una pena de cuatro a doce años de prisión.
+
+Cuando el delito lo efectúen los padres, abuelos o bisabuelos que no ejerzan la patria potestad, o terceros, por encargo de alguno de éstos, la sanción será de seis meses a dos años de prisión. En este caso el delito sólo se perseguirá a petición del legítimo representante de la parte ofendida.
+
+(F. DE E., P.O. 29 DE JULIO DE 2023)
+
+En cualquier supuesto, si se pone espontáneamente en libertad a la persona menor de edad, o se devuelve antes de formuladas las conclusiones y sin causarle algún daño, se impondrá la sanción de tres meses a un año de prisión.
+
+Se aumentará en una mitad las penas señaladas a quien habiendo perdido judicialmente la patria potestad o la guarda y custodia o ejerciendo éstas, se encuentre suspendido o limitado o bien éstas se encuentren por resolverse en procedimiento seguido ante autoridad judicial.
+
+De igual forma se aumentará en dos terceras partes las penas a quien sustraiga, retenga u oculte a persona menor de edad o mayor incapaz que viva en el territorio del estado, en cualquier otra entidad federativa y se aumentará en un tanto la pena en caso de que la persona menor de edad sea trasladada al extranjero.
+
+Si la persona menor de edad es restituida a su familia o a la autoridad, espontáneamente, dentro de los quince días a partir de la fecha de la substracción y sin causarle perjuicio, solamente se aplicará al responsable la sanción de seis meses a cuatro años de prisión.
+
+###### Artículo 179 Bis.
+
+*REFORMADO, P.O. 29 DE JULIO DE 2023*
+
+Al ascendiente que ejerza la patria potestad o al que tenga a su cargo la custodia de un menor de dieciocho años, aunque ésta no haya sido declarada, que ilegítimamente lo entregue a otro para su custodia a cambio de un beneficio económico, se le aplicará pena de prisión de cuatro a diez años y multa por el importe de cuarenta a ciento veinte veces el valor diario de la Unidad de Medida y Actualización.
+
+La misma pena a que se refiere el párrafo anterior, se le impondrá a quien reciba al menor y también al tercero que lleve a cabo la entrega de éste a cambio de un beneficio económico. Si el tercero a que se hace mención tiene carácter de directivo de algún organismo a quien corresponda la custodia del menor, se le aplicarán además la pena de destitución y la inhabilitación definitiva para ocupar un cargo similar o en su caso suspensión en el ejercicio de su profesión u oficio hasta por diez años.
+
+Si la entrega del menor se hace sin la finalidad de obtener un beneficio económico, la pena que se aplicará a los responsables, será de uno a tres años de prisión.
+
+Si se acredita que quien recibió al menor, lo hizo para incorporarlo a su núcleo familiar y otorgarle los beneficios propios de tal incorporación, la pena se le reducirá hasta la cuarta parte de la prevista en el párrafo anterior. Tal reducción beneficiará a todos los que participaron en la comisión del delito, si no actuaron con la finalidad de obtener un beneficio económico. En este caso, sólo se procederá por querella o denuncia de parte interesada.
+
+Cuando por consecuencia de la sustracción del menor, éste resultare afectado en su integridad física, se aplicará como sanción una pena de ocho a doce años de prisión, independientemente de las que pudieren resultar por la comisión de cualquier otro delito.
+
+###### Artículo 179 Ter.
+
+*ADICIONADO, P.O. 29 DE JULIO DE 2023*
+
+El robo de menores lo comete el que se apodere de una persona menor de dieciocho años de edad de cualquier sexo, sin derecho y sin consentimiento de sus padres o de quienes legítimamente lo tengan en su poder, con el fin de segregarla del medio familiar que le es propio. Este delito se castigará con pena de siete a veintidós años de prisión.
+
+Cuando por consecuencia del robo del menor, éste resultare afectado en su integridad física, se aumentará la sanción hasta en una cuarta parte, independientemente de las que pudieren resultar por la comisión de cualquier otro delito.
+
+###### Artículo 179 Quáter.
+
+*ADICIONADO, P.O. 29 DE JULIO DE 2023*
+
+En caso de los delitos de substracción y robo de menores, si en las investigaciones o en cualquier etapa del procedimiento se desprende que existieron acciones u omisiones dolosas de una o varias personas para captar, enganchar, transportar, transferir, retener, entregar, recibir o alojar a una o varias personas con fines de explotación, se estará a lo previsto en la Ley General para Prevenir, Sancionar y Erradicar los delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos.
+
+#### Capítulo V · Bigamia
+
+###### Artículo 180.
+
+Se impondrán de tres meses a tres años de prisión al que, estando unido a una persona en matrimonio, contraiga otro. La misma sanción se aplicará al otro contrayente, si conocía el impedimento al tiempo de celebrarse el matrimonio.
+
+#### Capítulo VI · Incesto
+
+###### Artículo 181.
+
+Cometen incesto, los parientes que copulan entre sí, siempre que se trate de ascendientes con descendientes, hermanos, medios hermanos, padre o madre adoptante con hija o hijo adoptivo, respectivamente, o los que estén ligados por vínculos de afinidad en primer grado.
+
+El incesto entre ascendientes con descendientes se castigará con prisión de uno a cuatro años y los demás con prisión de seis meses a tres años.
+
+#### Capítulo VII · Adulterio
+
+###### Artículo 182.
+
+(DEROGADO, P.O. 16 DE JULIO DE 2022)
+
+#### Capítulo VIII · Abandono de familiares
+
+###### Artículo 183.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE ABRIL DE 2017*
+
+A la persona que sin causa justificada incumpla con la obligación de dar alimentos a aquellos que tienen derecho a recibirlos, se le impondrá pena de seis meses a cuatro años de prisión y multa de cien a cuatrocientas veces el valor diario de la Unidad de Medida y Actualización, suspensión o pérdida de la tutela o custodia en caso de ser titular de este derecho respecto de su acreedor alimentario, y pago como reparación del daño de las cantidades no suministradas oportunamente, mismas que deberán ser garantizadas por medio del depósito en cualquiera de las formas señaladas por la ley.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2008*
+
+Para los efectos de este artículo, se tendrá por consumado el delito aun cuando el o los acreedores alimentarios se dejen al cuidado o reciban la ayuda de un tercero.
+
+###### Artículo 183 A.
+
+*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2008*
+
+Al que renuncie a su empleo o solicite licencia sin goce de sueldo y éste sea el único medio para tener ingresos, o por cualquier otro medio se coloque de manera voluntaria en estado de insolvencia, con el objeto de eludir el cumplimiento de sus obligaciones alimentarias, se le impondrá pena de prisión de uno a cuatro años, multa de doscientos a seiscientos días, suspensión o pérdida de la tutela o custodia en caso de ser titular de este derecho respecto de su acreedor alimentario y pago como reparación del daño, de las cantidades no suministradas oportunamente, mismas que deberán ser garantizadas por medio del depósito en cualquiera de las formas señaladas por la ley.
+
+###### Artículo 183-B.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrá pena de seis meses a cuatro años de prisión y multa de doscientos a seiscientas veces el valor diario de la Unidad de Medida y Actualización al responsable que, estando obligado a informar acerca de los ingresos de quienes deban cumplir con todas las obligaciones alimentarias, incumpla con la orden judicial de hacerlo, no lo haga dentro del término ordenado por el juez u omita realizar de inmediato el descuento al salario, una vez que haya sido realizada debidamente la notificación.
+
+###### Artículo 183 C.
+
+*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2008*
+
+Si la omisión en el cumplimiento de las obligaciones alimentarias, ocurre en incumplimiento de una resolución judicial ejecutoriada, las sanciones se incrementarán hasta en dos años de prisión y trescientos días de multa.
+
+###### Artículo 184.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2008*
+
+Los delitos a que se refieren los artículos anteriores se perseguirán por querella de la parte ofendida, de sus familiares consanguíneos o de cualquier persona física o jurídica que de hecho tenga a su cuidado al ofendido.
+
+###### Artículo 185.
+
+*REFORMADO, P.O. 8 DE ABRIL DE 2017*
+
+Para que el perdón concedido por el ofendido o su representante pueda producir efectos, el responsable deberá pagar todas las cantidades que hubiese dejado de ministrar por concepto de alimentos en los términos que señala el Código Civil del Estado de Jalisco.
+
+###### Artículo 185 A.
+
+(DEROGADO, P.O. 8 DE ABRIL DE 2017)
+
+### Título DECIMO TERCERO · VIOLACION A LAS LEYES SOBRE INHUMACIONES Y EXHUMACIONES
+
+#### Capítulo I · Delitos en materia de inhumaciones y exhumaciones
+
+###### Artículo 186.
+
+Se impondrán de un mes a dos años de prisión al que incurra en alguno de los casos siguientes:
+
+Que ilegalmente destruya, mutile, oculte o sepulte un cadáver o un feto humano, o parte de éstos;
+
+Que ilegalmente exhume un cadáver; y
+
+Que retenga o se apodere de un cadáver, sin la anuencia de los deudos del fallecido, entendiéndose por tales, en orden de preferencia, el cónyuge, descendientes, ascendientes, concubina o concubinario y demás parientes en los términos de Ley.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Si la retención del cadáver ocurre en un hospital particular, la pena que se aplique al responsable será de seis meses a tres años de prisión y multa por el importe de cuatro a ochenta veces el valor diario de la Unidad de Medida y Actualización.
+
+#### Capítulo II · Profanación de sepulcros o cadáveres
+
+###### Artículo 187.
+
+Se impondrán de seis meses a tres años de prisión al que incurra en alguno de los siguientes casos:
+
+Que viole cualquier sepulcro, túmulo o féretro; y
+
+Que profane un cadáver o restos humanos con actos de vilipendio, obscenidad o brutalidad.
+
+### Título DECIMO CUARTO · DELITOS CONTRA LA PAZ, LIBERTAD Y SEGURIDAD DE LAS PERSONAS
+
+#### Capítulo I · Amenazas
+
+###### Artículo 188.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de quince días a un año de prisión o multa por el importe de dos a ocho veces el valor diario de la Unidad de Medida y Actualización, al que de cualquier modo, anuncie a otro su intención de causarle un mal futuro en su persona, honor, prestigio, bienes o derechos, o en la persona, honor, prestigio, bienes o derechos de alguien con quien esté ligado el ofendido por algún vínculo.
+
+Cuando las amenazas sean leves, se exigirá caución de no ofender, pero si el responsable se niega a otorgar la caución, se le impondrá la pena prevista en el párrafo anterior.
+
+Si cumple la amenaza, se le impondrán además las penas que procedan por los delitos que resulten.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2019*
+
+Cuando el delito a que se refiere el presente artículo se cometa en contra de un periodista o defensor de los derechos humanos con motivo de su actividad como tales, las penas aumentarán en un tercio.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE MARZO DE 2017*
+
+Este delito se perseguirá por querella de la parte ofendida.
+
+###### Artículo 188 Bis.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+A quien, una vez consumado un secuestro, sin ser partícipe del mismo, de modo persistente y mediante cualquier acción, amenace a la víctima, a sus familiares o representantes, para que no colaboren con las autoridades competentes, se le impondrá de seis meses a tres años de prisión y multa por el importe de trescientas a seiscientas veces el valor diario de la Unidad de Medida y Actualización.
+
+#### Capítulo II · Extorsión
+
+###### Artículo 189.
+
+(DEROGADO, P.O. 8 DE SEPTIEMBRE DE 2026)
+
+###### Artículo 189 Bis.
+
+(DEROGADO, P.O. 8 DE SEPTIEMBRE DE 2026)
+
+#### Capítulo III · Chantaje
+
+###### Artículo 190.
+
+*REFORMADO, P.O. 21 DE MARZO DE 2019*
+
+Se impondrán de seis meses a seis años de prisión al que exija para sí o para otro cualquier beneficio, o la ejecución u omisión de algún acto determinado bajo la amenaza de divulgar algún hecho cierto o falso, fotografías, contenido audiovisual o cualquier medio que afecte el honor, la tranquilidad familiar, negocios o patrimonio del amenazado o de alguien íntimamente ligado a éste.
+
+Si lo que se exigió fue la entrega de numerario, uno o más objetos o documentos y ésta se realiza, se impondrá la pena del delito de extorsión.
+
+###### Artículo 190 Bis.
+
+(DEROGADO, P.O. 21 DE MARZO DE 2019)
+
+#### Capítulo IV · Allanamiento de morada
+
+###### Artículo 191.
+
+Se impondrán de seis meses a dos años de prisión al que, sin motivo justificado y sin orden de autoridad competente, se introduzca a un departamento, vivienda, aposento o casa habitada o a sus dependencias.
+
+Si en el allanamiento media la furtividad, el engaño o la violencia, la pena aplicable será de uno a tres años de prisión.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE MARZO DE 2017*
+
+Este delito se perseguirá por querella de la parte ofendida.
+
+#### Capítulo V · Asalto
+
+###### Artículo 192.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de uno a ocho años de prisión y multa por el importe de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización, al que en despoblado, en paraje solitario o en carretera o camino, ejerza violencia sobre una o más personas con el propósito de causarle daño, obtener cualquier beneficio o exigir su asentimiento para algún fin, cualesquiera que sean los medios y el grado de violencia que se emplee. Si el asalto se efectuare de noche o si fuesen dos o más los asaltantes la sanción será de seis a catorce años de prisión y multa por el importe de ocho a cincuenta veces el valor diario de la Unidad de Medida y Actualización.
+
+*REFORMADO, P.O. 29 DE JULIO DE 1989*
+
+Las sanciones a que se refiere este artículo se impondrán independientemente de las penas que procedan por los demás delitos que resulten.
+
+#### Capítulo VI · Privación Ilegal de la libertad
+
+###### Artículo 193.
+
+*REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2012*
+
+Se impondrán de seis meses a cuatro años de prisión al particular que ilegítimamente prive a otro de su libertad personal.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 23 DE MARZO DE 2019*
+
+La pena de prisión se aumentará hasta el doble, cuando la privación de la libertad se realice en contra de personas que desarrollen funciones de seguridad pública, impartición o procuración de justicia, con motivo del cumplimiento de dichas funciones o por consecuencia del encargo.
+
+#### Capítulo VII · Secuestro
+
+###### Artículo 194.
+
+(DEROGADO, P.O. 1 DE SEPTIEMBRE DE 2012)
+
+###### Artículo 194 Bis.
+
+(DEROGADO, P.O. 1 DE SEPTIEMBRE DE 2012)
+
+#### Capítulo OCTAVO · Rapto
+
+###### Artículo 195.
+
+(DEROGADO, P.O. 27 DE MAYO DE 2008)
+
+###### Artículo 196.
+
+(DEROGADO, P.O. 27 DE MAYO DE 2008)
+
+### Título DECIMO QUINTO · DELITOS CONTRA EL HONOR
+
+#### Capítulo I · Golpes simples
+
+###### Artículo 197.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrá de diez a cincuenta jornadas de trabajo a favor de la comunidad o multa por el importe de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización, al que públicamente diere a otro, fuera de riña, una bofetada, o cualquier otro golpe simple que no cause lesiones.
+
+#### Capítulo II · Injurias
+
+###### Artículo 198.
+
+(DEROGADO, P.O. 23 DE OCTUBRE DE 2007)
+
+#### Capítulo III · Difamación
+
+###### Artículo 199.
+
+(DEROGADO, P.O. 23 DE OCTUBRE DE 2007)
+
+###### Artículo 200.
+
+(DEROGADO, P.O. 23 DE OCTUBRE DE 2007)
+
+#### Capítulo IV · Calumnia
+
+###### Artículo 201.
+
+(DEROGADO, P.O. 23 DE OCTUBRE DE 2007)
+
+###### Artículo 202.
+
+(DEROGADO, P.O. 23 DE OCTUBRE DE 2007)
+
+#### Capítulo IV BIS · De los Delitos contra la Dignidad de las Personas
+
+###### Artículo 202 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE ABRIL DE 2020*
+
+Se impondrán de cincuenta a cien veces la unidad de medida de actualización o de treinta a cien jornadas de trabajo a favor de la comunidad, a quien al que por razones de origen étnico, edad, sexo, embarazo, estado civil, raza, nacionalidad, idioma, religión, ideología, preferencia sexual, condición social o económica, trabajo o profesión, discapacidad, características físicas, estado de salud o cualquier otra causa que atente contra la dignidad humana, limite, anule o genere un menoscabo a los derechos, libertades y seguridad de la persona.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE ABRIL DE 2020*
+
+La sanción aumentará al doble de la ya señalada en el párrafo anterior, cuando el delito fuere cometido en contra de personal del sistema de salud pública o privada, personal de atención de emergencias, personal de seguridad pública, personal de protección civil y bomberos con motivo del cumplimiento de sus funciones o por consecuencia del encargo.
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 24 DE ABRIL DE 2020*
+
+Al reincidente, se le impondrá de uno a tres años de prisión.
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 24 DE ABRIL DE 2020*
+
+Las mismas penas se impondrán a quien:
+
+*ADICIONADA, P.O. 8 DE ABRIL DE 2014*
+
+Provoque o incite a la discriminación, odio y a la violencia contra una persona o grupo de personas;
+
+*ADICIONADA, P.O. 8 DE ABRIL DE 2014*
+
+Niegue a una persona o grupo de personas una prestación o servicio al que tiene derecho el público en general;
+
+*ADICIONADA, P.O. 8 DE ABRIL DE 2014*
+
+Veje, humille, denigre o excluya a alguna persona o grupo de personas;
+
+*REFORMADA, P.O. 24 DE ABRIL DE 2020*
+
+Niegue o restrinja los derechos laborales adquiridos;
+
+*REFORMADA, P.O. 24 DE ABRIL DE 2020*
+
+Niegue o restrinja los derechos educativos y de salud; o
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 24 DE ABRIL DE 2020*
+
+Agreda, obstruya, impida o trate de impedir el correcto desarrollo de sus actividades a personal del sistema de salud pública o privada, personal de atención de emergencias, personal de seguridad pública, personal de protección civil y bomberos, personal médico o que forma parte de instituciones de salud públicas o privadas. Si con motivo de la agresión se causaren lesiones, estas se sancionarán de conformidad a los artículos 207 y 208 de este código, independientemente de las penas previstas por este artículo.
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 24 DE ABRIL DE 2020*
+
+No serán consideradas como discriminatorias todas aquellas medidas tendientes a la protección de los grupos vulnerables, de conformidad a la ley.
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 24 DE ABRIL DE 2020*
+
+Al servidor público que, por las razones previstas en este artículo, niegue o retarde a una persona un trámite, servicio o prestación al que tenga derecho, se le aumentará en una mitad la pena prevista en el presente artículo y además se le impondrá destitución e inhabilitación para el desempeño de cualquier cargo, empleo o comisión públicos hasta por el mismo tiempo de la pena de prisión impuesta.
+
+###### Artículo 202 Ter.
+
+*ADICIONADO, P.O. 9 DE ABRIL DE 2022*
+
+Se impondrá una multa por el equivalente de cincuenta a trescientas veces el valor de la unidad de medida y actualización o de treinta a cien jornadas de trabajo a favor de la comunidad, a la persona que obligue a otra que tenga definida su identidad o expresión de género y orientación sexual, a someterse a tratamientos que pretenda (sic) modificar o imponer la expresión o identidad de género, o la orientación sexual de la persona a través de las llamadas terapias de conversión o ECOSIG (Esfuerzos para Corregir la Orientación Sexual y la Identidad de Género).
+
+La sanción aumentará hasta una cuarta parte de la ya señalada en el párrafo anterior, en los casos en que esta conducta se realice en contra de personas que no cuenten con la capacidad de comprender el hecho.
+
+#### Capítulo V · Reglas Generales
+
+###### Artículo 203.
+
+*REFORMADO, P.O. 24 DE ABRIL DE 2020*
+
+No se procederá contra los autores de los delitos a que se refiere este título, sino por querella de los ofendidos o de sus legítimos representantes, excepto cuando sean cometidos en contra de algún representante o comisionado de alguno de los poderes o institución pública, personal del sistema de salud pública o privada, personal de atención de emergencias, personal de seguridad pública, personal de protección civil y bomberos.
+
+###### Artículo 204.
+
+(DEROGADO, P.O. 23 DE OCTUBRE DE 2007)
+
+### Título DECIMO SEXTO · DELITOS CONTRA LA VIDA E INTEGRIDAD CORPORAL
+
+#### Capítulo I · Disparo de arma de fuego sobre persona y ataque peligroso
+
+###### Artículo 205.
+
+Se impondrán de tres meses a dos años de prisión al que:
+
+Dispare sobre alguna persona un arma de fuego; y
+
+Ataque a alguien de tal manera, que, en razón del arma empleada, de la fuerza o destreza del agresor o de cualquiera otra circunstancia semejante, ponga en peligro la vida o la integridad física del agredido.
+
+Cuando por el número de disparos o la prolongación del ataque grave haya base lógica para presumir que la intención del activo fue la de privar de la vida o salud al ofendido, se aplicarán las sanciones correspondientes a la tentativa de homicidio o de lesiones, según el caso.
+
+###### Artículo 205 Bis.
+
+(DEROGADO, P.O. 20 DE DICIEMBRE DE 2014)
+
+#### Capítulo II · Lesiones
+
+###### Artículo 206.
+
+Comete el delito de lesiones, toda persona que por cualquier medio cause un menoscabo en la salud de otro.
+
+###### Artículo 207.
+
+Al responsable del delito de lesiones que no pongan en peligro la vida, se le impondrán:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De diez días a siete meses de prisión o multa por el importe de veinte a cien veces el valor diario de la Unidad de Medida y Actualización, cuando las lesiones tarden en sanar un tiempo no mayor de quince días. Si tales lesiones son simples, sólo se perseguirán a querella del ofendido;
+
+De tres meses a dos años de prisión, cuando las lesiones tarden en sanar más de quince días;
+
+De seis meses a cinco años de prisión, cuando las lesiones dejen al ofendido cicatriz notable en la cara, cuello y pabellones auriculares;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2014*
+
+De uno a seis años de prisión, cuando las lesiones produzcan menoscabo de las funciones u órganos del ofendido;
+
+*REFORMADA, P.O. 23 DE MARZO DE 2019*
+
+De dos a ocho años de prisión, cuando las lesiones produzcan la pérdida de cualquier función orgánica o de un miembro, de un ojo, o causen una enfermedad probablemente incurable, deformidad incorregible o incapacidad permanente para trabajar, o cuando el ofendido quede sordo, ciego, impotente o pierda sus facultades mentales;
+
+*REFORMADA, P.O. 23 DE MARZO DE 2019*
+
+De dos a cinco años de prisión, cuando las lesiones fueren producidas a una mujer embarazada causándole alteración en la salud o integridad física al producto de la concepción; o
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 23 DE MARZO DE 2019*
+
+De dos a cinco años de prisión, cuando las lesiones fueren producidas contra personas que desarrollen funciones de seguridad pública, impartición o procuración de justicia con motivo del cumplimiento de dichas funciones o por consecuencia del encargo.
+
+###### Artículo 208.
+
+Cuando se trata de lesiones que pongan en peligro la vida, se impondrán de dos a seis años de prisión.
+
+###### Artículo 209.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+El provocador de una riña inesperada será sancionado por las lesiones que cause en esta, con pena privativa de la libertad de entre un mínimo de cinco días y un máximo de hasta cuatro años.
+
+Los contendientes de una riña preconcertada serán sancionados por las lesiones que causen en esta, con pena privativa de la libertad de entre un mínimo de ocho días y máximo de hasta siete años.
+
+###### Artículo 210.
+
+(F. DE E., P.O. 28 DE OCTUBRE DE 1982)
+
+Si las lesiones fueren calificadas en los términos del Art. 219, se aumentará una tercera parte del mínimo y dos terceras partes del máximo de la sanción que le corresponderían si la lesión fuere simple.
+
+###### Artículo 211.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 10 DE SEPTIEMBRE DE 2022*
+
+Si el ofendido fuese cónyuge, pariente consanguíneo hasta cuarto grado, pariente afín hasta cuarto grado, concubina o concubinario, adoptante o adoptado, tutor, curador, pupilo o quien habite en el domicilio del agresor o persona a quien el agresor le deba dar cuidado o protección, se aplicarán además las penas establecidas en el artículo 142-N ó 176-Ter, según se acredite aplicando las reglas del concurso de delitos.
+
+*REFORMADO, P.O. 19 DE SEPTIEMBRE DE 2020*
+
+En cualquier otro caso, se impondrá la sanción que corresponda con arreglo a las prevenciones anteriores y quedará, además, privado de la potestad, en virtud de la cual tenga derecho de corrección.
+
+###### Artículo 212.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2003*
+
+Si en un mismo evento se producen varias de las lesiones previstas en los artículos anteriores, se aplicarán las sanciones correspondientes a la de mayor gravedad.
+
+No es atribuible al acusado el aumento de gravedad en las lesiones, proveniente de circunstancias particulares del ofendido, si las ignoraba al cometer el delito.
+
+#### Capítulo II BIS · De los ataques con ácido o sustancias químicas, corrosivas, cáusticas o tóxicas
+
+###### Artículo 212 Bis.
+
+*ADICIONADO, P.O. 25 DE MARZO DE 2023*
+
+Se impondrá de dos a quince años de prisión al que, por sí o por interpósita persona, ataque a otra utilizando para ello ácidos, sustancias químicas corrosivas o cáusticas, que genere lesiones internas, externas o ambas, sin perjuicio de las sanciones que se apliquen por la comisión de otros delitos.
+
+Cuando el ataque se cometa por razones de género y entre el activo y la víctima exista o haya existido una relación de parentesco por consanguinidad, afinidad, civil, concubinato, noviazgo o cualquier tipo de relación sea de convivencia, laboral o docente, la pena se aumentará hasta un tercio.
+
+#### Capítulo III · Homicidio
+
+###### Artículo 213.
+
+*REFORMADO, P.O. 23 DE MARZO DE 2019*
+
+Se impondrán de doce a dieciocho años de prisión a la persona que prive de la vida a otra. Pero, cuando el homicidio sea calificado, la sanción será de veinte a cuarenta años de prisión.
+
+Cuando se cometa en contra (sic) personas que desarrollen funciones de seguridad pública, impartición o procuración de justicia, con motivo del cumplimiento de dichas funciones o por consecuencia del encargo, en este caso se impondrá de cuarenta a setenta años de prisión y multa de quinientos a mil veces el valor diario de la Unidad de Medida y Actualización.
+
+###### Artículo 214.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE NOVIEMBRE DE 2004*
+
+Para la aplicación de las sanciones que correspondan al que comete homicidio, se tendrá como mortal una lesión, cuando concurra la siguiente circunstancia:
+
+(F. DE E., P.O. 28 DE OCTUBRE DE 1982)
+
+Que la muerte se daba a las alteraciones causadas por la lesión en el órgano u órganos interesados, a alguna de sus consecuencias inmediatas o determinada por la misma lesión y que no pudo combatirse, ya sea por ser incurable, o por no tenerse al alcance los recursos necesarios; y
+
+*REFORMADA, P.O. 11 DE NOVIEMBRE DE 2004*
+
+Que la muerte del ofendido ocurra dentro de trescientos días contados desde que fue lesionado, previo dictamen pericial.
+
+###### Artículo 215.
+
+Siempre que concurran las circunstancias del artículo anterior, se tendrá como mortal una lesión, aunque se pruebe:
+
+Que se habría evitado la muerte con auxilios oportunos;
+
+Que la lesión no habría sido mortal en otra persona; y
+
+Que la muerte fue a causa de la constitución física de la víctima o de las circunstancias en que recibió la lesión.
+
+###### Artículo 216.
+
+No se tendrá como mortal una lesión, aunque muera el que la recibió, cuando la muerte sea resultado de una causa anterior a la lesión y sobre la cual ésta no haya influido, o cuando la lesión se hubiere agravado por causas posteriores, como la aplicación de medicamentos inadecuados o positivamente nocivos, por operaciones quirúrgicas innecesarias, por notoria imprudencia o ineptitud de quienes realicen las operaciones necesarias o por imprudencia del paciente o de los que lo acompañaron en su enfermedad.
+
+###### Artículo 217.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Cuando el homicidio se cometa en riña inesperada, al provocado se le impondrá una sanción privativa de la libertad de entre un mínimo de seis años y un máximo de hasta nueve años.
+
+Cuando el homicidio se cometa en riña inesperada, al provocador de la misma, y a los contendientes de una riña preconcertada donde se cometa homicidio, se le impondrá una sanción privativa de la libertad de entre un mínimo de ocho años y un máximo de hasta doce años.
+
+#### Capítulo IV · Reglas comunes para los delitos de lesiones y homicidios
+
+###### Artículo 218.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+La riña es la contienda de obra entre dos o más personas que pretenden dañarse ilícitamente.
+
+###### Artículo 219.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE DICIEMBRE DE 2019*
+
+Se entiende que el homicidio y las lesiones son calificados:
+
+Cuando se cometan con premeditación, ventaja, alevosía o traición:
+
+(F. DE E., P.O. 28 DE OCTUBRE DE 1982)
+
+Hay premeditación, cuando el agente decide cometer un delito futuro y elige los medios adecuados para ejecutarlo.
+
+Hay ventaja:
+
+Cuando el delincuente es notoriamente superior en destreza o fuerza física al ofendido o éste no se halla armado;
+
+Cuando es superior por las armas que emplea, por su mayor destreza en el manejo de ellas, o por el número de los que lo acompañan;
+
+Cuando se vale de algún medio que debilita la defensa del ofendido;
+
+Cuando éste se halla inerme o caído y aquél armado o de pie; y
+
+Cuando por cualquiera circunstancia el delincuente no corre riesgo de ser muerto o lesionado por el ofendido al perpetrar el delito.
+
+(F. DE E., P.O. 28 DE OCTUBRE DE 1982)
+
+Hay alevosía, cuando se sorprende intencionalmente a alguien de improviso o empleando asechanza.
+
+(F. DE E., P.O. 28 DE OCTUBRE DE 1982)
+
+Hay traición, cuando se viola la fé o la seguridad que expresamente se había prometido a la víctima o a la tácita que ésta debía esperar en razón de parentesco, gratitud, amistad, relación de trabajo o cualquiera otra circunstancia que inspire confianza;
+
+Cuando se ejecuten por retribución dada o prometida;
+
+Cuando se causen por motivos depravados;
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Cuando se cometan con brutal ferocidad o por el ataque provocado intencionalmente de cualquier animal;
+
+Cuando se causen por inundación, incendio, minas, bombas o explosivos;
+
+*REFORMADA, P.O. 22 DE AGOSTO DE 2015*
+
+Cuando se dé tormento al ofendido o se obre con ensañamiento o crueldad;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2016*
+
+Cuando se causen por envenenamiento, contagio intencional, asfixia, o uso de estupefacientes, psicotrópicos, gases, inhalantes o solventes;
+
+*REFORMADA, P.O. 28 DE DICIEMBRE DE 2019*
+
+Cuando se causen derivaciones de cualquiera de los delitos a que se refieren los artículos 124-Bis y 124-Ter de este Código;
+
+*REFORMADA, P.O. 7 DE NOVIEMBRE DE 2020*
+
+Cuando la víctima sea un periodista y el delito se cometa con motivo de su actividad como tal;
+
+*REFORMADA [N. DE E. ADICIONADA CON SUS INCISOS], P.O. 28 DE DICIEMBRE DE 2019*
+
+Cuando se cometan por odio hacia la víctima, motivado por:
+
+su orientación sexual;
+
+su identidad o expresión de género;
+
+su condición social o económica;
+
+su origen étnico o apariencia física;
+
+su nacionalidad o lugar de origen;
+
+su religión o creencias;
+
+su ideología o militancia política;
+
+su color de piel o cualquier otra característica genética o lingüística;
+
+alguna discapacidad o condiciones de salud; o
+
+su profesión u oficio.
+
+*REFORMADO, P.O. 7 DE NOVIEMBRE DE 2020*
+
+Para los efectos de la fracción X, se presume que existen motivos de odio cuando el sujeto activo del delito se ha expresado de manera personal, por redes sociales o por algún otro medio de difusión, en rechazo, repudio, desprecio o intolerancia contra el colectivo de personas establecidos en los incisos de dicha fracción, al que pertenezca la víctima; o bien, cuando existan antecedentes o datos previos al hecho delictivo, que indicien que hubo amenazas o acoso contra la víctima por razón de su pertenencia a dichos colectivos; y
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 7 DE NOVIEMBRE DE 2020*
+
+Cuando se cometan por odio hacia la víctima en razón de género.
+
+Se considera que hay razón de género, cuando exista situación de exclusión, subordinación, desventaja, marginación, discriminación, explotación, relación afectiva o expectativa de la misma, hacia el sujeto pasivo de parte del sujeto activo.
+
+###### Artículo 220.
+
+Cuando el homicidio se ejecute por dos o más personas, se observarán las reglas siguientes:
+
+Si se aprecia en la víctima pluralidad de lesiones, unas mortales y otras no y consta quien las infirió, respectivamente, se aplicarán al autor de ellas, la que corresponda de acuerdo con su encuadramiento legal;
+
+Si se trata de lesiones que solo son mortales por su número, se impondrán a todos los que la produzcan una sanción igual a la del homicidio en riña preconcertada; y
+
+Si existen lesiones mortales y no mortales y no se puede precisar cuál de los atacantes causó unas u otras, a todos se les impondrá la pena mencionada en la fracción que antecede, siempre que se prueba no solo el acto de la intervención en el ataque, sino además el de la causación de alguna de las lesiones de la víctima.
+
+###### Artículo 221.
+
+(DEROGADO, P.O. 29 DE OCTUBRE DE 2011)
+
+###### Artículo 222.
+
+Si con motivo de un delito de tránsito, fallecen o resultan lesionados los ocupantes de un vehículo de servicio particular, o público en servicio particular, ligados al conductor por vínculos de consanguinidad, afinidad o civil, o por lazos de estrecha amistad o de trabajo o de gratitud, el delito se perseguirá por querella de parte, siempre que el conductor no se encuentre, al momento de cometer la infracción, bajo el influjo de bebidas embriagantes, de enervantes o psicotrópicos. Para los casos de homicidio, se tendrá como legítimo representante del ofendido, al que pudiera tener derecho a su sucesión legítima.
+
+#### Capítulo V · Parricidio
+
+###### Artículo 223.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de veinticinco a cuarenta y cinco años de prisión al que dolosamente prive de la vida a la persona con quien tenga un parentesco consanguíneo en línea recta o colateral hasta en cuarto grado, o con quien tenga una relación conyugal o de concubinato, o se trate de su adoptante o adoptado, tutor o pupilo, sabiendo el sujeto activo del delito la existencia de esta relación.
+
+#### Capítulo VI · Instigación o ayuda al suicidio
+
+###### Artículo 224.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 10 DE OCTUBRE DE 2017*
+
+Se impondrán de tres a diez años de prisión al que instigue, aliente o ayude a otro al suicidio, si éste se consumare. Si la ayuda se prestare hasta el punto de ejecutar el responsable la muerte, la sanción será la que corresponda al homicidio, parricidio o feminicidio, según las circunstancias y modos de ejecución.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE OCTUBRE DE 2017*
+
+Si el suicidio no se lleva a efecto, pero su intento produce lesiones, la sanción será de tres días a tres años de prisión, salvo que sean de las señaladas en las fracciones III, IV, V y VI del artículo 207, en cuyo caso se aplicarán las sanciones correspondientes a ellas.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2003) (REPUBLICADO, P.O. 10 DE OCTUBRE DE 2017*
+
+Al responsable de este delito se le aplicará la misma pena que se prevé para el homicidio calificado o lesiones calificadas, según sea el caso, cuando:
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+El suicida sea menor de doce años o padeciera alguna enfermedad mental;
+
+*REFORMADA, P.O. 10 DE OCTUBRE DE 2017*
+
+El instigador tenga vínculos de gratitud, amistad, trabajo o de cualquier otro tipo que inspiren ascendencia moral; y
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+El que auxilie o instigue al suicida, obtenga o pudiese obtener un provecho económico o de cualquier índole con la consumación del suicidio.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE OCTUBRE DE 2017*
+
+Se impondrá una pena de diez días a tres años de prisión a quien, sin causa justificada, incite a persona menor de edad o a quien no tenga capacidad para comprender el significado del hecho, a infligirse lesiones o a realizar actos peligrosos para su salud, si la víctima hubiere resultado ilesa.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE OCTUBRE DE 2017*
+
+Si el sujeto pasivo del delito fallece o sufre lesiones como consecuencia del delito señalado en el párrafo anterior, al incitador se le aplicarán las sanciones que correspondan conforme a las reglas de los párrafos del primero al tercero del presente artículo.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 10 DE OCTUBRE DE 2017*
+
+Se aumentará la pena privativa de la libertad en una cuarta parte cuando alguno de los delitos previstos en este artículo se cometa a través de las tecnologías de la información y la comunicación.
+
+#### Capítulo VI BIS · Inducción o ayuda al suicidio feminicida
+
+###### Artículo 224 Bis.
+
+*ADICIONADO, P.O. 7 DE NOVIEMBRE DE 2020*
+
+Quien indujere u obligue a una mujer al suicidio o le prestare ayuda para cometerlo, será sancionada con la pena prevista en el primer párrafo del artículo anterior aumentada de un tercio a la mitad cuando concurra cualquiera de las siguientes circunstancias:
+
+Que el suicidio fuera precedido por cualquier forma de violencia de género del actor contra la víctima; y
+
+Que el agresor se haya aprovechado de la superioridad generada por las relaciones preexistentes o existentes entre él y la víctima.
+
+Si el suicidio no se lleva a efecto, pero su intento produce lesiones, éstas serán consideradas como lesiones calificadas.
+
+Si la ayuda se prestare hasta el punto de ejecutar el responsable la muerte, la sanción será la que corresponda al delito de feminicidio, según las circunstancias y modos de ejecución.
+
+#### Capítulo VII · Infanticidio
+
+###### Artículo 225.
+
+(DEROGADO, P.O. 9 DE JULIO DE 2016)
+
+###### Artículo 226.
+
+(DEROGADO, P.O. 9 DE JULIO DE 2016)
+
+#### Capítulo VIII · Aborto
+
+###### Artículo 227.
+
+(DEROGADO, P.O. 8 DE OCTUBRE DE 2024)
+
+###### Artículo 228.
+
+*REFORMADO, P.O. 8 DE OCTUBRE DE 2024*
+
+Se impondrán de cuatro meses a un año de prisión a la mujer embarazada que, voluntariamente, procure la interrupción de un embarazo o consienta que otra persona la practique y que ésta se efectúe después de la decimosegunda semana del embarazo. En este caso, no será punible la tentativa.
+
+###### Artículo 228 Bis.
+
+*ADICIONADO, P.O. 8 DE OCTUBRE DE 2024*
+
+Se impondrán de tres a seis años de prisión a quien haga que una mujer embarazada interrumpa el embarazo, en cualquier momento de la gestación, sin su consentimiento o en contra de su voluntad. Si además mediare violencia física o psicológica, la sanción será de cuatro a seis años de prisión.
+
+Si la interrupción del embarazo la causare personal médico, pasante o estudiante de medicina o de enfermería, profesional de partería o comadrona en los términos del párrafo anterior, además de las sanciones que le correspondan, se le suspenderá de uno a cinco años en el ejercicio de su profesión, oficio o respectiva actividad.
+
+###### Artículo 228 Ter.
+
+*ADICIONADO, P.O. 8 DE OCTUBRE DE 2024*
+
+Las sanciones a que se refiere este Capítulo aplicables a la mujer embarazada serán sustituidas por un proceso de atención integral siempre que ésta lo solicite.
+
+El juez también podrá determinar la sustitución aun cuando no se solicite.
+
+El proceso de atención integral será provisto por instituciones del estado.
+
+###### Artículo 229.
+
+*REFORMADO, P.O. 8 DE OCTUBRE DE 2024*
+
+Son excluyentes de responsabilidad penal en el delito de aborto:
+
+Cuando el aborto culposo sea causado por la mujer embarazada;
+
+Cuando el embarazo sea resultado de una violación, un abuso sexual infantil o una inseminación artificial no consentida;
+
+Cuando de no provocarse la interrupción del embarazo, la mujer embarazada corra peligro de muerte o riesgo de afectación a su salud, a juicio del médico que la asista; o
+
+Cuando a juicio de un médico exista razón suficiente para diagnosticar que el producto presenta alteraciones genéticas o congénitas que puedan dar como resultado daños físicos o mentales graves, siempre que se tenga el consentimiento de la mujer embarazada.
+
+#### Capítulo IX · Abandono de personas
+
+###### Artículo 230.
+
+*REFORMADA, P.O. 28 DE DICIEMBRE DE 2006*
+
+Se impondrá de un mes a cuatro años de prisión, suspensión hasta por cinco años de los derechos de tutela, a quien abandone a persona enferma o que padezca enajenación mental, siempre que tuviera la obligación de cuidarlo.
+
+Además de la pena privativa de libertad, señalada en el párrafo anterior, se impondrá al activo la pérdida definitiva del derecho de tutela y a heredar del ofendido, cuando el abandono ponga en peligro su vida.
+
+A quien en el ejercicio de la patria potestad, tutela o custodia, abandone a un menor de edad sin causa justificada, además de la pena de prisión que establece el párrafo primero, se impondrá la pérdida de la patria potestad, tutela o custodia en forma definitiva; y si se pusiera intencionalmente en peligro la salud o la vida, podrá incrementarse la sanción hasta el doble de la pena máxima establecida en el primer párrafo de este artículo.
+
+###### Artículo 231.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de uno a cuatro meses de prisión o multa de veinte a cien veces el valor diario de la Unidad de Medida y Actualización, independientemente de las penas que correspondan por otros delitos que resulten, al que encuentre abandonado o abandone en cualquier sitio a un menor incapaz de cuidarse a sí mismo o a una persona lesionada, inválida o amenazada de un peligro cualquiera, si no diere aviso a la autoridad que corresponda u omitiere prestarle el auxilio necesario cuando pudiere hacerlo conforme a las circunstancias.
+
+###### Artículo 232.
+
+Se impondrán de uno a cuatro meses de prisión, por la sola circunstancia de que un automovilista, motorista, conductor de un vehículo cualquiera, ciclista o jinete, deje en estado de abandono, sin prestarle o facilitarle asistencia, a una persona a quien atropelló.
+
+#### Capítulo X · Feminicidio
+
+###### Artículo 232 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ABRIL DE 2017*
+
+Se impondrán de cuarenta a setenta años de prisión y multa de quinientos a mil veces el valor diario de la Unidad de Medida y Actualización, a la persona que cometa el delito de feminicidio.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 4 DE ABRIL DE 2017*
+
+Comete el delito de feminicidio quien prive de la vida a una mujer por razones de género. Se considera que existen razones de género cuando concurra alguna de las siguientes conductas o circunstancias:
+
+*ADICIONADA, P.O. 22 DE SEPTIEMBRE DE 2012*
+
+Cuando exista o haya existido entre el activo y la víctima una relación de parentesco por consanguinidad o afinidad, de matrimonio, concubinato, sociedad de convivencia, noviazgo, amistad o cualquier otra relación de hecho;
+
+*ADICIONADA, P.O. 22 DE SEPTIEMBRE DE 2012*
+
+Cuando exista o haya existido entre el activo y la víctima una relación laboral, docente o cualquier otra que implique confianza, subordinación o superioridad;
+
+*ADICIONADA, P.O. 22 DE SEPTIEMBRE DE 2012*
+
+Cuando el sujeto activo haya cometido actos de odio o misoginia contra la víctima;
+
+*REFORMADA, P.O. 1 DE DICIEMBRE DE 2015*
+
+Cuando el sujeto activo haya realizado actos de violencia familiar en contra de la víctima;
+
+*REFORMADA, P.O. 4 DE ABRIL DE 2017*
+
+Cuando de la escena del hecho se desprendan indicios de humillación o denigración de parte del sujeto activo hacia la víctima;
+
+*REFORMADA, P.O. 4 DE ABRIL DE 2017*
+
+Cuando el sujeto activo haya infligido lesiones infamantes, degradantes o mutilaciones a la víctima, previas o posteriores a la privación de la vida;
+
+*REFORMADA, P.O. 4 DE ABRIL DE 2017*
+
+Cuando la víctima presente signos de violencia sexual de cualquier tipo, infligidos por el o los autores del feminicidio;
+
+Cuando el sujeto activo actúe por motivos de homofobia;
+
+Cuando existan antecedentes de amenazas, acoso o lesiones del sujeto activo contra la víctima;
+
+*REFORMADA, P.O. 19 DE OCTUBRE DE 2022*
+
+Cuando el cuerpo de la víctima sea expuesto o arrojado en lugar público;
+
+*REFORMADA, P.O. 19 DE OCTUBRE DE 2022*
+
+Cuando la víctima haya sido incomunicada, cualquiera que sea el tiempo previo a la privación de la vida; o
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 19 DE OCTUBRE DE 2022*
+
+Cuando el sujeto activo actúe como prestador del servicio de transporte público o privado, cuente o no con autorización y registro correspondiente.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 2 DE JUNIO DE 2026*
+
+La pena se agravará hasta en un tercio cuando la víctima sea mujer menor de edad, embarazada, o mujer con discapacidad.
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 19 DE OCTUBRE DE 2022*
+
+En caso de que no se acredite el feminicidio se aplicarán las reglas del homicidio o parricidio, según corresponda.
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 19 DE OCTUBRE DE 2022*
+
+Además de las sanciones descritas en el presente artículo, el sujeto activo perderá todos los derechos con relación a la víctima.
+
+### Título DECIMO SEPTIMO · DELITOS CONTRA EL PATRIMONIO
+
+#### Capítulo I · Robo
+
+###### Artículo 233.
+
+Comete el delito de robo el que se apodera de una cosa ajena mueble, sin derecho y sin consentimiento de la persona que pueda disponer de ella con arreglo a la Ley. Se tendrá por consumado el robo, desde el momento en que el activo tenga en su poder lo robado, aún cuando lo abandone o lo desapoderen de él.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 21 DE OCTUBRE DE 2017*
+
+Para los efectos del delito de robo, se considerará cosa mueble todo objeto susceptible de ser trasladado de un lugar a otro, ya sea que se mueva por sí mismo o por efecto de una fuerza exterior, incluyendo los objetos que hayan estado adheridos a un bien inmueble.
+
+###### Artículo 234.
+
+Se considerará como robo para los efectos de la sanción:
+
+La disposición o destrucción de una cosa mueble, ejecutada intencionalmente por su dueño, si se halla en poder de otro legítimamente por orden de autoridad o mediante contrato público o privado; y
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+El aprovechamiento de energía de cualquier tipo, agua o cualquier otro elemento, fluido o combustible, ejecutado sin derecho y sin consentimiento de quien legalmente puede autorizar o disponer de él;
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Desmantelar, remarcar, alterar, transplantar los números originales de identificación de uno o más vehículos automotores robados o bien dadas las condiciones o características del vehículo o las autopartes, sean de procedencia ilícita, así como comercializar conjunta o separadamente sus partes;
+
+*REFORMADA, P.O. 25 DE ENERO DE 2018*
+
+Enajenar o traficar de cualquier manera con vehículo o vehículos, robados, remarcados o transplantados en sus números originales de identificación;
+
+*ADICIONADA, P.O. 12 DE JUNIO DE 2003*
+
+Detentar, poseer, custodiar, falsificar, alterar, tramitar o efectuar actos tendientes a obtener la documentación con la que se pretenda acreditar la propiedad o identificación de uno o más vehículos robados;
+
+*REFORMADA, P.O. 21 DE OCTUBRE DE 2017*
+
+Trasladar el o los vehículos robados o remarcados de una entidad federativa a otra, o al extranjero;
+
+*REFORMADA, P.O. 29 DE DICIEMBRE DE 2020*
+
+Utilizar el o los vehículos automotores robados;
+
+*REFORMADA, P.O. 29 DE DICIEMBRE DE 2020*
+
+La posesión, adquisición, transportación, comercialización o el almacenamiento de cosa mueble robada; y
+
+*ADICIONADA, P.O. 29 DE DICIEMBRE DE 2020*
+
+La sustracción, copia o almacenamiento de información de pago electrónico de servicios o productos a través de internet o aplicaciones móviles o electrónicas sin consentimiento y por cualquier medio proveniente de una transacción económica y que se reflejen como afectación en las tarjeta (sic) o cuentas de instituciones financieras de la víctima.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2018*
+
+Para efectos de las fracciones I, II y VIII de este artículo, se aplicarán las sanciones establecidas en el artículo 235 de este Código.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2018*
+
+Para efectos de las fracciones III, IV, V, VI y VII a que se refiere el presente artículo, se impondrán las penas señaladas en el artículo 236 Bis, inciso c) de este Código.
+
+*REFORMADO, P.O. 25 DE ENERO DE 2018*
+
+Si en los actos que se describen en las fracciones III, IV, V, VI, VII y VIII, participa algún servidor público, que tenga o haya tenido a su cargo en los tres últimos años, funciones de prevención, persecución o sanción del delito o de ejecución de penas, la sanción que le corresponde se le aumentará en una mitad más y se inhabilitará para desempeñar cualquier empleo, cargo o comisión público por un periodo de cinco años.
+
+###### Artículo 234 Bis.
+
+*ADICIONADO, P.O. 11 DE ENERO DE 2024*
+
+Se equipara al delito de robo y se impondrán de cuatro a ocho años de prisión a quien tras arrendar un vehículo automotor desvíe el uso para el que le fue entregado por el arrendador para ejecutar alguna de las acciones siguientes:
+
+Lo desmantele o comercialice conjunta o separadamente sus partes;
+
+Lo enajene, trafique, permute o realice cualquier transacción de traslado de dominio;
+
+Altere, modifique, elabore o reproduzca, de cualquier manera, la documentación que acredite la propiedad o datos de identificación o la documentación que acredite el pago de derechos hacendarios, sin la autorización de su propietario y/o de la autoridad competente para hacerlo;
+
+Traslade el vehículo automotor fuera de la región del occidente del país, sin la autorización del arrendador;
+
+Utilice el vehículo en la comisión de uno o varios delitos dolosos;
+
+Utilice documentación y/o identidad falsa para llevar a cabo la renta del vehículo automotor; o
+
+Se sancionará por ese delito en los términos de este artículo al empleado de la empresa arrendadora que a sabiendas participe o facilite cualquiera de las conductas anteriores.
+
+###### Artículo 235.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE JULIO DE 1989*
+
+Al responsable del delito de robo simple se le impondrá como sanción:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De seis meses a tres años de prisión y multa por el importe de cinco a cien veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado no exceda del importe de trescientas sesenta veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De dos a seis años de prisión y multa por el importe de cien a ciento cincuenta veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del monto señalado, en la fracción anterior, pero no de mil veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De tres a diez años de prisión y multa por el importe de ciento cincuenta a doscientas veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda de mil veces el valor diario de la Unidad de Medida y Actualización; y
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 1983*
+
+De dos a cinco años de prisión, cuando no pudiera determinarse el valor de lo robado o, si por su naturaleza, no fuera estimable en dinero.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+El delito de robo simple se perseguirá por querella de parte, cuando el monto de lo robado no exceda de doscientas veces el valor diario de la Unidad de Medida y Actualización.
+
+###### Artículo 236.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 1983*
+
+El delito de robo se considera calificado, cuando:
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Se ejecute con violencia en las personas o en las cosas, aún cuando la violencia se haga a persona distinta de la robada, que se halle en compañía de ella, o a inmediaciones de donde ocurra la comisión del ilícito, o cuando el sujeto la ejecute después de consumado el robo para lograr la fuga o defender lo robado pero sin usar armas;
+
+El objeto del robo sea un libro, un expediente o algún documento de una oficina o archivo público, o un documento que contenga obligación, liberación o transmisión de derechos;
+
+Se cometa aprovechando alguna relación de servidumbre, trabajo, hospedaje, hospitalidad, confianza, amistad o parentesco;
+
+Se cometa en lugar cerrado o en edificio, vivienda, aposento o cuarto que estén destinados para habitación, comprendiéndose en esta denominación no solo los que estén fijos en la tierra, sino también movibles, sea cual fuere la materia de que estén construidos;
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Se cometa por medio de la acechanza o aprovechando la falta de vigilancia, la declaración de emergencia, evacuación, alarma, desorden o confusión que se produzca por incendio, naufragio, inundación, accidente o delito en el tránsito de vehículos o por cualquier siniestro o desastre;
+
+El objeto del robo sean tubos, conexiones, tapas de registro o cualquier otro implemento de un servicio público u otros que estén bajo la salvaguarda pública;
+
+*REFORMADA, P.O. 14 DE JULIO DE 2018*
+
+Los responsables lleven armas, sin que en el caso hagan uso de ellas, aún cuando las mismas no funcionen o estén descargadas o aseguradas, o cuando utilicen objetos que por sus características tengan la apariencia de ser armas auténticas;
+
+El objeto, del robo sean postes, alambres y otros materiales de las cercas de los sembradíos y potreros, dejando éstos desprotegidos en todo o en parte; sean bombas, motores, o partes de estos implementos, o cualquier objeto o aparato que esté usándose en la agricultura o en la ganadería;
+
+*REFORMADA, P.O. 27 DE DICIEMBRE DE 1997*
+
+Recaiga sobre vehículos automotores;
+
+Se cometa en edificio, vivienda, apartamiento o cuarto que, en el momento de ocurrir el delito, se encuentren ocupados, comprendiéndose en esta denominación no sólo los que estén fijos en la tierra, sino también los movibles, sea cual fuera la materia de que estén construidos;
+
+*REFORMADA, P.O. 2 DE DICIEMBRE DE 2000*
+
+La violencia a que se refiere la fracción I de este artículo se ejerza valiéndose de armas o en el caso de que el sujeto activo fuere diestro en artes marciales o la víctima u ofendido fuere menor de edad tenga algún problema de discapacidad física o psíquica o los activos sean dos o más y generen una desproporción física del pasivo hacia los activos;
+
+*ADICIONADA, P.O. 12 DE JUNIO DE 2003*
+
+Se cometa por tres sujetos o más, o el activo se finja servidor público o supongan una orden de alguna autoridad;
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Se cometa valiéndose de la nocturnidad o llevándolo a cabo mediante fractura, o forzándolo de cualquier manera, horadación, excavación o escalamiento;
+
+*REFORMADA, P.O. 2 DE DICIEMBRE DE 2000*
+
+Los responsables sean miembros de un cuerpo de seguridad pública, aun cuando no estén en servicio;
+
+*REFORMADA, P.O. 2 DE DICIEMBRE DE 2000*
+
+Se ejecute a bordo de un vehículo de transporte público en servicio; y
+
+*REFORMADA, P.O. 3 DE DICIEMBRE DE 2013*
+
+Se cometa dentro de un establecimiento bancario, en una oficina recaudadora Estatal o Municipal, o en otras cuya función esté relacionada con la recepción, manejo y distribución de dinero en efectivo, o en las inmediaciones de éstos sobre sus usuarios;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+El objeto del robo sean productos agrícolas, siempre que el valor de lo robado sea por el equivalente a cincuenta veces el valor diario de la Unidad de Medida y Actualización o más;
+
+*REFORMADA, P.O. 29 DE DICIEMBRE DE 2020*
+
+Recaiga sobre autopartes;
+
+*REFORMADA, P.O. 12 DE NOVIEMBRE DE 2022*
+
+Se ejecute en la vía pública mediante la utilización de vehículos motorizados o no motorizados que otorgue ventaja al sujeto activo para cometer el delito o para huir;
+
+*REFORMADA, P.O. 12 DE NOVIEMBRE DE 2022*
+
+Se cometa dentro de un establecimiento bancario, en una oficina recaudadora Estatal o Municipal, o en otras cuya función esté relacionada con la recepción, manejo y distribución de dinero en efectivo o en las inmediaciones de éstos sobre sus usuarios, así como quien proporcionó información de retiros en efectivo realizado por cuentahabientes y sea robado trabaje o preste auxilio directa o indirectamente en el establecimiento; o
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 12 DE NOVIEMBRE DE 2022*
+
+Cuando el robo a que se refiere la fracción IX se ejecute a través de aparatos programadores o dispositivos electrónicos que sirvan para escanear, configurar, maniobrar, manipular, alterar o decodificar su encendido y apagado, o inhiba la señal de rastreo que permita la ubicación del automotor.
+
+###### Artículo 236 Bis.
+
+*ADICIONADO, P.O. 2 DE FEBRERO DE 1995*
+
+Al responsable del delito de robo calificado se le sancionará de acuerdo con las reglas que se consignan en los siguientes apartados:
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 12 DE JUNIO DE 2003*
+
+Si interviene alguna de las calificativas que se consignan en las fracciones I, II, III, IV, VI y VIII del artículo anterior, la pena será:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De dos a cinco años de prisión y multa por el importe de cinco a treinta veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado no exceda de trescientas sesenta veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De tres a ocho años de prisión y multa por el importe de quince a sesenta veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del monto señalado en la fracción anterior, pero no del que se establece en la siguiente;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De cuatro a once años de prisión y multa por el importe de veinte a noventa veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del monto de mil veces el valor diario de la Unidad de Medida y Actualización; y
+
+De tres a seis años de prisión, cuando no pudiera determinarse el valor de lo robado o, si por su naturaleza, no fuere estimable en dinero.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 29 DE DICIEMBRE DE 2020*
+
+Si interviene alguna de las calificativas que se consignan en las fracciones V, X, XII, XIII, XIV, XV, XVI, XVII, XIX y XX del artículo anterior, la pena será:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De cinco a diez años de prisión y multa por el importe de quince a sesenta veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado no exceda del importe de trescientos setenta veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De seis a doce años de prisión y multa por el importe de veinte a ochenta veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del monto señalado en la fracción anterior, pero no del que se establece en la siguiente;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De ocho años seis meses a quince años de prisión y multa por el monto de treinta a cien veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del importe de mil veces el valor diario de la Unidad de Medida y Actualización; y
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+De cinco años seis meses a nueve años de prisión, cuando no pudiere determinarse el valor de lo robado, o si por su naturaleza, no fuere estimable en dinero.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2010*
+
+Si intervienen alguna de las calificativas que se consignan en las fracciones VII, y XI del artículo anterior, la pena será:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De seis a once años de prisión y multa por el importe de veinte a ochenta veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado no exceda del monto de trescientos sesenta veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De siete años seis meses a trece años de prisión y multa por el importe de treinta a cien veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del monto señalado en la fracción anterior, pero no del que se establece en la siguiente;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De nueve a quince años de prisión y multa por el importe de cuarenta a ciento veinte veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del monto de mil veces el valor diario de la Unidad de Medida y Actualización;
+
+De seis a diez años de prisión, cuando no pudiere determinarse el valor de lo robado, o si por su naturaleza, no fuere estimable en dinero.
+
+En todos los casos de robo para estimar su cuantía o determinar que no es estimable en dinero, se atenderá únicamente al valor intrínseco de la cosa robada, fijado primordialmente por Perito; y
+
+*ADICIONADA, P.O. 5 DE MARZO DE 1998*
+
+De cinco a 18 años de prisión y hasta mil días de multa. También podrá aplicársele la prohibición de ir a lugar determinado o vigilancia de la autoridad, hasta por un término igual al de la sanción privativa de la libertad impuesta.
+
+*REFORMADO, P.O. 4 DE MARZO DE 2017*
+
+Si interviene la calificativa que se consigna en la fracción IX del artículo anterior, la pena será de nueve a veinte años de prisión y multa por el importe de sesenta a ciento cincuenta veces la Unidad de Medida y Actualización, sin importar el valor del robo.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 12 DE NOVIEMBRE DE 2022*
+
+Si interviene la calificativa que se consigna en la fracción XXI del artículo anterior, la pena será de diez a veintiún años de prisión y multa por el importe de setenta a ciento sesenta veces la Unidad de Medida y Actualización, sin importar el valor del robo.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 4 DE MARZO DE 2017*
+
+Cuando concurran dos o más calificativas se sancionará con la calificativa que amerite sanción más alta.
+
+###### Artículo 236 Ter.
+
+*ADICIONADO, P.O. 7 DE OCTUBRE DE 2010*
+
+Al responsable del delito de robo de autopartes previsto en la fracción XVIII del artículo 236 se le sancionará de acuerdo con las siguientes reglas:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De 1 a 4 años de prisión y multa por el importe de cinco a treinta veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado no exceda de 113 veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De 2 a 5 años de prisión y multa por el importe de quince a sesenta veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del monto señalado en la fracción anterior, pero no del que se establece en la siguiente; y
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De 3 a 8 años de prisión y multa por el importe de veinte a noventa veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del monto de mil veces el valor diario de la Unidad de Medida y Actualización.
+
+###### Artículo 237.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2003*
+
+Se impondrá de uno a seis meses de prisión a quien tome una cosa ajena, sin consentimiento del dueño o legítimo poseedor y acredite haberla tomado con carácter temporal y no para apropiársela o enajenarla, siempre que la devuelva espontáneamente antes del ejercicio de la acción penal. En todo caso, pagará al ofendido, como reparación del daño, el doble del alquiler, arrendamiento o interés de la cosa usada.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+No quedan comprendidos en esta disposición, los que se apropien de vehículos que se encuentren en la vía pública, pues, en este caso, el robo de uso se castigará con pena de dos a ocho años de prisión y multa por el importe de cincuenta a cien veces el valor diario de la Unidad de Medida y Actualización, siempre que se paguen las indemnizaciones y se llenen los requisitos que señala el presente artículo. En caso contrario, se aplicarán las sanciones que correspondan al robo simple.
+
+###### Artículo 238.
+
+El robo cometido por un ascendiente contra un descendiente o por éste contra aquel, o por un cónyuge contra el otro, si estuvieran casados bajo el régimen de separación de bienes, por una concubina o concubinario contra el otro, por un suegro contra su yerno o nuera, por éstos contra aquel, por un padrastro contra su hijastro o viceversa, por un hermano contra su hermano, produce responsabilidad penal, pero no se podrá proceder contra el responsable, sino a petición del agraviado.
+
+Si además de las personas a que se refiere el párrafo anterior, tuviere intervención en el robo alguna otra, para sancionar a ésta se necesita querella del ofendido, pero, en este caso, se procederá contra todos los responsables, incluyendo a los que se mencionan en el párrafo anterior.
+
+###### Artículo 239.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 25 DE ENERO DE 2018*
+
+El responsable del robo quedará excluido de toda sanción en los casos siguientes:
+
+Cuando sin emplear engaño o medios violentos, se apodere de los objetos estrictamente indispensables para satisfacer imperiosas necesidades personales o familiares del momento; y
+
+*REFORMADA, P.O. 25 DE ENERO DE 2018*
+
+Cuando el valor de lo robado no pase del máximo establecido en la fracción I del artículo 235, sea restituido por el responsable espontáneamente y pague los daños y perjuicios dentro de los tres días siguientes al día en que la autoridad lo llame a la investigación y siempre que no se haya ejecutado el robo por medio de la violencia y se trate de personas que no haya sido condenada por el delito contra el patrimonio.
+
+Si en el mismo caso, la restitución y reparación se verifican después de iniciadas las investigaciones, pero antes de formularse conclusiones en el proceso, la pena será solo la multa triple del valor de lo robado y especial amonestación. Sin perjuicio de que la víctima u ofendido se desista o renuncie a la restitución de lo robado o a los daños o perjuicios, en cuyo caso procederá la exoneración;
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 25 DE ENERO DE 2018*
+
+Cuando el adquiriente de un bien mueble, acredite su legítima propiedad o posesión, mediante nota de venta, factura, carta de responsiva u otro documento donde conste la identidad del transmisor, la descripción del objeto, la fecha y la dirección de quien transmite, adicionalmente cuando se trate de particulares o negocios no establecidos, el transmisor deberá agregar copia de su identificación oficial; y
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 25 DE ENERO DE 2018*
+
+Tratándose del robo de vehículos o de cualquiera de sus partes será causa de inculpabilidad acreditar su legítima posesión, uso o custodia.
+
+#### Capítulo II · Abigeato y robo de animales
+
+###### Artículo 240.
+
+*REFORMADO, P.O. 17 DE JUNIO DE 2000*
+
+Comete el delito de abigeato el que se apodera de una o más cabezas de ganado, sin consentimiento de quien legalmente puede disponer de ellas, independientemente del lugar en que se encuentren y de que formen o no hato.
+
+*REFORMADO, P.O. 23 DE AGOSTO DE 2005*
+
+Se considera ganado para los efectos de este delito las especies relacionadas en la ley de la materia.
+
+###### Artículo 241.
+
+*REFORMADO, P.O. 9 DE MAYO DE 2020*
+
+Si el daño previsto en el artículo 259 de este Código, se produce en las especies a que se refiere el artículo 240, se aplicará una sanción de dos a siete años de prisión y multa por el importe de seis a noventa veces el valor diario de la Unidad de Medida y Actualización.
+
+###### Artículo 241 Bis.
+
+(DEROGADO, P.O. 17 DE JUNIO DE 2000)
+
+###### Artículo 242.
+
+*REFORMADO, P.O. 10 DE SEPTIEMBRE DE 2022*
+
+Se considerará como abigeato para los efectos de la sanción:
+
+Sacrificar intencionalmente ganado ajeno, sin consentimiento de su propietario;
+
+Adquirir o negociar ganado robado, carne, pieles u otros derivados producto de abigeato, a sabiendas de esta circunstancia;
+
+Proteger dolosamente ganado robado con documentación falsa;
+
+Autorizar en rastro oficial o en cualquier otro lugar de matanza, el sacrificio de ganado robado a sabiendas de esta circunstancia;
+
+Expedir documentación que acredite la propiedad de animales producto de abigeato a favor de persona distinta de quien legalmente pueda disponer de ellos, o autorice su movilización, a sabiendas de su ilegal procedencia; y
+
+Transportar ganado, carnes o pieles a sabiendas de que se trata de carga producto de abigeato.
+
+###### Artículo 242 A.
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2000*
+
+Quien cometa alguno de los delitos previstos en los artículos 240 y 242 se le impondrá como sanción:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De seis meses a tres años de prisión y multa por el importe de ocho a treinta y cinco veces el valor diario de la Unidad de Medida y Actualización, cuando el valor del ganado producto del delito no exceda del importe de trescientos veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De dos a seis años de prisión y multa por el importe de ocho a cincuenta y cinco veces el valor diario de la Unidad de Medida y Actualización, cuando el valor exceda del monto señalado, en la fracción anterior, pero no de ochocientas veces el valor diario de la Unidad de Medida y Actualización; y
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De cinco a once años de prisión y multa de treinta a cien veces el valor diario de la Unidad de Medida y Actualización, cuando el importe del ganado producto del delito exceda de ochocientas veces el valor diario de la Unidad de Medida y Actualización.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+El delito de abigeato se perseguirá por querella de parte cuando su producto no exceda de ciento cincuenta veces el valor diario de la Unidad de Medida y Actualización y no se trate de abigeato calificado.
+
+###### Artículo 242 B.
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2000*
+
+El delito de abigeato se considera calificado, cuando:
+
+Se cometa valiéndose de la nocturnidad;
+
+Se cometa aprovechando alguna relación de trabajo, confianza o parentesco del activo con el pasivo;
+
+Sea perpetrado por ganaderos inscritos como tales en cualquier unión o asociación ganadera;
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 9 DE MAYO DE 2020*
+
+Se cometa por dos o más sujetos;
+
+El abigeato se desarrolle en diferentes entidades federativas;
+
+Se ejecute con violencia física o moral en las personas ya sea al perpetrarse el hecho o después de consumado para lograr la fuga o defender el producto;
+
+*REFORMADA, P.O. 9 DE MAYO DE 2020*
+
+El responsable sea, o simule ser, miembro de algún cuerpo de seguridad pública o alguna otra autoridad;
+
+*REFORMADA, P.O. 9 DE MAYO DE 2020*
+
+El responsable lleve algún arma, aun cuando no haga uso de ella; o
+
+*REFORMADA [N. DE E. ADICIONADA], P.O. 9 DE MAYO DE 2020*
+
+Cuando el ganado fuere de registro para el mejoramiento genético.
+
+###### Artículo 242 C.
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2000*
+
+Al responsable del delito de abigeato calificado se le sancionará de acuerdo con las reglas que se consignan en los siguientes apartados:
+
+Si interviene alguna de las calificativas que se consignan en las fracciones I, II, III y IV del artículo anterior, la pena será:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De dos a cinco años de prisión y multa por el importe de ocho a treinta y cinco veces el valor diario de la Unidad de Medida y Actualización, cuando el importe del producto del delito no exceda de trescientas veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De tres a ocho años de prisión y multa por el importe de veinte a sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del monto señalado en la fracción anterior, pero no de ochocientas veces el valor diario de la Unidad de Medida y Actualización; y
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De seis a once años de prisión y multa por el importe de treinta a cien veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del monto de mil veces el valor diario de la Unidad de Medida y Actualización; y
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 9 DE MAYO DE 2020*
+
+Si interviene alguna de las calificativas que se consignan en las fracciones V, VI, VII, VIII y IX del artículo anterior, la pena será:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De dos años seis meses a cinco años seis meses de prisión y multa por el importe de diez a cuarenta veces el valor diario de la Unidad de Medida y Actualización, cuando el importe del producto del delito no exceda de trescientas veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De cuatro a ocho años seis meses de prisión y multa por el importe de veinticinco a setenta veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del monto señalado en la fracción anterior, pero no de ochocientas veces el valor diario de la Unidad de Medida y Actualización; y
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De seis años seis meses a once años de prisión y multa por el importe de treinta a cien veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo robado exceda del monto de mil veces el valor diario de la Unidad de Medida y Actualización.
+
+###### Artículo 242 D.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se sancionará con prisión de tres meses a dos años y multa de ocho a sesenta veces el valor diario de la Unidad de Medida y Actualización, independientemente de la pena que corresponda por el delito que llegare a cometerse a quien sin causa justificada:
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2000*
+
+Altere o elimine en cualquier forma las señales de sangre, marcas o fierros registrados; o
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2000*
+
+Marque o señale ganado orejano.
+
+###### Artículo 243.
+
+*REFORMADO, P.O. 9 DE MAYO DE 2020*
+
+El responsable de abigeato simple, que no cuente con antecedentes penales quedará exonerado de toda sanción cuando cuente con los documentos de trazabilidad a que se refiere la Ley Agroalimentaria del Estado de Jalisco.
+
+###### Artículo 243 Bis.
+
+*ADICIONADO, P.O. 17 DE JUNIO DE 2000*
+
+Al responsable de abigeato que comunique a la autoridad antes que sus copartícipes, información veraz con pormenores que hagan posible la identificación de todos o algunos de los partícipes del delito o la recuperación del ganado robado, será sujeto a los siguientes beneficios:
+
+Si la información se proporcionara una vez consumado el delito, ante el Ministerio Público en la averiguación previa, la pena será de seis meses a dos años de prisión; y
+
+Si la información aconteciere durante el proceso, el beneficio será de seis meses hasta una tercera parte de la pena que correspondiere, acorde a la información proporcionada y a los resultados obtenidos con esta.
+
+###### Artículo 244.
+
+En todos los casos previstos en este capítulo será aplicable, en lo conducente, lo dispuesto en el Art. 238 de este Código.
+
+#### Capítulo III · Abuso de confianza
+
+###### Artículo 245.
+
+Comete el delito de abuso de confianza, el que, con perjuicio de alguien, disponga para sí o para otro, de una cosa ajena mueble de la cual se le haya transmitido la tenencia y no el dominio.
+
+###### Artículo 246.
+
+*REFORMADO, P.O. 14 DE ABRIL DE 1990*
+
+Al responsable del delito de Abuso de Confianza se le sancionará sólo por querella del ofendido y conforme a las reglas siguientes:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Con prisión de tres a seis meses y multa por el importe de dos o ocho veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo dispuesto no exceda de cuatrocientos cincuenta veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Cuando el valor de lo abusado exceda del monto señalado en la fracción anterior, pero no del que se establece en la siguiente, la sanción será de seis meses a cuatro años de prisión y multa por el importe de dos a dieciséis veces el valor diario de la Unidad de Medida y Actualización. La misma sanción se aplicará en el caso de la fracción siguiente, cuando se restituya la cosa o su valor y se repare el daño o se repare éste hasta antes de dictarse sentencia en segunda instancia;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Si el valor de lo abusado excede del importe de dos mil quinientos veinte veces el valor diario de la Unidad de Medida y Actualización, la sanción será de cuatro a ocho años de prisión y multa por el importe de veinte a ciento noventa y seis veces el valor diario de la Unidad de Medida y Actualización; y
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Cuando no pudiera determinarse el valor de lo dispuesto o por su naturaleza no fuere estimable en dinero, la sanción será de seis meses a cinco años de prisión y multa por el importe de dos a doce veces el valor diario de la Unidad de Medida y Actualización.
+
+###### Artículo 247.
+
+Se impondrán las mismas sanciones del abuso de confianza, a quien, requerido formalmente, retenga la cosa que estuviere obligado a entregar o devolver si la hubiere recibido por cualquier título que produzca tal obligación, o cuando la cosa deba entregarse a resultas de una resolución firme de autoridad competente.
+
+###### Artículo 248.
+
+Es aplicable a este Capítulo, en lo conducente, el Artículo 238 de este Código.
+
+#### Capítulo IV · Violación de depósito
+
+###### Artículo 249.
+
+Se comete el delito de violación de depósito por:
+
+El hecho de sustraer o disponer de una cosa su dueño, si le ha sido embargada y la tiene en su poder, con el carácter de depositario judicial o por cualquiera otra causa que legalmente le impida disponer de ella;
+
+*REFORMADA, P.O. 25 DE ENERO DE 2018*
+
+El hecho de que el depositario, disponga de la cosa, fuera de sus obligaciones como tal; y
+
+El hecho de que una persona disponga, como suyo, del depósito que garantice la libertad caucional de un inculpado y del cual no le corresponda la propiedad. Es aplicable a este Capítulo en lo conducente, el Art. 238 de este Código. Al responsable de los delitos previstos en este Capítulo, se le aplicarán las sanciones contenidas en el Art. 246.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+El hecho de que una persona disponga, como suyo, del depósito que garantice la libertad caucional de un inculpado y del cual no le corresponda la propiedad.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Es aplicable a este capítulo en lo conducente el artículo 238 de este Código. Al responsable de los delitos previstos en este artículo, se le aplicarán las sanciones contenidas en el artículo 246.
+
+#### Capítulo V · Fraude
+
+###### Artículo 250.
+
+Comete el delito de fraude, el que, engañando a alguno o aprovechándose del error en que éste se halle, se haga ilícitamente de una cosa o alcance un lucro o beneficio indebido, para sí o para otro.
+
+###### Artículo 251.
+
+*REFORMADO, P.O. 14 DE AGOSTO DE 1984*
+
+Al responsable del delito de fraude, se le sancionará conforme a las siguientes reglas:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De seis meses a dos años de prisión y multa por el importe de dos a ocho veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo defraudado no exceda del importe de cuatrocientos cincuenta veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Cuando el valor de lo defraudado exceda del monto señalado en la fracción anterior, pero no del que se establece en la siguiente, la sanción será de dos a siete años de prisión y multa por el importe de cuatro a cuarenta veces el valor diario de la Unidad de Medida y Actualización. La misma sanción se aplicará en el caso de la fracción siguiente, cuando se restituya la cosa o su valor y se repare el daño hasta antes de formular conclusiones en el proceso; y
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De cuatro a diez años de prisión y multa por el importe de veinte a ochenta veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo defraudado exceda del importe de dos mil quinientas veinte veces el valor diario de la Unidad de Medida y Actualización.
+
+###### Artículo 252.
+
+Las mismas penas señaladas en el artículo anterior se impondrán:
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Al que obtenga dinero, valores o cualquiera otra cosa, ofreciendo encargarse de la defensa o de gestionar algún beneficio de un indiciado, procesado o sentenciado, si no se realiza su encargo o gestión o porque renuncie o los abandone sin causa y sin motivo justificado;
+
+*REFORMADA, P.O. 29 DE JULIO DE 1989*
+
+Al que por título oneroso, con excepción de los casos previstos por el Art. 253, enajene, arriende, hipoteque, empeñe o grave de cualquier modo alguna cosa, sin tener derecho para ello, con independencia de que haya recibido o no, total o parcialmente el precio, el alquiler o la cantidad materia del contrato;
+
+*REFORMADA, P.O. 14 DE AGOSTO DE 1984*
+
+Al que obtenga de otro una cantidad de dinero o cualquier otro lucro, otorgándole o endosándole, a nombre propio o de otro, un documento nominativo, a la orden, o al portador, expedido contra una persona física o moral, real o supuesta, que el otorgante sabe que no ha de pagarse a su vencimiento.
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Al que se haga servir alguna cosa o admita un servicio de un establecimiento comercial de cualquier clase y no pague el importe;
+
+Al que compre una cosa mueble ofreciendo pagar el precio al contado y rehuse, después de recibirla, hacer el pago o devolver la cosa;
+
+Al que hubiese vendido una cosa mueble y recibido su precio, si no la entrega dentro del plazo convenido o no devuelva su importe en el mismo término, en caso de que se le exija esto último;
+
+Al que venda a dos o más personas una misma cosa, sea mueble o raíz y reciba el precio de alguna de las enajenaciones, o parte del mismo, o cualquier otro lucro con perjuicio de alguno de los compradores;
+
+Al que simulare un juicio, un contrato, un acto o escrito judicial, con perjuicio de otro o para obtener cualquier beneficio indebido;
+
+Al que por sorteos, rifas, loterías, promesas de venta, o por cualquier otro medio, se quede con todo o parte de las cantidades recibidas, sin entregar la mercancía u objeto ofrecido;
+
+Al fabricante, empresario, contratista o constructor de una obra cualquiera que emplee, en la construcción de la misma, materiales en cantidad o calidad inferiores o las convenidas, o mano de obra inferior a la estipulada, siempre que haya recibido el precio o parte de él;
+
+*REFORMADA, P.O. 12 DE JUNIO DE 2003*
+
+Al que por cualquier medio se comprometa u ofrezca sus servicios a otro para construirle una casa habitación o cualquier obra, obteniendo con ello bienes o cantidades de dinero y no los aplique para tal objeto;
+
+*REFORMADA, P.O. 2 DE ABRIL DE 2005*
+
+A los fabricantes o comerciantes que en sus ofertas o publicidad de productos o servicios, hagan afirmaciones falsas o manifiesten características inciertas sobre los mismos, de modo que puedan causar un perjuicio grave y manifiesto a los consumidores, sin perjuicio de la pena que corresponda aplicar por la comisión de otros delitos.
+
+Al que obtenga cualquier beneficio, explotando la superstición o la ignorancia de una persona por medio de supuesta evocación de espíritus, adivinaciones o curaciones;
+
+A los constructores o vendedores de edificios en condominio o tiempo compartido, que obtengan dinero, títulos o valores por el importe de su precio o a cuenta de él o para mantenimiento, si no los destinaren, en todo o en parte, al objeto de la operación concertada, por su disposición en provecho propio o de otro;
+
+Al fiador judicial que enajene, hipoteque o grave, el bien con que acreditó su solvencia, sin que esté substituida previamente la garantía por otra, a satisfacción de las autoridades ante las que se otorgó la fianza, cuando a consecuencia del acto quede insolvente; y
+
+Al que, para ser admitido como fiador, acredite su solvencia con el mismo bien con que lo haya hecho en fianza anterior, sin poner esta circunstancia en conocimiento de ante quién la otorgue y siempre que el valor del bien resulte inferior al de las cantidades por las que el fiador fue admitido;
+
+*ADICIONADA, P.O. 2 DE FEBRERO DE 1995*
+
+Al que grave dos o más veces la misma cosa en el mismo grado de preferencia; y
+
+*ADICIONADA, P.O. 2 DE FEBRERO DE 1995*
+
+Al que afecte en fideicomiso una cosa que no le pertenece;
+
+*ADICIONADA, P.O. 14 DE ENERO DE 1999*
+
+Al que en caso de secuestro y con motivo de su participación en las negociaciones de rescate obtenga un lucro indebido;
+
+*ADICIONADA, P.O. 14 DE ENERO DE 1999*
+
+Al que, tratándose del delito referido en la fracción anterior, preste o simule servicios de asesoría con fines de lucro indebido, con o sin el consentimiento del secuestrado o de su familia; y
+
+*REFORMADA, P.O. 7 DE DICIEMBRE DE 2004*
+
+Al que, aprovechándose de la confusión anímica de la familia o de quien la represente en las negociaciones, en caso de secuestro, obtenga un lucro indebido prestando servicios con base en adivinaciones o facultades sin sustento científico, para el supuesto esclarecimiento de los hechos;
+
+*REFORMADA, P.O. 7 DE DICIEMBRE DE 2004*
+
+A quien simule la constitución de una sociedad, con el objeto de obtener dinero ofreciendo el pago de intereses superiores a los autorizados por el Banco de México; y
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+Al que suplantando al propietario de bienes o al titular de derechos de índole patrimonial utilizando medios de identificación o documentos apócrifos, transmita o grave dichos bienes o derechos. La misma pena se le impondrá al que a sabiendas de esta circunstancia, adquiera el bien o derecho o reciba el beneficio del gravamen;
+
+*DEROGADO SEGUNDO PÁRRAFO, P.O. 27 DE SEPTIEMBRE DE 2014*
+
+*REFORMADA, P.O. 5 DE MAYO DE 2011*
+
+Al que enajene, comercialice o distribuya vales apócrifos utilizados para intercambiar o canjear bienes y servicios, a sabiendas de su falsedad, ó
+
+*ADICIONADA, P.O. 5 DE MAYO DE 2011*
+
+Al que con fines de lucro y a sabiendas de que un producto o servicio no cumple con las especificaciones técnicas de la normatividad correspondiente o de que sea de calidad inferior a la que se ofrece al público, intervenga de cualquier manera en su comercialización o producción.
+
+#### Capítulo VI · Delitos contra el Desarrollo Urbano
+
+###### Artículo 253.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de cuatro a diez años de prisión y multa por el importe de veinte a cuatrocientas veces el valor diario de la Unidad de Medida y Actualización, cuando el propietario de un inmueble por sí, o por interpósita persona, transmita bajo cualquier título en forma fraccionada, sin contar con la autorización correspondiente de la o las autoridades competentes, la propiedad o sus derechos sobre la misma, respecto de inmuebles, pactando precios de contado o a plazos reales o simulados, o mediante contratos señalados como "preparatorios", "preliminares", "promesa", o cualquier otro innominado, cuando se reciba la totalidad o parte del precio, o se pacten abonos periódicos a éste y se haga entrega de la posesión del inmueble, igualmente:
+
+*REFORMADO Y REUBICADO, P.O. 5 DE ENERO DE 2007*
+
+En la misma responsabilidad incurrirá el o los representantes del propietario transmisor o sus agentes que intervengan en las operaciones a que se refiere el párrafo anterior, a sabiendas de que se carece de la autorización mencionada en el mismo.
+
+*REFORMADO Y REUBICADO, P.O. 5 DE ENERO DE 2007*
+
+Cuando el objeto de la operación sean inmuebles ejidales o comunales se aplicará a los responsables la pena de cinco a trece años de prisión y la multa prevista en el párrafo primero.
+
+*REFORMADO Y REUBICADO, P.O. 5 DE ENERO DE 2007*
+
+A quien sin tener derecho de propiedad, efectúe los ilícitos previstos en el párrafo primero de este artículo, se le impondrán las mismas sanciones que establece dicho párrafo;
+
+*REFORMADO Y REUBICADO, P.O. 5 DE ENERO DE 2007*
+
+Se impondrán de uno a tres años de prisión al que a sabiendas ordene cualquier tipo de publicidad ofreciendo lotes sobre predios de un fraccionamiento no autorizado; y
+
+*REFORMADO Y REUBICADO, P.O. 5 DE ENERO DE 2007*
+
+Cuando al ofendido se le prive de la posesión, la reparación del daño consistirá, a su elección, en el pago del doble de las cantidades recibidas por el responsable, o el valor del inmueble con sus accesorios, según el avalúo bancario referido a la fecha en que sufrió la evicción.
+
+*REFORMADO Y REUBICADO, P.O. 5 DE ENERO DE 2007*
+
+No cometerá delito previsto en el párrafo primero de este artículo el propietario de un terreno de hasta mil metros cuadrados que lo divida y enajene en no más de tres fracciones, siempre y cuando hayan transcurrido más de cinco años entre la fecha comprobada de adquisición y la de la división.
+
+###### Artículo 253 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de dos a cuatro años de prisión; destitución del empleo, cargo o comisión, e inhabilitación de uno, y hasta por tres años para desempeñar otro, y multa por el importe equivalente de mil a tres mil veces el valor diario de la Unidad de Medida y Actualización; a los servidores públicos que de manera dolosa, contraviniendo la zonificación primaria o índice de edificación contenida en los planes de desarrollo urbano:
+
+*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2015*
+
+Aprueben modificaciones de zonificación primaria señalada en los planes de desarrollo urbano de centro de población o los planes parciales de desarrollo urbano, respecto de inmuebles o en licencias de urbanización, construcción o edificación;
+
+*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2015*
+
+Emitan dictámenes que modifiquen o contravengan las determinaciones de zonificación primaria de los planes de desarrollo urbano de centro de población o los planes parciales de desarrollo urbano, aplicable de forma específica al inmueble para el que sea solicitado; o
+
+*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2015*
+
+Autoricen licencias o permisos que excedan o contravengan las determinaciones de número máximo de niveles, coeficientes de ocupación y utilización del suelo, áreas de restricción, unidades de vivienda o unidades comerciales y de servicios, señalados en los planes de desarrollo urbano de centro de población y los planes parciales de desarrollo urbano.
+
+###### Artículo 253 Ter.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de dos a cuatro años de prisión y multa por el importe equivalente de mil a tres mil veces el valor diario de la Unidad de Medida y Actualización; a los propietarios de inmuebles, sus promotores, representantes legales y constructores que de manera dolosa lleven a cabo acciones de urbanización, construcción o edificación, cuya autorización al momento de su ejecución viole la zonificación primaria o índice de edificación contenida en los planes de desarrollo urbano de centro de población y los planes parciales de desarrollo urbano.
+
+###### Artículo 253 Quáter.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se le impondrá de dos a cuatro años de prisión y multa por el importe equivalente de mil a tres mil veces el valor diario de la Unidad de Medida y Actualización, al Director Responsable de Obra o Corresponsable de Obra que de manera dolosa autorice el desarrollo de una construcción, de la que otorgó su responsiva sin apego a la licencia, autorización o permiso otorgado por la autoridad competente.
+
+*ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2015*
+
+La misma sanción se impondrá al propietario del inmueble donde se desarrolla la construcción, a su representante legal y al constructor que, teniendo conocimiento de la ilegalidad del acto, no presente la denuncia correspondiente ante la autoridad competente, permita la edificación sin sujetarse a la licencia o permiso de construcción o urbanización.
+
+###### Artículo 254.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de seis meses a seis años de prisión multa por el importe de cuatro a cuarenta veces el valor diario de la Unidad de Medida y Actualización, al que habiendo recibido mercancía con subsidio o franquicia, concedidos por el estado, municipio u órgano descentralizado, estatal o municipal, para darles un destino determinado, desvirtúe en cualquier forma los fines perseguidos con el subsidio o franquicia.
+
+#### Capítulo VII · Administración Fraudulenta
+
+###### Artículo 254 Bis.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Comete el delito de administración fraudulenta, el que teniendo una delegación parcial o total de facultades para el manejo, cuidado o administración de bienes ajenos, en todo o en parte, perjudique al titular de éstos, a terceros o genere menoscabo patrimonial, en los casos siguientes:
+
+Altere la contabilidad, aparente contratos, altere precios o costos;
+
+Simule operaciones, gastos o exagere los que hubiere hecho; y
+
+Oculte, retenga, deprecie, desvíe o dilapide valores o bienes, los emplee indebidamente o realice actos diferentes al objeto o fines de la persona jurídica.
+
+Este delito será perseguible por querella de la parte afectada.
+
+###### Artículo 254 Ter.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Al responsable por la comisión del delito de administración fraudulenta, se le sancionará con las siguientes penas:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De seis meses a dos años de prisión y multa por el importe de cien a doscientas veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo defraudado no exceda del importe de cuatrocientos cincuenta veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Cuando el valor de lo defraudado exceda del monto señalado en la fracción anterior, pero no de dos mil quinientas veces el valor diario de la Unidad de Medida y Actualización, la sanción será de dos a siete años de prisión y multa por el importe de doscientos a quinientas veces el valor diario de la Unidad de Medida y Actualización. La misma sanción se aplicará en el caso de la fracción siguiente, cuando se restituya la cosa o su valor y se repare el daño hasta antes de formular conclusiones en el proceso; y
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De cinco a diez años de prisión y multa por el importe de quinientas a mil veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo defraudado exceda del importe de dos mil veces el valor diario de la Unidad de Medida y Actualización.
+
+#### Capítulo VIII · Delitos relacionados con la capacidad pecuniaria de las personas sujetas a concurso de acreedores
+
+###### Artículo 255.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de uno a cinco años de prisión y multa por el importe de cuatro a cuarenta veces el valor diario de la Unidad de Medida y Actualización, a las personas sometidas a concurso de acreedores que, en el término de un año anterior a la declaración del concurso o después de ésta, incurran en alguno de los hechos siguientes:
+
+Ocultar bienes, enajenarlos a precios inferiores a su valor comercial; simular embargos, gravámenes o deudas; celebrar convenios o contratos ruinosos con perjujicio (sic) del conjunto de los acreedores o en beneficio de uno o varios de ellos o de terceras personas. Se presume que esos hechos son simulados, si se realizan en favor de personas que se demuestre que carecen de la capacidad pecuniaria adecuada para intervenir en los propios hechos, o estos se ejecutan en favor del cónyuge, de ascendientes, descendientes o parientes del concursado, en cualquier línea o grado, o de quien sea o haya sido su representante, administrador o empleado.
+
+###### Artículo 256.
+
+Si el concursado fuere persona moral, la sanción será impuesta al o a los directores, gerentes o administradores que personalmente hubieren ejecutado el o los hechos previstos en el precepto anterior, o hubieren intervenido en el propio hecho.
+
+###### Artículo 257.
+
+La reparación del daño proveniente de los delitos previstos en este capítulo será regulada en la sentencia de gradación del concurso.
+
+#### Capítulo IX · Usura
+
+###### Artículo 258.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de seis meses a cinco años de prisión y multa por el importe de ocho a cuarenta veces el valor diario de la Unidad de Medida y Actualización:
+
+Al que, abusando de la apremiante necesidad de una persona, le otorgue un préstamo, aún encubierto en otra forma contractual, con intereses mayores de los que autorice el Banco de México. Las alzas o bajas del interés bancario, posteriores a la fecha de comisión del delito, no alterarán la situación jurídica de quienes deban ser o se encuentren procesados por tal ilícito; y
+
+Al que, abusando de la apremiante necesidad del ofendido, cobre para sí o para otro una comisión evidentemente desproporcionada, por gestionarle o conseguirle un préstamo cualquiera.
+
+#### Capítulo X · Daños en las cosas
+
+###### Artículo 259.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 23 DE MARZO DE 2019*
+
+Comete el delito de daño en las cosas el que, por cualquier medio, destruya o deteriore alguna cosa ajena o propia que conserve en su poder en garantía del crédito de un tercero.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Al responsable del delito de daño en las cosas, se le impondrán de un mes a cinco años de prisión y multa por el importe de dos a veinte veces el valor diario de la Unidad de Medida y Actualización. Este delito sólo se perseguirá a petición de la parte ofendida.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 23 DE MARZO DE 2019*
+
+Se impondrán de seis meses a ocho años de prisión y multa por el importe de cuatro a cuarenta veces el valor diario de la Unidad de Medida y Actualización cuando se cometa contra cosas que estén destinadas a funciones de seguridad pública, impartición y procuración de justicia o se cometa contra cosas en posesión o propiedad de personas que desarrollen funciones de seguridad pública, impartición y procuración de justicia con motivo del cumplimiento de dichas funciones o por consecuencia del encargo.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 19 DE OCTUBRE DE 2022*
+
+No cometerá delito previsto en este artículo, las personas conductoras de vehículos motorizados que de manera culposa ocasionen daños exclusivamente de índole patrimonial a terceros, derivados de un siniestro de tránsito.
+
+###### Artículo 260.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de seis meses a ocho años de prisión y multa por el importe de cuatro a cuarenta veces el valor diario de la Unidad de Medida y Actualización, a los que causen incendio, inundación o explosión con daño o peligro de:
+
+*REFORMADA, P.O. 2 DE FEBRERO DE 1995*
+
+Un edificio, vivienda o cuarto donde se encuentre o suela encontrarse alguna persona;
+
+*REFORMADA, P.O. 2 DE FEBRERO DE 1995*
+
+Ropas, muebles u objetos, en tal forma, que pueda resultar daño inminente a las personas;
+
+*REFORMADA, P.O. 2 DE FEBRERO DE 1995*
+
+Registros y archivos públicos o privados, archivos notariales y religiosos; y
+
+*REFORMADA, P.O. 2 DE FEBRERO DE 1995*
+
+Bibliotecas, museos, centros escolares, de investigación académica, edificios, monumentos o instalaciones de servicios públicos.
+
+###### Artículo 261.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de uno a cinco años de prisión y multa por el importe de dos a veinte veces el valor diario de la Unidad de Medida y Actualización al que introduzca o irrumpa con su ganado a un terreno cultivado y cause daño de cualquier especie.
+
+#### Capítulo XI · Daño al patrimonio urbano
+
+###### Artículo 261 Bis.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+A quien utilizando cualquier sustancia o por cualquier medio plasme signos, códigos, mensajes, figuras, dibujos o cualquier otra representación, en bienes muebles o inmuebles, sin consentimiento del dueño o de quien legítimamente posea la cosa, modificando su apariencia original, se le impondrá de diez a cincuenta jornadas de trabajo a favor de la comunidad y multa de cincuenta a doscientas veces el valor diario de la Unidad de Medida y Actualización.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+La sanción se aumentará hasta en dos terceras partes de la señalada en el párrafo anterior, cuando este delito afecte bienes de dominio público, monumentos, edificios, o sitios de valor histórico o arquitectónico, o se perjudique bienes de cantera, piedra, o cualquier otro material de difícil o imposible reparación.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Al reincidente se le aplicará además, la pena de dos a cuatro años de prisión.
+
+#### Capítulo XII · Despojo de inmuebles y aguas
+
+###### Artículo 262.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de tres meses a tres años de prisión y multa por el importe de dos a doce veces el valor diario de la Unidad de Medida y Actualización:
+
+Al que, de propia autoridad y haciendo violencia física o moral, o furtivamente, o empleando amenazas o engaño, ocupe o use un inmueble o un derecho real que no le pertenezca.
+
+*REFORMADO, P.O. 3 DE MARZO DE 2011*
+
+Siempre se entenderá como uso de violencia cuando el despojo se cometa por tres o más personas;
+
+Al que, de propia autoridad y haciendo uso de cualquiera de los medios indicados en la fracción anterior, ocupe un inmueble de su propiedad, en los casos en que la ley no lo permita por hallarse en poder de otra persona, o ejerza actos de dominio que lesionen derechos legítimos del ocupante;
+
+Al que, en los términos de las fracciones anteriores y en beneficio propio o ajeno, desviare o utilizare aguas a que no tenga derecho; y
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 3 DE MARZO DE 2011*
+
+Cuando el despojo de inmuebles se realice por tres o más personas, además de la sanción señalada, se aplicarán a los autores intelectuales y a quienes dirijan la invasión, de dos a ocho años de prisión.
+
+Las sanciones anteriores serán aplicables aun cuando la posesión de la cosa usurpada sea dudosa o esté en disputa.
+
+#### Capítulo XIII · Del pillaje
+
+###### Artículo 262 Bis.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Comete el delito de pillaje el que valiéndose de su posición como funcionario de protección civil, coadyuvante, voluntario o cualquier otra que en el momento implique carácter de autoridad o mando en el lugar en donde se haya declarado emergencia, alarma u orden de evacuación, por el riesgo o temor fundado, ocasionado por un siniestro o desastre, realice cualquiera de las siguientes conductas:
+
+En forma ilegítima se haga entregar, destruya, deteriore o arrebate del dominio ajeno las cosas pertenecientes a los habitantes del lugar;
+
+Disponga para sí o para interpósita persona de los apoyos y donaciones que den los particulares y/o personas jurídicas privadas que estén depositados o destinados para ayuda a la población afectada por el siniestro o desastre; y
+
+Estando a cargo de la vigilancia y administración de un centro de acopio, independientemente del cargo que detenten, vendan o usufructúen los recursos materiales que les haya otorgado el Gobierno del Estado, organismos públicos, privados o personas físicas.
+
+###### Artículo 262 Ter.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Al responsable del delito de pillaje se le sancionará de acuerdo con las reglas que se consignan en los siguientes apartados:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De dos a cinco años de prisión y multa por el importe de veinte a doscientas veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo pillado no exceda del importe de trescientos sesenta veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De tres a ocho años de prisión y multa por el importe de sesenta a trescientas veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo pillado exceda del monto señalado en la fracción anterior, pero no del que se establece en la siguiente fracción;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De cinco a diez años de prisión y multa por el importe de cien a quinientas veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo pillado exceda del monto de mil veces el valor diario de la Unidad de Medida y Actualización; y
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+Si la comisión del delito no reporta beneficio económico, se impondrá al responsable, de seis meses a tres años de prisión o multa de cincuenta a trescientas veces el valor diario de la Unidad de Medida y Actualización.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Si el responsable de este delito fuere servidor público se le destituirá además de su cargo, empleo o comisión y se le inhabilitará para desempeñar uno similar.
+
+### Título DECIMO OCTAVO · ENCUBRIMIENTO Y ADQUISICION ILEGITIMA DE BIENES MATERIALES DE UN DELITO (F. DE E., P.O. 28 DE OCTUBRE DE 1982)
+
+#### Capítulo I · Encubrimiento
+
+###### Artículo 263.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 2 DE DICIEMBRE DE 2017*
+
+Se impondrán de un mes a tres años de prisión al que, después de la ejecución del delito y sin haber tenido en éste alguna de las intervenciones señaladas en el artículo 19, ayude en cualquiera forma al responsable a eludir las investigaciones de la autoridad correspondiente o a substraerse a la acción de ésta, u oculte, altere, destruya o haga desaparecer los rastros, pruebas, instrumentos u objetos del delito o asegure para sí, o para el inculpado, el producto del mismo.
+
+Quedan exceptuados de esta disposición los parientes consanguíneos en línea ascendente o descendente, los hijos adoptivos, cónyuge y hermanos del inculpado, sus parientes por afinidad en primer grado, el tutor o quien ejerza la patria potestad y los que se encuentren ligados con el activo por vínculos de estrecha amistad, o secreto profesional, salvo que el encubrimiento se encamine al aprovechamiento del producto del delito.
+
+Igual sanción se impondrá a quien no procure, por los medios lícitos que tenga a su alcance, impedir la consumación de los delitos que sepa van a cometerse o se están cometiendo, si son de los que se persiguen de oficio.
+
+*REFORMADO, P.O. 2 DE DICIEMBRE DE 2017*
+
+También quedarán exceptuados de sanción quienes no puedan cumplir con el deber a que se refiere este artículo, por correr peligro en su persona o en sus bienes, así como las personas señaladas en el artículo 22, fracción IV, inciso d), de este Código.
+
+###### Artículo 264.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2003*
+
+En todo caso, la sanción que se imponga al encubridor, no podrá exceder de la impuesta al responsable del ilícito encubierto.
+
+#### Capítulo II · Adquisición ilegítima de bienes materia de un delito o de una infracción penal
+
+###### Artículo 265.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se sancionará con pena de veinte a cincuenta jornadas de trabajo a favor de la comunidad y hasta quinientas veces el valor diario de la Unidad de Medida y Actualización de multa, al que con ánimo de lucro, después de la ejecución del robo y sin haber participado en éste, posea, enajene o trafique de cualquier manera, adquiera, reciba u oculte, los instrumentos, objetos o productos del robo, a sabiendas de esta circunstancia y el valor intrínseco de éstos, sea de hasta cien veces el valor diario de la Unidad de Medida y Actualización.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se sancionará con pena de seis meses a diez años de prisión y hasta mil veces el valor diario de la Unidad de Medida y Actualización de multa, al que con ánimo de lucro, después de la ejecución del robo y sin haber participado en éste, posea, enajene o trafique de cualquier manera, adquiera, reciba u oculte, los instrumentos, objetos o productos del robo, a sabiendas de esta circunstancia y el valor intrínseco de éstos, sea superior a cien veces el valor diario de la Unidad de Medida y Actualización.
+
+*REFORMADO, P.O. 12 DE JUNIO DE 2003*
+
+Al que se dedique en forma habitual a la comercialización de objetos robados, a sabiendas de esta circunstancia, se le sancionará con una pena de prisión de seis a trece años y de cien a mil días de multa.
+
+### Título DECIMO NOVENO · DE LOS DELITOS ELECTORALES
+
+#### Capítulo I · De las Definiciones
+
+###### Artículo 266.
+
+*REFORMADO, P.O. 8 DE JULIO DE 2014*
+
+Los delitos electorales, las sanciones, la distribución de competencias y las formas de coordinación entre los órganos de gobierno se estará a lo dispuesto por la Ley General en Materia de Delitos Electorales.
+
+#### Capítulo II · De los Delitos Cometidos por los Ciudadanos
+
+###### Artículo 267.
+
+(DEROGADO, P.O. 8 DE JULIO DE 2014)
+
+#### Capítulo III · Delitos cometidos por los Funcionarios Electorales
+
+###### Artículo 268.
+
+(DEROGADO, P.O. 8 DE JULIO DE 2014)
+
+#### Capítulo IV · Delitos Cometidos por Representantes de Partido
+
+###### Artículo 269.
+
+(DEROGADO, P.O. 8 DE JULIO DE 2014)
+
+#### Capítulo V · Delitos cometidos por los Servidores Públicos
+
+###### Artículo 270.
+
+(DEROGADO, P.O. 8 DE JULIO DE 2014)
+
+#### Capítulo VI · Disposiciones Comunes
+
+###### Artículo 271.
+
+(DEROGADO, P.O. 8 DE JULIO DE 2014)
+
+###### Artículo 272.
+
+(DEROGADO, P.O. 8 DE JULIO DE 2014)
+
+###### Artículo 273.
+
+(DEROGADO, P.O. 8 DE JULIO DE 2014)
+
+###### Artículo 274.
+
+(DEROGADO, P.O. 8 DE JULIO DE 2014)
+
+###### Artículo 275.
+
+(DEROGADO, P.O. 8 DE JULIO DE 2014)
+
+###### Artículo 276.
+
+(DEROGADO, P.O. 8 DE JULIO DE 2014)
+
+###### Artículo 277.
+
+(DEROGADO, P.O. 8 DE JULIO DE 2014)
+
+###### Artículo 278.
+
+(DEROGADO, P.O. 8 DE JULIO DE 2014) (REPUBLICADO, P.O. 27 DE SEPTIEMBRE DE 2014)
+
+### Título VIGESIMO · DE LOS DELITOS FISCALES
+
+###### Artículo 279.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Para proceder penalmente por los delitos previstos en este capítulo, se requerirá querella de la Secretaría de Finanzas del Estado, salvo en los casos previstos en los artículos 282, 283 y 284 del presente Código.
+
+Cuando los procesados por delitos a que se refiere este capítulo, paguen íntegramente el crédito fiscal originado por los hechos imputados, podrá solicitarse el sobreseimiento del proceso, antes de que el Ministerio Público formule conclusiones.
+
+En los casos de delitos fiscales en que el daño patrimonial al erario Estatal sea cuantificable, la Secretaría de Finanzas del Estado acompañará la documentación que acredite su monto en la propia querella, o bien durante la tramitación del proceso respectivo, antes de que el Ministerio Público formule conclusiones.
+
+###### Artículo 280.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+En los delitos fiscales la autoridad judicial no impondrá sanción pecuniaria; las autoridades administrativas con arreglo a las leyes fiscales, harán efectivos los gravámenes evadidos y las sanciones administrativas correspondientes.
+
+Para que proceda la condena condicional cuando se incurra en delitos fiscales, además de los requisitos señalados en el Código Penal del Estado, será preciso acreditar que el interés fiscal esté pagado.
+
+###### Artículo 281.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Se impondrá prisión hasta de tres años a quien practique o pretenda practicar auditorias domiciliarias sin mandamiento escrito de la autoridad fiscal competente.
+
+###### Artículo 282.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Se impondrán de dos a seis años de prisión, a quien:
+
+Grabe o manufacture, sin autorización del Congreso del Estado, matrices, clichés o negativos, semejantes a los que el Congreso del Estado apruebe para imprimir, grabar o troquelar formas valoradas numeradas, así como falsificar firmas y sellos;
+
+Imprima, grabe o troquele formas valoradas numeradas, o cualquier comprobante de pago de contribuciones fiscales, sin la autorización del Congreso del Estado;
+
+Altere en su valor, en el año de edición, en el resello, leyenda o clase, formas valoradas numeradas legalmente emitidas;
+
+Posea, venda o ponga en circulación formas valoradas numeradas de emisión ya fenecida;
+
+Grabe o manufacture, sin autorización de la Secretaría de Finanzas del Estado, matrices, punzones, dados, clichés o negativos, semejantes a los que la propia Secretaría use para imprimir, grabar, resellar o troquelar calcomanías, hologramas, formas valoradas numeradas y placas; así como falsificar firmas, sellos, e impresión de máquina registradora;
+
+Imprima, grabe o troquele calcomanías, hologramas, formas valoradas numeradas, placas, o cualquier comprobante de pago de contribuciones fiscales, sin la autorización de la Secretaría de Finanzas del Estado;
+
+Altere en su valor, en el año de edición, en el resello, leyenda, impresión de máquina registradora, o clase, calcomanías, hologramas, formas valoradas numeradas, placas o cualquier comprobante de pago de contribuciones fiscales, legalmente emitidos; y
+
+Posea, venda o ponga en circulación calcomanías, hologramas, formas valoradas numeradas y placas de emisión ya fenecida.
+
+###### Artículo 283.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Se sancionará con pena de prisión de uno a seis años, a quien cometa delito de uso de calcomanías, hologramas, formas valoradas numeradas, placas, o cualquier otro medio de control fiscal, falsificados, en cualquiera de los supuestos siguientes:
+
+Quien a sabiendas de que fueron impresos o grabados, sin autorización de la autoridad competente, los posea, venda, ponga en circulación o, en su caso, los adhiera en objetos, documentos o libros, o use en cualquiera otra forma para ostentar el pago de alguna contribución fiscal;
+
+Quien los posea, venda, ponga en circulación o los utilice, para el pago de alguna contribución fiscal, alterados en su valor, año de emisión, resello, leyenda o clase a sabiendas de esta circunstancia;
+
+Quien posea, venda, ponga en circulación o en alguna otra forma comercie con dichos objetos, si son manufacturados con fragmentos, recortes de otros, o sobrepongan las operaciones de caja registradora para acreditar el pago de alguna contribución fiscal; y
+
+Quien utilice dichos objetos para pagar algún crédito fiscal a sabiendas de que se trata de los manufacturados con fragmentos, recortes de otros, o con la operación de caja registradora sobrepuesta.
+
+###### Artículo 284.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Al servidor público que en cualquier forma participe en el delito citado en el artículo anterior, se le impondrá de uno a cinco años de prisión.
+
+###### Artículo 285.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Comete el delito de defraudación fiscal, quien omita total o parcialmente el pago de un crédito fiscal, por medio de engaños o aprovechándose del error.
+
+###### Artículo 286.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+La pena que corresponde al delito de defraudación fiscal, se impondrá también, a quien:
+
+Mediante la simulación de actos jurídicos, omita total o parcialmente el pago de los impuestos a su cargo;
+
+(F. DE E., P.O. 12 DE JULIO DE 2003)
+
+Proporcione con falsedad a las autoridades fiscales que lo requieran los datos que obren en su poder y que sean necesarios para determinar la producción, la base gravable o los impuestos que causen; oculte a las autoridades fiscales, total o parcialmente, la documentación que acredite el ingreso y egreso gravado por algún impuesto;
+
+Para registrar sus operaciones contables, fiscales o sociales, lleve dos o más libros similares con distintos registros o datos;
+
+Destruya, ordene o permita la destrucción total o parcial, dejando ilegibles los libros de contabilidad que prevengan las leyes mercantiles o las leyes fiscales;
+
+(F. DE E., P.O. 12 DE JULIO DE 2003)
+
+Utilice pastas o encuadernaciones de los libros a que se refiere la fracción anterior, para sustituir o cambiar las páginas foliadas; tenga doble juego de registros contables;
+
+(F. DE E., P.O. 12 DE JULIO DE 2003)
+
+Confeccione o utilice facturas, notas o comprobantes apócrifos; haga mal uso de los incentivos fiscales o los aplique para fines distintos, del que fueron otorgados; y
+
+Se beneficie sin tener derecho a ello de un estímulo fiscal.
+
+###### Artículo 287.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+El delito de defraudación fiscal se sancionará con prisión de seis meses a seis años, si el monto de lo defraudado o lo que se intentó defraudar no excede de 4,700 veces el valor diario de la Unidad de Medida y Actualización. Cuando exceda de esta cantidad la pena será de seis meses a ocho años de prisión.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+No se impondrá la sanción prevista en este artículo, si quien hubiere cometido el delito entera espontáneamente el impuesto omitido.
+
+###### Artículo 288.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Para los fines del artículo que antecede se tomará en cuenta el monto de lo defraudado o que se haya intentado defraudar dentro de un mismo período fiscal, aún cuando se trate de conceptos distintos y de diversas acciones u omisiones.
+
+### Título VIGESIMO · PRIMERO
+
+#### Capítulo UNICO · Capítulo UNICO
+
+###### Artículo 289.
+
+*REFORMADO, P.O. 28 DE ABRIL DE 2022*
+
+Para los efectos del presente Título, se estará a las definiciones establecidas en la Ley General del Equilibrio Ecológico y la Protección al Ambiente y en (sic) Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente para el Estado de Jalisco, así como las determinadas en los ordenamientos aplicables.
+
+Inmediatamente que el Ministerio Público o el servidor público encargado de practicar diligencias de investigación tenga conocimiento de la probable existencia de uno de los delitos establecidos en el presente título, iniciará sus actuaciones atendiendo las reglas establecidas en el Código Nacional de Procedimientos Penales, con el objeto de evitar que se agraven los daños cometidos, dando intervención a la Secretaría de Medio Ambiente y Desarrollo Territorial, a la Procuraduría Estatal del Medio Ambiente o al ayuntamiento en cuyo territorio se den los hechos presuntamente constitutivos de delito, para que determinen la gravedad del daño ambiental y las acciones de su competencia.
+
+Las penas previstas de multas en los delitos del presente capítulo, se aplicarán de manera directa a la restauración del ecosistema afectado.
+
+A los servidores públicos responsables de los delitos contenidos en este capítulo se les aumentará en un tercio las penas establecidas para dichos delitos.
+
+###### Artículo 289 Bis.
+
+*ADICIONADO, P.O. 28 DE ABRIL DE 2022) (F. DE E., P.O. 17 DE MAYO DE 2022*
+
+Comete el delito de ecocidio quien:
+
+Provoque la destrucción o pérdida total de un ecosistema que abarque una superficie de cuando menos diez hectáreas;
+
+Provoque un daño irreparable a un ecosistema que abarque una superficie de cuando menos diez hectáreas; o
+
+(F. DE E., P.O. 20 DE ABRIL DE 2023)
+
+Provoque un daño a un ecosistema cuya afectación y sus impactos duren al menos cuatro meses.
+
+Al responsable del delito de ecocidio se le impondrá una pena de tres a diez años de prisión y una multa de quinientas a cincuenta mil veces el valor diario de la Unidad de Medida y Actualización.
+
+(F. DE E., P.O. 20 DE ABRIL DE 2023)
+
+Las penas anteriores aumentarán en un tercio cuando el ecocidio sea en áreas naturales protegidas, así declaradas por la autoridad competente.
+
+###### Artículo 290.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE ABRIL DE 2019*
+
+Se impondrá pena de uno a ocho años de prisión y de trescientos a tres mil veces el valor diario de la Unidad de Medida y Actualización, al que ilícitamente, o sin aplicar las medidas de prevención o seguridad, realice actividades de producción, almacenamiento, transporte, abandono, desecho, descarga, lo ordene o autorice o realice cualquier otra actividad con sustancias, materiales o residuos no reservados a la Federación que por su clase, calidad o cantidad sean aptos para contaminar o alterar perjudicialmente la flora, fauna, ecosistemas, el suelo, la atmósfera o las aguas de jurisdicción estatal o que generen daños a la población.
+
+*REFORMADO, P.O. 11 DE NOVIEMBRE DE 2017*
+
+En el caso de que las actividades a que se refiere el párrafo anterior, se lleven a cabo en un área natural protegida que se encuentre bajo la administración del Gobierno del Estado o de la autoridad municipal, la pena de prisión se incrementará hasta en tres años y la pena económica hasta en mil veces el valor diario de la Unidad de Medida y Actualización.
+
+###### Artículo 291.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrá pena de uno a seis años de prisión y de trescientos a tres mil veces el valor diario de la Unidad de Medida y Actualización, a quien sin aplicar las medidas de prevención o seguridad:
+
+*REFORMADA, P.O. 11 DE NOVIEMBRE DE 2017*
+
+Emita, despida, descargue en la atmósfera, o lo autorice u ordene, gases, humos, polvos contaminantes que ocasionen daños a los recursos naturales, a la fauna, a la flora, a los ecosistemas o al ambiente, a la salud pública, siempre que dichas emisiones no provengan de fuentes fijas de competencia federal, conforme a lo previsto en la Ley General del Equilibrio Ecológico y la Protección al Ambiente; o
+
+*ADICIONADA, P.O. 12 DE JUNIO DE 2003*
+
+Genere emisiones de ruido, vibraciones, energía térmica o lumínica, provenientes de fuentes emisoras de competencia estatal o municipal, conforme al ordenamiento señalado en la fracción anterior, que ocasionen daños a los recursos naturales, a la flora, a la fauna, a los ecosistemas o al ambiente.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003*
+
+Las mismas sanciones se aplicarán a quien ilícitamente lleve a cabo las actividades descritas en las fracciones anteriores, que ocasionen un riesgo a los recursos naturales no reservados a la Federación.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+En el caso de que las actividades a que se refiere el presente artículo se lleven a cabo en un área natural protegida que esté bajo la administración del Gobierno del Estado o de la autoridad municipal, la pena de prisión se incrementará hasta en tres años y la pena económica hasta en mil veces el valor diario de la Unidad de Medida y Actualización.
+
+###### Artículo 292.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2019*
+
+Se impondrá pena de uno a nueve años de prisión y multa de quinientos a cincuenta mil veces el valor diario de la Unidad de Medida y Actualización, al que ilícitamente descargue, deposite, infiltre, lo autorice u ordene, aguas residuales, líquidos químicos o bioquímicos, desechos o contaminantes en aguas de jurisdicción estatal, que causen un riesgo de daño o dañe directa o indirectamente a los recursos naturales, a la flora, a la fauna, a la calidad del agua, a los ecosistemas o al ambiente.
+
+###### Artículo 293.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrá pena de un año a nueve años de prisión y multa por el equivalente de cien a tres mil veces el valor diario de la Unidad de Medida y Actualización, al que ilícitamente realice actividades de exploración, extracción y procesamiento de minerales y sustancias geológicas que constituyan depósitos de naturaleza cuyo control no esté reservado a la Federación, siempre y cuando se genere un daño grave o irreversible en el ecosistema.
+
+*ADICIONADO, P.O. 12 DE JUNIO DE 2003) (F. DE E., P.O. 12 DE JULIO DE 2003*
+
+Para efectos de este Título, un daño ambiental se considerará irreversible cuando con las tecnologías y conocimientos disponibles, no fuere posible recuperar el ambiente para volverlo al estado anterior al hecho punible.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+La pena de prisión podrá aumentarse hasta en tres años más y la pena económica hasta en mil veces el valor diario de la Unidad de Medida y Actualización, para el caso en el que las conductas referidas afecten un área natural protegida.
+
+###### Artículo 294.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrá pena de tres meses a ocho años de prisión y multa por el equivalente de mil a doce mil veces el valor diario de la Unidad de Medida y Actualización, a quien sin tomar las debidas precauciones e informar previamente a las autoridades competentes, inicie o provoque un incendio que rebase los límites del terreno del que sea propietario o que posea y dé lugar a un daño generalizado.
+
+*REFORMADO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán pena de tres meses a tres años de prisión y multa por el equivalente de cien a mil veces el valor diario de la Unidad de Medida y Actualización, a quien por descuido o negligencia provoque un incendio forestal que cause un daño generalizado. Si el incendio es iniciado o provocado de manera dolosa, la perna (sic) será de cinco a quince años de prisión y multa por un equivalente de cinco mil a quince mil veces el valor diario de la Unidad de Medida y Actualización.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
+
+Si el daño es ocasionado a un área natural protegida, la pena se incrementará en una cuarta parte más.
+
+*REFORMADO, P.O. 25 DE SEPTIEMBRE DE 2012*
+
+Se considera que existe daño generalizado cuando por la superficie afectada o la gravedad del daño, tenga como consecuencia que se requiera un tiempo de recuperación de la flora y fauna mayor a un año, se dé una afectación grave o pérdidas de especies de flora o fauna, o se altere el ecosistema.
+
+###### Artículo 295.
+
+*REFORMADO, P.O. 27 DE ABRIL DE 2019*
+
+Se impondrá pena de uno a ocho años de prisión y multa de cinco mil a cincuenta mil veces el valor diario de la Unidad de Medida y Actualización a las personas que promuevan, subsidien o dirijan algunos de los hechos punibles lesivos al ambiente descritos en este ordenamiento, según la gravedad del daño ambiental causado y la inhabilitación definitiva para contratar con la administración pública.
+
+###### Artículo 296.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 27 DE ABRIL DE 2019*
+
+Se impondrá pena de uno a ocho años de prisión y de trescientos a tres mil veces el valor diario de la Unidad de Medida y Actualización, a quien:
+
+*REFORMADA, P.O. 24 DE NOVIEMBRE DE 2005*
+
+Transporte o consienta, autorice u ordene que se transporte cualquier residuo no reservado a la Federación que por su clase, calidad o cantidad sea apto para contaminar o alterar perjudicialmente el suelo, la atmósfera o las aguas de jurisdicción estatal o que genere daños a la población, a un destino para el que no se tenga autorización para recibirlo, almacenarlo, desecharlo o abandonarlo;
+
+*REFORMADA, P.O. 24 DE NOVIEMBRE DE 2005*
+
+Asiente datos falsos en los registros, bitácoras o cualquier otro documento utilizado con el propósito de simular el cumplimiento de las obligaciones derivadas de la normatividad ambiental local;
+
+*REFORMADA, P.O. 24 DE NOVIEMBRE DE 2005*
+
+Prestando sus servicios como auditor técnico, especialista o perito especialista en materia ambiental, faltare a la verdad provocando que se cause un daño a los recursos naturales no reservados a la Federación; y
+
+*REFORMADA, P.O. 24 DE NOVIEMBRE DE 2005*
+
+No realice o cumpla las medidas técnicas, correctivas o de seguridad, necesarias para evitar un daño o riesgo ambiental que la autoridad administrativa o judicial le ordene o imponga.
+
+###### Artículo 297.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE NOVIEMBRE DE 2017*
+
+Al que sin autorización legal acopie, almacene, transforme, transporte, comercie o destruya en cantidades superiores de cuatro metros cúbicos de recursos forestales maderables, cualquiera que sea su régimen de propiedad, tenencia o posesión de la tierra, se le aplicará de uno a cinco años de prisión y multa por el importe de cien a mil veces el valor diario de la Unidad de Medida y Actualización.
+
+*ADICIONADO, P.O. 22 DE FEBRERO DE 2007*
+
+La pena privativa de la libertad a la que hace referencia en el párrafo anterior, se incrementará hasta en tres años más de prisión y la pena económica hasta en mil días multa, cuando los recursos forestales maderables provengan de un área natural protegida.
+
+*ADICIONADO, P.O. 22 DE FEBRERO DE 2007*
+
+Cuando en la comisión de este delito se empleen los instrumentos conocidos como motosierras, sierras manuales o sus análogas, vehículos y demás objetos, se aumentará la pena de prisión hasta tres años.
+
+*ADICIONADO, P.O. 22 DE FEBRERO DE 2007*
+
+Los instrumentos y efectos del delito se asegurarán de oficio por el Ministerio Público, quien los pondrá a disposición de la autoridad judicial para el decomiso correspondiente, independientemente de que puedan estar a disposición de otra autoridad.
+
+*ADICIONADO, P.O. 22 DE FEBRERO DE 2007*
+
+No se aplicará pena alguna respecto a lo dispuesto por el párrafo primero del presente artículo, cuando se trate de leña o madera muerta, así como cuando el sujeto activo sea campesino o indígena y realice la actividad con fines de uso o consumo doméstico dentro de su comunidad y las cantidades no sean superiores a cuatro metros cúbicos o, en su caso, a su equivalente en madera aserrada.
+
+### Título DECIMO · (SIC) SEGUNDO
+
+#### Capítulo UNICO · Capítulo UNICO
+
+###### Artículo 298.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 11 DE OCTUBRE DE 2016*
+
+Se impondrán de uno a cinco años de prisión y multa por el importe equivalente de cincuenta a mil veces el valor diario de la Unidad de Medida y Actualización, a quien:
+
+*ADICIONADA, P.O. 22 DE DICIEMBRE DE 2011*
+
+Incumpla las resoluciones definitivas del Instituto de Información Pública del Estado, dictadas en:
+
+Los recursos de revisión de solicitudes de información;
+
+Los recursos de transparencia denunciados por particulares;
+
+Las revisiones oficiosas de las resoluciones de los procedimientos de protección de información confidencial; o
+
+Los procedimientos de revisión de clasificación de información pública de los sujetos obligados;
+
+(DEROGADA, P.O. 8 DE AGOSTO DE 2013)
+
+(DEROGADA, P.O. 8 DE AGOSTO DE 2013)
+
+(DEROGADA, P.O. 8 DE AGOSTO DE 2013)
+
+*ADICIONADA, P.O. 22 DE DICIEMBRE DE 2011*
+
+Destruya de forma irrecuperable información pública, sin la autorización correspondiente; o
+
+*ADICIONADA, P.O. 22 DE DICIEMBRE DE 2011*
+
+Modifique de forma irrecuperable información pública, de manera dolosa y sin la autorización correspondiente.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2011*
+
+Para efectos de la fracción I se considera que una resolución es incumplida, cuando el sujeto obligado persista en su incumplimiento una vez agotados los medios de apremio impuestos por el Instituto de Transparencia e Información Pública del Estado, en los términos que establece la ley estatal en materia de información pública.
+
+### Título VIGESIMO · TERCERO
+
+#### Capítulo UNICO · Capítulo UNICO
+
+###### Artículo 299.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2013*
+
+Los delitos previstos en este título solo proceden por querella del Instituto de Pensiones del Estado. En el caso del delito señalado en el artículo 301, también procede por querella del servidor público afectado por no enterar sus retenciones.
+
+###### Artículo 300.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2013*
+
+Cuando el daño, perjuicio o beneficio indebido por los delitos previstos en este título sea cuantificable, el Instituto de Pensiones del Estado lo hará en la querella.
+
+###### Artículo 301.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2013*
+
+Se impondrán de tres a diez años de prisión a los funcionarios públicos de las entidades públicas patronales que no enteren las retenciones realizadas a los servidores públicos de sus entidades, dentro de los plazos que señala la Ley del Instituto de Pensiones del Estado de Jalisco.
+
+###### Artículo 302.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2013*
+
+Se impondrán de tres a diez años de prisión a los funcionarios públicos de las entidades públicas patronales que no enteren las aportaciones que les correspondan, dentro de los plazos que señala la Ley del Instituto de Pensiones del Estado de Jalisco, salvo que exista convenio con el Instituto de Pensiones del Estado que les otorgue alguna prórroga o establezca un mecanismo de pago alterno.
+
+###### Artículo 303.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2013*
+
+A quienes obtengan del Instituto de Pensiones del Estado, mediante el engaño o el aprovechamiento del error, para sí o para otro, en efectivo o en especie, una o más prestaciones a las que no tengan derecho, así como a los servidores públicos de las entidades públicas patronales que participen con los afiliados, pensionados y beneficiarios en la obtención de dichas prestaciones, se les impondrán las siguientes penas:
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De uno a tres años de prisión y multa por el importe de cincuenta a quinientas veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo defraudado no exceda del importe de quinientas veces el valor diario de la Unidad de Medida y Actualización;
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De dos a diez años de prisión y multa por el importe de doscientos a tres mil veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo defraudado exceda de quinientas veces el valor diario de la Unidad de Medida y Actualización, pero no exceda de tres mil; y
+
+*REFORMADA, P.O. 11 DE OCTUBRE DE 2016*
+
+De cuatro a quince años de prisión y multa por el importe de mil a diez mil veces el valor diario de la Unidad de Medida y Actualización, cuando el valor de lo defraudado exceda de tres mil veces el valor diario de la Unidad de Medida y Actualización.
+
+Cuando se restituya la cosa o se repare el daño hasta antes de formular conclusiones en el proceso, sin importar el valor de lo defraudado, se aplicarán las sanciones de la fracción I.
+
+###### Artículo 304.
+
+*ADICIONADO, P.O. 27 DE JULIO DE 2013*
+
+Se impondrán de dos a seis años de prisión a quien:
+
+Proporcione o presente documentos falsos ante el Instituto de Pensiones del Estado, con la finalidad de obtener, en efectivo o en especie, una o más prestaciones que en derecho no le correspondan, sin importar si obtiene el beneficio pretendido, o
+
+Mienta intencionalmente sobre su antigüedad de servicio o de cotización ante el Instituto de Pensiones del Estado o ante cualquier otra autoridad administrativa o judicial, con la finalidad de obtener un beneficio con ello.
+
+### Título VIGESIMO · CUARTO
+
+#### Capítulo UNICO · Crueldad contra los animales
+
+###### Artículo 305.
+
+*REFORMADO, P.O. 29 DE OCTUBRE DE 2026*
+
+Se impondrán de ocho a dieciocho meses y multa de setenta a ciento cincuenta veces el valor diario de (sic) Unidad de Medida y Actualización, y trabajo en libertad en beneficio de la comunidad, a quien de manera intencional realice actos de maltrato y crueldad sin que ponga en peligro su vida, causando lesiones a cualquier animal y que de manera evidente se refleje un menoscabo en la salud del animal, sin afectar de manera permanente el desenvolvimiento y las funciones propias del animal.
+
+Se impondrán de doce meses a dos años de prisión, multa por el equivalente de doscientas a seiscientas veces el valor diario de la Unidad de Medida y Actualización, y trabajo en libertad en beneficio de la comunidad, a quien, con la intención de causar un daño a un animal, realice actos de maltrato y crueldad que lesionen de forma evidente y afecten de manera permanente las funciones físicas de un animal o que pongan en riesgo la vida de este.
+
+Cuando el delito se cometa en perjuicio de los animales que se encuentren bajo su resguardo, la pena se agravará en una mitad y se asegurará a los animales maltratados. Para los efectos del presente Capítulo, se consideran actos de crueldad y maltrato en perjuicio de un animal los siguientes:
+
+El acto u omisión que ocasione dolor, afectación al bienestar, o lesión;
+
+La omisión de brindar la atención médico veterinaria cuando así lo requiera el animal;
+
+Provocar o inducir a los animales para que se ataquen entre ellos o a las personas; y
+
+La privación de aire, luz, alimento, agua, abrigo o espacio acorde a su especie, que cause o pueda causar un daño al animal.
+
+En los casos de reincidencia o en el abandono de animales en la vía pública o la desatención por periodos prolongados en propiedad privada que pueda comprometer su bienestar, se impondrá una pena de doce meses a cuatro años de prisión y multa por el equivalente de doscientas a seiscientas veces el valor diario de la Unidad de Medida y Actualización.
+
+La misma pena contemplada en el párrafo anterior se le impondrá, a quien cometa zooerastia, que consiste en la introducción por vía vaginal o rectal del miembro viril, objetos o instrumentos a cualquier animal, exceptuando los procedimientos veterinarios.
+
+###### Artículo 306.
+
+*REFORMADO, P.O. 12 DE OCTUBRE DE 2024*
+
+A quien cometa actos de maltrato o crueldad en contra de animales que le provoque la muerte a un animal, se le impondrán de tres a cinco años de prisión, multa de doscientos a mil veces el valor diario de la Unidad de Medida y Actualización, y trabajo en libertad en beneficio de la comunidad, la inhabilitación profesional en caso de ejercer profesión relacionada con el cuidado animal, así como el aseguramiento de los animales que estén bajo su resguardo.
+
+###### Artículo 306 Bis.
+
+*ADICIONADO, P.O. 9 DE ABRIL DE 2019*
+
+A quien no utilice los métodos establecidos en las Normas Oficiales Mexicanas en la materia y, en su caso, aquellas aplicables para inducir a la brevedad a un animal a sacrificar para abasto de alimentos a un estado de inconsciencia, y como resultado prolongue la agonía o la muerte del animal sacrificado, se le impondrán de uno a cuatro años de prisión y multa de cuatrocientos a mil veces el valor diario de la Unidad de Medida y Actualización.
+
+Además de las sanciones señaladas en el párrafo anterior, se le impondrá inhabilitación del empleo, cargo, profesión por un lapso de uno a tres años; asimismo, se le revocará la licencia, permiso o cualquier autorización para el sacrificio de animales de abasto de alimentos por el mismo lapso de tiempo. En caso de reincidencia, la inhabilitación y revocación serán definitivas.
+
+Las sanciones previstas en este artículo solo serán aplicables tratándose de conductas que se realicen en rastros, unidades de sacrificio y demás establecimientos dedicados expresamente al sacrificio animal para consumo humano.
+
+###### Artículo 306 Ter.
+
+*ADICIONADO, P.O. 9 DE ABRIL DE 2019*
+
+Si el delito de maltrato animal es cometido en presencia deliberada de un menor de edad, o ejecutadas por un menor de edad y ordenado o consentido por una persona mayor de edad, la pena, incluidos sus agravantes, serán aplicados a los adultos involucrados en estos hechos.
+
+###### Artículo 307.
+
+*ADICIONADO, P.O. 14 DE JUNIO DE 2014*
+
+El Ministerio Público asegurará de oficio los instrumentos y efectos, objetos o productos del delito, correspondiendo a la autoridad competente determinar el destino de éstos, así como el pago de la reparación del daño y multas.
+
+Para lo dispuesto en el presente Título se entenderá por animal cualquier especie de mamíferos no humanos, aves, reptiles, anfibios o peces.
+
+###### Artículo 308.
+
+*REFORMADO, P.O. 9 DE ABRIL DE 2019*
+
+Quedan exceptuados de los delitos previstos en el presente Título los sacrificios humanitarios de animales, las corridas de toros, novillos, rejones, jaripeos, charreadas, carrera de caballos o perros, pesca o caza deportiva, las peleas de gallos, investigación científica y de enseñanza, tratamientos e intervenciones veterinarias, el sacrificio de animales de abasto siempre y cuando se apeguen a lo dispuesto en las leyes, reglamentos, normas oficiales vigentes y demás ordenamientos jurídicos aplicables, así como el combate de plagas y aquellos que cuenten con licencia municipal o de autoridad competente.
+
+Será excluyente de los delitos contemplados en el presente capítulo cuando prevalezca un riesgo inminente en la integridad física de las personas o los que se originen por accidentes sin que medie la intención de causar un daño al animal.
+
+### Título VIGESIMO · QUINTO
+
+#### Capítulo ÚNICO · Capítulo ÚNICO
+
+###### Artículo 309.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2016*
+
+A quien, de forma intencional y mediante actos concretos, obstaculice, impida o reprima la producción, publicación, distribución, circulación o difusión de algún medio de comunicación masiva, se le impondrán de seis meses a tres años de prisión y multa de cincuenta a doscientas veces el valor diario de la Unidad de Medida y Actualización.
+
+### Título VIGESIMO · SEXTO
+
+#### Capítulo UNICO · Capítulo UNICO
+
+###### Artículo 310.
+
+*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2021*
+
+Se impondrá de cinco a quince años de prisión y multa de mil a cinco mil veces el valor diario de la Unidad de Medida y Actualización a quien, por sí o por interpósita persona, realice cualquiera de las siguientes conductas:
+
+Adquiera, enajene, administre, custodie, posea, cambie, convierta, deposite, retire, dé o reciba por cualquier motivo invierta, traspase, transporte o transfiera dentro del Estado, recursos, derechos o bienes de cualquier naturaleza cuando tenga conocimiento de que proceden o representan el producto de una actividad ilícita; u
+
+Oculte, encubra o pretenda ocultar o encubrir la naturaleza, origen, ubicación, destino, movimiento, propiedad o titularidad de recursos, derechos o bienes, cuando tenga conocimiento de que proceden o representan el producto de una actividad ilícita.
+
+Se entenderá que son producto de una actividad ilícita los recursos, derechos o bienes de cualquier naturaleza, cuando;
+
+Existan indicios fundados o certeza de que los recursos, derechos o bienes, provienen directa o indirectamente, o representan ganancias derivadas de la comisión de algún delito y no pueda acreditarse su legítima procedencia.
+
+Se realicen actos u operaciones a nombre de un tercero, sin el consentimiento de éste y no se actualice la gestión de negocios ante la legislación aplicable.
+
+Cuando la autoridad competente en el ejercicio de sus facultades, encuentren elementos que permitan presumir la comisión de alguno de los delitos referidos en este Capítulo, deberá ejercer respecto de los mismos las facultades de comprobación que le confieren las leyes y denunciar los hechos que probablemente puedan constituir un delito.
+
+###### Artículo 311.
+
+*ADICIONADO, P.O. 9 DE SEPTIEMBRE DE 2021*
+
+Las penas previstas en el artículo anterior se aumentarán hasta una mitad cuando el que realice las conductas previstas en este Capítulo tenga el carácter de administrador, funcionario, empleado, apoderado, consejero o prestador de servicios de cualquier persona sujeta al régimen de prevención de operaciones con recursos de procedencia ilícita o las realice dentro de los dos años siguientes de haberse separado de alguno de dichos cargos.
+
+Las penas previstas en este Capítulo se duplicarán si la conducta es cometida por servidores públicos encargados de prevenir, detectar, denunciar, investigar o juzgar la comisión de delitos o ejecutar las sanciones penales, así como a los ex servidores públicos encargados de tales funciones que cometan dicha conductas en los dos años posteriores a su terminación.
+
+Además de las penas previstas en este capítulo se le impondrá inhabilitación para desempeñar empleo, cargo o comisión de conformidad con lo establecido en el artículo 144 de este Código. La inhabilitación iniciará a partir de que se haya cumplido la pena de prisión.
+
+## TRANSITORIOS
+
+**Artículo Primero.**
+
+Este Código empezará a regir sesenta días después de su publicación.
+
+**Artículo Segundo.**
+
+En esa misma fecha, queda abrogado el Código Penal del cinco de julio de mil novecientos treinta y tres, así como todas las demás leyes que se opongan a la presente; pero el Código abrogado deberá continuar aplicándose a los hechos ejecutados durante su vigencia, a menos que los responsables manifiesten su voluntad de acogerse al ordenamiento que estimen más favorable entre el presente Código y el que regía en la época de la perpetración del delito.
+
+**Artículo Tercero.**
+
+Se derogan los preceptos de cualquiera otra Ley que establezcan delitos previstos en este Código.
+
+**Artículo Cuarto.**
+
+Quedan vigentes las disposiciones de carácter penal contenidas en leyes especiales, en todo lo que no esté previsto en este Código.
+
+SALON DE SESIONES DEL H. CONGRESO DEL ESTADO
+
+Guadalajara, Jalisco, Agosto 2 de 1982
+
+DIPUTADO PRESIDENTE
+
+Lic. Juan José Bañuelos Guardado.
+
+DIPUTADO SECRETARIO
+
+Lic. J. Guillermo Vallarta P.
+
+DIPUTADO SECRETARIO
+
+Lic. Fco. Javier Ramírez Acuña.
+
+Dip. Antonio Vizcaíno Barajas
+
+Dip. Santiago Camarena F.
+
+Dip. Dr. J. Antonio Barba Borrego
+
+Dip. Lic. Porfirio Cortés Silva
+
+Dip. Gmo. Ramón de Alba González
+
+Dip. Ma. del Rosario Díaz Rosas
+
+Dip. Profr. Gustavo García Villa
+
+Dip. Lic. Luis Guerrero Campos
+
+Dip. Marcos Montero Ruiz
+
+Dip. Ing. Javier Ochoa de la P.
+
+Dip. Héctor Pérez Plazola
+
+Dip. Isidro Rodríguez Aquino
+
+Dip. Sergio Alfonso Rueda M.
+
+Dip. Justino Delgado Caloca
+
+Dip. J. Antonio Flores Ruiz V.
+
+Dip. Lic. J. Jesús González G.
+
+Dip. Lic. José Luis Leal Sanabria
+
+Dip. Ing. Ignacio Mora Luna
+
+Dip. Profr. Claudio Palacios R.
+
+Dip. Lic. Arturo Ramos Romero
+
+Dip. Profra. Amparo Rubio de C.
+
+Dip. Mayor José Toscano Figueroa
+
+Dip. José Luis Tostado Becerra
+
+Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimiento.
+
+Dado en Palacio del Poder Ejecutivo del Estado, a los dos días del mes de agosto de mil novecientos ochenta y dos.
+
+EL GOBERNADOR CONSTITUCIONAL DEL ESTADO
+
+Lic. Flavio Romero de Velasco
+
+EL SECRETARIO GENERAL DE GOBIERNO
+
+Lic. Alfonso de Alba Martín
+
+N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+
+P.O. 31 DE DICIEMBRE DE 1983.
+
+DECRETO 11519
+
+**Transitorio Primero.**
+
+Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+**Transitorio Segundo.**
+
+El presente Decreto entrara en vigor a los tres días de su publicación en el Periódico Oficial El Estado de Jalisco.
+
+P.O. 31 DE DICIEMBRE DE 1983.
+
+DECRETO 11520
+
+**Transitorio Primero.**
+
+Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+**Transitorio Segundo.**
+
+Este Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
+
+P.O. 14 DE AGOSTO DE 1984.
+
+DECRETO 11601
+
+**Artículo Primero.**
+
+Se derogan todas las disposiciones que se opongan al presente decreto.
+
+**Artículo Segundo.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
+
+P.O. 14 DE AGOSTO DE 1984.
+
+DECRETO 11602
+
+**Transitorio Primero.**
+
+Se derogan todas las disposiciones que se opongan al presente decreto.
+
+**Transitorio Segundo.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
+
+P.O. 21 DE ABRIL DE 1988.
+
+**Transitorio Unico.**
+
+Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
+
+P.O. 29 DE JULIO DE 1989.
+
+**Artículo Primero.**
+
+Esta Ley entrará en vigor tres días después de su publicación en el Periódico Oficial El Estado de Jalisco.
+
+**Artículo Segundo.**
+
+Se derogan todas las disposiciones que se opongan a la presente Ley, pero las disposiciones derogadas continuarán aplicándose, exclusivamente a los hechos ejecutados durante su vigencia, a menos que los responsables manifiesten su voluntad de acogerse al ordenamiento que estimen más favorable entre las disposiciones de esta Ley y las que regían en la época de la perpetración del delito.
+
+P.O. 14 DE ABRIL DE 1990.
+
+**Transitorio Unico.**
+
+Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
+
+P.O. 3 DE SEPTIEMBRE DE 1991.
+
+**Transitorio Unico.**
+
+Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
+
+P.O. 1 DE SEPTIEMBRE DE 1994.
+
+**Transitorio Primero.**
+
+El presente decreto entrará en vigor el día de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+**Transitorio Segundo.**
+
+Se derogan todas las disposiciones que se opongan al presente decreto.
+
+P.O. 2 DE FEBRERO DE 1995.
+
+**Artículo PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+**Artículo SEGUNDO.**
+
+Se derogan todas las disposiciones que se opongan al presente decreto.
+
+P.O. 27 DE AGOSTO DE 1996.
+
+**Transitorio UNICO.**
+
+EL presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 27 DE DICIEMBRE DE 1997.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 27 DE ENERO DE 1998.
+
+**Transitorio ÚNICO.**
+
+Este decreto entrará en vigor al día siguiente de su publicación, en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 5 DE MARZO DE 1998.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación, en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 29 DE AGOSTO DE 1998.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 5 DE DICIEMBRE DE 1998.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+En tanto no se reforme la Ley de Ejecución de Penas Restrictivas de la Libertad, la pena de trabajo en favor de la comunidad contemplada en el artículo 122, no será aplicable.
+
+P.O. 14 DE ENERO DE 1999.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico Oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+Se derogan todas las disposiciones que se opongan al presente decreto.
+
+**Transitorio TERCERO.**
+
+Para los efectos de adecuación del orden jurídico, se deberán realizar las reformas y adiciones a las leyes que correspondan.
+
+**Transitorio CUARTO.**
+
+Se ordena dar profusa difusión periódica al presente decreto en los medios de comunicación electrónicos y escritos de mayor cobertura, difusión y circulación en el Estado.
+
+P.O. 18 DE MARZO DE 1999.
+
+**Transitorio ÚNICO.**
+
+Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 1 DE MAYO DE 1999.
+
+**Transitorio UNICO.**
+
+Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 12 DE AGOSTO DE 1999.
+
+**Transitorio ÚNICO.**
+
+Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 17 DE JUNIO DE 2000.
+
+**Transitorio ÚNICO.**
+
+Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 27 DE JULIO DE 2000.
+
+**Transitorio ÚNICO.**
+
+Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 23 DE SEPTIEMBRE DE 2000.
+
+**Transitorio ÚNICO.**
+
+Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 2 DE DICIEMBRE DE 2000.
+
+**Transitorio ÚNICO.**
+
+Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 14 DE ABRIL DE 2001.
+
+**Transitorio ÚNICO.**
+
+Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 12 DE JUNIO DE 2003.
+
+**Transitorio PRIMERO.**
+
+Este decreto entrará en vigor a los treinta días siguientes de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+Las disposiciones relativas a la responsabilidad patrimonial del Estado, entrarán en vigor el 1º de Enero del 2004, previa vigencia de la Ley de Responsabilidad Patrimonial del Estado de Jalisco.
+
+P.O. 30 DE DICIEMBRE DE 2003.
+
+**Transitorio Único.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 11 DE NOVIEMBRE DE 2004.
+
+**Transitorio Único.**
+
+Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 7 DE DICIEMBRE DE 2004.
+
+DECRETO NO. 20778, QUE REFORMA EL ARTÍCULO 223.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 7 DE DICIEMBRE DE 2004.
+
+DECRETO NO. 20779, QUE ADICIONA LA FRACCIÓN XXIII DEL ARTÍCULO 252.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 7 DE DICIEMBRE DE 2004.
+
+DECRETO NO. 20780, QUE ADICIONA EL CAPÍTULO II Y EL ARTÍCULO 143 BIS.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 7 DE DICIEMBRE DE 2004.
+
+DECRETO NO. 20781, QUE REFORMA EL ARTÍCULO 118.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 7 DE DICIEMBRE DE 2004.
+
+DECRETO NO. 20787, QUE REFORMA DIVERSAS FRACCIONES DEL ART. 252.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 6 DE ENERO DE 2005.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor a los 180 días siguientes, en que entre en vigor el Decreto de adición al artículo 4 y de reforma diversos artículos de la Constitución Política del Estado de Jalisco, relativas al derecho a la información pública, previa publicación en el periódico oficial "El Estado de Jalisco", salvo lo establecido en los artículos siguientes.
+
+**Transitorio SEGUNDO.**
+
+Las disposiciones del presente decreto relativas a la creación y funcionamiento del Instituto de Transparencia e Información Pública de Jalisco, serán obligatorias a partir del día siguiente de publicación de la reforma constitucional a que se refiere el artículo anterior.
+
+**Transitorio TERCERO.**
+
+El Presupuesto de Egresos del Estado para el ejercicio Fiscal 2005 deberá establecer la partida presupuestal asignada al Instituto de Transparencia e Información Pública de Jalisco.
+
+**Transitorio CUARTO.**
+
+El Congreso del Estado deberá nombrar al Presidente y a los primeros consejeros ciudadanos del Instituto de Transparencia e Información Pública a más tardar tres meses después de la entrada en vigor de las disposiciones a que se refiere el artículo segundo transitorio. En el primer periodo de su encargo, por única vez, dos consejeros serán nombrados por dos años; dos consejeros por tres años y el consejero Presidente por cuatro años.
+
+**Transitorio QUINTO.**
+
+El Presidente y los consejeros ciudadanos, una vez nombrados por el Congreso del Estado, podrán aplicar el presupuesto asignado al Instituto y llevar a cabo todas aquellas atribuciones que permitan su integración y funcionamiento.
+
+**Transitorio SEXTO.**
+
+Antes de la entrada en vigor de la Ley, los sujetos obligados deberán integrar las unidades de transparencia e información que ésta establece, así como emitir las disposiciones reglamentarias de la misma, para que estén integradas el día de inicio de su vigencia.
+
+**Transitorio SEPTIMO.**
+
+De no designarse las unidades de transparencia e información en el plazo establecido en el artículo anterior, se considerará como tal, en lo relativo a la recepción y entrega de solicitudes, a la Oficialía de partes de cada una de las entidades que, de acuerdo a la normatividad aplicable, conforman la estructura orgánica de los sujetos obligados.
+
+**Transitorio OCTAVO.**
+
+A la entrada en vigor del presente decreto, quedará abrogada la Ley de Transparencia e Información Pública del Estado de Jalisco publicada el 22 de enero de 2002 mediante decreto número 19446.
+
+P.O. 2 DE ABRIL DE 2005.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+Se deja sin efectos la aclaración de error del decreto 20787 aprobado el 10 de marzo de 2005.
+
+P.O. 23 DE AGOSTO DE 2005.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 30 DE AGOSTO DE 2005.
+
+**Transitorio ÚNICO.**
+
+Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 24 DE NOVIEMBRE DE 2005.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 12 DE ENERO DE 2006.
+
+**Transitorio Primero.**
+
+El presente Decreto entrará en vigor a los sesenta días posteriores a su publicación en el periódico oficial "El Estado de Jalisco".
+
+(F. DE E., P.O. 6 DE ABRIL DE 2006)
+
+**Transitorio Segundo.**
+
+Previa la entrada en vigor el Titular del Poder Ejecutivo implementará, a través de los medios que disponga, campañas de difusión sobre el contenido del presente decreto.
+
+(F. DE E., P.O. 6 DE ABRIL DE 2006)
+
+**Transitorio Tercero.**
+
+Previa la entrada en vigor del presente decreto, se autoriza a las Secretarías de Finanzas y Administración, en coordinación con la de Vialidad y Transporte, para realizar las adecuaciones presupuéstales y las adquisiciones necesarias de los instrumentos de medición y capacitación al personal en el manejo de estos, para el debido cumplimiento del presente decreto.
+
+P.O. 15 DE AGOSTO DE 2006.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 28 DE DICIEMBRE DE 2006.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 5 DE ENERO DE 2007.
+
+DECRETO NÚMERO 21701/LVII/06
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor a los treinta días siguientes de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 5 DE ENERO DE 2007.
+
+DECRETO NÚMERO 21697/LVII/06
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+El reglamento correspondiente deberá ser adecuado en un término no mayor de 90 días posteriores a la publicación del presente decreto.
+
+P.O. 11 DE ENERO DE 2007.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor noventa días después al de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+Se deroga el decreto número 14,156 que crea a la Procuraduría para Asuntos Indígenas del Gobierno del Estado, sin embargo ésta, seguirá funcionando en tanto se integra y entra en funciones la Comisión.
+
+**Transitorio TERCERO.**
+
+El Presupuesto de Egresos del Estado para el ejercicio Fiscal 2007 deberá establecer la partida presupuestal asignada a la Comisión Estatal Indígena.
+
+**Transitorio CUARTO.**
+
+El Ejecutivo deberá de integrar la Comisión Estatal Indígena dentro de los 45 días siguientes a la entrada en vigor de la presente Ley.
+
+**Transitorio QUINTO.**
+
+La Junta de Gobierno de la Comisión Estatal Indígena expedirá el Reglamento Interno de dicha entidad en un plazo de noventa días, contados a partir de la entrada en vigor de esta Ley.
+
+**Transitorio SEXTO.**
+
+Los bienes en posesión o los adquiridos por la Procuraduría para Asuntos Indígenas del Gobierno del Estado, pasarán a formar parte del patrimonio de la Comisión Estatal Indígena.
+
+**Transitorio SEPTIMO.**
+
+El Consejo Consultivo de la Comisión Estatal Indígena deberá estar instalado dentro de los 180 días siguientes a la entrada en vigor de la presente Ley.
+
+**Transitorio OCTAVO.**
+
+Los asuntos pendientes de trámite de la Procuraduría para Asuntos Indígenas seguirán a cargo de la Comisión Estatal Indígena.
+
+**Transitorio NOVENO.**
+
+Si para la fecha de entrada en vigencia de esta Ley, el Estado y los municipios con población indígena hubieren ya concluido su Plan de Desarrollo sin haber incorporado el sentir de los pueblos indígenas, se procederá a escuchar a las comunidades indígenas e incorporar a dichos planes las aportaciones en su caso.
+
+**Transitorio DECIMO.**
+
+El titular del Poder Ejecutivo Estatal dispondrá que el presente decreto, se traduzca a las lenguas de los pueblos indígenas del Estado y ordenará su difusión en sus comunidades.
+
+P.O. 30 DE ENERO DE 2007.
+
+**Transitorio UNICO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 22 DE FEBRERO DE 2007.
+
+**Transitorio UNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 23 DE OCTUBRE DE 2007.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 29 DE ABRIL DE 2008.
+
+**Transitorio ÚNICO.**
+
+El decreto 21755 y el presente decreto entrarán en vigor simultáneamente el día 1.º de enero de 2009, previa su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 27 DE MAYO DE 2008.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor a los treinta días siguientes de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+Se derogan todas las disposiciones que se opongan al presente decreto.
+
+**Transitorio TERCERO.**
+
+El Ejecutivo del Estado y los municipios contarán con un plazo de 90 días naturales, a partir de la entrada en vigor de la presente ley, para expedir y modificar los reglamentos que se deriven de la presente ley, sin que esto sea impedimento para la aplicación de este ordenamiento legal.
+
+**Transitorio CUARTO.**
+
+El Consejo Estatal deberá integrarse dentro de los siguientes 60 días naturales de la entrada en vigor de la presente ley, otorgándosele un plazo de 120 días naturales para la creación del Programa Estatal para Prevenir, Atender y Erradicar la Violencia contra las Mujeres del Estado de Jalisco.
+
+**Transitorio QUINTO.**
+
+El Ejecutivo del Estado y los gobiernos municipales, acorde a su disponibilidad presupuestal, procurarán instalar y mantener centros de refugios temporales distribuidos en el estado de acuerdo a las necesidades, buscando tener cobertura para todas las mujeres victimas de violencia que lo requieran.
+
+**Transitorio SEXTO.**
+
+Los procedimientos de mediación y conciliación contemplados en la Ley para la Prevención y Atención de la Violencia Intrafamiliar del estado de Jalisco, se llevarán acabo (sic) de conformidad con el procedimiento vigente hasta su conclusión, aplicándose los métodos alternos para la prevención y en su caso la solución de conflictos, a partir de que entre en vigor la Ley de Justicia Alternativa del estado de Jalisco.
+
+P.O. 5 DE JULIO DE 2008.
+
+**Transitorio Primero.**
+
+El presente decreto entrará en vigor al día 1° de enero de 2009 en lo conducente, salvo lo establecido en el artículo tercero transitorio, mismo que entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+Envíese la minuta correspondiente al Poder Ejecutivo del Estado, para los efectos del artículo 31 de la Constitución Política del estado de Jalisco, una vez que haya entrado en vigor la reforma constitucional contenida en la minuta de decreto 22222.
+
+**Transitorio Segundo.**
+
+Se abroga la Ley de Fiscalización Superior del Estado de Jalisco publicada en el periódico oficial, El Estado de Jalisco, el 30 de diciembre de 2003 y sus respectivas reformas; asimismo, se derogan todas las disposiciones legales que se opongan al presente decreto.
+
+**Transitorio Tercero.**
+
+El actual Auditor Superior del Estado, durará en el cargo hasta el 31 de julio de 2008, al término del cual podrá ser nuevamente designado. Para lo cual deberán observarse los requisitos y procedimientos establecidos en los artículos 29, 30 y 31 de la Ley de Fiscalización y Auditoría Pública del Estado de Jalisco y sus Municipios.
+
+**Transitorio Cuarto.**
+
+En caso de no haber designación de Auditor Superior del Estado al día primero de agosto de 2008, el actual titular continuará en el cargo, en tanto no sea electo uno nuevo o no sea aprobado el actual conforme los procedimientos establecidos en la ley.
+
+**Transitorio Quinto.**
+
+Los sujetos auditables podrán acogerse a los procedimientos y disposiciones que establece la presente ley en la revisión de las cuentas públicas o estados financieros correspondientes a los ejercicios fiscales que no se hubieren dictaminado por la Auditoría Superior del Estado, mediante solicitud dirigida al Auditor Superior del Estado de Jalisco.
+
+La Auditoría Superior del Estado, en las revisiones a que se refiere el párrafo anterior, tendrá todas las atribuciones previstas en esta ley y en la reforma constitucional que le da fundamento, debiendo observar los principios rectores de la fiscalización superior de legalidad, certeza, independencia, objetividad, imparcialidad, posterioridad, anualidad y profesionalismo; de la misma forma, los servidores públicos de la Auditoría Superior deberán cumplir con las obligaciones que les impone esta ley.
+
+Los sujetos auditables y fiscalizables que soliciten la revisión prevista en el presente artículo tendrán un término de quince días a partir de la entrega de su solicitud para proporcionar el domicilio al que se refiere el artículo 5 de esta ley.
+
+En caso que los sujetos auditables que no se acojan a este decreto, la revisión de sus cuentas se harán con las disposiciones de la Ley de Fiscalización Superior del Estado de Jalisco, vigente en el ejercicio fiscal de su gestión, es decir, 2006, 2007 y 2008.
+
+**Transitorio Sexto.**
+
+En tanto se establece la infraestructura y el procedimiento necesario para la utilización de la firma electrónica por las entidades auditables y la Auditoría Superior, las entidades auditables que opten en enviar su documentación justificativa y comprobatoria de las cuentas públicas y de los informes de avance de gestión financiera en medios magnéticos o electrónicos las enviarán conforme al procedimiento estipulado por los acuerdos del Auditor Superior relativos a la presentación de las cuentas públicas por estos medios.
+
+**Transitorio Séptimo.**
+
+Los recursos materiales, técnicos y financieros que actualmente están afectos o destinados a la Auditoría Superior, pasarán a formar parte del patrimonio del órgano dotado con autonomía técnica y de gestión denominado Auditoría Superior.
+
+**Transitorio Octavo.**
+
+Todos los recursos humanos asignados a la actual Auditoría Superior pasarán a formar parte de la plantilla de personal del órgano dotado con autonomía técnica y de gestión denominado Auditoría Superior. Por lo cual, deberán respetarse los derechos laborales de los servidores públicos de la Auditoría Superior, y las Condiciones Generales para los Trabajadores al Servicio del Poder Legislativo del Estado de Jalisco, incluso ante la reestructuración administrativa.
+
+**Transitorio Noveno.**
+
+El Poder Legislativo, en conjunto con la Auditoría Superior del Estado de Jalisco y el Poder Ejecutivo, llevarán a cabo las adecuaciones presupuestales necesarias para el debido cumplimiento del presente decreto.
+
+Para tal efecto, una vez designado el Auditor Superior, deberá presentar a la Junta de Coordinación Política, así como a la Comisión de Hacienda y Presupuestos del Congreso del Estado, el anteproyecto de presupuesto de la Auditoría Superior del Estado.
+
+**Transitorio Décimo.**
+
+Dentro del término de sesenta días naturales, contados a partir de la entrada en vigor del presente decreto, el Auditor Superior del Estado deberá expedir el reglamento interno de la Auditoría Superior de Jalisco, conforme a esta ley y las disposiciones aplicables para el Congreso del Estado.
+
+P.O. 9 DE DICIEMBRE DE 2008.
+
+DECRETO NÚMERO 22552/LVIII/08 POR EL QUE SE ADICIONA LA FRACCIÓN XXIV AL ARTÍCULO 252 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 9 DE DICIEMBRE DE 2008.
+
+DECRETO NÚMERO 22549/LVIII/08 POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 183, 183-A, 183-B, 183-C, 183-D, 184, 185 Y 185-A DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 2 DE JULIO DE 2009.
+
+**Transitorio ÚNICO.**
+
+La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+
+P.O. 24 DE OCTUBRE DE 2009.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+Se derogan las disposiciones que se opongan al presente.
+
+**Transitorio TERCERO.**
+
+Los delegados institucionales privados que estén debidamente acreditados, seguirán en funciones y se regularán observando las normas contenidas en la Ley vigente al momento de su acreditación.
+
+P.O. 7 DE AGOSTO DE 2010.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor a los treinta días siguientes al de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+Se autoriza al Poder Ejecutivo del Estado, por conducto de la Secretaría de Finanzas, a realizar las modificaciones y adecuaciones presupuestales necesarias para el debido cumplimiento del presente decreto.
+
+P.O. 7 DE OCTUBRE DE 2010.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 9 DE DICIEMBRE DE 2010.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 3 DE MARZO DE 2011.
+
+DECRETO NÚMERO 23503/LIX/11 POR EL QUE SE REFORMAN EL PÁRRAFO SEGUNDO DE LA FRACCIÓN I Y EL PÁRRAFO PRIMERO DE LA FRACCIÓN IV, AMBAS DEL ARTÍCULO 262 DEL CÓDIGO PENAL DEL ESTADO DE JALISCO.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 3 DE MARZO DE 2011
+
+DECRETO NÚMERO 23504/LIX/11 POR EL QUE SE REFORMA EL ARTÍCULO 60 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 17 DE MARZO DE 2011.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor a los noventa días de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+El Ejecutivo del Estado deberá elaborar y publicar el reglamento correspondiente, a más tardar a los treinta días siguientes a la publicación del presente decreto.
+
+**Transitorio TERCERO.**
+
+El Instituto de Ciencias Forenses deberá elaborar las normas técnicas, manuales o acuerdos con las disposiciones, lineamientos o procedimientos necesarios para la preservación del lugar de los hechos y la cadena de custodia. Previa su publicación, deberá enviarlos a las corporaciones de seguridad pública, vialidad, rescate y auxilio médico estatales y municipales para su conocimiento, con independencia de lo señalado en el siguiente transitorio.
+
+**Transitorio CUARTO.**
+
+El Instituto Jalisciense de Ciencias Forenses deberá coordinarse con las corporaciones de seguridad pública, vialidad, rescate y auxilio médico estatales y municipales, para dar la capacitación necesaria para el debido cumplimiento del presente decreto.
+
+**Transitorio QUINTO.**
+
+Se autoriza al Ejecutivo del Estado para que realice los ajustes presupuestales necesarios para dar cumplimiento al presente decreto, de lo cual deberá informar al Congreso de los cambios financieros que haga.
+
+P.O. 5 DE MAYO DE 2011.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 15 DE SEPTIEMBRE DE 2011.
+
+DECRETO NÚMERO 23559/LIX/11 POR EL QUE SE DEROGAN LOS CAPÍTULOS I Y II DEL TÍTULO DÉCIMO PRIMERO.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor a partir del día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+Una vez aprobado y, en su caso, publicado el presente decreto, hágase de su conocimiento al titular del Poder Judicial del Estado de Jalisco y al Presidente y consejeros del Consejo de la Judicatura del Estado de Jalisco, a efecto de que lo hagan del conocimiento de los integrantes de dicho poder que se encargan de la impartición de justicia.
+
+P.O. 15 DE SEPTIEMBRE DE 2011.
+
+DECRETO NÚMERO 23562/LIX/11 POR EL QUE SE DEROGA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 142.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 13 DE OCTUBRE DE 2011.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente al de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 29 DE OCTUBRE DE 2011.
+
+DECRETO No. 23617/LIX/11 POR EL QUE SE DEROGA EL ARTÍCULO 221 DEL CÓDIGO PENAL PARA EL ESTADO DE JALISCO.
+
+**Transitorio ÚNICO.**
+
+Este decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 29 DE OCTUBRE DE 2011.
+
+DECRETO No. 23618/LIX/11 POR EL QUE SE REFORMA EL PENÚLTIMO PÁRRAFO DEL ARTÍCULO 48 DEL CÓDIGO PENAL PARA EL ESTADO DE JALISCO.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 22 DE DICIEMBRE DE 2011.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor el día 01 de abril del 2012 previa su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+La derogación de la fracción XVIII del artículo 146 del Código Penal del Estado de Jalisco, surtirá efectos para los hechos delictivos acontecidos a partir de la entrada en vigor del presente decreto; pero continuará vigente para efectos del desahogo de las averiguaciones previas y los procesos penales, así como la compurgación de las penas respectivas en su caso, de los hechos delictivos acontecidos con anterioridad a la entrada en vigor del presente decreto.
+
+**Transitorio TERCERO.**
+
+El Instituto de Transparencia e Información Pública del Estado debe:
+
+Emitir y publicar el reglamento marco de información pública para sujetos obligados, dentro de los sesenta días naturales siguientes a la entrada en vigor del presente decreto;
+
+Emitir y publicar los lineamientos generales de clasificación de información pública, de publicación y actualización de información fundamental, y de protección de información confidencial y reservada, dentro de los treinta días naturales siguientes a la entrada en vigor del presente decreto;
+
+Autorizar los criterios generales de los sujetos obligados, en materia de clasificación de información pública, de publicación y actualización de información pública fundamental, y de protección de información confidencial y reservada, dentro de los treinta días naturales siguientes a su presentación ante el Instituto;
+
+Elaborar y distribuir entre los sujetos obligados, dentro de los sesenta días naturales siguientes a la entrada en vigor del presente decreto, los formatos guía para
+
+Solicitar información pública de libre acceso;
+
+Denunciar falta de transparencia de la información fundamental;
+
+Acceder a información confidencial propia;
+
+Solicitar protección de información confidencial propia;
+
+Solicitar corrección de información confidencial propia;
+
+Presentar un recurso de revisión; y
+
+Presentar una denuncia de transparencia; y
+
+Validar los sistemas electrónicos de publicación de información pública fundamental y recepción de solicitudes de información pública de libre acceso, de los sujetos obligados, dentro de los treinta días naturales siguientes a su presentación ante el Instituto.
+
+**Transitorio CUARTO.**
+
+Los sujetos obligados deben:
+
+Actualizar la publicación de la información fundamental que le corresponda, en su caso, dentro de los sesenta días naturales siguientes a la entrada en vigor del presente decreto; tratándose de los supuestos donde se exige publicar información de años anteriores, la disposición será obligatoria para la información generada a partir de la entrada en vigor del presente decreto; sin perjuicio de mantener publicada la información que está en la actualidad;
+
+Modificar la constitución de su Comité, en su caso, dentro de los treinta días naturales siguientes a la entrada en vigor del presente decreto;
+
+Elaborar o actualizar conforme a este decreto y remitir al Instituto para su validación, en su caso, un sistema de recepción de solicitudes y entrega de información pública vía electrónica, en los términos que establece la ley, dentro de los ciento ochenta días naturales siguientes a la entrada en vigor del presente decreto, con posibilidad de ampliarse por otros ciento ochenta adicionales, cuando lo autorice el Instituto a petición del sujeto obligado;
+
+Emitir o actualizar conforme a este decreto y remitir al Instituto para su autorización, en su caso, sus criterios generales en materia de clasificación de información pública, de publicación y actualización de información pública fundamental, y de protección de información confidencial y reservada, dentro de los treinta días naturales siguientes a la publicación oficial de los lineamientos generales emitidos por el Instituto en dichas materias; y
+
+Analizar y reclasificar en su caso, la información pública en su poder, de acuerdo con la ley, los lineamientos generales y sus criterios generales de clasificación, dentro de los treinta días naturales siguientes a la autorización de éstos últimos por parte del Instituto.
+
+**Transitorio QUINTO.**
+
+Los asuntos en materia de información pública, cuyo trámite haya iniciado durante la vigencia de la Ley de Transparencia e Información Pública del Estado de Jalisco, seguirán rigiéndose por la misma hasta su conclusión.
+
+P.O. 27 DE DICIEMBRE DE 2011.
+
+DECRETO No. 23913/LIX/11, POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 4° DEL CÓDIGO PENAL DEL ESTADO DE JALISCO.
+
+**Transitorio UNICO.**
+
+El presente decreto entrará en vigor a partir del día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 27 DE DICIEMBRE DE 2011.
+
+DECRETO No. 23922/LIX/11, POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 48 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 27 DE DICIEMBRE DE 2011.
+
+DECRETO No. 23934/LIX/11, POR EL QUE SE REFORMAN LOS PÁRRAFOS PRIMERO Y CUARTO DEL ARTÍCULO 179 Y LOS PÁRRAFOS PRIMERO, SEGUNDO Y QUINTO DEL ARTÍCULO 179 BIS DEL CÓDIGO PENAL DEL ESTADO DE JALISCO.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 23 DE AGOSTO DE 2012.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 1 DE SEPTIEMBRE DE 2012.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor a los noventa días siguientes a su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+El Ejecutivo del Estado deberá elaborar y publicar el reglamento correspondiente.
+
+**Transitorio TERCERO.**
+
+Se autoriza al Titular del Poder Ejecutivo en el Estado, a través de la Secretaría de Finanzas y Administración, a realizar todas las modificaciones y adecuaciones presupuestales así como administrativas necesarias para el debido cumplimiento de la ley.
+
+**Transitorio CUARTO.**
+
+Treinta días posteriores a la entrada en vigor del presente decreto, la Procuraduría General de Justicia del Estado de Jalisco, deberá realizar las acciones necesarias para la creación de la Fiscalía Especializada a que se refiere la Ley General para Prevenir Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, de conformidad con el presupuesto que para tal efecto le sea asignado; atentos a lo dispuesto en el artículo transitorio anterior.
+
+**Transitorio QUINTO.**
+
+Todos los asuntos que se encuentren en etapa de averiguación previa, proceso, hayan sido sentenciados o se encuentren en la ejecución de sentencia por delitos relacionados con el presente decreto, seguirán rigiéndose por las normas vigentes anteriores a la entrada en vigor del presente decreto.
+
+**Transitorio SEXTO.**
+
+La constitución de la Comisión Interinstitucional deberá realizarse en un plazo máximo de 90 días naturales a partir de la entrada en vigor de la ley; así como la designación del Secretario Técnico de ésta.
+
+La Comisión Interinstitucional deberá aprobar en un plazo máximo de sesenta días naturales a partir de su constitución el Programa Estatal para Prevenir, Combatir y Erradicar la Trata de personas y remitir a la Secretaria General de Gobierno para su publicación.
+
+P.O. 8 DE SEPTIEMBRE DE. 2012.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 22 DE SEPTIEMBRE DE 2012.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco", salvo lo establecido en el siguiente artículo.
+
+**Transitorio SEGUNDO.**
+
+El artículo 133-Bis del Código de Procedimientos Penales del Estado Libre y Soberano de Jalisco, entrará en vigor a los sesenta días siguientes de la publicación del presente decreto, plazo en el cual la Procuraduría General de Justicia del Estado y el Instituto Jalisciense de Ciencias Forenses, deberán emitir el protocolo respectivo, que se publicará en el periódico oficial El Estado de Jalisco.
+
+**Transitorio TERCERO.**
+
+Se autoriza al Poder Ejecutivo del Estado a realizar las adecuaciones presupuestales necesarias para el debido cumplimiento del presente decreto.
+
+P.O. 25 DE SEPTIEMBRE DE 2012.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente al de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 26 DE SEPTIEMBRE DE 2012.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+Las entidades públicas que refiere el artículo 9.° de la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, tendrán un término de noventa días naturales contados a partir de la entrada en vigor del presente decreto, para ajustar sus reglamentos.
+
+**Transitorio TERCERO.**
+
+En cuanto a la materia adjetiva de los procedimientos de responsabilidad laboral iniciados antes del presente decreto, serán desahogados conforme a la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, vigente en su momento.
+
+Por lo que respecta a la materia sustantiva, en lo referente a la responsabilidad laboral, será aplicable el presente decreto siempre y cuando sea en beneficio de los servidores públicos.
+
+**Transitorio CUARTO.**
+
+La reforma a la fracción XXVI del artículo 55 y la fracción XVII del artículo 56 de la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, entrará en vigor a los ciento ochenta días naturales después de la entrada en vigor del presente decreto.
+
+**Transitorio QUINTO.**
+
+El presente decreto no será aplicable de manera retroactiva en contra de los derechos adquiridos por los servidores públicos.
+
+**Transitorio SEXTO.**
+
+Las nuevas disposiciones del artículo 17, contempladas en las fracciones III, IV y V, de la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, aplicarán a los nombramientos que se elaboren con posterioridad al presente decreto.
+
+**Transitorio SÉPTIMO.**
+
+En tanto las entidades públicas no definan la unidad administrativa que fungirá como órgano de control disciplinario de conformidad con el artículo 25 de la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, el titular de la dependencia o entidad podrá delegar al funcionario encargado del jurídico, o quien haga sus veces, mediante acuerdo, la facultad de iniciar el procedimiento respectivo, quien una vez desahogado el mismo, remitirá las actuaciones al titular o encargado para que dicte la resolución respectiva.
+
+P.O. 9 DE OCTUBRE DE 2012.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 13 DE OCTUBRE DE 2012.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 16 DE OCTUBRE DE 2012.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 18 DE OCTUBRE DE 2012.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+Los delitos que son eliminados o modificados con motivo del presente decreto continuarán en vigor, respecto a los hechos cometidos con anterioridad a la entrada en vigor del presente decreto y mientras existan procesos penales pendiente o sentencias por cumplir y penas por compurgar.
+
+**Transitorio TERCERO.**
+
+La reforma a la fracción I del artículo 342 del Código de Procedimiento (sic) Penales para el Estado Libre y Soberano de Jalisco toma como referencia el texto vigente al día 20 de septiembre de 2012, por lo que no debe entenderse que deroga las posibles reformas a la misma fracción que hayan sido aprobadas con anterioridad por el Congreso del Estado y que, estando en proceso de sanción y publicación, aún no cobran vigencia en la fecha señalada.
+
+P.O. 26 DE ENERO DE 2013.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 27 DE JULIO DE 2013.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+Los delitos cometidos antes de la entrada en vigor del presente decreto, en los términos de los artículos 167, 168, 169 y 170 de la Ley del Instituto de Pensiones del Estado de Jalisco, se perseguirán, juzgarán y resolverán conforme a lo dispuesto por dichos artículos hasta antes del inicio de la vigencia de este decreto.
+
+P.O. 8 DE AGOSTO DE 2013.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+Se abroga la Ley de Información Pública del Estado de Jalisco y sus Municipios.
+
+**Transitorio TERCERO.**
+
+La presidencia rotativa del Consejo de conformidad con el artículo 39 de la presente ley, entrará en vigor un año después de que sea electo el Presidente del Consejo para el periodo 2017-2021.
+
+**Transitorio CUARTO.**
+
+El Secretario Ejecutivo del Instituto, en su calidad de Secretario Técnico del Consejo Consultivo, deberá convocar a las instituciones integrantes del mismo dentro de un plazo de treinta días hábiles siguientes a la entrada en vigor del presente Decreto, para la instalación del Consejo Consultivo dentro del plazo señalado.
+
+**Transitorio QUINTO.**
+
+Los procedimientos iniciados en los términos de la ley que se abroga continuarán tramitándose hasta su conclusión con la misma.
+
+**Transitorio SEXTO.**
+
+Los procedimientos penales iniciados a la luz del artículo 298 fracciones II, III y IV, previo a la entrada en vigor del presente decreto, deberán sujetarse a lo previsto por el artículo 45 del Código Penal para el Estado Libre y Soberano del Estado de Jalisco.
+
+P.O. 15 DE OCTUBRE DE 2013.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+El Ejecutivo del Estado dispondrá del plazo de treinta días naturales para emitir el reglamento a que hace referencia el artículo 64 Bis de la Ley del Sistema de Seguridad Pública para el Estado de Jalisco.
+
+P.O. 12 DE NOVIEMBRE DE 2013.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 3 DE DICIEMBRE DE 2013.
+
+DECRETO NÚMERO 24545/LX/13 POR EL QUE SE REFORMAN LOS ARTÍCULOS 267 Y 270 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 3 DE DICIEMBRE DE 2013.
+
+DECRETO NÚMERO 24549/LX/13 POR EL QUE SE REFORMAN LOS ARTÍCULOS 236 FRACCIONES XVI, XVII Y XVIII Y 236 BIS INCISO B); Y SE ADICIONA UNA FRACCIÓN XIX AL ARTÍCULO 236 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 8 DE ABRIL DE 2014.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 14 DE JUNIO DE 2014.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor a los treinta días siguientes a su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+El Ejecutivo del Estado deberá realizar las adecuaciones a los reglamentos aplicables para el debido cumplimiento del presente decreto.
+
+**Transitorio TERCERO.**
+
+Se autoriza a la Secretaría de Planeación, Administración y Finanzas para realizar las adecuaciones presupuestales necesarias para el debido cumplimiento del presente decreto, haciendo uso en su caso, de los recursos humanos y materiales ya existentes, en coordinación con la Fiscalía General del Estado de Jalisco, lo anterior con respecto de la creación de la Unidad Especializada de Protección Animal.
+
+**Transitorio CUARTO.**
+
+Para el seguimiento de los delitos derivados de la violencia contra los animales, el Fiscal General designará las agencias especializadas para su conocimiento conforme a las disposiciones legales, reglamentarias y normativas aplicables.
+
+P.O. 8 DE JULIO DE 2014.
+
+**Transitorio Primero.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio Segundo.**
+
+Los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto, serán resueltos conforme a las normas vigentes al momento de su inicio.
+
+**Transitorio Tercero.**
+
+El personal del Instituto Electoral y de Participación Ciudadana del Estado que con motivo del presente Decreto deba ser objeto de cambios en su adscripción de trabajo, conservará sus derechos laborales.
+
+**Transitorio Cuarto.**
+
+Cuando con motivo del presente Decreto, cualquier órgano del Instituto Electoral y de Participación Ciudadana del Estado cambie de adscripción, el traspaso se hará incluyendo al personal a su servicio, las asignaciones presupuestales autorizadas, mobiliario, vehículos, instrumentos, aparatos, maquinaria, archivos y demás bienes que haya utilizado para la atención de los asuntos a su cargo.
+
+**Transitorio Quinto.**
+
+El Consejo General del Instituto Electoral y de Participación Ciudadana del Estado dictará los acuerdos necesarios para hacer efectivas las disposiciones del presente decreto y deberá expedir los reglamentos que se deriven del mismo a más tardar en 60 días a partir de su entrada en vigor.
+
+**Transitorio Sexto.**
+
+Por única ocasión y de conformidad a lo establecido en el artículo Noveno Transitorio de la Ley General de Instituciones y Procedimientos Electorales, el proceso electoral ordinario cuya jornada electoral tendrá lugar el primer domingo de junio del año 2015, iniciará en la primera semana del mes de octubre del año 2014.
+
+**Transitorio Séptimo.**
+
+En tanto el Consejo General del Instituto Nacional Electoral realiza la designación del Consejero Presidente y los consejeros electorales del Consejo General del Instituto Electoral y de Participación Ciudadana del Estado, los actuales Consejero Presidente y consejeros electorales continuarán en funciones y ejercerán las facultades y atribuciones que les corresponden conforme al Código Electoral y de Participación Ciudadana del Estado de Jalisco, por lo que los actos jurídicos en que intervengan surtirán todos sus efectos legales.
+
+**Transitorio Octavo.**
+
+La jornada electoral que se verifiquen en el año 2018 se llevará a cabo el primer domingo de julio.
+
+**Transitorio Noveno.**
+
+La organización del Servicio Profesional Electoral se hará conforme a las características y plazos que establezca el Instituto Nacional Electoral mediante el Estatuto del Servicio Profesional Electoral Nacional.
+
+**Transitorio Décimo.**
+
+El Consejo General del Instituto Electoral y de Participación Ciudadana del Estado podrá realizar ajustes a los plazos establecidos en el Código que se reforma mediante este Decreto, a fin de garantizar la debida ejecución de las actividades y procedimientos electorales contenidos en el mismo.
+
+**Transitorio Décimo Primero.**
+
+Los procedimientos administrativos, jurisdiccionales y de fiscalización relacionados con las agrupaciones políticas y partidos políticos ante las autoridades electorales del Estado de Jalisco que hayan iniciado o se encuentren en trámite a la fecha de entrada en vigor del presente Decreto, seguirán bajo la competencia de los mismos, en atención a las disposiciones jurídicas y administrativas que hubieran estado vigentes al momento de su inicio.
+
+**Transitorio Décimo Segundo.**
+
+En tanto se expida la Ley Federal en materia del derecho de réplica, los partidos políticos, los precandidatos y candidatos podrán ejercer el derecho de réplica que establece el primer párrafo del artículo 6o. de la Constitución federal y las leyes respectivas, respecto de la información que presenten los medios de comunicación, cuando consideren que la misma ha deformado hechos o situaciones referentes a sus actividades. Este derecho se ejercitará sin perjuicio de aquellos correspondientes a las responsabilidades o al daño moral que se ocasionen en términos de la ley que regule la materia de imprenta y de las disposiciones civiles y penales aplicables.
+
+**Transitorio Décimo Tercero.**
+
+Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto en materia de delitos electorales se seguirán tramitando hasta su conclusión conforme a las disposiciones vigentes al momento de la comisión de los hechos que les dieron origen, salvo que la ley General en Materia de Delitos Electorales resulte más benéfica. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+
+**Transitorio Décimo Cuarto.**
+
+El Tribunal Electoral deberá realizar las modificaciones y adecuaciones reglamentarias, presupuestales, administrativas correspondientes para dar el debido cumplimiento al presente Decreto.
+
+**Transitorio Décimo Quinto.**
+
+El Tribunal Electoral dentro de los 90 días posteriores a la entrada en vigor del presente decreto deberá expedir su Reglamento interno.
+
+**Transitorio Décimo Sexto.**
+
+Todos los recursos económicos, humanos y materiales, así como los derechos, valores, fondos y obligaciones del Tribunal Electoral del Poder Judicial, pasarán a formar parte del organismo público autónomo Tribunal Electoral del Estado de Jalisco.
+
+**Transitorio Décimo Séptimo.**
+
+Los asuntos que se encuentren pendientes de resolver ante el Tribunal Electoral, corresponderá su trámite o resolución al organismo público autónomo Tribunal Electoral del Estado de Jalisco.
+
+**Transitorio Décimo Octavo.**
+
+Se derogan todas las disposiciones legales que se opongan al presente decreto.
+
+**Transitorio Décimo Noveno.**
+
+El Consejo General del Instituto Electoral emitirá los reglamentos y acuerdos que sean necesarios para la debida regulación de los procesos internos de selección de candidatos a cargos de elección popular y las precampañas, de conformidad con lo establecido en las leyes aplicables y en este Código, a más tardar la primera semana de octubre de 2014.
+
+**Transitorio Vigésimo.**
+
+La implementación del nuevo Sistema Penal Acusatorio para los delitos establecidos en la Ley General en materia de Delitos Electorales entrará en vigor en los municipios del Estado, conforme a lo previsto por el decreto 24864/LX/14 publicado en el periódico oficial El Estado de Jalisco, el día 11 de abril de 2014.
+
+P.O. 7 DE AGOSTO DE 2014.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 27 DE SEPTIEMBRE DE 2014.
+
+**Transitorio PRIMERO.**
+
+El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Sistema Procesal Penal Acusatorio y del Código Nacional de Procedimientos Penales al orden jurídico del Estado de Jalisco, aprobada mediante Decreto 24864/LX/14, publicado en fecha 11 de abril de 2014, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
+
+**Transitorio SEGUNDO.**
+
+Para los efectos del presente Decreto, en tanto se expide la ley general en materia de ejecución de penas, las disposiciones de la Ley de Ejecución de Penas y Medidas de Seguridad del Estado de Jalisco seguirán vigentes, para lo cual el Supremo Tribunal de Justicia determinará la autoridad competente para la modificación y duración de las penas. La autoridad penitenciaria deberá remitir al Poder Judicial los expedientes correspondientes.
+
+**Transitorio TERCERO.**
+
+Para los efectos del presente Decreto, en tanto se expide la ley general en materia de justicia alternativa, las disposiciones en materia penal de la Ley de Justicia Alternativa del Estado Libre y Soberano de Jalisco seguirán vigentes.
+
+P.O. 25 DE NOVIEMBRE DE 2014.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al dia siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 20 DE DICIEMBRE DE 2014.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+Los procedimientos penales iniciados antes de (sic) entrada en vigor del presente decreto en materia de maltrato al infante, al que se refiere el artículo 205 bis del Código Penal del Estado de Jalisco, así como las agravantes mencionadas en el artículo 142-Ñ, se seguirán tramitando hasta su conclusión conforme a las disposiciones vigentes al momento de la comisión de los hechos que le den origen.
+
+P.O. 25 DE ABRIL DE 2015.
+
+DECRETO NÚMERO 25315/LX/15, POR EL QUE SE REFORMA EL ARTÍCULO 308 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO.
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 25 DE ABRIL DE 2015.
+
+DECRETO NÚMERO 25334/LX/15, POR EL QUE SE REFORMAN LAS FRACCIONES VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, SE ADICIONA LA FRACCIÓN XVII AL ARTÍCULO 27, SE ADICIONA EL CAPÍTULO XII DENOMINADO "DE LA TORTURA", AL TÍTULO SÉPTIMO, DEL LIBRO SEGUNDO, Y SE ADICIONAN LOS ARTÍCULOS 154-H, 154-I, 154-J Y 154-K, AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco" en los municipios a que se refieren las fracciones I y II del Decreto número 24864/LX/14.
+
+**Transitorio SEGUNDO.**
+
+Posteriormente entrará en vigor de conformidad a las fechas establecidas en el mencionado Decreto número 24864/LX/14.
+
+**Transitorio TERCERO.**
+
+Se abroga la Ley Estatal para Prevenir y Sancionar la Tortura en los términos de los artículos transitorios primero y segundo del presente Decreto.
+
+**Transitorio CUARTO.**
+
+Los procesos iniciados durante la vigencia de la Ley Estatal para Prevenir y Sancionar la Tortura deberán tramitarse bajo las reglas vigentes a su inicio, observando lo dispuesto en el Protocolo de Estambul, hasta que se dicte sentencia que cause ejecutoria. En todo lo que no afecte a los derechos procesales del imputado, particularmente en lo tocante a los derechos de las víctimas, se estará a lo dispuesto en la norma que más proteja a la persona.
+
+**Transitorio QUINTO.**
+
+Hasta en tanto no entre en vigor el presente decreto en términos del artículo segundo transitorio, en los procesos de investigación de tortura, se deberán observar las siguientes reglas:
+
+Ninguna confesión o información obtenida mediante tortura u otros tratos crueles, inhumanos o degradantes tendrá valor probatorio, ni podrá utilizarse como prueba en contra de la víctima de esas conductas; pero si podrá utilizarse en los procedimientos que se sigan en contra de una persona acusada de tortura u otros tratos crueles, inhumanos o degradantes como prueba de que bajo esos procedimientos se obtuvo esa confesión o declaración.
+
+La confesión o declaración rendida ante una autoridad distinta de la judicial, no tendrá valor probatorio alguno si no fue ante la presencia del defensor o de persona de confianza del imputado y en su caso de intérprete o traductor, o si no es ratificada ante la autoridad judicial.
+
+**Transitorio SEXTO.**
+
+Se derogan todas las disposiciones legales que se opongan a la presente ley.
+
+**Transitorio SÉPTIMO.**
+
+La Fiscalía General del Estado deberá adoptar y publicar protocolos de investigación de la tortura y uso legítimo de la fuerza conformes a lo dispuesto en esta ley dentro de un plazo de 180 días posteriores a la publicación del presente decreto.
+
+**Transitorio OCTAVO.**
+
+La Fiscalía General del Estado y los cuerpos de seguridad pública municipales deberán capacitar a su personal investigador, peritos y agentes conforme a lo dispuesto en esta Ley dentro de un plazo de 180 días posteriores a la publicación del presente decreto.
+
+P.O. 22 DE AGOSTO DE 2015.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
+
+**Transitorio SEGUNDO.**
+
+Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto se seguirán tramitando hasta su conclusión conforme a las disposiciones vigentes al momento de la comisión de los hechos que les dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+
+P.O. 27 DE AGOSTO DE 2015.
+
+**Transitorio ÚNICO.**
+
+EI presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “EI Estado de Jalisco”, en los municipios comprendidos en las fracciones I, II, III y IV del decreto No. 25864.
+
+Para el resto de los municipios del Estado de Jalisco, entrará en vigor de conformidad con el decreto No. 24864 que emite las declaratorias de incorporación del Sistema Procesal Penal Acusatorio y del Código Nacional de Procedimientos Penales al orden jurídico del Estado de Jalisco.
+
+P.O. 19 DE SEPTIEMBRE DE 2015.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+Los procedimientos penales iniciados antes de la entrada en vigor del presente decreto en materia de delitos de responsabilidad profesional y de falsedad, se seguirán tramitando hasta su conclusión conforme a las disposiciones vigentes al momento de la comisión de los hechos que les dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+
+P.O. 5 DE NOVIEMBRE DE 2015.
+
+**Transitorio PRIMERO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+
+**Transitorio SEGUNDO.**
+
+El Titular del Poder Ejecutivo deberá, durante los 90 días siguientes a la entrada en vigor del presente Decreto, emitir las disposiciones reglamentarias pertinentes, así como las reformas necesarias al Reglamento de Zonificación del Estado de Jalisco.
+
+**Transitorio TERCERO.**
+
+Los ayuntamientos deberán, durante los 90 días siguientes a la entrada en vigor del presente Decreto, emitir las disposiciones reglamentarias que les corresponda.
+
+**Transitorio CUARTO.**
+
+La instalación de los ciclopuertos en espacios públicos, se realizará con cargo a los ayuntamientos, dentro de sus posibilidades presupuestales.
+
+**Transitorio QUINTO.**
+
+Dentro de los sesenta días siguientes a la entrada en vigor del presente Decreto, la Procuraduría de Infraestructura y Desarrollo Urbano realizará las adecuaciones necesarias a su Reglamento Interno, sus manuales de Organización y Procedimiento, y las normas de funcionalidad del organismo que las requieran, de conformidad con lo establecido en las fracciones X y XI del artículo 21 del Código Urbano para el Estado de Jalisco.
+
+**Transitorio SEXTO.**
+
+Dentro de los sesenta días siguientes a la entrada en vigor del presente Decreto, el Consejo Estatal de Desarrollo Urbano realizará las adecuaciones necesarias a su reglamento, de conformidad con lo establecido en la fracción XIII del artículo 43 del Código Urbano para el Estado de Jalisco.
+
+P.O. 1 DE DICIEMBRE DE 2015.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+El Titular del Poder Ejecutivo del Estado de Jalisco deberá actualizar el Reglamento de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Jalisco, considerando lo señalado en el presente decreto, en un plazo no mayor a sesenta días, contados a partir de la entrada en vigor del presente decreto.
+
+P.O. 9 DE JULIO DE 2016.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 25848/LXI/16 QUE DEROGA LOS ARTÍCULOS 225 Y 226 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+EI presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 11 DE OCTUBRE DE 2016.
+
+*[N. DE E. TRANSITORIO DEL DECRETO 25840/LXI/16 QUE SE REFORMAN DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL DEL ESTADO DE JALISCO; CÓDIGO DE ASISTENCIA SOCIAL DEL ESTADO DE JALISCO; CÓDIGO DE PROCEDIMIENTOS CIVILES DEL ESTADO DE JALISCO; CÓDIGO ELECTORAL Y DE PARTICIPACIÓN CIUDADANA DEL ESTADO DE JALISCO; CÓDIGO FISCAL DEL ESTADO DE JALISCO; CÓDIGO PENAL DEL ESTADO DE JALISCO; CÓDIGO URBANO DEL ESTADO DE JALISCO; DECRETO QUE CREA EL CONSEJO ESTATAL PARA EL DESARROLLO TURÍSTICO DEL ESTADO DE JALISCO; LEY CONTRA LA DELINCUENCIA ORGANIZADA DEL ESTADO DE JALISCO; LEY DE ACUACULTURA Y PESCA DEL ESTADO DE JALISCO; LEY DE ATENCIÓN A VÍCTIMAS DEL ESTADO DE JALISCO; LEY DE AUSTERIDAD Y AHORRO DEL ESTADO DE JALISCO; LEY DE CATASTRO MUNICIPAL DEL ESTADO DE JALISCO; LEY DE CIENCIA, DESARROLLO TECNOLÓGICO E INNOVACIÓN DEL ESTADO DE JALISCO; LEY DE CULTURA FÍSICA Y DEPORTE DEL ESTADO DE JALISCO; LEY DE EDUCACIÓN DEL ESTADO DE JALISCO; LEY DE FISCALIZACIÓN SUPERIOR Y AUDITORÍA PÚBLICA DEL ESTADO DE JALISCO; LEY DE FOMENTO APÍCOLA DEL ESTADO DE JALISCO; LEY DE FOMENTO Y DESARROLLO PECUARIO DEL ESTADO DE JALISCO; LEY DE GESTIÓN INTEGRAL DE LOS RESIDUOS DEL ESTADO DE JALISCO; LEY DE HACIENDA MUNICIPAL DEL ESTADO DE JALISCO; LEY DE JUSTICIA ADMINISTRATIVA DEL ESTADO DE JALISCO; LEY DE JUSTICIA ALTERNATIVA DEL ESTADO DE JALISCO; LEY DE LIBRE CONVIVENCIA DEL ESTADO DE JALISCO; LEY DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO DE JALISCO; LEY DE LOS SÍMBOLOS OFICIALES DEL ESTADO DE JALISCO; LEY DE MOVILIDAD Y TRANSPORTE DEL ESTADO DE JALISCO; LEY DE OBRA PÚBLICA DEL ESTADO DE JALISCO; LEY DE PROTECCIÓN CIVIL DEL ESTADO DE JALISCO; LEY DE PROTECCIÓN CONTRA LA EXPOSICIÓN AL HUMO DE TABACO PARA EL ESTADO DE JALISCO; LEY DE PROTECCIÓN Y CUIDADO DE LOS ANIMALES DEL ESTADO DE JALISCO; LEY DE PROYECTOS DE INVERSIÓN Y DE PRESTACIÓN DE SERVICIOS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY DE RESPONSABILIDAD PATRIMONIAL DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY DE RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS DEL ESTADO DE JALISCO; LEY DE SALUD DEL ESTADO DE JALISCO; LEY DE SUJETOS PROTEGIDOS PARA EL ESTADO DE JALISCO; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY QUE REGULA LOS CENTROS DE ATENCIÓN INFANTIL EN EL ESTADO DE JALISCO; LEY PARA REGULAR LA VENTA Y EL CONSUMO DE BEBIDAS ALCOHÓLICAS DEL ESTADO DE JALISCO; LEY PARA LOS SERVIDORES PÚBLICOS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; LEY PARA LA PROMOCIÓN DE INVERSIONES EN EL ESTADO DE JALISCO; LEY PARA LA PREVENCIÓN Y ATENCIÓN DE LA VIOLENCIA INTRAFAMILIAR DEL ESTADO DE JALISCO; LEY PARA LA OPERACIÓN DE ALBERGUES DEL ESTADO DE JALISCO; LEY PARA LA INTEGRACIÓN Y DESARROLLO INTEGRAL DE PERSONAS CON DISCAPACIDAD DEL ESTADO DE JALISCO; LEY PARA EL EJERCICIO DE LAS ACTIVIDADES PROFESIONALES DEL ESTADO DE JALISCO; LEY PARA EL DESARROLLO INTEGRAL DEL ADULTO MAYOR DEL ESTADO DE JALISCO; LEY PARA EL DESARROLLO ECONÓMICO DEL ESTADO DE JALISCO; LEY ORGÁNICA DEL PODER JUDICIAL DEL ESTADO DE JALISCO; LEY ORGÁNICA DE LA PROCURADURÍA SOCIAL; LEY ESTATAL DEL EQUILIBRIO ECOLÓGICO Y LA PROTECCIÓN AL MEDIO AMBIENTE; LEY DEL SISTEMA DE SEGURIDAD PÚBLICA PARA EL ESTADO DE JALISCO; LEY DEL REGISTRO CIVIL DEL ESTADO DE JALISCO; LEY DEL NOTARIADO DEL ESTADO DE JALISCO; LEY DEL GOBIERNO Y LA ADMINISTRACIÓN PÚBLICA MUNICIPAL DEL ESTADO DE JALISCO; LEY DEL AGUA PARA EL ESTADO DE JALISCO Y SUS MUNICIPIOS Y LEY DE VIVIENDA DEL ESTADO DE JALISCO, EN MATERIA DE DESINDEXACIÓN DEL SALARIO MÍNIMO”.]*
+
+(F. DE E., P.O. 11 DE OCTUBRE DE 2016)
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+P.O. 11 DE OCTUBRE DE 2016.
+
+[N DE E. TRANSITORIO DEL “DECRETO 25882/LXI/16 QUE REFORMA LOS ARTÍCULOS 21, 122, 142-L, 146, 154, 175, 209, 217, 218 Y 223, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 10 DE NOVIEMBRE DE 2016.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 25904/LXI/16 QUE REFORMA LOS ARTÍCULOS 7, 42, 43, 44, 45, 46, 46- BIS, 49 Y 56, DE LA LEY PARA LOS SERVIDORES PÚBLICOS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; REFORMA EL ARTÍCULO 92 BIS DE LA LEY DE RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS DEL ESTADO DE JALISCO; REFORMA EL ARTÍCULO 46 BIS DE LA LEY DEL PRESUPUESTO, CONTABILIDAD Y GASTO PÚBLICO DEL ESTADO DE JALISCO, MODIFICA EL ARTÍCULO 146 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE SOBERANO DE JALISCO".]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al siguiente día de su publicación en el periódico oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+La reforma del artículo 46 bis de la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, entrará en vigor el 31 de octubre de 2018.
+
+P.O. 20 DE DICIEMBRE DE 2016.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 26182/LXI/16, MEDIANTE EL CUAL SE EXPIDE LA LEY PARA LA PROTECCIÓN DE PERSONAS DEFENSORAS DE DERECHOS HUMANOS Y PERIODISTAS DEL ESTADO DE JALISCO, Y REFORMA LOS ARTÍCULOS 154-B, 154-I, 188 Y 219; Y SE ADICIONA EL TÍTULO VIGÉSIMO CUARTO, DENOMINADO “DE LOS DELITOS CONTRA LA LIBERTAD DE EXPRESIÓN” Y EL ARTÍCULO 309 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
+
+**Transitorio SEGUNDO.**
+
+La Secretaría General de Gobierno deberá emitir la convocatoria estatal pública a organizaciones de la sociedad civil involucradas en la defensa y protección de los derechos humanos, así como en el ejercicio del periodismo y la libertad de expresión para conformar el primer Consejo Consultivo, dentro de los sesenta días siguientes a la entrada en vigor del presente decreto.
+
+**Transitorio TERCERO.**
+
+Una vez emitida la convocatoria a que se refiere el Artículo anterior las organizaciones de la sociedad civil involucradas en la defensa y promoción de los derechos humanos y en el ejercicio del periodismo y la libertad de expresión, se registrarán ante la Secretaría y entre ellas elegirán a los nueve integrantes del primer Consejo Consultivo, en un término de un mes contados a partir del cierre del registro. Una vez proporcionada la lista de los integrantes del Consejo a la Secretaría, éste se instalará en un término de diez días hábiles.
+
+P.O. 16 DE FEBRERO DE 2017.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 26213/LXI/16 QUE ADICIONA A LOS PÁRRAFOS QUINTO Y SEXTO DEL ARTÍCULO 92 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+
+P.O. 4 DE MARZO DE 2017.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 26277/LXI/17 QUE REFORMA LOS ARTÍCULOS 188 Y 191 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO; 20, 30, 63 Y 64 DE LA LEY PARA LA OPERACIÓN DE ALBERGUES DEL ESTADO DE JALISCO, Y 60 Y 61 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES EN EL ESTADO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+
+P.O. 4 DE MARZO DE 2017.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 26284/LXI/17 QUE REFORMA LA DENOMINACIÓN DEL CAPÍTULO I DEL TÍTULO DÉCIMO PRIMERO Y EL ARTÍCULO 173 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 4 DE MARZO DE 2017.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 26285/LXI/17 QUE REFORMA EL ARTÍCULO 154 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 4 DE MARZO DE 2017.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 26286/LXI/17 QUE REFORMA EL ARTÍCULO 236 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 4 DE ABRIL DE 2017.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 26318/LXI/17 QUE REFORMA LOS ARTÍCULOS 29 Y 232 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 8 DE ABRIL DE 2017.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 26314/LXI/17 QUE REFORMA EL ARTÍCULO 30 Y SE ADICIONA EL ARTÍCULO 30- BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al siguiente día de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 8 DE ABRIL DE 2017.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 26315/LXI/17 QUE REFORMAN LOS ARTÍCULOS 183 Y 185 Y DEROGA EL ARTÍCULO 185-A DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 25 DE JULIO DE 2017.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 26386/LXI/17, QUE REFORMA EL ARTÍCULO 27 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 19 DE SEPTIEMBRE DE 2017.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 26423/LXI/17 QUE REFORMA EL ARTÍCULO 123 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 26 DE SEPTIEMBRE DE 2017.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 26432/LXI/17, MEDIANTE EL CUAL SE REFORMAN LAS DENOMINACIONES DEL TÍTULO SÉPTIMO DEL LIBRO SEGUNDO Y DEL CAPÍTULO VIII DEL TÍTULO SÉPTIMO DEL LIBRO SEGUNDO, Y LOS ARTÍCULOS 144, 146, 147, 148, 150, 152, 153 Y 154; Y ADICIONA EL CAPÍTULO XIII DENOMINADO "DEL OCULTAMIENTO O FALSIFICACIÓN DE RENDIMIENTOS Y TRÁFICO DE INFLUENCIAS" AL TÍTULO SÉPTIMO DEL LIBRO SEGUNDO, Y LOS ARTÍCULOS 154-L Y 154-M, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto iniciará su vigencia el primero de enero de 2018, previa publicación en el periódico oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+Los hechos, actos y omisiones consumados con anterioridad al inicio de la vigencia del presente decreto, serán procesados hasta su resolución definitiva en los términos de la legislación vigente al actualizarse los mismos.
+
+**Transitorio TERCERO.**
+
+Las disposiciones del Código Penal para el Estado Libre y Soberano de Jalisco que se reforman en el presente decreto, así como la legislación vigente al inicio de los procesos inconclusos al iniciar la vigencia de este decreto, seguirán vigentes solo para el efecto de sustanciar dichos procedimientos hasta su resolución definitiva.
+
+P.O. 10 DE OCTUBRE DE 2017.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 26431/LXI/17, MEDIANTE EL CUAL REFORMA LOS ARTÍCULOS 142-A Y 224, Y SE ADICIONA EL ARTÍCULO 135 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco".
+
+P.O. 21 DE OCTUBRE DE 2017.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 26439/LXI/17 QUE REFORMA LOS ARTÍCULOS 233 Y 234 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 11 DE NOVIEMBRE DE 2017.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 26493/LXI/17 QUE REFORMA LOS ARTÍCULOS 290, 291, 295 Y 297 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor a los noventa días posteriores de su publicación en el periódico oficial “EI Estado de Jalisco".
+
+P.O. 2 DE DICIEMBRE DE 2017.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 26504/LXI/17 QUE REFORMA LOS ARTÍCULOS 124 Y 263 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 25 DE ENERO DE 2018.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 26736/LXI/18 QUE REFORMA EL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO Y LA LEY DEL SISTEMA DE SEGURIDAD PÚBLICA PARA EL ESTADO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto iniciará su vigencia el día siguiente al de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 14 DE JULIO DE 2018.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 26841/LXI/18 QUE REFORMA EL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco."
+
+P.O. 25 DE SEPTIEMBRE DE 2018.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 26925/LXI/18 QUE REFORMA LOS ARTÍCULOS 28 Y 148 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 17 DE NOVIEMBRE DE 2018.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 26947/LXI/18 QUE REFORMA LOS ARTÍCULOS 79 Y 86 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrara en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+La Autoridad Penitenciaria tendrá un plazo de 180 días hábiles, contados a partir de la entrada en vigor de este decreto, para adecuar sus reglamentos a lo dispuesto en el Titulo Tercero Capítulo VI denominado Trabajo de la Ley Nacional de Ejecución Penal.
+
+P.O. 11 DE DICIEMBRE DE 2018.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 27216/LXII/18 QUE EXPIDE LA LEY DEL SERVICIO DE PROTECCIÓN PARA EL ESTADO DE JALISCO Y SUS MUNICIPIOS Y REFORMA EL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO; LA LEY DEL SISTEMA DE SEGURIDAD PÚBLICA PARA EL ESTADO DE JALISCO Y LEY DE SUJETOS PROTEGIDOS PARA EL ESTADO DE JALISCO".]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+A partir de la entrada en vigor del presente decreto, el Poder Ejecutivo del Estado de Jalisco contará con un término de sesenta días hábiles para realizar las modificaciones o adecuaciones a los reglamentos y disposiciones administrativas que resulten aplicables, para dar cumplimiento con este decreto.
+
+**Transitorio TERCERO.**
+
+Los sujetos que cuenten con protección por parte del estado o de algún municipio al momento de entrar en vigor el presente dictamen, deberán solicitar la continuidad del servicio en un termino improrrogable de 10 días; de no hacerlo, se entenderá que no la requieren y por lo tanto la autoridad que preste el servicio ordenará a los elementos asignados que se reincorporen inmediatamente a la corporación.
+
+**Transitorio CUARTO.**
+
+A la entrada en vigor del presente decreto, en un termino de diez días, todos los servidores públicos actualmente asignados a servicios de seguridad, vigilancia, protección en el Estado y los municipios, deberán presentarse con los vehículos, armamento y demás equipo otorgados para la realización de su comisión, a efecto de saber su lugar de asignación. En caso que dichos servidores públicos no se presenten, la dependencia a la que pertenecen, iniciará los procesos administrativos de sanción correspondientes.
+
+El titular de la dependencia deberá solicitar los dictámenes correspondientes para que se liberen las órdenes de protección que por ley se deben de prestar.
+
+**Transitorio QUINTO.**
+
+Quien hubiera desempeñado los siguientes cargos, tendrá derecho a la asignación de elementos para su protección por el termino de ley, debiéndose emitir el dictamen técnico de conformidad al siguiente cuadro:
+
+Cargo Personal Vehículos asignado blindados por día
+
+Gobernador 18 2
+
+Secretario
+
+General de
+
+Gobierno 4 1
+
+Fiscal General 18 2
+
+Secretario de
+
+Seguridad Pública 10 2
+
+Fiscal Central 4 1
+
+Fiscales Regionales 4 1
+
+Fiscal de
+
+Readaptación
+
+Social 4 1
+
+Secretario de
+
+Movilidad y
+
+Transporte 2 1
+
+Presidente del
+
+Supremo Tribunal de Justicia 2 1
+
+**Transitorio SEXTO.**
+
+Quienes hayan desempeñado un cargo de los enunciados en el articulo que anteceden (sic) podrán solicitar la distribución de horarios del personal asignado o la disminución de este, pero no se le asignara mayor personal del señalado en el mismo.
+
+**Transitorio SEPTIMO.**
+
+Se derogan todas las disposiciones que se opongan al presente decreto.
+
+P.O. 26 DE FEBRERO DE 2019.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 27237/LXII/19 QUE ADICIONA EL ARTÍCULO 190 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio Único.**
+
+El presente decreto entra en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 21 DE MARZO DE 2019.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 27240/LXII/19 SE REFORMA EL ARTÍCULO 176 BIS Y 190 Y SE DEROGA EL 190-BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO; SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 401 Y REFORMA EL ARTÍCULO 788 DEL CÓDIGO CIVIL DEL ESTADO DE JALISCO; SE REFORMAN LOS ARTÍCULOS 69, 70 Y 71 DE LA LEY DEL GOBIERNO Y LA ADMINISTRACIÓN PÚBLICA MUNICIPAL DEL ESTADO DE JALISCO; SE REFORMA EL ARTÍCULO 48 DE LA LEY DE RESPONSABILIDADES POLÍTICAS Y ADMINISTRATIVAS DEL ESTADO DE JALISCO; SE REFORMAN LOS ARTÍCULOS 55 Y 56 BIS DE LA LEY PARA LOS SERVIDORES PÚBLICOS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS, SE REFORMA EL ARTÍCULO 140 DE LA LEY DE EDUCACIÓN DEL ESTADO DE JALISCO; SE REFORMA LA DENOMINACIÓN DE LAS SECCIONES CUARTA Y DÉCIMA SÉPTIMA DEL CAPÍTULO IV DEL TÍTULO SEGUNDO Y LOS ARTÍCULOS 17, 28, 29, 57, 57 A Y 57 D Y ADICIONANDO EL ARTÍCULO 57 F, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL ESTADO DE JALISCO”.]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+
+**Transitorio SEGUNDO.**
+
+El Poder Ejecutivo del Estado y los ayuntamientos contarán con un plazo de 120 días naturales, contados a partir de la entrada en vigor de este decreto, para la implementación de las acciones derivadas de las disposiciones contenidas en las reformas del presente instrumento.
+
+P.O. 23 DE MARZO DE 2019.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 27249/LXII/19, MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 133, 154-B, 154-I, 188, 193, 207, 213 Y 259 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio Primero.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+**Transitorio Segundo.**
+
+Los delitos cometidos antes de la entrada en vigor de la presente reforma, se perseguirán, juzgarán y resolverán conforme a lo dispuesto por dichos artículos hasta antes del inicio de la vigencia de la presente reforma.
+
+P.O. 9 DE ABRIL DE 2019.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 27263/LXII/19 QUE REFORMA LOS ARTÍCULOS 305, 306, 308 Y CREA LOS ARTÍCULOS 306 BIS Y 306 TER DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor a los ciento ochenta días siguientes de su publicación en el periódico oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+Los ayuntamientos del Estado de Jalisco que operen, subroguen o autoricen Centros de Matanza y Servicio Municipal de Rastros, contarán con un plazo de 180 días a partir de la publicación del presente decreto, para realizar las previsiones administrativas, sanitarias, presupuestales y la capacitación de recursos humanos, necesarias para garantizar mejores prácticas y el debido cumplimiento de las normas en materia de sacrificio de animales para abasto.
+
+**Transitorio TERCERO.**
+
+Los ayuntamientos que operen, subroguen o autoricen Centros de Matanza y Servicio Municipal de Rastros, contarán con un plazo de un año a partir de la publicación del presente decreto, para realizar adecuaciones materiales, y las administrativas, sanitarias, presupuestales, y de capacitación de recursos humanos a que hace referencia el artículo anterior.
+
+**Transitorio CUARTO.**
+
+Los ayuntamientos deberán vigilar que los Centros de Matanza que autoricen, cumplan con las normas en materia de sacrificio de animales para abasto y las disposiciones reglamentarias, previo a la entrada en vigor de este decreto.
+
+**Transitorio QUINTO.**
+
+El Gobierno del Estado, a través de sus dependencias o entidades, deberá llevar a cabo la supervisión de las condiciones de los rastros respecto de las actividades y cumplimiento de las normas de la materia.
+
+P.O. 27 DE ABRIL DE 2019.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 27253/LXII/19 QUE REFORMA LOS ARTÍCULOS 290, 292, 295 Y 296 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO; 33, 116, 121, 124, 125, 126, 127, 130, 146 Y 153, SE CAMBIA EL NOMBRE AL TÍTULO SEXTO Y A SU CAPÍTULO II Y SE ADICIONAN LOS ARTÍCULOS 131 BIS Y 148 BIS DE LA LEY ESTATAL DEL EQUILIBRIO ECOLÓGICO Y LA PROTECCIÓN AL AMBIENTE; LA FRACCIÓN VI DEL ARTÍCULO 88 DE LA LEY DE GESTIÓN INTEGRAL DE LOS RESIDUOS DEL ESTADO DE JALISCO; FRACCIONES IV Y XXI DEL ARTÍCULO 102, EL ARTÍCULO 103 Y 104 Y PRIMER PÁRRAFO DEL ARTÍCULO 105 DE LA LEY DEL AGUA DEL ESTADO DE JALISCO Y SUS MUNICIPIOS".]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+Los delitos cometidos antes de la entrada en vigor de la presente reforma, se perseguirán, juzgarán y resolverán conforme a lo dispuesto por dichos artículos hasta antes del inicio de la vigencia de la presente reforma.
+
+P.O. 11 DE MAYO DE 2019.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 27265/LXII/19, QUE ADICIONA AL ARTÍCULO 21 LA FRACCIÓN X, RECORRIÉNDOSE EN SU ORDEN LAS SUBSECUENTES, ADICIONA LA FRACCIÓN VI AL ARTÍCULO 54 Y REFORMA EL ARTÍCULO 144, TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO; REFORMA LA FRACCIÓN IV DEL ARTÍCULO 52 Y EL ARTÍCULO 117 DE LA LEY DE COMPRAS GUBERNAMENTALES, ENAJENACIONES Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS; ASÍMISMO SE ADICIONAN LAS FRACCIONES XXVIII Y XXIX DEL NUMERAL 4, DEL ARTÍCULO 11 DE LA LEY ORGÁNICA DE LA FISCALÍA DEL ESTADO DE JALISCO, Y SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 56 DE LA LEY DE RESPONSABILIDADES POLÍTICAS Y ADMINISTRATIVAS DEL ESTADO DE JALISCO”.]*
+
+**Transitorio Único.**
+
+El presente decreto entra en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco''.
+
+P.O. 11 DE JULIO DE 2019.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 27295/LXII/19 MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 145, 146, 147, 148, 150, 151, 152, 153 Y 154 DEL TÍTULO SÉPTIMO "DE LOS DELITOS POR HECHOS DE CORRUPCIÓN", SE DEROGA EL ARTÍCULO 149, SE ADICIONAN LAS FRACCIONES VI DEL ARTÍCULO 145, V DEL ARTÍCULO 146; RECORRIÉNDOSE EN AMBOS CASOS LAS FRACCIONES SUBSECUENTES, LA FRACCIÓN II, AL ARTÍCULO 147 Y LA FRACCIÓN II DEL ARTÍCULO 148, LA FRACCIÓN IX DEL NUMERAL 1, ASÍ COMO EL NUMERAL 2 DEL ARTÍCULO 152 Y LA FRACCIÓN VII AL ARTÍCULO 154-I, SE MODIFICA LA DENOMINACIÓN DEL TÍTULO SÉPTIMO BIS DENOMINÁNDOLO "DE LOS DELITOS COMETIDOS POR SERVIDORES PÚBLICOS O PARTICULARES CONTRA LA INTEGRIDAD FÍSICA Y MENTAL DE LAS PERSONAS" DONDE SE INTEGRAN LOS DELITOS DE DESAPARICIÓN FORZADA DE PERSONAS, REFORMANDO LOS ARTÍCULOS 154-A, 154-B, 154-C, Y EL DELITO DE TORTURA, ARTÍCULOS 154-H, 154-I, 154-J; SE DEROGAN LOS ARTÍCULOS 154-L Y 154-M DEL CAPÍTULO XII, Y SE MODIFICA EL ACTUAL TÍTULO SÉPTIMO BIS PARA PASAR A SER EL TÍTULO SÉPTIMO TER DENOMINADO "DELITOS COMETIDOS POR PARTICULARES EN CONTRA DE LA ADMINISTRACIÓN DE JUSTICIA Y EN OTROS RAMOS DEL PODER PÚBLICO", TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio Único.**
+
+El presente decreto entra en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco''.
+
+P.O. 24 DE OCTUBRE DE 2019.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 27385/LXII/19 QUE REFORMA EL ARTÍCULO 176 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO, LOS ARTÍCULOS 2° FRACCIÓN XI, 40 Y SE ADICIONA UN CAPÍTULO VII AL TÍTULO TERCERO, DENOMINADO "DE LOS PROTOCOLOS DE ACTUACIÓN PARA LA PREVENCIÓN, ATENCIÓN, SANCIÓN Y ERRADICACIÓN DE VIOLENCIA CONTRA LAS MUJERES, NIÑAS Y DE GÉNERO" CON LOS ARTÍCULOS 61, 62, 63 Y 64 TODAS (SIC) LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL ESTADO DE JALISCO".]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+Las dependencias y entidades obligadas por la presente ley a crear los protocolos contarán con un plazo de 180 días a partir de la publicación del presente decreto, para la elaboración y publicación de los mismos.
+
+P.O. 28 DE DICIEMBRE DE 2019.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 27779/LXII/19 MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 219 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 2 DE ABRIL DE 2020.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 27852/LXII/20 MEDIANTE EL CUAL SE REFORMAN LAS FRACCIONES XVIII Y XIX Y ADICIONA LA FRACCIÓN XX DEL ARTÍCULO 5° DE LA LEY ORGÁNICA DEL INSTITUTO JALISCIENSE DE CIENCIAS FORENSES, DR. JESÚS MARIO RIVAS SOUZA; LAS FRACCIONES VII Y XIII, Y ADICIONAN LAS FRACCIONES XIV Y XV AL ARTÍCULO 32 DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE JALISCO Y REFORMAN LOS ARTÍCULOS 30 Y 30 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO SE REFORMA FRACCIÓN V DEL ARTÍCULO 26 Y FRACCIÓN III INCISO A NUMERAL 10 DEL ARTÍCULO 40 DE LA LEY DE INGRESOS DEL ESTADO DE JALISCO PARA EL EJERCICIO FISCAL 2020”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+
+P.O. 24 DE ABRIL DE 2020.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 27901/LXII/20 QUE REFORMA LOS ARTÍCULOS 202 BIS Y 203, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 9 DE MAYO DE 2020.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 27882/LXII/20 MEDIANTE EL CUAL SE REFORMAN LOS ARTÍCULOS 241, 242, 242 B, 242 C Y 243, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco" con excepción de lo previsto en el artículo segundo transitorio del presente decreto.
+
+**Transitorio SEGUNDO.**
+
+La reforma al artículo 243 del Código Penal del Estado de Jalisco, entrará en vigor una vez que la Agencia de Sanidad, Inocuidad y Calidad Agroalimentaria de Jalisco emita las disposiciones normativas correspondientes en materia de trazabilidad.
+
+P.O. 6 DE AGOSTO DE 2020.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 27926/LXII/20 QUE REFORMA DIVERSOS ARTÍCULOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, DEL CÓDIGO PENAL Y DE LA LEY DE EVALUACIÓN Y SUPERVISIÓN DE MEDIDAS CAUTELARES Y SUSPENSIÓN CONDICIONAL DEL PROCESO, TODAS DEL ESTADO DE JALISCO, CON EL OBJETO DE ESTABLECER QUE EN LOS DELITOS QUE SEAN COMETIDOS POR CUESTIONES DE GÉNERO EN AGRAVIO DE MUJERES, LA ASISTENCIA A PROGRAMAS REEDUCATIVOS, INTEGRALES, ESPECIALIZADOS Y GRATUITOS, Y EL TRABAJO EN BENEFICIO DE LA COMUNIDAD, SERÁN OBLIGATORIOS PARA LAS PERSONAS AGRESORAS DE MUJERES”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 19 DE SEPTIEMBRE DE 2020.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 27958/LXII/20 QUE REFORMA Y ADICIONA LOS ARTÍCULOS 10, 28, 29, 34, 40, 41, 57 A Y 57 B, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, SE DEROGA EL ARTÍCULO 135 BIS Y SE ADICIONAN LOS ARTÍCULOS 176 BIS 1 Y 176 BIS 2, DEL CÓDIGO PENAL, AMBAS LEYES DEL ESTADO DE JALISCO, CON EL OBJETO DE PREVENIR, ATENDER, SANCIONAR Y ERRADICAR LA VIOLENCIA DIGITAL CONTRA LAS MUJERES, CONOCIDA COMO LEY OLIMPIA".]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+Se derogan las disposiciones que se opongan al presente decreto.
+
+**Transitorio TERCERO.**
+
+Las secretarías y las instituciones señaladas en el presente decreto contaran con un plazo no mayor a 90 días posteriores a la publicación del presente decreto para la creación e implementación de los programas, protocolos y políticas para la prevención, atención, sanción y erradicación de la violencia digital.
+
+P.O. 19 DE SEPTIEMBRE DE 2020.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 27971/LXII/20 QUE REFORMA DIVERSOS ARTÍCULOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO; DEL CÓDIGO CIVIL DEL ESTADO DE JALISCO; Y DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES EN EL ESTADO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 7 DE NOVIEMBRE DE 2020.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 27991/LXII/20 QUE REFORMA LOS ARTÍCULOS 142-A, 142-M, 142-Ñ Y 175 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+(F. DE E., P.O. 15 DE ABRIL DE 2021)
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente al de su publicación en el periódico oficial "El Estado de Jalisco ".
+
+P.O. 7 DE NOVIEMBRE DE 2020.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 27992/LXII/20 QUE REFORMA LOS ARTÍCULOS 62, 129, 154, Y 219 SE ADICIONAN LOS ARTÍCULOS 176-BIS 1 Y 224 BIS; Y SE ADICIONAN EL CAPÍTULO V "DEL APROVECHAMIENTO SEXUAL" DEL TÍTULO DÉCIMO PRIMERO Y EL CAPÍTULO VI BIS "INDUCCIÓN O AYUDA AL SUICIDIO FEMINICIDA" DEL TÍTULO DÉCIMO SEXTO TODOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 8 DE DICIEMBRE DE 2020.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 28263/LXII/20 QUE ADICIONA EL CAPÍTULO VII Y EL ARTÍCULO 176-BIS, 3, AL TÍTULO DÉCIMO PRIMERO DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+Se derogan las disposiciones que se opongan al presente decreto.
+
+P.O. 29 DE DICIEMBRE DE 2020.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 28121/LXII/20 QUE REFORMA LOS ARTÍCULOS 236 Y 236 BIS Y SE ADICIONA LA FRACCIÓN IX Y REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 234 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+
+P.O. 9 DE SEPTIEMBRE DE 2021.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 28438/LXII/21 QUE REFORMA Y ADICIONA DIVERSOS ARTÍCULOS DE LA LEY DEL SISTEMA ANTICORRUPCIÓN DEL ESTADO DE JALISCO, LA LEY DE FISCALIZACIÓN SUPERIOR Y RENDICIÓN DE CUENTAS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS, LA LEY DE COMPRAS GUBERNAMENTALES, ENAJENACIONES Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS, DE LA LEY DE OBRA PÚBLICA DEL ESTADO DE JALISCO Y SUS MUNICIPIOS, DE LA LEY DE COORDINACIÓN METROPOLITANA DEL ESTADO DE JALISCO, DE LA LEY ORGÁNICA DEL PODER LEGISLATIVO DEL ESTADO DE JALISCO, DE LA LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL ESTADO DE JALISCO Y SUS MUNICIPIOS, DE LA LEY ORGÁNICA DE LA FISCALÍA DEL ESTADO DE JALISCO, DE LA LEY DE RESPONSABILIDADES POLÍTICAS Y ADMINISTRATIVAS DE LOS SERVIDORES PÚBLICOS DEL ESTADO DE JALISCO, DE LA LEY DE GOBIERNO Y LA ADMINISTRACIÓN PÚBLICA MUNICIPAL DEL ESTADO DE JALISCO, DE LA LEY ESTATAL PARA LA IGUALDAD ENTRE HOMBRES Y MUJERES, DEL CÓDIGO URBANO PARA EL ESTADO DE JALISCO, DE LA LEY DE JUSTICIA ADMINISTRATIVA DEL ESTADO DE JALISCO, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO, DE LA LEY PARA LOS SERVIDORES PÚBLICOS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS, LA LEY ORGÁNICA DE LA UNIVERSIDAD DE GUADALAJARA EN MATERIA DEL SISTEMA ESTATAL PARA EL COMBATE A LA CORRUPCIÓN".]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+Se otorga un plazo de 365 días hábiles al poder ejecutivo para que realice todas las adecuaciones y armonizaciones en sus normativas reglamentarias de cada una de las entidades que se regulan por las legislaciones reformadas en el presente.
+
+**Transitorio TERCERO.**
+
+Conforme a lo establecido en el artículo 3.° fracción VII de la Constitución Política de los Estados Unidos Mexicanos, así como, al artículo 2.° De la Ley General de Educación Superior y respetando la autonomía de la Universidad de Guadalajara, se solicita a la Presidencia de la Mesa Directiva para que se gire comunicación institucional con el Rector General de la Universidad de Guadalajara, en su carácter de Presidente del Consejo General, para que realice la consulta previa, libre e informada a su comunidad universitaria, a los órganos de gobierno competentes de la universidad o institución de educación superior y envíe la respuesta explícita de su máximo órgano de gobierno colegiado, a fin de poder anexar dicha respuesta al presente dictamen, el presente dictamen será votado en la sesión que sea agendado dentro de los plazos y términos que corresponden en su (sic) la Ley Orgánica del Poder Legislativo.
+
+P.O. 9 DE ABRIL DE 2022.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 28768/LXIII/22 QUE ADICIONA EL ARTÍCULO 202 TER DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor a partir del siguiente día de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 28 DE ABRIL DE 2022.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO NÚMERO 28760/LXIII/22 DEL CONGRESO DEL ESTADO QUE REFORMA EL ARTÍCULO 289 Y SE ADICIONA EL ARTÍCULO 289 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación el periódico oficial "El Estado de Jalisco".
+
+P.O. 16 DE JULIO DE 2022.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 28798/LXIII/22 QUE REFORMA LOS ARTÍCULOS 142-M, 142-O Y 175; Y DEROGA EL ARTÍCULO 182 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DEL ESTADO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 10 DE SEPTIEMBRE DE 2022.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 28810/LXIII/22 QUE REFORMA EL ARTÍCULO 242 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+
+P.O. 10 DE SEPTIEMBRE DE 2022.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 28811/LXIII/22 QUE REFORMAN LOS ARTÍCULOS 142-N, 176-TER Y 211 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 19 DE OCTUBRE DE 2022.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 28855/LXIII/22 QUE ABROGA LA LEY DE MOVILIDAD, SEGURIDAD VIAL Y TRANSPORTE DEL ESTADO DE JALISCO, EXPIDE LA LEY DE MOVILIDAD, SEGURIDAD VIAL Y TRANSPORTE DEL ESTADO DE JALISCO; SE REFORMAN LOS ARTÍCULOS 125, 173, 175, 176-BIS, 1., (sic) 232-BIS Y EL ARTÍCULO 259 Y ADICIONA EL ARTÍCULO 125-BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+Se abroga la Ley de Movilidad y Transporte del Estado de Jalisco, contenida en el decreto número 24451/LX/13, publicada en el periódico oficial "El Estado de Jalisco" el 10 de agosto de 2013, Sección II, y sus subsecuentes reformas y adiciones.
+
+**Transitorio TERCERO.**
+
+Las solicitudes, recursos y demás trámites que, hasta antes de la entrada en vigor del presente decreto hayan sido iniciados ante la Secretaría, Secretaría de Seguridad, ante la Secretaría de Movilidad o Secretaría de Vialidad y Transporte, se seguirán sustanciando y resolverán de conformidad con la Ley abrogada aplicable en el momento que se iniciaron.
+
+**Transitorio CUARTO.**
+
+El Ejecutivo del Estado, en el término de ciento ochenta días hábiles, contados a partir de la entrada en vigor del presente decreto, emitirán las disposiciones reglamentarias, así como en el plazo de hasta ciento ochenta días hábiles posteriores a la emisión del Reglamento de la Ley de Movilidad, Seguridad Vial y Transporte para la emisión de las normas técnicas necesarias para su debida implementación y cumplimiento.
+
+**Transitorio QUINTO.**
+
+En un plazo no mayor a sesenta días naturales contados a partir de la entrada en vigor del presente decreto, deberá integrarse el Sistema Estatal de Movilidad y Seguridad Vial, mismo que deberá emitir los lineamientos para su organización y operación, así como la Estrategia Estatal de Movilidad y Seguridad Vial en un plazo no mayor a ciento ochenta días naturales contados a partir de su integración.
+
+**Transitorio SEXTO.**
+
+Las actuales personas conductoras u operadoras del servicio de transporte público en todos sus modos, deberán renovar su licencia de conducir, una vez que haya expirado su vigencia, apegándose a lo establecido en el presente decreto, así como las disposiciones reglamentarias y normativas aplicables, así mismo atendiendo a los requerimientos sobre perspectiva de género, seguridad vial, accesibilidad universal, que minimicen los riesgos para las personas usuarias y conductoras del servicio y fomenten el inhibir conductas de acoso, discriminación o transgresión a los derechos humanos.
+
+**Transitorio SÉPTIMO.**
+
+En contra de las resoluciones y de los acuerdos administrativos que se tomen al amparo de cualquiera de los articules transitorios del presente decreto, al ser consideradas de orden público e interés general por salvaguardar el derecho humano a la movilidad previsto en el párrafo décimo séptimo del artículo 4 de la Constitución Política de los Estados Unidos Mexicanos, no procederá la suspensión.
+
+**Transitorio OCTAVO.**
+
+En un plazo no mayor a noventa días naturales posteriores a la entrada en vigor del presente decreto se integrará el Comité Técnico Tarifario.
+
+**Transitorio NOVENO.**
+
+La implementación de la fórmula de indexación de la tarifa se aplicará a partir del segundo semestre de 2024.
+
+**Transitorio DÉCIMO.**
+
+El Fondo de Apoyo para las Personas Usuarias de transporte público tendrá por objeto resarcir los incrementos en el costo de operación y funcionamiento de servicio de transporte público colectivo, a fin de no reflejar y repercutir en las personas usuarias un incremento en la tarifa de transporte público, por lo que se constituirá a partir del ejercicio fiscal del 2023, y le serán asignados los recursos que establezca el presupuesto de egresos en cada ejercicio fiscal.
+
+**Transitorio DÉCIMO PRIMERO.**
+
+El Sistema de Información Territorial y Urbano del Estado de Jalisco se conformará una vez que se emitan los lineamientos del Sistema Estatal de Movilidad y Seguridad Vial, así como las disposiciones legales y reglamentarias en la materia, atendiendo lo dispuesto en la Ley General de Movilidad y Seguridad Vial y en el presente decreto; lo anterior a efecto de elaborar los estudios, diagnósticos, intervenciones, acciones afirmativas y ajustes razonables, para dar seguimiento y evaluación de las políticas e intervenciones dirigidas a mejorar las condiciones de la movilidad y la seguridad vial con perspectiva interseccional y de derechos humanos, en los términos de la legislación y normatividad aplicable.
+
+**Transitorio DÉCIMO SEGUNDO.**
+
+De conformidad con el artículo Quinto Transitorio de la Ley General de Movilidad y Seguridad Vial, el Poder Ejecutivo y los municipios del Estado de Jalisco deberán integrar los registros, indicadores y bases de datos en materia de movilidad y seguridad vial como parte del Sistema de Información Territorial y Urbano.
+
+**Transitorio DÉCIMO TERCERO.**
+
+A partir de la entrada en vigor del presente decreto, las personas que cuenten con autorización, permiso o concesión para prestar el servicio de transporte público, deberán migrar sus vehículos afectos al servicio de acuerdo a lo que establezca la norma general de carácter técnico aplicable y las disposiciones previstas en la Ley aprobada en el presente decreto, así como en los reglamentos aplicables.
+
+**Transitorio DÉCIMO CUARTO.**
+
+A partir de la entrada en vigor del presente decreto, las Empresas de Redes de Transporte, personas prestadoras de servicio de transporte de personas pasajeras bajo demanda mediante aplicaciones móviles, así como los concesionarios de taxis, deberán adecuar sus vehículos afectos al servicio de acuerdo a lo que establezca la norma general de carácter técnico aplicable conforme las disposiciones previstas en la Ley que se expide en el presente decreto, así como en los reglamentos en la materia.
+
+**Transitorio DÉCIMO QUINTO.**
+
+El Ejecutivo del Estado, los municipios y las instancias metropolitanas establecidas en el presente decreto, deberán en el ámbito de sus respectivas competencias, implementar las acciones necesarias para asegurar el cumplimiento de las disposiciones legales y reglamentarias previstas en la Ley General de Movilidad y Seguridad Vial, en la presente Ley y sus reglamentos.
+
+**Transitorio DÉCIMO SEXTO.**
+
+El Ejecutivo del Estado, en un plazo no mayor a ciento ochenta días hábiles, realizará las acciones tendientes para la suscripción de los instrumentos jurídicos en la implementación de los mecanismos para la liberación de las vialidades por parte de los involucrados en siniestros de tránsito en los supuestos establecidos en el presente decreto, lo anterior en acuerdo con las Aseguradoras y las Secretarías competentes.
+
+La reforma prevista en el artículo 147 del Artículo Primero del presente Decreto, será aplicable hasta que las Secretarías competentes celebren los instrumentos jurídicos y los convenios necesarios para que la liberación de las vialidades se efectúe por parte de los involucrados, lo anterior en los términos previstos en el párrafo que antecede.
+
+**Transitorio DÉCIMO SÉPTIMO.**
+
+Las autoridades competentes deberán incorporar en un plazo de ciento ochenta días hábiles, a partir de la entrada en vigor de la presente Ley, el Plan de Movilidad Escolar mismo que será validado por la Secretaría previa convocatoria y participación por parte de las instituciones académicas, centros educativos y universidades tanto públicas como privadas.
+
+**Transitorio DÉCIMO OCTAVO.**
+
+Los ayuntamientos deberán expedir o modificar sus reglamentos en la materia en un plazo no mayor de trescientos sesenta y cinco días naturales, a partir de la vigencia del presente decreto, plazo en el cual deberán aplicar los que tengan vigente a la fecha de entrada en vigor de este decreto.
+
+**Transitorio DÉCIMO NOVENO.**
+
+Se derogan las disposiciones que se opongan al presente decreto.
+
+**Transitorio VIGÉSIMO.**
+
+Los procedimientos jurisdiccionales por los delitos previstos en las disposiciones del Código Penal para el Estado Libre y Soberano de Jalisco que se reforman mediante el presente decreto, o se encuentren en trámite a la fecha de entrada en vigor del presente decreto, seguirán bajo la competencia de los mismos, en atención a las disposiciones jurídicas y administrativas que hubieran estado vigentes al momento de su inicio.
+
+**Transitorio VIGÉSIMO.**
+
+PRIMERO. Las personas que actualmente cuentan con concesiones, permisos o autorizaciones del servicio público de transporte en cualquiera de las modalidades, conservarán sus derechos que se encuentren vigentes y hayan sido adquiridos legalmente conforme a la Ley de Movilidad y Transporte que se abroga mediante este decreto, pudiendo permanecer prestando el servicio que tienen autorizado por el periodo que se otorgó, sujetándose a la normatividad establecida.
+
+**Transitorio VIGÉSIMO.**
+
+SEGUNDO. La autoridad competente, en un plazo no mayor a 180 días hábiles, contados a partir de la emisión de la norma técnica respectiva, deberá efectuar un censo de los vehículos afectos al transporte comunitario que actualmente prestan el servicio, considerando los vehículos motorizados de menor escala, con la finalidad de conformar un padrón de este modo de transporte, los cuales deben ser regulados en la norma técnica; otorgando en la convocatoria respectiva el derecho de preferencia como prestadores del servicio de transporte comunitario privilegiando a quienes utilicen tecnología sustentable.
+
+**Transitorio VIGESIMO.**
+
+TERCERO. En un plazo no mayor a ciento ochenta días hábiles, contados a partir de la entrada en vigor del presente decreto, en el Artículo Primero del presente decreto, el Ejecutivo del Estado, el Instituto de Planeación y Gestión del Desarrollo del Área Metropolitana de Guadalajara, así como el Consejo Ciudadano Metropolitano, en el ámbito de sus respectivas atribuciones, deberán establecer las bases de participación de los observatorios ciudadanos en materia de movilidad, seguridad vial y transporte, lo anterior de conformidad con la legislación aplicable en la materia.
+
+P.O. 8 DE NOVIEMBRE DE 2022.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 28823/LXIII/22 (SIC) QUE SE DEROGA EL ARTÍCULO 134 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 12 DE NOVIEMBRE DE 2022.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 28844/LXIII/22 DEL CONGRESO DEL ESTADO QUE REFORMA LOS ARTÍCULOS 236 Y 236 BIS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 25 DE MARZO DE 2023.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 29166/LXIII/23 SE ADICIONAN DIVERSOS PÁRRAFOS Y FRACCIONES A LOS ARTÍCULOS 10, 30 Y 41, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, MODIFICA LAS FRACCIONES XVII Y XVIII, Y SE ADICIONA LA XIX, AL ARTÍCULO 27, Y EL CAPÍTULO II BIS, AL TÍTULO DÉCIMO SEXTO Y EL ARTÍCULO 212 BIS AL CÓDIGO PENAL AMBOS ORDENAMIENTOS DEL ESTADO DE JALISCO, CON EL OBJETO DE RECONOCER Y SANCIONAR LA VIOLENCIA FÍSICA PRODUCTO DE LAS LESIONES CON ÁCIDO, SUSTANCIAS QUÍMICAS O CORROSIVAS, CÁUSTICAS O IRRITANTES, TÓXICAS O INFLAMABLES, EN CONTRA DE LAS MUJERES Y NIÑAS E IMPLEMENTAR PROTOCOLOS DE ACTUACIÓN, ASÍ COMO REGULAR LA VENTA DE LAS MISMAS”.]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+
+**Transitorio SEGUNDO.**
+
+Los ayuntamientos en coordinación con la Secretaría de Salud Jalisco y la Secretaría de Igualdad Sustantiva entre Mujeres y Hombres, deberán realizar acciones tendientes a informar y prevenir los ataques contra niñas y mujeres con ácido, sustancias químicas, corrosivas, cáusticas, irritantes, tóxicas o inflamables o cualquier otra sustancia.
+
+P.O. 3 DE JUNIO DE 2023.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 29181/LXIII/23 QUE REFORMA LOS ARTÍCULOS 113 Y 117 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 29 DE JULIO DE 2023.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 29227/LXIII/23 QUE REFORMA Y ADICIONA DIVERSOS ARTÍCULOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
+
+P.O. 11 DE ENERO DE 2024.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 29509/LXIII/23 DEL CONGRESO DEL ESTADO QUE ADICIONA EL ARTÍCULO 234 BIS AL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+
+P.O. 9 DE MARZO DE 2024.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 29534/LXIII/24 DEL CONGRESO DEL ESTADO MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 189 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor el día siguiente a su publicación en el Periódico Oficial “El Estado de Jalisco”.
+
+P.O. 9 DE MARZO DE 2024.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 29535/LXIII/24 DEL CONGRESO DEL ESTADO MEDIANTE EL CUAL SE REFORMA EL ARTÍCULO 92 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 25 DE JUNIO DE 2024.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 29545/LXIII/24 DEL CONGRESO DEL ESTADO QUE REFORMA Y ADICIONA DIVERSOS ARTÍCULOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, CÓDIGO PENAL, CÓDIGO CIVIL, TODAS LAS LEYES DEL ESTADO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 8 DE OCTUBRE DE 2024.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 29572/LXIII/24 DEL CONGRESO DEL ESTADO QUE DEROGA, REFORMA Y ADICIONA DIVERSOS ARTÍCULOS DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 12 DE OCTUBRE DE 2024.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 29576/LXIII/24 DEL CONGRESO DEL ESTADO QUE SE (SIC) REFORMA LOS ARTÍCULOS 305 Y 306 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 25 DE NOVIEMBRE DE 2025.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 29869/LXIV/25 DEL CONGRESO DEL ESTADO, QUE REFORMA EL ARTÍCULO 92 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 7 DE MARZO DE 2026.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 30134/LXIV /26 DEL CONGRESO DEL ESTADO, QUE REFORMA EL ARTÍCULO 142, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO, SE REFORMA EL ARTÍCULO 10 DE LA LEY ORGÁNICA DE LA AGENCIA ESTATAL DE ENTRETENIMIENTO DE JALISCO, Y SE REFORMA EL ARTÍCULO 10 DE LA LEY DE EDUCACIÓN DEL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco"
+
+P.O. 25 DE MAYO DE 2026.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 30151/LXIV/26 DEL CONGRESO DEL ESTADO QUE REFORMA EL ARTÍCULO 10 DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL ESTADO DE JALISCO; REFORMA EL ARTÍCULO 455 QUÁTER DEL CÓDIGO CIVIL DEL ESTADO DE JALISCO; Y CREA EL CAPÍTULO I BIS, DE LA VIOLENCIA VICARIA, EN EL TÍTULO DÉCIMO SEGUNDO, DELITOS CONTRA EL ORDEN DE LA FAMILIA, SE REFORMAN LOS ARTÍCULOS 176-TER 1 Y 176-TER 2 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DEL ESTADO DE JALISCO".]*
+
+**Transitorio PRIMERO.**
+
+Publíquese el presente Decreto en el Periódico Oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación.
+
+**Transitorio TERCERO.**
+
+Se derogan todas aquellas disposiciones que se opongan al presente decreto.
+
+P.O. 2 DE JUNIO DE 2026.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 30163/LXIV/26 DEL CONGRESO DEL ESTADO QUE REFORMAN LOS ARTÍCULOS 29 Y 232 BIS, DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco"
+
+P.O. 18 DE JUNIO DE 2026.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 30178/LXIV /26 DEL CONGRESO DEL ESTADO QUE REFORMA EL ARTÍCULO 176-BIS. 3. DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO”.]*
+
+**Transitorio ÚNICO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco"
+
+P.O. 18 DE JUNIO DE 2026.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 30194/LXIV/26 DEL CONGRESO DEL ESTADO QUE REFORMA EL ARTÍCULO 34 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 20 DE AGOSTO DE 2026.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 30149/LXIV/26 DEL CONGRESO DEL ESTADO QUE REFORMAN LOS ARTÍCULOS 190 Y 192 Y SE ADICIONAN LOS ARTÍCULOS 192 BIS, 192 TER Y 192 QUATER DE LA LEY DE SALUD DEL ESTADO DE JALISCO Y EL ARTÍCULO 170 TER DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+TRANSITORIO ÚNICO (SIC)
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 27 DE AGOSTO DE 2026.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 30145/LXIV /26 DEL CONGRESO DEL ESTADO QUE REFORMA LOS ARTÍCULOS 54 Y 144 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO, ASÍ COMO EL ARTÍCULO 117 DE LA LEY DE COMPRAS GUBERNAMENTALES, ENAJENACIONES Y CONTRATACIÓN DE SERVICIOS DEL ESTADO DE JALISCO Y SUS MUNICIPIOS".]*
+
+**Transitorio ÚNICO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco"
+
+P.O. 8 DE SEPTIEMBRE DE 2026.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 30123/LXIV/25 DEL CONGRESO DEL ESTADO QUE REFORMA DIVERSAS DISPOSICIONES DEL ESTADO DE JALISCO DE CONFORMIDAD CON LA LEY GENERAL PARA PREVENIR, INVESTIGAR Y SANCIONAR LOS DELITOS EN MATERIA DE EXTORSIÓN, REGLAMENTARIA DE LA FRACCIÓN XXI DEL ARTÍCULO 73 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS”.]*
+
+**Transitorio PRIMERO.**
+
+El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+**Transitorio SEGUNDO.**
+
+Los procedimientos penales en materia de extorsión previstos en los artículos derogados 189 y 189 Bis del Código Penal para el Estado Libre y Soberano de Jalisco, iniciados antes de la entrada en vigor del presente Decreto, seguirán tramitándose hasta su conclusión conforme a las disposiciones aplicables antes de la vigencia de este decreto.
+
+P.O. 29 DE OCTUBRE DE 2026.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 30239/LXIV/26 DEL CONGRESO DEL ESTADO QUE REFORMA EL ARTÍCULO 305 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO".]*
+
+**Transitorio ÚNICO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
+
+P.O. 30 DE OCTUBRE DE 2026.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 30243/LXIV /26 DEL CONGRESO DEL ESTADO QUE ADICIONA UN ARTÍCULO 157 BIS; SE REFORMA EL ARTÍCULO 170 Y SE DEROGA EL ARTÍCULO 170 TER DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE JALISCO Y SE ADICIONA EL NUMERAL 2 DEL ARTÍCULO 44; SE DEROGA EL NUMERAL 3 DEL ARTÍCULO 190; SE REFORMA EL 2 DEL ARTÍCULO 192 Y SE DEROGAN LOS ARTÍCULOS 192 BIS; 192 TER Y 192 QUATER DE LA LEY DE SALUD DEL ESTADO DE JALISCO”.]*
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".

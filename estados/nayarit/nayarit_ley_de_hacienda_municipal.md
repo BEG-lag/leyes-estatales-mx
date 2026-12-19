@@ -1,0 +1,1179 @@
+---
+title: Ley de Hacienda Municipal del Estado de Nayarit
+abbreviation: Ley de Hacienda Municipal de Nayarit
+slug: nayarit_ley_de_hacienda_municipal
+kind: ley
+jurisdiction: Nayarit
+published: '1983-12-28'
+last_reform: '2022-10-07'
+articles: 80
+source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=11037&tPub=1
+publisher: Suprema Corte de Justicia de la Nación
+captured: '2026-12-09'
+---
+
+# Ley de Hacienda Municipal del Estado de Nayarit
+
+### Título PRIMERO · DISPOSICIONES GENERALES
+
+#### Capítulo PRIMERO · DISPOSICIONES DIVERSAS
+
+###### Artículo 1o.
+
+La Hacienda Pública de los Municipios del Estado, para cumplir con los gastos y demás obligaciones de su organización, administración y prestación de servicios públicos, percibirán en cada ejercicio fiscal los ingresos que establezcan las leyes Fiscales aplicables.
+
+###### Artículo 2o.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
+Son leyes fiscales del municipio:
+
+La presente Ley de Hacienda;
+
+Las leyes de Ingresos.
+
+Las que autoricen ingresos extraordinarios;
+
+Las que organicen los servicios administrativos necesarios para la recaudación, distribución y control de los ingresos y egresos.
+
+(DEROGADA, P.O. 15 DE DICIEMBRE DE 2007)
+
+###### Artículo 3o.
+
+La presente Ley establece las características generales que tendrán los ingresos del Municipio, tales como objeto, sujeto y sus obligaciones, base y exenciones.
+
+###### Artículo 4.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
+Las leyes de ingresos municipales establecerán anualmente las tasas, cuotas o tarifas aplicables a los impuestos, contribuciones de mejoras, derechos, productos y aprovechamientos y que deban recaudarse. Asimismo, incorporarán los montos estimados que por concepto de participaciones y aprovechamientos, vayan a recibir los ayuntamientos del estado y la federación.
+
+*ADICIONADO, P.O. 7 DE OCTUBRE DE 2022*
+
+Las cuotas y tarifas referidas en las leyes de ingresos municipales, deberán expresarse tomando como base la Unidad de Medida y Actualización (UMA) vigente, de conformidad a lo dispuesto por el apartado B del artículo 26 de la Constitución Política de los Estados Unidos Mexicanos; por lo tanto, las iniciativas de ley de ingresos que presenten los Ayuntamientos deberán tomar a la Unidad de Medida y Actualización como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en su respectiva ley de ingresos.
+
+*ADICIONADO, P.O. 7 DE OCTUBRE DE 2022*
+
+Las obligaciones y supuestos denominados en Unidad de Medida y Actualización se considerarán de monto determinado y se solventarán entregando su equivalente en moneda nacional. Al efecto, deberá multiplicarse el monto de la obligación o supuesto, expresado en las citadas unidades, por el valor de dicha unidad a la fecha correspondiente.
+
+###### Artículo 5.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
+Par (sic) efectos de esta ley se atenderán las siguientes clasificaciones y definiciones:
+
+A. Las contribuciones municipales se clasifican en impuestos, contribuciones de mejoras y derechos, las que se definen de la siguiente manera:
+
+Impuestos son las contribuciones establecidas en ley que deben pagar las personas físicas y morales que se encuentran en la situación jurídica o de hecho prevista por la misma y que sean distintas de las señaladas en las fracciones II y III de este artículo.
+
+Contribuciones de mejoras son las establecidas en ley a cargo de las personas físicas y morales que se beneficien de manera directa por obras públicas.
+
+Derechos son las contribuciones establecidas en Ley por el uso o aprovechamiento de los bienes del dominio público municipal, así como por recibir servicios que presta el municipio en sus funciones de derecho público. También son derechos las contribuciones a cargo de los organismos públicos descentralizados por prestar servicios exclusivos del municipio.
+
+Los recargos, las sanciones, los gastos de ejecución y en su caso las indemnizaciones son accesorios de las contribuciones y participan de la naturaleza de éstas.
+
+B. Se entiende por aprovechamientos los ingresos que percibe el municipio por funciones de derecho público distintos de las contribuciones, de los ingresos derivados de financiamientos y de los que obtengan los organismos descentralizados y las empresas de participación municipal.
+
+Los recargos, las sanciones, los gastos de ejecución y la indemnización que se apliquen en relación con aprovechamientos, son accesorios de éstos y participan de su naturaleza.
+
+C. Son productos las contraprestaciones por los servicios que preste el municipio en sus funciones de derecho privado, así como por el uso, aprovechamiento o enajenación de bienes del dominio privado.
+
+D. Son créditos fiscales los que tenga derecho a percibir el municipio o sus organismos descentralizados que provengan de contribuciones, de aprovechamientos o de sus accesorios, incluyendo los que deriven de responsabilidades que el municipio tenga derecho a exigir de sus servidores públicos o de los particulares, así como aquellos a los que las leyes les den ese carácter y el municipio tenga derecho a percibir por cuenta ajena.
+
+###### Artículo 6o.
+
+*REFORMADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+La administración y recaudación de los ingresos municipales señalados en el artículo anterior serán de la competencia de la Tesorería Municipal que podrá ser auxiliada en la administración y recaudación por otras dependencias oficiales, conforme a las disposiciones de las leyes fiscales vigentes, así como de las direcciones de los organismos públicos descentralizados de carácter municipal encargados de la prestación de servicios públicos de competencia exclusiva del municipio.
+
+###### Artículo 7o.
+
+*REFORMADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+Las declaraciones o avisos que haya obligación de presentar conforme a las disposiciones fiscales se harán en las formas aprobadas por la tesorería municipal o por las unidades administrativas de los organismos descentralizados. Para hacer efectivo el cobro de las contribuciones municipales, las tesorerías y las direcciones de los organismos públicos descentralizados de carácter municipal podrán ejercer la facultad económica-coactiva rigiéndose para el efecto por las disposiciones que establece la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
+
+###### Artículo 8o.
+
+La ignorancia de las disposiciones fiscales no excusa su cumplimiento.
+
+###### Artículo 9º.
+
+*REFORMADO, P. O. 29 DE JUNIO DE 1991*
+
+El impuesto sobre la Adquisición de Bienes Inmuebles se causa con la tasa del 8% sobre la base gravable que señala la Ley de Hacienda Municipal, de la cual se deducirá la cantidad equivalente a cinco veces el salario mínimo general anual vigente en el Estado en la fecha de la operación, siempre que se trate de vivienda. En los demás casos, se deducirá la cantidad equivalente a cuatro veces el salario mínimo general anual.
+
+###### Artículo 10.
+
+La interpretación que haga la legislatura o la Diputación permanente, en caso de duda, será obligatoria en el orden administrativo, para todos los Municipios del Estado, a los que deberán hacerla conocer en los términos que proceda.
+
+###### Artículo 11.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
+Contra las resoluciones dictadas en materia fiscal por las autoridades municipales sólo procederá la interposición de los medios de impugnación que establece la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
+
+###### Artículo 12.
+
+Los Reglamentos, Circulares, Acuerdos y demás disposiciones administrativos, en ningún caso podrán contravenir esta Ley.
+
+#### Capítulo SEGUNDO · DE LAS AUTORIDADES FISCALES
+
+###### Artículo 13.
+
+*REFORMADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+Son Autoridades Fiscales en los Municipios del Estado, las siguientes:
+
+El Ayuntamiento;
+
+El Presidente Municipal;
+
+El Tesorero Municipal, y
+
+Los directores de los organismos públicos descentralizados de carácter municipal encargados de la prestación de servicios públicos de competencia exclusiva municipal.
+
+###### Artículo 14.
+
+*REFORMADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+La liquidación, recaudación y cobro de los ingresos municipales, estarán a cargo de los ayuntamientos, quienes los efectuarán por conducto de sus respectivas tesorerías, bajo la vigilancia de los presidentes municipales con sujeción a la Constitución Política del Estado, a las disposiciones de esta ley, las leyes de Ingresos Municipales, la Ley Municipal para el Estado y la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
+
+En el caso de los ingresos por concepto de derechos relativos a los servicios de agua potable, drenaje, alcantarillado y disposición de aguas residuales, su liquidación, recaudación y cobro, estará a cargo de los ayuntamientos o de sus organismos públicos descentralizados, quienes los efectuarán por conducto de sus respectivos directores, bajo la vigilancia de sus juntas de gobierno, con sujeción, además de las disposiciones legales referidas en el párrafo anterior, a la Ley de Agua Potable y Alcantarillado del Estado de Nayarit.
+
+### Título SEGUNDO · DE LOS IMPUESTOS
+
+#### Capítulo PRIMERO · DEL IMPUESTO PREDIAL
+
+##### Sección PRIMERA · DEL OBJETO DEL IMPUESTO
+
+###### Artículo 15.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
+Es objeto de este impuesto:
+
+La propiedad de predios urbanos, suburbanos y rústicos;
+
+La propiedad en condominio y la copropiedad;
+
+La propiedad ejidal en los términos de la legislación agraria federal;
+
+Cuando se derive del usufructo;
+
+La propiedad de predios donde se ubiquen plantas de beneficio y establecimientos metalúrgicos, en los términos de la legislación federal sobre la Materia;
+
+La posesión de predios urbanos y rústicos, en los siguientes casos:
+
+Cuando no exista propietario;
+
+Cuando se derive de cualquier tipo de contrato, certificado o título;
+
+Cuando por causas ajenas a la voluntad de los propietarios, éstos no se encuentren en posesión de los inmuebles;
+
+Cuando sean propiedad de la Federación, del Estado o alguno de sus municipios, y se den en explotación por cualquier título, a personas distintas de las antes citadas;
+
+Las construcciones ubicadas en fundos legales y en zonas de urbanización de los ejidos; y,
+
+La pequeña propiedad.
+
+###### Artículo 16.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+No es objeto del impuesto predial la propiedad o posesión de predios que corresponden a la Federación, al Estado o los Municipios siempre que sean explotados directamente por ellos.
+
+##### Sección SEGUNDA · DE LOS SUJETOS DEL IMPUESTO
+
+###### Artículo 17.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
+Son sujetos de este impuesto:
+
+Los propietarios de predios urbanos y rústicos, los ejidatarios, los pequeños propietarios y los propietarios de plantas de beneficio y establecimientos metalúrgicos;
+
+Los poseedores de predios urbanos y rústicos en el caso de la fracción VI del artículo 15;
+
+Los fideicomitentes mientras sean poseedores del predio objeto del fideicomiso, los fideicomisarios que estén en posesión del predio; aun cuando todavía no se les trasmita la propiedad en cumplimiento del fideicomiso y los usufructuarios;
+
+Los usufructuarios;
+
+Los poseedores o propietarios de construcciones ubicadas en fundas legales y en zonas de urbanización de los ejidos;
+
+El titular de los derechos agrarios sobre la propiedad ejidal o comunal de conformidad con la ley agraria;
+
+Los responsables solidarios, en los siguientes casos:
+
+Los propietarios de predios que bajo cualquier tipo de contrato, título o certificado, hubieren transmitido su posesión;
+
+Los Notarios Públicos y funcionarios municipales que autoricen indebidamente algún trámite, mediante el cual se adquiera, transmita, modifique o extinga el dominio o la posesión de bienes objeto de este impuesto, sin que esté al corriente en el pago del mismo;
+
+Las instituciones fiduciarias;
+
+Los copropietarios y los condóminos;
+
+El nudo propietario;
+
+El representante legal de asociaciones, sociedades y comunidades respecto de los predios que por cualquier título posean;
+
+El Comisariado Ejidal.
+
+##### Sección TERCERA · DE LA BASE DEL IMPUESTO
+
+###### Artículo 18.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Servirá de base para el pago de este impuesto:
+
+El valor catastral del predio o en su defecto.
+
+El valor en que aparezcan registrados.
+
+El valor de la maquinaria y equipo en caso de plantas de beneficio y establecimientos metalúrgicos.
+
+(DEROGADA, P. O. 26 DE DICIEMBRE DE 1992)
+
+###### Artículo 19.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 1992*
+
+En el caso de la Fracción II del Artículo anterior la autoridad competente determinará el valor equivalente, tomando en consideración los documentos de propiedad o posesión que, durante los meses de enero y febrero deberán presentar ante la autoridad competente, los sujetos afectos a este gravamen. El valor así determinado surtirá efecto de valor catastral.
+
+###### Artículo 20.
+
+*REFORMADO PRIMER PARRAFO, P.O. 15 DE DICIEMBRE DE 2007*
+
+Tratándose de terrenos destinados a cementerios privados, el impuesto se causará sobre la superficie que no hubiese sido entregada para dedicarse a sepulturas. A este efecto durante el mes de enero de cada año, los sujetos del impuesto manifestarán a la tesorería municipal, las superficies que hubieren entregado para sepulturas en año anterior, con objeto de que esta dependencia determine la cuota del impuesto que habrá de pagarse en el año en que se haga la declaración y efectúe los ajustes que procedan respecto de lo pagado de más en el año anterior.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+En los casos de construcciones destinadas especialmente a cementerios con el sistema de gaveta superpuesta el impuesto predial se causará de acuerdo con las siguientes bases:
+
+1\. La autoridad competente, hará el avalúo catastral incluyendo la tierra y todas las construcciones.
+
+2\. En el primer año el impuesto se causará sobre la base del avalúo catastral.
+
+3\. A partir del segundo año, el importe del avalúo catastral incluyendo la tierra y todas las construcciones se reducirá en proporción al número de gavetas vendidas en el año inmediato anterior y la tasa del impuesto se aplicará sobre ese valor ajustado. Al efecto durante el mes de Enero de cada año el propietario notificará a la Tesorería Municipal el número de gavetas vendidas en el año anterior.
+
+4\. A partir de la fecha en que queden vendidas todas las gavetas dejará de causarse el impuesto predial respecto de la tierra y construcciones que pasen en propiedad del Municipio según las concesiones respectivas.
+
+5\. Cuando el propietario aumente el precio de venta de las gavetas sobre los precios iniciales, la autoridad competente, hará la revaluación correspondiente del inmueble aunque no haya transcurrido los tres años a que se refiere el artículo 21 de esta ley.
+
+##### Sección CUARTA · DEL VALOR CATASTRAL
+
+###### Artículo 21.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Para determinar el valor catastral de cada predio, se aplicará los valores unitarios para el terreno y para los diferentes tipos de construcción que al efecto elabore la autoridad competente. Este valor se fijará por lo menos cada tres años.
+
+Para la actualización de los valores catastrales de predios ya valuados que no hayan sufrido modificaciones no se requerirá valuación de los peritos o de la autoridad competente pues bastará aplicar los nuevos valores unitarios que menciona el párrafo anterior.
+
+###### Artículo 22.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+El valor catastral podrá ser modificado antes de que transcurran tres años cuando ocurra alguna de las siguientes causas que puedan originar una revaluación o actualización del mismo.
+
+Cuando en el predio se realicen construcciones o reconstrucciones, o ampliaciones de las construcciones ya existentes.
+
+Cuando en el predio, directa o indirectamente opere un cambio físico de urbanización que afecte notoriamente su valor.
+
+Cuando parte o totalidad del predio sea objeto de traslado de dominio.
+
+Cuando se obtengan elementos de catastración técnica sobre el predio y el avalúo existente haya sido únicamente con la información del manifiesto para propiedades urbanas.
+
+Cuando los predios se fusionen o se subdividan o sea motivo de fraccionamiento.
+
+Cuando por la ejecución de obras públicas o privadas se modifique el valor de la propiedad raíz tanto en los predios directamente afectados como en su zona de influencia, determinada ésta por la autoridad competente.
+
+Cuando en las fincas urbanas o rústicas, en construcción o reedificación haya transcurrido un año de la iniciación de la construcción o reedificación sin haberse terminado.
+
+Cuando se haya cancelado una exención del impuesto predial o concesión de subsidio.
+
+Cuando las construcciones de un predio sean demolidas o hubieren quedado en ruinas parcial o totalmente por el transcurso del tiempo o por siniestro.
+
+Las causas de modificación de la base del impuesto que se señalan en las fracciones I a IX del presente artículo deberán ser notificadas por el contribuyente o por el responsable solidario a la Tesorería Municipal, dentro de los quince días siguientes contados a partir de la fecha en que se haya producido la causa.
+
+###### Artículo 23.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 1992*
+
+En el caso de la Fracción III del Artículo anterior, la modificación se hará tomando como base el valor que resulte más alto entre el de operación, el del avalúo bancario y el avalúo catastral. En caso de las otras fracciones las modificaciones se llevarán a cabo en los términos del Artículo 19 de ésta Ley.
+
+###### Artículo 24.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Las autoridades que aprueben fraccionamientos, construcciones, reconstrucciones, ampliaciones, demoliciones o afectaciones de inmuebles, estarán obligadas a dar aviso correspondiente a la Tesorería Municipal durante el plazo de quince días a partir de la fecha de su aprobación.
+
+###### Artículo 25.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Las autoridades judiciales y administrativas al proceder al remate de inmuebles, recabarán de la Tesorería Municipal un informe sobre la responsabilidad Fiscal que afecte a dichos bienes hasta la fecha de subasta.
+
+Si de tal informe apareciere algún crédito fiscal insoluto, la autoridad retendrá del producto del remate la cantidad suficiente para cubrirlo, remitiéndola inmediatamente a la Tesorería Municipal para que ésta extienda el recibo correspondiente que será entregado al adquirente del inmueble.
+
+###### Artículo 26.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Los Notarios Públicos para autorizar en forma definitiva escrituras en que se haga constar contratos, convenios o resoluciones judiciales o administrativas, cuyo objeto sean inmuebles ubicados en el Estado, deberán exigir constancia expedida por la Tesorería Municipal que están al corriente en el pago de este impuesto, o de que no se causa.
+
+###### Artículo 27.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Las notificaciones a los valores que sirvan de base surtirán sus efectos fiscales a partir del bimestre siguiente a aquel en que se notifiquen debidamente, con excepción de los provenientes por transmisiones de dominio o de promesa de venta, que surtirán sus efectos a partir del siguiente bimestre al de la fecha de su autorización notarial o de su otorgamiento cuando conste en documento privado.
+
+###### Artículo 28.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Las valuaciones catastrales se practicarán por peritos que deberán ser Arquitectos, Ingenieros, o pasantes de estas profesiones.
+
+La autoridad competente, ordenará por escrito las valuaciones catastrales y acreditará la personalidad de los peritos correspondientes por medio de credenciales oficiales.
+
+###### Artículo 29.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Los peritos valuadores formularán sus valuaciones catastrales en dictámenes debidamente fundados y motivados, para cuyo efecto utilizarán las formas oficiales que apruebe la Tesorería Municipal.
+
+###### Artículo 30.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Los propietarios y poseedores a título de dueño de inmuebles que hubiesen permanecido ocultos a los registros catastrales, estarán obligados a manifestarlos a la Tesorería Municipal, así como cualquier excedencia en relación con los ya registrados.
+
+###### Artículo 31.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+La autoridad competente deberá asignar los valores catastrales a los inmuebles que no lo tuviesen en la forma y términos que se establezcan en las leyes respectivas.
+
+###### Artículo 32.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Los propietarios poseedores, inquilinos y cualquier otra persona encargada de un inmueble estarán obligados a proporcionar a la Tesorería Municipal los datos, documentos e informes que se soliciten, así como permitir el acceso al interior de los mismos para la identificación de los predios.
+
+##### Sección QUINTA · TASA DEL IMPUESTO
+
+###### Artículo 33.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+El impuesto predial se causará y pagará de acuerdo con las tasas, tarifas y bases que señalen las leyes de ingresos de los Municipios del Estado.
+
+##### Sección SEXTA · DEL PAGO DEL IMPUESTO Y OBLIGACIONES
+
+###### Artículo 34.
+
+Los contribuyentes y responsables solidarios del pago de este impuesto, según sea el caso tendrán las obligaciones siguientes:
+
+Presentar avisos, documentos, declaraciones que señalen la Ley de Catastro, así como las que le soliciten las autoridades fiscales para la determinación del impuesto.
+
+II). Pagar el impuesto a su cargo en la oficina recaudadora que corresponda a la ubicación de los predios por bimestres, durante los primeros quince días de los meses de enero, marzo, mayo, julio, septiembre y noviembre.
+
+*NOTA: EL 2 DE FEBRERO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 82/2022, DECLARÓ LA INVALIDEZ DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO SEGUNDO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 7 DE FEBRERO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SÓLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+
+*REFORMADO, P.O. 11 DE MARZO DE 2022*
+
+EL PAGO PODRÁ HACERSE POR ANUALIDAD ANTICIPADA DURANTE LOS PRIMEROS DOS MESES, CASO EN EL QUE LOS CONTRIBUYENTES PAGARÁN EL IMPUESTO PREDIAL APLICANDO A LA TARIFA QUE LES CORRESPONDA EL SIGUIENTE FACTOR:
+
+SI EL PAGO SE REALIZA EN EL MES DE ENERO EL 0.85.
+
+SI EL PAGO SE REALIZA EN EL MES DE FEBRERO EL 0.90.
+
+*NOTA: EL 2 DE FEBRERO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 82/2022, DECLARÓ LA INVALIDEZ DEL DECRETO POR EL QUE SE ADICIONA EL PÁRRAFO TERCERO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 7 DE FEBRERO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SÓLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+
+*ADICIONADO, P.O. 11 DE MARZO DE 2022*
+
+TRATÁNDOSE DE CONTRIBUYENTES ADULTOS MAYORES A PARTIR DE LOS 60 AÑOS DE EDAD, JUBILADOS, PENSIONADOS Y PERSONAS CON DISCAPACIDAD, PAGARÁN EL IMPUESTO PREDIAL APLICÁNDOLE A LA TARIFA DE PAGO QUE LES CORRESPONDA, EL FACTOR DEL 0.50 EXCLUSIVAMENTE DURANTE LOS MESES DE ENERO Y FEBRERO. ESTA PRERROGATIVA SE APLICARÁ ÚNICAMENTE A UN INMUEBLE, SIEMPRE QUE SE TRATE DE LA CASA HABITACIÓN DEL CONTRIBUYENTE.
+
+*NOTA: EL 2 DE FEBRERO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 82/2022, DECLARÓ LA INVALIDEZ DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO CUARTO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 7 DE FEBRERO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SÓLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+
+*REFORMADO, P.O. 11 DE MARZO DE 2022*
+
+EL PAGO POR ANUALIDAD ANTICIPADA DEL IMPUESTO PREDIAL NO IMPIDE EL COBRO DE DIFERENCIAS QUE DETERMINE LA TESORERÍA MUNICIPAL POR CAMBIO DE LAS BASES GRAVABLES O ALTERACIÓN DE LA CUOTA DEL MISMO.
+
+*NOTA: EL 2 DE FEBRERO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 82/2022, DECLARÓ LA INVALIDEZ DEL DECRETO POR EL QUE SE DEROGA EL PÁRRAFO QUINTO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 7 DE FEBRERO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SÓLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+
+*DEROGADO QUINTO PÁRRAFO, P.O. 11 DE MARZO DE 2022*
+
+*ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
+
+Los contribuyentes que cuenten con predio con certificado de edificio sustentable conforme a la Ley de Agua Potable y Alcantarillado del Estado de Nayarit, les será otorgado durante un ejercicio fiscal, una bonificación del quince por ciento, para lo cual los interesados deberán solicitar este derecho ante la Tesorería Municipal.
+
+(DEROGADA, P.O. 26 DE DICIEMBRE DE 1992)
+
+##### Sección SEPTIMA · DEFINICIONES.
+
+###### Artículo 35.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Para los efectos de este impuesto, se tomarán en cuenta las definiciones que sobre las diversas clases de predios y construcciones se señalan en los siguientes artículos.
+
+###### Artículo 36.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Se denominarán Predios Urbanos:
+
+Las casa, los edificios, y demás construcciones existentes dentro del perímetro o fundo legal de las poblaciones, aun en el caso de que se dediquen en todo o en partes a un cultivo agrícola, quedando comprendidas las construcciones que se destinen a casa habitación aún cuando se encuentren fuera del perímetro o fundo legal.
+
+Los solares o sitios para edificar con construcciones o sin ellas estén o no cercados que se encuentren situados dentro del perímetro o fundo legal de las poblaciones.
+
+Los edificios dedicados en las fincas rústicas o fábricas o cualesquiera otros establecimientos industriales que no sean los destinados a la transformación de los frutos de las mismas fincas.
+
+###### Artículo 37.
+
+*REFORMADO, P.O.21 DE DICIEMBRE DE 1991*
+
+SE DENOMINA PREDIO RUSTICO
+
+*REFORMADA, P.O. 26 DE DICIEMBRE DE 1992*
+
+Todas las propiedades rurales ubicadas fuera del perímetro o fundo legal de las poblaciones, tales como haciendas, ranchos, granjas, parcelas, huertas, montes y demás predios, con o sin habitaciones, dedicadas o adecuadas para la explotación agropecuaria.
+
+Los ejidos y comunidades cualesquiera que sea el estado de la posesión, ya sea que se disfruten en común o individualmente por parcelas.
+
+La pequeña propiedad creada a virtud de la ley relativa.
+
+###### Artículo 38.
+
+*REFORMADO, P.O. 21 DE DICIEMBRE DE 1991*
+
+Otras definiciones para efectos de este impuesto son las siguientes:
+
+Predio urbano edificado es el que tenga construcciones permanentes.
+
+Predio urbano no edificado, el que no tenga construcciones o si teniéndolas son provisionales.
+
+Construcciones permanentes las que tienen carácter definitivo y las posibilidades de usarse u ocuparse constantemente.
+
+Construcciones provisionales las que revelan un uso transitorio: en los casos de duda: la autoridad competente, determinará si las construcciones son o no provisionales.
+
+Valor catastral es el que fije a cada predio la autoridad competente.
+
+###### Artículo 39.
+
+Los recibos de pago que expida la Tesorería Municipal, tratándose de impuesto predial sólo tendrán efecto en relación con este impuesto.
+
+#### Capítulo SEGUNDO · IMPUESTO SOBRE ADQUISICION DE BIENES INMUEBLES
+
+##### Sección PRIMERA · OBJETO, SUJETO TASA, Y BASES PARA LA DETERMINACION DEL IMPUESTO
+
+###### Artículo 40.
+
+*REFORMADO, P. O. 29 DE JUNIO DE 1991*
+
+Están obligadas al pago del Impuesto sobre adquisición de Inmuebles establecido en este Capítulo, las personas físicas o morales que adquieran inmuebles que consistan en el suelo y las construcciones adheridas a él, ubicados en el Estado de Nayarit; así como los derechos relacionados con los mismos, a que este Capítulo se refiere. "El impuesto se causará aplicando la tasa del 2% al valor del inmueble y conforme lo establezcan las leyes de Ingresos de los Municipios".
+
+*DEROGADO SEGUNDO PARRAFO, P.O. 4 DE JULIO DE 2007*
+
+###### Artículo 41.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
+No se pagará este impuesto en las adquisiciones de bienes de dominio público de la Federación, de los Estados o Municipios, salvo que tales bienes sean utilizados por entidades paraestatales o por particulares bajo cualquier título, para fines administrativos o propósitos distintos a los de su objeto público.
+
+###### Artículo 42.
+
+Para los efectos de este capítulo, se entiende por adquisición la que se derive de:
+
+*REFORMADA, P. O. 29 DE JUNIO DE 1991*
+
+Todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades, a excepción de las que realicen al constituir la copropiedad o la sociedad conyugal, siempre que sean inmuebles propiedad de los copropietarios o de los cónyuges
+
+La compraventa en la que el vendedor se reserve la propiedad, aún cuando la transferencia de ésta opere con posterioridad.
+
+La promesa de adquirir, cuando se pacte que el futuro comprador entrará en posesión de los bienes o que el futuro vendedor recibirá el precio de la venta o parte de él, entes de que celebre el contrato prometido.
+
+La cesión de derechos del comprador o del futuro comprador en los casos de las fracciones II y III que anteceden, respectivamente.
+
+Fusión de Sociedades.
+
+La dación en pago y la liquidación, reducción de capital, pago en especie de remanentes, utilidades a dividendos de asociaciones a sociedades civiles o mercantiles.
+
+Constitución de usufructo, transmisión de éste o de la nuda propiedad, así como la extinción del usufructo temporal.
+
+Prescripción positiva.
+
+La cesión de derechos del heredero o legatario, cuando entre los bienes de la sucesión haya inmuebles, en la parte relativa y en proporción a éstos.
+
+Enajenación a través del fideicomiso, en los términos del Código Fiscal de la Federación.
+
+El arrendamiento financiero, en los términos del Código Fiscal de la Federación.
+
+En las permutas se considerarán que se efectúan dos adquisiciones.
+
+###### Artículo 43.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
+El valor del inmueble que se considerará para los efectos del artículo 40 será el que resulte más alto entre el valor de operación o precio pactado, o el avalúo comercial; o el avalúo que formula la autoridad catastral.
+
+Los avalúos comerciales que se practiquen para efectos del cálculo de este impuesto deberán llevarse a cabo por instituciones de crédito, el Instituto de Administración de Bienes Nacionales, por Corredor Público o personas que cuenten con cédula profesional de valuadores expedida por la Secretaría de Educación Pública registrados ante el Ayuntamiento y tendrán vigencia durante seis meses contados a partir de la fecha en que se efectúen.
+
+En caso de adquisición de inmuebles por donación o sucesión entre cónyuges o parientes en línea recta ascendente o descendente, o constitución, adquisición o extinción del usufructo o de la nuda propiedad; la base gravable determinada de conformidad a lo dispuesto por el primer párrafo de este artículo se reducirá en un 50%
+
+###### Artículo 44.
+
+*REFORMADO PRIMER PARRAFO, P.O. 4 DE JULIO DE 2007*
+
+El pago del impuesto deberá hacerse dentro del mes siguiente a aquel en que se actualice cualquiera de los supuestos que a continuación se señalan y su entero deberá ocurrir en las oficinas que para tal efecto constituya el ayuntamiento.
+
+Cuando se constituya o adquiera el usufructo o la nuda propiedad. En el caso de usufructo temporal, cuando se extinga.
+
+A la adjudicación de los bienes de la sucesión a los tres años de la muerte del autor de la misma, si transcurrido dicho plazo no se hubiera llevado a cabo la adjudicación, así como al cederse los derechos hereditarios o al enajenarse bienes por la sucesión. En estos dos últimos casos el impuesto correspondiente a la adquisición por causa de muerte, se causará en el momento en que se realice la cesión o la enajenación, inmediatamente del que se cause por el cesionario o por el adquirente.
+
+Tratándose de adquisiciones efectuadas a través de fideicomiso, cuando se realicen los supuestos de enajenación en los términos del Código Fiscal de la Federación.
+
+Al protocolizarse o inscribirse el reconocimiento judicial de la prescripción positiva.
+
+En los contratos de compra - venta con reserva de dominio y de arrendamiento financiero, cuando se celebre el contrato respectivo.
+
+En la promesa de adquirir se presumirá celebrada el contrato prometido cuando venza el plazo fijado en el contrato respectivo, y en ese momento será exigible el impuesto correspondiente, salvo que se pruebe con instrumento público, que el futuro adquirente cedió sus derechos.
+
+*REFORMADA, P.O. 4 DE JULIO DE 2007*
+
+En los casos no previstos en las fracciones anteriores, cuando los actos de que se trate se eleven a escritura pública o se inscriban en (sic) registro público para poder surtir efectos ante terceros en los términos del derecho civil; y si no están sujetos a esta formalidad, al adquirirse el dominio conforme a las leyes.
+
+###### Artículo 45.
+
+En las adquisiciones que se hagan constar en Escritura pública los Notarios, Jueces, corredores y demás fedatarios que por disposición legal tengan funciones notariales, calcularán el impuesto bajo su responsabilidad, lo hará constar en la escritura y lo enterarán mediante declaración en la oficina autorizada que corresponda a su domicilio. En los demás casos los contribuyentes pagarán el impuesto mediante declaración ante le oficina autorizada que corresponda a su domicilio fiscal. Se presentará declaración por todas las adquisiciones aún cuando no haya impuesto a enterar.
+
+Los Fedatarios no estarán obligados a enterar el impuesto cuando se consignen en Escrituras Públicas operaciones por las que ya se hubiera pagado el impuesto y acompañen a su declaración copia de aquélla con la que se efectúo dicho pago.
+
+El enajenante responde solidariamente del impuesto que debe pagar el adquirente.
+
+Cuando por el evalúo practicado, ordenado o tomado en consideración por la autoridad competente, resulte liquidación de diferencias de impuesto, los Fedatarios no serán responsables solidarios por las mismas.
+
+###### Artículo 46.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2022*
+
+Para efectuar la deducción a que se refieren las Leyes de Ingresos de los Municipios del Estado, se aplicará el valor diario de la Unidad de Medida y Actualización correspondiente al año calendario en que se realice la adquisición en los términos del artículo 44 de esta ley.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2022*
+
+En los casos que se señalan a continuación la deducción se aplicará conforme el valor diario de la Unidad de Medida y Actualización correspondiente al año de calendario en que se celebre el contrato, aun cuando el pago del impuesto deba hacerse cuando se realice cualquiera de los supuestos a que se refiere el artículo 44 de esta Ley:
+
+*REFORMADA, P.O. 7 DE OCTUBRE DE 2022*
+
+La promesa de adquirir en los términos de la fracción III del artículo 42 de esta Ley, y
+
+El arrendamiento financiero.
+
+###### Artículo 47.
+
+La deducción a que se refieren las Leyes de Ingresos de los Municipios se realizarán conforme a lo siguiente:
+
+Se considerarán como un sólo inmueble, los bienes que sean o resulten colindantes, adquiridos por la misma persona en un período de 24 meses. De la suma de los precios o valores de los predios únicamente se tendrá derecho a hacer una sola vez la deducción, la que se calculará al momento en que se realice la primera adquisición. El adquirente deberá manifestar, bajo protesta de decir verdad, al fedatario ante quién se formalice toda adquisición, si el predio objeto de la operación colinda con otro que hubiere adquirido con anterioridad, para que ajuste el monto de la deducción y pagará en su caso, las diferencias de impuesto que corresponda.
+
+Lo dispuesto en esa fracción no es aplicable a las adquisiciones por causa de muerte.
+
+Cuando se adquiera parte de la propiedad de los derechos de un inmueble, a que se refiere el artículo 40 de esta Ley, la deducción se hará en la proporción que corresponda a dicha parte.
+
+Tratándose de usufructo o de la nula propiedad, únicamente se tendrá derecho al 50 % de la deducción por cada una de ellos.
+
+No se considerarán departamentos habitacionales los que, por sus características originales, se destinen a servicios domésticos, porterías o guarda de vehículos aún cuando se utilicen para otros fines.
+
+##### Sección SEGUNDA · DECLARACION Y PAGO DEL IMPUESTO
+
+###### Artículo 48.
+
+El pago del impuesto sobre adquisición de Inmuebles se hará en la oficina recaudadora de la jurisdicción del contribuyente dentro del plazo que señala el artículo 44 mediante la presentación de una declaración en las formas aprobadas por la Tesorería Municipal, las cuales deberán contener los datos suficientes para identificar la operación gravada así como los demás elementos necesarios para su control administrativo.
+
+###### Artículo 49.
+
+En los contratos celebrados en la República pero fuera del Estado de Nayarit, con relación a inmuebles ubicados en el territorio de éste, causará el impuesto a que este capítulo se refiere conforme a las disposiciones del mismo exceptuando lo relativo al plazo para el pago que, será de noventa días hábiles contados a partir de la fecha del contrato.
+
+Cuando la traslación de dominio se opere por virtud de Resoluciones de autoridades de la República, pero fuera del Estado de Nayarit, el pago se hará dentro del plazo que señale el párrafo anterior, contando a partir de la fecha en que haya causado ejecutoria la resolución respectiva.
+
+##### Sección TERCERA · DISPOSICIONES GENERALES
+
+###### Artículo 50.
+
+En los testimonios que los Notarios públicos expidan de escrituras relativas a actos o contratos traslativos de dominio deberán hacer constar el número del comprobante oficial del pago del impuesto a que se refiere este capítulo y en caso de estar exceptuados conforme a las disposiciones del artículo 41 deberán expresarlo así, señalando la causa de la exención y el fundamento legal de la misma.
+
+###### Artículo 51.
+
+El Registro Público de la Propiedad no inscribirá ningún acto, contrato o documento traslativo de dominio de bienes inmuebles mientras no le sea exhibido el comprobante del pago del impuesto que establece éste capítulo.
+
+###### Artículo 52.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
+Tratándose de las contribuciones a la propiedad inmobiliaria, el ayuntamiento, previo acuerdo de sus integrantes, queda facultad o para celebrar convenios con el gobierno del Estado, por cuanto el cobro, administración, control, vigilancia, ejecución y aplicación de sanciones; debiéndose sujetar a las disposiciones legales aplicables al efecto.
+
+###### Artículo 52 bis.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 23 DE MARZO DE 2005*
+
+Tratándose del derecho por servicios de vigilancia, inspección y control de la obra pública, el ayuntamiento o la entidad municipal, según sea el caso, retendrá a los contratistas que ejecuten la obra pública con recursos municipales, lo que corresponda de aplicar el cinco al millar del monto de cada una de las estimaciones pagadas.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2022*
+
+Los recursos recaudados por este concepto deberán destinarse a la fiscalización de las obras públicas realizadas por el ayuntamiento o entidad municipal de que se trate. El 50 % de dichos recursos serán aplicados directamente por el órgano de control interno del ente público, el resto, deberá enterarse a la Auditoría Superior del Estado de Nayarit, durante los primeros quince días del mes siguiente al que se recauden, para que dentro del ámbito de sus atribuciones, los destine al mismo fin.
+
+#### Capítulo TERCERO · ADICIONALES
+
+###### Artículo 53.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
+Es objeto de impuestos adicionales el pago de impuestos y derechos que establezcan las leyes de ingresos municipales.
+
+###### Artículo 54.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
+La base de los impuestos adicionales será el monto de la que se pague por concepto de impuestos y derechos.
+
+###### Artículo 55.
+
+Son sujetos de los impuestos adicionales los que lo sean de los impuestos y derechos.
+
+###### Artículo 56.
+
+Los impuestos adicionales se causarán y harán efectivos en el momento en que se paguen los impuestos y los derechos.
+
+##### Sección UNICA · PARA LA UNIVERSIDAD AUTONOMA DE NAYARIT
+
+###### Artículo 57.
+
+(DEROGADO, P.O. 15 DE DICIEMBRE DE 2007)
+
+### Título TERCERO · DE LOS DERECHOS
+
+#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+
+###### Artículo 58.
+
+Los derechos por la prestación de servicios públicos Municipales, se causarán en el momento en que el particular recibe la prestación del servicio o en el momento en que se provoque por parte del Municipio, el gasto que deba ser remunerado por aquél, salvo el caso que la disposición que fije el derecho señale cosa distinta.
+
+###### Artículo 59.
+
+La Dependencia, Funcionario a Empleado que preste el servicio por el cuál se paguen los derechos, precederá a la prestación del mismo, al presentar el interesado el recibo que acredite su pago ante la Tesorería Municipal respectiva. Ningún otro comprobante justificará el pago correspondiente.
+
+###### Artículo 60.
+
+El Funcionario o empleado público que contravenga lo dispuesto anteriormente, será responsable de su pago.
+
+###### Artículo 61.
+
+Los derechos se pagarán de conformidad con las tasas y cuotas que establezcan las Leyes de Ingreso Municipales y a falta de disposición expresa, la autoridad fiscal determinará su monto teniendo en cuenta el costo que para el Municipio tenga la prestación del servicio.
+
+#### Capítulo SEGUNDO · DE LOS DERECHOS DE AGUA POTABLE, DRENAJE, ALCANTARILLADO, TRATAMIENTO Y DISPOSICION DE AGUAS RESIDUALES
+
+###### Artículo 61 A.
+
+*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+Están obligados al pago de los derechos previstos en este capítulo, las personas físicas o morales que reciban cualquiera de los siguientes servicios:
+
+Suministro de agua potable;
+
+Suministro de agua en bloque proporcionada por autoridades municipales o sus descentralizadas a conjuntos urbanos y lotificaciones para condominio;
+
+Drenaje y alcantarillado;
+
+Autorización de derivaciones;
+
+Por el control para el establecimiento de los sistemas de agua potable y de alcantarillado en conjuntos urbanos y lotificaciones para condominio;
+
+Conexión de la toma para el suministro de agua en bloque proporcionada por autoridades municipales o sus descentralizadas;
+
+Recepción de los caudales de aguas residuales para su tratamiento o manejo ecológico;
+
+Instalación y/o reparación de aparatos medidores de consumo de agua;
+
+Dictamen de factibilidad de servicios para conjuntos urbanos, subdivisiones y lotificaciones para condominios;
+
+Reconexión o restablecimiento a los sistemas de agua potable;
+
+Conexión de agua y drenaje, y
+
+Otros conceptos que expresamente se consideren procedentes en la Ley de Ingresos del Municipio a propuesta del Ayuntamiento.
+
+La junta de gobierno del organismo público descentralizado de carácter municipal para la prestación de los servicios previstos en este capítulo, podrá acordar la realización de programas de estímulos por pagos anticipados y de apoyo a la regularización en el cumplimiento de obligaciones fiscales, mediante el otorgamiento de carácter general de subsidios de recargos y condonación de multas, previo acuerdo de cabildo, que será publicado en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+
+Los usuarios del servicio de agua potable, alcantarillado y saneamiento están obligados a realizar el pago de los derechos derivados de la prestación del servicio, cuando se encuentren asentados en áreas urbanizables, susceptibles de ser integradas a los centros de población.
+
+*ADICIONADO, P.O. 13 DE FEBRERO DE 2020*
+
+Las personas que cuenten con predio con certificado de edificio sustentable, en términos de la Ley de Agua Potable y Alcantarillado del Estado de Nayarit, se les otorgará por este, un descuento del cincuenta por ciento, en pago de derechos del presente artículo, siempre que el inmueble no esté obligado a contar con el citado certificado en términos de la Ley de Asentamientos Humanos y Desarrollo Urbano para el Estado de Nayarit.
+
+###### Artículo 61 B.
+
+*NOTA: EL 2 DE FEBRERO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 82/2022, DECLARÓ LA INVALIDEZ DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO PRIMERO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 7 DE FEBRERO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SÓLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. ADICIONADO], P.O. 11 DE MARZO DE 2022*
+
+LOS DERECHOS POR EL SUMINISTRO DE AGUA POTABLE, DRENAJE, ALCANTARILLADO Y SANEAMIENTO DE AGUA SE PAGARÁN MENSUAL O BIMESTRALMENTE DENTRO DE LOS PRIMEROS QUINCE DÍAS SIGUIENTES AL PERIODO QUE CORRESPONDA.
+
+*NOTA: EL 2 DE FEBRERO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 82/2022, DECLARÓ LA INVALIDEZ DEL DECRETO POR EL QUE SE ADICIONA EL PÁRRAFO SEGUNDO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 7 DE FEBRERO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SÓLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+
+*ADICIONADO, P.O. 11 DE MARZO DE 2022*
+
+EL PAGO PODRÁ HACERSE POR ANUALIDAD ANTICIPADA DURANTE EL MES DE DICIEMBRE DEL EJERCICIO FISCAL ANTERIOR, Y LOS MESES DE ENERO Y FEBRERO DEL EJERCICIO FISCAL DEL QUE SE TRATE EL PAGO, CASO EN EL QUE LOS CONTRIBUYENTES PAGARÁN EL DERECHO CORRESPONDIENTE APLICÁNDOLE EL FACTOR DEL 0.90.
+
+*NOTA: EL 2 DE FEBRERO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 82/2022, DECLARÓ LA INVALIDEZ DEL DECRETO POR EL QUE SE ADICIONA EL PÁRRAFO TERCERO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 7 DE FEBRERO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SÓLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+
+*ADICIONADO, P.O. 11 DE MARZO DE 2022*
+
+TRATÁNDOSE DE CONTRIBUYENTES ADULTOS MAYORES A PARTIR DE LOS 60 AÑOS DE EDAD, JUBILADOS, PENSIONADOS Y PERSONAS CON DISCAPACIDAD, PAGARÁN EL DERECHO CORRESPONDIENTE APLICÁNDOLE EL FACTOR DEL 0.50 EXCLUSIVAMENTE DURANTE EL MES DE DICIEMBRE ANTERIOR, Y LOS MESES DE ENERO Y FEBRERO DEL EJERCICIO FISCAL DEL QUE SE TRATE EL PAGO. EN EL CASO DE LOS CONTRIBUYENTES QUE TENGAN INSTALADO MEDIDOR EN SU DOMICILIO, EL PAGO ANUAL ANTICIPADO SE CALCULARÁ CON BASE EN EL CONSUMO PROMEDIO DEL ÚLTIMO AÑO, EL CUAL TENDRÁ EL CARÁCTER DE ANTICIPO A CUENTA DEL PAGO ANUAL. ESTA PRERROGATIVA SE APLICARÁ ÚNICAMENTE A UN INMUEBLE, SIEMPRE QUE SE TRATE DE LA CASA HABITACIÓN DEL CONTRIBUYENTE.
+
+*NOTA: EL 2 DE FEBRERO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 82/2022, DECLARÓ LA INVALIDEZ DEL DECRETO POR EL QUE SE ADICIONA EL PÁRRAFO CUARTO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 7 DE FEBRERO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SÓLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+
+*ADICIONADO, P.O. 11 DE MARZO DE 2022*
+
+EN CASO DE QUE EL CONSUMO REAL DEL EJERCICIO NO REBASE EL 10% DEL ESTIMADO ANUAL, DICHO ANTICIPO SE TOMARÁ COMO PAGO DEFINITIVO. CASO CONTRARIO SE LE COBRARÁ AL CONTRIBUYENTE LA DIFERENCIA CORRESPONDIENTE.
+
+*NOTA: EL 2 DE FEBRERO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 82/2022, DECLARÓ LA INVALIDEZ DEL DECRETO POR EL QUE SE ADICIONA EL PÁRRAFO QUINTO DE ESTE ARTÍCULO INDICADO CON MAYÚSCULAS, LA CUAL SURTIÓ EFECTOS EL 7 DE FEBRERO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SÓLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+
+*ADICIONADO [N. DE E. REFORMADO Y REUBICADO], P.O. 11 DE MARZO DE 2022*
+
+EL PAGO SE HARÁ A TRAVÉS DE LOS DISPOSITIVOS Y MODALIDADES QUE PARA TAL FIN ESTABLEZCAN LOS AYUNTAMIENTOS POR SÍ O POR CONDUCTO DE LOS ORGANISMOS OPERADORES DE AGUA DE QUE SE TRATE, O CON CARGO A TARJETA DE CRÉDITO OTORGADA POR INSTITUCIONES BANCARIAS, CONFORME A LAS TARIFAS Y EN EL PERIODO DE PAGO QUE SE ESTABLEZCA EN LAS LEYES DE INGRESOS DE CADA MUNICIPIO:
+
+*ADICIONADA, P.O. 10 DE DICIEMBRE DE 2011*
+
+Para uso doméstico:
+
+Con medidor, por metro cúbico.
+
+En caso de que el medidor se encuentre descompuesto, el usuario pagará los derechos de suministro de agua potable de conformidad al promedio de consumo de los tres últimos periodos inmediatos anteriores en que estuvo funcionando el aparato.
+
+Se considerarán como consumo de tipo mixto, aquellos casos en donde en un mismo inmueble con una sola toma de agua con y sin servicio medido, a la vez se abastezcan o suministren departamentos, despachos, oficinas y locales comerciales.
+
+El pago del consumo por servicio medido, se hará por cada uno de los usuarios conforme al uso del servicio y la tarifa aplicable, promediando el consumo total entre el número de usuarios beneficiados.
+
+Para consumo de agua en edificios de departamentos y vecindades que tengan para su servicio una sola toma de agua y medidor, la lectura del consumo del periodo que corresponda se promediará en cada caso entre el número de departamentos o viviendas registradas para cuantificar el consumo de cada una, aplicando el precio por metro cúbico de acuerdo a la tarifa vigente.
+
+La cuota mínima a pagar en el periodo que corresponda no será menor a un consumo de 15 metros cúbicos.
+
+Si no existe aparato medidor o se encuentra en desuso, se pagarán los derechos dentro de los primeros quince días siguientes al periodo que corresponda, conforme a las tarifas que se establezcan en las leyes de ingresos de cada municipio.
+
+Para consumo de agua en edificios de departamentos, vecindades y en cualquier tipo de conjunto urbano que tenga para su servicio una sola toma de agua sin medidor o que teniéndolo éste se encuentre en desuso y que cuenten con instalaciones hidráulicas para el servicio de agua potable para cada casa habitación, departamento o viviendas existentes, se pagará por cada una de ellas la tarifa por el periodo correspondiente, sin que en ningún caso el importe a pagar sea inferior a la cuota mínima que corresponda.
+
+En los edificios con consumo mixto, con una sola toma de agua sin medidor, el pago del consumo será por cuota fija de conformidad al uso del servicio y la tarifa aplicable.
+
+*ADICIONADA, P.O. 10 DE DICIEMBRE DE 2011*
+
+Para uso no doméstico:
+
+Con medidor, por metro cúbico.
+
+En caso de que el medidor se encuentre descompuesto, el usuario pagará los derechos de suministro de agua potable de conformidad al promedio de consumos de los tres últimos periodos inmediatos anteriores en que estuvo funcionando el aparato.
+
+La cuota mínima a pagar en el periodo que corresponda no será menor a un consumo de 15 metros cúbicos.
+
+Si no existe aparato medidor o se encuentra en desuso, se pagarán los derechos dentro de los primeros quince días siguientes al periodo que corresponda de acuerdo con las tarifas que se establezcan en las leyes de ingresos de cada municipio, considerando el diámetro de la toma.
+
+Para los efectos de estos derechos, se aplicará el 50 por ciento de la tarifa correspondiente, cuando se trate de núcleos de población de zonas rurales, que cuenten con sistemas locales de agua y que reporten una población menor a mil habitantes.
+
+Los propietarios o poseedores de los predios, giros o establecimientos que se surtan de agua por medio de las derivaciones que autorice el Ayuntamiento o el organismo descentralizado, deberán pagar el 50 por ciento de la cuota mensual o bimestral correspondiente al diámetro de la derivación, si la toma no tiene medidor.
+
+*ADICIONADA, P.O. 10 DE DICIEMBRE DE 2011*
+
+Por la reparación del aparato medidor del consumo de agua, se pagarán los siguientes derechos:
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2022*
+
+Para uso doméstico: 4.4 veces el valor diario de la Unidad de Medida y Actualización vigente, y
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2022*
+
+Para uso no doméstico: 8.9 veces el valor diario de la Unidad de Medida y Actualización vigente.
+
+No se pagarán los derechos previstos en esta fracción, durante el primer año, a partir de la instalación del aparato medidor, por una sola vez, salvo los casos en que dicho aparato haya sido deteriorado por causas imputables al usuario, en los que éste deberá cubrir el 100 por ciento del costo de la reparación del aparato.
+
+*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+En los casos en que el pago de los derechos a que se refiere este artículo se realice en base a consumos cuantificados a través del aparato medidor, mismo que será instalado por la autoridad municipal competente a costa del usuario, éste está obligado a reportar mediante los formatos oficiales al prestador de servicios que corresponda, los consumos de agua y efectuar su pago dentro de los primeros quince días siguientes al periodo que se esté reportando.
+
+###### Artículo 61 C.
+
+*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+Por el servicio de drenaje y alcantarillado se pagará cuando menos el 8 por ciento del monto determinado por el servicio de agua potable, de manera mensual o bimestral, según se determine en las leyes de ingresos municipales.
+
+Para los usuarios que se abastezcan de agua de fuente propia o distinta de la red municipal y que se hayan conectado a la red de drenaje municipal, pagarán la tarifa establecida en el párrafo anterior, respecto del importe de los derechos causados y declarados por el servicio de agua.
+
+Los usuarios que se abastezcan de agua mediante carros tanque, pagarán la tarifa prevista en el primer párrafo, respecto del importe pagado y declarado.
+
+###### Artículo 61 D.
+
+*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+Por el suministro de agua en bloque por parte de las autoridades municipales o sus organismos descentralizados a conjuntos urbanos y lotificaciones para condominio en el periodo comprendido desde la construcción hasta la entrega de las obras al municipio, se pagarán mensual o bimestralmente los derechos desde el momento en que reciba el servicio y que quede debidamente establecido en los convenios que al efecto se celebren con la autoridad fiscal competente, de acuerdo a las tarifas que se establezcan en las leyes de ingresos de cada municipio.
+
+Por lo anterior, la autoridad fiscal correspondiente instalará un aparato medidor electrónico de consumo a costa del desarrollador para determinar el volumen del suministro de agua en bloque y éste estará obligado a reportar mediante los formatos oficiales los consumos y a efectuar su pago dentro de los primeros quince días siguientes al periodo que se esté reportando, o bien realizarlo de conformidad con las modalidades señaladas en el artículo anterior.
+
+###### Artículo 61 E.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2022*
+
+Los propietarios o poseedores de predios con o sin construcción que puedan acceder a la red general de agua potable y no estén conectados a la misma, pagarán mensual o bimestralmente una cuota de 1.8 veces el valor diario de la Unidad de Medida y Actualización vigente, por conceptos de operación, mantenimiento y reposición de la red. Tratándose de conjuntos urbanos esta obligación iniciará al momento de la comercialización de los terrenos o viviendas. No se pagarán estos derechos por los terrenos de uso agropecuario.
+
+###### Artículo 61 F.
+
+*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+La autoridad municipal o el organismo descentralizado tendrán la facultad de instalar los medidores correspondientes, a costa de los usuarios. Igualmente, podrán notificar al usuario el importe del consumo mensual o bimestral, a falta de notificación, el usuario deberá solicitar la liquidación correspondiente. Respecto de las tomas que no cuenten con aparato medidor, el contribuyente deberá solicitar su instalación, verificar su funcionamiento y reportar anomalías.
+
+En caso de que la autoridad municipal determine la instalación del aparato medidor, deberá notificar previamente al contribuyente cuando menos con quince días hábiles de anticipación.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2022*
+
+Por lo que se refiere a la instalación del aparato medidor, se pagará por concepto de derechos de 17.9 veces el valor diario de la Unidad de Medida y Actualización vigente, teniendo el usuario la opción de adquirir el aparato medidor de agua en el establecimiento que elija, siempre que el medidor reúna las especificaciones técnicas que apruebe el Ayuntamiento o el organismo operador de agua, las cuales deberán ser del conocimiento público. En este último caso el organismo prestador quedará eximido de realizar reparación alguna al medidor, salvo que el usuario lo solicite a su costa.
+
+El usuario tendrá un plazo de diez días a partir de la notificación de la instalación del aparato medidor para hacer el pago correspondiente.
+
+###### Artículo 61 G.
+
+*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+Proceden las derivaciones de toma de agua para uso doméstico y no doméstico:
+
+Para que surtan predios ubicados en calles que carezcan del servicio público de agua potable;
+
+Para los establecimientos que independientemente forman parte de un edificio, se surtan de la toma de éste, y
+
+Para viviendas que se ubiquen en el mismo predio del de la toma principal y no cuente con división de suelo.
+
+*REFORMADO, P.O. 7 DE OCTUBRE DE 2022*
+
+Por la derivación se deberá efectuar un pago único de 13.4 veces el valor diario de la Unidad de Medida y Actualización vigente, independientemente del consumo. Los propietarios o poseedores de los predios que den su conformidad para establecer la derivación, además de pagar su propio consumo, están obligados solidariamente a pagar la cuota correspondiente a las derivaciones.
+
+###### Artículo 61 H.
+
+*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+Por la prestación de los servicios de conexión de agua y drenaje, consistentes en las instalaciones y realización física de las obras para la toma y descarga de agua potable y residual en su caso, se pagarán derechos conforme a las tarifas que se establezcan en las leyes de ingresos de cada municipio y al tipo de uso, doméstico o no doméstico.
+
+El pago de estos derechos comprende la totalidad del costo de los materiales utilizados y el trabajo que se realice para su conexión, desde la red hasta la terminación del cuadro medidor, tratándose de agua potable y en el caso de drenaje, hasta el punto de descarga domiciliaria, que correrán a cuenta de los desarrolladores de vivienda, sean privados u organismos descentralizados del gobierno federal, estatal o municipal.
+
+En el supuesto de que el costo por la prestación de los servicios a que se refiere el presente artículo, sea mayor al importe de las cuotas que se puedan fijar en las leyes de ingresos, la autoridad fiscal podrá convenir con los usuarios el pago correspondiente.
+
+En el caso de unidades multifamiliares, los derechos de conexión se aplicarán para cada vivienda.
+
+Tratándose de obras que se realicen con mano de obra de la comunidad, así como con materiales de la región, la autoridad fiscal municipal podrá convenir con los propietarios o poseedores de los predios el pago de los derechos, previa cuantificación de los trabajos ejecutados así como del material aportado.
+
+En el caso de constructores o desarrolladores, éstos pagarán los derechos que correspondan a partir del momento de la autorización de construcción del conjunto urbano.
+
+Tratándose de la reconexión o restablecimiento del servicio de agua potable, cuando haya sido suspendido a petición del usuario o restringido por falta de pago, el costo de los materiales y mano de obra utilizados, será por cuenta del interesado, previo presupuesto que formule el Ayuntamiento o el organismo descentralizado.
+
+Los usuarios que se abastezcan de agua de fuente propia o distinta a la red municipal, y hagan uso del drenaje, están obligados al pago de derechos por descarga de agua residual.
+
+Cuando no exista planta de tratamiento el usuario pagará el 50 por ciento de la tarifa establecida en las leyes de ingresos municipales.
+
+Los adquirentes de lotes no están obligados al pago de los derechos previstos en este artículo cuando los titulares de las autorizaciones de subdivisiones o conjuntos urbanos de carácter habitacional, industrial, agroindustrial y de abasto, comercio y servicios, hayan realizado bajo su costo las obras de conexión de agua potable y drenaje entre las redes generales y el lote.
+
+###### Artículo 61 I.
+
+*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+Por la recepción de los caudales de aguas residuales, de uso doméstico y no doméstico para su tratamiento, los ayuntamientos o sus organismos prestadores de servicios, cobrarán los siguientes derechos:
+
+Una cantidad equivalente al 51 por ciento del monto de los derechos por el suministro de agua potable, cuando el ayuntamiento o los organismos prestadores de los servicios proporcionen dicho servicio, y
+
+Cuando los usuarios sujetos al pago de este derecho se abastezcan de agua potable mediante fuentes distintas a la red municipal, pagarán mensual o bimestralmente los derechos conforme a las tarifas que se establezcan en las leyes de ingresos de cada municipio.
+
+El usuario sujeto al pago de este derecho deberá presentar la declaración o recibo oficial del pago de los consumos de agua potable a conformidad del ayuntamiento u organismo prestador del servicio. En el documento que se presente deberá consignarse la cantidad de metros cúbicos consumidos y el importe pagado por éstos.
+
+Los derechos previstos en este artículo se pagarán en el momento en que se paguen los derechos por el suministro de agua potable dentro de los plazos que prevé esta ley.
+
+Las aguas residuales originadas o derivadas de predios dedicados a actividades industriales, descargadas en los sistemas municipales, deberán cumplir con las normas oficiales mexicanas y demás disposiciones aplicables y serán sujetos al pago de este derecho.
+
+###### Artículo 61 J.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 7 DE OCTUBRE DE 2022*
+
+Por la expedición del dictamen de factibilidad de servicios con vigencia hasta de doce meses para nuevos conjuntos urbanos, subdivisión o lotificaciones para edificaciones en condominio se pagarán 32.3 veces el valor diario de la Unidad de Medida y Actualización vigente.
+
+*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+En cuanto al tipo de desarrollo se estará a las definiciones establecidas en las leyes de la materia.
+
+###### Artículo 61 K.
+
+*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+Por el control para el establecimiento del sistema de agua potable y alcantarillado de conjuntos urbanos y lotificaciones para condominio, se pagarán derechos conforme a las tarifas que se establezcan en las leyes de ingresos de cada municipio.
+
+Agua potable, por metro cuadrado de área a desarrollar, y
+
+Alcantarillado por metro cuadrado de área a desarrollar.
+
+En cuanto a las lotificaciones para condominios de tipo vertical, horizontal y mixto, será aplicable la tipología prevista para los conjuntos urbanos establecida en las leyes de la materia.
+
+###### Artículo 61 L.
+
+*ADICIONADO, P.O. 10 DE DICIEMBRE DE 2011*
+
+Por la conexión de la toma para suministro de agua en bloque a conjuntos urbanos y lotificaciones para condominio, proporcionado por las autoridades municipales o sus descentralizadas, se pagarán los derechos, por una sola vez, de acuerdo con el caudal que se registre en forma definitiva en el proyecto aprobado de red de distribución de agua potable, conforme a las tarifas que se establezcan en las leyes de ingresos de cada municipio.
+
+### Título CUARTO · DE LOS PRODUCTOS
+
+#### Capítulo UNICO · Capítulo UNICO
+
+###### Artículo 62.
+
+(DEROGADO, P.O. 15 DE DICIEMBRE DE 2007)
+
+###### Artículo 63.
+
+Los productos que perciba el Municipio se regularán por los contratos o convenios que se elaboren y su importe deberá enterarse en la Tesorería Municipal correspondiente, en los plazos, términos y condisiones (sic) que en los mismos se establezcan o por las disposiciones que al respecto señalan las Leyes de Ingresos Municipales.
+
+### Título QUINTO · DE LOS APROVECHAMIENTOS
+
+#### Capítulo UNICO · Capítulo UNICO
+
+###### Artículo 64.
+
+Quedan comprendidos dentro de esta clasificación los ingresos que obtenga el Municipio por concepto de:
+
+Recargos y Multas.
+
+Gastos de Ejecución
+
+Subsidios, donaciones, herencias y legados
+
+Anticipos a indemnizaciones
+
+Otros ingresos no especificados.
+
+### Título SEXTO · DE LAS PARTICIPACIONES.
+
+#### Capítulo UNICO · Capítulo UNICO
+
+###### Artículo 65.
+
+Son participaciones las cantidades sobre determinados impuestos u otros ingresos federales o del Estado, que perciba el Municipio, en los términos que señalen las Leyes, acuerdos o convenios que las regulen.
+
+### Título SEPTIMO · DE LOS INGRESOS EXTRAORDINARIOS
+
+#### Capítulo UNICO · Capítulo UNICO
+
+###### Artículo 66.
+
+Se consideran ingresos extraordinarios:
+
+Los que con ese carácter y excepcionalmente decrete el congreso del Estado para el pago de obras o servicios accidentales.
+
+Los que procedan de préstamos, financiamientos y obligaciones que adquiere el Ayuntamiento para fines de interés público con autorización y aprobación del congreso del Estado, conforme a la Constitución política Local.
+
+Aportaciones del Gobierno Federal o Estatal.
+
+### Título OCTAVO · DE LAS INFRACCIONES Y SANCIONES.
+
+#### Capítulo UNICO · Capítulo UNICO
+
+###### Artículo 67.
+
+*REFORMADO, P.O. 15 DE DICIEMBRE DE 2007*
+
+Para la aplicación de las sanciones administrativas que procedan por infracciones a las leyes fiscales municipales, se entenderá a lo dispuesto para el efecto (sic) por la Ley Municipal del Estado y la Ley de Justicia y Procedimientos Administrativos del Estado de Nayarit.
+
+## TRANSITORIOS
+
+**Artículo PRIMERO.**
+
+La presente Ley entrará en vigor el día primero de enero de 1984.
+
+**Artículo SEGUNDO.**
+
+Se abroga la Ley de Hacienda Municipal que por decreto No. 6180 se publicó en el Periódico Oficial del Estado, de Fecha miércoles 26 de septiembre de 1979, sus posteriores modificaciones, reformas y adiciones, así como todas las disposiciones fiscales que contravengan lo dispuesto por la presente Ley.
+
+*ADICIONADO, P.O. 9 DE JULIO DE 1994*
+
+**Artículo TERCERO.**
+
+Las asociaciones religiosas constituidas en los términos de la Ley de asociaciones religiosas y culto público, no pagarán el Impuesto sobre Adquisición de Inmuebles establecido en esta Ley, por las adquisiciones que realicen hasta el 31 de diciembre de 1994.
+
+Dado En la Sala de Sesiones "Benito Juárez" del H. Congreso del Estado Libre y Soberano de Nayarit, en Tepic su Capital a los veintisiete días del mes de Diciembre de mil novecientos ochenta y tres.
+
+DIP. PRESIDENTE.
+
+JAVIER CARRILLO CASAS.
+
+DIP. PRIMER SECRETARIO.
+
+JESUS ELIAS RODRIGUEZ BAÑUELOS.
+
+DIP. SEGUNDO SECRETARIO.
+
+VICTORIA DEL HOYO RENTERIA.
+
+Y en cumplimiento de lo dispuesto en la Fracción II del Artículo 69 de la Constitución Política del Estado y para su debida observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo de Nayarit, en Tepic, su Capital, a los veintisiete días del mes de Diciembre de mil novecientos ochenta y tres.
+
+El Secretario Gral. de Gobierno
+
+José Félix Torres Haro.
+
+Y EN CUMPLIMIENTO DE LO DISPUESTO EN LA FRACCION II DEL ARTICULO 69 DE LA CONSTITUCION POLITICA DEL ESTADO Y PARA SU DEBIDA OBSERVANCIA, PROMULGO EL PRESENTE DECRETO EN LA RESIDENCIA DEL PODER EJECUTIVO DE NAYARIT, EN TEPIC, SU CAPITAL, A LOS DIECISEIS DIAS DEL MES DE DICIEMBRE DE MIL NOVECIENTOS NOVENTA Y SEIS.
+
+El Secretario General de Gobierno
+
+Lic. Sigfrido de la Torre Miramontes
+
+N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
+
+P.O. 29 DE JUNIO DE 1991.
+
+**Artículo PRIMERO.**
+
+Durante los años de 1991, 1992 y 1993, se aplicarán las tasas del 8%, 6% y 4% respectivamente, en el lugar de la tasa establecida en el Artículo 40 de la ley de Hacienda Municipal para el Estado de Nayarit.
+
+**Artículo SEGUNDO.**
+
+Las presentes disposiciones derogan todas aquellas que se opongan a los términos expresamente contenidos en este Decreto.
+
+**Artículo TERCERO.**
+
+Las presentes modificaciones entrarán en vigor al día siguiente de su publicación en el Periódico Oficial, Organo del Gobierno del Estado.
+
+P.O. 21 DE DICIEMBRE DE 1991.
+
+**Transitorio UNICO.**
+
+El presente Decreto entrará en vigor el día 1º. de enero de 1992, previa publicación en el Periódico Oficial, Organo del Gobierno del Estado de Nayarit.
+
+P.O. 26 DE DICIEMBRE DE 1992
+
+**Artículo PRIMERO.**
+
+El presente Decreto entrará en vigor el día 1º de Enero de 1993, previa publicación en el Periódico Oficial, Organo del Gobierno del Estado.
+
+**Artículo SEGUNDO.**
+
+Por lo que concierne al Impuesto sobre Adquisición de Bienes Inmuebles, en tratándose de operaciones traslativas de dominio de predios suburbanos o ubicadas en zonas turísticas, la autoridad competente mandará se practiquen avalúos especiales para los efectos procedentes.
+
+**Artículo TERCERO.**
+
+Se derogan todas y cada una de las disposiciones que se opongan al contenido del presente Decreto. No obstante, los causantes podrán convenir con la autoridad fiscal competente el pago del Impuesto Predial sobre la base de la producción agropecuaria en la proporción al efecto se concerte.
+
+P.O. 13 DE OCTUBRE DE 1993.
+
+**Artículo PRIMERO.**
+
+El presente Decreto entrará en vigor a partir del día de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+
+**Artículo SEGUNDO.**
+
+Envíese un ejemplar del Periódico Oficial a la Coordinación General con Entidades Federativas dependiente de la Secretaría de Hacienda y Crédito Público.
+
+P.O. 9 DE JULIO DE 1994
+
+EL DECRETO QUE DA ORIGEN A LA PRESENTE LEY NO SEÑALA DISPOSICIONES TRANSITORIAS EN RELACION CON LA PUESTA EN VIGENCIA DE LA MISMA; EN CONSECUENCIA, SERAN APLICABLES SUPLETORIAMENTE LAS REGLAS GENERALES DE INTERPRETACION DE LAS NORMAS PREVISTAS EN EL ARTICULO 3o. DEL CODIGO CIVIL VIGENTE PARA EL ESTADO DE NAYARIT.
+
+P.O. 24 DE DICIEMBRE DE 1994
+
+**Artículo UNICO.**
+
+El presente Decreto surtirá sus efectos legales a partir del día siguiente de su publicación en el Periódico Oficial, Organo de Gobierno del Estado.
+
+P.O. 23 DE MARZO DE 2005.
+
+**Artículo PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+
+**Artículo SEGUNDO.**
+
+Los entes públicos comenzarán a realizar las retenciones correspondientes al derecho por Servicios de Vigilancia, Inspección y Control de la obra pública a cada una de las estimaciones que se paguen a partir de que hayan transcurrido quince días contados a partir de la entrada en vigor del presente decreto.
+
+P.O. 4 DE JULIO DE 2007.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+
+**Transitorio SEGUNDO.**
+
+Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente decreto.
+
+P.O. 15 DE DICIEMBRE DE 2007.
+
+**Transitorio PRIMERO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+
+**Transitorio SEGUNDO.**
+
+Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente decreto.
+
+P.O. 10 DE DICIEMBRE DE 2011.
+
+**Artículo primero.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit, derogando las disposiciones que se opongan a su contenido.
+
+**Artículo segundo.**
+
+Para efectos de la determinación de los montos a cubrir por concepto de derechos por la prestación del servicio de agua potable, drenaje, y saneamiento de aguas residuales, las disposiciones del presente decreto sólo serán aplicables para los cobros que se efectúen a partir del ejercicio fiscal 2012, en tanto, se seguirán aplicando las disposiciones vigentes con anterioridad a su publicación.
+
+P.O. 13 DE FEBRERO DE 2020.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO QUE ADICIONA LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE NAYARIT”.]*
+
+**Artículo ÚNICO.**
+
+El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+
+*NOTA: EL 2 DE FEBRERO DE 2023, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL APARTADO VIII, ASÍ COMO EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA AL RESOLVER LA CONTROVERSIA CONSTITUCIONAL 82/2022, DECLARÓ LA INVALIDEZ DEL DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE NAYARIT, EN MATERIA DE CONTRIBUCIONES PARA PERSONAS ADULTAS MAYORES, PUBLICADO EN EL PERIÓDICO OFICIAL DE DICHA ENTIDAD FEDERATIVA EL ONCE DE MARZO DE DOS MIL VEINTIDÓS, LA CUAL SURTIÓ EFECTOS EL 7 DE FEBRERO DE 2023 DE ACUERDO A LAS CONSTANCIAS QUE OBRAN EN LA SECRETARÍA GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN. DICHA SENTENCIA PUEDE SER CONSULTADA EN LA DIRECCIÓN ELECTRÓNICA http://www.scjn.gob.mx/).*
+
+[En cuanto a los efectos de estas declaraciones de invalidez ver las tesis jurisprudenciales que llevan por rubro y datos de identificación: "CONTROVERSIA CONSTITUCIONAL. CUANDO ES PROMOVIDA POR UN MUNICIPIO, LA SENTENCIA QUE DECLARA LA INVALIDEZ DE UNA NORMA GENERAL ESTATAL, SÓLO TENDRÁ EFECTOS PARA LAS PARTES." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo: IV, Noviembre de 1996, Tesis: P./J. 72/96, Página: 249), y "CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA." (Novena Época, Instancia: Pleno, Fuente: Semanario Judicial de la Federación y su Gaceta, Tomo IX, Abril de 1999, Materia(s): Constitucional, Tesis: P./J. 9/99, Página: 281)]
+
+P.O. 11 DE MARZO DE 2022.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE NAYARIT, EN MATERIA DE CONTRIBUCIONES PARA PERSONAS ADULTAS MAYORES".]*
+
+**Transitorio PRIMERO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+
+**Transitorio SEGUNDO.**
+
+Los Ayuntamientos del Estado de Nayarit deberán atender lo previsto en el presente Decreto en la elaboración de sus Iniciativas de Leyes de Ingresos para el Ejercicio Fiscal 2023, o bien, en el presente ejercicio fiscal atendiendo el proceso de reforma legislativa.
+
+P.O. 7 DE OCTUBRE DE 2022.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE HACIENDA MUNICIPAL DEL ESTADO DE NAYARIT, EN MATERIA DE USO DE LA UNIDAD DE MEDIDA Y ACTUALIZACIÓN, COMO UNIDAD DE CUENTA EN LEYES DE INGRESOS MUNICIPALES".]*
+
+**Transitorio PRIMERO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+
+**Transitorio SEGUNDO.**
+
+Los Ayuntamientos deberán presentar su iniciativa de Ley de Ingresos para el ejercicio fiscal 2023 tomando como referencia el valor de la Unidad de Medida y Actualización, por lo que deberán llevar a cabo la conversión de las tarifas vigentes señaladas en su respectiva Ley de Ingresos para el ejercicio fiscal en curso, entre el valor de la Unidad de Medida y Actualización vigente para el año 2022.
+
+**Transitorio TERCERO.**
+
+Comuníquese el presente Decreto a los veinte Ayuntamientos del Estado de Nayarit, para los efectos conducentes.

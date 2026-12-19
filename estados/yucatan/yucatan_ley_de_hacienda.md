@@ -1,0 +1,5949 @@
+---
+title: Ley General de Hacienda del Estado de Yucatán
+abbreviation: Ley General de Hacienda de Yucatán
+slug: yucatan_ley_de_hacienda
+kind: ley
+jurisdiction: Yucatán
+published: '2005-12-29'
+last_reform: '2025-12-31'
+articles: 243
+source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=47970&tPub=1
+publisher: Suprema Corte de Justicia de la Nación
+captured: '2026-12-09'
+---
+
+# Ley General de Hacienda del Estado de Yucatán
+
+### Título PRIMERO · DISPOSICIONES GENERALES
+
+#### Capítulo ÚNICO · Capítulo ÚNICO
+
+###### Artículo 1.
+
+La Hacienda Pública del Estado de Yucatán, para atender los gastos, inversiones públicas y cumplir las obligaciones de su administración, organización y prestación de servicios públicos, percibirá los ingresos que por concepto de impuestos, derechos, productos, aprovechamientos, ingresos extraordinarios, participaciones y fondos de aportaciones federales autoricen la Ley de Ingresos que anualmente apruebe el Congreso del Estado, y las demás leyes fiscales de carácter local y federal.
+
+Los ingresos públicos se regularán por lo dispuesto en la presente ley, en la de Ingresos, en el Código Fiscal del Estado y en otras disposiciones que establezcan el derecho del Estado a percibir recursos.
+
+###### Artículo 2.
+
+Las infracciones a la presente ley, serán sancionadas de conformidad con lo previsto por el Código Fiscal del Estado.
+
+###### Artículo 3.
+
+(F. DE E., D.O. 9 DE ENERO DE 2006)
+
+Para efectos de esta ley se entiende por:
+
+OBJETO: Al elemento económico sobre el que se asienta la contribución.
+
+SUJETO: A la persona física o moral obligada al pago de la contribución.
+
+BASE: Al valor asignado en efectivo, en especie, en servicios o en crédito, que esta ley señala como monto gravable y al cual se aplica una tasa, cuota o tarifa determinada.
+
+TASA: Al porcentaje que se aplica a la base para determinar el monto de la contribución.
+
+CUOTA: A la cantidad fija a cubrir en moneda de curso legal.
+
+TARIFA: Al agrupamiento ordenado de cuotas y tasas, que contiene límites inferiores y superiores en rangos progresivos.
+
+CAUSACIÓN: Al elemento que determina el momento exacto en que se considera completado, perfeccionado o consumado el hecho generador del tributo.
+
+ÉPOCA DE PAGO: Al elemento temporal en que deben pagarse las contribuciones.
+
+EXENCIONES: A determinadas circunstancias que, de manera particular, eximen a ciertos objetos y sujetos de las contribuciones, no obstante que exista la realización del hecho generador del tributo.
+
+OBLIGACIONES ESPECÍFICAS DE CADA TRIBUTO: A aquellas obligaciones a cargo de los contribuyentes que no pueden generalizarse.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2009*
+
+UNIDADES ECONÓMICAS: A los fideicomisos, las asociaciones en participación a que se refiere la Ley General de Sociedades Mercantiles, las sucesiones, las copropiedades, las sociedades conyugales y todas aquellas entidades, que sin tener personalidad jurídica propia, realizan los actos o actividades que causan contribuciones o aprovechamientos. El tratamiento fiscal de las unidades económicas será el mismo que para las personas morales.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+BASE SECA: Al terreno sin agua o líquidos, que se hubieran añadido ya sea por medios naturales o artificiales.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+NORMA OFICIAL MEXICANA: a la regulación técnica de observancia obligatoria expedida por las autoridades normalizadoras competentes cuyo fin esencial es el fomento de la calidad para el desarrollo económico y la protección de los objetivos legítimos de interés público previstos en la Ley de Infraestructura de la Calidad, mediante el establecimiento de reglas, denominación, especificaciones o características aplicables a un bien, producto, proceso o servicio, así como aquellas relativas a terminología, marcado o etiquetado y de información. Las Normas Oficiales Mexicanas se considerarán como reglamentos técnicos o medidas sanitarias o fitosanitarias, según encuadren en las definiciones correspondientes previstas en los tratados internacionales de los que el Estado Mexicano es parte.
+
+###### Artículo 4.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2014*
+
+El pago de las contribuciones y demás ingresos a que se refiere esta ley podrá realizarse en las instituciones de crédito, establecimientos u oficinas autorizados por la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán; utilizando los medios de pago señalados en el Código Fiscal del Estado de Yucatán.
+
+###### Artículo 5.
+
+Los derechos que establece esta ley se pagarán por los servicios que presta el Estado en sus funciones de derecho público o por el uso o aprovechamiento de los bienes de dominio público del Estado.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2009*
+
+Cuando de conformidad con el Código de la Administración Pública de Yucatán u otras disposiciones legales o administrativas, los servicios que preste una dependencia o entidad sean proporcionados por otra distinta, se seguirán cobrando los derechos en los términos establecidos por esta ley.
+
+###### Artículo 6.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Para los efectos de esta ley, la sigla UMA se entenderá como unidad de medida y actualización, en su valor actualizado.
+
+Las tasas, cuotas y tarifas de los derechos aplicables al ejercicio fiscal de que se trata, se podrán modificar en la cantidad o porcentaje que, a iniciativa del Ejecutivo, apruebe el Congreso del Estado; y las cantidades que resulten, se ajustarán de conformidad con la siguiente:
+
+TABLA
+
+CANTIDADES UNIDAD DE AJUSTE
+
+De \$ 0.01 hasta \$ 0.50 al peso inmediato inferior
+
+De \$ 0.51 hasta \$ 0.99 al peso inmediato superior
+
+El ajuste a que se refiere la tabla de este artículo, no se aplicará cuando el importe de la cuota del derecho sea menor a \$1.00.
+
+###### Artículo 7.
+
+El pago de los derechos que establece esta ley, deberá hacerse previamente a la prestación del servicio, salvo en los casos expresamente señalados por esta ley.
+
+Cuando esta ley establezca que el pago de derechos deba realizarse por períodos, se entenderá que dichos pagos son previos a la prestación del servicio correspondiente, excepto en los casos en que por su naturaleza, el pago no pueda efectuarse con anterioridad a la prestación del mismo.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+La cuota del derecho deberá corresponder al ejercicio fiscal en el que se preste el servicio.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+La dependencia, la entidad o el servidor público que preste un servicio por el que se deba pagar algún derecho, procederá a su realización, previa presentación del comprobante que acredite su pago o previa verificación del pago en los medios que para tal efecto disponga la Agencia de Administración Fiscal de Yucatán, mediante reglas de carácter general. La dependencia, la entidad o el servidor público no podrán prestar el servicio hasta confirmar el pago correspondiente.
+
+El servidor público que preste un servicio por el que se causen derechos, será solidariamente responsable de su pago y se hará acreedor, en su caso, a las sanciones que procedan, independientemente de que realice el pago correspondiente, si presta el servicio sin cerciorarse de que haya sido pagado el derecho generado.
+
+###### Artículo 7 A.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+La Agencia de Administración Fiscal de Yucatán y la Secretaría de Administración y Finanzas, estarán exentas del pago de los derechos por los servicios que se establecen en los artículos 57, 59, 65, 66 y 68 de esta Ley, cuando los mismos se presten como consecuencia de la realización de sus funciones de derecho público, conforme a la legislación en materia fiscal estatal, federal, o bien de conformidad con los ordenamientos relacionados con su objeto y funciones que tiene a su cargo.
+
+### Título SEGUNDO · DE LOS IMPUESTOS
+
+#### Capítulo I · IMPUESTO SOBRE ENAJENACIÓN DE VEHÍCULOS USADOS
+
+##### Sección PRIMERA · DEL OBJETO
+
+###### Artículo 8.
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Es objeto de este impuesto la enajenación de vehículos usados que se efectúe dentro del territorio del Estado, siempre que dicha enajenación no se encuentre gravada por el Impuesto al Valor Agregado.
+
+La enajenación señalada en el párrafo anterior se considerará como realizada dentro del territorio del Estado, aun cuando la enajenación se efectúe fuera de su territorio, siempre que se realice el cambio de propietario del vehículo enajenado ante las autoridades competentes del Registro Estatal de Control Vehicular.
+
+Para los efectos de este capítulo, se entiende por vehículo usado, aquel cuya propiedad sea transferida por segunda o ulteriores ocasiones.
+
+##### Sección SEGUNDA · DE LOS SUJETOS
+
+###### Artículo 9.
+
+Están obligadas al pago de este impuesto, las personas físicas y morales que obtengan los ingresos a que se refiere el artículo anterior, mediante las retenciones que deberán efectuar los adquirentes de los vehículos usados.
+
+##### Sección TERCERA · DE LA BASE
+
+###### Artículo 10.
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+La base gravable para el pago de este impuesto será el valor que resulte mayor entre el precio consignado en la operación y el valor que se fije en las tablas de valores que anualmente publique la Agencia de Administración Fiscal de Yucatán para este efecto.
+
+La Agencia de Administración Fiscal de Yucatán deberá expedir las tablas de valores a más tardar el 31 de enero del ejercicio fiscal al que correspondan, tomando como referencia los valores comerciales de compra que rijan en el ramo.
+
+La Agencia de Administración Fiscal de Yucatán podrá expedir las disposiciones que sean necesarias para la correcta y debida aplicación de este capítulo.
+
+Para efectos del primer párrafo de este artículo, si el propietario del vehículo no presenta el comprobante fiscal donde se consigne el precio, se presumirá que el importe de la operación es cero.
+
+##### Sección CUARTA · DE LA TASA
+
+###### Artículo 11.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+El impuesto se determinará aplicando a la base la tasa del 3%.
+
+##### Sección QUINTA · DE LA CAUSACIÓN
+
+###### Artículo 12.
+
+El impuesto a que se refiere este capítulo, se causará cuando se dé cualquiera de los siguientes supuestos:
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Se transfiera la propiedad del vehículo en cualquier forma; salvo la que se realice entre cónyuges y/o parientes en línea directa ascendente y descendente, hasta el primer grado; previa comprobación del parentesco, ante la Agencia de Administración Fiscal de Yucatán;
+
+La salvedad señalada en el párrafo anterior, no aplica para los vehículos sin el registro correspondiente ante el Registro Estatal de Control Vehicular.
+
+Se entregue el vehículo al adquirente; o
+
+Se perciban total o parcialmente los ingresos;
+
+##### Sección SEXTA · DE LA ÉPOCA DE PAGO
+
+###### Artículo 13.
+
+(F. DE E., D.O. 9 DE ENERO DE 2006)
+
+El impuesto establecido en este capítulo se pagará dentro de los treinta días naturales siguientes a la fecha de su causación.
+
+##### Sección SÉPTIMA · DE LAS OBLIGACIONES
+
+###### Artículo 14.
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+El adquirente del vehículo deberá retener el impuesto correspondiente y enterarlo en las oficinas autorizadas por la Agencia de Administración Fiscal de Yucatán.
+
+El retenedor deberá presentar ante la unidad administrativa que corresponda, la documentación original que ampare la propiedad del vehículo, en la que se señale expresamente el precio y la fecha de operación.
+
+La oficina autorizada, al efectuarse el entero del impuesto, expedirá el comprobante de pago respectivo.
+
+Las autoridades correspondientes en el Estado no autorizarán ningún trámite relacionado con vehículos usados, si no se hubiere cubierto previamente el impuesto a que se refiere este capítulo.
+
+##### Sección OCTAVA · DE LOS RESPONSABLES SOLIDARIOS
+
+###### Artículo 15.
+
+Son solidariamente responsables del pago de este impuesto:
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Los retenedores a que se refiere el artículo anterior;
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Los funcionarios y empleados públicos que autoricen cualquier trámite relacionado con vehículos por los que se debió haber pagado este impuesto, sin haberse cerciorado de su pago, y
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Quienes reciban en consignación o comisión, para su enajenación, vehículos usados, por el adeudo del impuesto que en su caso existiera.
+
+#### Capítulo II · IMPUESTO SOBRE EL EJERCICIO PROFESIONAL
+
+##### Sección PRIMERA · DEL OBJETO
+
+###### Artículo 16.
+
+El objeto de este impuesto, lo constituyen los ingresos que se perciban por la realización de actividades que impliquen el ejercicio libre de una profesión dentro del territorio del Estado, siempre que la prestación de los servicios profesionales, no cause el Impuesto al Valor Agregado.
+
+##### Sección SEGUNDA · DE LOS SUJETOS
+
+###### Artículo 17.
+
+Están obligadas al pago de este impuesto, las personas físicas y morales que perciban los ingresos a que se refiere el artículo anterior.
+
+##### Sección TERCERA · DE LA BASE
+
+###### Artículo 18.
+
+(F. DE E., D.O. 9 DE ENERO DE 2006)
+
+La base de este impuesto es el monto total de los ingresos percibidos.
+
+##### Sección CUARTA · DE LA TASA
+
+###### Artículo 19.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Este impuesto se determinará aplicando a la base la tasa del 3%.
+
+##### Sección QUINTA · DE LA CAUSACIÓN, ÉPOCA Y LUGAR DE PAGO
+
+###### Artículo 20.
+
+El impuesto a que se refiere este capítulo, se causará en el momento en que se perciban los ingresos a que se refiere el artículo 16 de esta ley.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+El impuesto se pagará mediante declaración mensual definitiva, que presentarán los contribuyentes en las oficinas autorizadas por la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán, a más tardar el día diecisiete, del mes del calendario siguiente, a la fecha de causación o el día hábil siguiente, si aquel no lo fuere.
+
+##### Sección SEXTA · DE LA RETENCIÓN
+
+###### Artículo 20-BIS.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Estarán obligados a retener y enterar este impuesto las clínicas y hospitales que realicen pagos de honorarios a personas físicas y morales que perciban ingresos a lo que se refiere el artículo 16 de esta ley.
+
+La retención se efectuará al momento de pagar por la prestación del servicio y será equivalente al 2 por ciento del monto total de las contraprestaciones pagadas a las personas sujetas al impuesto establecido en este capítulo.
+
+El impuesto retenido deberá enterarse a más tardar el día 10 del mes de calendario siguiente a aquel en que se efectuaron las retenciones o el día hábil siguiente si aquél no lo fuere, mediante declaración que para tal efecto autorice la Agencia de Administración Fiscal de Yucatán mediante reglas de carácter general.
+
+Las personas físicas y morales que perciban ingresos a lo que se refiere el artículo 16 de esta ley, podrán acreditar el impuesto que se les haya retenido contra el impuesto a su cargo hasta agotarlo o, en su caso, solicitar su devolución. El saldo cuya devolución se solicite no podrá acreditarse en declaraciones posteriores. Para que el impuesto retenido sea acreditable deberá haberse enterado previamente.
+
+###### Artículo 20-TER.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Las personas obligadas a efectuar la retención del impuesto señalado en el artículo 20-Bis, deberán:
+
+Presentar aviso de alta o aumento de obligaciones por el inicio de la retención del impuesto, de conformidad al Código Fiscal del Estado de Yucatán.
+
+Retener el impuesto que se cause conforme a las disposiciones de esta ley y expedir al prestador de servicios profesionales la constancia de la retención dentro de los cinco días siguientes a la fecha en que se efectuó dicha retención, en el formato que para tal efecto autorice la Agencia de Administración Fiscal de Yucatán mediante reglas de carácter general.
+
+Presentar declaraciones mensuales definitivas del impuesto retenido y enterarlo en términos de este capítulo.
+
+El retenedor estará obligado a presentar las declaraciones señaladas en el párrafo anterior, aun cuando no exista impuesto a pagar, mientras no presente el aviso de disminución de sus obligaciones como retenedor o suspensión de actividades.
+
+En caso de que la persona que presto los servicios profesionales y se le retuvo el impuesto de conformidad con este capítulo, no se encuentre inscrita en el Registro Estatal de Contribuyentes, la autoridad fiscal con la presentación de la declaración del retenedor, dará por inscrita a la persona prestadora de los servicios profesionales en el Registro Estatal de Contribuyentes con la obligación de cubrir el impuesto sobre el ejercicio profesional.
+
+Llevar los registros contables, que permitan identificar los importes de las retenciones que de conformidad con este capítulo estén obligados a efectuar.
+
+Rendir la información relativa a los servicios prestados por las personas sujetas del impuesto señalado en este capítulo, de conformidad con las disposiciones de carácter general que para el efecto emita la Agencia de Administración Fiscal de Yucatán.
+
+###### Artículo 20-QUATER.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+El retenedor del impuesto señalado en este capítulo, será responsable solidario en términos de lo dispuesto en el Código Fiscal del Estado de Yucatán.
+
+Cuando no se efectúen las retenciones a que se refiere el artículo 20-Bis y no se enteren de conformidad con lo señalado en este capítulo, las autoridades fiscales presumirán, salvo prueba en contrario, que la retención del impuesto omitido es el que resulte de aplicar la tasa a que se refiere el primer párrafo del artículo 20-Bis de esta ley, al monto total de las contraprestaciones pagadas al prestador del servicio.
+
+###### Artículo 20-QUINQUIES.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Las personas físicas y morales que en sus instalaciones permitan la prestación de servicios señalados en el artículo 16 de esta Ley, estarán obligados a proporcionar a la Agencia de Administración Fiscal de Yucatán, o a través de los medios que para tal efecto establezca, la información sobre los datos del prestador de servicios profesionales, el número de servicios profesionales realizados en sus instalaciones, clasificados por tipos de servicios y su contraprestación, así como mantener los registros base de la información presentada. Dicha información se deberá presentar de manera acumulada por cada trimestre de calendario, dentro del mes inmediato siguiente que corresponda.
+
+#### Capítulo II · -A
+
+##### Sección PRIMERA · DEL OBJETO
+
+###### Artículo 20 A.
+
+*REFORMADO, D.O. 19 DE FEBRERO DE 2014*
+
+El objeto de este impuesto son los ingresos percibidos por personas físicas por la realización de actividades empresariales en el Estado de Yucatán, ya sea directamente o a través de establecimientos, sucursales o agencias.
+
+##### Sección SEGUNDA · DE LOS SUJETOS
+
+###### Artículo 20 B.
+
+*REFORMADO, D.O. 19 DE FEBRERO DE 2014*
+
+Están obligadas al pago de este impuesto, las personas físicas que perciban los ingresos a que se refiere el artículo anterior.
+
+##### Sección TERCERA · DE LA BASE
+
+###### Artículo 20 C.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+La base de este impuesto considerará los mismos ingresos y las mismas deducciones autorizadas, que se establecen en el Capítulo II del Título IV de la Ley del Impuesto sobre la Renta, en lo referente a los ingresos por actividades empresariales, excepto la deducción del propio impuesto cedular a que se refiere este Capítulo.
+
+*REFORMADO, D.O. 19 DE FEBRERO DE 2014*
+
+La base se determinará disminuyendo de la totalidad de los ingresos las deducciones autorizadas conforme al párrafo anterior.
+
+Si el contribuyente tuviere establecimientos, sucursales o agencias en dos o más entidades federativas, únicamente deberá pagar en este Estado el impuesto que corresponda; para determinar el impuesto a que se refiere esta sección, se deberá considerar la suma de la base gravable obtenida por todos los establecimientos, sucursales o agencias que tenga, y el resultado se dividirá entre estos en la proporción que representen los ingresos obtenidos por cada establecimiento, sucursal o agencia, respecto de la totalidad de los ingresos.
+
+Cuando en un ejercicio fiscal el monto de las deducciones autorizadas sea superior al de los ingresos, esta diferencia no podrá disminuirse de la base del siguiente ejercicio.
+
+*DEROGADO ÚLTIMO PÁRRAFO, D.O. 19 DE FEBRERO DE 2014*
+
+##### Sección CUARTA · DE LA TASA
+
+###### Artículo 20-D.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Este impuesto se determinará aplicando a la base, la tasa del 4.5%.
+
+##### Sección QUINTA · DE LA CAUSACIÓN, ÉPOCA Y LUGAR DE PAGO
+
+###### Artículo 20 E.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+El impuesto a que se refiere este Capítulo, se causará por ejercicios anuales que corresponden al año calendario.
+
+A cuenta del impuesto del ejercicio los contribuyentes efectuarán pagos provisionales mensuales, mediante declaración que presentarán en las oficinas autorizadas, a más tardar el día 17 del mes inmediato posterior a aquel al que corresponda el pago, o el día hábil siguiente, si aquel no lo fuere.
+
+Los pagos provisionales serán las cantidades que resulten de aplicar la tasa del 5% sobre la base que se obtenga en el período comprendido desde el inicio del ejercicio y hasta el último día del mes al que corresponda el pago, pudiendo acreditarse contra el impuesto a pagar los pagos provisionales del mismo ejercicio efectuados con anterioridad.
+
+Los contribuyentes deberán presentar las declaraciones provisionales aun cuando no haya impuesto a pagar. No deberán presentar declaraciones provisionales a partir de la fecha en la cual hubieran presentado el aviso de suspensión de actividades.
+
+El impuesto del ejercicio se calculará disminuyendo a la totalidad de los ingresos obtenidos las deducciones autorizadas correspondientes al mismo período. Al resultado se le aplicará la tasa que establece la presente Ley. Contra el impuesto anual calculado en los términos de este párrafo, se podrá acreditar el importe de los pagos provisionales efectuados durante el año de calendario.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2014*
+
+En los casos en los que el impuesto definitivo del contribuyente sea menor que la cantidad que se acredite en los términos del párrafo anterior, se podrá solicitar la devolución o compensación del impuesto efectivamente pagado en exceso.
+
+*REFORMADO, D.O. 19 DE FEBRERO DE 2014*
+
+El impuesto del ejercicio se pagará mediante declaración que se presentará en el mes de abril del año siguiente a aquel en que termine el ejercicio fiscal de que se trate.
+
+El Estado podrá celebrar convenio con la Federación, a través de la Secretaría de Hacienda y Crédito Público para que este impuesto se pague en las mismas declaraciones y en el mismo momento que el impuesto sobre la renta federal.
+
+##### Sección SEXTA · DE LA SUPLETORIEDAD Y DE LAS OBLIGACIONES FORMALES
+
+###### Artículo 20 F.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Para la determinación del impuesto previsto en este Capítulo se aplicarán supletoriamente las disposiciones del Capítulo II Título IV de la Ley del Impuesto sobre la Renta y sus disposiciones reglamentarias.
+
+###### Artículo 20 G.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Los contribuyentes de este Capítulo deberán llevar y conservar la contabilidad y demás documentos que sean necesarios para acreditar que se ha cumplido con las obligaciones fiscales señaladas en el presente Capítulo.
+
+#### Capítulo II · -B
+
+##### Sección PRIMERA · DE LOS SUJETOS Y EL OBJETO
+
+###### Artículo 20 H.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 19 DE FEBRERO DE 2014*
+
+Pagarán este impuesto las personas físicas que perciban ingresos por la enajenación de inmuebles que se ubiquen en el territorio del Estado.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Para los efectos de esta Sección, se consideran ingresos por enajenación de inmuebles, los que deriven de:
+
+Toda transmisión de propiedad, aún en la que el enajenante se reserve el dominio del bien enajenado;
+
+Las adjudicaciones, aun cuando se realicen a favor del acreedor;
+
+La aportación a una sociedad o asociación;
+
+La que se realiza a través del fideicomiso, en los siguientes casos:
+
+En el acto en el que el fideicomitente designe o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes, y
+
+En el acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho.
+
+La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
+
+En el acto en el que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones, y
+
+En el acto en el que el fideicomitente ceda sus derechos si entre estos se incluye el de que los bienes se transmitan a su favor.
+
+La transmisión de dominio de un bien tangible o del derecho para adquirirlo que se efectúe a través de enajenación de títulos de crédito, o de la cesión de derechos que los representen. Lo dispuesto en esta fracción no es aplicable a las acciones o partes sociales.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+En los casos de permuta se considerará que hay dos enajenaciones.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Se considerará como ingreso el monto de la contraprestación obtenida en efectivo, bienes, servicios, inclusive en crédito, con motivo de la enajenación; cuando por la naturaleza de la transmisión no pueda determinarse la contraprestación, se atenderá al valor de avalúo que se practique o se hubiera practicado por persona autorizada por las autoridades fiscales, para la transmisión de propiedad.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+No se considerarán ingresos por enajenación, los que deriven de la transmisión de propiedad de inmuebles por causa de muerte o por donación.
+
+##### Sección SEGUNDA · DE LA BASE Y DE LA TASA
+
+###### Artículo 20 I.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 19 DE FEBRERO DE 2014*
+
+Para los efectos de la determinación de la base se atenderá a lo establecido en la Sección I del Capítulo IV del Título IV de la Ley del Impuesto Sobre la Renta y a sus disposiciones reglamentarias.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Los contribuyentes que obtengan ingresos por la enajenación de bienes inmuebles, efectuarán el pago del impuesto por cada una de las operaciones que realicen, aplicando la tasa del 5% sobre la base determinada de acuerdo con el párrafo que antecede y se enterará mediante declaración que se presentará dentro de los 30 días hábiles siguientes a la fecha de enajenación.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+En el caso de operaciones consignadas en escritura pública, los notarios y demás fedatarios que por disposición legal tengan funciones notariales, bajo su responsabilidad, calcularán y recaudarán el impuesto a que se refiere este capítulo y lo enterarán en las oficinas autorizadas mediante declaración que se presentará dentro de los treinta días hábiles siguientes a la fecha en la que se firme la escritura.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Si para calcular el impuesto señalado, los contribuyentes o los fedatarios atienden al valor del avalúo del bien objeto de la enajenación, practicado por persona autorizada por las autoridades fiscales conforme a lo establecido en el siguiente artículo, deberán presentar la información relativa a los avalúos utilizados, en la declaración que corresponda, en términos de este artículo.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Los fedatarios deberán verificar que los avalúos que sirvan de base para el cálculo del impuesto a que se refiere este capítulo hubieren sido realizados por peritos inscritos en el Padrón de Peritos Valuadores del Estado de Yucatán.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Además, los fedatarios públicos deberán constatar que los avalúos cuenten con la validación de la Dirección del Catastro del Instituto de Seguridad Jurídica Patrimonial de Yucatán.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Los fedatarios quedan relevados de la obligación de efectuar el cálculo y entero del impuesto a que se refiere este artículo cuando la enajenación se realice por personas físicas dedicadas a actividades empresariales, debiendo observarse al efecto lo dispuesto por la Ley del Impuesto Sobre la Renta y sus disposiciones reglamentarias. Lo establecido en este párrafo, no será aplicable tratándose de las personas físicas que tributan conforme a la Sección IV del Capítulo II de (sic) Título IV de la Ley del Impuesto Sobre la Renta.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Para los efectos del párrafo anterior, las personas deberán acreditar ante el fedatario su inscripción en el Registro Estatal de Contribuyentes con la obligación de pago del Impuesto Cedular Sobre la Obtención de Ingresos por Actividades Empresariales, en caso contrario, el fedatario estará obligado a efectuar el cálculo y el entero del impuesto al que se refiere el presente capítulo.
+
+###### Artículo 20-J.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Los contribuyentes podrán solicitar la práctica de un avalúo por peritos valuadores registrados en el Padrón de Peritos Valuadores del Estado de Yucatán.
+
+Las personas que realicen los avalúos deberán contar con un registro vigente en el Padrón de Peritos Valuadores del Estado de Yucatán ante la Dirección del Catastro del Instituto de Seguridad Jurídica Patrimonial de Yucatán, en términos de lo dispuesto en el Código Fiscal del Estado de Yucatán, en la Ley que crea el Instituto de Seguridad Jurídica Patrimonial de Yucatán y demás disposiciones aplicables.
+
+Los avalúos elaborados por los peritos valuadores a que se refiere el párrafo anterior, que se presenten ante la Agencia de Administración Fiscal de Yucatán deberán estar validados por la Dirección del Catastro del Instituto de Seguridad Jurídica Patrimonial de Yucatán, en términos de lo dispuesto en el Código Fiscal del Estado de Yucatán, la Ley que crea el Instituto de Seguridad Jurídica Patrimonial de Yucatán y demás disposiciones legales y normativas aplicables.
+
+*REFORMADO, D.O. 7 DE JUNIO DE 2022*
+
+Las autoridades fiscales estarán facultadas para practicar, ordenar, revisar o tomar en cuenta el avalúo del bien objeto de la enajenación, lo anterior con independencia del ejercicio de sus facultades de comprobación. Para efectos de la práctica de los avalúos, la Agencia de Administración Fiscal de Yucatán podrá solicitar al Instituto de Seguridad Jurídica Patrimonial de Yucatán su realización.
+
+##### Sección TERCERA · DE LAS EXENCIONES
+
+###### Artículo 20-K.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 30 DE DICIEMBRE DE 2021*
+
+No se pagará el impuesto a que se refiere este capítulo por los ingresos percibidos por la enajenación de la casa habitación del contribuyente, siempre que el monto de la contraprestación obtenida no exceda de setecientas mil unidades de inversión y la transmisión se formalice ante fedatario público. Por el excedente, el referido fedatario determinará la ganancia, calculará y enterará el impuesto en los términos de este capítulo. Para determinar la ganancia se deberán considerar las deducciones en la proporción que resulte de dividir el excedente entre el monto de la contraprestación obtenida.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 30 DE DICIEMBRE DE 2021*
+
+Para los efectos de este artículo, los contribuyentes deberán acreditar ante el fedatario público que formalice la operación, que el inmueble objeto de esta es la casa habitación del contribuyente, con cualquiera de los documentos comprobatorios que se mencionan a continuación, siempre que el domicilio consignado en dicha documentación coincida plenamente o, en su caso, con alguno de los elementos fundamentales del domicilio del bien inmueble enajenado, utilizados en el instrumento correspondiente y que el fedatario público haga constar esta situación cuando formalice la operación:
+
+*REFORMADA, D.O. 19 DE FEBRERO DE 2014*
+
+Credencial de elector vigente.
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2021*
+
+Comprobantes fiscales de los pagos efectuados por la prestación de los servicios de energía eléctrica o de telefonía fija.
+
+*REFORMADA, D.O. 19 DE FEBRERO DE 2014*
+
+Estado de cuenta que proporcione alguna institución de las que componen el sistema financiero, por casas comerciales o de tarjetas de crédito no bancarias.
+
+*REFORMADO, D.O. 19 DE FEBRERO DE 2014*
+
+La documentación a que se refieren las fracciones anteriores deberá estar a nombre del contribuyente, de su cónyuge, de sus ascendientes o sus descendientes, en línea recta.
+
+*REFORMADO, D.O. 19 DE FEBRERO DE 2014*
+
+Para efectos de este artículo, se considera que la casa-habitación del contribuyente comprende además la superficie del terreno que no exceda de tres veces el área cubierta por las construcciones que integran la casa-habitación. Si la superficie del terreno excede de tres veces el área de construcción, se pagará el impuesto por el ingreso obtenido por la superficie del terreno excedente.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+La exención prevista en este artículo será aplicable siempre que durante los tres años inmediatos anteriores a la fecha de enajenación de que se trate, el contribuyente no hubiere enajenado otra casa habitación por la que hubiera obtenido la exención prevista en este artículo y manifieste, bajo protesta de decir verdad, dichas circunstancias ante el fedatario público ante quien se protocolice la operación.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+En el caso de operaciones consignadas en escritura pública, exentas del pago del impuesto establecido en este capítulo, los fedatarios públicos que por disposición legal tengan funciones notariales, bajo su responsabilidad, deberán presentar la información relativa a los datos de las operaciones exentas, mediante declaración, a través de los medios que para tal efecto apruebe la Agencia de Administración Fiscal de Yucatán, dentro de los treinta días hábiles siguientes a aquel en el que se firme la escritura.
+
+##### Sección CUARTA · DE LOS RESPONSABLES SOLIDARIOS
+
+###### Artículo 20-L.
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Son solidariamente responsables del pago de este impuesto:
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2021*
+
+Los notarios y demás fedatarios que por disposición legal desempeñen funciones notariales y tengan la obligación de calcular y enterar el impuesto conforme a este capítulo, y
+
+Los funcionarios y empleados públicos que autoricen cualquier trámite relacionado con la enajenación de bienes inmuebles por los que se debió haber pagado este impuesto, sin haberse cerciorado de su pago.
+
+#### Capítulo III · IMPUESTO SOBRE EROGACIONES POR REMUNERACIÓN AL TRABAJO PERSONAL
+
+##### Sección PRIMERA · DEL OBJETO
+
+###### Artículo 21.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 31 DE DICIEMBRE DE 2019*
+
+El objeto de este impuesto lo constituyen las erogaciones que se efectúen en el estado de Yucatán por concepto de remuneración al trabajo personal subordinado, así como las erogaciones por remuneraciones a honorarios asimilables a salarios, siempre y cuando los servicios que las generen se efectúen en el territorio del Estado, bajo la dirección o subordinación de un patrón, contratista, intermediario, tercero o cualquiera que sea su denominación. También, se considera objeto de este impuesto, el servicio personal cuando se preste en el territorio del estado de Yucatán no obstante que se cubra su remuneración en otra entidad federativa.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2014*
+
+Para los efectos de este artículo, se entienden por erogaciones destinadas a remunerar el trabajo personal subordinado, los salarios y demás contraprestaciones que deriven de una relación laboral, incluyendo las provenientes de comisiones, premios, gratificaciones, primas dominicales, vacacionales y por antigüedad; así como cualquier otra contraprestación destinada a remunerar el trabajo personal subordinado, independientemente de la designación que se le dé, así como las cantidades que por concepto de alimentos proporcionen sociedades universales y particulares a sus integrantes de acuerdo con la legislación civil del Estado de Yucatán, así mismo, los rendimientos y anticipos, que obtengan los miembros de las sociedades cooperativas de producción. También se entiende por erogaciones destinadas a remunerar el trabajo personal subordinado, los fondos de previsión social a que se refiere el artículo 58 de la Ley General de Sociedades Cooperativas, que se entreguen a los cooperativistas, cuando dicho fondo no sea deducible en los términos de la fracción XXI del artículo 27 de la Ley del Impuesto sobre la Renta.
+
+Se entiende por honorarios asimilables a salarios, las erogaciones por concepto de contraprestación al servicio personal independiente, siempre y cuando éste se preste bajo la dirección del prestatario, en forma preponderante y, siempre que el servicio se lleve a cabo en las instalaciones del mismo.
+
+Para los efectos del párrafo anterior, se entiende que una persona presta servicios preponderantemente a un prestatario, cuando los ingresos percibidos de dicho prestatario en el ejercicio fiscal inmediato anterior, represente más del 50% del total de sus ingresos obtenidos.
+
+También se entiende por honorarios asimilables a salarios, las remuneraciones que se paguen a miembros de consejos directivos, de vigilancia o consultivos, administradores únicos, comisarios, directores y gerentes generales.
+
+##### Sección SEGUNDA · DE LOS SUJETOS
+
+###### Artículo 22.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Están obligados al pago de este impuesto las personas físicas, las personas morales y las unidades económicas, sean residentes o no en el estado de Yucatán, que realicen las erogaciones a que se refiere el artículo inmediato anterior.
+
+*REFORMADO [N. DE E. CON SUS FRACCIONES], D.O. 26 DE DICIEMBRE DE 2006*
+
+Para los fines de este impuesto, son residentes en el Estado de Yucatán las personas físicas, las personas morales y los demás sujetos a que se refiere el presente capítulo, que realicen las erogaciones a que se refiere el artículo 21 de esta ley y que:
+
+Habiten transitoria o permanentemente en el Estado.
+
+Cuenten con una o más sucursales, bodegas, instalaciones, locales u oficinas en el Estado.
+
+Realicen las actividades gravadas conforme al presente capítulo.
+
+###### Artículo 22 BIS.
+
+*REFORMADO, D.O. 23 DE NOVIEMBRE DE 2021*
+
+Están obligadas a retener y enterar este impuesto las personas físicas, las personas morales y las unidades económicas que subcontraten servicios especializados o de ejecución de obras especializadas con un intermediario, contratista, tercero o cualquiera que sea su denominación, domiciliado dentro o fuera del territorio del Estado.
+
+Las personas físicas, morales o unidades económicas que subcontraten la prestación de servicios especializados o de ejecución de obras especializadas con un intermediario, contratista, tercero o cualquiera que sea su denominación, deberán cumplir con las obligaciones establecidas en este capítulo, adicionalmente a las disposiciones establecidas en el Código Fiscal del Estado de Yucatán.
+
+Para los efectos de este Capítulo, se entenderá por prestación de servicios especializados o de ejecución de obras especializadas lo que al respecto establezca la Ley Federal del Trabajo.
+
+La retención se efectuará en el momento en que se pague la contraprestación por los servicios especializados o de ejecución de obras especializadas subcontratados.
+
+La retención del impuesto prevista anteriormente no libera a los prestadores de los servicios especializados o de ejecución de obras especializadas que hubieran sido objeto de la retención, de la obligación de presentar la declaración de pago del impuesto, prevista en el artículo 26 de esta ley.
+
+###### Artículo 22 TER.
+
+*REFORMADO, D.O. 23 DE NOVIEMBRE DE 2021*
+
+Los intermediarios, contratistas, terceros o cualquiera que sea su denominación que presten servicios especializados o de ejecución de obras especializadas, deberán presentar aviso por cada uno de los establecimientos en donde presten los servicios especializados o de ejecución de obras especializadas; dicho aviso deberá presentarse mediante las formas aprobadas por la Agencia de Administración Fiscal de Yucatán mediante reglas de carácter general, dentro de los siguientes diez días posteriores a la firma del contrato suscrito o al primer mes de inicio de la prestación de los servicios o bien, de la fecha en que se hubieran modificado las condiciones o términos con las que se contrató el servicio.
+
+###### Artículo 22-QUATER.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Están obligados a efectuar la retención del impuesto, las dependencias y organismos auxiliares de la administración pública estatal o municipal que otorguen contratos de obra pública con personas físicas o morales domiciliadas dentro o fuera del territorio del estado, y posteriormente enterarlo a la Agencia de Administración Fiscal de Yucatán mediante las formas autorizadas a través de las reglas de carácter general que para tal efecto emita dicha agencia.
+
+Las dependencias y organismos auxiliares de la administración pública estatal o municipal que otorguen contratos de obra pública con personas físicas o morales domiciliadas dentro o fuera del territorio del estado deberán cumplir con las obligaciones establecidas en este capítulo, adicionalmente a las disposiciones establecidas en el Código Fiscal del Estado de Yucatán.
+
+Para determinar la cantidad a retener se tomará como base del impuesto, la cantidad establecida por concepto de mano de obra en el presupuesto autorizado de la obra pública, aplicando la tasa del 2 por ciento por cada pago que se realice con recursos estatales o municipales de estimaciones por trabajos ejecutados, que se otorgue a la persona física o moral que se le adjudicó el contrato de obra pública a cuenta de pago final y hasta la terminación de la obra.
+
+El impuesto retenido deberá enterarse a más tardar el día 10 del mes de calendario siguiente a aquel en que se efectuaron las retenciones o el día hábil siguiente si aquél no lo fuere, mediante declaración que para tal efecto autorice la Agencia de Administración Fiscal de Yucatán mediante reglas de carácter general. Para que sea acreditable el impuesto retenido deberá haberse enterado previamente
+
+La retención del impuesto prevista anteriormente no libera a las personas físicas y morales domiciliadas dentro o fuera del territorio del estado que ejecuten obra pública que hubieran sido objeto de la retención, de la obligación de presentar la declaración de pago del impuesto, prevista en el artículo 26 de esta ley, cuando sean sujetos del impuesto.
+
+##### Sección TERCERA · DE LA BASE
+
+###### Artículo 23.
+
+(F. DE E., D.O. 9 DE ENERO DE 2006)
+
+La base de este impuesto es el monto total de las erogaciones que se realicen en términos del artículo 21 de esta ley.
+
+##### Sección CUARTA · DE LA TASA
+
+###### Artículo 24.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 26 DE DICIEMBRE DE 2025*
+
+El impuesto se determinará aplicando a la base la tasa del 3.75%.
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Tratándose de erogaciones realizadas a favor de los trabajadores de los Poderes Legislativo, Ejecutivo o Judicial del estado de Yucatán, de trabajadores de los organismos autónomos estatales, de los organismos o empresas de la Administración Pública estatal, se aplicará una tasa del 1%, en adición a la tasa prevista en el párrafo anterior.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+La tasa adicional prevista en el párrafo anterior no será aplicable a las universidades e instituciones de educación superior a las que la Ley otorgue autonomía.
+
+##### Sección QUINTA · DE LA CAUSACIÓN
+
+###### Artículo 25.
+
+(F. DE E., D.O. 9 DE ENERO DE 2006)
+
+Este impuesto se causará en el momento en que se efectúen las erogaciones a que se refiere el artículo 21 de esta ley.
+
+##### Sección SEXTA · DE LA ÉPOCA Y LUGAR DE PAGO
+
+###### Artículo 26.
+
+*REFORMADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+El impuesto se pagará mediante declaración mensual definitiva, que presentarán los contribuyentes en las oficinas autorizadas por la Agencia de Administración Fiscal de Yucatán, a más tardar el día diez del mes de calendario siguiente, a la fecha de su causación o el día hábil siguiente si aquél no lo fuere.
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Los retenedores de este impuesto deberán presentar declaración definitiva del impuesto retenido y hacer el entero de este, en las oficinas autorizadas por la Agencia de Administración Fiscal de Yucatán, a más tardar el día diez del mes calendario siguiente a la fecha en que se hubiera efectuado la retención, o el día hábil siguiente si aquel no lo fuere.
+
+##### Sección SÉPTIMA · DE LAS EXENCIONES
+
+###### Artículo 27.
+
+Están exentas del pago de este impuesto:
+
+Las erogaciones que se efectúen por concepto de:
+
+Indemnizaciones derivadas de la rescisión o terminación de la relación laboral;
+
+Indemnizaciones por riesgos de trabajo que se concedan de acuerdo con las leyes o contratos respectivos;
+
+Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
+
+Participación de los trabajadores en las utilidades de las empresas;
+
+Pagos por gastos funerarios, y
+
+Contraprestaciones cubiertas a trabajadores domésticos.
+
+Las erogaciones que efectúen:
+
+(DEROGADO, D.O. 30 DE DICIEMBRE DE 2009)
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2006*
+
+Instituciones y asociaciones sin fines de lucro que, exclusivamente, promuevan o realicen asistencia social, actividades culturales, sociales o deportivas no profesionales;
+
+Sindicatos, agrupaciones de empresarios o de propietarios en cámaras, uniones o asociaciones, agrupaciones de profesionistas en institutos, colegios o asociaciones sin fines de lucro;
+
+Instituciones de beneficencia reconocidas como tales por el Ejecutivo del Estado;
+
+Partidos y agrupaciones políticas debidamente constituidos conforme a la ley de la materia;
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2007)
+
+Ejidos y comunidades;
+
+Uniones de ejidos y de comunidades;
+
+Empresas sociales constituidas por avecindados e hijos de ejidatarios con derechos a salvo, y
+
+Unidades agrícolas industriales de la mujer campesina.
+
+##### Sección OCTAVA · DE LOS ESTÍMULOS FISCALES
+
+###### Artículo 27 A.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2006*
+
+Las personas físicas y morales, así como los entes económicos sin personalidad jurídica, a que hace referencia el artículo 22 de esta ley, no pagarán el impuesto a que se refiere este capítulo durante su primer año de actividades en el Estado de Yucatán.
+
+La fecha de inicio de actividades será la que se señale en el formulario de registro presentado ante el Servicio de Administración Tributaria de la Secretaría de Hacienda y Crédito Público.
+
+###### Artículo 27 B.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2006*
+
+No están comprendidas en el supuesto previsto en el artículo anterior quienes:
+
+Con anterioridad a la entrada en vigor de esta disposición ya estuvieren operando;
+
+Las que provengan de la escisión o fusión de sociedades, en los términos de la legislación aplicable;
+
+Las que reanuden actividades;
+
+Las que cambien de denominación o razón social, o
+
+*REFORMADA, D.O. 23 DE NOVIEMBRE DE 2021*
+
+Aquellas cuyos trabajadores provengan de sustitución patronal.
+
+###### Artículo 27 C.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2006*
+
+Los contribuyentes que generen en forma directa nuevos empleos permanentes en el Estado, no pagarán durante el período equivalente a un año, el impuesto establecido en este capítulo, por las erogaciones destinadas a remunerar dichos empleos y a partir de la contratación o registro de los nuevos trabajadores, en cualquiera de las instituciones de seguridad social que operan en el Estado.
+
+Se consideran nuevos empleos los de carácter permanente, que se contraten en forma adicional al promedio mensual de la plantilla de personal que hubiere ocupado el contribuyente durante el año calendario inmediato anterior, al de la contratación del personal.
+
+No están comprendidas en este artículo, las remuneraciones correspondientes a los empleos de carácter eventual y las que tengan por objeto sustituir a otro trabajador.
+
+*ADICIONADO, D.O. 23 DE NOVIEMBRE DE 2021*
+
+No se considerarán como nuevos empleos, cuando se trate únicamente de sustitución patronal.
+
+###### Artículo 27 D.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2006*
+
+Para disfrutar de los beneficios que establece esta sección, los contribuyentes deberán cumplir con las demás disposiciones que para tal efecto expida el Ejecutivo del Estado, para el cumplimiento preciso de sus obligaciones fiscales.
+
+##### Sección NOVENA · DE LA RETENCIÓN POR PRESTACIÓN DE SERVICIOS
+
+###### Artículo 27-E.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 23 DE NOVIEMBRE DE 2021*
+
+Las personas físicas, morales o unidades económicas que subcontraten con un intermediario, contratista, tercero o cualquiera que sea su denominación, domiciliado dentro o fuera del territorio del Estado, la prestación de servicios especializados o de ejecución de obras especializadas, por la que se tenga la obligación de pagar el impuesto previsto en este Capítulo, deberán:
+
+*REFORMADA, D.O. 23 DE NOVIEMBRE DE 2021*
+
+Retener el impuesto que se cause conforme a las disposiciones de esta ley y expedir al prestador de servicios especializados o de ejecución de obras especializada la constancia de la retención dentro de los cinco días siguientes a la fecha en que se efectuó dicha retención, en el formato que para tal efecto autorice la Agencia de Administración Fiscal de Yucatán mediante reglas de carácter general.
+
+*REFORMADA, D.O. 23 DE NOVIEMBRE DE 2021*
+
+Presentar aviso por cada uno de los establecimientos en donde contraten los servicios especializados o de ejecución de obras especializadas; dicho aviso deberá presentarse mediante las formas aprobadas por la Agencia de Administración Fiscal de Yucatán a través de reglas de carácter general, dentro de los cinco días siguientes a la firma del contrato suscrito o al primer mes de inicio de la prestación de los servicios o bien, de la fecha en que se hubieran modificado las condiciones o términos en los que se contrató el servicio.
+
+En el aviso a que se refiere esta fracción deberá especificarse que la persona con la que se suscribió el contrato de prestación de servicios especializados o de ejecución de obras especializadas se encuentra inscrita en el Registro Estatal de Contribuyentes; en caso de no hacerlo, la autoridad fiscal tendrá por inscrito en el Registro Estatal de Contribuyentes al prestador de servicios especializados o de ejecución de obras especializadas con la obligación de cubrir el impuesto sobre erogaciones por remuneración al trabajo personal.
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Presentar aviso de alta o aumento de obligaciones por el inicio de la retención del impuesto, este aviso se presentará de forma simultánea con el aviso señalado en la fracción anterior, dentro de los cinco días siguientes a la firma del contrato suscrito o al primer mes de inicio de la prestación de los servicios.
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Presentar declaraciones mensuales definitivas del impuesto retenido y enterarlo en términos de este capítulo.
+
+*REFORMADO, D.O. 23 DE NOVIEMBRE DE 2021*
+
+El retenedor estará obligado a presentar sus declaraciones, aun cuando no exista impuesto a pagar, mientras no presente el aviso de disminución de sus obligaciones como retenedor o suspensión de actividades.
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Llevar los registros contables, que permitan identificar los importes de las retenciones que de conformidad con este capítulo estén obligados a efectuar.
+
+*REFORMADA, D.O. 23 DE NOVIEMBRE DE 2021*
+
+Rendir la información relativa a los trabajos subcontratados o recibidos de prestadores de servicios especializados o de ejecución de obras especializadas, de conformidad con las disposiciones de carácter general que para el efecto emita la Agencia de Administración Fiscal de Yucatán.
+
+###### Artículo 27 F.
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+La retención a que se refiere el artículo 22 Bis se determinará conforme a lo siguiente:
+
+*REFORMADA, D.O. 23 DE NOVIEMBRE DE 2021*
+
+El comprobante fiscal que expida el prestador de servicios especializados o de ejecución de obras especializadas señalará, en forma expresa y por separado, los importes de los conceptos por los que se cause el impuesto; la suma de dichos importes será la base para el cálculo de la retención.
+
+*REFORMADA, D.O. 23 DE NOVIEMBRE DE 2021*
+
+En caso de que el comprobante no se expida en los términos de la fracción anterior, el retenedor deberá solicitar por escrito, dentro de los cinco días hábiles siguientes a la fecha de expedición del comprobante, al prestador de servicios especializados o de ejecución de obras especializadas, que le dé a conocer por el mismo medio, el importe total de los conceptos por los que se cause el impuesto establecido en el presente capítulo. La suma de dichos importes será la base para la retención.
+
+*REFORMADO, D.O. 23 DE NOVIEMBRE DE 2021*
+
+La información a que se refiere la fracción anterior deberá suministrarse por el prestador de servicios especializados o de ejecución de obras especializadas al retenedor, dentro de los cinco días hábiles posteriores a la recepción del escrito mencionado.
+
+*REFORMADO, D.O. 23 DE NOVIEMBRE DE 2021*
+
+En el supuesto de que, el prestador de los servicios especializados o de ejecución de obras especializadas no expida el comprobante señalado en la fracción I de este artículo, o bien no proporcione el escrito previsto en la fracción II, la base para la retención será el total de las contraprestaciones efectivamente pagadas en el mes que corresponda.
+
+La base a que se refiere el párrafo anterior, se determinará sin incluir la contribución que se traslade en forma expresa y por separado en el comprobante, independientemente de la denominación con que se designe. A dicha base se le aplicará la tasa que corresponda de conformidad con lo establecido en el artículo 24 de esta ley.
+
+###### Artículo 27-G.
+
+*REFORMADO, D.O. 23 DE NOVIEMBRE DE 2021*
+
+En caso de que el retenedor hubiera retenido en exceso el importe del impuesto al prestador de servicios especializados o de ejecución de obras especializadas, este último podrá solicitar la devolución del pago indebido que proceda, en términos de lo dispuesto en el Código Fiscal del Estado de Yucatán.
+
+De igual manera, el prestador de los servicios especializados o de ejecución de obras especializadas podrá acreditar el impuesto que le haya sido retenido contra el impuesto a cargo que le corresponda, hasta agotarlo o solicitar su devolución. El saldo cuya devolución se solicite no podrá acreditarse en declaraciones posteriores. Para que sea acreditable el impuesto retenido deberá haberse enterado previamente.
+
+###### Artículo 27 H.
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+El retenedor será responsable solidario en términos de lo dispuesto en el Código Fiscal del Estado de Yucatán.
+
+*REFORMADO, D.O. 23 DE NOVIEMBRE DE 2021*
+
+Cuando no se efectúen las retenciones a que se refiere el artículo 22 Bis y no se enteren de conformidad con lo señalado en este capítulo, las autoridades fiscales presumirán, salvo prueba en contrario, que el impuesto omitido es el que resulte de aplicar la tasa a que se refiere el primer párrafo del artículo 24 de esta ley, al total de las contraprestaciones pactadas con el prestador del servicio.
+
+##### Sección NOVENA BIS · DE LA RETENCIÓN POR CONTRATOS DE OBRA PÚBLICA
+
+###### Artículo 27-H BIS.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Las dependencias y organismos auxiliares de la administración pública estatal o municipal que celebren contratos de obra pública con personas físicas o morales, domiciliadas dentro o fuera del territorio del Estado, por las que se tenga la obligación de pagar el impuesto previsto en el presente capítulo deberán:
+
+Presentar aviso de alta o aumento de obligaciones por el inicio de la retención del impuesto, de conformidad al Código Fiscal del Estado de Yucatán.
+
+Retener el impuesto que se cause conforme a las disposiciones de esta Ley y expedir al contratista de obra pública la constancia de la retención dentro de los cinco días hábiles siguientes a la fecha en que se efectuó dicha retención, en los términos establecidos en las reglas de carácter general que emita la Agencia de Administración Fiscal de Yucatán.
+
+Presentar declaraciones mensuales del impuesto retenido y enterarlo en términos de este Capítulo.
+
+El retenedor estará obligado a presentar sus declaraciones, aun cuando no exista impuesto a pagar, mientras no presente el aviso de término del contrato o suspensión de actividades como retenedor.
+
+Llevar los registros presupuestales y contables que permitan identificar los importes de las retenciones que conforme a este Capítulo estén obligados a efectuar.
+
+Rendir la información relativa a los contratos de obra pública sujetos a retención, conforme a las disposiciones de carácter general que para tal efecto emita la Agencia de Administración Fiscal de Yucatán.
+
+###### Artículo 27-H TER.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Cuando no se efectúen las retenciones a que se refieren los artículos 22 Quater, y no se enteren de conformidad con lo señalado en este capítulo, las autoridades fiscales presumirán, salvo prueba en contrario, que la retención del impuesto es el que resulte de aplicar la tasa a que se refiere el primer párrafo del artículo 22 Quater, de esta ley, al total de las estimaciones por trabajos ejecutados por las personas físicas o morales que se le adjudicó el contrato de obra pública.
+
+##### Sección DÉCIMA · DE LAS OBLIGACIONES
+
+###### Artículo 27 I.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Los contribuyentes de este impuesto tienen, además de las obligaciones señaladas en este capítulo y en las demás disposiciones fiscales, las siguientes:
+
+Llevar y conservar su contabilidad de conformidad con el Código Fiscal del Estado de Yucatán, y conforme a las reglas de carácter general que, en su caso, emita la Agencia de Administración Fiscal de Yucatán.
+
+Llevar y conservar los demás documentos que sean necesarios para acreditar que se ha cumplido con las obligaciones fiscales previstas en este capítulo.
+
+###### Artículo 27 J.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Los contribuyentes que realicen las erogaciones objeto de este impuesto y que deriven de construcción por obra o tiempo determinado, tendrán, independientemente de las obligaciones de carácter general previstas en este capítulo, las siguientes:
+
+Presentar el Aviso de Inicio de Obra que corresponda al domicilio en donde se realizarán los trabajos, dentro del plazo de diez días hábiles previos al inicio de la construcción, o dentro de los diez días posteriores a la firma del contrato de obra, lo que suceda primero, en el que informarán lo siguiente:
+
+Fecha de inicio de los trabajos.
+
+Tipo de obra a ejecutar, pública o privada.
+
+Ubicación de la obra.
+
+Número de trabajadores.
+
+Tiempo de duración de la obra.
+
+Costo total de mano de obra.
+
+Número de Licencia de Construcción.
+
+Número de metros cuadrados de construcción.
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2022*
+
+Presentar el Aviso de Incidencias de Obra, correspondiente a la suspensión, reanudación, modificación, cancelación y terminación de la obra, dentro de los diez días hábiles siguientes a la fecha de la incidencia.
+
+Los avisos a que se refiere este artículo deberán presentarse a través de los medios que para tal efecto disponga la Agencia de Administración Fiscal de Yucatán mediante reglas de carácter general.
+
+###### Artículo 27 K.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 29 DE DICIEMBRE DE 2022*
+
+Los contribuyentes que hayan realizado pagos a más de cien trabajadores en promedio mensual o que hayan erogado más de \$12'000,000.00 moneda nacional por concepto de remuneración al trabajo personal subordinado, así como las erogaciones por remuneraciones a honorarios asimilables a salarios en el ejercicio fiscal, en términos del artículo 21 de esta ley, deberán acreditar el cumplimiento de las obligaciones fiscales mediante la presentación del dictamen emitido por contador público registrado ante la Agencia de Administración Fiscal de Yucatán.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Los contribuyentes a que se refiere el párrafo anterior deberán presentar el aviso correspondiente a más tardar el 31 de marzo del ejercicio siguiente al que se dictaminen y el dictamen a más tardar el 30 de junio del ejercicio inmediato posterior al que se dictamina, ambos en términos del Código Fiscal del Estado de Yucatán y de las reglas de carácter general que para tal efecto expida la Agencia de Administración Fiscal de Yucatán. Tanto el aviso como el dictamen se presentarán en las oficinas autorizadas por la Agencia de Administración Fiscal de Yucatán.
+
+*DEROGADO TERCER PÁRRAFO, D.O. 26 DE DICIEMBRE DE 2025*
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+En caso de que en el dictamen se determinen diferencias a pagar, estas deberán enterarse mediante declaración complementaria en las oficinas autorizadas por la Agencia de Administración Fiscal de Yucatán dentro de los diez días siguientes a la presentación del dictamen.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Lo dispuesto anteriormente no será aplicable a los contribuyentes que, estando obligados a presentar el dictamen en términos de este artículo, decidan presentar información alternativa al dictamen y pagar el impuesto mediante declaración mensual definitiva, siempre que reúnan los requisitos establecidos en las disposiciones de carácter general que emita la Agencia de Administración Fiscal de Yucatán.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2022*
+
+La Agencia de Administración Fiscal de Yucatán está facultada para emitir las reglas de carácter general para el cumplimiento de la obligación de los contribuyentes señalada en el párrafo cuarto de este artículo.
+
+*ADICIONADO, D.O. 29 DE DICIEMBRE DE 2022*
+
+Lo dispuesto en este artículo no será aplicable a los poderes legislativo, ejecutivo o judicial estatal y federal, así como a los organismos autónomos estatales y federales, los organismos o empresas de la administración pública estatal y federal, las universidades e instituciones de educación superior cuya ley de creación otorgue autonomía, ni a los municipios.
+
+#### Capítulo IV · IMPUESTO SOBRE LOTERÍAS, RIFAS, SORTEOS, CONCURSOS Y JUEGOS CON CRUCE DE APUESTAS LEGALMENTE PERMITIDOS
+
+##### Sección PRIMERA · DEL OBJETO
+
+###### Artículo 28.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2009*
+
+Es objeto de este impuesto, el ingreso en efectivo, en especie o en el valor de los servicios, que perciban las personas físicas y morales organizadoras o beneficiarias de loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos, aún cuando por dichas actividades no se cobre cantidad alguna que represente el derecho a participar en las mismas.
+
+Este impuesto se causará independientemente de la denominación que se le dé al pago necesario para participar en las actividades anteriormente mencionadas.
+
+*ADICIONADO, D.O. 22 DE DICIEMBRE DE 2011*
+
+Quedan comprendidos en los juegos con cruce de apuestas, independientemente del nombre con el que se les designe, aquéllos que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos y su Reglamento, así como la realización de juegos y concursos en los que el premio se obtenga por la destreza del participante en el uso de máquinas, independientemente de que en el desarrollo de los mismos se utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares. También quedan comprendidos en los juegos con cruce de apuestas, aquéllos en los que sólo se reciban, capten, crucen o exploten apuestas. Asimismo, quedan comprendidos en los sorteos, los concursos en los que se ofrezcan premios y en alguna etapa de su desarrollo intervenga directa o indirectamente el azar.
+
+##### Sección SEGUNDA · DEL SUJETO
+
+###### Artículo 29.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2009*
+
+Están obligados al pago de este impuesto las personas físicas y morales que en el Estado, habitual u ocasionalmente:
+
+Organicen, administren, exploten o patrocinen loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos; asimismo las que obtengan o cobren premios en efectivo, en especie o en el valor de los servicios;
+
+Reciban o registren apuestas dentro del Estado, independientemente de que el organizador del evento esté fuera del Estado y/o el desarrollo del evento sea fuera del mismo Estado;
+
+Cobren los premios derivados de las actividades enunciadas en la fracción primera de este artículo, cuando los billetes, boletos o contraseñas sean cobrados en el Estado, independientemente del lugar en que se realice el evento, y
+
+Reciban o cobren premios en el territorio del Estado, sin importar que el evento se hubiere celebrado fuera de éste.
+
+##### Sección TERCERA · DE LA BASE
+
+###### Artículo 30.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2009*
+
+La base de este impuesto será el total de los ingresos en efectivo, en especie o en el valor de los servicios que se obtenga por la celebración de loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos.
+
+De igual manera, será base de este impuesto los premios obtenidos en efectivo, en especie o en el valor de los servicios como resultado de la celebración de dichas loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos.
+
+Para el caso de los premios en especie se tomará como base gravable el valor de la facturación o el valor del avalúo que realicen las autoridades fiscales en este orden.
+
+Cuando no exista una contraprestación para participar en una lotería, rifa, sorteo, concurso o juego con cruce de apuestas legalmente permitidas, se considerará como base gravable el valor del premio otorgado, ya sea en efectivo, en especie o en el valor de los servicios.
+
+##### Sección CUARTA · DE LA TASA
+
+###### Artículo 31.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2009*
+
+Este impuesto se determinará y recaudará aplicando a la base gravable la tasa que para cada evento se establece a continuación:
+
+*REFORMADA, D.O. 22 DE DICIEMBRE DE 2011*
+
+El 6% al valor nominal de la suma de los billetes, boletos, fichas, tarjetas, contraseñas, documentos, registros distribuidos, o cualquier otro comprobante, así como bandas magnéticas, dispositivos electrónicos, u objetos similares, para participar en loterías, rifas y sorteos. Cuando los billetes, boletos, fichas, tarjetas, contraseñas, documentos, registros, o cualquier otro comprobante, así como bandas magnéticas, dispositivos electrónicos, u objetos similares, sean distribuidos gratuitamente o no se exprese su valor o la suma del valor de éstos sea inferior al monto de los premios, el impuesto se calculará sobre el valor total de los premios;
+
+*REFORMADA, D.O. 22 DE DICIEMBRE DE 2011*
+
+En el caso de organización, realización o explotación de juegos permitidos con cruce y/o captación de apuestas, tasa del 6% sobre el monto total de las apuestas, deduciéndose únicamente el valor del premio que se entregue por quien organice, realice o explote el juego permitido o por quien reciba, registre, cruce o capte las apuestas. Cuando la realización de juegos y concursos en los que el premio se obtenga por la destreza del participante en el uso de máquinas, o bien, en el uso de las mismas intervenga directa o indirectamente el azar el impuesto se determinará aplicando una cuota mensual de \$500.00 por máquina que tenga cada establecimiento.
+
+En el caso de concursos, el impuesto se determinará aplicando la tasa del 6% sobre el monto total de los ingresos obtenidos por las inscripciones que permitan participar en el evento;
+
+Quienes obtengan premios derivados de las loterías, rifas, sorteos o concursos a que se refiere esta sección, pagarán el impuesto que resulte de aplicar la tasa del 6% al valor del premio, mismo que será retenido y enterado por el organizador, o por quien organice, realice o explote los eventos, debiendo proporcionar la constancia de retención;
+
+La disposición contenida en el párrafo anterior también se aplica al organizador cuando el boleto premiado no haya sido vendido, y
+
+Quienes obtengan premios derivados de juegos permitidos con cruce o captación de apuestas, pagarán el impuesto que resulte de aplicar la tasa del 6% al valor del premio, mismo que será retenido y enterado por quien organice, realice o explote los eventos, o por quien reciba, registre, cruce o capte las apuestas, debiendo proporcionar la constancia de retención correspondiente.
+
+##### Sección QUINTA · ÉPOCA DE PAGO
+
+###### Artículo 32.
+
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2009*
+
+El pago de este impuesto deberá efectuarse dentro de los plazos siguientes:
+
+*REFORMADA, D.O. 19 DE DICIEMBRE DE 2013*
+
+Cuando las loterías, las rifas, los sorteos, los concursos y juegos con cruce de apuestas legalmente permitidos se realicen por contribuyentes habituales, se pagará el impuesto mediante declaración mensual definitiva, que presentarán los contribuyentes en las oficinas autorizadas por la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán, a más tardar el día diez del mes de calendario siguiente a la fecha de la celebración de las loterías, las rifas, los sorteos, los concursos y juegos con cruce de apuestas legalmente permitidos, conjuntamente con el importe del impuesto retenido, a cargo de quien obtuvo el premio, y
+
+Cuando se trate de contribuyentes eventuales, deberán otorgar un depósito equivalente al cincuenta por ciento del impuesto correspondiente al total del boletaje emitido, en efectivo o mediante fianza expedida por institución legalmente autorizada y presentarse ante las autoridades fiscales al día hábil siguiente de la realización del evento o actividad, con el boletaje sobrante en su caso, a fin de determinar los boletos vendidos y como consecuencia, la diferencia a cargo o a favor del contribuyente, con base en los porcentajes establecidos en este capítulo, debiendo enterar en ese mismo día el impuesto a cargo que resulte.
+
+Lo anterior, sin perjuicio de que la autoridad fiscalizadora intervenga directamente el día en que se celebre la actividad.
+
+El pago de este impuesto no libera de la obligación de obtener previamente los permisos o autorizaciones correspondientes.
+
+Los contribuyentes eventuales no podrán iniciar la lotería, rifa, sorteo, concurso o juego con cruce de apuestas legalmente permitido, si no han pagado el impuesto correspondiente a algún evento anterior, en caso de que lo adeude.
+
+##### Sección SEXTA · DE LAS EXENCIONES
+
+###### Artículo 33.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2009*
+
+No pagarán este impuesto:
+
+Los partidos y organizaciones políticas reconocidas;
+
+Las asociaciones religiosas registradas ante la Secretaría de Gobernación;
+
+Las agencias autorizadas que efectúen los sorteos para la adjudicación de vehículos automotores;
+
+Las dependencias del Gobierno del Estado;
+
+Los obtenidos de sorteos de bonos del ahorro nacional y de planes de ahorro administrados por el Patronato del Ahorro Nacional, y
+
+Cuando se de algunos de los siguientes supuestos:
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2014*
+
+Los juegos con apuestas y sorteos (sic) se lleven a cabo por personas morales sin fines de lucro autorizadas para recibir donativos deducibles para los efectos de la Ley del Impuesto sobre la Renta, a que se refiere el Artículo 79, fracciones VI, IX y XVII de dicha ley, siempre que destine la totalidad de sus ingresos, una vez descontados los premios efectivamente pagados, a los fines para los cuales fueron constituidas;
+
+Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio, o
+
+Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio.
+
+##### Sección SÉPTIMA · DE LAS OBLIGACIONES
+
+###### Artículo 34.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2009*
+
+Los contribuyentes que organicen, administren, exploten o patrocinen, loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos, tendrán, independientemente de las obligaciones de carácter general previstas en esta Ley, las siguientes:
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2014*
+
+Expedir boletos o comprobantes impresos por imprenta autorizada, que den derecho a participar en la lotería, rifa, sorteo, concurso o juego con cruce de apuestas legalmente permitidos numerados progresivamente, en los que se exprese el nombre de la empresa, el tipo de actividad, su costo, los datos de la imprenta autorizada, número de folios de boletos emitidos, la fecha de emisión, y presentarlos junto con la factura respectiva ante la Agencia de Administración Fiscal, para su autorización, cuando menos cinco días hábiles antes de que se lleve a cabo la actividad gravada, así como señalar en los boletos, billetes, contraseñas o instrumentos que permitan participar en las actividades mencionadas el valor de los premios, aun cuando éstos sean en especie. Dicha autoridad deberá proceder a sellar el boletaje;
+
+Vender únicamente boletos con autorización oficial;
+
+Retener el monto del impuesto que les corresponda cubrir, a cargo de quien reciba los premios, y
+
+Proporcionar al ganador del premio la constancia de retención del impuesto a su cargo.
+
+*ADICIONADA, D.O. 22 DE DICIEMBRE DE 2011*
+
+Los contribuyentes que realicen habitualmente loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos deberán solicitar su inscripción en el Registro Estatal de Contribuyentes, ante la autoridad fiscal que les corresponda dentro de los 15 días siguientes al inicio de sus operaciones, mediante la forma oficial autorizada; proporcionando la información relacionada con su identidad, domicilio y aquélla otra, que les sea solicitada.
+
+#### Capítulo V · IMPUESTO SOBRE HOSPEDAJE
+
+##### Sección PRIMERA · DEL OBJETO
+
+###### Artículo 35.
+
+*REFORMADO, D.O. 22 DE DICIEMBRE DE 2017*
+
+El objeto de este impuesto, lo constituyen las erogaciones realizadas por concepto de pago de servicios de hospedaje recibidos en el Estado de Yucatán.
+
+Se considera servicio de hospedaje, la prestación de alojamiento o albergue temporal de personas a cambio de una contraprestación, dentro de los que quedan comprendidos los servicios prestados en:
+
+Hoteles, moteles, albergues, posadas, hosterías, mesones, haciendas, campamentos, paraderos de casas rodantes, incluyendo los prestados bajo la modalidad de tiempo compartido.
+
+Casas o departamentos, enteros o por habitaciones privadas o compartidas.
+
+Cuando el servicio de hospedaje incluya servicios accesorios, tales como transporte, alimentación, uso de instalaciones y otros similares, y en la documentación comprobatoria no se desglosen o desagreguen los montos por la prestación de estos últimos, se entenderá que el valor de la contraprestación respectiva, corresponde en su totalidad al servicio de hospedaje.
+
+##### Sección SEGUNDA · DE LOS SUJETOS
+
+###### Artículo 36.
+
+Están obligadas al pago de este impuesto, las personas físicas y morales que realicen las erogaciones objeto del mismo, mediante las retenciones que deberán efectuarles los prestadores de los servicios de hospedaje.
+
+*ADICIONADO, D.O. 22 DE DICIEMBRE DE 2017*
+
+Cuando intervenga una persona física o moral en su carácter de intermediario, promotor o facilitador, por medio de plataformas tecnológicas, en el cobro de las erogaciones por el servicio de hospedaje, previsto en el artículo 35, estará obligada a enterar el pago del impuesto sobre hospedaje a la autoridad fiscal, en caso de que este se cubra a través de ella. En caso contrario, las personas físicas y las morales que presten los servicios de hospedaje señalados en este capítulo, deberán enterarlo a la autoridad fiscal.
+
+##### Sección TERCERA · DE LA BASE
+
+###### Artículo 37.
+
+(F. DE E., D.O. 9 DE ENERO DE 2006)
+
+La base para el cálculo del impuesto se integra con el monto total de las erogaciones gravadas.
+
+Se consideran erogaciones gravadas, los pagos totales a que se refiere el artículo 35 de esta ley, incluyendo las cantidades que se carguen o cobren por intereses normales, penas convencionales, mantenimiento por la modalidad de tiempo compartido y cualquier otro concepto que se adicione, relacionado con los servicios de hospedaje, excluyendo las devoluciones, descuentos, reducciones y bonificaciones recibidas. El Impuesto al Valor Agregado, no se incluirá para el cálculo de este gravamen.
+
+##### Sección CUARTA · DE LA TASA
+
+###### Artículo 38.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+La tasa que se aplicará a la base de cálculo de este impuesto es del 4.5% y su resultado se pagará en las oficinas autorizadas por la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán, en las formas oficiales autorizadas por la misma.
+
+##### Sección QUINTA · DE LA CAUSACIÓN
+
+###### Artículo 39.
+
+(F. DE E., D.O. 9 DE ENERO DE 2006)
+
+El impuesto a que se refiere este capítulo se causará en el momento en que se efectúen las erogaciones gravadas, se hagan exigibles dichas erogaciones o se expida el comprobante de pago correspondiente.
+
+##### Sección SEXTA · DE LA ÉPOCA DE PAGO
+
+###### Artículo 40.
+
+*REFORMADO, D.O. 22 DE DICIEMBRE DE 2017*
+
+El pago del impuesto se hará mediante el entero mensual de las retenciones que debió efectuar el prestador de los servicios que señala este capítulo, a más tardar el día diez del mes de calendario siguiente a la fecha de su causación, o el día hábil siguiente si aquél no lo fuere. Dicho pago se entenderá definitivo.
+
+La persona física o moral que, en su carácter de intermediario, promotor o facilitador, por medio de plataformas tecnológicas, intervenga de cualquier forma en el cobro de las erogaciones por el servicio de hospedaje y, en caso de que se cubra a través de ella el impuesto sobre hospedaje, deberá presentar a más tardar el día diez del mes de calendario siguiente o el día hábil siguiente, una declaración de manera agregada, por el total de las erogaciones, de conformidad con los formatos y mecanismos que para tal efecto establezca la Agencia de Administración Fiscal de Yucatán.
+
+Cuando la persona física o moral, en su carácter de intermediario, promotor o facilitador, por medio de plataformas tecnológicas, entere el pago del impuesto sobre hospedaje, liberará al prestador del servicio de hospedaje de las obligaciones establecidas en este artículo.
+
+##### Sección SÉPTIMA · DE LAS OBLIGACIONES
+
+###### Artículo 41.
+
+(F. DE E., D.O. 9 DE ENERO DE 2006)
+
+Las personas físicas y las morales que presten los servicios de hospedaje señalados en este capítulo, así como las que tengan a su cargo la administración de sistemas de tiempo compartido, o el mantenimiento u operación del establecimiento respectivo, estarán obligadas a:
+
+Solicitar su inscripción en el Registro Estatal de Contribuyentes, ante la autoridad fiscal que les corresponda dentro de los 15 días siguientes al inicio de sus operaciones, mediante la forma oficial autorizada; proporcionando la información relacionada con su identidad, domicilio y aquélla otra, les sea solicitada.
+
+*REFORMADA, D.O. 19 DE DICIEMBRE DE 2013*
+
+Retener a los usuarios de sus servicios el impuesto correspondiente y enterarlo a las oficinas autorizadas por la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán.
+
+*ADICIONADO [N. DE E. REPUBLICADO], D.O. 19 DE FEBRERO DE 2014*
+
+Los retenedores de este impuesto, están obligados a enterar una cantidad equivalente a la que debieron retener conforme a esta ley, aún cuando no hubieren efectuado la retención.
+
+###### Artículo 41-A.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Las personas físicas y morales que presten servicios de hospedaje de conformidad con el artículo 35 de esta Ley, y perciban las erogaciones por dicho concepto en términos del presente capítulo, y cuyos ingresos anuales sean de \$10,000,000.00 o más, deberán acreditar el cumplimiento de las obligaciones fiscales mediante la presentación del dictamen emitido por contador público registrado ante la Agencia de Administración Fiscal de Yucatán.
+
+Los sujetos obligados a que se refiere el párrafo anterior deberán presentar el aviso correspondiente a más tardar el 31 de marzo del ejercicio siguiente al que se dictaminen y el dictamen a más tardar el 30 de junio del ejercicio inmediato posterior al que se dictamina, ambos en términos del Código Fiscal del Estado de Yucatán y de las reglas de carácter general que para tal efecto expida la Agencia de Administración Fiscal de Yucatán. Tanto el aviso como el dictamen se presentarán en las oficinas autorizadas por la Agencia de Administración Fiscal de Yucatán.
+
+En caso de que en el dictamen se determinen diferencias a pagar, éstas deberán enterarse mediante declaración complementaria en las oficinas autorizadas por la Agencia de Administración Fiscal de Yucatán dentro de los diez días hábiles siguientes a la presentación del dictamen.
+
+La Agencia de Administración Fiscal de Yucatán está facultada para emitir las reglas de carácter general para el cumplimiento de la obligación de los contribuyentes señalada en el párrafo cuarto de este artículo.
+
+###### Artículo 41 BIS.
+
+*ADICIONADO, D.O. 22 DE DICIEMBRE DE 2017*
+
+La persona física o moral que, en su carácter de intermediario, promotor o facilitador, realice por medio de plataformas tecnológicas el cobro de las erogaciones por el servicio de hospedaje, previsto en el artículo 35, estará obligada a:
+
+Inscribirse al Registro Estatal de Contribuyentes, en su carácter de intermediario, promotor o facilitador a efecto de coadyuvar en el cumplimiento de lo establecido en el artículo 40 de esta ley.
+
+Enterar el impuesto sobre hospedaje que se haya pagado, a través de estas en las oficinas autorizadas por la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán.
+
+Presentar declaraciones de manera agregada, hasta en tanto no presente el aviso de baja al registro o de suspensión temporal de actividades.
+
+##### Sección OCTAVA · DEL DESTINO
+
+###### Artículo 41 TER.
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+El cincuenta por ciento de la recaudación anual por concepto de este impuesto se destinará a los fideicomisos o fondos que el Gobierno del estado conforme para la promoción y el desarrollo del turismo en la entidad, dirigidos a incentivar el crecimiento de los segmentos especiales de mercado de esta actividad.
+
+#### Capítulo VI · IMPUESTO ADICIONAL PARA LA EJECUCIÓN DE OBRAS MATERIALES Y ASISTENCIA SOCIAL
+
+##### Sección PRIMERA · DEL OBJETO
+
+###### Artículo 42.
+
+El objeto de este impuesto, lo constituyen las erogaciones que se realicen por concepto de impuestos y derechos establecidos en esta ley.
+
+##### Sección SEGUNDA · DEL SUJETO
+
+###### Artículo 43.
+
+Están obligados al pago del impuesto establecido en este capítulo, las personas físicas y las morales que efectúen las erogaciones a que se refiere el artículo inmediato anterior.
+
+##### Sección TERCERA · DE LA BASE
+
+###### Artículo 44.
+
+La base de este impuesto, la constituirá el monto total de las erogaciones que realicen los contribuyentes, por concepto de pago de impuestos y derechos estatales.
+
+##### Sección CUARTA · DE LA TASA
+
+###### Artículo 45.
+
+El impuesto a que se refiere este capítulo, se determinará aplicando a la base, la tasa del 20%.
+
+##### Sección QUINTA · DE LA CASUACIÓN (SIC) Y ÉPOCA DE PAGO
+
+###### Artículo 46.
+
+(F. DE E., D.O. 9 DE ENERO DE 2006)
+
+Este impuesto se causará y pagará simultáneamente con el pago de los impuestos y derechos objeto del mismo.
+
+##### Sección SEXTA · DE LAS EXENCIONES
+
+###### Artículo 47.
+
+*REFORMADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Están exentas del pago de este impuesto, las erogaciones que se efectúen por concepto de:
+
+Impuesto sobre erogaciones por remuneración al trabajo personal;
+
+Impuesto cedular sobre la obtención de ingresos por actividades empresariales;
+
+Impuesto cedular por la enajenación de bienes inmuebles;
+
+Impuesto sobre loterías, rifas, sorteos, concursos y juegos con cruce de apuestas legalmente permitidos;
+
+Impuesto sobre hospedaje;
+
+Impuesto adicional para la ejecución de obras materiales y asistencia social;
+
+Impuesto sobre tenencia o uso de vehículos;
+
+Impuesto a las erogaciones en juegos y concursos;
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2018*
+
+Impuesto a la venta final de bebidas con contenido alcohólico;
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
+
+Impuesto a la emisión de gases a la atmósfera;
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
+
+Impuesto a la emisión de contaminantes al suelo, subsuelo y agua;
+
+Derechos por registro de reconocimiento, registro de defunción, autorización para el traslado de cadáver o cenizas; certificaciones y por registro extemporáneo de nacimiento;
+
+Derechos por la verificación de emisión de contaminantes generados por vehículos automotores;
+
+Derechos por el uso, goce o aprovechamiento de bienes de dominio público del Estado;
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2014*
+
+Derechos por el Uso de Bienes del Dominio Público del Estado de Yucatán que operen como Paradores Turísticos de Zonas Arqueológicas y Turísticas;
+
+Derechos por los servicios de supervisión, vigilancia y registro de máquinas de juegos y apuestas;
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Derechos por los servicios de inspección, control y fiscalización que realiza la Secretaría Anticorrupción y Buen Gobierno;
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Derechos por los servicios que preste el Poder Judicial del Estado;
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Derechos por el permiso anual de carga y descarga o transporte de carga en la vía pública, para vehículos del servicio particular o del servicio público, y
+
+(DEROGADA, D.O. 7 DE ABRIL DE 2020)
+
+#### Capítulo VII · Capítulo VII
+
+##### Sección PRIMERA · Sección PRIMERA
+
+###### Artículo 47 A.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+###### Artículo 47 B.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+##### Sección SEGUNDA · Sección SEGUNDA
+
+###### Artículo 47 C.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+###### Artículo 47 D.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+###### Artículo 47 E.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+##### Sección TERCERA · Sección TERCERA
+
+###### Artículo 47 F.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+###### Artículo 47 G.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+##### Sección CUARTA · Sección CUARTA
+
+###### Artículo 47 H.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+###### Artículo 47 I.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+###### Artículo 47 J.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+###### Artículo 47 K.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+###### Artículo 47 K BIS.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+###### Artículo 47 L.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+###### Artículo 47 M.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+###### Artículo 47 N.
+
+(DEROGADO, D.O. 24 DE DICIEMBRE DE 2015)
+
+#### Capítulo VIII · DEL IMPUESTO A LAS EROGACIONES EN JUEGOS Y CONCURSOS
+
+##### Sección PRIMERA · DE LOS SUJETOS Y OBJETO
+
+###### Artículo 47 O.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Están obligados al pago del impuesto previsto en este Capítulo las personas que realicen erogaciones para participar en las siguientes actividades en el territorio del Estado de Yucatán:
+
+Juegos y concursos con cruce de apuestas, independientemente del nombre con el que se designen;
+
+Juegos y concursos en los que el premio se obtenga por el mero azar o la destreza del participante en el uso de máquinas, independientemente que en el desarrollo de los mismos se utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares, y
+
+Juegos en los que sólo se reciban, capten, crucen o exploten apuestas.
+
+##### Sección SEGUNDA · DE LA BASE Y TASA
+
+###### Artículo 47-P.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 31 DE DICIEMBRE DE 2018*
+
+El impuesto se calculará aplicando la tasa del 16.5% al monto de las erogaciones a favor de la persona física o moral que opere el establecimiento, ya sean pagos en efectivo, en especie o por cualquier otro medio que permita participar en los juegos o concursos a que se refiere el artículo 47-O.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Las erogaciones a que se refiere el párrafo anterior incluyen la carga y cualquier recarga adicional que se realice mediante tarjetas, bandas magnéticas, dispositivos electrónicos, fichas, contraseñas, comprobantes o cualquier otro medio que permitan participar en los juegos o concursos a que se refieren las fracciones I y III del artículo 47-O, o el uso o acceso a las máquinas de juegos a que se refiere la fracción II del propio artículo, ya sea que dichos medios o dispositivos se usen en la fecha en que se efectúe el pago o en una posterior.
+
+##### Sección TERCERA · DEL MOMENTO DE CAUSACIÓN
+
+###### Artículo 47 Q.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+El impuesto se causará en el momento en que el sujeto pague al operador del establecimiento los montos o contraprestaciones que le permitan participar en dichos juegos y hasta por el monto de cada pago que se realice.
+
+El impuesto se causa, asimismo, cuando quien paga al operador del establecimiento permita a otro usuario distinto de él la participación en los juegos de apuesta o el uso de las máquinas de juegos.
+
+##### Sección CUARTA · DE LA RECAUDACIÓN DEL IMPUESTO
+
+###### Artículo 47 R.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+El impuesto se pagará mediante recaudación que efectuará el operador del establecimiento en el que se realicen los juegos o concursos o en el que se encuentren instaladas las máquinas de juegos al momento de recibir el pago o contraprestación correspondiente, y deberá enterarlo ante las oficinas autorizadas a más tardar el día diez del mes de calendario siguiente a la fecha de su recaudación o el día hábil siguiente si aquel no lo fuere.
+
+Cuando el pago o contraprestación a favor del operador del establecimiento se realice en especie, el contribuyente deberá proveer de recursos en efectivo al operador del establecimiento para que éste pueda recaudar el impuesto. La omisión del contribuyente a lo previsto en este párrafo, no libera al operador de la responsabilidad solidaria prevista en el artículo 47-V.
+
+##### Sección QUINTA · DE LAS OBLIGACIONES DIVERSAS DE LOS CONTRIBUYENTES
+
+###### Artículo 47 S.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+El impuesto previsto en este Capítulo se causará y pagará con independencia del impuesto a que se refiere el artículo 28 de esta Ley.
+
+###### Artículo 47 T.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Los operadores de los establecimientos en los que se realicen los juegos y concursos o en los que se instalen las máquinas de juegos, en adición a la obligación de recaudar y enterar el impuesto a que se refiere el artículo 47-R, están obligados a expedir comprobantes por cada contraprestación que cobren, incluyendo la carga y recarga, que otorguen a quienes utilicen las máquinas de juegos, en la que conste expresamente y por separado el importe recaudado.
+
+Las autoridades fiscales podrán comprobar el cumplimiento a lo previsto en este artículo, a través de las visitas de verificación a que se refiere el artículo 85-K de esta Ley.
+
+##### Sección SEXTA · DEL DESTINO DE LAS SANCIONES
+
+###### Artículo 47 U.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Las sanciones económicas que, en su caso, se impongan por el incumplimiento a las obligaciones establecidas en este Capítulo se destinarán a los programas a cargo del Estado que fomenten la activación física y el deporte. Estos montos se transferirán una vez que los créditos fiscales hayan sido cubiertos y quedado firmes.
+
+##### Sección SÉPTIMA · DE LOS RESPONSABLES SOLIDARIOS
+
+###### Artículo 47 V.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Serán responsables solidarios del impuesto, en adición al operador del establecimiento en el que se realicen los juegos y concursos o en los que se instalen las máquinas de juegos, cualquiera de las siguientes personas físicas o morales, cuando no sean ellas quienes reciban los pagos del contribuyente:
+
+Las que organicen, administren, exploten o patrocinen los juegos referidos en el artículo 47-O;
+
+Los arrendatarios de los establecimientos en los que se realicen los juegos o concursos a que se refiere el artículo 47-O;
+
+Las que reciban cantidades a fin de permitir a terceros la participación en los juegos objeto del presente impuesto, y
+
+Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este Capítulo.
+
+#### Capítulo IX · IMPUESTO A CASAS DE EMPEÑO
+
+##### Sección PRIMERA · DE LOS SUJETOS Y EL OBJETO
+
+###### Artículo 47-W.
+
+*ADICIONADO, D.O. 24 DE DICIEMBRE DE 2015*
+
+Están obligadas al pago del impuesto establecido en este capítulo las personas físicas y morales que, en el territorio del estado de Yucatán, en forma habitual o profesional, realicen u oferten al público contrataciones u operaciones de mutuo con interés y garantía prendaria no reguladas por leyes y autoridades financieras, respecto de aquellos bienes dados en prenda que no sean recuperados por el deudor prendario y sean posteriormente enajenados. El impuesto se causará en la fecha en la que el bien dado en prenda se enajene al público en general.
+
+##### Sección SEGUNDA · DE LA BASE GRAVABLE, TASA Y ÉPOCA DE PAGO
+
+###### Artículo 47-X.
+
+*ADICIONADO, D.O. 24 DE DICIEMBRE DE 2015*
+
+El impuesto se calculará aplicando la tasa del 5% a la diferencia entre el monto del avalúo que sirve de base para el otorgamiento del crédito prendario y el monto de la enajenación del bien otorgado en garantía prendaria que celebren los sujetos de este impuesto con el público en general.
+
+El monto del avalúo es la valoración del bien mueble dado en prenda, que queda consignado en la boleta o billete de empeño, contrato o cualquier otra denominación que se otorgue al documento en el que se formalice el préstamo otorgado, los intereses pactados y cualquier otro gasto por parte del prestamista, así como el plazo para la recuperación del bien dado en prenda.
+
+###### Artículo 47-Y.
+
+*ADICIONADO, D.O. 24 DE DICIEMBRE DE 2015*
+
+El pago de este impuesto se efectuará mediante declaración mensual definitiva que presentarán los contribuyentes en las oficinas autorizadas por la Agencia de Administración Fiscal de Yucatán, a más tardar el día 17 del mes siguiente a aquél en que se haya producido la enajenación de la prenda de que se trate.
+
+##### Sección TERCERA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES
+
+###### Artículo 47-Z.
+
+*ADICIONADO, D.O. 24 DE DICIEMBRE DE 2015*
+
+Son obligaciones de los sujetos del impuesto:
+
+Llevar y conservar los registros contables y administrativos de conformidad con las leyes y demás disposiciones aplicables.
+
+Mantener en los establecimientos o sucursales en los cuales se realicen las operaciones o contrataciones materia de este impuesto, las boletas o billetes de empeño y contratos, o cualquier otro documento que sustenten tales operaciones o contrataciones y permitan la plena identificación del deudor prendario incluyendo su domicilio y número telefónico, así como exhibirlos cuando las autoridades competentes lo requieran.
+
+#### Capítulo X · DEL IMPUESTO A LA VENTA FINAL DE BEBIDAS CON CONTENIDO ALCOHÓLICO
+
+##### Sección PRIMERA · DEL OBJETO
+
+###### Artículo 47-AA.
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+El objeto de este impuesto es la venta final de bebidas con contenido alcohólico en envase cerrado, llevada a cabo en el territorio del estado de Yucatán, excepto cerveza en todas sus presentaciones.
+
+Para efecto de este Capítulo, se considerarán bebidas con contenido alcohólico y cervezas aquellas definidas con tal carácter en la Ley del Impuesto Especial Sobre Producción y Servicios.
+
+Se entiende por venta final la que realice cualquier persona física o moral de los bienes a los que se refiere este artículo al último adquiriente en envase cerrado, para su consumo o posterior comercialización en envase abierto.
+
+También se considerará venta final, el faltante de inventario o el consumo propio de las bebidas objeto de este impuesto.
+
+##### Sección SEGUNDA · DE LOS SUJETOS
+
+###### Artículo 47-AB.
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Son sujetos de este impuesto, las personas físicas o morales que realicen en el territorio del estado de Yucatán la venta final en envase cerrado de bebidas con contenido alcohólico, excepto cerveza.
+
+##### Sección TERCERA · DE LA BASE
+
+###### Artículo 47-AC.
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+La base de este impuesto es el precio percibido por la venta de las bebidas señaladas en el artículo 47-AA, sin incluir los impuestos al valor agregado ni especial sobre producción y servicios.
+
+El impuesto deberá incluirse en el precio correspondiente, sin que se considere que forma parte del precio de venta al público, ni se entienda violatorio de precios o tarifas, incluyendo en su caso precios oficiales. Por lo que el impuesto no deberá trasladarse o señalarse en forma expresa y por separado a las personas que adquieran las bebidas objeto de este impuesto.
+
+##### Sección CUARTA · DE LA TASA
+
+###### Artículo 47-AD.
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+La tasa del impuesto se calculará y determinará aplicando a la base que señala el artículo anterior la tasa del 4.5%.
+
+##### Sección QUINTA · DE LA CAUSACIÓN
+
+###### Artículo 47-AE.
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+El impuesto se causará en el momento en que se perciban los ingresos derivados de la venta y sobre el monto de lo pagado. Cuando las contraprestaciones se paguen parcialmente, el impuesto se calculará aplicando a la parte de la contraprestación pagada, la tasa respectiva.
+
+##### Sección SEXTA · DE LA ÉPOCA DE PAGO
+
+###### Artículo 47-AF.
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+El impuesto se calculará mensualmente y se enterará a más tardar el día 17 del mes siguiente a aquél al que corresponda el pago. Los pagos mensuales tendrán el carácter de definitivos.
+
+Los contribuyentes del presente impuesto, pagarán el mismo, sin que proceda acreditamiento alguno contra dicho pago.
+
+Cuando la contraprestación que perciba el contribuyente por la venta de las bebidas no sea en dinero, sino total o parcialmente en otros bienes o servicios, se considerará como valor de éstos el de mercado o, en su defecto, el de avalúo. Los mismos valores se tomarán en cuenta en caso de donación, cuando por ella se deba pagar el impuesto establecido en este Capítulo.
+
+##### Sección SÉPTIMA · DE LAS OBLIGACIONES
+
+###### Artículo 47-AG.
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Los contribuyentes de este impuesto tienen, además de las obligaciones señaladas en este Capítulo y en las demás disposiciones fiscales, las siguientes:
+
+Llevar su contabilidad de conformidad con el Código Fiscal del Estado de Yucatán, y conforme a las reglas de carácter general que, en su caso, emita la Agencia de Administración Fiscal de Yucatán. Asimismo, se deberán identificar las operaciones por las que deba pagarse este impuesto;
+
+Presentar las declaraciones relativas al impuesto previsto en el presente Capítulo. Si un contribuyente tuviera varios establecimientos en el estado, presentará una declaración concentrada, y
+
+Proporcionar la información que en relación con este impuesto se les solicite en las declaraciones respectivas.
+
+#### Capítulo XI · IMPUESTO A LA EMISIÓN DE GASES A LA ATMÓSFERA
+
+##### Sección PRIMERA · DEL OBJETO
+
+###### Artículo 47-AH.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Es objeto de este impuesto la emisión a la atmósfera de determinadas sustancias generadas en los procesos productivos que se desarrollen en el Estado y que originen una afectación a su territorio.
+
+Para los efectos de este impuesto se considera emisión a la atmósfera, la expulsión directa o indirecta de bióxido de carbono, metano, óxido nitroso, hidrofluoro-carbonos, perfluoro-carbonos y hexafluoruro de azufre, ya sea unitariamente o cualquier combinación de ellos que afecten la calidad del aire, los componentes de la atmósfera y que constituyen gases de efecto invernadero que provoquen un deterioro ambiental por su simple emisión.
+
+##### Sección SEGUNDA · DE LOS SUJETOS
+
+###### Artículo 47-AI.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Son sujetos, y están obligados al pago de este impuesto, las personas físicas, personas morales y las unidades económicas, residentes en el Estado o los residentes fuera del Estado, que tengan instalaciones o fuentes fijas en las que se desarrollen las actividades que determinan las emisiones a la atmósfera gravadas por este impuesto en el territorio del Estado.
+
+También quedan comprendidos como sujetos de este impuesto, la Federación, el Estado y los municipios, los organismos descentralizados federales, estatales y municipales, las empresas de participación estatal mayoritaria de carácter federal y estatal, las empresas de participación municipal mayoritaria, los fideicomisos constituidos por dependencias y entidades de la administración pública federal, por el Estado y por los municipios, así como las personas de derecho público con autonomía derivada de la Constitución Federal o del Estado.
+
+##### Sección TERCERA · DE LA BASE
+
+###### Artículo 47-AJ.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+La base de este impuesto lo constituye la cuantía de carga contaminante de las emisiones a la atmosfera gravadas que se realicen desde la o las instalaciones o fuentes fijas expresadas en toneladas.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2022*
+
+Para la determinación de la base gravable, el contribuyente la realizará mediante medición directa o estimación de las emisiones a la atmósfera que genere y, en su caso, se tomará como referencia el último Registro de Emisiones y Transferencias de Contaminantes (RETC) de la Secretaría de Medio Ambiente y Recursos Naturales del Gobierno Federal, así como de los reportes de emisiones del Registro Estatal de Emisiones a cargo de la Secretaría de Desarrollo Sustentable.
+
+Para la determinación de las toneladas emitidas, el contribuyente realizará la conversión multiplicando la tonelada del tipo de gas emitido por el factor relacionado conforme a la tabla siguiente:
+
+*[N. DE E. VÉASE TABLA EN EL D.O. DE 30 DE DICIEMBRE DE 2021, PÁGINA 42.]*
+
+##### Sección CUARTA · DE LA CAUSACIÓN Y LA CUOTA
+
+###### Artículo 47-AK.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+El impuesto se causará en el momento que los contribuyentes realicen emisiones a la atmosfera gravadas por este impuesto que afecten el territorio del Estado, aplicando una cuota impositiva por el equivalente a 2.70 UMA, por tonelada emitida de bióxido de carbono o su conversión, de acuerdo con lo establecido en el artículo anterior.
+
+##### Sección QUINTA · DE LA ÉPOCA DE PAGO
+
+###### Artículo 47-AL.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+El impuesto a que se refiere este capítulo se pagará mediante declaración anual relacionando la totalidad de emisiones a la atmosfera gravadas por este impuesto que el contribuyente haya generado en el ejercicio fiscal. La declaración anual se presentará en el mes de mayo del año siguiente a aquel en que termine el ejercicio fiscal de que se trate.
+
+A cuenta del impuesto los contribuyentes efectuarán pagos provisionales mensuales, mediante declaración que relacionará las emisiones a la atmósfera que el contribuyente haya generado desde el inicio del ejercicio fiscal y hasta el último día del mes al que corresponda el pago, y se presentará a más tardar el día 17 del mes inmediato posterior a aquel que corresponda el pago, conforme a las reglas de carácter general que al efecto emita la Agencia de Administración Fiscal de Yucatán.
+
+En la declaración anual se podrán acreditar los pagos provisionales mensuales efectivamente pagados del ejercicio que corresponda.
+
+##### Sección SEXTA · DE LAS OBLIGACIONES
+
+###### Artículo 47-AM.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Los contribuyentes de este impuesto tienen, además de las obligaciones señaladas en este Capítulo y en las demás disposiciones fiscales, las siguientes:
+
+Llevar su contabilidad de conformidad con lo previsto en el Código Fiscal del Estado de Yucatán y en las reglas de carácter general que, en su caso, emita la Agencia de Administración Fiscal de Yucatán. En la contabilidad que lleven los contribuyentes se deberán identificar las operaciones por las que deba pagarse el impuesto regulado en este capítulo.
+
+Presentar las declaraciones relativas al impuesto previsto en este capítulo. El contribuyente estará obligado a presentar sus declaraciones, aun cuando no exista impuesto a pagar, mientras no presente el aviso de disminución de obligaciones como causante del impuesto establecido en este Capítulo.
+
+Si un contribuyente tuviera varios establecimientos en el estado, presentará una declaración concentrada.
+
+Proporcionar la información que en relación con este impuesto se solicite en las declaraciones respectivas.
+
+Llevar un Libro de Registro de Emisiones Contaminantes, que estará a disposición de la Secretaría de Desarrollo Sustentable y de la Agencia de Administración Fiscal de Yucatán, para efectos de su gestión y como medio de control, vigilancia y seguimiento del cumplimiento de la normativa fiscal y medioambiental.
+
+En el Libro de Registro de Emisiones Contaminantes a que se refiere esta fracción los contribuyentes deberán incluir los datos siguientes:
+
+Volumen y tipología del combustible, así como materias primas consumidas o producidas;
+
+Composición química básica del combustible consumido o producido;
+
+Cálculo de las emisiones a la atmósfera realizado en cumplimiento de lo dispuesto en esta ley, en la Ley de Protección al Medio Ambiente del Estado de Yucatán y demás disposiciones aplicables;
+
+En su caso, datos de concentración resultantes de los monitores o mecanismos de control o de medición instalados, y
+
+Cualquier otro que se establezca mediante reglas de carácter general por parte de la Agencia de Administración Fiscal de Yucatán o la Secretaría de Desarrollo Sustentable.
+
+##### Sección SÉPTIMA · DEL DESTINO
+
+###### Artículo 47-AN.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+El objetivo y finalidad de este impuesto es que la Hacienda Pública del Estado cuente con recursos que le permitan atender su obligación a la protección de la salud y a un medio ambiente sano para la población, de conformidad con lo establecido (sic) los artículos 4°, 25 y 73, fracción XXIX-G, de la Constitución Política de los Estados Unidos Mexicanos y 86 de la Constitución Política del Estado Libre y Soberano de Yucatán, a través del establecimiento de figuras impositivas que al mismo tiempo incentiven cambios en la conducta de los sujetos obligados para que favorezcan a mejorar la calidad de vida y la salud pública.
+
+###### Artículo 47-AO.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Los ingresos que se obtengan de la recaudación del impuesto establecido en este capítulo, se destinarán al sostenimiento de las actividades siguientes:
+
+El ejercicio de las atribuciones previstas en el artículo 8 de la Ley General de Cambio Climático.
+
+El ejercicio de las facultades y obligaciones contempladas en el artículo 6, fracciones II, XXII, XXIII, XXIV y XXVII, de la Ley de Protección al Medio Ambiente del Estado de Yucatán.
+
+La planeación y ejecución de obras, infraestructura y operación de los servicios de salud en el estado.
+
+La planeación y ejecución de obras, infraestructura, preservación, restauración, manejo o remediación del equilibrio ecológico.
+
+La implementación y ejecución de proyectos para la prevención, protección y restauración del medio ambiente, garantizando el desarrollo sustentable del estado de Yucatán.
+
+La prevención y atención de desastres naturales, contingencias ambientales, sequías, ciclones, entre otros.
+
+La generación de proyectos para desarrollo sustentable y sostenible.
+
+La planeación y construcción de vivienda, para la reubicación de los habitantes de zonas de riesgo.
+
+*ADICIONADA, D.O. 28 DE DICIEMBRE DE 2023*
+
+La protección, conservación, manejo, restauración y aprovechamiento sustentable de las áreas naturales protegidas o que tengan alto valor ecosistémico ubicadas en el territorio estatal.
+
+*ADICIONADO, D.O. 28 DE DICIEMBRE DE 2023*
+
+Para efectos de esta fracción, los ingresos que se obtengan por la recaudación del impuesto establecido en este capítulo, se destinarán al fondo o fideicomiso que el Gobierno del estado conforme para el sostenimiento de la actividad prevista en esta fracción, en la proporción que este establezca.
+
+##### Sección OCTAVA · DE LA SUPLETORIEDAD
+
+###### Artículo 47-AP.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Para efectos de este Capítulo serán aplicables, de manera supletoria, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley de Protección al Medio Ambiente del Estado de Yucatán, la Ley General de Cambio Climático y demás disposiciones vigentes en el Estado en materia ambiental, que no sean contrarias a la naturaleza del derecho fiscal.
+
+##### Sección NOVENA · DE LOS ESTÍMULOS
+
+###### Artículo 47-AQ.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Para efectos de lo establecido en este capítulo, cuando exista una disminución de los contaminantes objeto de este impuesto y esta sea equivalente a un 20% o más entre un ejercicio fiscal y otro, se otorgará un estímulo fiscal a los contribuyentes que consistirá en una reducción en un 15% del impuesto que le corresponda pagar en el ejercicio inmediato siguiente en el que se observe la disminución.
+
+*REFORMADO [N. DE E. ADICIONADO], D.O. 29 DE DICIEMBRE DE 2022*
+
+Para los efectos de la determinación de la disminución de los contaminantes señalada en el primer párrafo de este artículo no se considerarán los estímulos a que hace referencia el artículo 47-AQ-Bis.
+
+Para la procedencia del estímulo, los contribuyentes deberán acreditar ante la Agencia de Administración Fiscal de Yucatán, las reducciones efectivas a través de la documentación que contable y jurídicamente sea procedente.
+
+El estímulo fiscal a que se refiere este artículo se podrá acreditar contra el monto del impuesto que efectivamente se deba pagar en la declaración provisional y en la declaración anual del ejercicio. La aplicación del estímulo no generará saldos a favor.
+
+Cuando sin tener derecho a ello se acredite contra el impuesto a pagar el estímulo fiscal establecido en este artículo o se haga en cantidad mayor a la que se tenga derecho, las autoridades fiscales exigirán el pago del impuesto omitido actualizado y de los accesorios que correspondan.
+
+Cuando se haya pagado el impuesto mediante el acreditamiento del estímulo fiscal, y posteriormente se presente una declaración complementaria reduciendo el importe del impuesto a cargo del contribuyente, solo procederá la devolución de cantidades a favor cuando estas deriven de un pago efectivamente realizado.
+
+###### Artículo 47-AQ-BIS.
+
+*ADICIONADO, D.O. 29 DE DICIEMBRE DE 2022*
+
+Para los efectos de este capítulo los contribuyentes adicionalmente gozarán de un estímulo fiscal consistente en la disminución de una cantidad de toneladas de dióxido de carbono equivalente contra el total de la cuantía de la carga contaminante de las emisiones gravadas por el impuesto a que se refiere este capítulo, de conformidad con lo siguiente:
+
+De hasta el 100% de la cantidad de toneladas de dióxido de carbono equivalente evitadas o reducidas, de acuerdo con lo siguiente:
+
+Las toneladas de dióxido de carbono equivalente de las emisiones evitadas por el empleo de energías renovables en las instalaciones o fuentes fijas del contribuyente en las que se emitan los gases de efecto invernadero gravados para el desarrollo de procesos productivos en el territorio del estado de Yucatán, las cuales se determinarán empleando el valor vigente del factor de emisión del Sistema Eléctrico Nacional que emita la Comisión Reguladora de Energía, para el cálculo de las emisiones indirectas de gases de efecto invernadero por consumo de electricidad por tonelada de dióxido de carbono equivalente, por cada megavatio por hora (MWh) de energía consumida.
+
+Para acreditarlo, el contribuyente deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad de energía eléctrica consumida de la red y la cantidad de energía eléctrica consumida que haya sido generada por energías renovables, así como la metodología utilizada para su determinación.
+
+Las toneladas de dióxido de carbono equivalente de las emisiones evitadas por la generación de energía eléctrica a partir de biogás producido en las instalaciones o fuentes fijas del contribuyente en las que se emitan los gases de efecto invernadero gravados para el desarrollo de procesos productivos en el territorio del estado de Yucatán, las cuales se determinarán empleando el valor vigente del factor de emisión del Sistema Eléctrico Nacional que emita la Comisión Reguladora de Energía, para el cálculo de las emisiones indirectas de gases de efecto invernadero por consumo de electricidad por tonelada de dióxido de carbono equivalente, por cada megavatio por hora (MWh) de energía consumida.
+
+Para acreditarlo, el contribuyente deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad en toneladas de dióxido de carbono equivalente evitadas, la cantidad de biogás producido y la energía eléctrica producida a partir de dicho biogás, así como la metodología utilizada para su cuantificación.
+
+Las toneladas de dióxido de carbono equivalente de las emisiones evitadas por la implementación de proyectos de eficiencia energética en las instalaciones o fuentes fijas del contribuyente en las que se emitan los gases de efecto invernadero gravados para el desarrollo de procesos productivos en el territorio del estado de Yucatán, las cuales se determinarán empleando el valor vigente del factor de emisión del Sistema Eléctrico Nacional que emita la Comisión Reguladora de Energía, para el cálculo de las emisiones indirectas de gases de efecto invernadero por consumo de electricidad por tonelada de dióxido de carbono equivalente, por cada megavatio por hora (MWh) de energía consumida.
+
+Para acreditarlo, el contribuyente deberá reportar en su Libro de Registro de Emisiones Contaminantes, los datos del proyecto de eficiencia energética implementado, indicando el periodo de su implementación, los resultados obtenidos en reducción de consumo de energía, y la metodología utilizada para su cuantificación de emisiones.
+
+Las toneladas de dióxido de carbono equivalente de las emisiones reducidas por el uso de Fracción Inorgánica del Residuo Sólido Urbano (FIRSU) como combustible alterno en las instalaciones o fuentes fijas del contribuyente en las que se emitan los gases de efecto invernadero gravados para el desarrollo de procesos productivos en el territorio del estado de Yucatán, a efecto de evitar su disposición, las cuales se determinarán empleando el factor de 2.07 toneladas de dióxido de carbono equivalente por cada tonelada de FIRSU consumida. Para acreditarlo, el contribuyente deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad de toneladas de residuos sólidos urbanos utilizados y el cálculo correspondiente de las emisiones de dióxido de carbono equivalente por este proceso, así como la metodología utilizada para su cuantificación.
+
+Las toneladas de dióxido de carbono equivalente de las emisiones reducidas por el manejo y la valorización adecuada de residuos sólidos urbanos en el territorio del estado de Yucatán, a efecto de evitar su depósito en los sitios de disposición final, las cuales se determinarán empleando el factor de 0.32 toneladas de dióxido de carbono equivalente por cada tonelada de residuo reducida. Para acreditarlo, el contribuyente deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad en toneladas de residuos sólidos urbanos reducidos, así como la metodología utilizada para la cuantificación de su volumen. Para efectos de este párrafo se entenderá por valorización adecuada de residuos sólidos urbanos el contar con estrategias de manejo integral de residuos establecidas en la Licencia Única Ambiental o Cédula de Operación Anual, en términos del Reglamento de la Ley de Protección al Medio Ambiente del Estado de Yucatán.
+
+Las toneladas de dióxido de carbono equivalente de las emisiones reducidas por el saneamiento de sitios de disposición final de residuos sólidos urbanos ubicados en el territorio del estado de Yucatán, las cuales se determinarán empleando el factor de 0.32 toneladas de dióxido de carbono equivalente por cada tonelada de residuo sólido urbano contenido en el sitio de disposición final saneado. Para acreditarlo, el contribuyente deberá informar en su libro de registro de emisiones contaminantes la cantidad en toneladas de residuos sólidos urbanos saneados, así como la metodología utilizada para la cuantificación de su volumen. Para efectos de este párrafo, se entenderá por saneamiento al retiro de residuos sólidos urbanos de un sitio de disposición no regulado y su traslado y disposición final hacia un sitio regulado.
+
+El valor del factor de emisión del Sistema Eléctrico Nacional que emita la Comisión Reguladora de Energía, para el cálculo de las emisiones indirectas de gases de efecto invernadero por consumo de electricidad por tonelada de dióxido de carbono equivalente a que se refieren los incisos a), b) y c) de esta fracción, será el que se encuentre vigente en el mes en que se determinen las emisiones evitadas, de conformidad con la publicación que realice la Comisión Reguladora de Energía, en términos del artículo 12 del Reglamento de la Ley de Transición Energética.
+
+De hasta el 20% de la cantidad de toneladas de dióxido de carbono equivalente capturadas, de acuerdo con lo siguiente:
+
+Las toneladas de dióxido de carbono equivalentes de las emisiones capturadas en áreas destinadas a conservación forestal, ubicadas en el territorio del estado de Yucatán, de las que se pueda acreditar la propiedad y posesión a cargo del contribuyente, o bien, de aquellas que, siendo propiedad de un tercero, el contribuyente pueda acreditar mediante instrumento jurídico que otorgue a su favor el derecho de aprovechamiento del carbono capturado y el compromiso de preservación del área de conservación forestal, al menos, durante el ejercicio fiscal en el que desee se aplique el estímulo fiscal. Las emisiones se determinarán empleando el factor de 6.68 toneladas de dióxido de carbono equivalente por hectárea, por la captura de carbono en selvas cálido húmedas, y 2.26 toneladas de dióxido de carbono equivalente por hectárea, por la captura de carbono en selvas cálido secas, por cada hectárea destinada a conservación, de acuerdo con las ecorregiones establecidas por la Comisión Nacional para el Conocimiento y Uso de la Biodiversidad.
+
+El estado de conservación del área destinada a conservación forestal deberá ser determinado por un tercero que cuente con cédula profesional de ser persona bióloga, ingeniera forestal, agrónoma o de profesión afín; o centro de investigación o educación reconocido para llevar a cabo dicha determinación.
+
+El contribuyente deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad de toneladas de dióxido de carbono equivalente capturado, así como la ubicación del área destinada a conservación forestal en coordenadas geográficas, la superficie destinada a conservación y las emisiones totales capturadas en toneladas de carbono equivalente.
+
+Las toneladas de dióxido de carbono equivalentes de las emisiones capturadas en áreas reforestadas, ubicadas en el territorio del estado de Yucatán, de las que se pueda acreditar la propiedad y posesión a cargo del contribuyente, o bien, de aquellas que, siendo propiedad de un tercero, el contribuyente pueda acreditar mediante instrumento jurídico que otorgue a su favor el derecho de aprovechamiento del carbono capturado y el compromiso de preservación del área reforestada, al menos, durante el ejercicio fiscal en el que desee se aplique el estímulo fiscal. Las emisiones se determinarán mediante el cálculo del volumen forestal acumulado en el año, con base en ecuaciones alométricas elaboradas por un tercero que cuente con cédula profesional de persona bióloga, ingeniera forestal, agrónoma o profesión afín; o centro de investigación o educación reconocido para llevar a cabo los cálculos, cuyos resultados deberán informarse en el Libro de Registro de Emisiones Contaminantes. El contribuyente deberá conservar la documentación que ampare la metodología empleada para el cálculo de las emisiones.
+
+De hasta un 100% de la cantidad en toneladas de dióxido de carbono equivalente generadas por la obtención de algún producto a través de calcinación o sinterización de materia prima que no pueda ser sustituido en su proceso productivo. Las emisiones se determinarán empleando el factor que defina la Secretaría de Medio Ambiente y Recursos Naturales al establecer las particularidades técnicas y las fórmulas para la aplicación de metodologías para el cálculo de emisiones de gases o compuestos de efecto invernadero en toneladas de dióxido de carbono equivalente por tonelada de dióxido de carbono proveniente de la calcinación y sinterización de la materia prima. El contribuyente deberá conservar la documentación que ampare la metodología empleada para el cálculo de las emisiones.
+
+La cantidad de hasta quinientas toneladas de dióxido de carbono equivalente.
+
+Al aplicar los estímulos fiscales previstos en este artículo, los contribuyentes únicamente podrán deducir del total de las emisiones a la atmósfera gravadas por el impuesto señalado en este capítulo, una cantidad igual o menor a la cuantía de la carga contaminante de las emisiones gravadas por el impuesto a que se refiere este capítulo.
+
+Los estímulos fiscales previstos en este artículo podrán ser aplicados en los pagos provisionales y en la declaración anual que correspondan al ejercicio fiscal en que se generen las emisiones.
+
+Cuando el contribuyente aplique los estímulos previstos en este artículo sin tener derecho a ello o los aplique en cantidad mayor a la que tenga derecho, las autoridades fiscales exigirán el pago del impuesto omitido actualizado y de los accesorios que correspondan.
+
+###### Artículo 47-AQ-TER.
+
+*ADICIONADO, D.O. 29 DE DICIEMBRE DE 2022*
+
+Para los efectos de este capítulo los contribuyentes que utilicen gas natural en los procesos productivos que se desarrollen en sus instalaciones o fuentes fijas establecidas en territorio del estado de Yucatán gozarán de un estímulo fiscal consistente en la disminución de una cantidad de toneladas de dióxido de carbono equivalente contra el total de la cuantía de carga contaminante de las emisiones a la atmósfera gravadas por el impuesto a que se refiere este capítulo, de conformidad con lo siguiente:
+
+Hasta el 93% de la cantidad de toneladas de dióxido de carbono equivalente generadas por la utilización de gas natural en los procesos productivos que se desarrollen en sus instalaciones o fuentes fijas que se encuentren establecidas en el territorio del estado de Yucatán. Para acreditarlo, la persona física, la persona moral o unidad económica deberá informar en su Libro de Registro de Emisiones Contaminantes la cantidad de toneladas de dióxido de carbono equivalente generadas por el uso de gas natural, así como la metodología utilizada para su cuantificación. De igual manera, deberá conservar la documentación que ampare la metodología empleada para el cálculo de las emisiones.
+
+El estímulo fiscal previsto en este artículo podrá ser aplicado en los pagos provisionales y en la declaración anual que corresponda.
+
+Los contribuyentes que opten por realizar la aplicación del estímulo fiscal señalado en este artículo no podrán aplicar adicionalmente, los estímulos fiscales señalados en el artículo 47-AQ-Bis. Una vez que el contribuyente elija la opción de aplicación del estímulo fiscal establecido en este artículo no podrá cambiar la opción elegida durante el ejercicio fiscal que corresponda.
+
+Cuando el contribuyente aplique los estímulos previstos en este artículo sin tener derecho a ello o los aplique en cantidad mayor a la que tenga derecho, las autoridades fiscales exigirán el pago del impuesto omitido actualizado y de los accesorios que correspondan.
+
+#### Capítulo XII · IMPUESTO A LA EMISIÓN DE CONTAMINANTES AL SUELO, SUBSUELO Y AGUA
+
+##### Sección PRIMERA · DEL OBJETO
+
+###### Artículo 47-AR.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Es objeto de este impuesto la emisión de sustancias contaminantes generadas por actividades industriales o agropecuarias, que se depositen, desechen, descarguen o inyecten al suelo, subsuelo o al agua en el territorio del Estado.
+
+##### Sección SEGUNDA · DE LOS SUJETOS
+
+###### Artículo 47-AS.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Son sujetos de este impuesto las personas físicas, las personas morales, así como las unidades económicas que, en el territorio del Estado, independientemente del domicilio fiscal del contribuyente, bajo cualquier título, por sí mismas o a través de intermediarios, realicen los actos o actividades establecidas en el artículo anterior.
+
+##### Sección TERCERA · DE LA BASE
+
+###### Artículo 47-AT.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+La base de este impuesto es la cantidad en metros cuadrados de terreno o metros cúbicos de agua afectados, según corresponda, con sustancias contaminantes que se emitan o se viertan desde la o las instalaciones o fuentes fijas, expresadas en:
+
+Para suelo y subsuelo, en la cantidad de miligramos por kilogramo, base seca, obtenidos de muestras que se realicen conforme a las Normas Oficiales Mexicanas en cada cien metros cuadrados de terreno, de acuerdo con lo siguiente:
+
+Suelos contaminados por hidrocarburos:
+
+Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-138-SEMARNAT/SSA1-2012: "Límites máximos permisibles de hidrocarburos en suelos y lineamientos para el muestreo en la caracterización y especificaciones para la remediación".
+
+Contaminante Cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno
+
+Benceno 6
+
+Tolueno 40
+
+Etilbenceno 10
+
+Xilenos (suma de isómeros) 40
+
+Benzo[a]pireno 2
+
+Dibenzo[a,h ]antraceno 2
+
+Benzo[a]antraceno 2
+
+Benzo[b]fluoranteno 2
+
+Benzo[k]fluoranteno 8
+
+Indeno (1,2, 3-cd)pireno 2
+
+Suelos contaminados por: arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio.
+
+Las muestras para determinar la cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno, se obtendrán conforme a la Norma Oficial Mexicana NOM-147-SEMARNAT/SSA1-2004: "Que establece criterios para determinar las concentraciones de remediación de suelos contaminados por arsénico, bario, berilio, cadmio, cromo hexavalente, mercurio, níquel, plata, plomo, selenio, talio y vanadio".
+
+Contaminante Cantidad de miligramos por kilogramo, base seca, por cada cien metros cuadrados de terreno
+
+Arsénico 22
+
+Bario 5400
+
+Berilio 150
+
+Cadmio 37
+
+Cromo Hexavalente 280
+
+Mercurio 23
+
+Níquel 1600
+
+Plata 390
+
+Plomo 400
+
+Selenio 390
+
+Talio 5,2
+
+Vanadio 78
+
+Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2024*
+
+Las muestras para determinar la cantidad de miligramos por litro por cada metro cubico de agua, se obtendrán conforme a la Norma Oficial Mexicana NOM-001-SEMARNAT-2021: "Que establece los límites permisibles de contaminantes en las descargas de aguas residuales en cuerpos receptores propiedad de la nación”.
+
+*REFORMADO [N. DE E. CON SU TABLA], D.O. 31 DE DICIEMBRE DE 2024*
+
+Contaminantes en aguas residuales básicos:
+
+Contaminante Cantidad de miligramos por litro, por metro cúbico
+
+Grasas y Aceites 15
+
+Sólidos Suspendidos Totales 20
+
+Demanda Química de Oxígeno 60
+
+Nitrógeno Total 15
+
+Fósforo Total 5
+
+Escherichia Coli
+
+(NMP/100 ml) 50
+
+Enterococos fecales
+
+(NMP/100 ml) 50
+
+Contaminantes en aguas residuales, ocasionado por metales pesados y cianuros:
+
+Contaminante Cantidad de miligramos por litro, por metro cúbico
+
+Arsénico 0.1
+
+Cadmio 0.1
+
+Cianuro 1
+
+Cobre 4
+
+Cromo 0.5
+
+Mercurio 0.005
+
+Níquel 2
+
+Plomo 0.2
+
+Zinc 10
+
+Para efectos de este capítulo, se entenderá que los valores presentados en este artículo representan una unidad de contaminante en metros cuadrados de terreno o metros cúbicos de agua afectados según corresponda.
+
+La unidad de contaminante de suelo, subsuelo o agua siempre se deberá expresar en números enteros, por lo que, en caso de que existan fracciones o excedentes de sustancias contaminantes que no constituyan una unidad de contaminante, se redondeará hacia abajo.
+
+##### Sección CUARTA · DE LA CAUSACIÓN, TARIFA Y CUOTA
+
+###### Artículo 47-AU.
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2024*
+
+El impuesto se causará aplicando los equivalentes, tarifas y cuotas siguientes:
+
+Suelo y subsuelo: una cuota impositiva por el equivalente a 0.27 UMA por cada unidad de contaminantes de suelo o subsuelo de las señaladas en el artículo 47-AT, fracción I, de esta Ley, encontrada en cada cien metros cuadrados.
+
+Si el suelo o subsuelo fueron contaminados con dos o más sustancias de las mencionadas en el artículo 47-AT, fracción I, de esta ley, la cuota se pagará por cada unidad de contaminante asociada a cada sustancia reportada.
+
+Agua: una tarifa progresiva establecida en función del número de unidades de contaminantes totales de las señaladas en el artículo 47-AT, fracción II, de esta ley, que se presenten por cada metro cúbico, conforme a lo siguiente:
+
+Estratos de Unidades de
+
+Contaminantes Cuota
+
+1 a 3 0.01 UMA
+
+4 a 9 0.015 UMA
+
+10 a 19 0.02 UMA
+
+20 a 39 0.025 UMA
+
+40 y más 0.03 UMA
+
+Si el volumen de agua fue contaminado con dos o más sustancias de las mencionadas en el artículo 47-AT, fracción II, de esta ley, la cuota a pagar de acuerdo al estrato de unidades contaminantes será el resultado de la suma de cada unidad contaminante asociada a cada sustancia reportada.
+
+##### Sección QUINTA · DEL PAGO
+
+###### Artículo 47-AV.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 31 DE DICIEMBRE DE 2024*
+
+El impuesto se calculará de conformidad con lo siguiente:
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2024*
+
+Para suelo y subsuelo: aplicando a las unidades de contaminantes, previstas en el artículo 47-AT, fracción I, de esta Ley, la cuota impositiva.
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2024*
+
+Para agua: El cálculo se realizará con base en las unidades de contaminantes previstas en el Artículo 47-AT, fracción II, de esta ley, utilizando la tarifa progresiva establecida en la fracción II del artículo 47-AU de esta Ley. El monto del impuesto será el resultado de aplicar la cuota correspondiente al estrato de unidades de contaminantes totales encontradas, multiplicada por la UMA vigente en el ejercicio fiscal por el volumen total de agua descargado en el periodo declarado.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+El impuesto se pagará mediante declaración mensual definitiva, que relacionará las unidades de contaminantes en metros cuadrados de terreno o metros cúbicos de agua afectados según corresponda a que se refiere el artículo 47-AT de esta ley que el contribuyente haya generado en el mes de calendario que corresponda, y que presentarán los contribuyentes en las oficinas autorizadas por la Agencia de Administración Fiscal de Yucatán, a más tardar el día diecisiete del mes de calendario siguiente, a la fecha de su causación o el día hábil siguiente si aquel no lo fuere.
+
+*ADICIONADO, D.O. 29 DE DICIEMBRE DE 2022*
+
+Los contribuyentes podrán optar por presentar la declaración a que se refiere el segundo párrafo de este artículo, mediante declaración trimestral definitiva o declaración semestral definitiva, para lo cual relacionarán las unidades de contaminantes en metros cuadrados de terreno o en metros cúbicos de agua afectados, de conformidad con el artículo 47-AT de esta ley, que el contribuyente haya generado en el trimestre o semestre de calendario que corresponda.
+
+*ADICIONADO, D.O. 29 DE DICIEMBRE DE 2022*
+
+Los contribuyentes deberán informar la opción elegida a través de los medios que para tal efecto establezca la Agencia de Administración Fiscal de Yucatán.
+
+*ADICIONADO, D.O. 29 DE DICIEMBRE DE 2022*
+
+Los contribuyentes que opten por presentar su declaración con base en las opciones señaladas en este artículo no podrán variar la opción elegida hasta concluir el ejercicio fiscal.
+
+##### Sección SEXTA · DE LAS OBLIGACIONES
+
+###### Artículo 47-AW.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Los contribuyentes sujetos al pago del Impuesto a la Emisión de Contaminantes al Suelo, Subsuelo y Agua a que se refiere este Capítulo, deberán cumplir con las siguientes obligaciones:
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2022*
+
+Presentar aviso de inscripción ante la Agencia de Administración Fiscal de Yucatán.
+
+Llevar su contabilidad de conformidad con el Código Fiscal del Estado de Yucatán, y conforme a las reglas de carácter general que, en su caso, emita la Agencia de Administración Fiscal de Yucatán, se deberán identificar las operaciones por las que deba pagarse este impuesto;
+
+Presentar las declaraciones correspondientes. Si un contribuyente tuviera varios establecimientos en el estado, presentará una declaración concentrada. El contribuyente estará obligado a presentar sus declaraciones, aun cuando no exista impuesto a pagar, mientras no presente el aviso de disminución de obligaciones como causante del impuesto;
+
+Proporcionar la información que en relación con este impuesto se solicite en las declaraciones respectivas;
+
+Llevar un registro específico de las sustancias contaminantes mencionadas en este capítulo, que sean adquiridas y utilizadas en actividades industriales y agropecuarias, así como las cantidades que en estado físico sólido, semisólido o líquido se emitieron al suelo, subsuelo o agua; para ello, el contribuyente deberá contar con medidor volumétrico para medición de las aguas que se depositen, desechen, descarguen o inyecten al suelo, subsuelo o al agua;
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2022*
+
+Realizar las pruebas de muestreo previstas en las Normas Oficiales Mexicanas establecidas en el artículo 47-AT de esta ley, y
+
+Cualquier otra obligación de carácter formal que se establezca mediante reglas de carácter general emitidas por la Agencia de administración Fiscal de Yucatán o la Secretaría de Desarrollo Sustentable.
+
+###### Artículo 47-AX.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Para determinar la base gravable las autoridades fiscales podrán considerar:
+
+Los libros y registros sea cual fuera su denominación, que los sujetos obligados al pago del impuesto deban llevar conforme a las disposiciones legales sean de carácter fiscal, mercantil o para dar cumplimiento a las Normas Oficiales Mexicanas en materia de ecología y medio ambiente, y
+
+Cuando no sea posible determinar la base gravable en los términos de la fracción anterior, las autoridades fiscales podrán estimar el Impuesto a la Emisión de Contaminantes al Suelo, Subsuelo y Agua, a partir de las Manifestaciones de Impacto Ambiental, Cédulas de Operación Anual y demás documentos de carácter ambiental que los contribuyentes se encuentren obligados a presentar ante la Secretaría del Medio Ambiente y Recursos Naturales, así como ante la Secretaría de Desarrollo Sustentable, correspondiente al último ejercicio fiscal que se hubieran presentado.
+
+##### Sección SÉPTIMA · DEL DESTINO
+
+###### Artículo 47-AY.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+El objetivo y finalidad de este impuesto es que la Hacienda Pública del Estado cuente con recursos que le permitan atender su obligación a la protección de la salud y a un medio ambiente sano para la población, de conformidad con lo establecido (sic) los artículos 4°, 25 y 73, fracción XXIX-G, de la Constitución Política de los Estados Unidos Mexicanos y 86 de la Constitución Política del Estado Libre y Soberano de Yucatán, a través del establecimiento de figuras impositivas que al mismo tiempo incentiven cambios en la conducta de los sujetos obligados para que favorezcan a mejorar la calidad de vida y la salud pública.
+
+###### Artículo 47-AZ.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Los ingresos que se obtengan de la recaudación del impuesto establecido en este Capítulo, se destinarán al sostenimiento de las actividades siguientes:
+
+El ejercicio de las atribuciones previstas en el artículo 8 de la Ley General de Cambio Climático;
+
+El ejercicio de las facultades y obligaciones contempladas en el artículo 6, fracciones II, XXII, XXIII, XXIV y XXVII, de la Ley de Protección al Medio Ambiente del Estado de Yucatán;
+
+La planeación y ejecución de obras, infraestructura y operación de los servicios de salud en el estado;
+
+La planeación y ejecución de obras, infraestructura, preservación, restauración, manejo o remediación del equilibrio ecológico;
+
+La implementación y ejecución de proyectos para la prevención, protección y restauración del medio ambiente, garantizando el desarrollo sustentable del estado de Yucatán;
+
+La prevención y atención de desastres naturales, contingencias ambientales, sequías, ciclones, entre otros;
+
+*REFORMADA, D.O. 28 DE DICIEMBRE DE 2023*
+
+La generación de proyectos para desarrollo sustentable y sostenible;
+
+*REFORMADA, D.O. 28 DE DICIEMBRE DE 2023*
+
+La planeación y construcción de vivienda, para la reubicación de los habitantes de zonas de riesgo, y
+
+*ADICIONADA, D.O. 28 DE DICIEMBRE DE 2023*
+
+La protección, conservación, manejo, restauración y aprovechamiento sustentable de las áreas naturales protegidas o que tengan alto valor ecosistémico ubicadas en el territorio estatal.
+
+*ADICIONADO, D.O. 28 DE DICIEMBRE DE 2023*
+
+Para efectos de esta fracción, los ingresos que se obtengan por la recaudación del impuesto establecido en este capítulo, se destinarán al fondo o fideicomiso que el Gobierno del estado constituya para el sostenimiento de la actividad prevista en esta fracción, en la proporción que este establezca.
+
+##### Sección OCTAVA · DE LA SUPLETORIEDAD
+
+###### Artículo 47-BA.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Para efectos de este capítulo serán aplicables, de manera supletoria, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley de Protección al Medio Ambiente del Estado de Yucatán, la Ley General de Cambio Climático, la Ley para la Gestión Integral de los Residuos en el Estado de Yucatán y demás disposiciones vigentes en el Estado en materia ambiental, que no sean contrarias a la naturaleza del derecho fiscal.
+
+##### Sección NOVENA · DE LOS ESTÍMULOS
+
+###### Artículo 47-BB.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 29 DE DICIEMBRE DE 2022*
+
+Para efectos de lo establecido en este capítulo, cuando exista una disminución los contaminantes objeto de este impuesto y esta disminución sea equivalente a un 20% o más del periodo que corresponda la declaración respecto al mismo periodo comprendido de enero a diciembre del año calendario inmediato anterior, se otorgará un estímulo fiscal a los contribuyentes que consistirá en una reducción del 15% del impuesto que le corresponda pagar en las declaraciones del año calendario siguiente a aquel en que se observe la disminución.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Para la procedencia del estímulo, los contribuyentes deberán acreditar ante la Agencia de Administración Fiscal de Yucatán, las reducciones efectivas a través de la documentación que contable y jurídicamente sea procedente.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2022*
+
+El estímulo fiscal a que se refiere este artículo se podrá acreditar contra el monto del impuesto que efectivamente se deba pagar en la declaración que corresponda. La aplicación del estímulo no generará saldos a favor.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Cuando sin tener derecho a ello se acredite contra el impuesto a pagar el estímulo fiscal establecido en este artículo o se haga en cantidad mayor a la que se tenga derecho, las autoridades fiscales exigirán el pago del impuesto omitido actualizado y de los accesorios que correspondan.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Cuando se haya pagado el impuesto mediante el acreditamiento del estímulo fiscal, y posteriormente se presente una declaración complementaria reduciendo el importe del impuesto a cargo del contribuyente, solo procederá la devolución de cantidades a favor cuando estas deriven de un pago efectivamente realizado.
+
+#### Capítulo XIII · IMPUESTO A LAS TARIFAS EFECTIVAMENTE COBRADAS POR LAS EMPRESAS DE REDES DE TRANSPORTE
+
+##### Sección PRIMERA · DEL OBJETO
+
+###### Artículo 47-BC.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Es objeto de este impuesto el ingreso derivado de la tarifa efectivamente cobrada por cada viaje iniciado en el estado de Yucatán, realizado por los conductores de las empresas de redes de transporte.
+
+Para efectos de este capítulo, se entenderá por empresas de redes de transporte a la persona física o moral que, basándose en el desarrollo de las tecnologías de los teléfonos inteligentes y los sistemas de posicionamiento global, promueva, administre u opere una plataforma tecnológica disponible en el estado de Yucatán, para la prestación del servicio de transporte contratado a través de plataformas tecnológicas, ya sea directamente o a través de una filial, subsidiaria o empresa relacionada, en virtud de acuerdos comerciales que tenga celebrados y estén vigentes.
+
+##### Sección SEGUNDA · DE LOS SUJETOS
+
+###### Artículo 47-BD.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Son sujetos de este impuesto las empresas de redes de transporte que promuevan, administren u operen viajes dentro del territorio del estado de Yucatán.
+
+##### Sección TERCERA · DE LA BASE
+
+###### Artículo 47-BE.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+La base del impuesto lo constituyen los ingresos por las tarifas efectivamente cobradas por las empresas de redes de transporte al usuario que inicie un viaje dentro del estado de Yucatán, antes del impuesto al valor agregado.
+
+##### Sección CUARTA · DE LA TASA
+
+###### Artículo 47 BF.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Se aplicará a la base del impuesto una tasa del 1.5 por ciento, antes del impuesto al valor agregado.
+
+##### Sección QUINTA · DE LA CAUSACIÓN
+
+###### Artículo 47 BG.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Este impuesto se causará, en el momento en que se cobre efectivamente la tarifa por cada viaje iniciado a que se refiere el artículo 47-BC de esta ley.
+
+##### Sección SEXTA · DE LA ÉPOCA Y LUGAR DE PAGO
+
+###### Artículo 47-BH.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+El impuesto que resulte de la aplicación de la tasa prevista en este capítulo deberá ser enterado por las empresas de redes de transporte a la Agencia de Administración Fiscal de Yucatán por medio de declaración mensual definitiva, a más tardar el día 17 de cada mes, o al día hábil siguiente si este no lo fuere.
+
+Para tales efectos, se deberá acompañar carta bajo protesta de decir verdad en la que se manifieste que el impuesto enterado corresponde a las tarifas efectivamente cobradas a los usuarios dentro del estado de Yucatán.
+
+##### Sección SÉPTIMA · DE LAS OBLIGACIONES
+
+###### Artículo 47-BI.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Quienes se encuentren dentro de los supuestos del presente capítulo, además de efectuar las retenciones de este impuesto, tendrán las siguientes obligaciones:
+
+Solicitar su inscripción en el Registro Estatal de Contribuyentes de la Agencia de Administración Fiscal de Yucatán, utilizando para tal efecto las formas aprobadas.
+
+Entregar una copia del acta o documento constitutivo.
+
+Informar de manera mensual los datos relativos a los operadores del servicio contratado a través de plataformas tecnológicas, consistentes en nombre y clave única de registro de población; mismo informe será actualizado de manera electrónica.
+
+Conservar la documentación relacionada con las retenciones de este impuesto y conservar la información relacionada con las personas asociadas, personas operadoras, vehículos, personas usuarias, traslados, transacciones y, en general, con su operación por un término de cinco años a partir de la fecha de su elaboración a disposición de la Agencia de Administración Fiscal de Yucatán.
+
+##### Sección OCTAVA · DEL DESTINO
+
+###### Artículo 47-BJ.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+El objetivo de este impuesto es contribuir en el fortalecimiento de las acciones para el financiamiento de políticas públicas destinadas a mejorar la movilidad sostenible y la accesibilidad en el estado.
+
+### Título TERCERO · DE LOS DERECHOS
+
+#### Capítulo I · DERECHOS POR LOS SERVICIOS QUE PRESTA LA ADMINISTRACIÓN PÚBLICA EN GENERAL
+
+###### Artículo 48.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por los servicios prestados por cualquiera de las dependencias y entidades de la Administración Pública del estado de Yucatán, salvo los que esta ley establece expresamente, se causarán los derechos conforme a las cuotas que para cada caso se señala:
+
+Expedición de copias certificadas, por cada hoja 0.35 UMA
+
+Emisión de copias simples, por cada hoja 0.07 UMA
+
+Reposición de constancias o duplicados de las mismas, por cada hoja 0.25 UMA
+
+Compulsa de documentos, por cada hoja 0.09 UMA
+
+Por constancia de cumplimiento de obligaciones fiscales 0.50 UMA
+
+Por expedición de duplicado de recibo oficial 0.25 UMA
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+Inscripción en el Registro de Contratistas o su revalidación 30.00 UMA
+
+Por las consultas que se realizan a las autoridades de otras dependencias del estado o de otras entidades federativas para verificar: pagos de contribuciones, legalización de vehículos de procedencia extranjera o alguna otra documentación relativa a trámites de control vehicular 2 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Constancias de no inhabilitación 4 UMA
+
+Reposición de recibos oficiales o recibos de caja 0.25 UMA
+
+(DEROGADA, D.O. 26 DE DICIEMBRE DE 2025)
+
+(DEROGADA, D.O. 26 DE DICIEMBRE DE 2025)
+
+No se causarán derechos por la expedición de documentos o copias certificadas que sean solicitados por el estado, salvo que esta solicitud derive de la petición de un particular.
+
+Tampoco se causarán derechos por la expedición de copias certificadas para la substanciación del Juicio de Amparo.
+
+No se causarán derechos por las reposiciones que sean solicitadas por el estado, salvo que estas deriven de la petición de un particular.
+
+#### Capítulo II · DERECHOS POR SERVICIOS QUE PRESTA LA SECRETARÍA DE SEGURIDAD PÚBLICA
+
+###### Artículo 49.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Se causarán derechos por la dotación, canje, reposición y baja de placas de circulación, conforme a lo siguiente:
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Automóviles, camiones y camionetas:
+
+De servicio particular 16.50 UMA
+
+De servicio público 19.00 UMA
+
+De arrendadoras 15.50 UMA
+
+De demostración 33.00 UMA
+
+Provisionales 10.50 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Motocicletas 5 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Remolques 9.25 UMA
+
+Por baja de placas para todos los mencionados en las fracciones anteriores 1.00 UMA
+
+###### Artículo 49 A.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Se causarán derechos por control vehicular, conforme a lo siguiente:
+
+Verificación de factura 2.64 UMA
+
+Verificación de baja vehicular de otra entidad federativa 2.64 UMA
+
+Copia de la factura del vehículo que obre en el archivo 3.53 UMA
+
+Verificación física de vehículo fuera del módulo central 2.64 UMA
+
+###### Artículo 50.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por la tarjeta de circulación y calcomanía para automóvil, camión o camioneta; la tarjeta de circulación para motocicletas y remolques; y el permiso para circular sin placas, se causarán conforme a lo siguiente:
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Automóvil, camión o camioneta:
+
+De servicio particular 5.00 UMA
+
+De servicio público 4.77 UMA
+
+De arrendadoras 5.00 UMA
+
+De demostración 8.03 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Motocicletas 1.5.00 (sic) UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Remolque 5.31 UMA
+
+Permiso para circular sin placas, por cada día 0.14 UMA
+
+###### Artículo 50 BIS.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por el refrendo de la tarjeta de circulación y calcomanía para automóvil, camión o camioneta se causarán 3.50 UMA
+
+###### Artículo 50 TER.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por el refrendo de la tarjeta de circulación para motocicletas se causará 1.00 UMA
+
+###### Artículo 51.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por la reposición de la tarjeta de circulación o la constancia de calcomanía de automóvil, camión, camioneta, motocicleta o remolque, se pagará 0.83 UMA
+
+###### Artículo 52.
+
+Se causará los derechos establecidos en el artículo 51 de esta ley, cuando sea cancelada la tarjeta de circulación con que se haya dotado a un vehículo automotor en los casos que éste cambie de propietario, o exista cambio de domicilio, de número de motor o en cualquier otro caso, que implique reposición de dicha tarjeta.
+
+###### Artículo 53.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por la expedición de la licencia para conducir vehículos, se causarán derechos conforme a lo siguiente:
+
+De chofer:
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Con vigencia de dos años 7.00 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Con vigencia de tres años 11.00 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Con vigencia de cinco años 19.00 UMA
+
+De automovilista:
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Con vigencia de dos años 6.00 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Con vigencia de tres años 9.00 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Con vigencia de cinco años 16.00 UMA
+
+Vehículos menores motorizados:
+
+Con vigencia de dos años 3.00 UMA
+
+Con vigencia de tres años 4.31 UMA
+
+Con vigencia de cinco años 7.18 UMA
+
+Operador del servicio público de pasaje:
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Con vigencia de dos años 13.00 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Con vigencia de tres años 15.67 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Con vigencia de cinco años 25.45 UMA
+
+Operador del servicio de carga:
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Con vigencia de dos años 13.00 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Con vigencia de tres años 15.67 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Con vigencia de cinco años 25.45 UMA
+
+Permiso temporal para conducir por un término de hasta seis meses 3.72 UMA
+
+Permiso temporal para conducir por un término de hasta treinta días 1.87 UMA
+
+Constancias de licencias de conducir 0.50 UMA
+
+Personas con discapacidad:
+
+Con vigencia de dos años 2.15 UMA
+
+Con vigencia de tres años 3.23 UMA
+
+Con vigencia de cinco años 5.38 UMA
+
+*ADICIONADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
+
+Transporte contratado a través de plataformas tecnológicas:
+
+Con vigencia de dos años 13.00 UMA
+
+Con vigencia de tres años 15.67 UMA
+
+Con vigencia de cinco años 25.45 UMA
+
+###### Artículo 54.
+
+Por reposición de licencias de conducir y permiso temporal para conducir, por un término de hasta seis meses, por extravío o deterioro, se causará un derecho equivalente al 50% del costo de su expedición.
+
+###### Artículo 54 A.
+
+(DEROGADO, D.O. 22 DE DICIEMBRE DE 2017)
+
+###### Artículo 54 B.
+
+*ADICIONADO, D.O. 22 DE DICIEMBRE DE 2017*
+
+Se causarán derechos por la expedición de las siguientes constancias:
+
+Constancia del historial de licencias de conducir expedidas 1.75 UMA a nombre del solicitante
+
+Constancia del historial de los hechos de tránsito en los 1.75.UMA que hubiera estado involucrado el solicitante
+
+Constancia del historial de infracciones de tránsito 1.75.UMA expedidas a nombre del solicitante
+
+Constancia del historial de arrestos o detenciones 0.50 UMA realizados al solicitante
+
+###### Artículo 54 B BIS.
+
+*ADICIONADO, D.O. 22 DE DICIEMBRE DE 2017*
+
+Por la certificación de la firma del servidor público que emite cualquiera de las constancias relacionadas en el artículo anterior, por el titular de la Secretaría de Seguridad Pública, se causará un derecho de 0.81 UMA.
+
+###### Artículo 55.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+La estancia en el corralón causará un derecho diario por vehículo, de acuerdo con lo siguiente:
+
+Automóvil, camión o camioneta:
+
+Por los primeros diez días 1.00 UMA
+
+Por cada uno de los siguientes días 0.20 UMA
+
+Motocicleta:
+
+Por los primeros diez días 0.30 UMA
+
+Por cada uno de los siguientes días 0.07 UMA
+
+Bicicleta, carruaje, carreta o carretón de mano 0.08 UMA
+
+Remolque u otros vehículos no especificados en las fracciones anteriores 0.11 UMA
+
+###### Artículo 56.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+El servicio de grúa causará derechos de la siguiente forma:
+
+En el interior del anillo periférico de la ciudad de Mérida, considerando todas sus colonias y fraccionamientos:
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Para vehículos con peso bruto vehicular de hasta de (sic) cuatro toneladas 7.00 UMA
+
+Para vehículos con peso bruto vehicular de más de cuatro toneladas 18.00 UMA
+
+Cuando el recorrido sea fuera del anillo periférico de la ciudad de Mérida:
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Para vehículos con peso bruto vehicular de hasta cuatro toneladas, más 0.14 UMA por kilómetro recorrido, desde el lugar en que se encuentre el vehículo objeto del servicio hasta el de su traslado 7.00 UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Para vehículos con peso bruto vehicular de más de cuatro toneladas, más 0.14 UMA por kilómetro recorrido, desde el lugar en que se encuentre el vehículo objeto del servicio hasta el de su traslado 18.00 UMA
+
+Por abanderamiento durante el tiempo en que se efectúen las maniobras de salvamento, por hora que dure dicha maniobra: 4.00 UMA
+
+Por custodia del lugar, en tanto se realice el rescate, por hora de servicio 3.40 UMA
+
+Por maniobra de rescate y salvamento de vehículos:
+
+Para vehículos con peso bruto vehicular hasta de cuatro toneladas para maniobras menores que comprendan movimientos en aceras, camellones, sobre la superficie de rodamiento o hasta diez metros después de la corona del camino 14.20 UMA
+
+Para vehículos con peso bruto vehicular hasta de cuatro toneladas para maniobras menores que comprendan movimientos a partir de diez metros después de la corona del camino 42.75 UMA
+
+Para vehículos con peso bruto vehicular hasta de cuatro toneladas para maniobras mayores que comprendan volcaduras, hondonadas y demás maniobras de riesgo, en aceras, camellones, sobre la superficie de rodamiento o hasta diez metros después de la corona del camino 57.00 UMA
+
+Para vehículos con peso bruto vehicular hasta de cuarto toneladas para maniobras mayores que comprendan volcaduras, hondonadas y demás maniobras de riesgo, a partir de diez metros después de la corona del camino 71.30 UMA
+
+Para vehículos con peso bruto vehicular a partir de cuatro toneladas para maniobras menores que comprendan movimientos en aceras, camellones, sobre la superficie de rodamiento o hasta diez metros después de la corona del camino 28.50 UMA
+
+Para vehículos con peso bruto vehicular a partir de cuatro toneladas para maniobras menores que comprendan movimientos a partir de diez metros después de la corona del camino 68.46 UMA
+
+Para vehículos con peso bruto vehicular a partir de cuatro toneladas para maniobras mayores que comprendan volcaduras, hondonadas y demás maniobras de riesgo, en aceras, camellones, sobre la superficie de rodamiento o hasta diez metros después de la corona del camino 114.09 UMA
+
+Para vehículos con peso bruto vehicular a partir de cuatro toneladas para maniobras mayores que comprendan volcaduras, hondonadas y demás maniobras de riesgo, a partir de diez metros después de la corona del camino 142.60 UMA
+
+###### Artículo 56 A.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por la expedición del holograma que acredite que el vehículo cuenta con póliza vigente otorgada por alguna compañía de seguros autorizada por la autoridad competente, se causará 1.50 UMA
+
+###### Artículo 56 B.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Se causarán derechos para las escuelas de manejo conforme a lo siguiente:
+
+Por la expedición o renovación, en su caso, del permiso de funcionamiento para establecer una escuela de manejo: 282.18 UMA
+
+Por la validación y acreditación, por el término de un año, de cada vehículo con el que cuente una escuela de manejo autorizada por la Secretaría de Seguridad Pública, para el aprendizaje: 5.00 UMA
+
+Por la autorización, por el término de un año, de cada laboratorio clínico encargado de la aplicación de exámenes toxicológicos para aspirantes a instructores o instructores autorizados de escuelas de manejo: 15.00 UMA
+
+###### Artículo 56 C.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Por la expedición o renovación anual, en su caso, del permiso para ser instructor en alguna escuela de manejo: 21.16 UMA
+
+###### Artículo 56 D.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por la expedición del holograma de verificación de contaminantes se causará un derecho de 1.50 UMA
+
+###### Artículo 56 E.
+
+*REFORMADO, D.O. 22 DE DICIEMBRE DE 2017*
+
+Por los servicios que preste la Secretaría de Seguridad Pública, relacionados con el abanderamiento y cierre de vialidades, se causarán derechos conforme a lo siguiente:
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por el abanderamiento de maquinaria u objetos voluminosos que excedan del peso o de las dimensiones, por cada trabajo en la vía pública, por cada hora 6.00 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por el cierre parcial o total de la vía de circulación con dispositivos de seguridad vial, por maquinarias o manipulación de objetos voluminosos o de grandes dimensiones, por cada trabajo en la vía pública, por cada hora 6.00 UMA
+
+###### Artículo 56 E BIS.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por el otorgamiento del permiso para la realización de maniobras y el tránsito de vehículos con capacidad de carga en las vialidades del estado, se causarán derechos conforme a lo siguiente:
+
+*REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
+
+Por cada maniobra de carga y descarga o transporte de carga en la vía pública, de vehículos con capacidad de carga:
+
+De 3 a 5 toneladas 7.00 UMA
+
+De 5.1 a 10 toneladas 9.00 UMA
+
+De 10.1 a 15 toneladas 12.00 UMA
+
+De 15.1 a 20 toneladas 15.00 UMA
+
+De más de 20 toneladas 20.00 UMA
+
+*ADICIONADA, D.O. 22 DE DICIEMBRE DE 2017*
+
+Por la vialidad o transporte de maquinaria 8.00 UMA u objetos voluminosos, por evento,
+
+*ADICIONADA, D.O. 22 DE DICIEMBRE DE 2017*
+
+Por evento de tránsito o de transporte de 20.00 UMA maquinaria u objetos voluminosos que excedan del peso o de las dimensiones permitidas
+
+*ADICIONADA, D.O. 22 DE DICIEMBRE DE 2017*
+
+Por evento de tránsito de entrada y salida 3.00 UMA de camiones C2 y C3 hacia el primer cuadro de la ciudad para maniobras de carga y descarga
+
+*ADICIONADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
+
+Por el permiso anual de carga y descarga o transporte de carga en la vía pública, para vehículos del servicio particular, con capacidad de carga:
+
+De 3 a 5 toneladas 34.00 UMA
+
+De 5.1 a 10 toneladas 57.00 UMA
+
+De 10.1 a 15 toneladas 115.00 UMA
+
+De 15.1 a 20 toneladas 138.00 UMA
+
+De más de 20 toneladas 230.00 UMA
+
+*ADICIONADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
+
+Por el permiso anual de carga y descarga o transporte de carga en la vía pública, para vehículos del servicio público, con capacidad de carga:
+
+De 3 a 5 toneladas 57.00 UMA
+
+De 5.1 a 10 toneladas 115.00 UMA
+
+De 10.1 a 15 toneladas 172.00 UMA
+
+De 15.1 a 20 toneladas 230.00 UMA
+
+De más de 20 toneladas 345.00 UMA
+
+###### Artículo 56 F.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por los servicios que preste la Secretaría de Seguridad Pública relacionados con la Policía Auxiliar y la Policía Bancaria, Industrial y Comercial:
+
+Por servicio de doce horas con elemento de la policía armada de lunes a sábado por mes 174.00 UMA
+
+Por servicio de doce horas con elemento de la policía armada de lunes a domingo por mes 180.00 UMA
+
+Por servicio de veinticuatro horas con elemento de la policía armada de lunes a sábado por mes 348.00 UMA
+
+Por servicio de veinticuatro horas con elemento de la policía armada de lunes a domingo por mes 360.00 UMA
+
+Por servicio de doce horas con elemento de la policía desarmada de lunes a sábado por mes 150.00 UMA
+
+Por servicio de doce horas con elemento de la policía desarmada de lunes a domingo por mes 168.00 UMA
+
+Por servicio de veinticuatro horas con elemento de la policía desarmada de lunes a sábado por mes 300.00 UMA
+
+Por servicio de veinticuatro horas con elemento de la policía desarmada de lunes a domingo por mes 336.00 UMA
+
+Por servicio de doce horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento de la policía armada de lunes a sábado por mes 240.00 UMA
+
+Por servicio de veinticuatro horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento de la policía armado de lunes a sábado por mes 480.00 UMA
+
+Por servicio de veinticuatro horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento de la policía desarmada de lunes a sábado por mes 355.00 UMA
+
+Por servicio extraordinario de doce horas con elemento de la policía desarmada 25.00 UMA
+
+Por servicio extraordinario de doce horas con elemento de la policía armada 30.00 UMA
+
+Por servicio extraordinario de una hora con elemento de la policía armada 4.00 UMA
+
+###### Artículo 56 G.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por los servicios que presta la Secretaría de Seguridad Pública, relacionados con la seguridad externa en las vialidades y espacios públicos adyacentes a los lugares en los que se lleven a cabo exposiciones, asambleas, espectáculos públicos, eventos artísticos y demás eventos análogos en general, de conformidad con el aforo de cada uno de ellos, de acuerdo con la siguiente tabla:
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Tabla
+
+De 1 a 500 personas 20.00 UMA
+
+De 501 a 1000 personas 40.00 UMA
+
+De 1001 a 2000 personas 65.00 UMA
+
+De 2001 a 3000 personas 195.00 UMA
+
+De 3001 a 4000 personas 225.00 UMA
+
+De 4001 a 5000 personas 285.00 UMA
+
+De 5001 a 10,000 personas 345.00 UMA
+
+Mayor a 10,001 personas 627.00 UMA
+
+El Secretario de Administración y Finanzas podrá, mediante acto fundado y motivado, reducir las cuotas establecidas en este artículo cuando se trate de personas que tributen de acuerdo con el artículo 79, fracciones VI, XII, XIX, XXII, XXIII, XXIV Y XXV de la Ley del Impuesto sobre la Renta y tomando en consideración la finalidad de la realización del evento o espectáculo. Lo previsto en este artículo no constituye instancia y las resoluciones que se emitan no podrán ser impugnadas.
+
+###### Artículo 56 H.
+
+*ADICIONADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por los servicios que presta la Secretaría de Seguridad Pública relacionados con la seguridad externa en las vialidades y espacios públicos adyacentes de las rutas y lugares en los que se lleven a cabo carreras de fondo, caminatas, paseos, rali, y demás eventos análogos en general, de conformidad al tipo de evento y al aforo de cada uno de ellos, de acuerdo con lo siguiente:
+
+Por eventos de hasta 5 kilómetros:
+
+De 1 a 500 personas 11.40 UMA
+
+De 501 a 700 personas 17.11 UMA
+
+De 701 a 1000 personas 22.81 UMA
+
+De 1001 a 1500 personas 28.52 UMA
+
+A partir de 1501 personas 34.22 UMA
+
+Por eventos de hasta 10 kilómetros:
+
+De 1 a 500 personas 22.81 UMA
+
+De 501 a 700 personas 34.22 UMA
+
+De 701 a 1000 personas 45.63 UMA
+
+De 1001 a 1500 personas 57.04 UMA
+
+A partir de 1501 personas 79.86 UMA
+
+Por eventos de hasta 21 kilómetros:
+
+De 1 a 500 personas 45.63 U.M.A.
+
+De 501 a 700 personas 57.04 UMA
+
+De 701 a 1000 personas 85.56 UMA
+
+De 1001 a 1500 personas 96.97 UMA
+
+A partir de 1501 personas 114.09 UMA
+
+Por eventos de hasta 42 kilómetros:
+
+De 1 a 500 personas 57.04 UMA
+
+De 501 a 700 personas 68.45 UMA
+
+De 701 a 1000 personas 96.97 UMA
+
+De 1001 a 1500 personas 108.38 UMA
+
+A partir de 1501 personas 136.91 UMA
+
+Por eventos de ciclismo, cualquiera que sea la distancia a cubrir:
+
+De 1 a 500 personas 57.04 UMA
+
+De 501 a 700 personas 68.45 UMA
+
+De 701 a 1000 personas 96.97 UMA
+
+De 1001 a 1500 personas 108.38 UMA
+
+A partir de 1501 personas 136.91 UMA
+
+Por eventos de triatlón, cualquiera que sea la distancia a cubrir:
+
+De 1 a 500 personas 102.68 UMA
+
+De 501 a 700 personas 114.09 UMA
+
+De 701 a 1000 personas 136.91 UMA
+
+De 1001 a 1500 personas 154.02 UMA
+
+A partir de 1501 personas 171.13 UMA
+
+Por eventos de rali, cualquiera que sea la distancia a cubrir:
+
+De 1 a 500 personas 57.04 UMA
+
+De 501 a 700 personas 68.45 UMA
+
+De 701 a 1000 personas 79.86 UMA
+
+De 1001 a 1500 personas 91.27 UMA
+
+A partir de 1501 personas 102.68 UMA
+
+El secretario de Administración y Finanzas podrá, mediante acto fundado y motivado, reducir las cuotas establecidas en este artículo cuando se trate de personas que tributen de acuerdo con el artículo 79, fracciones VI, XXIII y XXIV, de la Ley del Impuesto sobre la Renta y tomando en consideración la finalidad de la realización del evento y el aforo. Lo previsto en este artículo no constituye instancia y las resoluciones que se emitan no podrán ser impugnadas.
+
+###### Artículo 56 I.
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Por los servicios que presta la Secretaría de Seguridad Pública en materia de validación, revalidación y capacitación de empresas de seguridad privada, se causarán derechos conforme a lo siguiente:
+
+Por la validación, la inscripción o la revalidación de empresas que prestan servicios de seguridad privada en el estado, se causará un derecho equivalente a 37.50 UMA
+
+Por la validación de los consultorios médicos encargados de la aplicación de exámenes médicos al personal directivo, administrativo y operativo que labore en empresas de seguridad privada, se causará un derecho equivalente a 15.00 UMA
+
+Por la validación de los consultorios psicológicos encargados de la aplicación de exámenes psicológicos a personal directivo, administrativo y operativo que labore en empresas de seguridad privada, se causará un derecho equivalente a 15.00 UMA
+
+Por la validación de los laboratorios clínicos encargados de la aplicación de exámenes toxicológicos al personal directivo, administrativo y operativo que laboren en empresas de seguridad privada, se causará un derecho equivalente a 15.00 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por cada curso de capacitación que se otorgue a los elementos de seguridad privada de manera individual a través del Instituto de Formación Policial de esta secretaría, se causará un derecho equivalente a 8.00 UMA
+
+Por la validación de los centros de capacitación y adiestramiento para el personal directivo, administrativo y operativo que labore en empresas de seguridad privada, se causará un derecho equivalente a 35.00 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
+
+Por la autorización a empresas de seguridad privada, por un período de ciento ochenta días naturales, para habilitar con torretas y estrobos de color ámbar, blanco o verde, o la combinación de estos, a vehículos utilitarios de dichas empresas, se causará un derecho equivalente a 50.00 UMA
+
+###### Artículo 56 J.
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por otros servicios que presta la Secretaría de Seguridad Pública, se causarán derechos conforme a lo siguiente:
+
+Por la constancia de inspección en materia de seguridad humana y contra incendio 17.24 UMA
+
+Por dictamen de impacto vial 45.97 UMA
+
+*ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por la alerta o aviso vehicular por las multas de tránsito impuestas o los movimientos efectuados en el padrón vehicular, se causarán derechos conforme a lo siguiente:
+
+De 1 a 5 vehículos 11.05 UMAS
+
+De 6 a 10 vehículos 21.36 UMAS
+
+De 11 a 20 vehículos 39.78 UMAS
+
+De 21 a 50 vehículos 92.07 UMAS
+
+De 51 a 100 vehículos 147.32 UMAS
+
+De 101 a 250 vehículos 349.87 UMAS
+
+De 251 a 500 vehículos 626.07 UMAS
+
+De 501 a 1000 vehículos 1104.84 UMAS
+
+De 1001 vehículos en adelante 1841.38 UMAS
+
+*ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por la inscripción y cancelación de anotaciones en el padrón vehicular, por vehículo, respecto de embargos derivados de juicios ejecutivos mercantiles o trámites judiciales que requieran garantizar el cumplimiento de una obligación. 3.00 UMA
+
+*ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por la expedición del certificado de inscripciones de anotaciones en el padrón vehicular, por vehículo. 2.50 UMA
+
+#### Capítulo III · DERECHOS POR LOS SERVICIOS QUE PRESTA LA DIRECCIÓN DEL REGISTRO CIVIL
+
+###### Artículo 57.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por los servicios que presta la Dirección del Registro Civil, se causarán derechos conforme a lo siguiente:
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Registro de reconocimiento 1.32 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Registro de adopción 2.39 UMA
+
+*REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
+
+Registro de matrimonio:
+
+Celebrado en oficina 3.88 UMA
+
+Celebrado en la Ciudad de Mérida, fuera de oficina 55.00 UMA
+
+Celebrado en las demás localidades, fuera de oficina 23.80 UMA
+
+*REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
+
+Registro de divorcio:
+
+Voluntario administrativo 23.28 UMA
+
+Voluntario judicial 10.58 UMA
+
+Sin causales 16.12 UMA
+
+Registro de defunción 0.77 UMA
+
+*REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
+
+Autorización para el traslado de cadáver o cenizas:
+
+A otros estados del país 2.11 UMA
+
+Al extranjero 2.91 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Inscripción de actas procedentes del extranjero 3.88 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Cambio de nombre 1.86 UMA
+
+*REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
+
+Anotaciones marginales:
+
+Por sentencia judicial 4.23 UMA
+
+Administrativas 1.07 UMA
+
+Notariales 8.62 UMA
+
+*REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
+
+Certificaciones de:
+
+Actas de nacimiento 0.81 UMA
+
+Otras certificaciones distintas a las del inciso a) de esta fracción 0.81 UMA
+
+(DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Legalización de firma del Oficial del Registro Civil 1.74 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Corrección de actas 1.07 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Autorización de exhumación 1.07 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Autorización de inhumación o cremación 0.30 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Búsqueda de actas del estado civil sin datos concretos por búsqueda hasta cinco años mediante manual en oficialía y archivo 1.82 UMA
+
+Diligencia a domicilio por registro de nacimiento 4.59 UMA
+
+Por expedición:
+
+De copia simples por la primera hoja 0.50 UMA
+
+Por cada hoja excedente 0.02 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por expedición de copia fiel del libro donde consta el acto registral 1.01 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Constancia de existencia o inexistencia de registro 2.19 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2018*
+
+Certificación de actas de otras entidades federativas 3.00 UMA
+
+*REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2018*
+
+Certificación en línea de:
+
+Actas de nacimiento 2.02 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Otras certificaciones distintas al inciso a) 2.22 UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Los servicios dispuestos en las fracciones II, IV, VII, y VIII, incluyen la expedición de un certificado. El Gobernador, mediante decreto, podrá eximir total o parcialmente el pago de los derechos que se establecen en las fracciones I, II, III, V, X y XIII, en los términos dispuestos en el Código Fiscal del Estado de Yucatán.
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+No se causarán los derechos a que se refiere el inciso a) de la fracción X de este artículo cuando se trate de la primera certificación del acta de registro de nacimiento.
+
+*REFORMADO [N. DE E. ADICIONADO], D.O. 31 DE DICIEMBRE DE 2019*
+
+En el caso de las certificaciones de las actas de nacimiento expedidas durante el mes de enero, los derechos costarán el 50% menos del valor establecido en el inciso a) de la referida fracción.
+
+#### Capítulo IV · DERECHOS POR EL USO DE CEMENTERIOS Y PRESTACIÓN DE SERVICIOS CONEXOS
+
+###### Artículo 58.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Los derechos a que se refiere este capítulo, se causarán de conformidad con lo siguiente:
+
+Por servicio funerario particular 6.00 UMA
+
+Por renta de bóveda por un período de dos años o su prórroga por el mismo período, en las poblaciones de: Progreso, Motul, Tizimín, Valladolid, Izamal, Tekax, Peto, Umán y Kanasín:
+
+Bóveda grande 6.00 UMA
+
+Bóveda chica 3.00 UMA
+
+En las demás poblaciones del interior del estado, se cobrará el 50% del importe señalado en esta fracción.
+
+No se cobrarán los derechos establecidos en esta fracción, cuando sea el municipio quien preste el servicio y cobre los derechos correspondientes conforme a su legislación municipal.
+
+Por concesión de uso a perpetuidad de una sepultura, en los cementerios en las poblaciones del interior del estado:
+
+Osario o cripta mural 3.00 UMA
+
+Bóveda chica 17.00 UMA
+
+Bóveda grande 39.00 UMA
+
+Bóveda grande doble 60.00 UMA
+
+Mausoleos de 5 X 11 mts. por m2 2.00 UMA
+
+Servicio de Inhumación o exhumación en los cementerios públicos, en las poblaciones del interior del estado 2.00 UMA
+
+Cuando se trate de inhumaciones en fosa común, no se causará derecho alguno.
+
+En las poblaciones del interior del estado en donde no existan bóvedas, sino que sean fosas no comunes, la causación del pago a perpetuidad será:
+
+Fosa grande 2.00 UMA
+
+Fosa chica 1.00 UMA
+
+Por la expedición de duplicado de un título de concesión de uso a perpetuidad de una sepultura, en los cementerios en las poblaciones del interior del estado 1.00 UMA
+
+#### Capítulo V · DERECHOS POR LOS SERVICIOS QUE PRESTA LA DIRECCIÓN DEL REGISTRO PÚBLICO DE LA PROPIEDAD Y DEL COMERCIO
+
+##### Sección PRIMERA · DE LA PROPIEDAD
+
+###### Artículo 59.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por los servicios que preste la Dirección del Registro Público de la Propiedad y del Comercio, en su sección de propiedad, se causarán los derechos conforme a lo siguiente:
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por la calificación de cada acto inscribible o anotable que contenga el documento 2.25 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por cualquier inscripción 10.45 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la anotación de cualquier aviso 0.90 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2018*
+
+Por la expedición de cualquier constancia 2.80 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por la expedición de cualquier certificado, por cada predio 10.45 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la rectificación de inscripción 1.50 UMA
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por cualquier cancelación de inscripción 10.45 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la cancelación de la anotación de cualquier aviso 0.90 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la corrección de la anotación de cualquier aviso 0.90 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la inscripción de la copia o constancia del acta de la diligencia de ejecución en juicio ejecutivo mercantil, para el caso de haberse embargado bienes inmuebles 0.90 UMA
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la copia certificada de documentos registrales, por cada hoja 0.90 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por la inscripción de cada predio resultante de una división o por cada unidad de propiedad exclusiva de un régimen de propiedad en condominio 6.50 UMA
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
+
+*ADICIONADA CON SUS INCISOS, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por la búsqueda o consulta de información de bienes por nombre de propietarios, de forma remota, vía electrónica:
+
+Por 24 horas 0.46 UMA
+
+Por semana 2.90 UMA
+
+Por mes 11.16 UMA
+
+Por año 101.98 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por la alerta o aviso inmobiliario anual de movimientos registrales que se efectúen, por cada predio 9.60 UMA
+
+*ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por cualquier inscripción, por cada predio en modalidad de servicio registral prioritario 34 UMA.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+No se causarán los derechos a que se refieren las fracciones I, II y III de este artículo, cuando el monto del crédito para adquisición de vivienda no exceda del valor anual de veinticinco unidades de medida y actualización, en los casos en que el servicio se preste para la inscripción de contratos, en los cuales sean parte el Instituto de Seguridad Social para los Trabajadores del Estado de Yucatán, el Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, el Instituto del Fondo Nacional de la Vivienda para los Trabajadores, o cualesquiera de las instituciones públicas o de crédito autorizadas, cuyo objeto sea la adquisición o construcción de viviendas.
+
+*REFORMADO [N. DE E. ADICIONADO], D.O. 26 DE DICIEMBRE DE 2025*
+
+De igual forma, no se causarán los derechos a los que se refieren las fracciones I, II y III de este artículo cuando el servicio se preste para la inscripción de contratos en los que sean parte el Instituto de Vivienda del Estado de Yucatán y el Instituto Nacional del Suelo Sustentable.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+No se causarán los derechos a que se refieren las fracciones I y VIII de este artículo en los casos en que el servicio se preste para la cancelación de inscripción de contratos en los cuales sean parte el Instituto de Seguridad Social para los Trabajadores del Estado de Yucatán, el Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, el Instituto del Fondo Nacional de la Vivienda para los Trabajadores, el Instituto de Vivienda del Estado de Yucatán o el Instituto Nacional del Suelo Sustentable.
+
+*REFORMADO [N. DE E. REPUBLICADO], D.O. 26 DE DICIEMBRE DE 2025*
+
+De igual forma no se causarán los derechos señalados en las fracciones I y II cuando el servicio se preste para la primera inscripción de predios que provengan de fundo legal.
+
+*ADICIONADO [N. DE E. REFORMADO], D.O. 26 DE DICIEMBRE DE 2025*
+
+Asimismo, no se causarán los derechos señalados en el párrafo inmediato anterior cuando se trate de las adjudicaciones a favor de los trabajadores que señala el artículo 975, fracción II, inciso b), de la Ley Federal del Trabajo.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Si como resultado de la calificación registral que se haga de un documento, presentado para inscripción o anotación, que contenga uno o más actos jurídicos, resulta denegado total o parcialmente el servicio registral, únicamente se causará el equivalente a un derecho de calificación, a que se refiere la fracción I de este artículo, por todos aquellos actos jurídicos que hayan sido denegados.
+
+##### Sección SEGUNDA · DEL COMERCIO
+
+###### Artículo 60.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por los servicios que presta la Dirección del Registro Público de la Propiedad y del Comercio, en su sección de comercio, se causarán derechos de acuerdo a lo siguiente:
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la calificación de cualquier documento 1.50 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la inscripción de cualquier matrícula 1.50 UMA
+
+*REFORMADA [N. DE E. REPUBLICADA], D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la inscripción de cualquier acto o convenio relacionado con sociedades mercantiles, con excepción de poderes o mandatos 12.41 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la inscripción de actos o convenios relacionados con poderes o mandatos o su revocación y que sean de sociedades mercantiles 5.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la rectificación o reposición de inscripciones 1.50 UMA
+
+##### Sección TERCERA · OTROS DERECHOS
+
+###### Artículo 61.
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por los servicios que preste la Dirección del Registro Público de la Propiedad y del Comercio, que no estuvieren relacionados en los artículos 59 y 60 de esta ley, se causarán los derechos siguientes por:
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+La calificación de cualquier documento 1.50 UMA
+
+Por la inscripción de cualquier acto o convenio relacionado con el Registro de Personas Morales de Naturaleza Civil o con el Registro de Crédito Rural, con excepción de poderes o mandatos 12.41 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la inscripción de cualquier acto o convenio relacionado con poderes o mandatos o su revocación en el Registro de Personas Morales de Naturaleza Civil o en el Registro de Crédito Rural 5.00 UMA
+
+La inscripción de cualquier acto o convenio distinto a los anteriores 12.41 UMA
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2024*
+
+Por la rectificación o reposición de inscripciones relacionado (sic) con el Registro de Personas Morales de Naturaleza Civil o con el Registro de Crédito Rural 1.50 UMA.
+
+##### Sección CUARTA · DEL COBRO
+
+###### Artículo 62.
+
+Para el cobro de los derechos que establecen los artículos 59, 60 y 61 de esta Ley, se observarán las reglas siguientes:
+
+Cuando un mismo documento origine dos o más inscripciones, los derechos se causarán por cada una de ellas.
+
+Cuando en un mismo documento se consignen dos o más actos o convenios, que se encuentren comprendidos en los supuestos de la presente ley, se deberá pagar los derechos que correspondan, a cada uno de estos actos.
+
+En los casos en que un documento tenga que inscribirse en varias secciones, los derechos se causarán separadamente, por cada una de las inscripciones.
+
+#### Capítulo VI · SERVICIOS QUE PRESTAN LOS FEDATARIOS A QUIENES EL ESTADO LES HAYA CONCEDIDO FE PÚBLICA
+
+###### Artículo 63.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 7 DE JUNIO DE 2022*
+
+Por las siguientes escrituras públicas que se otorguen ante notario público, se causarán derechos conforme a lo siguiente:
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+De protesto 2.46 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+De poder o mandato 2.46 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+De testamento 3.60 UMA
+
+###### Artículo 64.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Cuando las escrituras o contratos otorgados ante cualquier fedatario público contengan precio de operación, se causarán derechos conforme a la siguiente:
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2024*
+
+Tarifa
+
+Pesos
+
+Hasta 50,000.00 7.00 UMA
+
+(F. DE E., D.O. 6 DE ENERO DE 2025)
+
+De 50,000.01 a 100,000.00 13.00 UMA
+
+De 100,000.01 a 300,000.00 25.00 UMA
+
+De 300,000.01 a 500,000.00 40.00 UMA
+
+De 500,000.01 a 1'000,000.00 50.00 UMA
+
+De 1'000,000.01 a 2'500,000.00 60 UMA
+
+De 2'500,000.01 a 5'000,000.00 63 UMA
+
+De 5'000,000.01 a 10'000,000.00 74 UMA
+
+De 10'000,000.01 en adelante 84 UMA
+
+En los contratos o convenios en los que se pacte la ocupación o la desocupación de inmuebles y se estipule un plazo indefinido, se tomará la cuantía correspondiente a un año, aplicándose la tarifa del párrafo anterior.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Cualquier escritura pública o documento que contenga un contrato o convenio otorgado ante fedatario público que se refiera o no a cantidad determinada y no esté gravada en este capítulo, causará un derecho de 4.50 UMA
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+No se causará este derecho, en los casos en que no se causen los establecidos en las fracciones I, II, III y VIII del artículo 59 de esta ley.
+
+#### Capítulo VII · DERECHOS POR LOS SERVICIOS QUE PRESTA LA DIRECCIÓN DEL ARCHIVO NOTARIAL DEL ESTADO
+
+###### Artículo 65.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Los servicios que preste la Dirección del Archivo Notarial del Estado, causarán derechos por:
+
+La expedición de testimonios, por cada hoja 0.50 UMA
+
+La expedición de certificados, por cada hoja 0.50 UMA
+
+Intervención del Director del Archivo Notarial en el o los trámites, al hacerse cargo de una notaría en los términos de la ley del notariado, por cada escritura pública. 3.25 UMA
+
+La búsqueda de avisos de otorgamiento testamentario y contestación 3.00 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2021*
+
+Por el registro y archivo de testamentos ológrafos 4.00 UMA
+
+(DEROGADA, D.O. 7 DE JUNIO DE 2022)
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
+
+Por la contestación de oficio de existencia y vigencia de poder o mandato ante notario público 1.00 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
+
+Por la recepción y trámite de escrituras autorizadas y testimonios expedidos por fedatarios públicos que no están en funciones 2.05 UMA
+
+#### Capítulo VIII · DERECHOS POR LOS SERVICIOS QUE PRESTA EL DIARIO OFICIAL DEL GOBIERNO DEL ESTADO DE YUCATAN
+
+###### Artículo 66.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Las suscripciones y publicaciones en el diario oficial del estado, causarán derechos conforme a lo siguiente:
+
+(DEROGADA, D.O. 24 DE DICIEMBRE DE 2025)
+
+(DEROGADA, D.O. 24 DE DICIEMBRE DE 2025)
+
+Publicaciones, por:
+
+Edictos, circulares, avisos o cualquiera que no pase de diez líneas de columna, por cada publicación 1.92 UMA
+
+Cada palabra adicional 0.03 UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Una plana 15.00 UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Media plana 8.00 UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Un cuarto de plana 5.00 UMA
+
+*REFORMADA, D.O. 24 DE DICIEMBRE DE 2025*
+
+Por integrar un documento al repositorio digital 15.00 UMA
+
+#### Capítulo IX · DERECHOS POR LOS SERVICIOS QUE PRESTA LA CONSEJERÍA JURÍDICA
+
+###### Artículo 67.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Los servicios que presta la Consejería Jurídica, causarán derechos de conformidad con lo siguiente:
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Legalización de firmas 3.67 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Apostillamiento de documentos públicos 5.54 UMA
+
+Expedición de opinión relacionada con armas de fuego y explosivos 4.50 UMA
+
+Certificación de plicas 0.47 UMA
+
+Expedición de opinión para la instalación de establecimientos de juegos y sorteos 5.50 UMA
+
+*ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por cada curso para la actualización y rectificación anual de fedatarios públicos y personas aspirantes a Fedatarios públicos 39.00 UMA
+
+#### Capítulo X · DERECHOS POR LOS SERVICIOS QUE PRESTA LA DIRECCIÓN DEL CATASTRO
+
+###### Artículo 68.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Los servicios que presta la Dirección del Catastro causarán derechos de conformidad con lo siguiente:
+
+La emisión de copias fotostáticas simples impresas o en línea:
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por cada hoja simple tamaño carta u oficio de: cédulas, planos, parcelas u oficios emitidos por la Dirección del Catastro 0.28 UMA
+
+Planos mayores al tamaño oficio y hasta cuatro veces tamaño carta 1.20 UMA
+
+Planos mayores a cuatro veces tamaño carta 3.03 UMA
+
+Expedición de copias fotostáticas certificadas de:
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Cada hoja certificada tamaño carta u oficio de cédulas, planos, parcelas u oficios emitidos por la Dirección del Catastro 0.76 UMA
+
+Planos mayores al tamaño oficio y hasta cuatro veces tamaño carta 2.45 UMA
+
+Planos mayores a cuatro veces tamaño carta 4.76 UMA
+
+Por expedición de:
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Oficio o revalidación de proyecto de división o unión de predios, por cada parte unida o fracción resultante del predio 0.51 UMA
+
+Oficio o revalidación de oficio de rectificación de medidas, urbanización y cambio de nomenclatura 1.21 UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Cédulas catastrales 3.5 UMA
+
+Constancias y certificados 1.99 UMA
+
+Información de bienes por propietario o por predio:
+
+De 0 a 5 predios 1.64 UMA
+
+De 6 a 10 predios 3.34 UMA
+
+De 11 a 20 predios 4.90 UMA
+
+De 21 en adelante 0.31 UMA
+
+Adicionalmente por cada predio excedente a 21 0.20 UMA
+
+Oficio de verificación de medidas, deslinde catastral, ubicación o marcación de predio 1.20 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Constancia de factibilidad para división y/o unión 1.20 UMA
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Dictamen catastral 3.00 UMA
+
+Elaboración de planos:
+
+Catastrales a escala sin cuadro de construcción 3.00 UMA
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 30 DE DICIEMBRE DE 2020*
+
+Planos topográficos y por localización:
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+de 0.01 m2 a 9,999 m2 7.20 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+de 10,000 m2 a 100,000 m2 7.63 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+de 100,001 m2 a 200,000 m2 9.19 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+de 200,001 m2 a 300,000 m2 11.44 UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+A partir de 300,001 m2 en adelante 40.00 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Cuando se trate del primer plano catastral, se causarán además los derechos previstos en las fracciones V y VI de este artículo, en su caso.
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 31 DE DICIEMBRE DE 2024*
+
+Por la diligencia de verificación de: medidas físicas, rectificación de medidas, colindancias de predios, no inscripción catastral, estado físico del predio, mejoras en el predio, demolición de construcción, factibilidad de división de predios, factibilidades de unión de predios, urbanización catastral, ubicación de predio, localización de predio, marcación de predio, deslinde de predios, asignación o cambio de nomenclatura o elaboración de planos, así como la investigación documental en los acervos registral y catastral 5.28 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2024*
+
+Cuando en la diligencia de verificación se requiera el marcaje o la localización del predio, así como la investigación documental en los acervos registral y catastral, deberá cubrirse adicionalmente el derecho de 10.50 UMA por cada punto posicionado geográficamente (al menos dos puntos).
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Más 0.12 UMA por kilómetro recorrido, considerando como punto de partida la ubicación de la dirección de catastro del Instituto de Seguridad Jurídica Patrimonial de Yucatán, sin que el derecho establecido en este párrafo exceda de diecisiete UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+En el pago de kilometraje se causará un solo derecho cuando se trate del mismo propietario y en la misma localidad.
+
+*REFORMADA [N. DE E. CON SUS CANTIDADES], D.O. 31 DE DICIEMBRE DE 2019*
+
+Por los trabajos de topografía que se requieran para la elaboración de planos o diligencia de verificación, se causarán derechos de acuerdo con la superficie, conforme a lo siguiente:
+
+*REFORMADA, D.O. 28 DE DICIEMBRE DE 2023*
+
+Superficie del predio en metros cuadrados FACTOR UMA
+
+Hasta 400.00 m2 4.00
+
+De 400.01 a 1,000.00 m2 7.00
+
+De 1,000.01 a 2,500.00 m2 10.00
+
+De 2,500.01 a 10,000.00 m2 25.00
+
+DE 10,000.01 m2 A 30,000 m2 45.00
+
+DE 30,000.01 m2 A 60,000 m2 90.00
+
+DE 60,000.01 m2 A 90,000 m2 135.00
+
+DE 90,000.01 m2 A 120,000 m2 180.00
+
+DE 120,000.01 m2 A 150,000 m2 225.00
+
+De 150,000.01 m2 a 300,000.00 m2 270.00
+
+De 300,000.01 m2 a 500,000.00 m2. 315.00
+
+DE 500,000.01 m2 a 750,000.00 m2 360.00
+
+DE 750,000.01 m2 a 1´000,000.00 m2 405.00
+
+DE 1´000,000.01 m2 a 1´500,000.00 m2 450.00
+
+En predios con superficie mayor 1´500,000.01 m2, pagará por cada 10,000 m2 del total de la superficie 3.50
+
+Por impresión de planos:
+
+Tamaño carta 0.84 UMA
+
+Tamaño dos cartas 1.68 UMA
+
+Tamaño cuatro cartas (Plotter) 3.39 UMA
+
+Planos mayores a cuatro veces tamaño carta. 6.73 UMA
+
+Por la expedición del archivo electrónico de planos de carácter informativo de colonia, fraccionamiento, sección o municipio a nivel manzana, zonas urbanas:
+
+De 1 a 10 manzanas 1.00 UMA
+
+De 11 a 20 manzanas 2.00 UMA
+
+De 21 a 30 manzanas 3.00 UMA
+
+Municipio completo 4.00 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por la validación de cada plano del predio o cada plano resultante de proyectos para trámites catastrales 0.36 UMA
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la elaboración de acta circunstanciada por cada predio colindante que requiera de investigación de campo y documental 20.00 UMA
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por la validación de avalúos comerciales para el pago de contribuciones 4.00 UMA
+
+*ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por los trabajos de investigación y análisis documental de la información de la Dirección del Catastro y de la Dirección del Registro Público de la Propiedad y del Comercio del Instituto de Seguridad Jurídica Patrimonial de Yucatán, cuando se requiera ubicar un predio 6.00 UMA. El derecho establecido en esta fracción es adicional a los derechos previstos en las fracciones IV, V y VI de este artículo
+
+*ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por la validación de cada plano de proyectos para desarrollos inmobiliarios públicos o privados (constitución o modificación de régimen de propiedad en condominio) 1 UMA
+
+###### Artículo 69.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por las mejoras de predios urbanos y rústicos se causarán los siguientes derechos:
+
+De un valor de \$1,000.00 a \$4,000.00 0.00 UMA
+
+De un valor de \$4,001.00 a \$10,000.00 3.67 UMA
+
+De un valor de \$10,001.00 a \$75,000.00 9.10 UMA
+
+De un valor de \$75,001.00 a \$200,000.00 12.92 UMA
+
+De un valor de \$200,000.01 en adelante 19.41 UMA
+
+###### Artículo 70.
+
+*REFORMADO, D.O. 24 DE DICIEMBRE DE 2007*
+
+No se causará derecho alguno por las divisiones o fracciones de terrenos rústicos menores de tres hectáreas que sean destinados plenamente a la producción agrícola o ganadera.
+
+###### Artículo 71.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Los desarrollos inmobiliarios causarán derechos de deslinde, a excepción de lo señalado en el artículo anterior, de conformidad con lo siguiente:
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Hasta 5,000 m2, por m2 0.0008 UMA
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+De 5,001 m2 hasta 10,000 m2, por m2 0.0013 UMA
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+De 10,001 m2 hasta 160,000 m2, por m2 0.0014 UMA
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Más de 160,000 m2, por metros excedentes 0.0005 UMA
+
+###### Artículo 72.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la revisión técnica de proyectos para constitución o modificación de régimen de propiedad en condominio, se causarán derechos de acuerdo con lo siguiente:
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Uso diferente al habitacional, por cada unidad de propiedad exclusiva, áreas y bienes de uso común 1.92 UMA.
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Tipo habitación, por cada unidad de propiedad exclusiva y áreas y bienes de uso común 0.98 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Constancia de factibilidad para constitución o modificación de régimen de propiedad en condominio, además de los derechos previstos en las fracciones VI y VII del artículo 68, en su caso 1.20 UMA
+
+###### Artículo 73.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2014*
+
+Las instituciones públicas federales, estatales y municipales, siempre que el servicio sea destinado a un interés público, quedan exentas del pago de los derechos que establece este capítulo.
+
+#### Capítulo XI · DERECHOS POR SERVICIO DE ALUMBRADO PÚBLICO
+
+###### Artículo 74.
+
+(DEROGADO, D.O. 27 DE DICIEMBRE DE 2008)
+
+###### Artículo 75.
+
+(DEROGADO, D.O. 27 DE DICIEMBRE DE 2008)
+
+###### Artículo 76.
+
+(DEROGADO, D.O. 27 DE DICIEMBRE DE 2008)
+
+###### Artículo 77.
+
+(DEROGADO, D.O. 27 DE DICIEMBRE DE 2008)
+
+###### Artículo 78.
+
+(DEROGADO, D.O. 27 DE DICIEMBRE DE 2008)
+
+###### Artículo 79.
+
+(DEROGADO, D.O. 27 DE DICIEMBRE DE 2008)
+
+#### Capítulo XII · DERECHOS POR SERVICIOS QUE PRESTA LA FISCALÍA GENERAL DEL ESTADO
+
+###### Artículo 80.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Los servicios que presta la Fiscalía General del Estado, causarán derechos de conformidad con lo siguiente, por:
+
+La expedición de certificados del Instituto de Ciencias Forenses:
+
+Para trámites consulares 1.23 UMA
+
+De antecedentes o no antecedentes penales 0.61 UMA
+
+(DEROGADA, D.O. 21 DE MARZO DE 2018)
+
+#### Capítulo XIII · DERECHOS POR SERVICIOS QUE PRESTA LA SECRETARÍA DE EDUCACIÓN
+
+###### Artículo 81.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Los servicios que presta la Secretaría de Educación, causarán derechos de conformidad con lo siguiente:
+
+Estudio y Análisis de solicitud de autorización o reconocimiento de validez oficial, de estudios de los niveles siguientes:
+
+Inicial preescolar, primaria y secundaria 6.00 UMA
+
+Medio Superior 10.25 UMA
+
+Extraescolar 5.00 UMA
+
+Autorización a particulares, para impartir estudios de, nivel:
+
+Preescolar 70.11 UMA
+
+Primaria 80.14 UMA
+
+Secundaria 90.15 UMA
+
+Reconocimiento de validez oficial a particulares, por cada plan de estudios de nivel:
+
+Inicial 60.10 UMA
+
+Medio Superior y Extraescolar 100.17 UMA
+
+Cambio de domicilio de instituciones educativas particulares, de todos los niveles:
+
+Inicial, preescolar, primaria o secundaria 30.04 UMA
+
+Medio superior 40.07 UMA
+
+Formación para el trabajo 30.04 UMA
+
+Inspección y vigilancia de establecimiento educativos particulares, por alumno inscrito en cada ejercicio escolar de, nivel:
+
+Preescolar 0.50 UMA
+
+Primaria 1.00 UMA
+
+Secundaria 1.50 UMA
+
+Medio superior y normal 1.50 UMA
+
+Extraescolar 1.00 UMA
+
+El pago de este derecho se efectuará en las fechas que establezca la Secretaría de Educación, con base en el tipo de plan de estudios de que se trate, conforme a los acuerdos de reconocimiento de validez oficial
+
+Quedan exentos, los alumnos becados por la secretaría
+
+Por examen:
+
+*REFORMADO [N. DE E. REPUBLICADO], D.O. 30 DE DICIEMBRE DE 2020*
+
+De regularización de secundaria y media superior 0.18 UMA
+
+*REFORMADO [N. DE E. REPUBLICADO], D.O. 30 DE DICIEMBRE DE 2020*
+
+A título de suficiencia de nivel primaria 4.00 UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Global a suficiencia de nivel secundaria, por grado 4.00 UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Técnico profesional 2.25 UMA
+
+Por expedición de:
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Certificado parcial de estudios de nivel medio superior, distinto del señalado en el inciso c) de esta fracción 0.75 UMA
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Certificado completo de estudios de nivel medio superior, distinto del señalado en el inciso d) de esta fracción 1.00 UMA
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Certificado parcial de estudios de escuelas técnicas profesionales 0.75 UMA
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Certificado completo de estudios de escuelas técnicas profesionales 1.00 UMA
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Constancia de servicio social 1.75 UMA
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Acta de examen técnico profesional 1.75 UMA
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Título técnico profesional 3.25 UMA
+
+Duplicado de:
+
+Constancia de preescolar 0.50 UMA
+
+Certificado de primaria, secundaria y extra escolar 1.00 UMA
+
+Dictamen de revalidación o equivalencia
+
+1\. Inicial, preescolar, primaria o secundaria 1.50 UMA
+
+2\. Medio superior 2.20 UMA
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Certificado parcial de estudios de escuelas técnicas profesionales 1.00 UMA
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Certificado completo de estudios de escuelas técnicas profesionales 1.50 UMA
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Acta de examen técnico profesional 2.00 UMA
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Transcripción de título de técnico profesional 2.52 UMA
+
+Por expedición de constancia de estudios 1.00 UMA
+
+Para acreditar un trámite administrativo 1.00 UMA
+
+Equivalencias de estudios de nivel medio superior 4.00 UMA
+
+Revalidación de estudios de nivel:
+
+Primaria 0.50 UMA
+
+Secundaria 1.50 UMA
+
+Medio superior 4.02 UMA
+
+Cambio de titular de un acuerdo de incorporación 50.08 UMA
+
+Cambio de nombre de plantel educativo 15.02 UMA
+
+Cambio o ampliación de turno 15.02 UMA
+
+Ampliación de domicilio
+
+Inicial, preescolar, primaria o secundaria 30.04 UMA
+
+Medio superior 40.07 UMA
+
+Formación para el trabajo 40.07 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
+
+Registro de título profesional electrónico 4.70 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2021*
+
+Validación de título profesional electrónico 2.35 UMA
+
+#### Capítulo XIV · DERECHOS POR LOS SERVICIOS QUE PRESTA LA SECRETARÍA DE DESARROLLO SUSTENTABLE
+
+###### Artículo 82.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Los servicios que presta la Secretaría de Desarrollo Sustentable, causarán derechos de conformidad con lo siguiente:
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2018*
+
+Por la verificación de emisión de contaminantes, generados por vehículos automotores, a excepción de los destinados al transporte público de pasajeros 3.20 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por cada cuota de conservación de cazador nacional 35.27 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por cada cuota de conservación de cazador extranjero 48.50 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por cada cintillo de cobro cinegético 5.29 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por cada evaluación y resolución de informe preventivo 62.49 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por cada evaluación y resolución de manifestación de impacto ambiental 115.37 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por la expedición de exención de presentación de estudio de impacto ambiental 14.42 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por cada evaluación y resolución de estudio de riesgo 38.46 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por cada evaluación y resolución de la modificación del proyecto autorizado 35.57 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por cada ratificación de autorizaciones otorgadas 26.92 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por cada verificación e inspección de áreas, predios y Obras 21.14 UMA
+
+(DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
+
+(DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
+
+(DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
+
+(DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
+
+(DEROGADA, D.O. 30 DE DICIEMBRE DE 2020)
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2024)
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por cada verificación e inspección de áreas, predios y obras en materia de extracción de material pétreo 22.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2018*
+
+Por la evaluación de las actividades de extracción de material pétreo, por metro cúbico 0.20 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por cada evaluación y resolución de la licencia ambiental única 75.84 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por cada verificación e inspección de áreas, predios y obras en materia de licencia ambiental única 21.14 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por cada evaluación y resolución de la modificación del proyecto autorizado por la licencia ambiental única 37.92 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por la renovación de la licencia ambiental única 37.92 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por la presentación de la cédula de operación anual de la licencia ambiental única 28.84 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por la evaluación de capacidad de carga 14.68 UMA
+
+*ADICIONADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por el trámite del análisis y la opinión técnica para la viabilidad de un proyecto en el estado de Yucatán 14.68 UMA
+
+*ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por cada Verificación del reporte del Registro Estatal de Emisiones 31.15 UMA
+
+*ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por la emisión de copia certificada de cada plano 28 UMA
+
+###### Artículo 82-A.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por el uso o aprovechamiento de los elementos naturales terrestres o acuáticos sujetos al régimen de dominio público del estado de Yucatán, existentes dentro de las áreas naturales protegidas de competencia estatal, derivado de toda actividad turística, deportiva o recreativa, de manera enunciativa mas no limitativa: buceo autónomo; buceo o inmersión libre; ciclismo; rappel; montañismo; excursionismo; espeleología; descenso a grutas; esquí acuático; recorridos en embarcaciones motorizadas y no motorizadas; observación de flora y fauna; así como nado, campismo, pernocta y navegación en cenotes, petenes, mares, canales, esteros, rías y lagunas costeras, se pagarán derechos, conforme a las siguientes cuotas:
+
+Por persona, por día, por cada área natural protegida o zona de área natural protegida, de conformidad con lo siguiente:
+
+Parque Estatal Lagunas de Yalahau 0.60 UMA
+
+Parque Estatal Kabah 0.60 UMA
+
+Parque Estatal Ix Kool Balamtun 0.60 UMA
+
+Las personas podrán optar por pagar el derecho a que se refiere esta fracción, por persona, por año, para todas las áreas naturales protegidas previamente enlistadas: 7.02 UMA
+
+Por persona, por día, por cada área natural protegida o zona de área natural protegida, de conformidad con lo siguiente:
+
+Reserva Estatal de Dzilam de Bravo 0.80 UMA
+
+Reserva Estatal Biocultural del Puuc 0.80 UMA
+
+Reserva Estatal El Palmar 0.80 UMA
+
+Reserva Estatal Ciénegas y Manglares de la Costa Norte de Yucatán 0.80 UMA
+
+Reserva Estatal Geohidrológica Anillo de Cenotes 0.80 UMA
+
+Las personas podrán optar por pagar el derecho a que se refiere esta fracción, por persona, por año, para todas las áreas naturales protegidas previamente enlistadas: 9.60 UMA
+
+Por persona, por día, por cada área natural protegida o zona de área natural protegida, de conformidad con lo siguiente:
+
+Área Natural Protegida de Valor Cultural, Histórico y Escénico San Juan Bautista Tabi y Anexa Sacnicté 1.72 UMA
+
+Las personas podrán optar por pagar el derecho a que se refiere esta fracción, por persona, por año, para todas las áreas naturales protegidas previamente enlistadas: 17.20 UMA
+
+La obligación de pago de los derechos previstos en este artículo será de los titulares de registros, autorizaciones, permisos o concesiones para la prestación de servicios recreativos, turísticos o deportivos. En los casos en que las actividades a las que se refiere este artículo se realicen sin la participación de los titulares mencionados, la obligación de pago será de cada persona.
+
+No pagarán los derechos a que se refiere este artículo la tripulación de las embarcaciones que presten servicios náutico-recreativos y acuático-recreativos, ni los residentes permanentes de las localidades que abarquen las áreas naturales protegidas en cuestión, siempre y cuando cuenten con la certificación de esta calidad, otorgada por la autoridad responsable, previa presentación de la documentación correspondiente, y realicen actividades recreativas sin fines de lucro.
+
+Quedarán exentos del pago de los derechos a que se refiere este artículo los menores de trece años, las personas con cualquier tipo de discapacidad, los profesores, los estudiantes en activo y los residentes de las localidades que abarquen el área natural protegida, de acuerdo con el decreto de regulación correspondiente, siempre y cuando así lo acrediten.
+
+Los ingresos que se obtengan por la recaudación de los derechos a que se refiere este artículo, en la proporción definida en las reglas de operación del Fondo Ambiental, se destinarán a la Secretaría de Desarrollo Sustentable, para la protección, conservación, manejo, restauración y aprovechamiento sustentable de las áreas naturales protegidas.
+
+El cobro y pago de este derecho no exenta el pago por las actividades cinegéticas que se puedan desarrollar en las unidades de manejo ambiental presentes en las áreas naturales protegidas estatales, o bien, por cualquier otra actividad que se desarrolle al interior de estas.
+
+#### Capítulo XV · DERECHOS POR EL USO, GOCE O APROVECHAMIENTO DE BIENES DE DOMINIO PÚBLICO DEL ESTADO
+
+###### Artículo 83.
+
+Están obligadas a pagar el derecho a que se refiere este capítulo, las personas que usen, gocen o aprovechen total o parcialmente los bienes del dominio público del Estado, conforme a lo siguiente:
+
+El 7.5% anual del valor del inmueble o de la fracción de este, que se afecte al uso, goce o aprovechamiento.
+
+El 2% anual del valor del inmueble o de la fracción de este, cuando en ellos se realicen actividades agropecuarias.
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Para efectos de las fracciones anteriores, el valor del inmueble se determinará conforme a un avalúo que emita la Secretaría de Obras Públicas, que será actualizado anualmente. En el avalúo que para el efecto practique dicha secretaría, se considerará todo cuanto de hecho y por derecho corresponda a los bienes inmuebles o a las fracciones afectas al uso, goce o aprovechamiento. Dicho avalúo únicamente deberá considerar, el inmueble como originalmente se otorgó en uso, goce o aprovechamiento, sin incluir las mejoras y adiciones efectuadas por el sujeto pasivo del derecho.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Para efecto de lo señalado en el presente artículo no se consideran los bienes del dominio público del Estado en relación con las actividades o servicios que realicen o presten las personas respecto del uso, goce, explotación o aprovechamiento de bienes de dominio público en materia eléctrica, de hidrocarburos o de telecomunicaciones.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Quedan exentos de la obligación de pago del derecho a que se refiere la fracción I de este artículo, las personas que usen, gocen o aprovechen total o parcialmente los bienes del dominio público del Estado, destinados al desarrollo o instalación de unidades y/o parques industriales.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+La Secretaría de Administración y Finanzas y la Secretaría de Economía y Trabajo de Yucatán, podrán emitir las disposiciones administrativas para la aplicación de la exención prevista en el párrafo anterior.
+
+###### Artículo 84.
+
+Para los efectos del artículo anterior, se estará obligado al pago del derecho correspondiente, se tenga o no permiso, concesión, acuerdo de destino o autorización, cuando se obtenga un aprovechamiento especial.
+
+Se entenderá por aprovechamiento especial el que se obtenga por usar, gozar o aprovechar un bien de uso común, de modo que se limite el derecho de terceros para su libre uso.
+
+###### Artículo 85.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por el permiso para la instalación de anuncios publicitarios dentro y fuera del derecho de vía e instalación de señalamientos informativos dentro del derecho de vía de las carreteras estatales, se causarán anualmente los derechos conforme a las cuotas que para cada caso a continuación se señala:
+
+Por cada metro cuadrado de la superficie total del anuncio publicitario o señal informativa 1 UMA
+
+#### Capítulo XVI · DERECHOS POR SERVICIOS QUE PRESTA LA SECRETARÍA DE SALUD
+
+###### Artículo 85 A.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Los servicios que presta la Secretaría de Salud, para la verificación, protección y control sanitario, causarán derechos de conformidad con lo siguiente:
+
+*REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
+
+Determinaciones sanitarias:
+
+Apertura:
+
+1\. Expendio de cerveza en envase cerrado 661.00 UMA
+
+2\. Licorería 778.00 UMA
+
+3\. Tienda de autoservicio tipo A 661.00 UMA
+
+4\. Tienda de autoservicio tipo B 991.00 UMA
+
+5\. Bodega y distribución de bebidas alcohólicas 661.00 UMA
+
+6\. Centro nocturno 1,651.00 UMA
+
+7\. Discoteca 1,651.00 UMA
+
+8\. Cabaré 1,651.00 UMA
+
+9\. Restaurante de lujo 310.00 UMA
+
+10\. Restaurante 235.00 UMA
+
+11\. Pizzería 230.00 UMA
+
+12\. Bar 1,156.00 UMA
+
+13\. Video Bar 1,156.00 UMA
+
+14\. Salón de baile 661.00 UMA
+
+15\. Sala de recepción 331.00 UMA
+
+16\. Restaurante de lujo en establecimientos donde se realicen juegos con apuestas y sorteos en términos de la Ley Federal de Juegos y Sorteos y su reglamento 4,951.00 UMA
+
+Renovaciones:
+
+1\. Expendio de cerveza en envase cerrado 94.00 UMA
+
+2\. Licorería 120.00 UMA
+
+3\. Tienda de autoservicio tipo A 94.00 UMA
+
+4\. Tienda de autoservicio tipo B 123.00 UMA
+
+5\. Bodega y distribución de bebidas alcohólicas 89.00 UMA
+
+6\. Centro nocturno 300.00 UMA
+
+7\. Discoteca 300.00 UMA
+
+8\. Cabaré 300.00 UMA
+
+9\. Cantina 132.00 UMA
+
+10\. Restaurante de lujo 70.00 UMA
+
+11\. Restaurante 62.00 UMA
+
+12\. Pizzería 39.00 UMA
+
+13\. Bar 247.00 UMA
+
+14\. Video bar 247.00 UMA
+
+15\. Salón de baile 83.00 UMA
+
+16\. Sala de recepción 83.00 UMA
+
+17\. Restaurante de lujo en establecimientos donde se realicen juegos con apuestas y sorteos en términos de la Ley Federal de Juegos y Sorteos y su reglamento 1,651.00 UMA
+
+Modificación de horario:
+
+1\. Expendio de cerveza en envase cerrado, licorería, tienda de autoservicio tipo A, tienda de autoservicio tipo B, bodega o distribuidora de bebidas alcohólicas, centro nocturno, discoteca, cabaré, cantina, restaurante de lujo, restaurante, pizzería, bar, video bar, salón de baile, y sala de recepción 49.00 UMA
+
+2\. Restaurante de lujo en establecimientos donde se realicen juegos con apuestas y sorteos en términos de la Ley Federal de Juegos y Sorteos y su reglamento 826.00 UMA
+
+Cambio de denominación:
+
+1\. Expendio de cerveza en envase cerrado, licorería, tienda de autoservicio tipo A, tienda de autoservicio tipo B, bodega y distribuidora de bebidas alcohólicas, centro nocturno, discoteca, cabaré, cantina, restaurante de lujo, restaurante, pizzería, bar, video bar, salón de baile, y sala de recepción 182.00 UMA
+
+2\. Restaurante de lujo en establecimientos donde se realicen juegos con apuestas y sorteos en términos de la Ley Federal de Juegos y Sorteos y su reglamento 826.00 UMA
+
+Cambio de propietario:
+
+1\. Expendio de cerveza en envase cerrado, licorería, tienda de autoservicio tipo A, tienda de autoservicio tipo B, bodega y distribuidora de bebidas alcohólicas, centro nocturno, discoteca, cabaré, cantina, restaurante de lujo, restaurante, pizzería, bar, video bar, salón de baile, y sala de recepción 331.00 UMA
+
+2\. Restaurante de lujo en establecimientos donde se realicen juegos con apuestas y sorteos en términos de la Ley Federal de Juegos y Sorteos y su reglamento 4,952.00 UMA
+
+Cambio de domicilio:
+
+1\. Cantina 331.00 UMA
+
+Certificado de defunción 0.60 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la expedición de certificado sobre pozo de agua para abastecimiento privado 18.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por la revalidación de certificado 10.00 UMA
+
+Por la autorización de libro de medicamento controlado 6.00 UMA
+
+Permiso sanitario de construcción 17.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por levantamiento o aplicación de medida de seguridad 16.00 UMA
+
+Por día de capacitación 4.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por visita de establecimientos a petición de parte 14.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por muestra a petición de parte 14.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por permiso para otorgar degustaciones 13.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por autorización de corrección de nomenclatura 19.00 UMA
+
+*REFORMADA [N. DE E. CON SUS CANTIDADES], D.O. 31 DE DICIEMBRE DE 2019*
+
+Autorización temporal para expendio y suministro de bebidas alcohólicas:
+
+Tipo A 27.00 UMA
+
+Tipo B 55.00 UMA
+
+Tipo C 46.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por expedición de código de barras para el manejo de estupefacientes 10.00 UMA
+
+Por autorización de compra y venta de medicamentos controlado (sic) 9.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por autorización de libros para el registro del manejo de sangre y sus derivados 10.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por validación de planos de construcción 10.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por verificación a solicitud de parte, con muestreo 16.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Autorización de libros de sustancias tóxicas 10.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Renovación de Licencia Sanitaria de Plaguicidas 29.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Aviso de Funcionamiento Tipo A 12.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Aviso de Funcionamiento Tipo B 42.00 UMA
+
+Solicitud de verificación para destrucción o desactivación de medicamento no controlado 9.00 UMA
+
+Solicitud de verificación sanitaria para destrucción de Alimentos 9.00 UMA
+
+*REFORMADA [N. DE E. CON SUS CANTIDADES], D.O. 31 DE DICIEMBRE DE 2019*
+
+Expedición de copias certificadas de documentos que obren en los archivos de la dirección hasta 20 hojas 5.50 UMA
+
+Por hoja adicional se cobrará \$20.00
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Visitas de verificación para constatación de corrección de anomalías 14.00 UMA
+
+Balance de medicamentos 85.00 UMA
+
+Autorización de inhumación o cremación de cadáveres, durante las primeras doce horas 4.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Cambio de responsable sanitario y libros de control en farmacias 9.00 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por trámite de importación y exportación 29.00 UMA
+
+###### Artículo 85-B.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2012*
+
+Por reposición de las determinaciones sanitarias, se causará un derecho equivalente al 4% del costo de las determinaciones sanitarias por apertura establecida en el artículo anterior.
+
+###### Artículo 85 C.
+
+*REFORMADO, D.O. 20 DE DICIEMBRE DE 2010*
+
+Para los fines de clasificación de los derechos por concepto de expedición de determinaciones sanitarias, renovaciones y autorizaciones temporales quedarán de la siguiente manera:
+
+Apartado A
+
+Determinaciones sanitarias y renovaciones
+
+Los establecimientos con categoría A, son:
+
+Expendios de cerveza en envase cerrado, licorería, pizzería, restaurante, tienda de autoservicio Tipo A, sala de recepciones y salón de baile;
+
+Los establecimientos con categoría B, son:
+
+Restaurantes de lujo, tienda de autoservicio Tipo B y cantinas;
+
+Los establecimientos con categoría C, son:
+
+Bar, videobar, bodega o distribuidora de bebidas alcohólicas, y;
+
+Los cabarets, centros nocturnos y discotecas serán considerados como establecimientos con categoría D.
+
+Apartado B
+
+Autorizaciones temporales
+
+Las autorizaciones con categoría A, son para:
+
+Kermés, verbena popular y demás eventos con carácter similar a los anteriores;
+
+Las autorizaciones con categoría B, son para:
+
+Eventos deportivos o espectáculos, fiestas y ferias tradicionales, puestos autorizados durante las fiestas de carnaval y demás eventos con carácter similar a los anteriores;
+
+Las autorizaciones con categoría C, son para:
+
+Cualquier otro de carácter eventual o extraordinario que no esté considerado dentro de los tipos A o B.
+
+###### Artículo 85 D.
+
+*ADICIONADO, D.O. 27 DE DICIEMBRE DE 2008*
+
+Los ingresos que se obtengan por la recaudación de los derechos a que se refiere el artículo 85-A se destinarán al organismo público descentralizado denominado "Servicios de Salud de Yucatán", para el mantenimiento y operación de los servicios que presta.
+
+#### Capítulo XVII · DERECHOS POR LOS SERVICIOS QUE PRESTA LA COORDINACIÓN ESTATAL DE PROTECCIÓN CIVIL
+
+###### Artículo 85 E.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Los servicios que presta la Coordinación Estatal de Protección Civil, causarán los siguientes derechos:
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Taller de elaboración de programas Internos de protección civil 10 UMA por persona.
+
+*REFORMADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
+
+Curso de formación de brigadistas:
+
+De 1 hasta 20 personas 50.00 UMA
+
+Por persona adicional 3.00 UMA
+
+*REFORMADA, D.O. 29 DE DICIEMBRE DE 2022*
+
+Revisión de los requisitos previstos en la Ley de Protección Civil del Estado de Yucatán y, en su caso, aprobación de programas internos de protección civil 50.00 UMA
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Acreditación de Dictamen de Riesgo 15.00 UMA
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Constancias de aviso de no variación de programa interno de protección civil 15.00 UMA
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Visita de verificación para la obtención del análisis y dictamen de riesgo 15.00 UMA
+
+Más 0.10 UMA por kilómetro recorrido, considerando como punto de partida la ubicación de la Coordinación Estatal de Protección Civil, sin que el derecho establecido exceda de 17.00 UMA
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Análisis de riesgos para bienes inmuebles en zonas de riesgo con base en la superficie del terreno acorde a la información catastral, se causará un derecho de conformidad con la siguiente:
+
+*[N. DE E. VÉASE TARIFA EN EL D.O. DE 31 DE DICIEMBRE DE 2019, PÁGINAS DE LA 21 A LA 22.]*
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Dictamen de riesgo para bienes inmuebles con base en los metros cuadrados de construcción, se causará un derecho de conformidad con la siguiente:
+
+*[N. DE E. VÉASE TARIFA EN EL D.O. DE 31 DE DICIEMBRE DE 2019, PÁGINA 22.]*
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Expedición de constancias tipo diploma por curso de capacitación. 0.25 UMA
+
+*ADICIONADA [N. DE E. CON SUS INCISOS], D.O. 31 DE DICIEMBRE DE 2019*
+
+Certificación para ejercer actividades de protección civil:
+
+Para persona física 250.00 UMA
+
+Para persona moral 150.00 UMA
+
+Por cada instructor registrado 100.00 UMA
+
+###### Artículo 85 F.
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Están exentas del pago de los derechos contenidos en las fracciones VII y XI del artículo 85 E, las dependencias federales y las dependencias estatales, así como las instituciones y asociaciones sin fines de lucro.
+
+#### Capítulo XVIII · DERECHOS POR EL USO DE BIENES DEL DOMINIO PÚBLICO DEL ESTADO DE YUCATÁN QUE OPEREN COMO PARADORES TURÍSTICOS DE ZONAS ARQUEOLÓGICAS Y TURÍSTICAS
+
+###### Artículo 85 G.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 30 DE DICIEMBRE DE 2021*
+
+Por el uso de bienes del dominio público del estado de Yucatán que operen como Paradores Turísticos de Zonas Arqueológicas y Turísticas a que se refiere este artículo, se cobrarán los siguientes derechos:
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Chichén Itzá 1.75 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Chichén Itzá (extranjeros) 5.05 UMA
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Uxmal 1.45 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Uxmal (extranjeros) 4.25 UMA
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+(DEROGADA, D.O. 30 DE DICIEMBRE DE 2021)
+
+(DEROGADA, D.O. 30 DE DICIEMBRE DE 2021)
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Dzibilchaltún 0.83 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Dzibilchaltún (extranjeros) 2.05 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Grutas de Balankanché 0.83 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Grutas de Balankanché (extranjeros) 1.27 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Celestún 0.83 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Celestún (extranjeros) 1.27 UMA
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+(DEROGADA, D.O. 31 DE DICIEMBRE DE 2019)
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Ek Balam 1.17 UMA
+
+*REFORMADA, D.O. 30 DE DICIEMBRE DE 2020*
+
+Ek Balam (extranjeros) 4.25 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Las personas físicas que acrediten la nacionalidad mexicana estarán exentas del pago del derecho a que se refiere este artículo por el uso de los paradores turísticos los domingos, en Chichén Itzá, Uxmal, Dzibilchaltún y Ek Balam.
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Las personas mayores de 60 años, menores de 13 años, jubilados, pensionados, discapacitados, profesores y estudiantes en activo, que así lo acrediten, no causarán el derecho a que se refiere este artículo.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+La recaudación de este derecho se destinará a un fideicomiso cuyo fin principal será apoyar e impulsar las actividades y los objetivos turísticos y culturales del Estado de Yucatán.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+También se cobrarán los derechos establecidos en este capítulo, por los bienes que el Estado opere total o parcialmente como Paradores Turísticos de Zonas Arqueológicas y Turísticas, a través de convenios celebrados con la federación o los municipios.
+
+#### Capítulo XIX · DERECHOS POR ACCESO A LA INFORMACIÓN
+
+###### Artículo 85 H.
+
+*REFORMADO, D.O. 30 DE DICIEMBRE DE 2021*
+
+La consulta de la información y documentación que realicen los particulares a las dependencias y entidades de la Administración Pública estatal, a los Poderes Legislativo y Judicial, y a los organismos constitucionales autónomos, en términos de la legislación aplicable en materia de transparencia y acceso a la información pública, y de protección de datos personales, será gratuita, salvo que para su entrega se requiera su impresión o almacenamiento, en cuyo caso se cobrará por costo de recuperación lo siguiente:
+
+Por la expedición de copias simples, a partir de la vigesimoprimera copia, por hoja 0.02 UMA
+
+Por la expedición de la certificación de datos o documentos, a partir de la vigesimoprimera hoja, por hoja 0.20 UMA
+
+Por la entrega de disco magnético o disco compacto, por cada uno 1.00 UMA
+
+No se causará el costo de recuperación a que se refiere este artículo cuando las solicitudes de acceso a la información o, en su caso, las solicitudes para el ejercicio de los derechos de acceso, rectificación, cancelación y oposición de datos personales, se realicen por personas con discapacidad. Para estos efectos, el solicitante deberá hacer constar tal circunstancia al momento de formular su petición.
+
+#### Capítulo XX · DERECHOS POR LOS SERVICIOS QUE PRESTA LA DIRECCIÓN DE TRANSPORTE
+
+###### Artículo 85-I.
+
+(DEROGADO, D.O. 31 DE DICIEMBRE DE 2018)
+
+#### Capítulo XXI · DERECHOS POR LOS SERVICIOS DE SUPERVISIÓN, VIGILANCIA Y REGISTRO DE MÁQUINAS DE JUEGOS Y APUESTAS
+
+##### Sección PRIMERA · DE LOS SUJETOS Y EL OBJETO
+
+###### Artículo 85 J.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Las personas físicas y morales que operen bajo cualquier título establecimientos mercantiles en el Estado de Yucatán, en los que se encuentren instalados o se instalen máquinas o equipos que permitan al público que accede a dichos locales el participar en juegos de apuestas de cualquier clase que otorguen premios en dinero o en especie o en juegos en los que el premio se obtenga por la destreza del participante o el azar, pagarán el derecho establecido en este Capítulo, por cada máquina o equipo que se encuentre en los citados establecimientos mercantiles.
+
+Las máquinas a que se refiere esta disposición son aquellas definidas en el artículo 47-O, fracción II de esta Ley.
+
+##### Sección SEGUNDA · DE LOS SERVICIOS DE SUPERVISIÓN, VIGILANCIA Y REGISTRO
+
+###### Artículo 85 K.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+La Agencia de Administración Fiscal de Yucatán realizará periódicamente visitas de verificación a los establecimientos mercantiles antes referidos, a fin de supervisar y vigilar el cumplimiento de los contribuyentes a lo previsto en este Capítulo, en específico a lo previsto por los artículos 85-M y 85-N. Estas visitas se sujetarán a lo dispuesto por el artículo 72 del Código Fiscal del Estado de Yucatán.
+
+Las autoridades fiscales llevarán y actualizarán un registro de las máquinas de juegos o equipos a que se refiere el artículo 85-J instaladas en el territorio del Estado de Yucatán, de los hologramas a que se refiere el artículo 85-M que se expidan por parte de las autoridades fiscales, así como de los establecimientos en los que se instalen las citadas máquinas.
+
+##### Sección TERCERA · DE LA DETERMINACIÓN DE LOS DERECHOS
+
+###### Artículo 85 L.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por los servicios de supervisión, vigilancia y registro a cargo de la Agencia de Administración Fiscal de Yucatán, se causará un derecho equivalente a trescientos noventa y seis UMA anualmente por máquina. Este derecho se pagará ante las oficinas autorizadas a más tardar el día diez del mes de febrero de cada ejercicio.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Los contribuyentes podrán disminuir contra el derecho previsto en este Capítulo, el impuesto pagado en términos de la fracción II del artículo 31 de esta Ley en el ejercicio inmediato anterior al que corresponda el pago del derecho previsto en este Capítulo. En caso de que el citado impuesto sea superior al monto del derecho, el saldo a favor no dará lugar a acreditamiento, devolución o compensación alguna.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Los contribuyentes no podrán instalar máquinas sin haber pagado previamente el derecho a que se refiere este artículo y adherido el holograma correspondiente. Este derecho se pagará por meses completos en la proporción que represente del período comprendido desde el mes en que se presentó el aviso y hasta el último mes del ejercicio.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Cuando los contribuyentes retiren una máquina sobre la cual ya se hubiera pagado el derecho a que se refiere el primer párrafo de este artículo, podrán solicitar la devolución por el remanente correspondiente a los meses completos en que dejo de utilizarse siempre que el contribuyente entregue a la Agencia de Administración Fiscal de Yucatán el holograma correspondiente. En caso de que las máquinas a que se refiere este párrafo vayan a ser sustituidas, el saldo a favor podrá aplicarse en contra del derecho correspondiente a la nueva máquina.
+
+##### Sección CUARTA · DEL HOLOGRAMA
+
+###### Artículo 85 M.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Los sujetos obligados al pago del derecho previsto en este Capítulo deberán obtener de la Agencia de Administración Fiscal de Yucatán un holograma que reúna las características que mediante reglas de carácter general fije la misma Agencia. Este holograma deberá adherirse a la máquina de juegos en un lugar visible y permanecer en él hasta que se adhiera un nuevo holograma.
+
+##### Sección QUINTA · OBLIGACIONES DE LOS CONTRIBUYENTES
+
+###### Artículo 85 N.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Los contribuyentes a que se refiere este Capítulo estarán obligados, en adición a lo dispuesto por el artículo 85-M, a lo siguiente:
+
+A cumplir con las disposiciones aplicables y bandos de policía y gobierno aplicables en materia de establecimientos mercantiles;
+
+A no permitir a menores de edad el uso de las máquinas de juegos o de apuestas que estén destinadas a ser utilizadas exclusivamente por adultos debiendo contar con la señalización correspondiente para tal efecto;
+
+Solicitar a los usuarios de las máquinas de juegos a que se refiere este Capítulo una identificación oficial en la que conste su edad;
+
+A presentar un aviso ante las oficinas autorizadas de la Agencia de Administración Fiscal de Yucatán, en el que informe de cada máquina que enajene, ceda, deje de utilizar, así como de las que adquiera o instale en el establecimiento mercantil que corresponda. Este aviso se deberá presentar con antelación a la instalación en el establecimiento de la máquina de juegos correspondiente. En los demás casos se presentará dentro de los tres días siguientes en que ocurra cualquiera de los supuestos señalados, y
+
+Presentar a las autoridades fiscales la información que se les requiera mediante reglas de carácter general, a fin de que pueda integrarse el registro a que se refiere el segundo párrafo del artículo 85-K.
+
+##### Sección SEXTA · Sección SEXTA
+
+###### Artículo 85 O.
+
+(DEROGADO, D.O. 26 DE DICIEMBRE DE 2014)
+
+#### Capítulo XXII · DERECHOS POR LOS SERVICIOS DE INSPECCIÓN, CONTROL Y FISCALIZACIÓN QUE REALIZA LA SECRETARÍA ANTICORRUPCIÓN Y BUEN GOBIERNO
+
+###### Artículo 85 P.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Los contratistas con quienes se celebren contratos al amparo de la Ley de Obra Pública y Servicios Conexos del Estado de Yucatán, pagarán un derecho equivalente al cinco al millar sobre el importe de las estimaciones que se presenten y autoricen para pago, el cual se destinará a la operación, conservación, mantenimiento e inversión necesarios para la prestación de los servicios de inspección, control y fiscalización y sus procedimientos inherentes que lleva la Secretaría Anticorrupción y Buen Gobierno, respecto a los contratos que se celebran con las dependencias y entidades de la Administración Pública Estatal.
+
+*ADICIONADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Este derecho será retenido al hacerse el pago de las estimaciones que deriven de los contratos de obra pública y servicios conexos por las dependencias o entidades de la Administración Pública Estatal que los realicen, enterándose a la autoridad recaudadora a más tardar el último día hábil del mes siguiente posterior a aquél en que se hubiere hecho la retención.
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+La Secretaría Anticorrupción y Buen Gobierno emitirá los lineamientos para el ejercicio y comprobación de los recursos provenientes del derecho establecido en este Capítulo.
+
+#### Capítulo XXIII · DERECHOS POR SERVICIOS QUE PRESTA EL PODER JUDICIAL DEL ESTADO
+
+###### Artículo 85 Q.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por los servicios que presta el Poder Judicial del Estado, se causará derechos conforme a lo siguiente:
+
+Expedición de copias simples de expedientes, por cada hoja 0.02 UMA
+
+Disco compacto de audiencias llevadas a cabo en los procesos judiciales, por cada uno 0.39 UMA
+
+Por la certificación y registro de facilitadores privados 4.70 UMA
+
+Por la acreditación y registro de centros privados 4.70 UMA
+
+Por la ratificación de convenios de centros privados de mediación 4.70 UMA
+
+La recaudación de este derecho se destinará íntegramente al Poder Judicial del Estado.
+
+#### Capítulo XXIV · DERECHOS POR LOS SERVICIOS DE AUTORIZACIÓN, REGISTRO Y SUPERVISIÓN PARA LA INSTALACIÓN Y OPERACIÓN DE CASAS DE EMPEÑO
+
+##### Sección PRIMERA · DE LOS SUJETOS Y EL OBJETO
+
+###### Artículo 85-R.
+
+(DEROGADO, D.O. 2 DE MAYO DE 2016)
+
+##### Sección SEGUNDA · DE LOS SERVICIOS DE AUTORIZACIÓN, REGISTRO Y SUPERVISIÓN PARA LA INSTALACIÓN Y OPERACIÓN DE CASAS DE EMPEÑO
+
+###### Artículo 85-S.
+
+(DEROGADO, D.O. 2 DE MAYO DE 2016)
+
+###### Artículo 85-T.
+
+(DEROGADO, D.O. 2 DE MAYO DE 2016)
+
+###### Artículo 85-U.
+
+(DEROGADO, D.O. 2 DE MAYO DE 2016)
+
+##### Sección TERCERA · DE LA DETERMINACIÓN DE LOS DERECHOS
+
+###### Artículo 85 V.
+
+*REFORMADO, D.O. 29 DE DICIEMBRE DE 2016*
+
+Los derechos por los servicios a que se refiere este capítulo, se causará conforme a las siguientes cuotas:
+
+Por el estudio de cumplimiento de requisitos para permitir la instalación y operación de casas de empeño, la expedición del permiso correspondiente y por su inscripción en el registro estatal de casas de empeño 111.11 UMA
+
+Por la revalidación anual del estudio de cumplimiento y del permiso 55.56 UMA
+
+Por cada modificación que se solicite del permiso, debido a cambios en la información proporcionada al expedirse el permiso original 16.67 UMA
+
+Por la reposición del permiso otorgado o de la revalidación, en caso de extravío, robo o deterioro grave, a petición del interesado 6.95 UMA
+
+Por la revalidación extemporánea del estudio de cumplimiento y del permiso 83.34 UMA
+
+Los derechos se pagarán ante las oficinas autorizadas previamente al inicio del trámite de las solicitudes de permiso, revalidación, modificación o reposición antes descritas.
+
+#### Capítulo XXV · DERECHOS POR LOS SERVICIOS QUE PRESTA LA SUBSECRETARÍA DE EDUCACIÓN SUPERIOR DE LA SECRETARÍA DE EDUCACIÓN
+
+###### Artículo 85 W.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Los servicios que presta la Subsecretaría de Educación Superior de la Secretaría de Educación, causarán derechos de conformidad con lo siguiente:
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Tramite ante la Dirección General de Profesiones:
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Registro de título profesional, de diploma de especialidad o de grado académico 4.00 UMA
+
+Registro de establecimiento educativo legalmente autorizado, para expedir títulos profesionales, diplomas de especialidad o grados académicos 24.75 UMA
+
+(DEROGADO, D.O. 31 DE DICIEMBRE DE 2019)
+
+Registro de adición de carrera 2.50 UMA
+
+Registro de actualización de un plan de estudios de nivel superior 2.50 UMA
+
+Registro de cambio de denominación de una institución de educación superior 2.50 UMA
+
+Registro de cambio de domicilio de una institución de educación superior 2.50 UMA
+
+Registro de cambio de denominación de una carrera, especialidad o posgrado 2.50 UMA
+
+Registro de firma 2.50 UMA
+
+Registro de sello 2.50 UMA
+
+*REFORMADA, D.O. 22 DE DICIEMBRE DE 2017*
+
+Estudio y análisis de solicitud de inscripción de un colegio de profesionistas 19.00 UMA
+
+*ADICIONADA, D.O. 22 DE DICIEMBRE DE 2017*
+
+Inscripción de un colegio de profesionistas en el estado 94.25 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Renovación de un consejo directivo, de un colegio de profesionistas inscrito en el estado 9.75 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Alta de asociado de un colegio de profesionistas, que no figure en el registro original 2.25 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Estudio y análisis de solicitud de autorización o reconocimiento de validez oficial, de estudios de nivel superior 71.75 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Estudio y análisis de actualización de un plan de estudios de nivel superior 17.50 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Reconocimiento de validez oficial a particulares, por cada plan de estudios de nivel:
+
+Técnico Superior Universitario y Licenciatura 150.25 UMA
+
+Postgrado 180.31 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Cambio de domicilio de instituciones educativas particulares, del nivel superior o postgrado 60.10 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Inspección y vigilancia de establecimientos educativos particulares, por alumno inscrito en cada ciclo escolar, anual, semestral o cuatrimestral:
+
+Técnico Superior Universitario y Licenciatura 2.25 UMA
+
+Postgrado 4.00 UMA
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+El pago de este derecho se efectuará en las fechas que establezca la Subsecretaría de Educación Superior de la Secretaría de Educación, con base en el tipo de plan de estudios de que se trate, conforme a los acuerdos de reconocimiento de validez oficial. Quedan exentos, los alumnos becados por la secretaría.
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por examen:
+
+Ordinario por cada asignatura de nivel superior 0.25 UMA
+
+De regularización de nivel superior 1.00 UMA
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2019*
+
+Profesional, de especialidad o de grado 2.25 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por expedición de:
+
+Certificado parcial o completo de estudios 1.75 UMA
+
+Constancia de servicio social 1.75 UMA
+
+Acta de examen profesional, de especialidad o de grado 1.75 UMA
+
+Título profesional, diploma de especialidad o grado académico 3.25 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Duplicado de:
+
+Certificado parcial o completo de estudios de educación superior (trascripción) 1.75 UMA
+
+Acta de examen profesional y título (trascripción) 2.25 UMA
+
+Dictamen de revalidación o equivalencia de educación superior 6.51 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Equivalencias de estudios de nivel superior 11.59 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Revalidación de estudios de nivel superior 11.59 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Ampliación de domicilio de instituciones de nivel superior 60.10 UMA
+
+*REFORMADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Autorización temporal para ejercer actos profesionales para pasantes, por expedición de título en trámite o por registro de título para expedición de cédula profesional en trámite 4.50 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Dictamen de antecedente académico 11.59 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Por expedición de constancia de estudios de nivel superior 1.00 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Para acreditar un trámite administrativo 1.00 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Cambio de titular de un acuerdo de incorporación de educación superior 50.08 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Cambio de nombre de plantel educativo de educación superior 15.02 UMA
+
+*ADICIONADA, D.O. 29 DE DICIEMBRE DE 2016*
+
+Cambio o ampliación de turno 15.02 UMA
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Por expedición de constancia de título electrónico en trámite o registro de título para expedición de cédula profesional electrónica en trámite 1.00 UMA
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Vinculación de la Clave Única de Registro de Población para duplicado de cédula profesional 1.00 UMA
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Corrección de datos en cédula profesional 1.00 UMA
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2019*
+
+Validación de título profesional, de diploma de especialidad o de grado académico electrónicos 2.00 UMA
+
+#### Capítulo XXVI · DERECHOS POR LOS SERVICIOS QUE PRESTA EL INSTITUTO DE MOVILIDAD Y DESARROLLO URBANO TERRITORIAL
+
+###### Artículo 85 X.
+
+*[N. DE E. VÉASE LITERALIDAD DEL DECRETO PUBLICADO EN EL D.O. 28 DE DICIEMBRE DE 2023, PÁGINA 85.]*
+
+*ADICIONADO, D.O. 31 DE DICIEMBRE DE 2018*
+
+Los servicios que presta el Instituto de Movilidad y Desarrollo Urbano Territorial, causarán derechos de conformidad con lo siguiente:
+
+*REFORMADA [N. DE E. ADICIONADA], D.O. 28 DE DICIEMBRE DE 2023*
+
+Por cada evaluación que derive en la resolución de obtención de congruencia de uso de suelo viable, se causará por cada metro cuadrado un derecho de 0.014 UMA.
+
+*REFORMADA, D.O. 28 DE DICIEMBRE DE 2023*
+
+Por cada evaluación que derive en la resolución de obtención de incorporación de terrenos ejidales a la zona urbana viable, se causará por cada metro cuadrado, un derecho de 0.014 UMA.
+
+*REFORMADA, D.O. 28 DE DICIEMBRE DE 2023*
+
+Por cada verificación de áreas, predios y obras, se causará un derecho de 21.14 UMA.
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2024*
+
+Por cada evaluación y resolución de las solicitudes para obtener la factibilidad urbana ambiental: 14.68 UMA
+
+*ADICIONADA, D.O. 31 DE DICIEMBRE DE 2024*
+
+Por cada evaluación que derive en la resolución de dictamen de impacto urbano de suelo ejidal, se causará por cada metro cuadrado, un derecho de 0.014 UMA.
+
+*REFORMADO, D.O. 28 DE DICIEMBRE DE 2023*
+
+Los derechos por los servicios previstos en las fracciones I y II de este artículo serán aplicables únicamente en caso de que el área a evaluar pertenezca a un municipio que no preste los referidos servicios o a solicitud de este.
+
+#### Capítulo XXVII · DERECHOS POR LA INFRAESTRUCTURA TECNOLÓGICA EN MATERIA DE SEGURIDAD PÚBLICA
+
+###### Artículo 85-Y.
+
+(DEROGADO, D.O. 7 DE ABRIL DE 2020)
+
+###### Artículo 85-Z.
+
+(DEROGADO, D.O. 7 DE ABRIL DE 2020)
+
+###### Artículo 85-AA.
+
+(DEROGADO, D.O. 7 DE ABRIL DE 2020)
+
+###### Artículo 85-AB.
+
+(DEROGADO, D.O. 7 DE ABRIL DE 2020)
+
+#### Capítulo XXVIII · DERECHOS POR SERVICIOS QUE PRESTA EL PODER LEGISLATIVO DEL ESTADO DE YUCATÁN
+
+###### Artículo 85-AC.
+
+*ADICIONADO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Por los servicios que presta el Poder Legislativo del Estado de Yucatán, se causarán derechos conforme a lo siguiente:
+
+Por expedición de documentación de la secretaría general, dirección, departamento, coordinación, instituto, biblioteca, o área del Poder Legislativo del Estado, en copia simple, por foja 0.05 UMA
+
+Por expedición de documentación de la secretaría general, dirección, departamento, coordinación, instituto, biblioteca, o área del Poder Legislativo del Estado, en copia certificada, por foja 0.10 UMA
+
+Por las bases de los procedimientos de licitación del Poder Legislativo del Estado 50 UMAS
+
+Por módulo de trabajo de investigación del Instituto de Investigaciones Legislativas del Poder Legislativo del Estado 20 UMAS
+
+Las recaudaciones de estos derechos se destinarán íntegramente al Poder Legislativo del Estado de Yucatán.
+
+#### Capítulo XXIX · DERECHOS POR SERVICIOS QUE PRESTA LA AGENCIA DE TRANSPORTE DE YUCATÁN
+
+###### Artículo 85-AD.
+
+*ADICIONADO, D.O. 28 DE DICIEMBRE DE 2023*
+
+Los servicios que presta la Agencia de Transporte de Yucatán, causarán derechos de conformidad con lo siguiente:
+
+Emisión del tarjetón único de persona operadora de transporte público 2.00 UMA
+
+Reposición o renovación del tarjetón único de persona operadora de transporte público 2.00 UMA
+
+Cesión de derechos:
+
+*REFORMADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Concesión de transporte convencional, taxi y actividades recreativas 35.00 UMA
+
+Concesión adherida al Sistema Metropolitano de Movilidad Amable y Sostenible 100.00 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Reconocimiento de derechos de la persona beneficiaria como titular de concesión 25.00 UMA
+
+Emisión de tarjeta de información del servicio público de transporte de personas pasajeras 5.00 UMA
+
+Expedición de certificado vehicular de transporte contratado a través de plataformas tecnológicas de personas pasajeras 20.00 UMA
+
+Expedición de certificado de persona operadora titular de transporte contratado a través de plataformas tecnológicas de personas pasajeras 10.00 UMA
+
+Expedición de certificado de persona operadora adhesivo de transporte contratado a través de plataformas tecnológicas de personas pasajeras 10.00 UMA
+
+(DEROGADA, D.O. 26 DE DICIEMBRE DE 2025)
+
+Por la verificación de emisión de contaminantes de vehículos automotores, destinados al transporte público de personas pasajeras 10.00 UMA
+
+Por el permiso provisional para vehículos destinados al transporte público de personas pasajeras de conformidad con la Ley de la Agencia de Transporte de Yucatán:
+
+Con vigencia de siete días 5.00 UMA
+
+Con vigencia mayor de siete días 20.00 UMA
+
+Emisión de la constancia de transporte contratado a través de plataformas tecnológicas de personas pasajeras, a las empresas de redes de transporte 3000.00 UMA
+
+Renovación de la constancia de transporte de personas pasajeras contratado a través de plataformas tecnológicas 1000.00 UMA
+
+Por el permiso anual para prestar el servicio de transporte privado de personas pasajeras 60.00 UMA
+
+Por el permiso por evento o por traslado para prestar el servicio de transporte privado de personas pasajeras 10.00 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Emisión de la constancia para medios alternativos de transporte de personas pasajeras 250.00 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Renovación de la constancia para medios alternativos de transporte de personas pasajeras, por empresa o agrupación 125.00 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Expedición del certificado vehicular prestado por medios alternativos de transporte de personas pasajeras, por empresa o agrupación 10.00 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Renovación del certificado vehicular prestado por medios alternativos de transporte de personas pasajeras 5.00 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Expedición del certificado de persona operadora titular prestado por medios alternativos de transporte de personas pasajeras 2.00 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Expedición del certificado de persona operadora adhesiva prestado por medios alternativos de transporte de personas pasajeras 2.00 UMA
+
+Expedición al cedente de la Constancia de Historial de infracciones a la Ley de la Agencia de Transporte de Yucatán 5.00 UMA
+
+Expedición al cesionario de la Constancia de Historial de infracciones a la Ley de la Agencia de Transporte de Yucatán 5.00 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por la expedición de copias simples, por hoja 0.07 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por la expedición de la certificación de datos o documentos, por hoja 0.35 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Entrega de información por archivo digital 5.00 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por el otorgamiento o renovación de la concesión del servicio de transporte público de personas pasajeras:
+
+Concesión de transporte convencional de personas pasajeras, de taxi y de actividades recreativas. 90.00 UMA
+
+Concesión adherida al Sistema Metropolitano de Movilidad Amable y Sostenible 150.00 UMA
+
+Registro de imagen de empresa de transporte convencional de personas pasajeras 15.00 UMA
+
+Cambio de imagen de vehículo de transporte convencional de personas pasajeras 10.00 UMA
+
+*REFORMADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por el trámite de solicitud de suspensión del servicio de transporte público de personas pasajeras por resguardo de placas 8.00 UMA
+
+(DEROGADA, D.O. 26 DE DICIEMBRE DE 2025)
+
+Verificación físico-mecánica de unidades de transporte de pasajeros 7.00 UMA
+
+*ADICIONADA, D.O. 26 DE DICIEMBRE DE 2025*
+
+Por la emisión de dictamen técnico 45.97 UMA
+
+La recaudación de los derechos contenidos en el presente capítulo se destinará a la Agencia de Transporte de Yucatán.
+
+#### Capítulo XXX · DERECHOS POR OTROS SERVICIOS QUE PRESTA EL INSTITUTO DE SEGURIDAD JURÍDICA Y PATRIMONIAL DEL ESTADO DE YUCATÁN
+
+###### Artículo 85-AE.
+
+*ADICIONADO, D.O. 26 DE DICIEMBRE DE 2025*
+
+Los servicios que presta el Instituto de Seguridad Jurídica y Patrimonial del Estado de Yucatán, causaran derechos de conformidad con lo siguiente:
+
+Por la incorporación al padrón oficial y sistematizado del Registro Estatal de Asesores Inmobiliarios para prestar los servicios de intermediación inmobiliaria:
+
+Tipo A 27.00 UMA
+
+Tipo B 40.00 UMA
+
+Tipo C 10.00 UMA
+
+Por la emisión de constancia de vigencia en el padrón oficial y sistematizado del Registro Estatal de Asesores Inmobiliarios para prestar los servicios de intermediación inmobiliaria:
+
+Tipo A 27.00 UMA
+
+Tipo B 40.00 UMA
+
+Tipo C 10.00 UMA
+
+Por los cursos de formación, capacitación, actualización y certificación en materia de intermediación inmobiliaria, por hora 2.00 UMA
+
+Por servicios de capacitación profesional en materia de seguridad jurídica patrimonial, por hora 2.00 UMA.
+
+### Título CUARTO · DE LOS PRODUCTOS
+
+#### Capítulo ÚNICO · Capítulo ÚNICO
+
+###### Artículo 86.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 30 DE DICIEMBRE DE 2020*
+
+Los productos que percibirá el Gobierno del Estado, a través de la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán, y los poderes judicial y legislativo, a través de sus respectivas unidades administrativas, serán por los conceptos siguientes:
+
+Uso, aprovechamiento o enajenación de bienes de dominio privado del Estado, de conformidad con las disposiciones legales aplicables.
+
+Rendimientos de capitales y valores del Estado.
+
+Venta de formas oficiales impresas.
+
+Cualquier otro producto no especificado en este título.
+
+### Título QUINTO · DE LOS APROVECHAMIENTOS
+
+#### Capítulo ÚNICO · APROVECHAMIENTOS
+
+###### Artículo 87.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Los aprovechamientos que perciba el Gobierno del Estado, por conducto de la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán, serán por los siguientes conceptos:
+
+*REFORMADA, D.O. 27 DE DICIEMBRE DE 2008*
+
+Recargos;
+
+*REFORMADA, D.O. 27 DE DICIEMBRE DE 2008*
+
+Multas administrativas y multas impuestas por autoridades judiciales;
+
+*REFORMADA, D.O. 27 DE DICIEMBRE DE 2008*
+
+Herencias, legados y donaciones que se hagan en favor del Estado o de instituciones que dependan de él, y
+
+*REFORMADA, D.O. 27 DE DICIEMBRE DE 2008*
+
+Otros aprovechamientos.
+
+###### Artículo 88.
+
+(DEROGADO, D.O. 27 DE DICIEMBRE DE 2008)
+
+###### Artículo 89.
+
+*REFORMADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Todos los gastos y honorarios que se cobren por la aplicación del procedimiento administrativo de ejecución a los contribuyentes morosos, serán ingresados en la Agencia de Administración Fiscal de Yucatán.
+
+###### Artículo 90.
+
+*REFORMADO, D.O. 19 DE DICIEMBRE DE 2013*
+
+Cualquier otro aprovechamiento que deba percibir el Estado, no especificado en este título, será ingresado a la Secretaría de Administración y Finanzas o la Agencia de Administración Fiscal de Yucatán.
+
+### Título SEXTO · INGRESOS EXTRAORDINARIOS
+
+#### Capítulo ÚNICO · Capítulo ÚNICO
+
+###### Artículo 91.
+
+*REFORMADO PRIMER PÁRRAFO, D.O. 26 DE DICIEMBRE DE 2014*
+
+El Gobierno del Estado, a través de la Secretaría de Administración y Finanzas, percibirá los ingresos extraordinarios provenientes de los siguientes conceptos:
+
+Los empréstitos o créditos que se obtengan, para inversiones públicas u otros fines.
+
+Los apoyos extraordinarios que otorgue el Gobierno Federal, distintos de las Participaciones, Aportaciones Federales del Ramo 33 y, Apoyos del Ramo 39 del Presupuesto de Egresos de la Federación, y
+
+Otros ingresos no especificados.
+
+### Título SÉPTIMO · DE LAS PARTICIPACIONES
+
+#### Capítulo ÚNICO · Capítulo ÚNICO
+
+###### Artículo 92.
+
+El Estado percibirá ingresos por concepto de participaciones federales, de conformidad con la Ley de Coordinación Fiscal, el Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal y el Convenio de Colaboración Administrativa en Materia Fiscal Federal.
+
+### Título OCTAVO · DE LOS FONDOS DE APORTACIONES FEDERALES
+
+#### Capítulo ÚNICO · Capítulo ÚNICO
+
+###### Artículo 93.
+
+El Estado percibirá ingresos provenientes de las aportaciones federales, que establece la Ley de Coordinación Fiscal y en los montos que autorice el Decreto de Presupuesto de Egresos de la Federación, para los diversos fondos.
+
+## TRANSITORIOS
+
+**Artículo PRIMERO.**
+
+Esta ley entrará en vigor el uno de enero de dos mil seis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+**Artículo SEGUNDO.**
+
+Se abrogan los decretos 559 y 592 publicados en el Diario Oficial del Gobierno del Estado de Yucatán, el 21 de diciembre de 2004 y el 15 de mayo de 2005, respectivamente; así como, todas las leyes, decretos y reglamentos que se opongan a la presente Ley.
+
+(F. DE E., D.O. 9 DE ENERO DE 2006)
+
+**Artículo TERCERO.**
+
+Los Derechos por el uso de cementerios y prestación de servicios conexos establecidos en el Capítulo IV y los Derechos de Alumbrado Público, establecidos en el Capítulo X, ambos parte del Título III de esta ley; estarán vigentes durante el ejercicio fiscal 2006, en tanto se establecen en los respectivos ordenamientos fiscales municipales, y se celebren los convenios de transferencia, relativos.
+
+*[N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.]*
+
+D. O. 26 DE DICIEMBRE DE 2006.
+
+**Transitorio PRIMERO.**
+
+Este Decreto entrará en vigor el día uno de enero del año dos mil siete, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+**Transitorio SEGUNDO.**
+
+Quedan derogadas todas las disposiciones que se opongan al presente Decreto.
+
+**Transitorio TERCERO.**
+
+Los Derechos por el Uso de Cementerios y Prestación de Servicios Conexos establecidos en el Capítulo IV y los Derechos por Servicios de Alumbrado Público, establecidos en el Capítulo XI, ambos parte del Título III de la Ley General de Hacienda del Estado de Yucatán, estarán vigentes en tanto se establecen dichas contribuciones en los respectivos ordenamientos fiscales municipales, y se celebren los convenios de transferencia relativos.
+
+D. O. 24 DE DICIEMBRE DE 2007.
+
+**Artículo PRIMERO.**
+
+Este Decreto entrará en vigor el día uno de enero del año dos mil ocho, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+**Artículo SEGUNDO.**
+
+Quedan derogadas todas las disposiciones que se opongan al presente Decreto.
+
+**Artículo TERCERO.**
+
+Los Derechos por el uso de cementerios y prestación de servicios conexos establecidos en el Capítulo IV y los Derechos de Alumbrado Público, establecidos en el Capítulo X, ambos parte del Título III de la Ley General de Hacienda del Estado de Yucatán, estarán vigentes durante el ejercicio fiscal 2008, en tanto se establecen dichas contribuciones en los respectivos ordenamientos fiscales municipales, y se celebren los convenios de transferencia relativos.
+
+D. O. 27 DE DICIEMBRE DE 2008.
+
+**Artículo PRIMERO.**
+
+Las disposiciones de este Decreto entrarán en vigor el día uno de enero del año 2009.
+
+**Artículo SEGUNDO.**
+
+Se derogan todas las disposiciones de igual o menor rango en lo que se opongan al presente Decreto.
+
+**Artículo TERCERO.**
+
+El Capítulo IV, del Título Tercero de la Ley General de Hacienda del Estado de Yucatán, dejará de ser aplicable a los municipios a partir de que se hagan cargo del servicio público de panteones y la función recaudatoria inherente al mismo.
+
+**Artículo CUARTO.**
+
+Publíquese en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+D. O. 30 DE DICIEMBRE DE 2009.
+
+**Artículo PRIMERO.**
+
+Las disposiciones de este Decreto entrarán en vigor el día uno de enero del año 2010, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+**Artículo SEGUNDO.**
+
+Los pagos del Impuesto Sobre Tenencia o Uso de Vehículos de ejercicios fiscales de 2009 y anteriores, se realizaran conforme a las disposiciones vigentes en el ejercicio fiscal correspondiente, de cuya recaudación se participará a los Municipios en términos de lo dispuesto por la Ley de Coordinación Fiscal del Estado de Yucatán.
+
+**Artículo TERCERO.**
+
+Para efectos del cálculo del impuesto correspondiente al año 2010 de los vehículos usados a que se refiere el inciso a), fracción I del artículo 47-G, el impuesto causado que se tomará de base para el cálculo del impuesto estatal al amparo del Capítulo VII del Título Segundo, será el determinado conforme a la Ley del Impuesto Sobre Tenencia o Uso de Vehículos vigente en los años correspondientes.
+
+**Artículo CUARTO.**
+
+El Capítulo IV, del Título III de la Ley General de Hacienda del Estado de Yucatán dejará de ser aplicable a los municipios a partir de que se hagan cargo del servicio público de panteones y la función recaudatoria inherente al mismo.
+
+**Artículo QUINTO.**
+
+Se derogan todas las disposiciones de igual o menor rango en lo que se opongan al presente Decreto.
+
+P.O. 3 DE FEBRERO DE 2010.
+
+**Artículo ÚNICO.**
+
+Las disposiciones de este Decreto entrarán en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+D. O. 20 DE DICIEMBRE DE 2010.
+
+**Artículo PRIMERO.**
+
+Este Decreto entrará en vigor el primer día del mes de enero del 2011, previa publicación en el Diario Oficial del Gobierno del Estado.
+
+**Artículo SEGUNDO.**
+
+El Capítulo IV, del Título Tercero de la Ley General de Hacienda del Estado de Yucatán dejará de ser aplicable a los municipios a partir de que se hagan cargo del servicio público de panteones y la función recaudatoria inherente al mismo.
+
+**Artículo TERCERO.**
+
+Se abroga el Decreto Número 323 publicado en el Diario Oficial del Gobierno del Estado el 26 de julio de 2010.
+
+**Artículo CUARTO.**
+
+Se derogan todas las disposiciones de igual o menor rango en lo que se opongan a este Decreto.
+
+D. O. 22 DE DICIEMBRE DE 2011.
+
+**Artículo PRIMERO.**
+
+Las disposiciones de este Decreto entrarán en vigor el día uno de enero del año 2012.
+
+**Artículo SEGUNDO.**
+
+El Capítulo IV, del Título III de la Ley General de Hacienda del Estado de Yucatán dejará de ser aplicable a los municipios a partir de que se hagan cargo del servicio público de panteones y la función recaudatoria inherente al mismo.
+
+**Artículo TERCERO.**
+
+Se derogan todas las disposiciones de igual o menor rango en lo que se opongan al presente Decreto.
+
+**Artículo CUARTO.**
+
+Publíquese este Decreto en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+D. O. 29 DE DICIEMBRE DE 2012.
+
+**Artículo PRIMERO.**
+
+Las disposiciones de este Decreto entrarán en vigor el día 1° de enero del año 2013, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+**Artículo SEGUNDO.**
+
+El Capítulo IV del Título III de la Ley General de Hacienda del Estado de Yucatán, dejará de ser aplicable a partir de que los municipios se hagan cargo del servicio público de panteones y la función recaudatoria inherente al mismo.
+
+**Artículo TERCERO.**
+
+Se derogan todas las disposiciones de igual o menor rango en lo que se opongan al presente Decreto.
+
+D. O. 19 DE DICIEMBRE DE 2013.
+
+**Artículo PRIMERO.**
+
+Este decreto entrará en vigor el día 1 de enero del año 2014, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+**Artículo SEGUNDO.**
+
+Los contribuyentes que paguen en una sola exhibición el Impuesto Sobre la Tenencia o Uso de Vehículos correspondiente al ejercicio fiscal 2014, durante los meses de enero, febrero y marzo de dicho año, gozarán de una condonación, de conformidad con la siguiente tabla:
+
+Mes de Factor de pago condonación
+
+Enero 20%
+
+Febrero 10%
+
+Marzo 5%
+
+Para poder gozar de los beneficios establecidos en este artículo el contribuyente deberá haber cumplido a más tardar el día en que solicite la condonación con las obligaciones a su cargo relativas al Impuesto Sobre Tenencia o Uso de Vehículos de ejercicios fiscales anteriores al 2014, haber efectuado el trámite del refrendo de placas, tarjeta de circulación y/o calcomanía, y haber cubierto cualquier otro adeudo fiscal que tuviere pendiente con motivo de la propiedad, posesión o uso del vehículo.
+
+**Artículo TERCERO.**
+
+La presentación de la declaración señalada en el artículo 47-M de esta Ley, correspondiente a los meses de enero a junio de 2014, se presentará con la información acumulada a dichos meses a más tardar el día 17 de julio de 2014.
+
+**Artículo CUARTO.**
+
+La obligación de separar el impuesto en el comprobante que al efecto expidan los operadores de establecimientos a que se refiere el artículo 47-T de esta Ley, entrará en vigor el día 1 de marzo del año 2014. Los operadores de los establecimientos incluirán el monto del impuesto recaudado en los comprobantes que expidan durante los meses de enero y febrero del año 2014.
+
+**Artículo QUINTO.**
+
+El Capítulo IV, del Título Tercero de la Ley General de Hacienda del Estado de Yucatán dejará de ser aplicable a los municipios a partir de que se hagan cargo del servicio público de panteones y la función recaudatoria inherente al mismo.
+
+**Artículo SEXTO.**
+
+Las reformas contenidas en las fracciones I y II del artículo 85-G de la Ley General de Hacienda del Estado de Yucatán entrarán en vigor a partir del día 1 de abril del año 2014.
+
+*REFORMADO, D.O. 19 DE FEBRERO DE 2014*
+
+**Artículo SÉPTIMO.**
+
+El pago del derecho previsto en el artículo 85-J del capítulo XXI del título tercero de la Ley General de Hacienda del Estado de Yucatán correspondiente al ejercicio de 2014 se podrá efectuar a más tardar el 31 de marzo de 2014.
+
+En contra del pago del derecho a que se refiere el párrafo anterior, los contribuyentes podrán acreditar el impuesto pagado en términos de la fracción II del artículo 31 de esta Ley correspondiente al ejercicio fiscal 2013. En caso de que el citado impuesto sea superior al monto del derecho, el saldo a favor no dará lugar a acreditamiento, devolución o compensación alguna.
+
+En tanto no se expida el holograma a que se refiere el artículo 85-M de la Ley General de Hacienda del Estado de Yucatán, los sujetos obligados al pago del derecho deberán conservar en su domicilio fiscal la documentación comprobatoria del pago del mismo, manteniendo una copia en el establecimiento mercantil en el que se encuentre la máquina de juegos que corresponda.
+
+**Artículo OCTAVO.**
+
+A partir de la entrada en vigor de este Decreto se derogan todas las disposiciones de igual o menor rango en lo que se opongan al contenido del mismo.
+
+D. O. 31 DE DICIEMBRE DE 2013.
+
+**Transitorio ÚNICO.**
+
+Este Acuerdo entrará en vigor el día 1 de enero del año 2014 previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+D. O. 19 DE FEBRERO DE 2014.
+
+**Artículo Primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+**Artículo Segundo.**
+
+Primer pago provisional
+
+Para los efectos de lo dispuesto por el artículo 20-E, el primer pago provisional comprenderá el primero, segundo, tercero y cuarto mes, correspondientes al ejercicio fiscal 2014 y se realizará mediante declaración que se presentará a más tardar el 17 de mayo de 2014.
+
+**Artículo Tercero.**
+
+Derogación
+
+Se derogan todas las disposiciones de igual o menor rango en lo que se opongan al contenido de este decreto.
+
+D. O. 27 DE NOVIEMBRE DE 2014.
+
+**Transitorio Primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+**Transitorio Segundo.**
+
+Obligación normativa
+
+El Gobernador deberá realizar las modificaciones al Reglamento de la Ley del Registro Civil del Estado de Yucatán, para armonizarlas en lo conducente a las disposiciones de este decreto, dentro de los 90 días naturales siguientes contados a partir de su entrada en vigor.
+
+**Transitorio Tercero.**
+
+Derogación tácita.
+
+Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al contenido de este decreto.
+
+D. O. 26 DE DICIEMBRE DE 2014.
+
+**Transitorio Primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 1 de enero de 2015, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+**Transitorio Segundo.**
+
+Factor de condonación
+
+Los contribuyentes que paguen en una sola exhibición el Impuesto Sobre la Tenencia o Uso de Vehículos correspondiente al ejercicio fiscal 2015, durante los meses de enero, febrero y marzo de dicho año, gozarán de una condonación, de conformidad con la siguiente tabla:
+
+Mes de pago Factor de condonación
+
+Enero 20%
+
+Febrero 10%
+
+Marzo 5%
+
+Para poder gozar de los beneficios establecidos en este artículo, el contribuyente deberá haber cumplido, a más tardar el día en que solicite la condonación, con las obligaciones a su cargo relativas al Impuesto Sobre Tenencia o Uso de Vehículos de ejercicios fiscales anteriores al 2015 y haber cubierto cualquier otro adeudo fiscal que tuviere pendiente con motivo de la propiedad, posesión o uso del vehículo.
+
+**Transitorio Tercero.**
+
+Inaplicación del Capítulo IV denominado "Derechos por el Uso de Cementerios y Prestación de Servicios Conexos" del Título Tercero
+
+El Capítulo IV del Título Tercero de la Ley General de Hacienda del Estado de Yucatán dejará de ser aplicable a los municipios a partir de que se hagan cargo del servicio público de panteones y su función recaudatoria inherente.
+
+**Transitorio Cuarto.**
+
+Reformas a las fracciones XXIII y XXIV del artículo 85-G
+
+Las reformas contenidas en las fracciones XXIII y XXIV del artículo 85-G de la Ley General de Hacienda del Estado de Yucatán entrarán en vigor a partir del 1 de abril del 2015.
+
+**Transitorio Quinto.**
+
+Derogación tácita
+
+Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al contenido de este decreto.
+
+D. O. 24 DE DICIEMBRE DE 2015.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 325/2015 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN".]*
+
+**Transitorio Primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 01 de enero de 2016, previa publicación en el diario oficial del gobierno del estado de Yucatán.
+
+**Transitorio Segundo.**
+
+Impuesto sobre tenencia o uso de vehículos
+
+Las disposiciones del capítulo VII del título segundo que se deroga permanecerán vigentes con el único efecto de exigir el cumplimiento de las obligaciones que hubieran nacido durante su vigencia por la realización de las situaciones jurídicas previstas en dichas disposiciones, las cuales deberán ser cumplidas en las formas y plazos establecidos en éstas y podrán ser exigibles por la autoridad mediante las disposiciones fiscales aplicables.
+
+**Transitorio Tercero.**
+
+Presentación de la declaración
+
+La declaración a que se refiere el artículo 47-Y de este decreto, correspondiente a los meses de enero a junio de 2016, se presentará con la información acumulada a dichos meses a más tardar el 17 de julio de 2016.
+
+**Transitorio Cuarto.**
+
+Inaplicación del capítulo IV del título tercero
+
+El capítulo IV del título tercero de la Ley General de Hacienda del Estado de Yucatán dejará de ser aplicable a los municipios, a partir de que se hagan cargo del servicio público de panteones y su función recaudatoria inherente.
+
+**Transitorio Quinto.**
+
+Casas de empeño
+
+Las casas de empeño que ya se encuentran operando en el territorio del estado de Yucatán dispondrán de un plazo de cinco meses, contados a partir de la entrada en vigor de este decreto, para dar cumplimiento a las disposiciones que regulan los derechos por los servicios de autorización, registro y supervisión para la instalación y operación de casas de empeño, contenidas en este decreto.
+
+La Agencia de Administración Fiscal de Yucatán podrá expedir las disposiciones que sean necesarias para la correcta y debida aplicación de este decreto.
+
+**Transitorio Sexto.**
+
+Cálculo de los derechos previstos en el artículo 85-G
+
+Los derechos contenidos en las fracciones III y IV del artículo 85-G de la Ley General de Hacienda del Estado de Yucatán, durante los meses de enero, febrero y marzo del 2016, se calcularán de acuerdo con el último salario mínimo que estuvo vigente durante el ejercicio fiscal del 2015 en el estado de Yucatán.
+
+**Transitorio Séptimo.**
+
+Derogación tácita
+
+Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a lo establecido en este decreto.
+
+D. O. 2 DE MAYO DE 2016.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 383/2016 POR EL QUE SE EMITE LA LEY QUE REGULA LAS CASAS DE EMPEÑO EN EL ESTADO DE YUCATÁN Y SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN".]*
+
+**Transitorio Primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 01 de julio de 2016 previa publicación en el diario oficial del estado.
+
+**Transitorio Segundo.**
+
+Obligación normativa
+
+El gobernador deberá realizar las modificaciones al Reglamento de la Ley de la Agencia de Administración Fiscal de Yucatán, para armonizarla en lo conducente a las disposiciones de este decreto, dentro de los noventa días naturales siguientes contados a partir de su entrada en vigor.
+
+**Transitorio Tercero.**
+
+Casas de empeño preestablecidas
+
+Las casas de empeño ya instaladas deberán apegarse a los términos de esta ley y gestionar el permiso a que hace referencia ante la Agencia de Administración Fiscal de Yucatán, dentro de los noventa días naturales contados a partir de la entrada en vigor de este decreto.
+
+**Transitorio Cuarto.**
+
+Derogación tacita
+
+Se derogan las disposiciones de igual o menor jerarquía que se opongan a lo establecido en este decreto.
+
+D. O. 29 DE DICIEMBRE DE 2016.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 437/2016 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN”.]*
+
+**Transitorio Primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 1 de enero de 2017, previa publicación en el diario oficial del estado.
+
+**Transitorio Segundo.**
+
+Inaplicación del capítulo IV del título tercero
+
+El capítulo IV del título tercero de la Ley General de Hacienda del Estado de Yucatán dejará de ser aplicable a los municipios a partir de que se hagan cargo del servicio público de panteones y la función recaudatoria inherente a este.
+
+**Transitorio Tercero.**
+
+Cálculo de los derechos de las fracciones II y IV del artículo 85-G
+
+Los derechos contenidos en las fracciones III y IV del artículo 85-G de la Ley General de Hacienda del Estado de Yucatán, durante los meses de enero, febrero y marzo del 2017, se calcularán de acuerdo con el último salario mínimo que estuvo vigente durante el ejercicio fiscal del 2016 en el estado de Yucatán.
+
+D. O. 19 DE JUNIO DE 2017.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 492/2017 POR EL QUE SE MODIFICAN LA LEY DE REGISTRO CIVIL DEL ESTADO DE YUCATÁN Y LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN, EN MATERIA DE RECONOCIMIENTO DE LOS DERECHOS A LA IDENTIDAD”.]*
+
+**Transitorio Único.**
+
+Entrada en Vigor
+
+Estas disposiciones entrarán en vigor al día siguiente de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+D. O. 22 DE DICIEMBRE DE 2017.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 562/2017 POR EL QUE SE MODIFICAN LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN Y LA LEY DE SALUD DEL ESTADO DE YUCATÁN".]*
+
+**Transitorio Primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 1 de enero de 2018, previa publicación en el diario oficial del gobierno del estado de Yucatán.
+
+**Transitorio Segundo.**
+
+Actualización reglamentaria
+
+El Poder Ejecutivo del Estado, en un plazo no mayor a 60 días hábiles contados a partir de la entrada en vigor de este decreto, estará obligado a realizar las modificaciones necesarias a las disposiciones reglamentarias en materia de transporte, tránsito y vialidad del estado, relativas a las infracciones cometidas en perjuicio de personas con discapacidad, para efecto de considerar la actualización y el incremento del monto de las multas, como a continuación se señala:
+
+En los casos relativos a estacionarse en una zona de paso de peatones o rampas especiales para personas con discapacidad o a menos de 5 metros de ellas; debiendo ser considerada esta para la imposición de la sanción como grave.
+
+Estacionarse en los lugares destinados exclusivamente para vehículos de personas con discapacidad; debiendo ser considerada esta para la imposición de la sanción como grave.
+
+Negar o cobrar la prestación del servicio de transporte a personas con discapacidad, debiendo ser considerada esta para la imposición de la sanción como grave.
+
+**Transitorio Tercero.**
+
+Derogación tácita.
+
+Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al contenido de este decreto.
+
+D. O. 21 DE MARZO DE 2018.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 599/2018 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN, EN MATERIA DE SERVICIOS DE SEGURIDAD PRIVADA”.]*
+
+**Artículo único.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el día siguiente al de su publicación en el diario oficial del estado.
+
+D. O. 31 DE DICIEMBRE DE 2018.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 26/2018 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN".]*
+
+**Transitorio Primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 1 de enero de 2019, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán, a excepción de lo previsto en los artículos 53, 57, 59, 64, 85-A y 85-G, que lo hará el 1 de febrero de 2019 y de lo dispuesto en los artículos 82, fracción I, 85-I y 85-X que entrarán en vigor en la fecha en que lo hagan las adecuaciones legales a que se refiere el artículo transitorio cuarto del Decreto 5/2018 por el que se modifica el Código de la Administración Pública de Yucatán, en materia de reestructuración de la Administración Pública estatal, publicado en el Diario Oficial del Gobierno del Estado de Yucatán el 23 de noviembre de 2018.
+
+**Transitorio Segundo.**
+
+Declaraciones del impuesto por bebidas
+
+La presentación de la declaración señalada en el artículo 47-AF de esta Ley, correspondiente a los meses de enero, febrero, marzo, abril, mayo y junio de 2019, se realizará con la información acumulada de dichos meses a más tardar el día 17 de julio de 2019.
+
+**Transitorio Tercero.**
+
+Inaplicación del capítulo IV del título tercero
+
+El capítulo IV del título tercero de la Ley General de Hacienda del Estado de Yucatán dejará de ser aplicable a los municipios a partir de que se hagan cargo del servicio público de panteones y la función recaudatoria inherente a este.
+
+**Transitorio Cuarto.**
+
+Condonación Parcial
+
+El titular del Poder Ejecutivo, dentro de los treinta días siguientes a la entrada en vigor de este decreto, establecerá un programa de condonación parcial para los derechos que se cobran por la expedición de licencias, previstos en el artículo 53 fracción I incisos a, b y c; fracción II incisos a, b y c; fracción IV incisos a, b y c; y fracción V incisos a, b y c las fracciones de la Ley General de Hacienda del Estado de Yucatán, con el objeto de disminuir sus cuotas en una Unidad de Medida y Actualización (1.0 UMA).
+
+D. O. 31 DE DICIEMBRE DE 2019.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 155/2019 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN".]*
+
+*REFORMADO, D.O. 7 DE ABRIL DE 2020*
+
+**Transitorio Primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 1 de enero de 2020, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán, a excepción de lo previsto en el artículo 10, que lo hará el 1 de marzo de 2020, y lo establecido en el artículo 24, que entrará en vigor el 1 de enero de 2021.
+
+**Transitorio Segundo.**
+
+Emisión de la tabla de valores
+
+Para el ejercicio fiscal 2020, la Agencia de Administración Fiscal de Yucatán deberá expedir las tablas de valores a que se refiere el artículo 10 de este decreto, que estarán vigentes a partir del 1 de marzo de dicho ejercicio, a más tardar el 28 de febrero del 2020.
+
+**Transitorio Tercero.**
+
+Declaración de la retención del impuesto sobre erogaciones por remuneración al trabajo personal
+
+La presentación de la declaración señalada en el segundo párrafo del artículo 26 de la Ley General de Hacienda del Estado de Yucatán, correspondiente a los meses de enero, febrero y marzo de 2020, se realizará con la información acumulada de dichos meses a más tardar el día 10 de abril de 2020.
+
+**Transitorio Cuarto.**
+
+Contratos vigentes
+
+Las personas físicas, personas morales o unidades económicas que tengan contratos de prestación de servicios de personal a que se refiere el capítulo III del título segundo de la Ley General de Hacienda del Estado de Yucatán vigentes a la entrada en vigor de este decreto, deberán presentar el aviso a que se refiere el artículo 22 Ter o la fracción III del artículo 27-E, de dichos contratos, dentro del período comprendido del 15 al 30 de marzo de 2020.
+
+**Transitorio Quinto.**
+
+(DEROGADO, D.O. 7 DE ABRIL DE 2020)
+
+**Transitorio Sexto.**
+
+Grupo de Vinculación y Coordinación Fiscal
+
+A la entrada en vigor de este decreto se creará un grupo de trabajo en materia fiscal a efecto de que en el presente ejercicio presupuestal se diseñe una estrategia para vincular y coordinar el cobro del impuesto predial municipal a derechos estatales de tal modo que se logre incrementar la hacienda municipal.
+
+D. O. 7 DE ABRIL DE 2020.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 205/2020 POR EL QUE SE MODIFICAN LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN Y LA LEY DE INGRESOS DEL ESTADO DE YUCATÁN PARA EL EJERCICIO FISCAL 2020, EN MATERIA DE DEROGACIÓN DEL DERECHO POR LA INFRAESTRUCTURA TECNOLÓGICA EN MATERIA DE SEGURIDAD PÚBLICA”.]*
+
+**Transitorio Primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+**Transitorio Segundo.**
+
+Ajustes presupuestales
+
+El Poder Ejecutivo del Estado a través de la Secretaría de Administración y Finanzas deberá realizar los ajustes al Presupuesto de Egresos del Gobierno del Estado de Yucatán para el Ejercicio Fiscal 2020, en cumplimiento al principio de balance presupuestario y a lo dispuesto en la Ley del Presupuesto y Contabilidad Gubernamental del Estado de Yucatán, su reglamento y demás normativa aplicable.
+
+D. O. 30 DE DICIEMBRE DE 2020.
+
+*[N. DE E. TRANSITORIO DEL "DECRETO 327/2020 POR EL QUE SE MODIFICA LA LEY DE COORDINACIÓN FISCAL DEL ESTADO DE YUCATÁN, LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN Y LA LEY DE INGRESOS DEL ESTADO DE YUCATÁN PARA EL EJERCICIO FISCAL 2020".]*
+
+**Artículo único.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+D. O. 30 DE DICIEMBRE DE 2020.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 329/2020 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN, EN MATERIA DE DERECHOS POR SERVICIOS QUE PRESTA EL PODER LEGISLATIVO DEL ESTADO DE YUCATÁN”.]*
+
+**Artículo único.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 1 de enero de 2021, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+D. O. 30 DE DICIEMBRE DE 2020.
+
+*[N. DE E. TRANSITORIO DEL “DECRETO 330/2020 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN”.]*
+
+**Artículo único.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 1 de enero de 2021, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán, con excepción de las siguientes modificaciones:
+
+Las referidas en las fracciones II y V del artículo 59, el párrafo cuarto del artículo 64 y el inciso c) de la fracción III del artículo 68 de la Ley General de Hacienda del Estado de Yucatán, las cuales entrarán en vigor el 1 de febrero de 2021.
+
+Las referidas en las fracciones XII, XIII, XIV, XV, XVI, XX, XXI, XXII, XXIII y XXIV del artículo 82 de la Ley General de Hacienda del Estado de Yucatán, las cuales entrarán en vigor hasta en tanto no lo hagan las reformas que regulen la licencia ambiental única en la Ley de Protección al Medio Ambiente del Estado de Yucatán y la Ley de Gestión Integral de los Residuos en el Estado de Yucatán.
+
+Las referidas en los incisos a), b) y c) de la fracción I, y a), b) y e) de la fracción II del artículo 82-A de la Ley General de Hacienda del Estado de Yucatán, las cuales entrarán en vigor el 1 de enero de 2022.
+
+Las referidas en las fracciones I, II, V, VI, IX, X, XI, XII, XIII, XIV, XV, XVI, XIX y XX del artículo 85-G de la Ley General de Hacienda del Estado de Yucatán, las cuales entrarán en vigor el 1 de febrero de 2021.
+
+D. O. 23 DE NOVIEMBRE DE 2021.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 433/2021 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN, EN MATERIA DE SUBCONTRATACIÓN”.]*
+
+Entrada en vigor
+
+**Artículo primero.**
+
+Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+Aviso de modificación de retenedores
+
+**Artículo segundo.**
+
+Para efectos de lo dispuesto en la fracción XIII del párrafo segundo del artículo 40 del Código Fiscal del Estado de Yucatán, las personas físicas, morales o unidades económicas, que a la fecha de entrada en vigor de este decreto, estén inscritas en el Registro Estatal de Contribuyentes y tengan la obligación de retener el impuesto sobre erogaciones por remuneración al trabajo personal, deberán presentar el aviso de modificación de sus datos registrados, a través de las formas oficiales que para tal efecto emita la Agencia de Administración Fiscal de Yucatán; y manifestar si la retención deriva de la subcontratación de servicios especializados o de la ejecución de obras especializadas, dentro del mes siguiente al día de la entrada en vigor de este decreto.
+
+Aviso de modificación de prestadores de servicios
+
+**Artículo tercero.**
+
+Los intermediarios, contratistas, terceros o cualquiera que sea su denominación, que presten servicios especializados o de ejecución de obras especializadas, que a la fecha de entrada en vigor de este decreto, estén inscritos en el Registro Estatal de Contribuyentes deberán presentar el aviso de modificación de sus datos registrados, a que se refiere la fracción XIII del párrafo segundo del artículo 40 del Código Fiscal del Estado de Yucatán, a través de las formas oficiales que para tal efecto emita la Agencia de Administración Fiscal de Yucatán; y manifestar si la prestación deriva de servicios especializados o de la ejecución de obras especializadas, dentro del mes siguiente al día de la entrada en vigor de este decreto.
+
+D. O. 30 DE DICIEMBRE DE 2021.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 442/2021 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN”.]*
+
+**Artículo primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 1 de enero de 2022, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán, a excepción de lo previsto en el artículo 7, párrafo tercero, que lo hará el 1 de julio de 2022, y lo establecido en el artículo 27 J, que entrará en vigor el 1 de abril de 2022.
+
+**Artículo segundo.**
+
+Cuota por la emisión de unidades de contaminantes al agua
+
+Para efectos de la fracción II del artículo 47-AU de la Ley General de Hacienda del Estado de Yucatán, la cuota aplicable durante el ejercicio fiscal 2022 será de 0.10 UMA y la cuota aplicable para el ejercicio fiscal 2023 será de 0.15 UMA.
+
+**Artículo tercero.**
+
+Primer pago provisional
+
+Para los efectos de lo dispuesto en el artículo 47-AL de la Ley General de Hacienda del Estado de Yucatán, el primer pago provisional comprenderá los meses de enero, febrero, marzo y abril correspondientes al ejercicio fiscal 2022, y se realizará mediante declaración que se presentará a más tardar el 17 de mayo de 2022.
+
+**Artículo cuarto.**
+
+Presentación de la primera declaración mensual
+
+La declaración a que se refiere el artículo 47-AV de la Ley General de Hacienda del Estado de Yucatán, correspondiente a los meses de enero, febrero, marzo, abril y mayo de 2022, se presentará con la información acumulada al mes de mayo, a más tardar el 17 de junio de 2022.
+
+D. O. 30 DE DICIEMBRE DE 2021.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 443/2021 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN, EL CÓDIGO FISCAL DEL ESTADO DE YUCATÁN Y LA LEY QUE CREA EL INSTITUTO DE SEGURIDAD JURÍDICA PATRIMONIAL DE YUCATÁN, EN MATERIA DE AVALÚOS, COMO PARTE DEL PAQUETE FISCAL 2022".]*
+
+**Transitorio Primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 1 de enero de 2022, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, a excepción de lo previsto en el artículo 20-K de la Ley General de Hacienda del Estado de Yucatán, que lo hará el 1 de febrero de 2022 y de lo establecido en el penúltimo párrafo del artículo 20-I; el párrafo tercero del artículo 20 J; la fracción XIV del artículo 68; de la Ley General de Hacienda del Estado de Yucatán; los párrafos tercero y último del artículo 20-A; los artículos 20-B y 20-C; y el último párrafo del artículo 45, del Código Fiscal del Estado de Yucatán; la fracción XI del artículo 125; las fracciones II, III, VI, VIII y IX del artículo 175 quinquies; los artículos 175 septies y 175 octies; el párrafo segundo del artículo 175 nonies; 175 decies; el párrafo segundo del artículo 200; y las fracciones VII, VIII y IX del artículo 201 de la Ley que crea el Instituto de Seguridad Jurídica Patrimonial de Yucatán que lo harán el 15 de febrero de 2022.
+
+**Transitorio Segundo.**
+
+Obligación normativa
+
+El Gobernador del Estado emitirá el Reglamento de Procedimientos y Lineamientos Técnicos de Valuación Inmobiliaria del Estado de Yucatán dentro de los sesenta días siguientes a la entrada en vigor de este decreto.
+
+En tanto se emite el Reglamento de Procedimientos y Lineamientos Técnicos de Valuación Inmobiliaria del Estado de Yucatán, el Instituto de Seguridad Jurídica Patrimonial de Yucatán utilizará la NMX-R-081-SCFI-2015 denominada Servicios- (sic) Servicios de Valuación-Metodología, para la validación de los avalúos comerciales que le presenten los peritos valuadores en términos de este decreto.
+
+**Transitorio Tercero.**
+
+Obligación de inscribirse en el padrón
+
+Las personas que se refiere el artículo 175 ter de la Ley que crea el Instituto de Seguridad Jurídica Patrimonial de Yucatán tendrán la obligación de inscribirse en el Padrón de Peritos Valuadores del Estado de Yucatán para obtener la validación de sus avalúos en términos de este decreto a partir del 1 de enero de 2022, previa publicación de la convocatoria que, al efecto, emita el Instituto de Seguridad Jurídica Patrimonial de Yucatán.
+
+Cuarta. Emisión de la convocatoria
+
+El Instituto de Seguridad Jurídica Patrimonial de Yucatán, por única ocasión, deberá emitir la convocatoria a que se refiere el transitorio anterior, dentro del plazo de treinta días, contado a partir de la entrada en vigor de este decreto.
+
+D. O. 7 DE JUNIO DE 2022.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO POR EL QUE SE MODIFICA LA LEY DEL NOTARIADO DEL ESTADO DE YUCATÁN, EL CÓDIGO DE FAMILIA PARA EL ESTADO DE YUCATÁN, LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN, EL CÓDIGO CIVIL DEL ESTADO DE YUCATÁN, EL CÓDIGO DE LA ADMINISTRACIÓN PÚBLICA DE YUCATÁN, LA LEY DEL CATASTRO DEL ESTADO DE YUCATÁN, LA LEY ORGÁNICA DE LA JUNTA DE AGUA POTABLE Y ALCANTARILLADO DEL ESTADO DE YUCATÁN, LA LEY DE FRACCIONAMIENTOS DEL ESTADO DE YUCATÁN, LA LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL ESTADO DE YUCATÁN, LA LEY DE PARTIDOS POLÍTICOS DEL ESTADO DE YUCATÁN, LA LEY DEL INSTITUTO DE VIVIENDA DEL ESTADO DE YUCATÁN, LA LEY PARA LA DONACIÓN Y TRASPLANTES DE ÓRGANOS, TEJIDOS Y CÉLULAS EN EL ESTADO DE YUCATÁN Y LA LEY QUE CREA EL INSTITUTO DE SEGURIDAD JURÍDICA PATRIMONIAL DE YUCATÁN”.]*
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2025*
+
+**Artículo primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor a los cuarenta y cinco días siguientes al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, a excepción de lo previsto en el párrafo primero del artículo 63 y en la fracción VI del artículo 65 de la Ley General de Hacienda del Estado de Yucatán que lo hará el 30 de septiembre de 2030.
+
+**Artículo Segundo.**
+
+Obligación normativa
+
+El gobernador del estado deberá modificar el Reglamento de la Ley del Notariado del Estado de Yucatán en un plazo no mayor a ciento ochenta días, contado a partir de la entrada en vigor de este decreto.
+
+**Artículo Tercero.**
+
+Integración del Colegiado Notarial de Yucatán
+
+Las personas que a la entrada en vigor de este decreto ocupen el cargo de presidente, secretario, tesorero y vocales del actual Consejo de Notarios del Estado ocuparán automáticamente los referidos cargos dentro del Colegio Notarial de Yucatán, cuyas funciones desempeñarán durante el plazo para el cual fueron nombrados.
+
+**Artículo Cuarto.**
+
+Emisión del reglamento interno
+
+El Colegio Notarial de Yucatán expedirá su reglamento interno dentro de un plazo de noventa días naturales, contado a partir de la entrada en vigor de este decreto.
+
+**Artículo Quinto.**
+
+Inicio del sistema informático
+
+El sistema informático a que se refieren los artículos 88 bis y 89 bis de este decreto entrará en funciones dentro de los trescientos sesenta y cinco días siguientes a la entrada en vigor de la modificación al Reglamento de la Ley del Notariado del Estado de Yucatán a que se refiere el artículo transitorio segundo de este decreto.
+
+La Dirección del Archivo Notarial será la encargada de supervisar el procedimiento de digitalización de los tomos antiguos de los notarios públicos en funciones, desde la primera escritura que hayan expedido en ejercicio de sus funciones hasta la actualidad, sin considerar sus apéndices y documentos anexos, dentro del plazo previsto en este artículo.
+
+La Dirección del Archivo Notarial será la encargada de supervisar el procedimiento de digitalización de los tomos del protocolo de los notarios públicos que se encuentren en uso, los cuales deberán estar plenamente disponibles en el sistema dentro del plazo previsto en este artículo.
+
+**Artículo Sexto.**
+
+Asuntos en trámite
+
+Los procedimientos y trámites que se iniciaron con anterioridad a la entrada en vigor de este decreto, continuarán, hasta su conclusión, regidos por las disposiciones en los cuales se fundamentaron.
+
+**Artículo Séptimo.**
+
+Remisión de dictamen de quejas
+
+El Consejo de Notarios, ahora Colegio Notarial de Yucatán, deberá remitir a la Consejería Jurídica una relación de las quejas en trámite pendiente de dictaminar y enviar a la Consejería Jurídica, ordenadas conforme a su año de recepción, dentro del plazo de treinta días hábiles, contado a partir de la entrada en vigor de este decreto.
+
+La Consejería Jurídica solicitará al Consejo de Notarios, ahora Colegio Notarial de Yucatán, conforme al orden de recepción de las quejas referidas en el párrafo anterior, la remisión de los dictámenes respectivos, en términos de las disposiciones vigentes previo a la entrada en vigor de este decreto.
+
+La Consejería Jurídica fijará el plazo para la entrega de los dictámenes a que se refiere el párrafo anterior, atendiendo al volumen de quejas pendientes de dictaminar, en caso de incumplimiento por parte del Consejo de Notarios, ahora Colegio Notarial de Yucatán, la Consejería Jurídica podrá aplicar los medios de apremio a que se refiere el artículo 138 bis de la Ley del Notariado del Estado de Yucatán.
+
+**Artículo Octavo.**
+
+Remisión de documentación y archivos
+
+El Consejo de Notarios deberá remitir a la Consejería Jurídica todos aquellos medios, documentos o archivos, tanto físicos como electrónicos, que permiten el cumplimiento de las atribuciones que mediante este decreto se transfieren del Consejo de Notarios a la Consejería Jurídica, en un plazo máximo de cuarenta y cinco días naturales, contados a partir de la entrada en vigor de este decreto.
+
+*REFORMADO, D.O. 31 DE DICIEMBRE DE 2025*
+
+**Artículo noveno.**
+
+Patentes y disposiciones sobre los escribanos
+
+Los escribanos públicos de municipios con población menor a treinta mil habitantes y que a la entrada en vigor de este decreto se encuentren en funciones, continuarán ejerciendo, en apego a las disposiciones de la Ley del Notariado del Estado de Yucatán y a las que emita la Consejería Jurídica, y sus patentes mantendrán su vigencia hasta el 30 de septiembre del año 2030.
+
+Los escribanos públicos tendrán que participar en el esquema de actualización permanente a que se refiere el artículo 44 de la Ley del Notariado del Estado de Yucatán, en los términos y plazos que determine la Consejería Jurídica en las disposiciones que al efecto emita.
+
+Por única ocasión, a los escribanos públicos a que se refiere el párrafo primero de este artículo transitorio se les tomará la labor que realizan como fedatarios para acreditar el cumplimiento del requisito previsto en la fracción VIII del artículo 16 de la Ley del Notariado del Estado de Yucatán, para efectos de lo anterior, deberán solicitar constancia a la Consejería Jurídica. La acreditación a que se refiere este párrafo tendrá una vigencia de un año, contado a partir del 31 de diciembre de 2025, por lo que deberán presentar la solicitud del examen de aspirante a notario mientras la acreditación esté vigente.
+
+Para los efectos de lo previsto en este artículo transitorio, la Consejería Jurídica publicará, en el Diario Oficial del Gobierno del Estado de Yucatán, las disposiciones que regularán la actuación de los escribanos públicos.
+
+**Artículo Décimo.**
+
+Adecuaciones presupuestales
+
+La Secretaría de Administración y Finanzas deberá realizar las adecuaciones presupuestales necesarias, en términos de este decreto, para dotar a la Consejería Jurídica de los recursos humanos, financieros, materiales y tecnológicos que requiera para el adecuado ejercicio de sus atribuciones.
+
+**Artículo Décimo primero.**
+
+Cambio de denominación
+
+Cuando en las leyes de la Administración Pública estatal y sus reglamentos o en otras disposiciones legales vigentes se haga referencia al Consejo de Notarios se entenderá que se refieren a la Consejería Jurídica respecto a las facultades y obligaciones que se transfieren a esta en términos de este decreto.
+
+De igual manera, cuando las leyes de la Administración Pública estatal y sus reglamentos o en otras disposiciones legales vigentes se hagan referencia a fedatario público o fedatarios públicos se entenderá que se refieren a notario público o notarios públicos, respectivamente.
+
+**Artículo Décimo segundo.**
+
+Plazo para la integración del temario
+
+Por única ocasión, la Consejería Jurídica formulará el temario a que se refiere el artículo 27 de la Ley del Notariado del Estado de Yucatán, y lo publicará en el Diario Oficial del Gobierno del Estado de Yucatán, dentro del plazo de noventa días, contado a partir de la entrada en vigor de este decreto.
+
+D. O. 29 DE DICIEMBRE DE 2022.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 584/2022 POR EL QUE SE MODIFICAN LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN Y EL CÓDIGO FISCAL DEL ESTADO DE YUCATÁN".]*
+
+Entrada en vigor
+
+**Artículo primero.**
+
+Este decreto entrará en vigor el 1 de enero de 2023, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+Excepción
+
+**Artículo segundo.**
+
+Durante el ejercicio fiscal 2023, las personas físicas, personas morales y unidades económicas que tengan la obligación de retener el impuesto sobre erogaciones por remuneración al trabajo personal de conformidad con el artículo 22-Bis de la Ley General de Hacienda del Estado de Yucatán, no tendrán la obligación de realizar la retención cuando subcontraten servicios especializados o de ejecución de obras especializadas, y estarán eximidas de las obligaciones señaladas en el artículo 27-E de la ley referida.
+
+Así mismo, durante el ejercicio fiscal 2023, los intermediarios, contratistas, terceros o cualquiera que sea su denominación que presten servicios especializados o de ejecución de obras especializadas, no estarán obligados a presentar el aviso a que se refiere el artículo 22-Ter de la Ley General de Hacienda del Estado de Yucatán, ni estarán obligados a realizar el desglose en el comprobante fiscal de los conceptos por los cuales se cause el impuesto sobre erogaciones por remuneración al trabajo personal así como tampoco a suministrar la información a que se refieren (sic) el artículo 27-F de la citada ley.
+
+Impuesto a la Emisión de Contaminantes al Suelo, Subsuelo y Agua
+
+**Artículo tercero.**
+
+Los contribuyentes del Impuesto a la Emisión de Contaminantes al Suelo, Subsuelo y Agua que cuenten con título de concesión de aguas nacionales o permiso de descarga otorgados por la Comisión Nacional del Agua, en términos de la Ley de Aguas Nacionales, la cantidad de miligramos por litro por cada metro cubico para cada contaminante señalado en la fracción II del artículo 47-AT para el cálculo de las unidades contaminantes de agua, serán los parámetros físicos, químicos y biológicos y los niveles máximos permitidos en las descargas de aguas residuales determinados por la Comisión Nacional del Agua en las condiciones particulares de descarga del referido título de concesión o permiso de descarga, durante los meses en los cuales continúe vigente este.
+
+Para efectos de lo anterior, los contribuyentes que se encuentren en el supuesto de este artículo transitorio deberán presentar, a más tardar el 17 de febrero del año que se trate, y si este fuera inhábil al día hábil siguiente, a la Agencia de Administración Fiscal de Yucatán, adjunto al aviso respecto al Impuesto a la Emisión de Contaminantes al Suelo, Subsuelo y Agua, la copia del título de concesión, permiso o documento donde se especifiquen las condiciones particulares de descarga determinadas por la Comisión Nacional del Agua.
+
+La Agencia de Administración Fiscal de Yucatán y la Secretaría de Administración y Finanzas podrán expedir las disposiciones complementarias que sean necesarias para la correcta y debida aplicación de este artículo transitorio.
+
+D. O. 28 DE DICIEMBRE DE 2023.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 708/2023 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN".]*
+
+**Artículo primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 1 de enero de 2024, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán, con excepción de lo previsto en el artículo 85-X y el capítulo XXIX del título tercero, que contiene el artículo 85-AD de la Ley General de Hacienda del Estado de Yucatán, que entrarán en vigor al momento en que lo haga la Ley de la Agencia de Transporte de Yucatán.
+
+**Artículo segundo.**
+
+Excepción
+
+Durante el ejercicio fiscal 2024, las personas físicas, personas morales y unidades económicas que tengan la obligación de retener el impuesto sobre erogaciones por remuneración al trabajo personal de conformidad con el artículo 22 Bis de la Ley General de Hacienda del Estado de Yucatán, no tendrán la obligación de realizar la retención cuando subcontraten servicios especializados o de ejecución de obras especializadas, y estarán eximidas de las obligaciones señaladas en el artículo 27-E de la ley referida.
+
+Así mismo, durante el ejercicio fiscal 2024, los intermediarios, contratistas, terceros o cualquiera que sea su denominación, que presten servicios especializados o de ejecución de obras especializadas, no estarán obligados a presentar el aviso a que se refiere el artículo 22 Ter de la Ley General de Hacienda del Estado de Yucatán, ni estarán obligados a realizar el desglose en el comprobante fiscal de los conceptos por los cuales se cause el impuesto sobre erogaciones por remuneración al trabajo personal, así como tampoco a suministrar la información a que se refiere el artículo 27-F de la citada ley.
+
+D. O. 31 DE DICIEMBRE DE 2024.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 36/2024 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN".]*
+
+**Artículo primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 1 de enero de 2025, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán, con excepción de lo previsto en el artículo 47-AT, fracción II, inciso a), de la Ley General de Hacienda del Estado de Yucatán, que entrará en vigor hasta el 1 de enero de 2027.
+
+**Artículo segundo.**
+
+Entrada en vigor progresiva del artículo 47-AT
+
+Para la determinación de la base del impuesto a la emisión de contaminantes al suelo, subsuelo y agua durante el ejercicio fiscal 2026, los parámetros y límites permisibles establecidos en el inciso a) de la fracción II del artículo 47-AT de la Ley General de Hacienda del Estado de Yucatán, respecto al agua en miligramos en litros, que se presenten por cada metro cúbico, serán los siguientes:
+
+Para agua en miligramos en litros, que se presenten por cada metro cúbico, con base en lo siguiente:
+
+Contaminantes en aguas residuales básicos:
+
+Contaminante Cantidad de miligramos por litro, por metro cúbico
+
+Grasas y Aceites 20
+
+Sólidos Suspendidos Totales 40
+
+Demanda Química de Oxígeno 80
+
+Nitrógeno Total 20
+
+Fósforo Total 10
+
+Escherichia Coli (NMP/100 ml) 100
+
+Enterococos fecales (NMP/100 ml) 100
+
+**Artículo tercero.**
+
+Excepción
+
+Durante el ejercicio fiscal 2025, las personas físicas, personas morales y unidades económicas que tengan la obligación de retener el impuesto sobre erogaciones por remuneración al trabajo personal, de conformidad con el artículo 22 Bis de la Ley General de Hacienda del Estado de Yucatán, no tendrán la obligación de realizar la retención cuando subcontraten servicios especializados o de ejecución de obras especializadas, y estarán eximidas de las obligaciones señaladas en el artículo 27-E de la ley referida.
+
+Así mismo, durante el ejercicio fiscal 2025, los intermediarios, contratistas, terceros o cualquiera que sea su denominación, que presten servicios especializados o de ejecución de obras especializadas, no estarán obligados a presentar el aviso a que se refiere el artículo 22 Ter de la Ley General de Hacienda del Estado de Yucatán, ni estarán obligados a realizar el desglose en el comprobante fiscal de los conceptos por los cuales se cause el impuesto sobre erogaciones por remuneración al trabajo personal, así como tampoco a suministrar la información a que se refiere el artículo 27-F de la citada ley.
+
+D. O. 24 DE DICIEMBRE DE 2025.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO 137/2025 POR EL QUE SE MODIFICAN LA LEY DEL DIARIO OFICIAL DEL GOBIERNO DEL ESTADO DE YUCATÁN, LA LEY DE ACTOS Y PROCEDIMIENTOS ADMINISTRATIVOS DEL ESTADO DE YUCATÁN, LA LEY DEL REGISTRO CIVIL DEL ESTADO DE YUCATÁN Y LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN".]*
+
+**Artículo primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+**Artículo segundo.**
+
+Derogación expresa
+
+Se derogan todas las disposiciones de igual o menor rango que se opongan al contenido del presente decreto.
+
+D. O. 26 DE DICIEMBRE DE 2025.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 138/2025 POR EL QUE SE MODIFICA LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN”.]*
+
+**Transitorio Primero.**
+
+Entrada en vigor
+
+Este decreto entrará en vigor el 1 de enero de 2026, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán, con excepción de lo previsto en los artículos 11, 20-I, párrafos séptimo y octavo, y 22 Quater, que entrarán en vigor hasta el 1 de julio de 2026.
+
+**Transitorio Segundo.**
+
+Excepción
+
+Durante el ejercicio fiscal 2026, las personas físicas, personas morales y unidades económicas que tengan la obligación de retener el impuesto sobre erogaciones por remuneración al trabajo personal, de conformidad con el artículo 22 Bis de la Ley General de Hacienda del Estado de Yucatán, no tendrán la obligación de realizar la retención cuando subcontraten servicios especializados o de ejecución de obras especializadas, y estarán eximidas de las obligaciones señaladas en el artículo 27-E de la ley referida.
+
+Así mismo, durante el ejercicio fiscal 2026, los intermediarios, contratistas, terceros o cualquiera que sea su denominación, que presten servicios especializados o de ejecución de obras especializadas, no estarán obligados a presentar el aviso a que se refiere el artículo 22 Ter de la Ley General de Hacienda del Estado de Yucatán, ni estarán obligados a realizar el desglose en el comprobante fiscal de los conceptos por los cuales se cause el impuesto sobre erogaciones por remuneración al trabajo personal, así como tampoco a suministrar la información a que se refiere el artículo 27-F de la citada ley.
+
+**Transitorio Tercero.**
+
+Programa de estímulos
+
+Para efectos del artículo 24 de la Ley General de Hacienda del Estado de Yucatán previsto en este decreto, durante el ejercicio fiscal 2026, el Poder Ejecutivo estatal en términos del Código Fiscal del Estado de Yucatán expedirá el decreto de estímulo fiscal dirigido a las personas físicas y morales consideradas micro y pequeñas empresas que causen el Impuesto Sobre Erogaciones por Remuneración al Trabajo Personal respecto al 100% del incremento de este.
+
+**Transitorio Cuarto.**
+
+Declaración mensual definitiva
+
+Para efectos del artículo 20 de la Ley General de Hacienda del Estado de Yucatán, el plazo para presentar la declaración mensual definitiva, correspondiente al mes de diciembre de 2025, será a más tardar el 12 de enero de 2026.
+
+**Transitorio Quinto.**
+
+Presentación de información
+
+Para la presentación de la información prevista en el artículo 20-Quinquies de la Ley General de Hacienda del Estado de Yucatán, correspondiente al primer y segundo trimestre de 2026, se presentará de manera acumulada durante el mes de julio de 2026.
+
+**Transitorio Sexto.**
+
+Derogación expresa
+
+Se derogan todas aquellas disposiciones de igual o menor rango que se opongan al contenido del presente decreto.
+
+Respecto al impuesto a las Tarifas Efectivamente Cobradas por las Empresas de Redes de Transporte previsto en el Artículo 47-BC de este decreto y derivado de su inclusión en la presente ley, el Congreso del Estado de Yucatán deberá a la brevedad realizar los ajustes necesarios a la Ley de la Agencia de Transporte de Yucatán y a la Ley de Movilidad y Seguridad Vial del Estado de Yucatán para armonizarlo al contenido de este decreto.
+
+D. O. 31 DE DICIEMBRE DE 2025.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO 155/2025 POR EL QUE SE MODIFICA EL DECRETO 505/2022 POR EL QUE SE MODIFICAN LA LEY DEL NOTARIADO DEL ESTADO DE YUCATÁN, EL CÓDIGO DE FAMILIA PARA EL ESTADO DE YUCATÁN, LA LEY GENERAL DE HACIENDA DEL ESTADO DE YUCATÁN, EL CÓDIGO CIVIL DEL ESTADO DE YUCATÁN, EL CÓDIGO DE LA ADMINISTRACIÓN PÚBLICA DE YUCATÁN, LA LEY DEL CATASTRO DEL ESTADO DE YUCATÁN, LA LEY ORGÁNICA DE LA JUNTA DE AGUA POTABLE Y ALCANTARILLADO DEL ESTADO DE YUCATÁN, LA LEY DE FRACCIONAMIENTOS DEL ESTADO DE YUCATÁN, LA LEY DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL ESTADO DE YUCATÁN, LA LEY DE PARTIDOS POLÍTICOS DEL ESTADO DE YUCATÁN, LA LEY DEL INSTITUTO DE VIVIENDA DEL ESTADO DE YUCATÁN, LA LEY PARA LA DONACIÓN Y TRASPLANTES DE ÓRGANOS, TEJIDOS Y CÉLULAS EN EL ESTADO DE YUCATÁN Y LA LEY QUE CREA EL INSTITUTO DE SEGURIDAD JURÍDICA PATRIMONIAL DE YUCATÁN”.]*
+
+Entrada en vigor
+
+**Artículo primero.**
+
+Este decreto entrará en vigor el día de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
+
+Disposición derogatoria
+
+**Artículo segundo.**
+
+Se derogan todas las disposiciones legales y normativas que se opongan al contenido de este decreto.

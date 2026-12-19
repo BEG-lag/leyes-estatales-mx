@@ -1,0 +1,6279 @@
+---
+title: Ley General de Hacienda del Estado de Morelos
+abbreviation: Ley General de Hacienda de Morelos
+slug: morelos_ley_de_hacienda
+kind: ley
+jurisdiction: Morelos
+published: '2006-07-05'
+last_reform: '2026-03-02'
+articles: 246
+source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=51070&tPub=1
+publisher: Suprema Corte de Justicia de la Nación
+captured: '2026-12-09'
+---
+
+# Ley General de Hacienda del Estado de Morelos
+
+### Título PRIMERO · DISPOSICIONES GENERALES
+
+###### Artículo 1.
+
+Las disposiciones de la presente Ley son de orden público e interés general y tienen por objeto regular los ingresos de la Hacienda Pública Estatal a que se refiere el Código Fiscal para el Estado de Morelos.
+
+###### Artículo 2.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Las personas físicas o personas morales, están obligadas a contribuir para el gasto público, de conformidad con las disposiciones de la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Morelos y otros ordenamientos jurídicos aplicables.
+
+###### Artículo 3.
+
+Las contribuciones que se establecen en esta Ley, se pagarán en los términos que en cada Título o Capítulo se señalan, y en lo no previsto se aplicará el Código Fiscal para el Estado de Morelos.
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Los derechos se pagarán previamente a la prestación de los servicios públicos que proporcione el estado; con excepción de los prestados por la Dirección General de la Policía Industrial Bancaria y Auxiliar y algunas otras instituciones, que dada la naturaleza de tracto sucesivo de la prestación de sus servicios, se pagarán una vez prestado el mismo. Los demás ingresos se pagarán de conformidad con la presente ley.
+
+Los impuestos, derechos y demás ingresos que tenga derecho a percibir el Estado podrán recaudarse por sí, por los organismos de la administración pública paraestatal, sea federal o estatal, por instituciones de crédito o empresas autorizadas o concesionadas, así como a través de medios electrónicos.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+No obstante lo dispuesto en el párrafo anterior, cuando la Secretaría de Hacienda del Poder Ejecutivo Estatal haya concluido el desarrollo tecnológico integral para la recepción de pagos en línea, deberá publicar el acuerdo administrativo en que se establezcan las características y procedimientos para su utilización por parte de los contribuyentes, en cuyo caso, el pago a través de medios electrónicos será obligatorio.
+
+###### Artículo 4.
+
+La Federación, los Estados, los Municipios, los organismos o entidades del sector paraestatal, de cualquier orden de gobierno, los prestadores de los servicios públicos concesionados y las instituciones oficiales o privadas, deberán pagar las contribuciones establecidas en esta Ley, con las excepciones que en la misma se señalan.
+
+###### Artículo 5.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Los contribuyentes y los demás sujetos que se mencionan en el Título Tercero Capítulo I del Código Fiscal para el Estado de Morelos deberán dar toda clase de facilidades a las autoridades competentes para que realicen el ejercicio de las facultades de comprobación fiscal. Para tal efecto, se estará a lo dispuesto por el Código Fiscal para el Estado de Morelos.
+
+###### Artículo 5 Bis.
+
+(DEROGADO, P.O. 22 DE DICIEMBRE DE 2016)
+
+###### Artículo 6.
+
+(DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
+
+###### Artículo 6 Bis.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Para efectos de la presente Ley se entenderá por:
+
+Ley, a la Ley General de Hacienda del Estado de Morelos;
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2025*
+
+Secretaría, a la Secretaría de Administración y Finanzas del Poder Ejecutivo Estatal;
+
+Código, al Código Fiscal para el Estado de Morelos;
+
+Reglas, a las reglas de carácter general emitidas por la Secretaría;
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+Asociación en Participación, al conjunto de personas que realizan actividades empresariales con motivo de la celebración de un convenio, y siempre que las mismas, por disposición legal o del propio convenio, participen de las utilidades o de las pérdidas derivadas de dicha actividad;
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2025*
+
+Unidades económicas, a las sucesiones, los fideicomisos y las asociaciones en participación a que se refiere la Ley General de Sociedades Mercantiles, o cualquiera otra forma de asociación, aun cuando no sean reconocidas como personas jurídicas conforme otras disposiciones legales aplicables;
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2025*
+
+UMA, a la Unidad de Medida y Actualización, referencia económica diaria en pesos para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales, de las entidades federativas y de la Ciudad de México, así como en las disposiciones jurídicas que emanen de todas las anteriores, y
+
+*ADICIONADA, P.O. 22 DE DICIEMBRE DE 2025*
+
+Padrón Estatal de Contribuyentes, al Padrón de Contribuyentes del Estado.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Cuando en esta Ley se haga referencia a la Federación, al Estado y a los Municipios, se entenderán incluidos sus Organismos Públicos Descentralizados, sus Órganos Desconcentrados y los que se constituyan como Auxiliares de la Administración Pública, así como los Organismos Autónomos de cada nivel de gobierno, con las excepciones que establezca la misma Ley.
+
+###### Artículo 7.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+La Secretaría interpretará para efectos administrativos las disposiciones de esta Ley.
+
+#### Capítulo PRIMERO BIS · DEL IMPUESTO SOBRE TENENCIA O USO DE VEHÍCULOS
+
+##### Sección I · DISPOSICIONES GENERALES
+
+###### Artículo 7 BIS-1.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Para efectos de este Capítulo, se considerará como:
+
+Vehículos automotores.- A los automóviles, motocicletas, minibuses, microbuses, autobuses, ómnibus, camiones, vehículos eléctricos y tractores no agrícolas tipo quinta rueda y demás a que se refiere este capítulo;
+
+Año-Modelo.- El periodo comprendido entre el inicio de la producción de determinado tipo de vehículo y el 31 de diciembre del año calendario con que dicho fabricante designe el modelo en cuestión;
+
+Modelo.- Todas aquellas versiones de la carrocería básica con dos, tres, cuatro o cinco puertas que se deriven de una misma línea;
+
+Carrocería.- El conjunto de piezas metálicas o de plástico, que configuran externamente a un vehículo y de las que derivan los diversos modelos;
+
+Versión.- Cada una de las distintas presentaciones comerciales que tiene un modelo;
+
+Línea:
+
+Automóviles con motor de gasolina o gas de hasta cuatro cilindros;
+
+Automóviles con motor de gasolina o gas de seis o más cilindros;
+
+Automóviles de motor diésel;
+
+Camiones con motor de gasolina, gas o diésel;
+
+Tractores no agrícolas, tipo quinta rueda;
+
+Autobuses integrales;
+
+Vehículos eléctricos, y
+
+Automóviles cuyo motor combine energía proveniente de gas, gasolina o eléctrico.
+
+Comerciantes en el Ramo de Vehículos.- A las personas físicas o personas morales cuya actividad sea la importación y venta de vehículos nuevos o usados;
+
+Vehículo nuevo:
+
+El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciante en el ramo de vehículos, y
+
+El importado definitivamente al país, que corresponda al año modelo posterior al de aplicación de las disposiciones a que se refiere este Capítulo, al año modelo en que se efectúe la importación, o a los nueve años modelos inmediatos anteriores al año de la importación definitiva, y
+
+Valor Total del Vehículo.- El precio de enajenación al consumidor, del fabricante, ensamblador, distribuidor autorizado, importador, empresas comerciales con registro ante la Secretaría de Economía Federal como empresa para importar autos usados o comerciantes en el ramo de vehículos, según sea el caso, incluyendo el equipo que provenga de fábrica o el que el enajenante le adicione a solicitud del consumidor, a excepción de las contribuciones que se deban pagar con motivo de la importación, del Impuesto al Valor Agregado y de los intereses derivados de créditos otorgados por la adquisición del mismo.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+OBJETO
+
+###### Artículo 7 BIS-2.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Es objeto de este Impuesto la tenencia o uso de vehículos automotores, que se encuentren inscritos en el Registro Estatal de Vehículos y Automotores.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+SUJETO
+
+###### Artículo 7 BIS-3.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Son sujetos de este impuesto las personas físicas o personas morales propietarias, poseedoras o tenedoras de vehículos automotores a que se refiere este capítulo, que se encuentren inscritos en el Registro Estatal de Vehículos y Automotores.
+
+Las personas físicas o morales cuya actividad sea la enajenación de vehículos nuevos o importados al público, que asignen dichos vehículos a su servicio o al de sus funcionarios o empleados, deberán pagar el impuesto por el ejercicio en que hagan la asignación, en los términos previstos en este capítulo.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+RESPONSABLE SOLIDARIO
+
+###### Artículo 7 BIS-4.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Son responsables solidarios del pago de este impuesto:
+
+Quienes, sin haberse cerciorado del pago de este impuesto, adquieran por cualquier título la propiedad, tenencia o uso de vehículos objeto de este gravamen y hasta por el monto del crédito fiscal omitido y sus accesorios;
+
+Quienes reciban en consignación o comisión, para su enajenación, los vehículos objeto de este gravamen, hasta por el monto del impuesto y sus accesorios que se hubiesen dejado de pagar, y
+
+Los servidores públicos que en ejercicio de sus funciones autoricen el registro de vehículos, permisos provisionales para circulación en traslado, matrículas altas, cambio de placas, tarjetas de circulación, cambios o modificaciones de dominio, sin cerciorarse del pago de este impuesto, correspondiente a los últimos cinco años, salvo en los supuestos en que el contribuyente acredite que se encuentra liberado de la obligación que corresponda.
+
+Las autoridades competentes, solamente registrarán vehículos cuyos propietarios se encuentren domiciliados en el territorio del Estado de Morelos.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+ÉPOCA DE PAGO
+
+###### Artículo 7 BIS-5.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+El impuesto se causará anualmente y se pagará dentro de los cinco primeros meses de cada año simultáneamente con los derechos de control vehicular, salvo en el caso de vehículo cuya inscripción al Registro Estatal de Vehículos y Automotores se solicite por primera vez, supuesto en el que el impuesto deberá calcularse y enterarse al momento en el cual se solicite la inscripción o el permiso provisional para circulación en traslado.
+
+Tratándose de vehículos nuevos, este impuesto deberá enterarse en un plazo no mayor a 30 días naturales siguientes a la fecha de su adquisición.
+
+En la enajenación o importación de vehículos nuevos de año-modelo posterior al de aplicación de este Capítulo, se pagará el impuesto correspondiente al año de calendario en que se enajene o importe, según corresponda. El impuesto para dichos vehículos se determinará en el siguiente año de calendario bajo el criterio de vehículo nuevo.
+
+Cuando la enajenación o importación de vehículos nuevos o usados se efectúe después del primer mes del año de calendario, o cuando se tramite el alta en el Padrón Vehicular Estatal, matriculados en otra Entidad Federativa o por la Federación, que se realice después del primer año, se pagará el Impuesto sobre Tenencia o Uso de Vehículos, en la proporción que resulte de aplicar el factor correspondiente:
+
+Mes de Adquisición Factor aplicable al Impuesto Causado
+
+Febrero 0.92
+
+Marzo 0.83
+
+Abril 0.75
+
+Mayo 0.67
+
+Junio 0.58
+
+Julio 0.50
+
+Agosto 0.42
+
+Septiembre 0.33
+
+Octubre 0.25
+
+Noviembre 0.17
+
+Diciembre 0.08
+
+###### Artículo 7 BIS-6.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+El factor de actualización aplicable al valor de vehículo que se utiliza de base para el pago de este impuesto, será el resultado de dividir el Índice Nacional de Precios al Consumidor publicado por el Instituto Nacional de Estadística y Geografía, correspondiente al mes de noviembre del año anterior al año en que se causa el impuesto, entre el mismo índice del mes de noviembre anterior al año modelo del vehículo, excepto en el caso de vehículos nuevos, caso en que será 1.
+
+##### Sección II · DE LOS VEHÍCULOS NUEVOS
+
+###### Artículo 7 BIS-7.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Tratándose de automóviles, minibuses, microbuses, autobuses, ómnibus, camiones y tractores no agrícolas tipo quinta rueda nuevos, el impuesto se calculará como a continuación se indica:
+
+En el caso de automóviles nuevos destinados al transporte hasta de 15 pasajeros, el impuesto será el que resulte de aplicar al valor total del vehículo, la siguiente:
+
+TARIFA
+
+Límite Inferior Límite Superior Cuota Fija Tasa para aplicarse sobre el excedente de límite inferior %
+
+\$0.01 \$300,000.00 \$1,500.00 0%
+
+\$300,000.01 \$450,000.00 \$1,500.00 1.0%
+
+\$ 450,000.01 \$600,000.00 \$3,000.00 1.5%
+
+\$ 600,000.01 \$700.000.00 \$5,250.00 2.0%
+
+\$ 700,000.01 \$800,000.00 \$7,250.00 2.5%
+
+\$ 800,000.01 \$900,000.00 \$9,750.00 3.0%
+
+\$ 900,000.01 \$1,000,000.00 \$12,750.00 3.5%
+
+\$1,000,000.01 En adelante \$16,250.00 4.0%
+
+Tratándose de automóviles blindados, excepto camiones, la tarifa a que se refiere esta fracción, se aplicará sobre el valor total del vehículo, sin incluir el valor del material utilizado para el blindaje. En ningún caso, el impuesto que se tenga que pagar por dichos vehículos, será mayor al que tendrían (sic) que pagarse por la versión de mayor precio de enajenación de un automóvil sin blindaje del mismo modelo y año. Cuando no exista vehículo sin blindar que corresponda al mismo modelo, año o versión del automóvil blindado, el impuesto para este último será la cantidad que resulte de aplicar al valor total del vehículo, la tarifa establecida en esta fracción, multiplicando el resultado por el factor de 0.80, y
+
+Para vehículos nuevos destinados al transporte de más de quince pasajeros o efectos cuyo peso bruto vehicular sea menor a quince toneladas y para vehículos destinados al servicio público de transporte público con itinerario fijo y los destinados para el servicio público de transporte público sin itinerario fijo, el impuesto será la cantidad que resulte de aplicar el 0.245% al valor total del vehículo.
+
+Cuando el peso bruto vehicular sea de 15 a 35 toneladas, el impuesto se calculará multiplicando la cantidad que resulte de aplicar el 0.50% al valor total del automóvil, por el factor fiscal que resulte de dividir el peso bruto máximo vehicular expresado en toneladas, entre 30. En el caso de que el peso sea mayor de 35 toneladas se tomará como peso bruto máximo vehicular esta cantidad.
+
+Para los efectos de esta fracción, peso bruto vehicular es el peso del vehículo totalmente equipado incluyendo chasis, cabina, carrocería, unidad de arrastre con el equipo y carga útil transportable y, se entiende por vehículos destinados a transporte de más de 15 pasajeros o para el transporte de efectos, los camiones, vehículos Pick Up sin importar el peso bruto vehicular, tractores no agrícolas tipo quinta rueda, así como minibuses, microbuses y autobuses integrales, cualquiera que sea su tipo y peso bruto vehicular.
+
+Se entiende por vehículos destinados a transporte de más de 15 pasajeros o para el transporte de efectos, los camiones, vehículos pick up de carga, sin importar el peso bruto vehicular, tractores no agrícolas tipo quinta rueda, así como minibuses, microbuses y autobuses integrales, cualquiera que sea su tipo y peso bruto vehicular.
+
+###### Artículo 7 BIS-8.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Tratándose de motocicletas nuevas, el impuesto se calculará aplicando al valor total de la Motocicleta, la siguiente:
+
+TARIFA
+
+Límite Inferior Límite Superior Cuota Fija Tasa para aplicarse sobre el excedente %
+
+\$0.01 \$100,000.00 \$500.00 0%
+
+\$100,000.01 \$150,000.00 \$500.00 1.0%
+
+\$150,000.01 \$200,000.00 \$1,000.00 1.5%
+
+\$200,000.01 \$250,000.00 \$1,750.00 2.0%
+
+\$ 250,000.01 \$300,000.00 \$2,750.00 2.5%
+
+\$300,000.01 En adelante \$4,000.00 3.0%
+
+###### Artículo 7 BIS-09.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Tratándose de motocicletas eléctricas, automóviles eléctricos nuevos, así como de aquellos eléctricos nuevos que además cuenten con motor de combustión interna o con motor accionado por hidrógeno, el impuesto se pagará a la tasa de 0%.
+
+##### Sección III · DE LOS VEHÍCULOS USADOS
+
+###### Artículo 7 BIS-10.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Tratándose de vehículos usados de fabricación nacional o importados, el impuesto será el que resulte de multiplicar el importe del impuesto causado en el ejercicio fiscal inmediato anterior por el factor que corresponda conforme a los años de antigüedad del vehículo de acuerdo con la siguiente:
+
+Años de antigüedad Factor
+
+1 0.900
+
+2 0.889
+
+3 0.875
+
+4 0.857
+
+5 0.833
+
+6 0.800
+
+7 0.750
+
+8 0.667
+
+9 y siguientes 0.500
+
+El resultado obtenido conforme al párrafo anterior se actualizará de acuerdo con lo dispuesto en el artículo 7 BIS-6 de este Capítulo.
+
+En el supuesto de vehículos usados que no cuenten con antecedente de pago del Impuesto sobre Tenencia o Uso de Vehículos, se aplicará el mecanismo de cálculo del Impuesto a pagar, de conformidad con lo dispuesto en el Artículo 7 BIS-7, aplicando el factor de depreciación.
+
+Tratándose de automóviles eléctricos a que se refiere este artículo, así como aquellos eléctricos que además cuenten con motor de combustión interna o con motor accionado por hidrógeno, el impuesto se pagará a la tasa de 0%.
+
+###### Artículo 7 BIS-11.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Tratándose de automóviles de servicio particular que pasen a ser de servicio de transporte mercantil de personas en su modalidad de alquiler o taxi, de uno a quince años modelo de antigüedad, el impuesto a que se refiere este Capítulo, se calculará para el ejercicio fiscal siguiente a aquél en el que se dé este supuesto, conforme al siguiente procedimiento:
+
+El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo con el año modelo del vehículo, de conformidad con la tabla establecida en el artículo 7 BIS-12 de este capítulo, y
+
+La cantidad obtenida conforme a la fracción anterior se actualizará de conformidad con lo dispuesto en el artículo 7 BIS-6 de este Capítulo, el resultado obtenido se multiplicará por 0.245%.
+
+Para los efectos de este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda el vehículo.
+
+Tratándose de automóviles eléctricos a que se refiere este artículo, así como aquellos eléctricos que además cuenten con motor de combustión interna o con motor accionado por hidrógeno, el impuesto se pagará a la tasa de 0%.
+
+###### Artículo 7 BIS-12.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Tratándose de automóviles usados de fabricación nacional o importados, destinados al transporte de hasta 15 pasajeros, el impuesto será el que resulte de aplicar el procedimiento siguiente:
+
+El valor total del automóvil se multiplicará por el factor de depreciación, de acuerdo con el año modelo del vehículo, de conformidad con la siguiente:
+
+Años de antigüedad Factor de depreciación
+
+1 0.850
+
+2 0.725
+
+3 0.600
+
+4 0.500
+
+5 0.400
+
+6 0.300
+
+7 0.225
+
+8 0.150
+
+9 y siguientes 0.075
+
+La cantidad obtenida conforme a la fracción anterior se actualizará de conformidad con lo dispuesto en el artículo 7 BIS-6 de este Capítulo; al resultado se le aplicará la tarifa a que hace referencia el artículo 7 BIS-7.
+
+Para efectos de la depreciación y actualización a que se refiere este Artículo, los años de antigüedad se calcularán con base en el número de años transcurridos, a partir del año modelo al que corresponda el vehículo.
+
+###### Artículo 7 BIS-13.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Tratándose de motocicletas de fabricación nacional o importadas, el impuesto será el que resulte de aplicar el procedimiento siguiente:
+
+El valor total de la motocicleta se multiplicará por el factor de depreciación, de acuerdo con el año modelo de la motocicleta, de conformidad con la siguiente:
+
+TARIFA
+
+Años de antigüedad Factor de depreciación
+
+1 0.9
+
+2 0.8
+
+3 0.7
+
+4 0.6
+
+5 0.5
+
+6 0.4
+
+7 0.3
+
+8 0.2
+
+9 y siguientes 0.1
+
+A la cantidad obtenida conforme al párrafo anterior, se actualizará de conformidad con lo dispuesto en el artículo 7 BIS-6 de este Capítulo; al resultado se le aplicará la tarifa a que hace referencia el artículo 7 BIS-8 de este Capítulo.
+
+Para efectos de la depreciación a que se refiere este artículo, los años de antigüedad se calcularán con base en el número de años transcurridos a partir del año modelo al que corresponda la motocicleta.
+
+En el caso de motocicletas eléctricas, el impuesto se pagará a la tasa de 0%.
+
+##### Sección IV · DE LAS OBLIGACIONES Y EXENCIONES OBLIGACIONES
+
+###### Artículo 7 BIS-14.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Los sujetos obligados al pago del impuesto a que se refiere este Capítulo, deberán:
+
+Presentar ante la oficina recaudadora respectiva, documento original con que se acredite la propiedad o posesión de él o los vehículos objeto de este gravamen;
+
+Solicitar la inscripción del vehículo de que se trate en el Padrón Vehicular Estatal, y
+
+Presentar, a requerimiento de las autoridades fiscales, los comprobantes de los pagos de este impuesto y de los derechos por servicios de control vehicular, correspondientes a los últimos cinco ejercicios fiscales.
+
+La autoridad fiscal queda facultada para exigir cualquier otro documento en el que consten los datos a que se refiere este artículo, para cerciorarse de la base del impuesto y de la cuota que le corresponde, así como para acreditar la legal estancia de la unidad vehicular en el país.
+
+La autoridad fiscal competente, no dará trámite a ninguna solicitud de alta, expedición de placas, calcomanías, autorizaciones, permisos, cambio de propietario, ni de tarjetas de circulación, sin que previamente se haya acreditado el pago de este impuesto.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+EXENCIONES
+
+###### Artículo 7 BIS-15.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+No se pagará el impuesto por la tenencia o uso de los siguientes vehículos:
+
+Los eléctricos utilizados para el transporte público de personas;
+
+Los importados temporalmente en los términos de la legislación aduanera;
+
+Los vehículos de la Federación, Estados, Municipios y Ciudad de México y sus organismos descentralizados, que sean utilizados para la prestación de los servicios públicos de rescate, patrullas, transportes de limpia, pipas de agua, servicios funerarios, y las ambulancias dependientes de cualquiera de esas entidades o de instituciones de beneficencia autorizadas por las leyes de la materia y los destinados a los cuerpos de bomberos;
+
+Los automóviles al servicio de misiones Diplomáticas y Consulares de carrera extranjeras y de sus agentes diplomáticos y consulares de carrera, excluyendo a los cónsules generales honorarios, cónsules y vicecónsules honorarios, siempre que sea exclusivamente para uso oficial y exista reciprocidad;
+
+Los que tengan para su venta los fabricantes, las plantas ensambladoras, sus distribuidores y los comerciantes en el ramo de vehículos, siempre que carezcan de placas de circulación;
+
+Los propietarios de vehículos que soliciten la inscripción del vehículo automotor de que se trate en el padrón estatal vehicular dentro de los 30 días naturales siguientes de su adquisición, y
+
+Los propietarios de vehículos que se encuentren inscritos en el padrón estatal vehicular que realicen el pago de los derechos de control vehicular por refrendo anual en términos del artículo 84, fracción II de esta Ley.
+
+Cuando por cualquier motivo un vehículo deje de estar comprendido en los supuestos a que se refieren las fracciones anteriores, el tenedor o usuario de este deberá pagar el impuesto correspondiente dentro de los 30 días naturales siguientes a aquel en que tenga lugar el hecho de que se trate.
+
+Los tenedores o usuarios de los vehículos a que se refiere este Artículo deberán comprobar ante la Secretaría, con la documentación correspondiente, que se encuentran comprendidos en alguno de los supuestos señalados.
+
+### Título SEGUNDO · DE LOS IMPUESTOS
+
+#### Capítulo PRIMERO · DEL IMPUESTO SOBRE TENENCIA O USO DE VEHÍCULOS OBJETO
+
+###### Artículo 8.
+
+(DEROGADO, P.O. 12 DE OCTUBRE DE 2011)
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+SUJETO
+
+###### Artículo 9.
+
+(DEROGADO, P.O. 12 DE OCTUBRE DE 2011)
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+###### Artículo 10.
+
+(DEROGADO, P.O. 12 DE OCTUBRE DE 2011)
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+BASE Y TASA
+
+###### Artículo 11.
+
+(DEROGADO, P.O. 12 DE OCTUBRE DE 2011)
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+PAGO
+
+###### Artículo 12.
+
+(DEROGADO, P.O. 12 DE OCTUBRE DE 2011)
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+OBLIGACIONES
+
+###### Artículo 13.
+
+(DEROGADO, P.O. 12 DE OCTUBRE DE 2011)
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+###### Artículo 14.
+
+(DEROGADO, P.O. 12 DE OCTUBRE DE 2011)
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+###### Artículo 15.
+
+(DEROGADO, P.O. 12 DE OCTUBRE DE 2011)
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+#### Capítulo SEGUNDO · DEL IMPUESTO SOBRE ADQUISICIÓN DE VEHÍCULOS AUTOMOTORES USADOS OBJETO
+
+###### Artículo 16.
+
+Es objeto de este impuesto la adquisición de la propiedad, por cualquier título de vehículos automotores usados.
+
+Se entiende por adquisición de vehículos automotores usados, la que derive de todo acto por el que se transmita la propiedad, incluyendo la donación, la que ocurra por causa de muerte y la aportación a toda clase de asociaciones o sociedades, con excepción de las que se realicen al constituir la copropiedad o la sociedad conyugal.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Para efectos de este artículo no se considera que existe adquisición o trasmisión de propiedad de vehículos automotores usados cuando una persona moral cambia de razón o denominación social.
+
+SUJETO
+
+###### Artículo 17.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Están obligadas al pago de este impuesto las personas físicas y las personas morales, que adquieran en el Estado de Morelos, vehículos automotores usados de producción nacional o de procedencia extranjera con legal estancia en el territorio nacional.
+
+En las permutas se considerará que se efectúan dos adquisiciones.
+
+BASE
+
+###### Artículo 18.
+
+La base gravable para efectos del cálculo de este impuesto, será determinada conforme a las siguientes reglas:
+
+Tratándose de vehículos automotores usados cuyos modelos sean del año en curso, se considerará el valor consignado en la factura original expedida por el fabricante o por el distribuidor, reduciéndose en un 15% por demérito del valor del vehículo;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Tratándose de vehículos automotores usados cuyos modelos sean anteriores al año en curso, se considerará el valor de la operación fijado por los contratantes salvo que éste fuera notoriamente inferior al valor comercial del vehículo, en cuyo caso, la base gravable se determinará tomando como referencia el valor a la compra que para vehículos usados establezca la Guía Oficial de Información en la República Mexicana para Comerciantes y Aseguradores de Automóviles, Vehículos Comerciales y Motocicletas (Guía EBC); y
+
+A falta de precio de operación o en tratándose de donaciones o adquisiciones ocurridas por causa de muerte, se determinará la base tomando como referencia el valor a la compra que para vehículos usados establezca la referida Guía EBC al momento de efectuarse la operación.
+
+TASA
+
+###### Artículo 19.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2015*
+
+El impuesto sobre adquisición de vehículos automotores usados, se calculará aplicando la tasa del 1.25% a la base gravable y deberá pagarse dentro de los treinta días hábiles siguientes a la fecha de adquisición del vehículo, junto con los derechos por servicios de control vehicular relativos al cambio de propietario.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Las oficinas recaudadoras al determinar y recaudar este impuesto, expedirán el recibo oficial correspondiente.
+
+Para los efectos de este impuesto, se considera domicilio fiscal el manifestado ante las autoridades responsables de la prestación de los servicios de control vehicular.
+
+###### Artículo 20.
+
+Son responsables solidarios del pago de este impuesto:
+
+Quienes enajenen el vehículo usado, hasta por el monto del impuesto que se hubiese dejado de pagar; y
+
+Los servidores públicos que, en el ejercicio de sus funciones, autoricen el cambio de propietario sin haberse cerciorado del pago de este impuesto
+
+EXENCIONES
+
+###### Artículo 21.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Están exentas del pago de este impuesto:
+
+Las adquisiciones que realicen las empresas establecidas, cuya actividad preponderante sea la compraventa de vehículos objeto de este gravamen, cuando se encuentren al corriente en el pago del Impuesto al Valor Agregado, y
+
+Las adquisiciones de vehículos objeto de este gravamen que realicen la Federación, el Estado y los Municipios que sean utilizados para los fines propios de su actividad.
+
+###### Artículo 22.
+
+Los vehículos automotores usados adquiridos quedan afectos preferentemente al pago del impuesto a que se refiere este Capítulo.
+
+Las dependencias oficiales competentes y sus delegaciones, no tramitarán ninguna solicitud de alta, baja o traspaso de vehículos por los cuales no se hubiese pagado el impuesto en los términos establecidos en este Capítulo.
+
+#### Capítulo TERCERO · DEL IMPUESTO SOBRE LA PRESTACIÓN DE SERVICIOS DE HOSPEDAJE OBJETO
+
+###### Artículo 23.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Es objeto de este impuesto el pago por los servicios de hospedaje, siempre que los bienes materia de los servicios se encuentren en el territorio del estado de Morelos.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Para los efectos de este impuesto se considera servicios de hospedaje la prestación de alojamiento o albergue temporal de personas, mediante el pago de un precio determinado o contraprestación; dentro de los que quedan comprendidos los servicios prestados por:
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Hoteles;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Moteles;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Hosterías;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Posadas;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Mesones;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Casas de huéspedes;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Suites;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Villas;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Bungalows;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Cabañas;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Campamentos;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Paraderos de casas rodantes;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Tiempo compartido o multipropiedad;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Casas y departamentos amueblados, y
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Cualquier otro establecimiento destinado a dar hospedaje o albergue.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Se entiende prestado el servicio de hospedaje cuando el mismo se lleve a cabo total o parcialmente, dentro del territorio del Estado, independientemente del lugar donde se acuerde o realice el pago por dichos servicios.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+No se consideran servicios de hospedaje el alojamiento o albergue que se preste en hospitales, asilos para ancianos y cualquier otro centro de asistencia social, en los términos del registro de su objeto social que se expida por la autoridad correspondiente.
+
+SUJETO
+
+###### Artículo 24.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE FEBRERO DE 2023*
+
+Son sujetos del Impuesto las personas físicas y las personas morales que hagan las erogaciones objeto del gravamen a que se refiere el artículo 23 de esta Ley, de manera permanente o temporal, directamente a los prestadores de los servicios de hospedaje o a través de promotores, operadores turísticos, intermediarios, facilitadores o representantes de la prestación de dichos servicios o como se les designe, inclusive aquellos que presten sus servicios a través de plataformas digitales, aplicaciones o cualquier medio electrónico, aun cuando estos tengan su domicilio fiscal en lugar distinto de la prestación del servicio e independientemente de la duración del mismo.
+
+*REFORMADO, P.O. 16 DE JULIO DE 2017*
+
+Quienes reciban a cambio de la prestación de los servicios de hospedaje una contraprestación en dinero o especie, trasladarán de manera expresa y por separado el impuesto correspondiente a las personas a quienes se presten los servicios de hospedaje.
+
+*REFORMADO, P.O. 1 DE FEBRERO DE 2023*
+
+En los supuestos en que una persona física o moral en su carácter de promotor, operador turístico, intermediario, facilitador o representante de la prestación de los servicios de hospedaje, inclusive aquellos que presten sus servicios a través de plataformas digitales, aplicaciones o cualquier medio electrónico, intervenga en el cobro de las contraprestaciones por dichos servicios, en el caso de que a través de ella el sujeto obligado realice el pago del impuesto a que se refiere este capítulo, tendrá el carácter de retenedor.
+
+*REFORMADO, P.O. 16 DE JULIO DE 2017*
+
+Son responsables solidarios de este impuesto los retenedores del mismo, así como los administradores, encargados o cualquiera otra denominación que se utilice, para aquellas personas que se encarguen de otorgar el acceso o acondicionen para su uso, el lugar en que se prestan los servicios de hospedaje a que se refiere este Capítulo.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Las personas físicas o morales mexicanas, extranjeras, que operan, intermedian o administran una Plataforma Tecnológica y los intermediarios, en su calidad de gestores o administradores, serán obligados solidarios de los anfitriones respecto al pago del Impuesto sobre Hospedaje y por aquellas sanciones relacionadas a los servicios de Estancia Turística Eventual que los anfitriones hayan proporcionado o contratado a través de dicha Plataforma Tecnológica. Las personas físicas o morales que operan intermedian o administran Plataformas Tecnológicas quedarán exentas de dicha responsabilidad cuando acrediten que el Anfitrión o intermediario actuó de mala fe o hizo mal uso de la Plataforma Tecnológica.
+
+###### Artículo 25.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE FEBRERO DE 2023*
+
+El impuesto a que se refiere este Capítulo se causará y se retendrá en el momento que se perciba el pago de los servicios de hospedaje, independientemente del lugar o medio electrónico donde se acuerde, contrate o realice el pago o contra prestación por dichos servicios y se trasladará a las personas a quienes se preste servicios de hospedaje.
+
+*REFORMADO, P.O. 2 DE ENERO DE 2019*
+
+Para el Fideicomiso Público Turismo Morelos, se destinará una cantidad equivalente al 100% de los recursos que genere el Impuesto sobre la Prestación de Servicios de Hospedaje, en cualquiera de sus modalidades, que se aplicará en gastos de promoción turística en general, así como en los servicios prestados para la recuperación del impuesto a que se refiere este Capítulo.
+
+*REFORMADO, P.O. 2 DE ENERO DE 2019*
+
+Lo anterior, en el entendido que dentro del concepto de promoción en general se engloba: espectaculares, medios de comunicación tales como periódico, televisión, radio, entre otros; campañas de internet, realización de páginas de internet, centro de reservaciones, pago de stands, incluyendo asistencia y viáticos de ferias, eventos, asambleas, congresos y seminarios, impresión de folletería, revistas especializadas, artículos promocionales, producción de video y banco de imágenes, así como una partida destinada a relaciones públicas.
+
+*REFORMADO, P.O. 2 DE ENERO DE 2019*
+
+El Comité Técnico del Fideicomiso Público Turismo Morelos se conformará por un Presidente que será el Gobernador del Estado, quien tendrá voto de calidad, cuatro representantes más designados por el Titular del Poder Ejecutivo; cinco miembros del sector privado, que serán: un representante del sector de grupos y convenciones; un representante del sector turístico de alta calidad, un representante del sector turístico de ocio, un representante del sector hotelero; y un representante del sector de los balnearios y parques acuáticos.
+
+*REFORMADO, P.O. 2 DE ENERO DE 2019*
+
+La Secretaría enterará bimestralmente al Fideicomiso la cantidad equivalente al 100% de los recursos recaudados durante el período, en el que estarán ya incluidos los recursos económicos que el Gobierno del Estado le destina o transfiera a más tardar el día veintisiete de los meses de marzo, mayo, julio, septiembre, noviembre y enero del siguiente ejercicio fiscal.
+
+*REFORMADO, P.O. 2 DE ENERO DE 2019*
+
+A las reuniones del Comité Técnico del Fideicomiso asistirán como invitados permanentes los representantes de la Secretaría de la Contraloría, de la Secretaría de Gobierno y de la Consejería Jurídica con voz pero sin voto.
+
+*REFORMADO, P.O. 2 DE ENERO DE 2019*
+
+Adicionalmente, el Gobierno del Estado aportará al Fideicomiso Turismo Morelos, sólo para efectos de referencia, un monto equivalente al 50% de la recaudación que se haya obtenido por este impuesto, para lograr su objeto.
+
+*REFORMADA SU DENOMINACIÓN, P.O. 8 DE DICIEMBRE DE 2015*
+
+BASE Y TASA
+
+###### Artículo 26.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+La base gravable de este impuesto será el monto total de las erogaciones por concepto de la prestación de los servicios de hospedaje, incluyendo depósitos o anticipos.
+
+Cuando la prestación de servicios de hospedaje incluya accesorios, tales como transportación, alimentos, uso de instalaciones u otros similares y no desglosen y comprueben con la documentación correspondiente la prestación de éstos, se entenderá que el valor de la contraprestación respectiva corresponde a servicios de hospedaje.
+
+Tratándose de servicios de hospedaje prestados bajo el sistema o modalidad de uso en tiempo compartido, será base del impuesto, además del costo de la membresía o certificado de titularidad, el monto de los pagos que se reciban por cuotas de mantenimiento u otras similares.
+
+Los retenedores calcularán el impuesto sobre la prestación de servicios de hospedaje aplicando la tasa del 3.75% al total del valor de las cantidades recibidas por concepto de pago o contraprestación por servicios de hospedaje.
+
+Tratándose de Plataformas Tecnológicas que ofrecen el servicio de hospedaje a que se refiere este Capítulo, deberán aplicar la tasa del 3.75% del total del valor de las cantidades cobradas.
+
+El impuesto se calculará y pagará mediante declaración que se presentará tomando en cuenta lo siguiente:
+
+El impuesto se calculará por ejercicios fiscales, presentando la declaración anual en el primer bimestre del siguiente año. Los pagos provisionales se acreditarán en la declaración anual;
+
+Deberán realizar pagos bimestrales provisionales a cuenta del impuesto anual a pagar, a más tardar el día 17 de los meses de enero, marzo, mayo, julio, septiembre y noviembre, mediante una declaración que contenga los datos relativos a los pagos objeto de este impuesto realizados en el bimestre inmediato anterior. La obligación de presentar declaración bimestral subsistirá aun cuando no hubiese cantidad a pagar, y
+
+Presentarán sus declaraciones y efectuarán el entero del impuesto en las oficinas recaudadoras, instituciones bancarias, centros autorizados o medios electrónicos autorizados por la Secretaría.
+
+OBLIGACIONES
+
+###### Artículo 27.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 1 DE FEBRERO DE 2023*
+
+Los sujetos obligados y en su caso quienes tengan el carácter de retenedor, además de cumplir con las obligaciones señaladas en este capítulo y en el Código Fiscal para el Estado de Morelos, deberán cumplir con las siguientes:
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Registrarse en el Padrón Estatal de Contribuyentes ante la Secretaría, en las oficinas que para ello autorice, dentro de los veinte días hábiles siguientes a la fecha de inicio de actividades, haciendo uso de las formas oficialmente aprobadas, con los datos que en ellas se exijan y señalando domicilio en el Estado;
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2020*
+
+Presentar los avisos y cumplir con las obligaciones que se señalan en el Capítulo II del Título Tercero del Código Fiscal para el Estado de Morelos, en los casos de cambio de nombre, denominación o razón social, clausura, fusión, escisión, liquidación o transformación de personas morales, suspensión o reanudación de actividades u obligaciones, o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en los formatos oficiales de empadronamiento, dentro de los diez días naturales siguientes a la fecha en que se realice dicho cambio;
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+Expedir facturas, señalando en las mismas, el impuesto por la prestación de servicios de hospedaje que se traslada, en forma expresa y desglosado;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Llevar y conservar los registros contables o administrativos exigidos por la ley, y
+
+Proporcionar a la autoridad fiscal del Estado, cuando así lo solicite, la contabilidad, los avisos, declaraciones, datos, documentos e informes relacionados con este impuesto, dentro de los plazos y en los lugares señalados al efecto
+
+###### Artículo 28.
+
+*REFORMADO, P.O. 1 DE FEBRERO DE 2023*
+
+La autoridad fiscal estatal estará facultada para determinar presuntivamente el impuesto por la prestación de servicios de hospedaje en los términos que señale el Código Fiscal para el Estado de Morelos.
+
+#### Capítulo CUARTO · IMPUESTO SOBRE DIVERSIONES Y ESPECTÁCULOS PÚBLICOS OBJETO
+
+###### Artículo 29.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Es objeto de este impuesto la percepción habitual o eventual de ingresos derivados de la realización de diversiones y espectáculos públicos con cuota de admisión.
+
+Para efectos de este impuesto se entiende por:
+
+Diversión pública, a la realización de eventos abiertos al público, con propósito de esparcimiento y en los cuales el asistente participa en el desarrollo de los mismos;
+
+Espectáculo público, a la realización de eventos en los que se asiste con el propósito de esparcimiento y en los cuales el asistente es el espectador;
+
+Contribuyentes habituales, a aquellas personas físicas y las personas morales que directa o indirectamente realizan más de un evento en el Ejercicio Fiscal en territorio del Estado;
+
+Contribuyentes eventuales, a aquellas personas físicas y las personas morales que realicen o exploten esporádica o accidentalmente espectáculos o diversiones públicas en el territorio del Estado;
+
+Boleto, al pase, comprobante o cualquier otro medio que permita el acceso a la diversión o espectáculo público, con costo o de cortesía;
+
+Autoridad Fiscal, a la Secretaría, y
+
+Eventos generadores: De manera enunciativa, más no limitativa, los siguientes:
+
+A. Diversión pública:
+
+1\) Bailes públicos;
+
+2\) Patinaje en pistas, y
+
+3\) Apuestas permitidas de todos los tipos;
+
+B. Espectáculo público:
+
+1\) Artísticos;
+
+2\) Conciertos musicales;
+
+3\) Taurinos;
+
+4\) De rodeos;
+
+5\) Charreadas y novilladas;
+
+6\) De carreras ecuestres;
+
+7\) Ferias y palenques;
+
+8\) Box y lucha, y
+
+9\) Deportivos;
+
+C. Cualquier otro evento de igual o similar naturaleza de los señalados en los incisos anteriores.
+
+SUJETO
+
+###### Artículo 30.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Son sujetos de este impuesto las personas físicas y las personas morales que habitual o eventualmente obtengan ingresos por la realización de las actividades gravadas en este Capítulo.
+
+###### Artículo 31.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Son responsables solidarios en el pago de este impuesto:
+
+Los propietarios o poseedores de establecimientos en los que habitual o eventualmente, por cualquier acto jurídico para la realización de diversiones y espectáculos públicos en dichos establecimientos, salvo que den aviso por escrito de la celebración del acto correspondiente a la Autoridad Fiscal a más tardar el día hábil anterior a la realización de los espectáculos o diversiones públicas;
+
+Aquellas personas físicas o personas morales que organicen, manejen, patrocinen o intervengan de manera directa o indirecta en las actividades gravadas en este Capítulo, sea cual fuera el nombre y función con el que lo hagan, y
+
+Los servidores públicos que tengan a su cargo el otorgamiento de permisos o licencias para la celebración de diversiones o espectáculos públicos, si no expiden el informe a que se refiere el artículo 36 BIS-4 de esta Ley.
+
+BASE Y TASA
+
+###### Artículo 32.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Es base del impuesto el monto total de los ingresos obtenidos con motivo de la venta de boletos para la asistencia a los espectáculos o diversiones a que se refiere el presente Capítulo.
+
+No se considera ingreso gravable el valor de los boletos de cortesía, de los pases y de los actos que permitan el acceso a la diversión o espectáculo público en forma gratuita, siempre que estos no excedan del 5% del importe total de la venta de boletos que se consideren ingresos gravables, en términos del primer párrafo de este artículo, por cada evento.
+
+###### Artículo 32 Bis.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+El Impuesto sobre Diversiones y Espectáculos Públicos se determinará aplicando a la base la tasa del 7.5%.
+
+PAGO
+
+###### Artículo 33.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+El pago de este impuesto deberá realizarse ante la Autoridad Fiscal o ante las instituciones bancarias, centros autorizados o medios electrónicos autorizados por la Secretaría, dentro de los siguientes plazos:
+
+Por conducto del interventor fiscal que designe la Autoridad Fiscal, al concluir la venta de boletos o el acceso al evento, conforme a la determinación del impuesto a pagar, y
+
+Cuando a la conclusión de la venta de boletos o del acceso al evento, ya fuera habitual o eventual, no hubiera concurrido interventor fiscal designado por la autoridad fiscal, el contribuyente presentará declaración con autodeterminación del impuesto, al siguiente día hábil, pudiendo pagar en la oficina recaudadora, instituciones bancarias, centros autorizados o medios electrónicos autorizados por la Secretaría.
+
+La Secretaría podrá designar interventores fiscales para determinar, liquidar y recaudar el monto del impuesto a pagar, el mismo día durante el evento o previamente a su realización; quienes deberán levantar acta circunstanciada del inicio de intervención, desarrollo y cierre, recaudar el impuesto y entregar a los contribuyentes recibo oficial provisional por la cantidad efectivamente recaudada, mismo que el contribuyente deberá canjear por el comprobante fiscal digital correspondiente, en las oficinas de la Secretaría.
+
+###### Artículo 34.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los Municipios participarán de los ingresos que se generen por este impuesto hasta en el setenta y cinco por ciento de la recaudación que se obtenga en cada municipio por evento, derivado de aplicar el veinticinco por ciento a la cantidad que se recaude en cada evento y, hasta el cincuenta por ciento adicional de la misma recaudación, como incentivo económico en favor de los Municipios.
+
+El incentivo económico se generará de los convenios que los Municipios celebren con la Secretaría, cuando aquellos opten por participar en el intercambio de información para la recaudación del impuesto a que se refiere este Capítulo.
+
+La Secretaría enterará bimestralmente a los municipios que corresponda, los recursos recaudados durante el período, a más tardar el día veintisiete de los meses de marzo, mayo, julio, septiembre, noviembre y enero del siguiente ejercicio, debiendo publicar semestralmente el monto que por concepto de estos ingresos participables le correspondió a cada Municipio.
+
+###### Artículo 35.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+La Autoridad Fiscal estará facultada para determinar presuntivamente el Impuesto sobre Diversiones y Espectáculos Públicos en los términos que señale el Código.
+
+EXENCIONES
+
+###### Artículo 36.
+
+*REFORMADO PRIMER PÁRRAFO [N. DE E. REPUBLICADO], P.O. 8 DE DICIEMBRE DE 2015*
+
+Estarán exentos del pago de este impuesto:
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+La Federación, el Estado y los Municipios, con excepción de aquellos eventos que no correspondan a sus funciones de derecho público;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Las instituciones y asociaciones de beneficencia pública legalmente constituidas que acrediten en términos de las disposiciones fiscales que los fondos que se recauden serán destinados a actividades de beneficencia;
+
+*REFORMADA, P.O. 8 DE DICIEMBRE DE 2015*
+
+Los partidos políticos con registro, cuando los eventos que se realicen sean con el objeto de allegarse de recursos para el cumplimiento de sus fines, y los ingresos obtenidos se reporten en los informes financieros, y
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los espectáculos que se realicen en restaurantes, centros nocturnos, cabarets, discotecas, bares, salones de fiesta o baile y cines, que estén gravados por el Impuesto al Valor Agregado y no se cobren cantidades adicionales por los eventos objeto de este impuesto.
+
+###### Artículo 36 Bis-1.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los contribuyentes habituales tendrán las siguientes obligaciones:
+
+Registrarse en el Padrón Estatal de Contribuyentes a más tardar quince días antes al que vayan a dar principio las actividades gravadas;
+
+Presentar los avisos de cambio de domicilio o suspensión de actividades, ante la autoridad fiscal, dentro de los tres días siguientes a la fecha en que ocurran tales hechos o circunstancias;
+
+Dar aviso por escrito a la autoridad fiscal de los permisos o autorizaciones que les otorguen las autoridades competentes para la realización de espectáculos o diversiones públicas, a más tardar el día anterior a su realización;
+
+Amparar la cuota de admisión con boleto. Dicho comprobante debe contener pre impreso como mínimo los siguientes datos: folio, el nombre o denominación social del contribuyente, espectáculo o diversión de que se trate, precio, fecha e indicarse cuando sea boleto de cortesía;
+
+Conservar los talonarios de boletos, en los términos que se establecen en el Código;
+
+Notificar por escrito a la Autoridad Fiscal de cualquier cambio en los precios fijados para los boletos de entrada o en los programas que correspondan a cada función de la diversión o espectáculo público, a más tardar el mismo día de la celebración de dichos eventos, pero antes de que se lleven a cabo los mismos;
+
+Permitir en los eventos la presencia de los interventores fiscales que hayan sido designados por la autoridad fiscal, quienes darán cuenta de los ingresos obtenidos por la venta de boletos pudiendo éstos recaudar y expedir el recibo oficial provisional al final del evento, el cual será canjeado por el Comprobante Fiscal Digital correspondiente, dentro de los siguientes tres días hábiles, para ello el contribuyente deberá suscribir la declaración definitiva;
+
+Cuando no se presente el interventor fiscal, presentar la declaración correspondiente mediante autodeterminación del impuesto a pagar respecto a cada evento a más tardar el día diecisiete del mes siguiente a la realización del evento, y
+
+Exhibir ante la Autoridad Fiscal los libros, registros y documentos relacionados con el o los eventos, cuando ésta así se lo requiera, mediante el ejercicio de facultades de comprobación.
+
+###### Artículo 36 Bis-2.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los contribuyentes eventuales deberán cumplir con las siguientes obligaciones:
+
+Constituir garantía del interés fiscal, en alguna de las formas previstas en el Código ante la Autoridad Fiscal, previamente a la realización del evento o eventos, por un monto equivalente al veinticinco por ciento del costo total de los boletos emitidos;
+
+En los casos que no hubiere concurrido interventor fiscal, deberá presentar declaración de pago mediante autodeterminación del impuesto a pagar respecto del evento;
+
+Exhibir ante la Autoridad Fiscal los libros, registros y documentos relacionados con los eventos, cuando ésta así se lo requiera;
+
+Presentar aviso por escrito ante la Autoridad Fiscal en los siguientes casos:
+
+De las autorizaciones o permisos que les sean otorgados por las autoridades competentes para la realización de diversiones o espectáculos públicos que indique el inicio o el periodo durante el que se realizará la diversión o el espectáculo, a más tardar el día anterior al que éstos inicien;
+
+En los casos de suspensión temporal o definitiva de la diversión o espectáculo público, a más tardar el día del evento, pero antes de la hora que se tenía programado, y sólo en caso de suspensión definitiva se podrá cancelar parcial o totalmente la garantía otorgada, según corresponda;
+
+Cuando se amplíe el período en que se realizarán los espectáculos o diversiones públicas, a más tardar el último día que comprenda el aviso cuya vigencia se vaya a ampliar, en cuyo caso se deberá ampliar la garantía otorgada, y
+
+Respecto de cualquier cambio en los precios fijados para los boletos de entrada o en los programas que corresponden a cada función de la diversión o espectáculo público, a más tardar el mismo día de la celebración de dichos eventos, pero antes de que se lleven a cabo los mismos, en cuyo caso se deberá ajustar la garantía en la proporción que corresponda;
+
+Entregar por cada cuota de admisión un boleto de entrada. Dicho boleto debe contener pre impreso como mínimo los siguientes datos: folio, el nombre o denominación social del contribuyente, espectáculo o diversión de que se trate, precio, fecha e indicarse cuando sea boleto de cortesía;
+
+Permitir en los eventos la presencia de los interventores fiscales que hayan sido designados por la Autoridad Fiscal, quienes darán cuenta de los ingresos obtenidos, debiendo éstos recaudar el impuesto correspondiente y expedir el recibo oficial provisional al final del evento, el cual deberá ser canjeado por el Comprobante Fiscal Digital correspondiente, dentro de los siguientes tres días hábiles, para ello el contribuyente deberá presentar la declaración correspondiente, la cual tendrá carácter de definitiva.
+
+###### Artículo 36 Bis-3.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Cuando no se cumplan las obligaciones previstas en esta Ley, la Autoridad Fiscal, mediante mandamiento escrito podrá suspender el evento, solicitando en su caso el auxilio de la fuerza pública.
+
+###### Artículo 36 Bis-4.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los funcionarios encargados de dar permiso o licencia para la celebración de cualquier diversión o espectáculo público deberán informar a la autoridad fiscal de las autorizaciones que otorguen a más tardar el día hábil anterior al de la realización de los eventos generadores del impuesto; en los términos de los Convenios de Colaboración que al efecto celebre la Secretaría con los Municipios.
+
+###### Artículo 36 Bis-5.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Este impuesto en ningún caso deberá ser trasladado al adquirente del boleto.
+
+#### Capítulo QUINTO · DEL IMPUESTO SOBRE DIVERSIONES
+
+###### Artículo 37.
+
+(DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
+
+###### Artículo 38.
+
+(DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
+
+###### Artículo 39.
+
+(DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
+
+###### Artículo 40.
+
+(DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
+
+###### Artículo 41.
+
+(DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
+
+EXENCIONES
+
+###### Artículo 42.
+
+(DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
+
+#### Capítulo SEXTO · DEL IMPUESTO SOBRE LOS SERVICIOS DE PARQUES ACUÁTICOS Y BALNEARIOS. OBJETO
+
+###### Artículo 43.
+
+Es objeto de este impuesto el pago por los servicios de parques acuáticos, balnearios y demás establecimientos de recreación con acceso a deportes acuáticos, siempre que los servicios se presten dentro del territorio del Estado de Morelos, independientemente del lugar en donde se realice el pago del boletaje.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Para los efectos de este impuesto se considera servicio de parques acuáticos y balnearios, la utilización de las instalaciones y servicios con los que cuenta un parque acuático, balneario y demás establecimientos de recreación con acceso a deportes acuáticos, mediante el pago de un precio determinado o contraprestación.
+
+SUJETO
+
+###### Artículo 44.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Son sujetos del impuesto las personas físicas y las personas morales que reciban los servicios a que se refiere el artículo precedente, aun cuando tengan su domicilio fiscal en lugar distinto de la prestación del servicio.
+
+Las personas físicas y las personas morales, que presten los servicios de parques acuáticos, balnearios y demás establecimientos de recreación con acceso a deportes acuáticos, tendrán el carácter de retenedores respecto a este impuesto.
+
+TASA
+
+###### Artículo 45.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Los retenedores calcularán el impuesto sobre los servicios de parques acuáticos y balnearios, aplicando la tasa del 2.5% utilizando como base la cantidad que se reciba por cada boleto efectivamente pagado por concepto de servicios de parques acuáticos y balnearios y deberán pagarlo mediante declaración que se presentará tomando en cuenta lo siguiente:
+
+(DEROGADA, P.O. 20 DE DICIEMBRE DE 2013)
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los retenedores deberán realizar pagos bimestrales definitivos, a más tardar el día diecisiete de los meses de marzo, mayo, julio, septiembre, noviembre y enero del ejercicio siguiente, mediante una declaración que contenga los datos relativos a los pagos objeto de este impuesto, realizados en el bimestre inmediato anterior. La obligación de presentar declaración bimestral subsistirá aun cuando no hubiese cantidad a pagar, y
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los retenedores presentarán sus declaraciones y efectuarán el entero del impuesto en las oficinas recaudadoras, instituciones bancarias, centros autorizados o medios electrónicos autorizados por la Secretaría.
+
+OBLIGACIONES
+
+###### Artículo 46.
+
+Los retenedores serán responsables solidarios de este impuesto, quienes además de cumplir con las obligaciones señaladas en el Código Fiscal para el Estado de Morelos, deberán cumplir con las siguientes:
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Registrarse en el Padrón Estatal de Contribuyentes ante la Secretaría o en las oficinas que para ello autorice, dentro de los veinte días siguientes a la fecha de iniciación de actividades, haciendo uso de las formas oficialmente aprobadas, con los datos que en ellas se exijan y señalando domicilio en el Estado;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Presentar los avisos y cumplir con las obligaciones que se señalan en el Código, en los casos de cambio de nombre, denominación o razón social, clausura, fusión, escisión, liquidación o transformación de personas morales, suspensión o reanudación de actividades u obligaciones, o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en los formatos oficiales de Registro al Padrón Estatal de Contribuyentes, dentro de los diez días siguientes a la fecha en que se realice dicho cambio;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Expedir comprobantes fiscales, señalando en los mismos, el impuesto retenido a que se refiere este Capítulo a quien reciba los servicios a que se refiere este capítulo;
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Llevar y conservar los registros contables exigidos por la ley de la materia, y
+
+Proporcionar a la autoridad fiscal del Estado, cuando así lo solicite, la contabilidad, los avisos, declaraciones, datos, documentos e informes relacionados con este impuesto, dentro de los plazos y en los lugares señalados al efecto.
+
+###### Artículo 47.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+La Autoridad Fiscal estará facultada para determinar presuntivamente el impuesto por la prestación de servicios de parques acuáticos, balnearios y demás establecimientos de recreación con acceso a deportes acuáticos, en los términos que señale el Código.
+
+###### Artículo 48.
+
+*ADICIONADO, P.O. 2 DE ENERO DE 2019*
+
+Una cantidad equivalente al 100% de los recursos que se recauden por el impuesto sobre los servicios de parques acuáticos y balnearios y demás establecimientos de recreación con acceso a deportes acuáticos, será aplicada para la promoción turística en general, misma que abarcará los segmentos de grupos y convenciones; el turismo de ocio; el turismo de alta calidad; la promoción y difusión institucional; para los gastos administrativos y de operatividad del Fideicomiso Público Turismo Morelos, se podrá destinar hasta el 6% del monto total destinado para la promoción turística en general.
+
+Lo anterior, en el entendido que dentro del concepto de promoción en general se engloba: espectaculares, medios de comunicación tales como periódico, televisión, radio, entre otros; campañas de internet, realización de páginas de internet, centro de reservaciones, pago de stands, incluyendo asistencia y viáticos de ferias, eventos, asambleas, congresos y seminarios, impresión de folletería, revistas especializadas, artículos promocionales, producción de video y banco de imágenes, así como una partida destinada a relaciones públicas.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+
+La Secretaría enterará bimestralmente al Fideicomiso Público, una cantidad equivalente al 100% de los recursos recaudados durante el periodo, en que estarán ya incluidos los recursos económicos que el Gobierno del Estado le destina o transfiera a más tardar el día veintisiete de los meses de marzo, mayo, julio, septiembre, noviembre y enero del ejercicio siguiente.
+
+#### Capítulo SÉPTIMO · DEL IMPUESTO SOBRE LOTERÍAS, RIFAS, SORTEOS, JUEGOS PERMITIDOS CON APUESTA Y LA OBTENCIÓN DE PREMIOS EN APUESTAS PERMITIDAS OBJETO
+
+###### Artículo 49.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Es objeto de este impuesto el ingreso que obtengan las personas físicas y las personas morales, que lleven a cabo, cubran o paguen loterías, juegos permitidos con apuesta, sorteos, rifas, así como aquellos que obtengan premios en apuestas permitidas.
+
+SUJETO
+
+###### Artículo 50.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Son sujetos de este impuesto las personas físicas y las personas morales que lleven a cabo, cubran o paguen las apuestas en juegos permitidos y las que perciban los premios de loterías y apuestas autorizadas.
+
+###### Artículo 51.
+
+Tienen obligación de retener y enterar los impuestos sobre juegos permitidos con apuestas y la obtención de los premios en apuestas permitidas que se generen, las personas que reciban el pago de la apuesta y las que hagan el pago del premio obtenido.
+
+###### Artículo 52.
+
+Son responsables solidarios en el pago de estos impuestos los que organicen, manejen, patrocinen o intervengan, sea cual fuera el nombre y función con el que lo hagan, en las actividades de explotación de lotería, rifas, sorteos, juegos permitidos con apuesta y la obtención de premios en apuestas permitidas, así como los propietarios de una empresa dedicada a otro giro, cuando permitan que en su local se exploten estas actividades.
+
+BASE Y TASA
+
+###### Artículo 53.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2012*
+
+Es base del impuesto:
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Lotería, juegos permitidos en apuestas y la obtención de premios en apuestas permitidas:
+
+Sorteos o rifas:
+
+Sobre el ingreso percibido por boletaje vendido: 5%
+
+Otros juegos no especificados, sobre el ingreso percibido por el boletaje vendido: 5%
+
+Por la obtención de premios en sorteos, loterías o rifa, sobre el ingreso percibido en premios: 5%
+
+Por la obtención de premios en apuestas permitidas, sobre el monto del premio obtenido: 5%
+
+El Estado percibirá el monto que le corresponde de conformidad con lo dispuesto por la Ley del Impuesto sobre la Renta.
+
+Son responsables solidarios del pago de este impuesto, las personas físicas o morales, que promuevan u organicen peleas de gallos, respecto de la obligación de retener y enterar el impuesto que corresponda a cargo de quienes obtienen premios derivados de dichos eventos.
+
+PAGO
+
+###### Artículo 54.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los contribuyentes del impuesto fijado en el artículo anterior lo enterarán en la forma siguiente:
+
+Cuando se realicen, se cubran o se paguen loterías, juegos permitidos con apuesta, sorteos, rifas, en establecimientos fijos de manera permanente, dentro de los primeros diecisiete días del mes siguiente al en que se hubiesen percibido los ingresos objeto del gravamen, y
+
+Cuando se trate de contribuyentes eventuales:
+
+Los comprendidos en los incisos a) y c) del artículo anterior, lo cubrirán dentro de la semana posterior a los sorteos o rifas;
+
+Los comprendidos en el inciso b) del artículo anterior, lo pagarán el día de la función; y
+
+Los comprendidos en el inciso d) del artículo anterior, lo pagarán a más tardar el día hábil siguiente de aquel en que se hayan registrado las apuestas.
+
+Lo dispuesto en esta fracción no será aplicable cuando los contribuyentes a que se refiere este Capítulo, hayan celebrado convenio de pago con la Secretaría o se encuentren registrados en el Padrón Estatal de Contribuyentes con obligación del Impuesto sobre Espectáculos y Diversiones, reservándose la Secretaría la designación de interventores.
+
+###### Artículo 54 Bis.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+La Secretaría podrá designar interventores para determinar, liquidar y retener el monto del impuesto a pagar, el mismo día o en la función que corresponda; para lo cual los organizadores o representantes legales deberán prestar todas las facilidades legales para el cálculo y entero del impuesto.
+
+Los interventores designados deberán levantar acta circunstanciada del inicio de intervención, desarrollo y cierre, retener el impuesto y entregar a los contribuyentes recibo oficial provisional por la cantidad efectivamente retenida, mismo que deberá canjearse por el comprobante fiscal digital correspondiente en las oficinas de la Secretaría.
+
+###### Artículo 55.
+
+Los municipios participarán de los ingresos que se generen por este impuesto en el cincuenta por ciento de la recaudación que se obtenga en cada Municipio por evento o monto de premio obtenido.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+La Secretaría enterará bimestralmente la participación que corresponde a los Municipios de los recursos recaudados durante el período, a más tardar el día veintisiete de los meses de marzo, mayo, julio, septiembre, noviembre y enero del ejercicio siguiente, debiendo publicar trimestralmente el monto que por concepto de estos ingresos participables le correspondió a cada Municipio.
+
+OBLIGACIONES
+
+###### Artículo 56.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los explotadores de juegos permitidos con apuestas liquidables en dinero o en especie, deberán retener el o los impuestos a cargo de los sujetos que participen o cubran las apuestas, así como de los que obtengan los premios resultantes de los juegos o sorteos y enterarlos a más tardar en los plazos que establece el artículo 54 de esta Ley.
+
+###### Artículo 57.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los organizadores de sorteos, rifas, loterías, y de cualquier otro evento o juego autorizado con apuesta o premio, deberán comprobar ante la oficina recaudadora que corresponda al lugar del evento, que han cumplido con los requisitos que las leyes de la materia impongan, antes de iniciar la venta o distribución del boletaje o participaciones a los eventos o juegos.
+
+EXENCIONES
+
+###### Artículo 58.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+No causarán este impuesto los Partidos Políticos en los términos de la legislación electoral correspondiente, siempre y cuando se reporten los ingresos obtenidos en los informes financieros, respectivos.
+
+#### Capítulo SÉPTIMO BIS · DEL IMPUESTO SOBRE EROGACIONES POR REMUNERACIONES AL TRABAJO PERSONAL OBJETO
+
+###### Artículo 58 Bis-1.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Es objeto de este impuesto el pago que, en efectivo o en especie, realicen las personas físicas y las personas morales, por concepto de remuneraciones al trabajo personal prestado dentro del territorio del Estado.
+
+Quedan incluidas las personas físicas y las personas morales que sin estar domiciliadas en el Estado de Morelos, realicen erogaciones por remuneraciones al trabajo personal, prestado dentro del Estado en sucursales, bodegas, agencias y otras áreas de trabajo.
+
+Para efectos de este impuesto, se consideran erogaciones por remuneraciones al trabajo personal, las contraprestaciones ordinarias o extraordinarias, que realicen los patrones o terceros a favor de sus empleados, siendo las siguientes:
+
+Sueldos y salarios;
+
+Tiempo extraordinario de trabajo;
+
+Premios, primas, bonos, estímulos e incentivos;
+
+Compensaciones;
+
+Gratificaciones y aguinaldos;
+
+Participación patronal al fondo de ahorros;
+
+Primas de antigüedad;
+
+Pagos de Participación de los trabajadores en las utilidades;
+
+Comisiones;
+
+Pagos realizados a administradores, comisarios o miembros de los consejos directivos de vigilancia o de administración de sociedades o asociaciones;
+
+Pago de servicio de comedor y comida proporcionada a los trabajadores;
+
+Pago de vales de despensa;
+
+Pago de servicios de transporte;
+
+Pago de seguro para gastos médicos o seguro de vida;
+
+Pagos realizados a personas físicas que le presten servicios independientes en aquellos casos en los que la Ley del Impuesto sobre la Renta asimile a salarios, y
+
+Cualquier otra erogación realizada como contraprestación por concepto de servicio personal.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 27 DE DICIEMBRE DE 2006*
+
+SUJETO
+
+###### Artículo 58 Bis-2.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Son sujetos de este impuesto las personas físicas y las personas morales, obligadas a efectuar los pagos a que se refiere el artículo anterior.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Serán responsables solidarios del pago de este impuesto las personas físicas y las personas morales que contraten y reciban la prestación del trabajo personal, aun cuando el pago del salario se realice por otra persona.
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE PÁRRAFO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO
+
+*ADICIONADO POR ARTÍCULO DÉCIMO NOVENO DE LA LEY DE INGRESOS DEL GOBIERNO DEL ESTADO DE MORELOS, CORRESPONDIENTE AL EJERCICIO FISCAL DEL PRIMERO DE ENERO AL TREINTA Y UNO DE DICIEMBRE DE DOS MIL DOCE, P.O. 21 DE DICIEMBRE DE 2011*
+
+La Federación, el Estado, los Municipios, sus entidades paraestatales y los organismos descentralizados, fideicomisos y demás entidades paraestatales, así como los órganos constitucionales, deberán cubrir el impuesto a su cargo.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 27 DE DICIEMBRE DE 2006*
+
+BASE
+
+###### Artículo 58 Bis-3.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Es base del impuesto sobre erogaciones por remuneraciones al trabajo personal, el monto total de las contraprestaciones realizadas por concepto de remuneraciones al trabajo personal.
+
+El impuesto se causará en el momento que se realice el pago por remuneraciones al trabajo personal.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 27 DE DICIEMBRE DE 2006*
+
+TASA
+
+###### Artículo 58 BIS-4.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+El impuesto sobre erogaciones por remuneraciones al trabajo personal se determinará aplicando la tasa del 3.0% sobre el monto total de las erogaciones efectuadas por concepto de remuneraciones al trabajo personal.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 27 DE DICIEMBRE DE 2006*
+
+PAGO
+
+###### Artículo 58 Bis-5.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2006*
+
+El pago de este impuesto deberá efectuarse a más tardar el día 17 del mes siguiente en que se causó.
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Dicho pago se realizará en las oficinas recaudadoras que correspondan o ante las Instituciones bancarias, centros o medios electrónicos autorizados por la Secretaría, una vez generada la línea de captura correspondiente a la declaración.
+
+La obligación de presentar la declaración subsistirá aún cuando no se hayan efectuado erogaciones gravadas.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 27 DE DICIEMBRE DE 2006*
+
+EXENCIONES
+
+###### Artículo 58 Bis-6.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2006*
+
+Están exentas del pago de este impuesto:
+
+Las erogaciones que se cubran por concepto de:
+
+(DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
+
+Indemnizaciones por riesgos o enfermedades de trabajo, que se concedan de acuerdo con las leyes o contratos respectivos;
+
+Pensiones y jubilaciones en los casos de invalidez, vejez, cesantía y muerte;
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Indemnizaciones y primas por rescisión o terminación de la relación laboral, que tenga su origen en la prestación de servicios personales, incluidos los anticipos de pago por estos conceptos;
+
+Pagos por gastos funerarios;
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Gastos de representación y viáticos efectivamente erogados por cuenta del patrón y debidamente comprobados, en los mismos términos que para su deducibilidad requiere la Ley del Impuesto Sobre la Renta;
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Aportaciones al INFONAVIT, Fondos para el Retiro constituidos con arreglo a las Leyes de la materia y cuotas de seguridad social a cargo del patrón;
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Pagos a trabajadores domésticos;
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Remuneración al trabajo personal subordinado a favor de empleados mayores de 60 años de edad o personas con capacidades diferentes;
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+El ahorro, siempre que se integre por un depósito por cantidad igual del trabajador y de la empresa, así como las cantidades otorgadas por el patrón para fines sociales y sindicales;
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los premios por asistencia y puntualidad, siempre que el importe de cada uno no rebase el 10% del salario base;
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los pagos por tiempo extraordinario, cuando éste no rebase tres horas diarias ni tres veces por semana de trabajo y tampoco cuando estos servicios se pacten en forma y tiempo fijo;
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+La alimentación y habitación, cuando se otorguen con cargo al salario del trabajador,
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Las prestaciones de uniformes de trabajo o deportivos, festejos de convivios, becas para los trabajadores o sus familias.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Primas de seguros por gastos médicos o de vida, en el porcentaje que sea a cargo del salario del trabajador, y
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Las despensas en dinero o en especie, cuando su monto mensual no rebase el 30% del valor del salario mínimo al mes;
+
+Las erogaciones que efectúen:
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE INCISO, VÉASE PRIMERO TRANSITORIO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO
+
+(DEROGADO POR ARTÍCULO VIGÉSIMO DE LA LEY DE INGRESOS DEL GOBIERNO DEL ESTADO DE MORELOS, CORRESPONDIENTE AL EJERCICIO FISCAL DEL PRIMERO DE ENERO AL TREINTA Y UNO DE DICIEMBRE DE DOS MIL DOCE, P.O. 21 DE DICIEMBRE DE 2011)
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Instituciones sin fines de lucro que realicen o promuevan asistencia social para abatir el rezago en materia alimentaria de salud o de educación básica, que se encuentren registradas ante las autoridades estatales competentes del ramo y que obtengan la autorización por parte de la Secretaría;
+
+Asociaciones de trabajadores y colegios de profesionistas; y
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Empresas de nueva creación, durante los doce meses posteriores a la fecha de su creación, contados a partir de que inicien sus operaciones en el Estado de Morelos, acreditando la creación de, cuando menos, cinco empleos permanentes, así como los permisos, autorizaciones o licencias para su funcionamiento, en términos de la presente fracción.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los contribuyentes a que se refiere este inciso deberán presentar solicitud de exención durante el primer mes contado a partir de que inicien sus operaciones en el estado de Morelos.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Se aplicará lo dispuesto en el Código Fiscal para determinar los alcances del término empresa a que se refiere este artículo.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 27 DE DICIEMBRE DE 2006*
+
+OBLIGACIONES
+
+###### Artículo 58 Bis-7.
+
+*ADICIONADO, P.O. 27 DE DICIEMBRE DE 2006*
+
+Son obligaciones de los sujetos de este impuesto, además de las establecidas en la presente Ley o en cualquier otra disposición legal, las siguientes:
+
+Presentar aviso de inscripción ante la oficina de recaudación fiscal correspondiente a su domicilio fiscal, dentro del mes siguiente al día en que inicie actividades por las cuales deban efectuar los pagos objeto del impuesto;
+
+Presentar ante las mismas autoridades, dentro del plazo que señala la fracción anterior, los avisos de cambio de domicilio, nombre, razón social, traslado y reanudación o suspensión de actividades;
+
+Presentar los avisos, datos, documentos e informes que les soliciten las autoridades fiscales, en relación con este impuesto, dentro de los plazos y en los lugares señalados al efecto;
+
+Las sucursales, bodegas, agencias y otras dependencias de la matriz que se establezcan fuera del domicilio fiscal de ésta, deberán presentar su aviso de inscripción y pago por separado.
+
+En el caso de que dos o más establecimientos se encuentren ubicados en la misma localidad, uno deberá registrarse, para efectos de pago y los demás para efectos de control;
+
+Los contribuyentes que teniendo sus matrices fuera del Estado, establezcan dentro del territorio del mismo, sucursales, bodegas, agencias, oficinas y otras dependencias, cuando se encuentren gravadas por este impuesto o cuando no lo estén, deberán registrarse para efectos de pago y control;
+
+Conservar la documentación comprobatoria del pago de las remuneraciones objeto de este impuesto, y
+
+*REFORMADA, P.O. 20 DE DICIEMBRE DE 2013*
+
+Las personas físicas y las personas morales que reciban las prestaciones del trabajo personal y que no hagan las erogaciones objeto de este impuesto, deberán de presentar su aviso de inscripción para efectos de control, exhibiendo copia del contrato de prestación de servicio ante la oficina recaudadora que corresponda a su domicilio y proporcionar los datos que identifiquen a la persona física o moral que haga dichas erogaciones, así como el número total de personas que presten el trabajo.
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 27 DE DICIEMBRE DE 2006*
+
+DISPOSICIONES GENERALES
+
+###### Artículo 58 Bis-8.
+
+(DEROGADO, P.O. 8 DE DICIEMBRE DE 2015)
+
+###### Artículo 58 BIS-9.
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Una cantidad equivalente al 50% del total de los recursos que se recauden por el Impuesto sobre Erogaciones por Remuneraciones al Trabajo Personal, se destinará para la integración del Fondo de Competitividad y Promoción del Empleo; con excepción de la recaudación que derive de la federación, del estado y de los municipios, en los términos del artículo 4 de esta ley; así como los Poderes Legislativo y Judicial y organismos públicos autónomos que no se integrará al referido Fondo.
+
+El objeto del Fondo de Competitividad y Promoción del Empleo será el de destinar recursos para la ejecución de proyectos que eleven la competitividad y fomenten la generación de empleos en el estado de Morelos, lo anterior de acuerdo a los lineamientos que para tal efecto autorice la Secretaría de Hacienda y la Secretaría de Desarrollo Económico y del Trabajo.
+
+Adicionalmente, a los recursos previstos en el presente artículo, el fondo de competitividad aludido podrá, en su caso, recibir y administrar recursos financieros y materiales derivados de otras fuentes de ingresos.
+
+Excepcionalmente, cuando en el ejercicio fiscal se requiera destinar recursos financieros para la atención de daños ocasionados por contingencias o desastres naturales oficialmente declarados en términos de la normativa aplicable, que hubieren acontecido hasta en dos ejercicios anteriores al que se trate, podrá determinarse la cancelación, total o parcial, de la asignación establecida en el párrafo primero de este artículo, con el objeto exclusivo de destinarse a los fines de atención señalados.
+
+###### Artículo 58 BIS-10.
+
+*ADICIONADO, P.O. 2 DE ENERO DE 2019*
+
+Para la administración de los recursos a que se refiere el artículo anterior, se constituirá un Fideicomiso Ejecutivo. Para la aplicación y destino de los recursos del Fideicomiso, se conformará un Comité Técnico, integrado por un Presidente, que será el Titular del Poder Ejecutivo del Estado, quien tendrá voto de calidad, dos representantes más del Poder Ejecutivo y tres miembros del sector empresarial organizado. La Secretaría enterará mensualmente al Fideicomiso los recursos que le corresponden a más tardar el último día de cada mes, respecto a la recaudación del mes inmediato anterior.
+
+###### Artículo 58 Bis-11.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Los municipios participarán de los ingresos que se generen por este impuesto, en términos del artículo 58 BIS-1 al 100% de la recaudación que se obtenga y que efectivamente enteren y paguen al Estado, correspondiente al personal que les preste o desempeñe un servicio personal subordinado.
+
+La Secretaría enterará las cantidades correspondientes a los municipios, dentro de los 10 días del mes siguiente a aquél en que se haya realizado el pago de dicha contribución.
+
+La participación a la que hace referencia el primer párrafo de este artículo aplicará siempre y cuando se dé cumplimiento a la obligación. Garantizando la obligatoriedad de la Secretaría de Hacienda de regresar la contribución correspondiente en su totalidad a los municipios.
+
+#### Capítulo SÉPTIMO TER · DEL IMPUESTO SOBRE LAS DEMASÍAS CADUCAS OBJETO
+
+###### Artículo 58 Ter-1.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Es objeto de este impuesto las demasías caducas, siendo éstas los remanentes que quedan a favor del deudor prendario y que puestos a disposición de este último no son cobrados a las casas de empeño dentro del plazo establecido en el contrato de prenda, después de que éstas últimas descuentan a la cantidad de la venta de la prenda, el monto del préstamo, los intereses devengados y los gastos de almacenaje.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Para efectos de lo dispuesto en el párrafo anterior, se entenderá por gastos de almacenaje a todas aquellas erogaciones que se realicen para mantener la prenda en el estado en que se recibió del deudor prendario.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE DICIEMBRE DE 2013*
+
+SUJETO
+
+###### Artículo 58 Ter-2.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Son sujetos de este impuesto las personas físicas y las personas morales que se dediquen a efectuar préstamos de dinero al público derivados de la celebración de Contratos de Mutuo con Interés y Garantía Prendaria o asimilable a éste.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE DICIEMBRE DE 2013*
+
+BASE
+
+###### Artículo 58 Ter-3.
+
+*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Es base de este impuesto la suma total de las demasías caducas.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE DICIEMBRE DE 2013*
+
+TASA
+
+###### Artículo 58 Ter-4.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+El impuesto sobre las demasías caducas se causará y pagará aplicando a la base la tasa del 18.75%.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE DICIEMBRE DE 2013*
+
+PAGO
+
+###### Artículo 58 Ter-5.
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+El pago del impuesto sobre las demasías caducas se efectuará mediante declaración bimestral definitiva en la secretaría, instituciones bancarias, centros autorizados o medios electrónicos autorizados por la secretaría, dentro de los primeros 17 días de los meses de marzo, mayo, julio, septiembre, noviembre y enero, según corresponda al mes en que se haya producido la demasía caduca en términos de lo que establece el artículo 58 TER-1.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 20 DE DICIEMBRE DE 2013*
+
+OBLIGACIONES
+
+###### Artículo 58 Ter-6.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Son obligaciones de los sujetos:
+
+Registrarse en el Padrón de Contribuyentes del Estado ante la Secretaría, debiendo proporcionar la información relacionada con su identidad, su domicilio y en general sobre su situación fiscal;
+
+Realizar los pagos bimestrales por los periodos señalados en el artículo 58 Ter- 5 de esta Ley o, en su caso, presentar la declaración sin pago en los mismos periodos;
+
+Llevar y conservar los registros contables o administrativos exigidos por la Ley;
+
+Expedir los comprobantes que reúnan los requisitos de las disposiciones fiscales, y
+
+Presentar declaración semestral informativa, de las demasías caducas obtenidas por los meses de enero a junio, el último día hábil del mes de julio y por los meses de julio a diciembre, el último día hábil del mes de enero, de conformidad con lo siguiente:
+
+Se deberá presentar en el formato autorizado por la Secretaría;
+
+Versará sobre todas aquellas operaciones celebradas con relación a su actividad de préstamos de dinero al público derivados de la celebración de contratos de mutuo con interés y garantía prendaria o asimilable a éste;
+
+Las declaraciones informativas semestrales que presenten los contribuyentes, podrán ser modificadas conforme a lo dispuesto en el Código Fiscal para el Estado de Morelos, mediante declaraciones complementarias, para corregir los datos asentados en la declaración informativa original, y
+
+Los sujetos a que se refiere este capítulo que no hayan realizado ninguna operación en el mes que corresponda, presentarán su declaración informativa indicando que no tuvieron operaciones en ese periodo.
+
+#### Capítulo SÉPTIMO QUATER · DEL IMPUESTO A LA VENTA FINAL DE BEBIDAS CON CONTENIDO ALCOHÓLICO OBJETO
+
+###### Artículo 58 QUATER-1.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+El objeto de este impuesto es la venta final de bebidas con contenido alcohólico en envase cerrado, llevada a cabo en el territorio del Estado, excepto cerveza, agua miel y productos derivados de su fermentación en todas sus presentaciones.
+
+Se entiende por venta final la que realice cualquier persona física o moral de los bienes a los que se refiere este Artículo al último adquiriente en envase cerrado, para su consumo o posterior comercialización en envase abierto.
+
+También se considerará venta final, el faltante de inventario o el consumo propio de las bebidas objeto de este impuesto.
+
+Asimismo, se entiende como bebidas con contenido alcohólico, para efectos de este impuesto, aquellas que a la temperatura de 15° centígrados tengan una graduación alcohólica de más de 3°G.L., hasta 55°G.L., incluyendo el aguardiente y a los concentrados de bebidas alcohólicas aun cuando tengan una graduación alcohólica mayor.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+SUJETO
+
+###### Artículo 58 QUATER-2.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Son sujetos de este impuesto, las personas físicas o morales que realicen en el territorio del Estado, la venta final en envase cerrado de bebidas con contenido alcohólico, excepto, cerveza, agua miel y productos derivados de su fermentación en todas sus presentaciones.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+BASE
+
+###### Artículo 58 QUATER-3.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+La base de este impuesto es el precio percibido por la venta de las bebidas alcohólicas señaladas en el Artículo 58 QUATER-1 de este Capítulo sin incluir los impuestos al valor agregado, ni especial sobre producción y servicios.
+
+El impuesto no será acreditable contra otros impuestos locales o federales.
+
+El traslado del impuesto deberá incluirse en el precio correspondiente sin que se considere que forma parte del precio de venta al público.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+TASA
+
+###### Artículo 58 QUATER-4.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+El impuesto se determinará aplicando la tasa del 4.5% sobre el precio de la venta final de las bebidas con contenido alcohólico señaladas en el Artículo 58 QUATER-1 de este capítulo.
+
+El impuesto se causará al momento en que el enajenante reciba efectivamente las cantidades correspondientes al precio de venta final de las bebidas con contenido alcohólico.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+ÉPOCA DE PAGO
+
+###### Artículo 58 QUATER-5.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Este impuesto será retenido y enterado por el enajenante mediante declaración en la forma oficial aprobada por la Secretaría a más tardar el día 17 del mes siguiente a aquél en que se causó el impuesto.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+OBLIGACIONES
+
+###### Artículo 58 QUATER-6.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Los retenedores serán responsables solidarios de este impuesto, quienes además de cumplir con las obligaciones señaladas en el Código Fiscal para el Estado de Morelos y en las demás disposiciones fiscales, deberán cumplir las siguientes:
+
+Registrarse en el Padrón Estatal de Contribuyentes ante la Secretaría o en las oficinas que para ello autorice, dentro de los veinte días siguientes a la fecha de iniciación de actividades, haciendo uso de las formas oficialmente aprobadas, con los datos que en ellas se exijan y señalando domicilio en el Estado;
+
+Presentar los avisos y cumplir con las obligaciones que se señalan en el Código, en los casos de cambio de nombre, denominación o razón social, clausura, fusión, escisión, liquidación o transformación de personas morales, suspensión o reanudación de actividades u obligaciones, o cualquier otra circunstancia que modifique los datos aportados por el contribuyente contenidos en los formatos oficiales de Registro al Padrón Estatal de Contribuyentes, dentro de los diez días siguientes a la fecha en que se realice dicho cambio;
+
+Llevar un registro pormenorizado de las ventas a que se refiere el Artículo QUATER-1 de este capítulo, por cada establecimiento, local, agencia o sucursal en que se efectúen, identificando los montos de cada una de dichas operaciones y las cantidades que integran la base del impuesto, y
+
+Expedir comprobantes que reúnan los requisitos fiscales, sin que el impuesto establecido en este Capítulo se traslade en forma expresa y por separado.
+
+#### Capítulo SÉPTIMO QUINQUIES · DE LOS IMPUESTOS ECOLÓGICOS
+
+##### Sección I · DEL IMPUESTO POR EMISIÓN DE GASES A LA ATMÓSFERA OBJETO
+
+###### Artículo 58 QUINQUIES-1.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Son objeto de este impuesto las emisiones a la atmósfera de determinadas sustancias generadas en los procesos productivos que se desarrollen en el Estado y que afecten el territorio del mismo.
+
+Para los efectos de este impuesto, se considera emisión a la atmósfera la expulsión directa o indirecta de bióxido de carbono, metano, óxido nitroso, hidrofluoro-carbonos, perfluoro-carbonos y hexafluoruro de azufre, ya sea unitariamente o de cualquier combinación de ellos que afecten la calidad del aire, los componentes de la atmósfera y que constituyen gases de efecto invernadero que impactan en deterioro ambiental por provocar calentamiento global.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+SUJETO
+
+###### Artículo 58 QUINQUIES-2.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Son sujetos y están obligados al pago de este impuesto, las personas físicas, las personas morales y las unidades económicas residentes en el Estado o los residentes fuera del Estado, que tengan instalaciones o fuentes fijas en las que se desarrollen las actividades que determinan las emisiones a la atmósfera gravadas por este impuesto en el territorio del Estado.
+
+También quedan comprendidos como sujetos de este impuesto, la Federación, el Estado y los Municipios, los organismos descentralizados federales, estatales y municipales, las empresas de participación estatal mayoritaria de carácter federal y estatal, las empresas de participación municipal mayoritaria, los fideicomisos constituidos por dependencias y entidades de la Administración Pública Federal, por el Estado y por los municipios, así como las personas de derecho público con autonomía derivada de la Constitución Federal o del Estado.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+BASE GRAVABLE
+
+###### Artículo 58 QUINQUIES-3.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+La base de este impuesto es la cuantía de carga contaminante de las emisiones gravadas que se realicen desde la o las instalaciones o fuentes fijas expresadas en toneladas.
+
+Para la determinación de la base gravable, el contribuyente realizará mediante medición o estimación directa de las emisiones que genere y, en su caso, se tomará como referencia el último Registro de Emisiones y Transferencias de Contaminantes (RETC) de la Secretaría del Medio Ambiente y Recursos Naturales del Gobierno Federal, así como de los reportes de emisiones del Registro Estatal de Emisiones a cargo de la Secretaría encargada del Medio Ambiente a nivel estatal.
+
+Para la determinación de las toneladas emitidas, el contribuyente realizará la conversión de los gases establecidos en el artículo 58 QUINQUIES-1 de esta Ley, en bióxido de carbono (CO2), multiplicando la tonelada del tipo de gas emitido por el factor relacionado conforme a la tabla siguiente:
+
+GASES EFECTO COMPOSICIÓN EQUIVALENCIA CO2
+
+INVERNADERO MOLECULAR
+
+Bióxido de carbono CO2 1
+
+Metano CH4 23
+
+Óxido nitroso N2O 296
+
+Hidrofluoro-carbonos HFC-23 12,000
+
+HFC-125 3,400
+
+HFC-134ª 1,300
+
+HFC-152ª 120
+
+HFC-227ea 3,500
+
+HFC-236fa 9,400
+
+HFC-4310mee 1,500
+
+CF4 5,700
+
+C2F6 11,900
+
+Perfluoro-carbonos C4F10 8,600
+
+C6F14 9,000
+
+Hexafluoro de azufre SF6 22,200
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+CUOTA
+
+###### Artículo 58 QUINQUIES-4.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
+
+El impuesto a que se refiere esta Sección, se causará en el momento que los contribuyentes realicen emisiones a la atmósfera, gravadas por este impuesto que afecten el territorio del Estado, aplicando una cuota impositiva por el equivalente a 0.88 UMA por tonelada emitida de bióxido de carbono o la conversión del mismo, establecida en el artículo anterior.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Aquellos contribuyentes que participen en el Sistema de Comercio de Emisiones conforme a lo señalado en el artículo 94 de la Ley General de Cambio Climático, estarán sujetos al pago de una cuota fija anual, conforme a la siguiente tabla de referencia:
+
+LÍMITE INFERIOR LÍMITE SUPERIOR CUOTA FIJA
+
+TONELADAS DE TONELADAS DE (MXN)
+
+BIÓXIDO DE CARBONO BIÓXIDO DE CARBONO
+
+EQUIVALENTE EQUIVALENTE
+
+100,000 1,000,000 \$1,000,000
+
+1,000,001 2,000,000 \$1,500,000
+
+2,000,001 En adelante \$2,000,000
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+PAGO
+
+###### Artículo 58 QUINQUIES-5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Los contribuyentes realizarán a cuenta de este impuesto, pagos definitivos trimestrales, que se presentarán a más tardar el día 17 de los meses de abril, julio, octubre y enero, mediante los formularios que para esos efectos apruebe y publique la Secretaría.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Lo anterior se establece, sin perjuicio de las multas, responsabilidades o sanciones que establezcan las disposiciones jurídicas aplicables en materia de equilibrio ecológico y protección al ambiente, u otras responsabilidades penales, civiles o administrativas y demás disposiciones que resulten aplicables por el riesgo de pérdida de vida humana, así mismo por deterioro que causa a la salud pública y el daño al ambiente.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+OBLIGACIONES
+
+###### Artículo 58 QUINQUIES-6.
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Los contribuyentes de este impuesto, estarán obligados a presentar el aviso de inscripción ante la Secretaría y llevar un Libro Registro de Emisiones Contaminantes, que estará a disposición de la Secretaría y de la Secretaría encargada del Medio Ambiente, para efectos de la gestión del mismo y como medio de control, vigilancia y seguimiento del cumplimiento de la normativa medioambiental.
+
+El Libro Registro de Emisiones Contaminantes contendrá los siguientes datos:
+
+Volumen y tipología del combustible, así como materias primas consumidas y/o producidas;
+
+Composición química básica del combustible consumido y/o producido;
+
+Cálculo de las emisiones a la atmósfera realizado en cumplimiento de lo dispuesto en la presente Ley;
+
+En su caso, datos de concentración resultantes de los monitores o mecanismos de control o de medición instalados; y
+
+Cualquier otro que se establezca mediante publicación reglamentaria por parte de la Secretaría o de la Secretaría encargada del Medio Ambiente.
+
+#### Capítulo SÉPTIMO SEXIES · DE LOS IMPUESTOS CEDULARES SOBRE LOS INGRESOS DE LAS PERSONAS FÍSICAS
+
+##### Sección I · DISPOSICIONES GENERALES
+
+###### Artículo 58 Sexies-1.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Están obligadas al pago de los impuestos cedulares establecidos en esta Ley, las personas físicas que, en territorio del Estado de Morelos, obtengan ingresos en efectivo, en bienes, en crédito, en servicios o en cualquier otro tipo, por realizar las siguientes actividades:
+
+Por el otorgamiento del uso o goce temporal de bienes inmuebles, y
+
+Por la enajenación de bienes inmuebles.
+
+También están obligadas al pago de estos impuestos, las personas físicas no residentes en el Estado, que realicen las actividades mencionadas en el territorio de la Entidad.
+
+###### Artículo 58 Sexies-2.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Los contribuyentes sujetos de los impuestos cedulares previstos en esta Ley, deberán inscribirse o actualizar sus obligaciones fiscales ante el Padrón Estatal de Contribuyentes de conformidad con su régimen de tributación ante el Registro Federal de Contribuyentes.
+
+Para efectos del párrafo anterior, la Secretaría podrá inscribir a los contribuyentes o actualizar sus obligaciones ante el Padrón Estatal de Contribuyentes, cuando por cualquier medio o información a la que tenga acceso advierta que no han presentado el aviso respectivo ante el Padrón Estatal de Contribuyentes.
+
+###### Artículo 58 Sexies-3.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Para los efectos del presente Capítulo, a falta de disposición expresa se aplicará supletoriamente, adicionalmente a la legislación fiscal del Estado, la Ley del Impuesto Sobre la Renta, siempre y cuando la disposición de dicho ordenamiento de carácter federal no contravenga esta Ley.
+
+Los contribuyentes que corresponden a una persona moral considerada como Coordinado, en términos de lo dispuesto en el Titulo II, Capítulo VII de la Ley del Impuesto Sobre la Renta, podrán, a través de este, calcular y enterar el Impuesto Cedular, así como cumplir con las obligaciones fiscales por cada uno de sus integrantes de acuerdo a lo dispuesto en el presente Capítulo.
+
+##### Sección II · DEL IMPUESTO CEDULAR POR EL OTORGAMIENTO DEL USO O GOCE TEMPORAL DE BIENES INMUEBLES OBJETO
+
+###### Artículo 58 Sexies-4.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Es objeto de este impuesto los ingresos por otorgar el uso o goce temporal de bienes inmuebles ubicados en el territorio del Estado de Morelos.
+
+Para los efectos de este impuesto se consideran ingresos por otorgar el uso o goce temporal de bienes inmuebles los siguientes:
+
+Los provenientes del arrendamiento o subarrendamiento y en general, por otorgar a título oneroso el uso o goce temporal de bienes inmuebles en cualquier otra forma, y
+
+Los rendimientos de certificados de participación inmobiliaria no amortizables.
+
+Se consideran ingresos los percibidos en efectivo, bienes, servicios y crédito. Tratándose de los ingresos en crédito se declararán y se calculará el impuesto que les corresponda hasta el mes de calendario en el que sean cobrados.
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 22 DE DICIEMBRE DE 2025*
+
+SUJETO
+
+###### Artículo 58 Sexies-5.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Están obligados al pago de este impuesto, las personas físicas que perciban ingresos por otorgar el uso o goce temporal de bienes inmuebles ubicados en el territorio del Estado de Morelos, con independencia de la Entidad Federativa en la que el contribuyente tenga su domicilio fiscal.
+
+###### Artículo 58 Sexies-6.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+En lo relativo a los ingresos y deducciones se atenderá, adicionalmente a lo previsto en esta Ley, a lo establecido en el apartado correspondiente a Disposiciones Generales y a los Capítulos III y X, ambos del Título IV y al Título VII, de la Ley del Impuesto Sobre la Renta.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 22 DE DICIEMBRE DE 2025*
+
+BASE
+
+###### Artículo 58 Sexies-7.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+La base de este impuesto considerará los mismos ingresos y las mismas deducciones que se establecen en el Capítulo III del Título IV de la Ley del Impuesto Sobre la Renta, en lo referente a los ingresos por arrendamiento y en general por otorgar el uso o goce temporal de bienes inmuebles, excepto la deducción del propio impuesto cedular a que se refiere esta Sección.
+
+La base se determinará disminuyendo de la totalidad de los ingresos las deducciones autorizadas conforme al párrafo anterior.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 22 DE DICIEMBRE DE 2025*
+
+TASA Y PAGO
+
+###### Artículo 58 Sexies-8.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Los sujetos obligados que obtengan ingresos de los señalados en esta Sección, efectuarán pagos mensuales a cuenta del impuesto del ejercicio correspondiente, a más tardar el día veinte del mes inmediato posterior a aquél al que corresponda el pago, en las oficinas recaudadoras correspondientes a la ubicación de los inmuebles, instituciones bancarias autorizadas, centros autorizados o medios electrónicos autorizados por la Secretaría.
+
+El pago provisional se determinará aplicando a la Base, es decir, a la totalidad de los ingresos obtenidos en el mes por el que se declara menos las deducciones del mismo periodo, a que se refiere el artículo anterior. Al resultado obtenido se le aplicará la tasa del 3%.
+
+Tratándose de subarrendamiento, sólo se considerará la deducción por el importe de las rentas del mes que pague el subarrendador al arrendador.
+
+Los contribuyentes deberán presentar sus declaraciones mensuales provisionales en términos de lo dispuesto en este numeral, aun cuando no exista impuesto a pagar y continuarán haciéndolo hasta en tanto no presenten los avisos que en su caso correspondan para efectos del Padrón Estatal de Contribuyentes.
+
+El impuesto del ejercicio se calculará disminuyendo a la totalidad de los ingresos obtenidos, las deducciones autorizadas correspondientes al mismo periodo. A la utilidad fiscal que se obtenga, se le aplicará la tasa prevista en el párrafo segundo del presente artículo. Contra el impuesto anual calculado en los términos de este párrafo, se podrá acreditar el importe de los pagos provisionales. La declaración anual a que se refiere este párrafo se presentará a más tardar el 03 de mayo del año siguiente.
+
+Cuando se trate de personas morales residentes en el Estado, éstas deberán retener por concepto del impuesto correspondiente, el monto que resulte de aplicar la tasa del 1.5%, sobre el monto de los pagos que les efectúen, sin deducción alguna, debiendo proporcionar a los contribuyentes constancia de la retención; dichas retenciones deberán enterarse, en su caso, conjuntamente con los pagos que se realicen conforme al Capítulo Séptimo Bis de esta Ley.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 22 DE DICIEMBRE DE 2025*
+
+OBLIGACIONES
+
+###### Artículo 58 Sexies-9.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Los sujetos obligados que obtengan ingresos de los señalados en esta Sección, además de efectuar los pagos del impuesto, tendrán las siguientes obligaciones:
+
+Solicitar su inscripción en el Padrón Estatal de Contribuyentes;
+
+Registrar ante las oficinas recaudadoras correspondientes el contrato de arrendamiento respectivo dentro de los diez días siguientes a aquel en que se hubiera celebrado;
+
+Expedir comprobantes por las contraprestaciones recibidas, mismos que deberán reunir los requisitos fiscales;
+
+Llevar los libros, registros, documentación que establezcan las leyes fiscales del Estado y sistemas de contabilidad, de conformidad con el Código;
+
+Conservar la contabilidad y los comprobantes de los asientos respectivos; así como aquellos necesarios para acreditar que se ha cumplido con las obligaciones fiscales, y
+
+Presentar declaraciones provisionales y anual.
+
+##### Sección III · DEL IMPUESTO CEDULAR POR LA ENAJENACIÓN DE BIENES INMUEBLES OBJETO
+
+###### Artículo 58 Sexies-10.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Es objeto de este impuesto los ingresos que se obtengan por la enajenación de bienes inmuebles que se ubiquen en el territorio del Estado de Morelos.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 22 DE DICIEMBRE DE 2025*
+
+SUJETO
+
+###### Artículo 58 Sexies-11.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Están obligados al pago de este impuesto, las personas físicas que perciban ingresos por la enajenación de bienes inmuebles que se ubiquen en el territorio del Estado de Morelos, con independencia de la Entidad Federativa en la que el contribuyente tenga su domicilio fiscal o se realice la operación.
+
+Para los efectos de este Capítulo, se consideran ingresos por enajenación de inmuebles, los que deriven de:
+
+Toda transmisión de propiedad, aún en la que el enajenante se reserve el dominio del bien enajenado o el usufructo del mismo;
+
+Las adjudicaciones, aun cuando se realicen a favor del acreedor;
+
+La aportación a una sociedad o asociación;
+
+La que se realiza a través del fideicomiso, en los siguientes casos:
+
+En el acto en el que el fideicomitente designe o se obliga a designar fideicomisario diverso de él y siempre que no tenga derecho a readquirir del fiduciario los bienes, y
+
+En el acto en el que el fideicomitente pierda el derecho a readquirir los bienes del fiduciario, si se hubiera reservado tal derecho.
+
+La cesión de los derechos que se tengan sobre los bienes afectos al fideicomiso, en cualquiera de los siguientes momentos:
+
+En el acto en el que el fideicomisario designado ceda sus derechos o dé instrucciones al fiduciario para que transmita la propiedad de los bienes a un tercero. En estos casos se considerará que el fideicomisario adquiere los bienes en el acto de su designación y que los enajena en el momento de ceder sus derechos o de dar dichas instrucciones, y
+
+En el acto en el que el fideicomitente ceda sus derechos si entre éstos se incluye el que los bienes se transmitan a su favor.
+
+La transmisión de dominio de un bien tangible o del derecho para adquirirlo que se efectúe a través de enajenación de títulos de crédito, o de la cesión de derechos que los representen.
+
+Lo dispuesto en esta fracción no es aplicable a las acciones o partes sociales.
+
+En los casos de permuta se considerará que hay dos enajenaciones.
+
+Se considerará como ingreso el monto de la contraprestación obtenida en efectivo, bienes, servicio, inclusive en crédito, con motivo de la enajenación; cuando por la naturaleza de la transmisión no haya contraprestación, se atenderá al valor comercial según avalúo practicado por corredor público titulado, institución de crédito o especialista en valuación, autorizado al efecto por las autoridades fiscales estatales.
+
+No se considerarán ingresos por enajenación, los que deriven de la transmisión de propiedad de inmuebles por causa de muerte o por donación.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 22 DE DICIEMBRE DE 2025*
+
+BASE
+
+###### Artículo 58 Sexies-12.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+La base de este impuesto considerará los mismos ingresos y las mismas deducciones que se establecen en la Sección I, de los Capítulo (sic) IV y X, del Título IV de la Ley del Impuesto sobre la Renta, en lo referente a los ingresos por la enajenación de bienes inmuebles, excepto la deducción del propio impuesto cedular a que se refiere esta Sección.
+
+La base gravable será el monto de la ganancia obtenida de la diferencia entre los ingresos por enajenación de bienes inmuebles y las deducciones autorizadas conforme al párrafo anterior.
+
+*ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 22 DE DICIEMBRE DE 2025*
+
+TASA Y PAGO
+
+###### Artículo 58 Sexies-13.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Los contribuyentes que obtengan ingresos por la enajenación de bienes inmuebles efectuarán el pago del impuesto por cada una de las operaciones que realicen, aplicando la tasa del 3% sobre la base gravable determinada de conformidad con lo dispuesto en el artículo que antecede y se enterará mediante declaración que se presentará dentro de los 15 días hábiles siguientes a la fecha de enajenación.
+
+En el caso de operaciones consignadas en escritura pública, los fedatarios, bajo su responsabilidad calcularán y retendrán el impuesto a que se refiere este (sic) Sección y lo enterarán dentro de los 15 días hábiles siguientes a la fecha en que se autorice definitivamente la escritura. Quedan relevados de la obligación de efectuar el cálculo y entero del impuesto, cuando la enajenación de inmuebles se realice por personas físicas dedicadas a actividades empresariales, debiendo observarse al efecto lo dispuesto por la Ley del Impuesto Sobre la Renta y sus disposiciones reglamentarias.
+
+###### Artículo 58 Sexies-14.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+En su caso, los contribuyentes podrán solicitar la práctica de un avalúo por corredor público titulado, institución de crédito o especialista en valuación. La Secretaría estará facultada para practicar, ordenar o tomar en cuenta, el avalúo del bien objeto de la enajenación.
+
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 22 DE DICIEMBRE DE 2025*
+
+EXENCIONES
+
+###### Artículo 58 Sexies-15.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+No se pagará el impuesto por enajenación de bienes inmuebles en los siguientes supuestos:
+
+Cuando se trate de enajenación de casa habitación conforme a los términos previstos en el artículo 93, fracción XIX, inciso a) de la Ley del Impuesto sobre la Renta, y
+
+Cuando se trate de enajenación de derechos parcelarios, conforme a los términos del artículo 93, fracción XXVIII de la Ley del Impuesto sobre la Renta.
+
+#### Capítulo OCTAVO · DEL IMPUESTO ADICIONAL OBJETO
+
+###### Artículo 59.
+
+(DEROGADO, P.O. 8 DE DICIEMBRE DE 2015)
+
+SUJETO
+
+###### Artículo 60.
+
+(DEROGADO, P.O. 8 DE DICIEMBRE DE 2015)
+
+BASE
+
+###### Artículo 61.
+
+(DEROGADO, P.O. 8 DE DICIEMBRE DE 2015)
+
+TASA
+
+###### Artículo 62.
+
+(DEROGADO, P.O. 8 DE DICIEMBRE DE 2015)
+
+###### Artículo 63.
+
+(DEROGADO, P.O. 8 DE DICIEMBRE DE 2015)
+
+###### Artículo 64.
+
+(DEROGADO, P.O. 8 DE DICIEMBRE DE 2015)
+
+### Título TERCERO · DE LAS CONTRIBUCIONES ESPECIALES
+
+#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+
+###### Artículo 65.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Las contribuciones especiales a que se refiere el presente Título, son las prestaciones a cargo de las personas físicas o personas morales que se beneficien de manera directa o indirecta por obras públicas o que reciban una mejora específica de naturaleza económica, originada por la realización de una obra pública efectuada bajo la modalidad de convenio, con aportaciones del gobierno y particulares.
+
+Por su parte, para esta acción de gobierno, el Ejecutivo dispondrá de hasta un treinta por ciento del importe del gasto público destinado a obra, que haya sido autorizado para cada sector económico, social o de servicios, en el Presupuesto de Egresos del ejercicio fiscal que corresponda. Así, previa autorización del Congreso del Estado y firmados los convenios entre las partes, los recursos serán aplicados exclusivamente para la realización de obra pública, que demande el propio sector al que originalmente fueron asignados. De acuerdo con el monto a erogar, en cada caso, se atenderá a lo dispuesto por la Ley de la materia
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+La Secretaría, por conducto de la autoridad competente, notificará a cada una de las personas físicas y las personas morales el monto que le corresponda pagar por concepto de contribuciones especiales, pudiendo ser estas aportaciones tanto en dinero, especie o servicios, de acuerdo al Convenio celebrado, señalando el plazo para el pago.
+
+Las autoridades fiscales podrán autorizar, conforme a reglas de carácter general, que las contribuciones especiales se paguen en parcialidades, tomando en consideración la situación económica de las personas obligadas a pagar la contribución de que se trate. En este caso, se convertirá en crédito fiscal, haciéndose exigible la garantía correspondiente.
+
+###### Artículo 66.
+
+Los contribuyentes que prefieran hacer el pago total de la liquidación a su cargo en una sola exhibición, tendrán derecho a un descuento del 12% sobre el monto del pago anticipado.
+
+#### Capítulo SEGUNDO · CONTRIBUCIONES ESPECIALES POR OBRAS PÚBLICAS DE BENEFICIO DIRECTO
+
+###### Artículo 67.
+
+Son sujetos de la contribución especial para obras públicas de beneficio directo, los propietarios o poseedores de los predios que se beneficien por la ejecución de obras públicas cuando sean ejecutadas por el Gobierno del Estado de Morelos, por organismos descentralizados o empresas de participación estatal, aún cuando existan aportaciones de la Federación o del sector privado o sean creadas empresas de economía mixta para la realización de las obras.
+
+###### Artículo 68.
+
+Cuando las obras a que se refiere el artículo anterior se realicen en parte con fondos estatales y parte con fondos municipales, las contribuciones a que se refiere este artículo se regirán por la presente Ley.
+
+###### Artículo 69.
+
+Las contribuciones especiales que establece este Capítulo se pagarán por la ejecución de las obras públicas siguientes:
+
+Tubería de distribución de agua potable;
+
+Drenaje sanitario;
+
+Gas;
+
+Pavimento o rehabilitación de pavimento;
+
+Guarniciones;
+
+Banquetas;
+
+Electrificación y alumbrado público; y
+
+Tomas domiciliarias de servicio de agua potable, drenaje sanitario y de gas.
+
+Para que se causen las contribuciones especiales indicadas, será necesario que los predios se encuentren en las siguientes circunstancias:
+
+Si son exteriores, tener frente a la calle donde se ejecuten las obras; y
+
+Si son interiores, tener acceso mediante servidumbres de paso a la calle en que se ejecuten las obras.
+
+Las contribuciones especiales por obras de beneficio directo se pagarán, conforme a las siguientes reglas:
+
+1\. Por metro lineal de frente, cuando se trate de las siguientes obras:
+
+Instalación de tuberías de distribución de agua potable;
+
+Instalación de tubería para drenaje sanitario;
+
+Instalación de tuberías para gas;
+
+Construcción de guarnición de concreto hidráulico; e
+
+Instalación de alumbrado público.
+
+Cuando se trate de predios ubicados en esquinas, sólo se cobrará en proporción a los metros lineales del frente mayor tratándose de las obras mencionadas en los incisos a), b), c), y e).
+
+2\. Por metros cuadrados, en función del frente o frentes de los predios beneficiados cuando se trate de las siguientes obras:
+
+Pavimento o rehabilitación de pavimentos; y
+
+Construcción o reconstrucción de banquetas y guarniciones.
+
+3\. Por unidad, cuando se trate de las siguientes obras:
+
+Tomas domiciliarias de agua;
+
+Tomas domiciliarias de drenaje sanitario; y
+
+Tomas domiciliarias de gas.
+
+El monto de las cuotas, en cada caso concreto deben pagarse, distribuyendo el costo de la obra entre los contribuyentes beneficiados y estará sujeto a las reglamentaciones respectivas.
+
+Para los efectos de este Capítulo cuando se trate de obra de pavimentación o reparación, su duración mínima será de diez años y en consecuencia, no se podrá acordar un nuevo cobro por el mismo concepto durante este plazo.
+
+#### Capítulo TERCERO · CONTRIBUCIONES ESPECIALES POR OBRAS PÚBLICAS DE BENEFICIO COLECTIVO
+
+###### Artículo 70.
+
+Son sujetos de la contribución especial por obras públicas de beneficio colectivo, los propietarios o poseedores de predios que reciban una mejora de naturaleza económica, originada en la zona de la realización de la obra, de acuerdo con las disposiciones de esta Ley.
+
+###### Artículo 71.
+
+Las obras públicas de beneficio colectivo que pueden motivar las contribuciones a que se refiere este Capítulo son:
+
+Las de construcción de carreteras estatales, caminos vecinales, puentes, túneles, irrigación, electrificación, desagüe así como estaciones de terminales;
+
+Las de ampliación, rectificación y consolidación de vasos, lechos, causes de lagos, lagunas, ríos, corrientes de agua, barrancas y zonas de derrumbe, aún cuando se efectúen en propiedad o zona federal; y
+
+III Las de apertura, prolongación, rectificación y ampliación de ejes viales, avenidas, calles, carpeta asfáltica, plazas, jardines, parques, explanadas, estadios y campos deportivos, así como las requeridas para la creación o erección de nuevos centros de población o de ciudades industriales nuevas.
+
+###### Artículo 72.
+
+Las contribuciones especiales por obra pública de beneficio colectivo se causarán por las obras nuevas a que se refiere este Capítulo, ya sean construcciones o bien ampliaciones que representen cuando menos un 10% del total de las construcciones de las obras originales, hasta por un 50% del costo total de dichas obras, correspondiendo al Gobierno del Estado cubrir la diferencia.
+
+###### Artículo 73.
+
+Para determinar la zona en la que será aplicable la contribución, se atenderá a la distancia en que se ubique el inmueble en donde se realice la obra, atendiendo a la siguiente:
+
+TABLA
+
+ZONA
+
+A Hasta 50 m.
+
+B De 51 m. Hasta 250 m.
+
+C De 251 m. Hasta 470 m
+
+D De 471 m. Hasta 780 m.
+
+E De 781 m. Hasta 1260 m.
+
+Para los efectos de este artículo, se considera que un inmueble se encuentra ubicado en una zona de realización de la obra de beneficio colectivo, cuando el 20% de la superficie del terreno se comprenda dentro de la misma.
+
+Quedaran exentos de la contribución los inmuebles separados de la obra pública por barreras topográficas.
+
+###### Artículo 74.
+
+La contribución de obras públicas de beneficio colectivo que debe pagarse por cada uno de los predios comprendidos dentro de la zona de realización de la obra, se calculará de acuerdo con la siguiente tabla:
+
+OBRA PÚBLICA DE BENEFICIO ZONAS
+
+COLECTIVO
+
+Obra nueva, ampliación, A % B % C % D % E % prolongación, apertura, rectificación, remodelación o consolidación
+
+Carreteras estatales 50 30 20
+
+Caminos vecinales 65 35
+
+Puentes 10 20 30 40
+
+Túneles 20 30 50
+
+Irrigación 65 35
+
+Desagüe 70 30
+
+Electrificación 50 30 20
+
+Estaciones y terminales 70 30
+
+Vasos, lechos o causes de lagos, lagunas, ríos, corrientes de agua, barrancas o zonas de derrumbe 75 25
+
+Ejes viales 30 25 20 15 10
+
+Avenidas 35 30 20 10 5
+
+Calles colectoras 40 35 25
+
+Calles locales 70 30
+
+Carpeta asfáltica 75 25
+
+Plazas, jardines, parques o explanadas con superficie de 250 m2 hasta 5,000 m2 10 20 30 40
+
+Plazas, jardines, parques o explanadas con más de 5,000 m2 5 10 20 25 40
+
+Estadios 20 35 45
+
+Campos deportivos 5 15 20 25 35
+
+Nuevos centros de población 50 30 20
+
+Nuevas ciudades industriales 60 40
+
+###### Artículo 75.
+
+El costo de una obra pública de beneficio colectivo comprenderá todas las erogaciones directas e indirectas, desde el estudio, proyecto, realización, incluyendo gastos de administración y costo financiero.
+
+En ningún caso se pagarán contribuciones de mejoras por obras iguales realizadas en un período de cinco años.
+
+### Título CUARTO · DE LOS DERECHOS
+
+#### Capítulo PRIMERO · REGISTRO PÚBLICO DE LA PROPIEDAD
+
+###### Artículo 76.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los servicios que se presten en materia de Registro Público de la Propiedad causarán derechos y se pagarán previamente por los interesados conforme a esta Ley.
+
+###### Artículo 77.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Los servicios que se presten en materia de registro público de la propiedad causarán derechos y se pagarán previamente por los interesados conforme a esta Ley, con base en los términos siguientes:
+
+Tarifa en UMA
+
+Por la calificación de todo documento que se devuelva sin que se preste el servicio solicitado por omisión de requisitos, impedimento legal, por contener datos incorrectos o a petición del interesado, por cada vez: 2.50
+
+Por la inscripción de:
+
+Documentos, resoluciones judiciales o administrativas y testimonios notariales en los cuales se establezca, declare, transfiera, adquiera o modifique el dominio, o la posesión de bienes inmuebles o derechos reales, incluyendo los fideicomisos traslativos de dominio, por cada inmueble a que se refiere esta fracción: 85.00
+
+La primera inscripción de la propiedad será gratuita y los derechos por el registro de los actos traslativos subsecuentes se causarán en términos de este inciso
+
+Esta misma tarifa aplicará a la compraventa con reserva de dominio; a la compraventa de la nuda propiedad con reserva del usufructo; así como a la adjudicación de bienes por cambio, substitución, disolución o terminación de la sociedad conyugal en cualquiera de las formas establecidas en el
+
+Código Familiar para el Estado Libre y Soberano de Morelos o aplicación de bienes por gananciales cuando el adquiriente no sea titular registral;
+
+Hipoteca, por cada inmueble en que se deba hacer el registro: 85.00
+
+La sustitución de deudor o de acreedor, en cualquier caso: 9.00
+
+El registro de cédulas hipotecarias: 25.50
+
+En materia de patrimonio familiar, por la inscripción de:
+
+La constitución de patrimonio familiar: 1.50
+
+La cancelación del patrimonio familiar: 1.50
+
+Por la inscripción de fideicomisos y contratos de arrendamiento:
+
+Fideicomisos de administración o de garantía, por cada inmueble que se afecte: 28.50
+
+Cancelación de estos fideicomisos, por cada inmueble que se afecte: 11.50
+
+Contratos de arrendamiento de inmuebles 28.50
+
+En materia de fraccionamientos y condominios, por la inscripción de:
+
+Fraccionamiento, lotificación, fusión, división o subdivisión de un inmueble, por cada lote o fracción: 9.00
+
+Constitución de régimen de propiedad en condominio o, en su caso, de su modificación por cada unidad condominal: 9.00
+
+Tratándose de contratos de prenda o comodato, de contratos sobre bienes muebles o de los que establezcan condición suspensiva o resolutoria o de cualquiera otra modalidad:
+
+Por su inscripción 56.50
+
+Por la inscripción de documentos que extingan los actos mencionados en la fracción anterior: 9.00
+
+Tratándose de contratos de compraventa con reserva de dominio sobre bienes inmuebles:
+
+Por su inscripción: 56.50
+
+Por la inscripción de documentos en que se haga constar la cancelación de la reserva de dominio sobre bienes inmuebles: 56.50
+
+Tratándose de sociedades o asociaciones civiles, por la inscripción de:
+
+Documentos en que se constituya una asociación o sociedad civil, o de sus aumentos: 28.50
+
+Acta de asamblea de las personas morales mencionadas: 13.50
+
+Fusión de sociedades y asociaciones civiles: 28.50
+
+Cada uno de los actos de disolución, liquidación o cancelación del asiento correspondiente a una sociedad o asociación civil: 17.00
+
+Por la inscripción de instrumentos de representación legal:
+
+Poderes o sustituciones de los mismos, por cada inmueble: 9.00
+
+Revocación de poderes, por cada inmueble: 3.50
+
+Cambio, designación o asignación de algún tipo de representación legal, en cualquier instrumento 9.00
+
+Por la inscripción de fianzas, contrafianzas u obligaciones solidarias con el fiador: 11.50
+
+Por la expedición de:
+
+Certificados de libertad o existencia de gravámenes: 4.50
+
+Certificados de libertad o existencia de gravámenes, con efectos de aviso preventivo: 11.00
+
+Certificados de libertad o existencia de gravámenes, con efectos de aviso preventivo: 11.50
+
+Certificados de inexistencia de registro: 2.50
+
+Constancias de inscripción de propiedad: 7.00
+
+Informes y constancias solicitadas por autoridades y organismos no exceptuados por la ley: 8.00
+
+Certificados de búsqueda de antecedentes registrales: 11.50
+
+Copias certificadas de documentos registrales o que obren en el archivo: 7.00
+
+Copias transcritas: 11.50
+
+Por el depósito de testamentos ológrafos: 6.00
+
+Por la expedición de informes respecto al registro o depósito de testamentos que se rindan a solicitud de jueces o notarios, por cada testador: 12.00
+
+Por la cancelación de embargos, hipotecas, cédulas hipotecarias y fianzas: 9.00
+
+Por la anotación de los datos de registro en un testimonio notarial adicional: 6.00
+
+Por la inscripción de testimonios notariales que rectifiquen o aclaren el registro de otro testimonio: 9.00
+
+Inscripción de rectificación y reposición de inscripciones: 9.00
+
+Por cada una de las consultas de libros, folio real electrónico, y consultas en internet, que corresponda al total de anotaciones y registros de una sola propiedad: 2.00
+
+Por concepto de certificación de documentos y firmas, distintos de los establecidos en el inciso h), de la fracción XI del presente artículo, se causarán los derechos establecidos en el Capítulo Décimo
+
+Séptimo del presente Título;
+
+Por concepto de verificación en campo de un inmueble: 6.00
+
+Por la inscripción de embargos administrativos, en materia fiscal, laborales o judiciales: 28.50
+
+Inscripción de servidumbre: 11.50
+
+Cancelación de servidumbre: 11.50
+
+Inscripción de modificación de medidas: 11.50
+
+Anotación preventiva de demanda: 11.50
+
+Cancelación de anotación preventiva: 11.50
+
+Reversión de propiedad, por inmueble: 11.50
+
+Inscripción de modificación de fideicomiso, por inmueble: 11.50
+
+Cancelación de usufructo vitalicio: 11.50
+
+Inscripción de cancelación de litigio: 11.50
+
+XXXI Inscripción de cancelación de anotación judicial: 11.50
+
+Ratificación de firmas: 11.50
+
+Por la inscripción, anotación, cancelación, expedición de documentos o informes de cualquier otro acto no especificado en este artículo, se cobrará: 11.50
+
+Por concepto de certificación de documentos y firmas, distintos de los establecidos en el inciso h), de la fracción XI del presente artículo, se causarán los derechos establecidos en el Capítulo Décimo Séptimo del presente Título; 15.00
+
+###### Artículo 78.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Para el cobro de los derechos que establece el artículo anterior se observarán las siguientes reglas:
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+Cuando se trate de contratos, demandas o resoluciones judiciales o administrativas que se refieran a prestaciones periódicas, se cobrará el importe equivalente a 3.50 UMA;
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+La expedición de copias certificadas pueden solicitarse con carácter de urgente cubriendo además del costo a que se refiere la fracción anterior, el pago de derechos por la cantidad equivalente a 3.50 UMA;
+
+Cuando se trate de la inscripción de testimonios de escrituras públicas que correspondan a los fedatarios públicos domiciliados fuera de la circunscripción territorial del Estado de Morelos, se causará una sobretasa de un 25% sobre la base o tasa determinada;
+
+Las inscripciones de embargo y certificados de gravámenes solicitados por el Gobierno del Estado a consecuencia del procedimiento administrativo de ejecución derivado de créditos fiscales, causarán los derechos correspondientes pero no se cobrarán previamente, sino al hacer efectivo el crédito fiscal como parte del mismo, y
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
+
+Por la verificación en campo de un inmueble, deberá cubrirse al personal comisionado, por concepto de viáticos y pasajes la cantidad que se determina en la fracción XX del artículo anterior de esta Ley.
+
+###### Artículo 79.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+No se causarán los derechos ni tendrán aplicación las reglas a las que se refieren los artículos 77 y 78 del presente capítulo en los casos siguientes:
+
+Cuando se trate de inscripciones relativas a transmisión o adquisición de bienes inmuebles o derechos reales en favor de la Federación, el Estado de Morelos o de sus Municipios;
+
+Cuando se trate de inscripciones de títulos que no impliquen transmisión de dominio a particulares, respecto de bienes inmuebles o derechos reales pertenecientes a la Federación, al Gobierno del Estado de Morelos o a sus Municipios;
+
+Por los informes o certificaciones que soliciten las autoridades competentes tratándose de juicios penales, laborales o de amparo;
+
+Los instrumentos jurídicos, bien sean públicos o privados, que otorguen las instituciones oficiales de cualquier nivel de Gobierno, en tratándose de la enajenación o regularización de vivienda de interés social o popular, y
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2025*
+
+Por la búsqueda de antecedentes registrales, expedición de certificados de libertad o existencia de gravámenes, así como por la inscripción de embargos, solicitados por autoridades estatales con atribuciones en materia de recaudación, fiscalización o defensa del interés de la hacienda pública estatal, así como por la unidad administrativa del Poder Ejecutivo Estatal, que tenga a su cargo el patrimonio inmobiliario estatal.
+
+###### Artículo 79 Bis.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Para los efectos de este capítulo, las cantidades retenidas por los Fedatarios Públicos respecto de escrituras autorizadas en un ejercicio fiscal determinado, podrán enterarse conforme a los montos vigentes en dicho ejercicio fiscal, siempre y cuando el entero sea realizado a más tardar el 28 de febrero o día hábil siguiente del ejercicio fiscal posterior a aquel en que se realizó la retención.
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los fedatarios públicos que, conforme a las disposiciones fiscales, retengan los derechos a que se refiere el artículo 77, deberán enterarlos en un plazo que no excederá de 15 días hábiles, contados a partir del día siguiente al que se hubiera realizado el pago de Impuesto sobre Adquisición de Bienes Inmuebles. El incumplimiento en el entero de las cantidades retenidas, dentro del plazo señalado, originará la causación de recargos en el porcentaje que se establece en la Ley de Ingresos del Gobierno del Estado de Morelos para el ejercicio que corresponda.
+
+#### Capítulo SEGUNDO · REGISTRO PÚBLICO DEL COMERCIO
+
+###### Artículo 80.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los derechos por el Registro Público del Comercio se causarán en los siguientes términos:
+
+Tarifa en UMA
+
+Por la calificación de todo documento que se presente para su inscripción y se niegue ésta por no ser inscribible o cuando se devuelva por resolución judicial o a petición del interesado: 3.50
+
+Por la inscripción de matrícula:
+
+De comerciante individual: 11.50
+
+De sociedad mercantil: 17.00
+
+Por la inscripción del testimonio de la escritura relativa a la constitución de una sociedad mercantil, o por el registro de testimonios que consignen aumentos de su capital social o por el registro de sociedades que tengan sucursales en esta entidad: 28.50
+
+Para la inscripción de las modificaciones a la escritura constitutiva de sociedades mercantiles y venta de acciones, siempre que no se refieran al aumento de su capital social: 11.50
+
+Por la inscripción de actas de asamblea de sociedades mercantiles: 11.50
+
+Por el depósito de programas a que se refiere el artículo 92 de la Ley General de Sociedades Mercantiles: 11.50
+
+Por la inscripción del acta de emisión de bonos u obligaciones de sociedades anónimas: 11.50
+
+Por la inscripción de la disolución de sociedades mercantiles: 28.50
+
+Por la inscripción de la liquidación de sociedades mercantiles: 17.00
+
+Cuando las operaciones a que se refieren las dos fracciones que anteceden se realicen en un solo acto, su inscripción causará: 22.50
+
+Por la cancelación del registro del contrato de sociedad mercantil: 17.00
+
+Por la inscripción de:
+
+Poderes o sustituciones de los mismos, por cada apoderado: 17.00
+
+Revocación de poderes, por cada una: 17.00
+
+Por otorgamiento de poderes a gerentes o administradores de sociedades mercantiles en las escrituras constitutivas o en sus modificaciones, por cada poder o apoderado: 17.00
+
+Por la inscripción relativa a habilitación de edad y licencia para ejercer el comercio, la revocación de unos y otros y las escrituras a que se refieren el Código de Comercio: 17.00
+
+Para contratos de corresponsalía mercantil:
+
+Por su inscripción: 17.00
+
+Por su cancelación: 11.50
+
+Para contratos de crédito refaccionario o de habilitación o avío, celebrados por instituciones de crédito, seguros o de fianzas:
+
+Por su inscripción: 53.00
+
+Por su cancelación: 6.00
+
+Por la inscripción de resoluciones judiciales que declaren la suspensión de pagos, quiebra, o admita una liquidación: 11.50
+
+Por la inscripción de hipotecas industriales otorgadas en garantía a instituciones de crédito o a las organizaciones auxiliares de crédito: 106.00
+
+Por la inscripción de la fusión de sociedades mercantiles: 28.50
+
+La consulta a los libros del registro público de comercio, dentro del horario autorizado y por medio de internet, causará: 1.50
+
+Inscripción de corredor público: 11.50
+
+Inscripción de nombramiento y cancelación de interventor: 11.50
+
+Por concepto de certificación de documentos y firmas se causarán los derechos establecidos en el Capítulo Décimo
+
+Séptimo del presente Título.
+
+###### Artículo 81.
+
+Para el cobro de los derechos que establece el artículo anterior, se observarán las siguientes reglas:
+
+TARIFA
+
+*REFORMADA, P.O. 8 DE DICIEMBRE DE 2015*
+
+Si un mismo Título origina dos o más inscripciones, los derechos se causarán por cada una de ellas, cotizándose separadamente; por tanto, para los pagos de estos derechos, se expedirán tantas boletas o recibos como inscripciones se hagan.
+
+Se exceptúan de esa disposición las inscripciones relativas a operaciones que se deriven de la constitución o disolución de una sociedad mercantil en que sólo se cobrarán derechos por la inscripción que se haga en la sección de comercio.
+
+En los contratos mercantiles en los que medie condición suspensiva, resolutoria, reserva de propiedad o cualquier otra modalidad que haya de dar lugar a una inscripción complementaria para su perfeccionamiento, pagarán el 75% de lo que corresponda, de acuerdo con el artículo anterior y al practicarse la inscripción complementaria el 25% restante;
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+En los contratos que contengan prestaciones periódicas, se cobrará con base en la suma de éstas, si se puede determinar exactamente su cuantía; en caso contrario, por lo que resulte al hacer el cálculo por un año; en caso de que no pueda computarse, se cobrará una cantidad equivalente a 17 UMA;
+
+En los casos no previstos expresamente, los derechos por servicios que se presten en el Registro Público del Comercio, se causarán por asimilación en los términos de las fracciones relativas a casos con los que guarde semejanza con el del Registro Público de la Propiedad; y
+
+Están exentos del pago de los derechos que establece este Capítulo: la Federación, el Gobierno del Estado y sus Municipios, siempre que hayan sido parte en la operación de que se trate.
+
+###### Artículo 81 Bis.
+
+*ADICIONADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Para los efectos de este Capítulo, las cantidades retenidas por los Fedatarios Públicos respecto de escrituras autorizadas en un ejercicio fiscal determinado, podrán enterarse conforme a los montos vigentes en dicho ejercicio fiscal, siempre y cuando el entero sea realizado a más tardar el 28 de febrero o día hábil siguiente del ejercicio fiscal posterior a aquel en que se realizó la retención.
+
+#### Capítulo TERCERO · SERVICIOS DE ARCHIVO Y NOTARIALES
+
+###### Artículo 82.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los servicios que se presenten en materia de archivo y notariales causarán derechos y se pagarán previamente por los interesados, con base en los términos siguientes:
+
+Tarifa en UMA
+
+Examen para aspirante a notario: 22.50
+
+Examen para notario: 56.50
+
+Registro de la constancia de aspirante a notario: 56.50
+
+Registro de la patente de notario: 225.00
+
+Registro del sello y firma del notario: 56.50
+
+Por la autorización de los libros de protocolo: 52.00
+
+Por la certificación de la razón de cierre de los libros de protocolo: 52.00
+
+Por convenios:
+
+De suplencia: 56.50
+
+De asociación: 22.50
+
+Por la búsqueda o informe de:
+
+Documento o instrumento precisando la fecha: 4.50
+
+Documento o instrumento de fecha no precisada, por cada año que comprenda la búsqueda: 7.00
+
+Si éste se proporciona por oficio, se agregará a la tarifa la cantidad de: 1.50
+
+Por el informe sobre la existencia o inexistencia de testamento: 11.50
+
+Por la expedición de testimonios:
+
+Por la autorización de documentos: 3.50
+
+Por cada hoja o fracción que exceda de la mitad: 1.50
+
+Por concepto de certificación de documentos y firmas se causarán los derechos establecidos en el Capítulo Décimo Séptimo del presente Título.
+
+#### Capítulo CUARTO · SERVICIOS DE LA DIRECCIÓN GENERAL DEL REGISTRO CIVIL
+
+###### Artículo 83.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los servicios que preste la Dirección General del Registro Civil causarán derechos y se pagarán previamente por los interesados conforme a esta ley, con base en los términos siguientes:
+
+Tarifa en UMA
+
+Por registro de nacimientos:
+
+El registro de nacimiento dentro de las oficinas del Registro Civil y la expedición de la primera copia certificada del acta de registro de nacimiento: EXENTO
+
+Fuera de las oficinas del registro civil: 10.00
+
+Por el registro de admisión o reconocimiento de hijos: 3.00
+
+Por el registro de sentencias de adopciones: 6.50
+
+*REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 25 DE MARZO DE 2019*
+
+Matrimonios:
+
+En las oficinas del Registro
+
+Civil, en días hábiles y dentro del horario autorizado: 15.00
+
+Fuera de las oficinas del registro civil:
+
+1\. En días hábiles: 45.00
+
+2\. En días hábiles fuera del horario autorizado: 48.00
+
+3\. Sábados, domingos y días inhábiles: 55.00
+
+En las hipótesis contempladas en el inciso B) de la presente fracción, por cada evento, le corresponderá el 20% del cobro efectuado al funcionario competente.
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
+
+Anotación marginal por orden judicial: 7.79
+
+*REFORMADA, P.O. 25 DE MARZO DE 2019*
+
+Aclaración o rectificación de actas: 2.50
+
+Constancia de inexistencia de registros: 2.00
+
+Inserciones:
+
+En actas de matrimonio: 7.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+En actas de nacimiento: 6.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+En actas de defunción: 6.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+En otro tipo de actas: 6.00
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
+
+Búsqueda de:
+
+Registro de nacimiento: 2.32
+
+Registro de matrimonios: 2.32
+
+Registro de defunciones: 2.18
+
+Otro no especificado: 2.51
+
+*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 25 DE MARZO DE 2019*
+
+Copia certificada de actas del estado de Morelos y de otras entidades del país:
+
+Expedición en las oficinas del Registro Civil 1.00
+
+Emisión en línea (por internet) 1.00
+
+Distribución de formatos a oficialías municipales del registro civil:
+
+De registro, por hoja: 0.25
+
+Para certificación, por hoja: 0.25
+
+Por servicios de trámite y resolución de divorcio administrativo: 56.50
+
+*REFORMADA, P.O. 31 DE DICIEMBRE DE 2017*
+
+Copia certificada del registro en el libro: 2.26 y firmas se causarán los derechos establecidos en el
+
+#### Capítulo décimo séptimo · del presente título.
+
+###### Artículo 83 Bis.
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TERCERA DISPOSICIÓN TRANSITORIA DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+*ADICIONADO, P.O. 13 DE NOVIEMBRE DE 2013*
+
+No se causará este derecho, cuando se realicen anotaciones marginales por procedimiento de corrección administrativa de la Dirección General del Registro Civil, derivada de la aclaración de las actas por errores mecanográficos, manuscritos, ortográficos o de reproducción gráfica, que no afecte los datos esenciales contenidos en el acta.
+
+#### Capítulo QUINTO · SERVICIOS DE CONTROL VEHICULAR
+
+###### Artículo 84.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los servicios de control vehicular se causarán y pagarán previamente por los interesados con base en los términos siguientes:
+
+Tarifa en UMA
+
+*REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 25 DE MARZO DE 2019*
+
+Registro en el padrón vehicular estatal.
+
+*REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 31 DE DICIEMBRE DE 2020*
+
+Servicio particular, con expedición de placas metálicas, tarjeta de circulación, engomado y holograma:
+
+1\. Autos: 11.00
+
+2\. Camión: 11.00
+
+3\. Demostradoras: 13.50
+
+4\. Remolque: 10.00
+
+5\. Con capacidades diferentes: 6.50
+
+6\. Motocicletas: 6.00
+
+7\. Auto antiguo: 13.00
+
+Servicio público, con expedición de placas, tarjeta de circulación, engomado y holograma:
+
+1\. Transporte de pasajeros sin itinerario fijo: 14.50
+
+2\. Transporte de pasajeros con itinerario fijo: 14.50
+
+3\. Carga en general: 14.50
+
+4\. Por sustitución o reposición de placas para todo el servicio de transporte público: 14.50
+
+Servicio público, con expedición de tarjeta de circulación y holograma:
+
+1\. Transporte de pasajeros sin itinerario fijo: 6.00
+
+2\. Transporte de pasajeros con itinerario fijo: 6.00
+
+3\. Carga en general: 6.00
+
+Refrendo anual de los derechos de control vehicular, con expedición de tarjeta de circulación y holograma:
+
+*REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 31 DE DICIEMBRE DE 2020*
+
+Servicio particular:
+
+1\. Autos: 7.50
+
+2\. Camión: 6.50
+
+3\. Demostradoras: 6.50
+
+4\. Remolque: 6.50
+
+5\. Con capacidades diferentes: 5.00
+
+6\. Motocicletas: 4.00
+
+7\. Auto antiguo: 6.50
+
+Servicio público:
+
+1\. Transporte de pasajeros sin itinerario fijo: 6.50
+
+2\. Transporte de pasajeros con itinerario fijo: 6.50
+
+3\. Carga en general: 6.50
+
+Servicio de control vehicular para circular sin placas, tarjeta de circulación y engomado, otros servicios:
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 25 DE MARZO DE 2019*
+
+Expedición de permisos provisionales para circular sin placas, tarjeta de circulación y engomado, para el servicio particular:
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+1\. Para automóvil por treinta días: 1.30
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+2\. Para camión por treinta días: 1.30
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+3\. Para camión o automóvil por tres días: 1.00
+
+Expedición de Tarjeta de Circulación y Holograma por cambio de propietario de servicio particular: 4.00
+
+Reexpedición de Tarjeta de Circulación y Holograma de servicio particular: 4.00
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Certificaciones de documentos para circular y expedición de constancias: 2.00
+
+Baja de registro en el padrón vehicular estatal de servicio particular: 2.00
+
+Servicio de trámite de baja de registro en padrones vehiculares de otras entidades federativas: 4.50
+
+Expedición o refrendo de gafete de operador del servicio público: 1.00
+
+*REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 25 DE MARZO DE 2019*
+
+Expedición de permisos provisionales para circular sin placas y engomado, para el servicio público:
+
+1\. Permiso o autorización para circular, transporte público con itinerario fijo: 4.00
+
+2\. Permiso o autorización para circular, transporte público sin itinerario fijo: 4.00
+
+3\. Permiso o autorización para circular, transporte público de carga: 4.00
+
+Sustitución de vehículo de servicio público con expedición de tarjeta de circulación y holograma: 3.00
+
+Baja de registro de servicio público de transporte: 2.00
+
+*ADICIONADO, P.O. 16 DE JULIO DE 2017*
+
+Revisión y validación de documentos que acrediten la propiedad de vehículos automotores nuevos, adquiridos en agencias automotrices ubicadas fuera del territorio del estado de Morelos: 10.25
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Permisos para adaptaciones y conversiones del transporte público: 2.00
+
+Concesiones del servicio público de transporte y su renovación:
+
+Expedición de concesión del servicio público de transporte, por un período de 10 años:
+
+1\. Servicio público de transporte de pasajeros con itinerario fijo: 423.50
+
+2\. Servicio Público de Transporte de pasajeros sin itinerario fijo: 353.00
+
+3\. Servicio público de carga: 212.00
+
+Renovación de la concesión del servicio público de transporte, por un periodo de 10 años:
+
+1\. Servicio público de transporte de pasajeros con itinerario fijo: 74.00
+
+2\. Servicio público de transporte de pasajeros sin itinerario fijo: 62.00
+
+3\. Servicio público de carga: 37.00
+
+Tarjetones para el servicio público de transporte:
+
+Expedición de tarjetón para vehículos de servicio público de transporte:
+
+1\. Servicio público de transporte de pasajeros con itinerario fijo: 4.50
+
+2\. Servicio público de transporte de pasajeros sin itinerario fijo: 4.50
+
+3\. Servicio público de carga: 4.50
+
+Canje anual de tarjetón:
+
+1\. Servicio público de transporte de pasajeros con itinerario fijo: 4.00
+
+2\. Servicio público de transporte de pasajeros sin itinerario fijo: 4.00
+
+3\. Servicio público de carga: 4.00
+
+Reposición de tarjetón: 4.00
+
+Cesiones de derechos:
+
+Servicio público de transporte de pasajeros con itinerario fijo: 74.00
+
+Servicio público de transporte de pasajeros sin itinerario fijo: 62.00
+
+Servicio público de carga: 37.00
+
+Servicio de control vehicular anual para terminales del servicio público:
+
+Expedición de autorización para terminales de línea a transporte de servicio público de pasajeros: 26.50
+
+Expedición de autorización para terminales de línea a transporte de servicio público de carga: 26.50
+
+Servicio de control vehicular por autorización de ruta y de unidades por cada ruta:
+
+Servicio de control vehicular por autorización de ruta para transporte público de pasajeros con itinerario fijo: 35.50
+
+Servicio de control vehicular por autorización de unidades de transporte público de pasajeros con itinerario fijo en cada ruta, por cada unidad vehicular: 9.00
+
+Depósito y arrastre de vehículos:
+
+*REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 25 DE MARZO DE 2019*
+
+Protección y control de vehículos en depósito, pensión diaria:
+
+1\. Auto o Taxi 1.62
+
+2\. Furgoneta 2.00
+
+3\. Ruta 2.60
+
+4\. Camión 3.35
+
+Por arrastre de grúas de un resguardo de vehículos a otro: 1.50
+
+*REFORMADO, P.O. 25 DE MARZO DE 2019*
+
+Por arrastre de grúas en la vía pública en el municipio de Cuernavaca, Morelos: 8.70
+
+Por arrastre de grúas en la vía pública, fuera del municipio de Cuernavaca, Morelos, se cobrará lo señalado en el inciso anterior de esta fracción, adicionando por cada kilómetro de arrastre la cantidad de: 0.50
+
+*REFORMADO, P.O. 25 DE MARZO DE 2019*
+
+Inventario o resguardo de vehículos: 2.70
+
+Certificación de revista mecánica para unidades vehiculares del servicio público, con expedición de holograma: 2.00
+
+Permiso para publicidad:
+
+En transporte público con itinerario fijo por mes, en la parte trasera de la unidad, sin obstruir la visibilidad: 2.00
+
+En transporte público con itinerario fijo por mes, en las partes laterales de la unidad, sin obstruir la identificación cromática ni la visibilidad: 3.00
+
+En transporte público con itinerario fijo por mes,
+
+En la partes trasera y laterales de la unidad, sin obstruir la identificación cromática ni la visibilidad: 4.50
+
+En transporte público sin itinerario fijo por mes: 1.00
+
+*REFORMADA, P.O. 25 DE MARZO DE 2019*
+
+Registro anual de apoderado legal para trámites de servicio público de transporte: 9.00
+
+*REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 25 DE MARZO DE 2019*
+
+Expedición de licencias para manejar vehículos:
+
+Con vigencia de un año:
+
+1\. Chofer: 6.90
+
+2\. Automovilista: 4.90
+
+3\. Motociclista: 4.40
+
+4\. Turista: 6.40
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+5\. Expedición de Licencia Permanente de Automovilista para manejar vehículos particulares: 12.30
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+6\. Para la expedición de Licencia Permanente que se realice a primo-conductores (primera expedición de
+
+Licencia) y para quienes no cuenten con antecedentes de Licencias expedidas por el estado de Morelos, los solicitantes deberán cubrir el siguiente importe y aprobar el Examen de Manejo, que realice la Coordinación de
+
+Movilidad y Transporte: 3.60
+
+Con vigencia de tres años:
+
+1\. Chofer: 8.40
+
+2\. Automovilista: 6.40
+
+3\. Motociclista: 5.40
+
+Con vigencia de cinco años:
+
+1\. Chofer: 9.90
+
+2\. Automovilista: 7.90
+
+3\. Motociclista: 6.90
+
+Expedición de certificación para operar vehículos del servicio de transporte público:
+
+1\. Con vigencia de tres años: 11.90
+
+2\. Con vigencia de cinco años: 15.40
+
+Expedición de permiso provisional para menores de 18 años:
+
+1\. Automovilista: 5.90
+
+2\. Motociclista: 6.40
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2025*
+
+Reposición de licencia con vigencia determinada para manejar vehículos:
+
+1\. Chofer: 3.40
+
+2\. Automovilista: 3.40
+
+3\. Motociclista: 3.40
+
+4\. Operador certificado: 3.40
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Reposición de Licencia permanente de automovilista para manejar vehículos particulares: 8.50
+
+*ADICIONADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 17 DE NOVIEMBRE DE 2022*
+
+XIV Licencia Digital
+
+Con vigencia de tres años:
+
+1 Chofer 8.40
+
+2 Automovilista 6.40
+
+3 Motociclista 5.40
+
+Con vigencia de cinco años:
+
+1 Chofer 9.90
+
+2 Automovilista 7.90
+
+3 Motociclista 6.90
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+El pago no otorga derecho a la prestación del servicio ante el incumplimiento de alguno de los requisitos previstos por la normativa, por lo que, en su caso, los particulares tienen expedito su derecho a la devolución conforme al Código.
+
+###### Artículo 84 Bis.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+El pago de los derechos por los servicios a que se refiere este Capítulo deberá realizarse en las oficinas recaudadoras de la Secretaría que corresponda a su circunscripción, ante las instituciones bancarias, centros autorizados o medios electrónicos autorizados por la Secretaría, en las formas previamente aprobadas.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Los derechos que se causen por los servicios de control vehicular por refrendo anual de los derechos de control vehicular, con expedición de tarjeta de circulación, engomado y holograma, se pagarán dentro de los cinco primeros meses de cada año, salvo en el caso de vehículos cuyo registro al padrón vehicular del Estado se solicite por primera vez, supuesto en el que se realizará el pago al momento en que se solicite la inscripción.
+
+Los demás derechos regulados en este Capítulo se pagarán en el momento en que se soliciten.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Estarán exentas de los derechos a que se refieren las fracciones I y II, del artículo 84 de la presente Ley, las unidades vehiculares propiedad de la Federación, del Estado y de los Municipios, destinadas a los servicios que prestan corporaciones policíacas y de vigilancia, de Protección Civil, ambulancias, bomberos y servicios de limpieza.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Para la reposición o sustitución de placas metálicas de circulación de unidades vehiculares, distintas a las señaladas en el párrafo anterior, se aplicarán las tarifas señaladas en el inciso a), de la fracción I, del artículo 84 de la presente Ley.
+
+###### Artículo 84 Bis-1.
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO
+
+*ADICIONADO POR ARTÍCULO VIGÉSIMO TERCERO DE LA LEY DE INGRESOS DEL GOBIERNO DEL ESTADO DE MORELOS, CORRESPONDIENTE AL EJERCICIO FISCAL DEL PRIMERO DE ENERO AL TREINTA Y UNO DE DICIEMBRE DE DOS MIL DOCE, P.O. 21 DE DICIEMBRE DE 2011*
+
+Las personas físicas o morales, propietarias o poseedoras de vehículos automotores en circulación registrados en el Estado de Morelos, y las solicitantes de los servicios a que se refiere este capítulo tienen las siguientes obligaciones:
+
+Solicitar la inscripción del vehículo automotor de que se trate en el padrón estatal vehicular, dentro de los treinta días naturales siguientes de su adquisición; en el caso de vehículos recuperados o rehabilitados que se hayan acreditado como robados o siniestrados, los propietarios o poseedores contarán con un plazo de treinta días naturales posteriores a la fecha de recuperación o rehabilitación para solicitar la inscripción al padrón estatal vehicular, previo pago de los derechos por servicios de control vehicular que corresponda.
+
+*REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Solicitar la baja del padrón estatal vehicular:
+
+Previo a los actos de enajenación y/o traslado a otra entidad federativa; y,
+
+Dentro de los quince días naturales siguientes al que se den los supuestos de robo o siniestro.
+
+*REFORMADA, P.O. 24 DE DICIEMBRE DE 2014*
+
+En caso de enajenación de vehículos, los nuevos propietarios o poseedores de los mismos, deberán solicitar la alta en el Padrón Estatal Vehicular dentro de los treinta días naturales siguientes a la fecha en que se realizó el trámite de baja del mismo.
+
+Son responsables solidarios en los trámites de baja del padrón estatal vehicular, los adquirentes de los vehículos por los que no se haya realizado dicho trámite.
+
+Las personas físicas o morales que adquieran vehículos nuevos o usados y que no cuenten con placas metálicas de circulación expedidas por el Gobierno del Estado de Morelos, deberán solicitar la inscripción al padrón vehicular estatal y realizar el pago de los derechos por servicios de control vehicular correspondientes, dentro de los treinta días naturales siguientes a la fecha de su adquisición
+
+*REFORMADA, P.O. 8 DE DICIEMBRE DE 2015*
+
+Acreditar la inscripción de la unidad vehicular de que se trate, en los términos de la Ley de Registro Público Vehicular y su Reglamento, mediante la exhibición de la constancia de inscripción correspondiente, previo a la solicitud de alta, expedición de placas metálicas de circulación, calcomanías, cambio de propietario, tarjeta de circulación, pago de contribuciones, gravámenes, permisos y autorizaciones de transporte público de pasajeros y de carga, expedición de concesiones del servicio público de pasajeros y de carga y sus refrendos. En caso de no comprobarse dicha inscripción, la autoridad competente no dará trámite a ninguna solicitud de las mencionadas en esta fracción, y
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DE LA PRESENTE FRACCIÓN, VÉASE TRANSITORIO SÉPTIMO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+*ADICIONADA, P.O. 26 DE DICIEMBRE DE 2012*
+
+Son responsable solidarios, los servidores públicos que sin cerciorarse de la inscripción en el Registro Público Vehicular, tramiten algunas de las solicitudes mencionadas en la fracción anterior.
+
+###### Artículo 84 BIS-2.
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2014*
+
+La falta de presentación de los avisos a que se refiere este Capítulo, dará lugar a la imposición de sanciones en términos de lo dispuesto por el Código Fiscal para el Estado de Morelos.
+
+###### Artículo 84 BIS-3.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+No obstante lo dispuesto por el artículo 84 BIS, en el ejercicio en que corresponda realizar el trámite de canje de placas metálicas de circulación, de acuerdo con las disposiciones de la Norma Oficial Mexicana vigente para placas metálicas, calcomanías de identificación y tarjetas de circulación, el pago de los derechos contenidos en la fracción I, del artículo 84 de la presente Ley, se realizará a partir del mes de abril, con los requisitos y calendarización que al efecto expida la autoridad competente en materia de servicios de control vehicular.
+
+###### Artículo 84 BIS-4.
+
+*ADICIONADO, P.O. 3 DE FEBRERO DE 2026*
+
+Las personas víctimas u ofendidas de los delitos establecidos en el artículo 176-BIS del Código Penal para el Estado de Morelos, que hayan denunciado dentro del término de 72 horas después de ocurrido el hecho o se haya tenido conocimiento del mismo, salvo casos de fuerza mayor debidamente acreditados, no pagarán el derecho por concepto de refrendo anual de los derechos de control vehicular, con expedición de tarjeta de circulación y holograma en los siguientes casos:
+
+Cuando hayan sido recuperados en condiciones de desvalijamiento y pérdida total;
+
+Al haberse recuperado y entregado a la víctima propietaria del vehículo después de transcurridos tres meses de su denuncia, o
+
+Si el vehículo no ha sido recuperado en un periodo superior a 6 meses desde la fecha de la denuncia, o bien si el Ministerio Público determina la imposibilidad de su localización, antes de ese plazo.
+
+###### Artículo 84 BIS-5.
+
+Las personas víctimas u ofendidas de los delitos establecidos en el artículo 176-BIS del Código Penal para el Estado de Morelos, y se haya denunciado dentro del término de 72 horas después de ocurrido el hecho o se haya tenido conocimiento del mismo, salvo casos de fuerza mayor debidamente acreditados, no pagarán por los derechos por concepto de servicios prestados por la Coordinación General de Movilidad y Transporte consistentes en reexpedición de tarjeta de circulación de automóviles y camiones y por la expedición de baja de registro en el Padrón Vehicular estatal de servicio particular, en los siguientes casos:
+
+Cuando hayan sido recuperados en condiciones de desvalijamiento y pérdida total, o
+
+Si el vehículo no ha sido recuperado en un periodo superior a seis meses desde la fecha de la denuncia, o bien si el Ministerio Público determina la imposibilidad de su localización antes de ese plazo.
+
+#### Capítulo SEXTO · SERVICIOS RELACIONADOS CON EL DESARROLLO SUSTENTABLE
+
+###### Artículo 85.
+
+*REFORMADO, P.O. 9 DE DICIEMBRE DE 2016*
+
+Los servicios en materia de desarrollo sustentable causarán derechos y se pagarán previamente por los interesados, en la siguiente forma:
+
+Tarifa en UMA
+
+*REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 25 DE MARZO DE 2019*
+
+En materia de calidad del aire:
+
+Fuentes fijas:
+
+1\. Combustión a cielo abierto, por cada evento a realizar se pagará: 7.00
+
+Fuentes móviles:
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+1\. Servicio de verificación vehicular con independencia del holograma o constancia técnica de rechazo: 6.525
+
+1.1. Servicio de verificación vehicular para los automóviles a los que les corresponda el holograma tipo E: 2.3757
+
+1.2. (DEROGADO, P.O. 29 DE DICIEMBRE DE 2023)
+
+1.3. (DEROGADO, P.O. 29 DE ENERO DE 2020)
+
+2\. Por otorgamiento de autorización por cada Línea de Verificación en equipos analizadores de gases:
+
+2.1. Por cada línea de verificación
+
+(tratándose de equipos para gasolina, gas licuado de petróleo y gas natural): 4,108.00
+
+2.2. Por cada línea de verificación dual (tratándose de equipos para gasolina, gas licuado de petróleo y gas natural, así como diésel): 6,162.01
+
+2.3. Por el refrendo de cada línea de verificación (tratándose de equipos para gasolina, gas licuado de petróleo y gas natural) así como dual: 222.00
+
+3\. Certificación, acreditación y autorización a personas físicas o morales para comercializar o instalar sistemas, equipos y dispositivos de control de emisiones: 72.00
+
+4\. Por el alta de un Gerente, Supervisor,
+
+Técnico Verificador, Auxiliar Administrativo,
+
+Auxiliar Operativo y Técnico de Impresión: 9.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+5\. Por el trámite de la certificación de la verificación vehicular 2.00
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+6\. Multa por el incumplimiento de la verificación vehicular obligatoria Mínima Máxima o ser ostensiblemente contaminante: 12.00 16.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+7 Multa por circular sin contar con la verificación Mínima Máxima vehicular obligatoria vigente o ser ostensiblemente contaminante. 20 25
+
+En materia de impacto ambiental:
+
+Dictamen de sujeción al procedimiento de evaluación del impacto ambiental: 4.50
+
+Por evaluación y autorización de informe preventivo: 112.50
+
+*REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 25 DE MARZO DE 2019*
+
+Por evaluación de la manifestación de impacto ambiental modalidad general:
+
+1\. Considerando proyectos industriales en una superficie menor a 500 m2: 185.00
+
+2\. Considerando proyectos industriales en una superficie de 500 m2 hasta una hectárea: 370.00
+
+3\. Considerando proyectos comerciales de un establecimiento en una superficie menor o igual a una hectárea: 240.00
+
+4\. Considerando proyectos comerciales de dos o más establecimientos en una superficie menor o igual a una hectárea: 500.00
+
+5\. Considerando proyectos de servicios en una superficie menor a una hectárea: 240.00
+
+6\. Considerando proyectos habitacionales
+
+(desarrollo inmobiliario) en una superficie menor a una hectárea: 495.00
+
+7\. Considerado (sic) proyectos de aprovechamiento de recursos abióticos en una superficie menor a una hectárea: 171.00
+
+8\. Considerando proyectos turísticos en una superficie menor a una hectárea: 370.00
+
+9\. Considerando proyectos agropecuarios en una superficie menor a una hectárea: 169.00
+
+10\. Considerando proyectos agropecuarios, específicamente de invernaderos, en una superficie menor a una hectárea: 185.00
+
+11\. Por cada hectárea adicional en la superficie del predio:
+
+11.1. Proyectos turísticos 170.00
+
+11.2. Proyectos habitacionales 213.00
+
+11.3. Proyectos industriales 248.00
+
+11.4. Proyectos Agropecuarios EXENTOS
+
+11.5. Proyectos Comerciales 213.00
+
+11.6. Proyectos de Servicios 213.00
+
+11.7. Proyectos de aprovechamiento de recursos abióticos: 248.00
+
+11.8. Por compensación ambiental, en proyectos donde la construcción sea mayor a los 200 metros cuadrados, se pagará adicionalmente por cada metro cuadrado de construcción: 0.25
+
+*REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 25 DE MARZO DE 2019*
+
+Por evaluación de la manifestación de impacto ambiental modalidad específica: 500.00
+
+1\. Por cada hectárea adicional:
+
+1.1. Proyectos turísticos: 353.00
+
+1.2. Proyectos agropecuarios: 50.00
+
+1.3. Proyectos habitacionales: 381.50
+
+1.4. Proyectos comerciales: 381.50
+
+1.5. Proyectos de servicios: 381.50
+
+1.6. Proyectos industriales: 424.00
+
+1.7. Proyectos de aprovechamiento de recursos abióticos: 424.00
+
+*REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 25 DE MARZO DE 2019*
+
+Por estudios de riesgo ambiental:
+
+1\. Nivel uno: 60.00
+
+2\. Nivel dos: 75.00
+
+*REFORMADO, P.O. 25 DE MARZO DE 2019*
+
+Por la revalidación del resolutivo de impacto ambiental: 180.00
+
+*REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 25 DE MARZO DE 2019*
+
+En materia de mejoramiento ecosistémico:
+
+Venta de planta forestal y frutal de edad menor a un año, por unidad:
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+1\. En charola de un volumen de 170 ml. hasta 250 mil: 0.06
+
+2\. En charola de un volumen de 320 ml. a 500 mil: 0.10
+
+3\. En bolsa de un volumen de 0.5 litros y hasta 1.36 litros
+
+(tamaño de 15x25): 0.10
+
+Venta de planta forestal y frutal de edad mayor a un año, por unidad:
+
+1\. En charola: 0.10
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+2\. En bolsa con capacidad mayor a 1.36 litros (tamaño 15x25) y hasta 5.68 litros (tamaño 25x35): 0.29
+
+3\. En bolsa de un volumen mayor a 5.68 litros
+
+(tamaño 25x35) 1.00
+
+*REFORMADO [N. DE E. ADICIONADO CON SUS NUMERALES], P.O. 31 DE DICIEMBRE DE 2020*
+
+Venta de planta frutal
+
+1\. Limón Persa 0.46
+
+2\. Otros frutales 0.29
+
+(DEROGADO, P.O. 29 DE ENERO DE 2020)
+
+IV En materia de gestión integral de residuos:
+
+Autorizaciones en materia de gestión integral de residuos en sus diferentes modalidades:
+
+1\. De transporte de residuos sólidos urbanos y de manejo especial, para vehículos en función de su capacidad de transporte:
+
+1.1. Hasta 3.5 toneladas: 12.50
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+1.1.1. Por prórroga de la autorización 6.25
+
+1.2. De más de 3.5 y hasta 8 toneladas: 25.00
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+
+1.2.1. Por prórroga de la autorización 12.50
+
+1.3. De más de 8 toneladas: 50.00
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+1.3.1. Por prórroga de la autorización 25.00
+
+2\. De tratamiento de residuos orgánicos, por capacidad de almacenamiento:
+
+2.1. Hasta 30 toneladas: 12.50
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+
+2.1.1. Por prórroga de la autorización 6.25
+
+2.2. De más de 30 y hasta 60 toneladas: 25.00
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+2.2.1. Por prórroga de la autorización 12.50
+
+2.3. De más de 60 toneladas: 50.00
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+
+2.3.1. Por prórroga de la autorización 25.00
+
+3\. De capacidad de almacenamiento temporal y centros de acopio de residuos sólidos urbanos y de manejo especial:
+
+3.1. Hasta 30 toneladas: 12.50
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+3.1.1. Por prórroga de la autorización 6.25
+
+3.2. De más de 30 y hasta 60 toneladas: 25.00
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+
+3.2.1. Por prórroga de la autorización 12.50
+
+3.3. De más de 60 toneladas: 50.00
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+3.3.1. Por prórroga de la autorización 25.00
+
+4\. De capacidad de tratamientos térmicos, químicos, físicos o biológicos de residuos sólidos urbanos y de manejo especial:
+
+4.1. Hasta 30 toneladas: 27.50
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+
+4.1.1. Por prórroga de la autorización 13.75
+
+4.2. De más de 30 y hasta 60 toneladas: 33.00
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+
+4.2.1. Por prórroga de la autorización 16.50
+
+4.3. De más de 60 toneladas: 65.50
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+
+4.3.1. Por prórroga de la autorización 32.75
+
+5\. De operación de un centro de transferencia o disposición final de residuos sólidos:
+
+5.1. Cantidad de residuos que ingresan hasta
+
+10 toneladas: 54.50
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+
+5.1.1. Por prórroga de la autorización 27.25
+
+5.2. Cantidad de residuos que ingresan de más de 10 y hasta 50 toneladas: 87.50
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+
+5.2.1. Por prórroga de la autorización 43.75
+
+5.3. Cantidad de residuos que ingresan de más de 50 y hasta 100 toneladas: 131.00
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+
+5.3.1. Por prórroga de la autorización 65.50
+
+5.4. Cantidad de residuos que ingresan más de 100 toneladas: 218.00
+
+*ADICIONADO, P.O. 29 DE ENERO DE 2020*
+
+5.4.1. Por prórroga de la autorización 109
+
+6\. De remediación de suelos contaminados por residuos sólidos urbanos y de manejo especial:
+
+*REFORMADO, P.O. 25 DE MARZO DE 2019*
+
+6.1. Por hectárea contaminada 60.00
+
+7\. Plan de manejo de residuos sólidos urbanos y de manejo especial:
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2025*
+
+7.1 Registro de plan de manejo de residuos sólidos urbanos y de manejo especial por cantidad de residuos que se genera al año:
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+7.1.1 Hasta 400 kilogramos en peso bruto al año. 20.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+7.1.2 Desde 401 kilogramos hasta 9.99 toneladas. 30.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+7.1.3 Igual o más de 10 toneladas. 40.00
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2025*
+
+7.2 Actualización cada tercer año por cantidad de residuos que se genera al año:
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+7.2.1 Hasta 400 kilogramos en peso bruto al año. 10.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+7.2.2 Desde 401 kilogramos hasta 9.99 toneladas. 20.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+7.2.3 Igual o más de 10 toneladas. 30.00
+
+7.3. Por cada metro cuadrado a constituir considerando proyectos comerciales, de servicios, habitacionales en centros urbanos o ecoturisticos o agropecuarios: 0.25
+
+*REFORMADO [N. DE E. CON SUS SUBNUMERALES], P.O. 31 DE DICIEMBRE DE 2020*
+
+8\. De operación y administración de plantas de valorización de residuos sólidos y comercialización de productos y subproductos:
+
+8.1. Por autorización para su operación 65.5
+
+8.2. Plantas o unidades de valorización de residuos sólidos: 709.50
+
+8.3. Comercialización de productos y subproductos derivados de la actividad: 709.50
+
+8.4. Plantas industriales de metanización de la fracción orgánica de residuos sólidos urbanos: 709.50
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+9\. Disposición de residuos sólidos urbanos a los Ayuntamientos del
+
+Estado de Morelos:
+
+9.1. Con convenio, con base a volumen y sin separación:
+
+9.1.1. Con convenio, con base a volumen al 100% 0.7684
+
+9.1.2. Con convenio, con base al volumen al 95% 0.7948
+
+9.1.3. Con convenio, con base al volumen al 90% 0.8213
+
+9.1.4. Con convenio, con base al volumen al 85% 0.8477
+
+9.1.5. Con convenio, con base al volumen al 80% 0.8742
+
+9.1.6. Con convenio, con base al volumen al 75% 0.9007
+
+9.1.7. Con convenio, con base al volumen al 70% 0.9272
+
+9.1.8. Con convenio, con base al volumen al 65% 0.9537
+
+9.1.9. Con convenio, con base al volumen al 60% 0.9802
+
+9.1.10. Con convenio, con base al volumen al 55% 1.00
+
+9.2. Con convenio, con 100% de volumen y con base a separación primaria:
+
+9.2.1. Con convenio, con 100% de volumen y con base a separación primaria al 100% 0.6623
+
+9.2.2. Con convenio, con 100% de volumen y con base a separación primaria al 75% 0.6888
+
+9.2.3. Con convenio, con 100% de volumen y con base a separación primaria al 50% 0.7153
+
+9.2.4. Con convenio, con 100% de volumen y con base a separación primaria al 25% 0.7418
+
+9.3. Sin convenio. 2.00
+
+10\. Disposición de residuos sólidos urbanos a particulares
+
+10.1. Por tonelada 3.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+11\. Combustible Derivado de Residuos
+
+(CDR):
+
+11.1. Por Kcal de acuerdo a su valor promedio: 0.05
+
+Manifiesto de entrega-recepción de residuos sólidos urbanos y de manejo especial:
+
+Licencia ambiental Morelos:
+
+Para proyectos de construcción o establecimientos industriales, agropecuarios, turísticos, comerciales, de servicios, y de aprovechamiento que tengan interés en instalarse en el estado de Morelos (nuevos):
+
+1\. Micro: 187.00
+
+2\. Pequeño: 270.00
+
+3\. Mediano: 505.00
+
+4\. Grande: 900.00
+
+Para proyectos de construcción o establecimientos comerciales, de servicios, industriales, turísticos, agropecuarios que ya cuenten con resolutivo de impacto ambiental vigente y pretendan regularizarse en las demás autorizaciones ambientales en competencia ambiental por cada una de:
+
+1\. Micro: 46.50
+
+2\. Pequeño: 68.00
+
+3\. Mediano: 126.00
+
+4\. Grande: 225.00
+
+Para proyectos de construcción o establecimientos industriales, agropecuarios, turísticos, comerciales, de servicios, y de aprovechamiento que ya cuenten con todas las autorizaciones ambientales de competencia estatal vigentes y pretendan obtener la licencia ambiental Morelos, por cada una de ellas:
+
+1 Micro: EXENTO
+
+2\. Pequeño: EXENTO
+
+3\. Mediano: EXENTO
+
+4\. Grande: EXENTO
+
+*REFORMADA [N. DE E. CON SUS INCISOS, NUMERALES Y SUBNUMERALES], P.O. 31 DE DICIEMBRE DE 2020*
+
+En materia de ordenamiento territorial:
+
+Búsqueda de expediente: 1.32
+
+Consulta de expediente con una duración máxima de 1 hora 30 minutos, dentro del horario autorizado de 8:00 a 15:00 horas: 2.00
+
+Copia simple de documentos:
+
+1\. Copia tamaño carta:
+
+1.1. Por la primera página: 0.06
+
+1.2. De la página 2 a la página 50, por página: 0.01
+
+1.3. De la página 51 en adelante, por página: 0.006
+
+2\. Copia tamaño oficio:
+
+2.1. Por la primera página: 0.09
+
+2.2. De la página 2 a la página 50, por página: 0.02
+
+2.3. De la página 51 en adelante por página: 0.009
+
+3\. Copia tamaño doble carta:
+
+3.1. Por la primera página: 0.10
+
+3.2. De la página 2 a la página 50, por página: 0.02
+
+3.3. De la página 51 en adelante por página: 0.01
+
+Copia simple de plano:
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+1\. Plano de 90 cm x 60 cm: 1.32
+
+2\. Por cada fracción adicional
+
+(por lado):
+
+2.1. Por cada 30 cm adicionales de ancho: 0.60
+
+2.2. Por cada 30 cm adicionales de longitud: 0.40
+
+*ADICIONADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+3\. Plano con dimensiones menores de 90X60 cm: 1.00
+
+Copia certificada de documento:
+
+1\. Por la primera página: 0.25
+
+2\. De la página 2 a la página 50 por página: 0.13
+
+3\. De la página 51 en adelante por página: 0.06
+
+Copia certificada de plano:
+
+1\. Plano de 90 cm x 60 cm: 2.65
+
+2\. Por cada fracción adicional
+
+(por lado):
+
+2.1. Por cada 30 cm adicionales de ancho: 0.90
+
+2.2. Por cada 30 cm adicionales de longitud: 0.80
+
+*ADICIONADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+3\. Plano con dimensiones menores de 90X60 cm: 2.00
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 17 DE NOVIEMBRE DE 2022*
+
+Opinión técnica en materia de uso de suelo en el marco de los
+
+Programas de Desarrollo Urbano
+
+Sustentable:
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+1\. De un predio, parcela o polígono sin compatibilidades de uso de suelo: 2.00
+
+2\. De un predio, parcela o polígono con compatibilidades de un solo uso de suelo 6.00
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+3\. Sobre la compatibilidad de uso de suelo respecto de un proyecto o anteproyecto
+
+(sin planos arquitectónicos) ubicado en un predio, parcela o polígono: 6.00
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+4\. Sobre la compatibilidad de uso de suelo respecto de un proyecto o anteproyecto
+
+(anexando planos arquitectónicos) sobre un predio, parcela o polígono: 8.00
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+5\. Sobre el potencial de densificación
+
+(poblacional o de vivienda) respecto al uso de suelo de un predio, parcela o polígono: 15.00
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+6\. Sobre el potencial de densificación
+
+(poblacional o de vivienda) respecto al uso de suelo de un predio, parcela o polígono
+
+(anexando planos arquitectónicos) 20.00
+
+Opinión técnica de compatibilidad de uso de suelo en materia de
+
+Ordenamiento Ecológico 6.00
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 31 DE DICIEMBRE DE 2020*
+
+En materia de impacto urbano y vial:
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Constancia de no requerimiento de impacto urbano: 33.1170
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Dictamen de impacto vial: 350.00
+
+*REFORMADO [N. DE E. CON SUS NUMERALES Y SUBNUMERALES], P.O. 31 DE DICIEMBRE DE 2020*
+
+Dictamen de impacto urbano:
+
+1\. Apertura, prolongación y ampliación de vías públicas, de carácter regional o primario, no previstas en los programas de desarrollo urbano sustentable, así como para los centros de población que carezcan de ésta: 105.9743
+
+2\. Autorización de fraccionamientos, condominios y conjuntos urbanos que pretendan beneficiarse con la densificación en más de dos rangos, así como en las áreas aptas para el desarrollo urbano para proyectos iguales o superiores a cien viviendas.
+
+2.1. Autorización de fraccionamientos, condominios y conjuntos urbanos que pretendan beneficiarse con la densificación en más de dos rangos, de acuerdo con los siguientes criterios:
+
+2.1.1. Densificación máxima permitida hasta 3 rangos de densidad de población 130.00
+
+2.1.2. Densificación máxima permitida hasta 4 rangos de densidad de población 200.00
+
+2.1.3. Densificación máxima permitida hasta 5 rangos de densidad de población 270.00
+
+2.1.4. Densificación máxima permitida hasta 6 rangos de densidad de población 340.00
+
+2.1.5. Densificación máxima permitida hasta 7 rangos de densidad de población 410.00
+
+2.1.6. Densificación máxima permitida hasta 8 rangos de densidad de población 480.00
+
+2.1.7. Densificación máxima permitida hasta 9 rangos de densidad de población 550.00
+
+2.2. Autorización de fraccionamientos, condominios y conjuntos urbanos en áreas aptas para el desarrollo urbano para proyectos iguales o superiores a cien viviendas, de acuerdo con los siguientes criterios:
+
+2.2.1. Autorización de fraccionamientos, condominios y conjuntos urbanos en áreas aptas para el desarrollo urbano, para los proyectos que se encuentre en el rango de 100 a 500 viviendas 165.60
+
+2.2.2. Autorización de fraccionamientos, condominios y conjuntos urbanos en áreas aptas para el desarrollo urbano, para los proyectos que se encuentren en el rango de 501 a 1000 viviendas: 238.50
+
+2.2.3. Autorización de fraccionamientos, condominios y conjuntos urbanos en áreas aptas para el desarrollo urbano, para los proyectos que se encuentre en el rango de 1,001 a 2,500 viviendas: 331.20
+
+2.2.4. Autorización de fraccionamientos, condominios y conjuntos urbanos en áreas aptas para el desarrollo urbano, para los proyectos superiores a 2,501 viviendas 397.40
+
+3\. Proyectos de ampliación de vivienda:
+
+3.1. Cuando la suma de lo existente y el incremento rebase los 5,000 metros cuadrados de construcción: 172.2082
+
+3.2. Cuando ya se tenga una evaluación de impacto urbano, y se incrementen más de
+
+2,500 metros cuadrados de construcción: 139.0913
+
+4\. Proyectos de ampliación de usos no habitacionales:
+
+4.1. Cuando la suma de lo existente y el incremento rebase 5,000 metros cuadrados de construcción: 211.9486
+
+4.2. Cuando ya se tenga evaluación de impacto urbano y se incrementen más de 2,500 metros cuadrados de construcción: 162.2731
+
+5\. De 1,000 metros cuadrados de construcción en adelante:
+
+5.1. Edificación de oficinas, despachos y consultorios, locales de comercios o servicios. 158.9615
+
+5.2. Bodegas o almacenes: 185.4550
+
+5.3. Industria química, farmacéutica, mecánica, automotriz, de ensamble, plantas de manufactura, tratamiento o producción de cualquier tipo: 264.9358
+
+5.4. Equipamiento: 158.9615
+
+5.5. Hoteles, moteles, hostales o posadas: 158.9615
+
+5.6. Centros comunitarios regionales y culturales, museos, centros de exposiciones temporales, galerías y similares: 158.9615
+
+5.7. Auditorios, cines, teatros, salas de conciertos o plazas de espectáculos: 264.9358
+
+5.8. Centros de convenciones y salones o jardines destinados para fiestas y banquetes: 238.3442
+
+5.9. Restaurantes, bares, cantinas, botaneras, centros o clubes nocturnos, centros de espectáculos, discotecas: 238.4442
+
+6\. De 5,000 metros cuadrados de construcción en adelante:
+
+6.1. Centrales de abasto de cualquier tipo: 397.4036
+
+6.2. Academias e institutos de capacitación técnica, profesional o comercial: 264.9358
+
+7\. De 10,000 metros cuadrados de terreno en adelante:
+
+7.1. Granjas, rastros, zoológicos, acuarios y jardines botánicos, etnobotánicas, piscícolas, aviarios o herbolarios: 397.4036
+
+7.2. Locales contengan de forma legal flora o fauna de cualquier especie 198.7018
+
+7.3. Proyectos de usos mixtos (habitacional, comercio, servicios o equipamiento): 264.9358
+
+7.4. Oficinas, despachos y consultorios, comercios, servicios: 397.4036
+
+7.5. Industria: 503.3779
+
+7.6. Equipamiento: 397.4096
+
+8\. Cualquier superficie:
+
+8.1. Depósitos o almacenamiento de combustible; estaciones de servicio de combustible para carburación diésel, gas LP y gas natural: 529.87
+
+8.2 Tiendas de autoservicio, departamentales, centros comerciales y mercados, con excepción de las tiendas de conveniencia: 397.40
+
+8.3. Institutos o escuelas de educación media superior y universidades o institutos politécnicos; instituciones o centros de estudio de posgrado y centros de investigación públicos o privados: 397.40
+
+8.4. Panteones, crematorios, velatorios y columbarios; 397.40
+
+8.5. Arenas de box y luchas, plazas de toros, lienzos charros, palenques y similares;
+
+estadios, hipódromos, autódromos, velódromos y similares; centros de espectáculos: 529.87
+
+8.6. Centros de readaptación o reintegración social, clínicas contra adicciones, reformatorios o tutelares: 529.87
+
+8.7. Terminales de autobuses de pasajeros o aeropuertos: 397.40
+
+8.8. Parques industriales: 635.85
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Factibilidad urbana y ambiental de un predio o polígono: 33.1170
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Factibilidad urbana y ambiental de un predio o polígono que incluya un proyecto arquitectónico determinado. 66.234
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Emisión de Dictamen de Congruencia para Modificación de uso o destino del suelo 735.85
+
+*REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 25 DE MARZO DE 2019*
+
+En materia del parque estatal urbano barranca de
+
+Chapultepec:
+
+Admisión general al parque estatal urbano barranca de
+
+Chapultepec:
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
+
+1\. Admisión general La cantidad en UMA equivalente a \$10.00
+
+2\. Adultos mayores y personas con discapacidad: EXENTO
+
+3\. Visitas escolares organizadas por escuelas públicas de educación básica (sólo estudiantes) EXENTAS
+
+*REFORMADO [N. DE E. CON SUS NUMERALES], P.O. 29 DE ENERO DE 2020*
+
+Atracciones concesionadas del parque estatal urbano barranca de
+
+Chapultepec:
+
+1\. Herpetario: La cantidad en UMA equivalente a \$10.00
+
+2\. Granjita paraíso: La cantidad en UMA equivalente a \$10.00
+
+3\. Eco lanchas: La cantidad en UMA equivalente a \$10.00
+
+4\. Tirolesa: La cantidad en UMA equivalente a \$10.00
+
+5\. Muro de escalar: La cantidad en UMA equivalente a \$10.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+6\. Orquidiario La cantidad en UMA equivalente a \$10.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+7\. Juegos infantiles no mecánicos La cantidad en UMA equivalente a \$10.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+8\. Teatro de Títeres La cantidad en UMA equivalente a \$10.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+9\. Telescopio Público La cantidad en UMA equivalente a \$10.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+10\. Tren La cantidad en UMA equivalente a \$10.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+11\. Cabaña La cantidad en UMA equivalente a \$10.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+12\. Planetario La cantidad en UMA equivalente a \$10.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+13\. Eurobongie La cantidad en UMA equivalente a \$10.00
+
+*ADICIONADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+14\. Telaraña La cantidad en UMA equivalente a \$10.00
+
+(DEROGADO, P.O. 22 DE DICIEMBRE DE 2025)
+
+Otros servicios del parque estatal urbano barranca de
+
+Chapultepec:
+
+1\. (DEROGADO, P.O. 22 DE DICIEMBRE DE 2025)
+
+2\. (DEROGADO, P.O. 22 DE DICIEMBRE DE 2025)
+
+3\. (DEROGADO, P.O. 22 DE DICIEMBRE DE 2025)
+
+4\. Exposiciones semifijas
+
+(por día): 2.50
+
+5\. Exposiciones semifijas (por día), de exposiciones registrados (sic) en el
+
+Programa estatal Mercado Verde Morelos EXENTAS
+
+*ADICIONADO [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2025*
+
+6 Foro Tlahuica (por evento)
+
+Sin fines de lucro 103
+
+Con fines de lucro 207.8
+
+Con fines de lucro 2 o más funciones 350
+
+*ADICIONADO [N. DE E. CON SUS INCISOS], P.O. 22 DE DICIEMBRE DE 2025*
+
+7 Otros espacios (por evento)
+
+Sin fines de lucro 103
+
+Con fines de lucro 207.8
+
+Con fines de lucro 2 o más funciones 350
+
+*ADICIONADA [N. DE E. CON SU INCISO Y NUMERALES], P.O. 25 DE MARZO DE 2019*
+
+En materia de protección al ambiente
+
+Copias certificadas de expedientes administrativos instaurados en la
+
+Procuraduría de Protección al Ambiente del estado de Morelos.
+
+1\. Por la primera página. 0.2649
+
+2\. A partir de la página 2 a la página 50, por página. 0.1325
+
+3\. A partir de la página 51 en adelante, por páginas. 0.0662
+
+###### Artículo 86.
+
+(DEROGADO, P.O. 26 DE DICIEMBRE DE 2012)
+
+#### Capítulo SÉPTIMO · SERVICIOS DE VERIFICACIÓN VEHICULAR
+
+###### Artículo 87.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Los derechos por la prestación de servicios de verificación vehicular obligatoria a que deben ser sometidos los vehículos automotores en circulación en el Estado de Morelos, se actualizarán anualmente en la Ley de Ingresos del Estado, conforme a la Ley de Equilibrio Ecológico y la Protección al Ambiente del Estado de Morelos; a las Normas Oficiales Mexicanas en materia ambiental y al Acuerdo que establece el Programa de Verificación Vehicular obligatoria para el Estado de Morelos.
+
+###### Artículo 88.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Son sujetos de los derechos establecidos en este capítulo, las personas físicas y las personas morales propietarias o poseedoras de vehículos automotores en circulación registrados en el Estado de Morelos.
+
+###### Artículo 89.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Todos los vehículos automotores en circulación en el Estado de Morelos, deben ser sometidos a verificación en los periodos que establezca el programa de verificación vehicular obligatoria para el Estado de Morelos, ante los centros de verificación vehicular autorizados por el Poder Ejecutivo del Estado de Morelos a través de la Secretaría de Desarrollo Sustentable, como lo establece la Ley de Equilibrio Ecológico y la Protección al Ambiente del Estado de Morelos.
+
+###### Artículo 90.
+
+*REFORMADO, P.O. 26 DE DICIEMBRE DE 2012*
+
+Los derechos por concepto de verificación vehicular los ejercerá la Secretaría de Desarrollo Sustentable del Poder Ejecutivo del Estado de Morelos.
+
+###### Artículo 91.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2023*
+
+Los vehículos que no hayan sido verificados en los plazos y condiciones estipuladas en el Programa de Verificación Vehicular Obligatoria para el estado de Morelos, serán considerados extemporáneos y los propietarios o poseedores de los mismos, se harán acreedores al pago de la multa única por el o los periodos de verificación vehicular, que conforme al calendario establecido en el Programa de Verificación Vehicular Obligatoria para el estado de Morelos, se encuentren vencidos.
+
+La multa a que se refiere el párrafo anterior, no será aplicable cuando el vehículo no haya podido ser presentado a la verificación vehicular dentro de los plazos y condiciones contempladas en el Programa de Verificación Vehicular Obligatoria para el Estado de Morelos, en los siguientes casos:
+
+Cuando por motivo de robo, el poseedor o propietario no haya contado con la plena posesión del vehículo para presentarlo a la verificación vehicular dentro de los plazos establecidos, siempre que se acredite la denuncia ante las autoridades correspondientes;
+
+Cuando por siniestro, el vehículo haya sido declarado con pérdida parcial por alguna institución aseguradora, y para su reparación, se requiera la inmovilización del vehículo que le impida realizar la verificación vehicular dentro de los plazos establecidos, siempre y cuando se acredite lo anterior por la misma institución aseguradora.
+
+No será aplicable lo dispuesto en esta fracción tratándose de siniestros en los que el conductor del vehículo automotor se encontraba en estado de ebriedad o bajo los efectos de sustancias enervantes.
+
+###### Artículo 92.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+El importe de las sanciones a que se hagan acreedores los sujetos obligados al pago de estos derechos, deberá de ser liquidado junto con estos últimos, de conformidad con lo establecido en el programa de verificación vehicular obligatoria para el Estado de Morelos.
+
+###### Artículo 93.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Los ingresos que perciba el Estado por los servicios de verificación vehicular, se recaudarán a través de la Secretaría.
+
+#### Capítulo SÉPTIMO BIS · DE LOS SERVICIOS EN MATERIA DE AGUA Y SANEAMIENTO
+
+###### Artículo 93 bis.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los servicios que presta la Comisión Estatal del Agua causarán derechos y se pagarán previamente por los interesados conforme a esta Ley, con base en los términos siguientes:
+
+*[N. DE E. VÉASE TABLA EN EL P.O. DE 22 DE DICIEMBRE DE 2016, PÁGINAS DE LA 45 A LA 46.]*
+
+###### Artículo 93 Bis-1.
+
+*ADICIONADO, P.O. 26 DE DICIEMBRE DE 2012*
+
+Por el estudio, trámite y expedición del dictamen de factibilidad de obra hidráulica, incluyendo su inscripción en el Registro de Obras Hidráulicas a cargo de la Comisión Estatal del Agua, se pagará el derecho conforme a las siguientes cuotas:
+
+*REFORMADO, P.O. 24 DE DICIEMBRE DE 2014*
+
+Por cada dictamen de factibilidad de obra hidráulica, deberá pagar a la Comisión Estatal de Agua, por concepto de derechos el 2% del monto total de la obra presentado para la obtención del respectivo dictamen.
+
+Por cada dictamen de factibilidad de estudio o proyecto de obra hidráulica, incluyendo su registro, deberán pagar por concepto de derechos el 2% del monto total estimado o contratado para la realización del estudio o proyecto.
+
+###### Artículo 93 Bis-2.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Por la elaboración total o parcial de estudios de pre inversión, proyectos ejecutivos o técnicos en materia de agua, se pagarán los derechos, conforme a lo siguiente:
+
+Tarifa en UMA
+
+Por la elaboración total del proyecto ejecutivo:
+
+De agua potable por hectárea: 68.50
+
+De drenaje y alcantarillado por hectárea: 96.00
+
+Por la elaboración total del estudio de pre inversión:
+
+De Geohidrológico: 821.50
+
+Análisis hidráulico: 958.50
+
+###### Artículo 93 Bis-3.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Por la elaboración de estudios básicos, relacionados con topografía, geología, hidrología hidráulica o ingeniería se pagará el derecho por la cantidad equivalente a 1,686.50 UMA.
+
+###### Artículo 93 Bis-4.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Las aguas residuales provenientes de plantas de tratamiento podrán ser aprovechadas y reutilizadas para actividades donde el público usuario este expuesto directamente o en contacto físico y actividades donde el público en general este expuesto indirectamente o en contacto físico incidental y de acceso restringido.
+
+La tarifa por el reúso de estas aguas residuales tratadas se hará en razón de lo siguiente:
+
+Tarifa en UMA
+
+Por cada pipa (6 m3) de agua residual tratada con fines de servicio público con contacto directo y con destino de traslado a veinte kilómetros de distancia desde el punto de llenado: 5.50
+
+Por cada pipa (6 m3) de agua residual tratada con fines de servicio al público con contacto indirecto u ocasional y con destino de traslado a veinte kilómetros de distancia desde el punto de llenado: 4.00
+
+Por cada cinco kilómetros adicionales de distancia desde el punto de llenado en cualquier de los dos supuestos señalados: 0.50
+
+Por cada carga residual tratada con fines de servicio al público con contacto directo, por metro cúbico: 0.07
+
+Por cada carga de agua residual tratada con fines de servicio al público con contacto indirecto u ocasional, por metro cúbico: 0.05
+
+###### Artículo 93 Bis-5.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Por la consultoría y asesoría especializada que brinde la Comisión Estatal del Agua al público en general, se cobrará la cantidad equivalente a 10.50 UMA por hora.
+
+*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2014*
+
+Para determinar el costo del servicio de consultoría y asesoría a que se refiere el párrafo anterior, se deberá considerar el tiempo invertido en el desarrollo de los trabajos e investigación que realice la Comisión Estatal de Agua con motivo del servicio solicitado.
+
+#### Capítulo OCTAVO · SERVICIOS DE LA POLICÍA INDUSTRIAL, BANCARIA Y AUXILIAR
+
+###### Artículo 94.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Los servicios de la Policía Industrial, Bancaria y Auxiliar del Estado, causarán derechos y se pagarán una vez que se haya prestado el servicio a los interesados, con base en los términos siguientes:
+
+Tarifa en UMA
+
+Por un policía en 12 horas de servicio diurno
+
+Riesgo Bajo
+
+1\. Tarifa diaria 5.16
+
+2\. Tarifa mensual 155.00
+
+Riesgo Medio
+
+1\. Tarifa diaria 6.66
+
+2\. Tarifa mensual 200.00
+
+Riesgo Alto
+
+1\. Tarifa diaria 8.80
+
+2\. Tarifa mensual 264.55
+
+Por un policía en 24 horas de servicio
+
+Riesgo Bajo
+
+1\. Tarifa diaria 10.33
+
+2\. Tarifa mensual 310
+
+Riesgo Medio
+
+1\. Tarifa diaria 13.33
+
+2\. Tarifa mensual 400
+
+Riesgo Alto
+
+1\. Tarifa diaria 18.66
+
+2\. Tarifa mensual 560
+
+Por la prestación del servicio nocturno por
+
+12 horas por un policía
+
+Riesgo Bajo
+
+1\. Tarifa diaria 6.5
+
+2\. Tarifa mensual 195.00
+
+Riesgo Medio
+
+1\. Tarifa diaria 7.16
+
+2\. Tarifa mensual 215
+
+Riesgo Alto
+
+1\. Tarifa diaria 9.35
+
+2\. Tarifa mensual 284.90
+
+Por la prestación de servicios extraordinarios por 12 horas por un policía
+
+1\. Tarifa diaria 8.80
+
+2\. Tarifa mensual 264.55
+
+Por la prestación del servicio extraordinario por 24 horas por un policía
+
+1\. Tarifa diaria 18.66
+
+2\. Tarifa mensual 560
+
+Por la prestación del servicio de escoltas por cada elemento:
+
+1\. Tarifa diaria 20
+
+2\. Tarifa mensual 480
+
+Para la clasificación del riesgo se estará a lo siguiente:
+
+Riesgo Bajo: Los servicios prestados en los que no se requiera portar armamento;
+
+Riesgo Medio: los servicios prestados en los que se requiera portar armamento, y
+
+Riesgo Alto: los servicios prestados en los lugares en los que se resguarden valores, para los que sea indispensable portar armamento.
+
+#### Capítulo NOVENO · DEL CONTROL DE LOS SERVICIOS DE SEGURIDAD PRIVADA
+
+###### Artículo 95.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Son contribuyentes de los derechos establecidos en este Capítulo, las personas físicas y las personas morales que se dediquen a proporcionar servicios de seguridad privada en el Territorio del Estado.
+
+###### Artículo 96.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Los derechos por registro de control y vigilancia de las personas físicas o personas morales que se dediquen a la prestación de los servicios de seguridad privada se causarán y pagarán con base en los términos siguientes:
+
+Tarifa UMA
+
+Por la autorización de servicios de seguridad privada en los bienes o seguridad privada en personas. 212.25
+
+Por la revalidación de la autorización de servicios de seguridad privada en los bienes o seguridad privada en personas. 106.5
+
+Por la autorización de servicios de seguridad electrónica, seguridad de la información o servicios de actividad vinculada con servicios de seguridad privada de blindaje. 120
+
+Por la revalidación de la autorización de servicios de seguridad electrónica, seguridad de la información o servicios de actividad vinculada con servicios de seguridad privada de blindaje. 80
+
+Por la autorización de servicios de custodia y resguardo de vehículos 50
+
+Por la revalidación de la autorización de servicios de custodia y resguardo de vehículos 35
+
+Por la autorización de traslado y custodia de fondos, valores o bienes: vinculados con el servicio de seguridad 295.50
+
+Por la revalidación anual de la autorización de traslado y custodia de fondos, valores o bienes: vinculados con el servicio de seguridad 212.25
+
+Por la consulta de antecedentes de cada elemento por registrar. 1.50
+
+Por el registro de cada elemento de seguridad 2.00
+
+Por la expedición de la credencial individual de cada elemento que acredita el registro del elemento ante la dirección 1.50
+
+XII Por expedición de constancias de trámite, de personal, de equipo y de status. 2.5
+
+XIII Por el registro de cada vehículo 1.5
+
+XIV Por el registro de equipo 2.0
+
+XV Por el estudio de procedencia de la autorización o revalidación 10
+
+#### Capítulo NOVENO BIS · DE LOS SERVICIOS DE EVALUACIÓN DE CONTROL DE CONFIANZA
+
+###### Artículo 96 Bis.
+
+(DEROGADO, P.O. 31 DE DICIEMBRE DE 2020)
+
+#### Capítulo DÉCIMO · DE LOS SERVICIOS PRESTADOS POR INSTITUCIONES EDUCATIVAS PRIVADAS
+
+###### Artículo 97.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los servicios que se prestan a Instituciones Privadas de Educación de Nivel Superior por parte de la Secretaría de Educación, causarán derechos y se pagarán previamente por los interesados conforme a esta ley, con base en los términos siguientes:
+
+Tarifa en UMA
+
+Por el análisis de factibilidad para otorgar el acuerdo de autorización para impartir educación o el Reconocimiento de Validez Oficial de Estudios, (RVOE) a particulares, por cada plan de estudios de tipo superior: 100.50
+
+Por el otorgamiento del acuerdo de Reconocimiento de Validez Oficial de Estudios (RVOE), por cada plan de estudios de educación superior: 34.00
+
+Cambio de titular del acuerdo de RVOE: 43.50
+
+Cambio de domicilio, ampliación de domicilio o establecimiento de un nuevo plantel, respecto de cada plan de estudios con RVOE de tipo superior: 43.50
+
+Actualización o cambios al plan y programa de estudios (denominación, objetivo general, perfil de egreso, la organización del plan o la modalidad educativa), con RVOE: 53.00
+
+Inspección y vigilancia de establecimientos educativos particulares por alumno inscrito en cada ciclo escolar (semestre, cuatrimestre): 1.00
+
+Inscripción por alumno en curso de verano o invierno: 2.50
+
+Inscripción por alumno en asignaturas libres: 1.00
+
+Exámenes extraordinarios por asignatura, por alumno: 1.00
+
+Exámenes a título de suficiencia por asignatura por alumno: 1.00
+
+Inscripción por alumno en curso de regularización por recursamiento (por asignatura): 2.50
+
+Solicitud de equivalencia de estudios realizados en el sistema educativo nacional: 8.50
+
+Solicitud de dictamen técnico o revalidación de estudios realizados en el extranjero: 8.50
+
+*REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Autenticación de certificados de estudios por ciclo escolar (semestre, cuatrimestre):
+
+Certificado de estudios 1.00
+
+Certificado de estudios de manera electrónica: 2.00
+
+Certificación o legalización de firmas de títulos, certificados parciales y totales de instituciones con RVOE estatal: 1.50
+
+Notificación de exámenes profesionales o de grado, de licenciatura o posgrado (especialidad, maestría o doctorado): 3.00
+
+*REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Autenticación de diploma, título o grado:
+
+Diploma, título o grado: 3.00
+
+Diploma, título o grado de manera electrónica: 6.00
+
+Compulsa de documentos emitidos por la autoridad o institución educativa por hoja: 0.10
+
+Solicitud de duplicado de certificado de estudios de instituciones extintas: 2.00
+
+Reposición de documento de equivalencia o revalidación de tipo superior, por extravío o deterioro: 2.00
+
+Autorización de sinodal (por docente): 2.00
+
+###### Artículo 98.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los servicios que se presta (sic) a Instituciones Privadas de Educación de Nivel Medio Superior por parte de la Secretaría de Educación, causarán derechos y se pagarán previamente por los interesados conforme a esta Ley, con base en los términos siguientes:
+
+Tarifa en UMA
+
+Por el análisis de factibilidad para otorgar el acuerdo de reconocimiento de validez oficial de estudios (RVOE) para impartir educación media superior a particulares: 59.50
+
+Exámenes extraordinarios o regularización por signatura por alumno registrado en bachillerato general con RVOE: 1.00
+
+Expedición de duplicado de certificado de estudios de instituciones extintas: 2.00
+
+Solicitud de revalidación de nivel media superior realizados en el extranjero: 4.00
+
+Solicitud de equivalencia de estudios de nivel medio superior: 4.00
+
+*REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Autenticación de certificado de estudios, expedida por particulares por ciclo escolar (semestre o cuatrimestre) 1.00
+
+Certificado de estudios 1.00
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 29 DE DICIEMBRE DE 2023*
+
+Certificado de estudios de manera electrónica: 2.00
+
+Inspección y vigilancia de establecimientos educativos particulares, por alumno inscrito en cada ciclo escolar
+
+(semestre o cuatrimestre): 1.00
+
+Por inscripción de alumno en curso de regularización: 2.00
+
+Inscripción por alumno en curso de verano: 2.00
+
+Asignaturas libres por alumno inscrito: 1.00
+
+Reposición de resolutivo por hoja: 0.10
+
+Legalización de firmas en documentos de instituciones con RVOE: 1.50
+
+Cambio de titular del acuerdo de RVOE: 24.50
+
+Cambio o ampliación de domicilio o establecimiento de un plantel adicional: 24.50
+
+Reposición de documento de equivalencia o revalidación de tipo medio superior: 2.00
+
+###### Artículo 99.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los servicios que se prestan a Instituciones Privadas de Educación Técnica por parte de la Secretaría de Educación, causarán derechos y se pagarán previamente por los interesados conforme a esta Ley, con base en los términos siguientes:
+
+Tarifa en UMA
+
+Por solicitud de incorporación a nivel técnico: 45.00
+
+Por el otorgamiento del acuerdo de Reconocimiento de
+
+Validez Oficial de Estudios (RVOE), por cada plan de estudios de educación técnica profesional: 22.50
+
+Inspección y vigilancia por alumno inscrito en cada ciclo escolar (semestre, cuatrimestre): 1.00
+
+Exámenes extraordinarios por asignatura, por alumno: 0.50
+
+Exámenes a título de suficiencia por asignatura, por alumno: 0.50
+
+*REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Autentificación de firmas de certificados de estudios:
+
+Certificados de estudios 1.50
+
+Certificados de estudios de manera electrónica: 3.00
+
+*REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
+
+VII Autentificación de firmas de diploma educación técnica:
+
+Diploma educación técnica: 1.50
+
+Diploma educación técnica de manera electrónica: 3.00
+
+Duplicado de certificado de estudios o diploma: 1.50
+
+Otorgamiento de diplomas o certificado de escuelas extintas: 1.50
+
+Solicitud de nuevo acuerdo de reconocimiento de validez oficial de estudios: 22.50
+
+Cambio de domicilio, establecimiento de un nuevo plantel respecto de cada plan de estudios con
+
+RVOE de educación técnica: 22.50
+
+Examen profesional: 2.50
+
+*REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
+
+XIII Autentificación de título:
+
+Título Físico 3.00
+
+Título de manera electrónica: 6.00
+
+Solicitud de número de registro para diplomados y cursos (educación continua): 44.50
+
+Autentificación de firmas y diplomas
+
+(educación continua): 1.50
+
+###### Artículo 99 Bis.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los servicios que presta la Coordinación Estatal del Subsistema de Preparatoria Abierta, causarán derechos y se pagarán previamente por los interesados conforme a esta ley, con base en los términos siguientes:
+
+Tarifa en UMA
+
+Para estudiantes:
+
+Inscripción: 2.00
+
+Constancia: 0.50
+
+(DEROGADO, P.O. 17 DE NOVIEMBRE DE 2022)
+
+Duplicado credencial: 1.00
+
+Duplicado de certificado: 1.00
+
+*ADICIONADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Derecho de Examen: 0.86
+
+Para centros de asesoría:
+
+Apertura: 18.00
+
+Anualidad: 18.00
+
+Credencial para el personal administrativo: 0.50
+
+Duplicado de credencial centros: 1.00
+
+Convenios centros de asesoría: 18.00
+
+Aspirantes a educación media superior:
+
+Examen único de educación media superior: 3.00
+
+Público en general, capacitación por persona:
+
+(DEROGADO, P.O. 17 DE NOVIEMBRE DE 2022)
+
+Elaboración de reactivos de evaluación: 53.00
+
+Introducción a las tecnologías de información: 88.50
+
+Estrategias y técnicas de aprendizaje: 21.50
+
+Enseñanza en el enfoque de las competencias: 21.5
+
+Por cuanto hace al inciso B) que antecede, los estudiantes de preparatoria abierta serán beneficiados con un descuento del 50%.
+
+*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 17 DE NOVIEMBRE DE 2022*
+
+Para los subsistemas a educación media superior (con convenio)
+
+Por sustentante del Examen único de educación superior
+
+(Paquete A) 3.00
+
+Por sustentante del Examen único de educación superior
+
+(Paquete B) 1.01
+
+Por sustentante del Examen único de educación superior
+
+(Paquete C) 0.89
+
+#### Capítulo DÉCIMO BIS · DE LOS SERVICIOS DE EDUCACIÓN DE NIVEL BÁSICO Y NORMAL PRESTADOS POR INSTITUCIONES PRIVADAS
+
+###### Artículo 99 Bis-1.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los servicios que se prestan a Instituciones Privadas de Educación de Nivel Básico y Normal por parte de la Secretaría de Educación, causarán derechos y se pagarán previamente por los interesados conforme a esta Ley, con base en los términos siguientes:
+
+Tarifa en UMA
+
+Por solicitud estudio resolución de trámite de:
+
+Cambio o ampliación de domicilio, o establecimiento de un plantel adicional, respecto de cada plan de estudios con autorización o reconocimiento de validez oficial: 40.00
+
+Por solicitud, estudio y tramite de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere la modalidad: 12.00
+
+Por solicitud, estudio y trámite de reconocimiento de validez oficial de estudios de los niveles de educación especial e inicial y de formación para el trabajo, sea cual fuere la modalidad: 12.00
+
+Por resolución de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere su modalidad: 66.50
+
+Por resolución de reconocimiento de validez oficial de estudios de los niveles educación especial e inicial: 67.00
+
+Exámenes a título de suficiencia:
+
+De educación primaria: 2.00
+
+De educación secundaria, por materia: 1.00
+
+Exámenes extraordinarios por materia:
+
+De educación secundaria: 0.50
+
+De tipo superior (educación normal): 1.00
+
+Revisión de certificados de terminación de estudios de tipo superior (escuelas particulares): 0.50
+
+Expedición y certificación de título: 2.00
+
+Expedición de reposición de certificados de terminación de estudios:
+
+De educación básica: 1.00
+
+De tipo superior: 2.00
+
+Por solicitud de revalidación de estudios de educación básica: 2.00
+
+Consulta de archivo: 1.00
+
+Por solicitud de equivalencia de estudios de educación básica: 2.00
+
+Inspección y vigilancia de establecimientos educativos particulares, por alumno inscrito en cada ejercicio escolar:
+
+De educación superior: 1.50
+
+De educación secundaria: 1.00
+
+De educación primaria: 1.00
+
+De educación preescolar: 1.00
+
+De educación inicial: 1.00
+
+Certificación de firmas en documentos oficiales: 2.00
+
+Kardex (reposición): 0.20
+
+Duplicado de boleta (público en general): 1.00
+
+Boletas de inicio de ciclo escolar (escuelas particulares): 0.10
+
+Reposición de boletas (planteles): 0.10
+
+Sello del sistema educativo nacional: 2.0
+
+Expedición de constancias: 0.50
+
+Certificación de título o acta de examen profesional: 4.00
+
+Certificación de firmas en documentos oficiales para el extranjero: 2.00
+
+Bases para la obtención de autorización o reconocimiento de validez oficial de estudios: 6.50
+
+Validación de boletas de educación normal: 1.00
+
+Diplomas: 1.00
+
+Pago de cambio de titular del acuerdo de autorización o reconocimiento de validez oficial de estudios (por nivel educativo): 66.00
+
+Pago de reposición del formato de certificación de estudios de educación normal: 1.50
+
+Pago de reposición del formato de título de educación normal: 1.50
+
+Pago de reposición del formato de certificado de educación normal: 1.50
+
+Pago del refrendo de autorización o reconocimiento de validez oficial de estudios: 9.00
+
+Pago de solicitud de revalidación de nivel secundaria (por grado escolar): 2.00
+
+Cambio de nombre de escuela particular (por nivel educativo): 18.00
+
+#### Capítulo DÉCIMO PRIMERO · REGISTRO DE TÍTULOS PROFESIONALES, EXPEDICIÓN DE CÉDULAS Y CONEXOS
+
+###### Artículo 100.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Están obligados al Registro de Títulos señalado en este Capítulo, quienes ejerzan una profesión en el Estado de Morelos con arreglo a la Ley sobre el Ejercicio de las Profesiones en el Estado de Morelos.
+
+###### Artículo 101.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Son objeto de pago de derechos los servicios de registro de títulos profesionales, expedición de cédulas y otros servicios conexos, los cuales se causarán y se pagarán previamente por los interesados conforme a esta ley, con base en los términos siguientes:
+
+Tarifa en UMA
+
+Registro de títulos profesionales:
+
+De carrera hasta dos años: 12.50
+
+De carrera hasta cuatro años y de carreras técnicas cualquiera que sea su duración: 2.50
+
+De carreras de más de cuatro años: 50.00
+
+Este pago deberá efectuarse dentro de los noventa días naturales siguientes a la fecha de expedición del título.
+
+*REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Expedición de cédula profesional o duplicado:
+
+Cédula profesional estatal o duplicado de manera electrónica: 2.50
+
+Cédula profesional duplicado 2.50
+
+Cédula profesional estatal de manera electrónica: 5.00
+
+*REFORMADA, P.O. 17 DE NOVIEMBRE DE 2022*
+
+Registro de cédula profesional:
+
+Cédula profesional 2.50
+
+Cédula profesional de manera electrónica: 5.00
+
+Registro de cédulas expedidas en otras entidades federativas: 6.00
+
+Registro de colegios de profesionistas:
+
+Colegios que agrupen profesionistas cuyas carreras sean hasta de dos años: 6.00
+
+Colegios que agrupen profesionistas cuyas carreras sean hasta de cuatro años: 11.50
+
+Colegios que agrupen profesionistas cuyas carreras sean más de cuatro años: 17.00
+
+Este pago deberá efectuarse dentro de los 45 días siguientes a la formación de los mismos.
+
+Registro de escuelas y planes de estudio:
+
+Escuelas que impartan enseñanza preparatoria, vocacional, técnica, normal o profesional: 56.50
+
+Inscripción anual de planes de estudio, por cada materia: 1.50
+
+Este pago deberá efectuarse dentro de los 30 días previos al inicio del periodo escolar
+
+Autorizaciones especiales:
+
+Para el ejercicio de una o varias especialidades:
+
+1\. Para carreras hasta de dos años: 1.50
+
+2\. Para carreras hasta de cuatro años: 2.50
+
+3\. Para carreras de más de cuatro años: 5.00
+
+Este pago deberá efectuarse dentro de los noventa días naturales siguientes a la fecha de expedición del título.
+
+A pasantes:
+
+1\. El término de un año: 1.50
+
+2\. A extranjeros y mexicanos por naturalización que posean título expedido en el extranjero, en los términos de la Ley sobre el Ejercicio de las Profesiones en el Estado de Morelos: 1.50
+
+*ADICIONADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+3 Expedición de Carta pasante de manera electrónica: 3.00
+
+Revalidación de estudios profesionales: 1.50
+
+Verificación del número de socios de colegios de profesionistas, por cada una: 6.00
+
+Trámite de cédula profesional a nivel federal: 3.00
+
+Trámite de duplicado de cédula profesional a nivel federal: 3.00
+
+Trámite de devolución de documentos originales a nivel federal: 3.00
+
+Trámite de antecedentes profesionales a nivel federal: 3.00
+
+Otros servicios 1.00
+
+###### Artículo 102.
+
+Están exentos del pago de derechos los profesores que ejerzan su actividad, única y exclusivamente al servicio de establecimientos oficiales o incorporados al Gobierno Federal o al Gobierno del Estado de Morelos.
+
+#### Capítulo DÉCIMO SEGUNDO · REGISTRO DE CONTRATOS DE ARRENDAMIENTO Y OTROS CONTRATOS RELATIVOS A INMUEBLES
+
+###### Artículo 103.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los derechos por el registro en el padrón de arrendadores que lleva la Secretaría respecto de los contratos de arrendamiento y otros actos, contratos o convenios por los que se confiera a un tercero el derecho de uso, usufructo o explotación de bienes inmuebles, se causarán por cada documento, contrato o acto y se pagarán previamente por los interesados conforme a esta ley, con base en los términos siguientes:
+
+Tarifa en UMA
+
+Por los contratos de arrendamiento: 3.00
+
+Por los actos, contratos y convenios no incluidos en la fracción anterior: 2.00
+
+#### Capítulo DÉCIMO TERCERO · SERVICIOS CATASTRALES
+
+###### Artículo 104.
+
+(DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
+
+###### Artículo 105.
+
+(DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
+
+#### Capítulo DÉCIMO CUARTO · DE LOS SERVICIOS TÉCNICOS EN MATERIA INMOBILIARIA
+
+###### Artículo 106.
+
+(DEROGADO, P.O. 20 DE DICIEMBRE DE 2013)
+
+#### Capítulo DÉCIMO QUINTO · DE LOS SERVICIOS PRESTADOS EN MATERIA DE CARRETERAS DE CUOTA DEL ESTADO
+
+###### Artículo 107.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Por los servicios de carreteras de cuota del Estado de Morelos se cobrarán las cuotas de peaje y el derecho de vía, mediante las tarifas que se aprueben por el Organismo Operador y que se sometan a la validación de la Secretaría, de acuerdo con el Reglamento o los Lineamientos que para tal efecto emita el Ejecutivo Estatal.
+
+Los ingresos recaudados por los derechos a que se refiere el párrafo anterior serán destinados para el cumplimiento del objeto del mismo Organismo.
+
+#### Capítulo DÉCIMO QUINTO BIS · DE LOS DERECHOS POR EL USO O APROVECHAMIENTO DEL DERECHO DE VÍA EN CAMINOS, PUENTES Y VÍAS DE COMUNICACIÓN ESTATALES LIBRES DE PEAJE Y POR OCUPACIÓN DE LA ZONA ESTATAL
+
+###### Artículo 107 BIS.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Por el uso o aprovechamiento del derecho de vía en caminos, puentes y vías de comunicación estatales libres de peaje y por ocupación de la zona estatal, se cobrará un derecho, conforme a las tarifas que proponga la autoridad competente en materia de movilidad y trasporte y valide la Secretaría, de acuerdo con el reglamento o los lineamientos que para tal efecto emita el Ejecutivo Estatal.
+
+#### Capítulo DÉCIMO SEXTO · DE LOS SERVICIOS DE VIGILANCIA, INSPECCIÓN Y CONTROL, ASÍ COMO EN MATERIA DE HABILITACIÓN PARA EL SERVICIO PÚBLICO
+
+###### Artículo 108.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Por el servicio de vigilancia, inspección y control que las leyes en la materia encomiendan a la Secretaría de la Contraloría, los contratistas con quienes se celebren contratos de obra pública y de servicios relacionados con la misma, pagarán un derecho equivalente del 5.0 al millar sobre el importe de cada una de las estimaciones de trabajo; así mismo los proveedores con quienes se celebren contratos de prestación de servicios pagarán un derecho del 2.0 al millar sobre el importe del contrato adjudicado.
+
+###### Artículo 108 Bis.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2025*
+
+Por la expedición de oficios de habilitación, así como de otras constancias necesarias, por parte de la Secretaría de la Contraloría del Poder Ejecutivo Estatal, para la contratación de las personas servidores públicos, se causarán y pagarán derechos por la cantidad equivalente a 1.80 UMA.
+
+#### Capítulo DÉCIMO SEXTO BIS · DE LOS SERVICIOS DE EXPEDICIÓN DE CONSTANCIAS POR (SIC) TRIBUNAL DE JUSTICIA ADMINISTRATIVA DEL ESTADO DE MORELOS PARA CONTRATACIÓN DE SERVIDORES PÚBLICOS Y CELEBRACIÓN DE CONTRATOS CON PARTICULARES.
+
+###### Artículo 108 Bis-1.
+
+(DEROGADO, P.O. 29 DE ENERO DE 2020)
+
+###### Artículo 108 Ter.
+
+*REFORMADO [N. DE E. REPUBLICADO], P.O. 25 DE MARZO DE 2019*
+
+Por concepto de las diversas constancias que expida el Tribunal de Justicia Administrativa del Estado de Morelos necesarias para la contratación de servidores públicos en los tres Poderes de Gobierno, Ayuntamientos, Organismos Descentralizados y Órganos Constitucionales Autónomos, así como la celebración de contratos con particulares, causarán y pagarán derechos por la cantidad equivalente a 2.50 UMA.
+
+#### Capítulo DÉCIMO SÉPTIMO · LEGALIZACIÓN DE FIRMAS, CERTIFICADOS, CERTIFICACIONES, CONSTANCIAS Y COPIAS
+
+###### Artículo 109.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+Los servicios de trámites de legalización de firmas, certificaciones y expedición de copias y documentos por servidores públicos del gobierno del estado o prestadores de servicios públicos concesionados, causarán derechos y se pagarán previamente por los interesados conforme a esta Ley, con base en los términos siguientes:
+
+Concepto Tarifa en UMA
+
+*REFORMADA, P.O. 25 DE MARZO DE 2019*
+
+Legalización de firma para documentos escolares y otros: 3.00
+
+Certificación de firmas: 1.50
+
+*REFORMADA, P.O. 25 DE MARZO DE 2019*
+
+Certificaciones 1.50
+
+*REFORMADA, P.O. 25 DE MARZO DE 2019*
+
+Apostilla para todos los documentos: 6.00
+
+Copias certificadas expedidas por el Poder
+
+Judicial y el Tribunal de
+
+Justicia Administrativa, sin importar el volumen: 3.50
+
+Certificado de "no adeudo" por cada impuesto, derecho o contribución que comprenda: 1.00
+
+Certificados de fecha de pago de créditos fiscales: 1.00
+
+Cualquiera otra certificación que se expida por autoridad distinta de las anteriores:
+
+Por la primera hoja: 1.00
+
+Por las siguientes hojas y hasta cincuenta: 0.15
+
+Por las siguientes hojas y más de cincuenta: 0.10
+
+Copias simples: 0.01
+
+Por los servicios de certificación de documentos y firmas, se pagará por concepto de derechos la tarifa señalada en el presente artículo cuando la dependencia no tenga un concepto de cobro específico contenido en esta Ley.
+
+###### Artículo 110.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+La legalización de firmas, certificados, certificaciones y copias certificadas que se soliciten con carácter urgente, entendiendo por ello a los que deban realizarse hasta el día hábil siguiente al que se solicite el servicio, causarán el doble de la correspondiente cuota fija por la tarifa.
+
+###### Artículo 111.
+
+(DEROGADO, P.O. 8 DE DICIEMBRE DE 2015)
+
+###### Artículo 112.
+
+Los certificados de insolvencia no causarán los derechos fijados en la tarifa.
+
+###### Artículo 112 Bis.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Las copias certificadas que soliciten entre sí las diversas autoridades del Gobierno del Estado, en especial las requeridas por autoridades contencioso-administrativas, jurisdiccionales o de investigación, no causarán derechos, por lo que para su expedición bastará con su solicitud por escrito.
+
+Así mismo, no se causarán los derechos por los servicios de trámite a que se refiere el artículo 109 de la presente Ley, cuando sean solicitados por el Servicio de Administración Tributaria, órgano desconcentrado de la Secretaría de Hacienda y Crédito Público, para asuntos oficiales de su competencia, siempre y cuando sean solicitados por escrito, mediante el cual justifique y acredite su petición.
+
+#### Capítulo DÉCIMO OCTAVO · DE LA RECUPERACIÓN DE LOS MATERIALES UTILIZADOS EN EL PROCESO DE RESPUESTA A LAS SOLICITUDES DE ACCESO A LA INFORMACIÓN PÚBLICA
+
+###### Artículo 113.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Por la reproducción de copias simples de información pública, derivado de la solicitud de acceso a la información, se causará la cantidad equivalente a 0.01 UMA por cada una de las reproducciones de copias simples.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Queda exenta del pago que se prevé en el presente artículo la información que se genere con motivo de la respuesta a una solicitud de acceso a los datos personales o la corrección de éstos.
+
+N. DE E. EN RELACIÓN CON LA ENTRADA EN VIGOR DEL PRESENTE ARTÍCULO, VÉASE TRANSITORIO PRIMERO DEL DECRETO QUE MODIFICA ESTE ORDENAMIENTO.
+
+*REFORMADO, P.O. 1 DE SEPTIEMBRE DE 2011*
+
+El cobro de Derechos por conceptos de copias certificadas se causará de conformidad con lo establecido en el Capítulo Décimo Séptimo del presente Título.
+
+###### Artículo 114.
+
+*REFORMADO, P.O. 8 DE DICIEMBRE DE 2015*
+
+Los derechos por la reproducción de información en otros medios, se causarán y se pagarán previamente por los interesados conforme a esta Ley, con base en los términos siguientes:
+
+Concepto Tarifa en UMA
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+EN MEDIOS INFORMÁTICOS POR UNIDAD
+
+DISCO COMPACTO (CD) 0.15
+
+DISCO VERSÁTIL DIGITAL (DVD). 0.25
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+IMPRESIONES POR CADA HOJA 0.02
+
+Los solicitantes que proporcionen el material señalado en los incisos a) y b) de la fracción I de este artículo, en el que será reproducida la información pública, quedarán exentos del pago previsto en este artículo.
+
+#### Capítulo DÉCIMO NOVENO · DE LOS SERVICIOS EN MATERIA DE INNOVACIÓN, CIENCIA Y TECNOLOGÍA
+
+###### Artículo 114 Bis.
+
+(DEROGADO, P.O. 8 DE DICIEMBRE DE 2015)
+
+#### Capítulo VIGÉSIMO · DE LOS SERVICIOS DE TURISMO
+
+###### Artículo 114 TER.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Los derechos por los servicios de control de espacios para eventos dentro del territorio del estado de Morelos, que lleva a cabo la Secretaría de Turismo, se causarán y se pagarán previamente por los interesados y por cada espacio registrado, con base en los términos siguientes:
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+137.00 UMA por un año por espacio.
+
+*REFORMADA, P.O. 22 DE DICIEMBRE DE 2016*
+
+69.00 UMA por semestre por espacio.
+
+#### Capítulo VIGÉSIMO BIS · DE LOS SERVICIOS EN MATERIA DE CULTURA
+
+###### Artículo 114 TER-1.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Los servicios que preste la Secretaría de Cultura, se pagarán previamente por los interesados conforme a esta ley, con base en los términos siguientes:
+
+*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2025*
+
+Centro Cultural Jardín Borda:
+
+*[N. DE E. VÉASE TABLA EN EL P.O. DE 17 DE NOVIEMBRE DE 2022, PÁGINA 45.]*
+
+*[N. DE E. VÉASE REFORMA A LA TABLA EN EL P.O. DE 22 DE DICIEMBRE DE 2025, PÁGINA 46.]*
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
+
+Los criterios de coproducción con las compañías que buscan un espacio para presentar sus producciones en la Sala Manuel M. Ponce, Foro del Lago y Fuente Magna, se distribuirá tomando como base el resultado de la operación aritmética señalada en el párrafo final de esta fracción, al cual se le aplicarán los porcentajes siguientes para cada parte:
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+A\* 70% para la producción y 30% para la Secretaría de Cultura.
+
+B\* 60% para la producción y 40% para la Secretaría de Cultura.
+
+C\* 50% para la producción y 50% para la Secretaría de Cultura.
+
+El monto para calcular el porcentaje que corresponderá a cada parte, será determinado del ingreso bruto menos comisiones e impuestos que tengan que pagarse.
+
+*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2025*
+
+II) El Museo Casa Emiliano Zapata, en Anenecuilco, Morelos:
+
+*[N. DE E. VÉASE TABLA EN EL P.O. DE 17 DE NOVIEMBRE DE 2022, PÁGINA 46.]*
+
+*[N. DE E. VÉASE REFORMA A LA TABLA EN EL P.O. DE 22 DE DICIEMBRE DE 2025, PÁGINAS 46 Y 47.]*
+
+*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2025*
+
+III) El Museo de la Revolución del Sur, cuartel de Zapata (Tlaltizapán):
+
+*[N. DE E. VÉASE TABLA EN EL P.O. DE 17 DE NOVIEMBRE DE 2022, PÁGINA 46.]*
+
+*[N. DE E. VÉASE REFORMA A LA TABLA EN EL P.O. DE 22 DE DICIEMBRE DE 2025, PÁGINA 47.]*
+
+*REFORMADA SU DENOMINACIÓN, P.O. 22 DE DICIEMBRE DE 2025*
+
+IV) El Museo del Agrarismo, Ex Hacienda de Chinameca:
+
+*[N. DE E. VÉASE TABLA EN EL P.O. DE 17 DE NOVIEMBRE DE 2022, PÁGINA 46.]*
+
+*[N. DE E. VÉASE REFORMA A LA TABLA EN EL P.O. DE 22 DE DICIEMBRE DE 2025, PÁGINA 47.]*
+
+*REFORMADO [N. DE E. REPUBLICADO ESTE PÁRRAFO], P.O. 22 DE DICIEMBRE DE 2025*
+
+El Museo de la Independencia Sitio de Cuautla:
+
+*[N. DE E. VÉASE TABLA EN EL P.O. DE 17 DE NOVIEMBRE DE 2022, PÁGINA 47.]*
+
+*[N. DE E. VÉASE REFORMA A LA TABLA EN EL P.O. DE 22 DE DICIEMBRE DE 2025, PÁGINA 48.]*
+
+VI) (DEROGADA, P.O. 31 DE DICIEMBRE DE 2024)
+
+*ADICIONADA, P.O. 17 DE NOVIEMBRE DE 2022*
+
+VII) Cine Morelos
+
+*[N. DE E. VÉASE TABLA EN EL P.O. DE 17 DE NOVIEMBRE DE 2022, PÁGINA 47.]*
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
+
+Los criterios de coproducción con las distribuidoras que no cuenten con un presupuesto base para el pago de la programación, se distribuirá tomando como base el resultado de la operación aritmética señalada en párrafo final de esta fracción, al cual se le aplicarán los porcentajes para cada parte y conforme a la clasificación siguiente:
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+A\* 70% para la producción y 30% para la Secretaría de Cultura.
+
+B\* 60% para la producción y 40% para la Secretaría de Cultura.
+
+C\* 50% para la producción y 50% para la Secretaría de Cultura.
+
+Sólo será aplicable para distribuidoras, eventos sin fines de lucro con actividades culturales o en beneficio de grupos vulnerables, dependencias oficiales e instituciones educativas y privadas; el monto para calcular el porcentaje que corresponderá a cada parte, será determinado del ingreso bruto menos comisiones e impuestos que tenga que pagarse.
+
+*ADICIONADA, P.O. 17 DE NOVIEMBRE DE 2022*
+
+VIII) Teatro Ocampo:
+
+*[N. DE E. VÉASE TABLA EN EL P.O. DE 17 DE NOVIEMBRE DE 2022, PÁGINA 48.]*
+
+*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 29 DE DICIEMBRE DE 2023*
+
+Con el propósito de promover y fomentar los eventos sin fines de lucro con actividades culturales o en beneficio de grupos vulnerables, dependencias oficiales e instituciones educativas y privadas, los criterios de coproducción con los distribuidores serán los que resulten de aplicar los porcentajes siguientes a cada parte, sobre el resultado de la operación aritmética señalada en el párrafo siguiente y conforme al tipo A, A2, A3, B, B2 y B3.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+\*A.- 70% para la producción y 30% para la Secretaría de Cultura.
+
+\*A2.- 70% para la producción y 30% para la Secretaría de Cultura.
+
+\*A3.- 70% para la producción y 30% para la Secretaría de Cultura.
+
+\*B.- 70% para la producción y 30% para la Secretaría de Cultura.
+
+\*B2.- 60% para la producción y 40% para la Secretaría de Cultura.
+
+\*B3.- 50% para la producción y 50% para la Secretaría de Cultura.
+
+El monto para calcular el porcentaje que corresponderá a cada parte, será determinado del ingreso bruto menos comisiones e impuestos que tengan que pagarse.
+
+#### Capítulo VIGÉSIMO · PRIMERO
+
+###### Artículo 114 Quater.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Por la evaluación del programa interno de protección civil a que se refieren los artículos 135 y 136 de la Ley Estatal de Protección Civil de Morelos correspondientes a los inmuebles e instalaciones fijas y móviles previstas en el artículo 139 de la misma Ley, se causará un derecho por la cantidad equivalente a 32.00 UMA.
+
+###### Artículo 114 Quater-1.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+
+Por la evaluación del programa específico de Protección Civil para la realización de eventos públicos y espacios de concentración masiva, a que se refieren los artículos 127 y 135 de la Ley Estatal de Protección Civil de Morelos y 117 del Reglamento de la Ley Estatal de Protección Civil de Morelos, se pagará un derecho por la cantidad equivalente a 55.00 UMA.
+
+###### Artículo 114 Quater-2.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+
+Por la evaluación del programa específico de Protección Civil, para proyectos de construcción, remodelación, reparación, reconstrucción o demolición de Riesgo Alto, que se refieren los artículos 135 y 143 de la Ley Estatal de Protección Civil de Morelos y 120 del Reglamento de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 55.00 UMA.
+
+###### Artículo 114 Quater-3.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Por la evaluación y aprobación al análisis de vulnerabilidad y riesgo, a que se refieren los artículos 42 y 43, del Reglamento de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 46.00 UMA.
+
+###### Artículo 114 Quater-4.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Por la visita de inspección y visto bueno, en cumplimiento de la seguridad para prevenir y evitar riesgos en instalaciones donde exista concentración masiva de personas a que se refiere el artículo 129, de la Ley Estatal de Protección Civil de Morelos, se pagará un derecho por la cantidad equivalente a 60.00 UMA.
+
+###### Artículo 114 Quater-5.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+
+Por la visita de inspección, verificación y visto bueno al predio donde se construya todo desarrollo habitacional, así como a Proyectos de construcción e instalación, existentes o de nueva creación, a que se refieren los artículos 98, y 100 de la Ley Estatal de Protección Civil de Morelos y 62 del Reglamento de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 46.00 UMA.
+
+###### Artículo 114 Quater-6.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+
+Por visita de inspección y opinión en materia de riesgo, para proyectos e instalaciones existentes o de nueva creación, a que se refieren los artículos 93 y 98 de la Ley Estatal de Protección Civil de Morelos, 61, 66 y 203 del Reglamento de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 46.00 UMA.
+
+###### Artículo 114 Quater-7.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Por la visita de inspección y visto bueno a los proyectos de construcción e instalación, existentes o de nueva creación, a que se refiere el artículo 98 de la Ley Estatal de Protección Civil de Morelos y 204 del Reglamento de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 46.00 UMA.
+
+###### Artículo 114 Quater-8.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Por la visita de inspección, y visto bueno a los establecimientos, instalaciones, edificaciones e inmuebles que estén en operación y funcionamiento, a que se refiere los artículos 190, 191 y 192 de la Ley Estatal de Protección Civil de Morelos y 190 y 204 del Reglamento de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 46.00 UMA.
+
+###### Artículo 114 Quater- 9.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+
+Por la visita de inspección y opinión en materia de riesgo, para el trámite de la opinión favorable para los permisos regulados por la Ley Federal de Armas de Fuego y Explosivos, a que se refieren los artículos 96 de la Ley Estatal de Protección Civil de Morelos, 67, 68 y 69 del Reglamento de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 46.00 UMA.
+
+###### Artículo 114 Quater-10.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Por la visita de inspección, y visto bueno para verificar al transporte que utilice gas L.P. o gas natural para carburación, por cada unidad vehicular, a que se refieren los artículos 91 y 193 de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 15.00 UMA.
+
+###### Artículo 114 Quater-11.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Por la visita de inspección, y visto bueno para verificar vehículos que transportan gas L.P., gas natural, materiales, sustancias peligrosas o los regulados por la Ley Federal de Armas de Fuego y Explosivos, por cada unidad vehicular, a que se refieren los artículos 91 y 193 de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 15.00 UMA.
+
+###### Artículo 114 Quater-12.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+
+Por el registro como asesor, para la elaboración de programa interno y específico en materia de protección civil a que se refieren los artículos 163 de la Ley Estatal de Protección Civil de Morelos y 153 del Reglamento de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 69.00 UMA.
+
+###### Artículo 114 Quater-13.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+
+Por el registro como asesor, para la elaboración de estudios de vulnerabilidad y riesgos en materia de protección civil a que se refieren los artículos 163 de la Ley Estatal de Protección Civil de Morelos y 153 del Reglamento de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 89.00 UMA.
+
+###### Artículo 114 QUATER-14.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+Por el registro como capacitador en materia de protección civil a que se refieren los artículos 163 de la Ley Estatal de Protección Civil de Morelos y 154 y 155 del Reglamento de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 89 UMA.
+
+###### Artículo 114 Quater-15.
+
+*REFORMADO, P.O. 17 DE NOVIEMBRE DE 2022*
+
+La capacitación en materia de protección civil que brinde la Coordinación Estatal de Protección Civil Morelos. o en su caso, la Escuela Estatal de Protección Civil, causarán derechos con base en la siguiente tabla de conceptos:
+
+Núm. CONCEPTO TARIFA UMA
+
+1 Por cursos en materia de protección civil para el sector 7 privado, en la modalidad presencial, virtual o mixta, con duración máxima de 20 horas.
+
+2 Por los talleres en materia de protección civil para el sector 5 privado, en la modalidad presencial, virtual o mixta, con duración máxima de 8 horas.
+
+3 Por diplomado en protección civil nivel básico en la 60 modalidad presencial, virtual o mixta con duración mínima de 120 horas.
+
+###### Artículo 114 Quater-16.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+
+Por el registro, certificación y autorización del libro bitácora, que documenten el control y registro de las actividades y acciones en materia de protección civil siguientes, se causará un derecho por la cantidad equivalente a 5.00 UMA:
+
+De las asociadas al registro de asesor;
+
+De las asociadas al registro capacitador; y
+
+De documentos y evidencia fotográfica del desarrollo de los simulacros.
+
+Por las actividades y acciones a que refiere este artículo en relación con los artículos 3, fracción XIII, 85 párrafo tercero de la Ley Estatal de Protección Civil de Morelos y 47, 50 y 165 del Reglamento de la Ley Estatal de Protección Civil de Morelos, se causará un derecho por la cantidad equivalente a 5.00 UMA.
+
+###### Artículo 114 Quater-17.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 2020*
+
+Por el servicio de vigilancia en materia de seguridad y prevención en protección civil, durante el desarrollo de un evento de concentración masiva con fines de lucro, se causará un derecho por la cantidad equivalente a:
+
+TURNO HORARIO TIEMPO POR
+
+CADA ELEMENTO OPERATIVO
+
+MATUTINO- 08:00 a las
+
+VESPERTINO 16:00 horas 6.00
+
+Vespertino- 16:00 a las
+
+Nocturno 24:00 horas 8.00
+
+Nocturno- 24:00 a las
+
+Matutino 08:00 horas 10.00
+
+###### Artículo 114 Quater-18.
+
+*REFORMADO, P.O. 29 DE DICIEMBRE DE 2023*
+
+Por cada evaluación de simulacros, realizada en términos de los artículos 86 de la Ley Estatal de Protección Civil de Morelos, así como 48, 49 o 52 del Reglamento de la misma, se causará un derecho por la cantidad equivalente a 5.00 UMA.
+
+###### Artículo 114 Quater-19.
+
+*REFORMADO [N. DE E. ADICIONADO], P.O. 31 DE DICIEMBRE DE 2020*
+
+Por la copia certificada que emita la Coordinación Estatal de Protección Civil Morelos, conforme al artículo 23 fracción XII del Estatuto Orgánico de la Coordinación Estatal de Protección Civil Morelos se causará un derecho por la cantidad equivalente a 2.00 UMA.
+
+No se causarán los derechos a que se refiere este capítulo, por los servicios que se presten a las entidades de la administración pública del estado, con motivo de actividades sin fines de lucro.
+
+#### Capítulo VIGÉSIMO · SEGUNDO
+
+###### Artículo 114 Quintus.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Los derechos por los servicios en materia de expedición de hojas de servicio y constancias de sueldo, derivado de la guarda y custodia de expedientes del personal, así como por la expedición de credencial de identificación, se causarán y pagarán previamente, debido a una cantidad equivalente a 1.5 UMA, excepto cuando se trate de la primera expedición que corresponda en el periodo de su vigencia, reingreso, cambio de nombramiento y cambio de adscripción.
+
+###### Artículo 114 Quintus-1.
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
+
+Los derechos causados por el avalúo de bienes inmuebles y muebles, aprobados por la Comisión de Avalúos de Bienes Estatales, se causarán y se pagarán previamente por los interesados conforme a esta Ley:
+
+Por los dictámenes valuatorios individuales de terrenos urbanos, con base en superficie valuada:
+
+SUPERFICIE Tarifa en UMA´s
+
+DE: A:
+
+1 M2 2000 M2 15.00
+
+2001 M2 4000 M2 20.00
+
+4001 M2 6000 M2 25.00
+
+DE 6001 M2 EN ADELANTE: 30.00
+
+Por los dictámenes valuatorios por justipreciación de rentas de terrenos o terrenos con construcción propias se pagará un derecho por la cantidad equivalente a 20.00 UMA’s;
+
+Por los dictámenes valuatorios por justipreciación de rentas de terrenos o terrenos con construcción de locales, oficinas o cualquier otro, para uso propio, se pagará un derecho por la cantidad equivalente a 20.00 UMA’s;
+
+Por los dictámenes valuatorios de terrenos o terrenos con construcción con valor comercial para adquisición o enajenación:
+
+SUPERFICIE Tarifa en UMA´s
+
+DE: A:
+
+1 M2 3000 M2 35.00
+
+3001 M2 6000 M2 40.00
+
+6001 M2 9000 M2 45.00
+
+DE 9001 M2 EN ADELANTE: 50.00
+
+Por los dictámenes valuatorios de terrenos o terrenos con construcción con valor para indemnización por expropiación:
+
+SUPERFICIE Tarifa en UMA´s
+
+DE: A:
+
+1 M2 3000 M2 15.00
+
+3001 M2 6000 M2 20.00
+
+6001 M2 9000 M2 25.00
+
+DE 9001 M2 EN ADELANTE: 30.00
+
+Por la actualización de dictámenes valuatorios de terrenos o terrenos con construcción de cualquier índole, se pagará un derecho por la cantidad equivalente a 20.00 UMA’s;
+
+Por la ratificación de dictámenes valuatorios de bienes inmuebles se pagará un derecho por la cantidad equivalente a 10.00 UMA’s;
+
+Por los dictámenes valuatorios de bienes muebles para conocer su valor comercial, de enajenación o de arrendamiento:
+
+UNIDADES O PIEZAS Tarifa en UMA´s
+
+DE: A:
+
+1 1000 15.00
+
+1001 2000 17.00
+
+2001 3000 19.00
+
+DE 3001 UNIDADES O PIEZAS EN ADELANTE: 21.00
+
+Por los dictámenes valuatorios para baja o desecho de bienes muebles:
+
+UNIDADES O PIEZAS Tarifa en UMA´s
+
+DE: A:
+
+1 2000 10.00
+
+2001 4000 12.00
+
+4001 6000 14.00
+
+DE 6001 UNIDADES O PIEZAS EN ADELANTE: 16.00
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2020*
+
+Se exenta del pago de estos derechos a las secretarías, dependencias, entidades, unidades y órganos del Estado, que auxilien a la Comisión de Avalúos de Bienes Estatales para el cumplimiento de las funciones que establece el artículo 56 de la Ley General de Bienes del Estado de Morelos, así como aquellas autoridades que soliciten trámites para actualización anual de avalúo de bienes inmuebles.
+
+#### Capítulo VIGÉSIMO · TERCERO
+
+###### Artículo 114 Sextus.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Los derechos por los servicios en materia de reservas territoriales, se causarán y se pagarán previamente por los interesados conforme a esta ley, con base en los términos siguientes:
+
+Tarifa en UMA´s
+
+*REFORMADA [N. DE E. CON SUS INCISOS Y NUMERALES], P.O. 29 DE ENERO DE 2020*
+
+POR LA MEDICIÓN DE SUPERFICIES EN CAMPO:
+
+PERIMETRAL POR METRO CUADRADO
+
+1 DE 0.00 A 2 000.00 M2 0.05
+
+2 DE 2 001.00 A 10 000.00 M2 0.04
+
+3 DE 10 001.00 M2 EN ADELANTE 0.02
+
+CURVAS DE NIVEL POR METRO CUADRADO
+
+1 DE 0.00 A 2 000.00 M2 0.05
+
+2 DE 2 001.00 A 10 000.00 M2 0.04
+
+3 DE 10 001.00 M2 EN ADELANTE 0.02
+
+BARRANCA POR METRO LINEAL 1.00
+
+LOTIFICACIONES POR LOTE
+
+1 URBANOS
+
+1.1 POR LOTE DE HASTA 200.00 M2 3.00
+
+1.2 POR LOTE DE HASTA 300.00 M2 5.00
+
+1.3 POR LOTE DE HASTA 600.00 M2 9.00
+
+1.4 POR LOTE DE 601.00 M2 EN ADELANTE 25.00
+
+2 RURALES
+
+2.1 POR LOTE DE HASTA 1.00 HA. 25.00
+
+2.2 POR LOTE DE HASTA 3.00 HA 33.00
+
+2.3 POR LOTE DE HASTA 5.00 HA 50.00
+
+2.4 POR LOTE DE HASTA 10.00 HA 66.00
+
+2.5 POR LOTE DE 10.00 HA EN ADELANTE 85.00
+
+REPLANTEO POR METRO CUADRADO
+
+1 DE 0.00 A 2 000.00 M2 0.05
+
+2 DE 2 001.00 A 10 000.00 M2 0.03
+
+3 DE 10 001.00 M2 EN ADELANTE 0.02
+
+VERIFICACIÓN DE SUPERFICIE EN CAMPO
+
+POR LÍNEA DE CONTROL 69.00
+
+ESCANEO DE PLANOS POR LÍNEA DE
+
+TAMAÑO 90 X 90 CM. EN ARCHIVO DIGITAL 1.00
+
+IMPRESIÓN DE IMAGEN A COLOR
+
+TAMAÑO 90 X 90 CM 2.50
+
+PLANO BLANCO Y NEGRO, TAMAÑO 90 X 90 CM 0.50
+
+IMPRESIÓN A COLOR LÍNEAS, TAMAÑO 90 X 90 CM 1.00
+
+ESCRITURACIÓN DE LOTES
+
+DE 1 M2 HASTA 150 M2 41.50
+
+DE 150.01 M2 HASTA 300 M2 75.50
+
+DE 300.01 M2 EN ADELANTE 110.00
+
+CESIÓN DE DERECHOS 21.00
+
+*ADICIONADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+COPIAS CERTIFICADAS DE EXPEDIENTES EN MATERIA DE RESERVAS TERRITORIALES:
+
+POR LA PRIMERA HOJA: 1.00
+
+A PARTIR DE DOS HOJAS
+
+Y HASTA CINCUENTA 0.15
+
+A PARTIR DE CINCUENTA Y
+
+UN HOJAS: 0.10
+
+### Título QUINTO · DE LOS PRODUCTOS
+
+#### Capítulo PRIMERO · DISPOSICIONES GENERALES
+
+###### Artículo 115.
+
+Los ingresos que reciba el Estado por concepto de productos serán los siguientes:
+
+Enajenación, arrendamiento, uso y explotación de bienes muebles e inmuebles;
+
+Utilidad por acciones y participaciones en sociedades o empresas; rendimiento por otras inversiones en créditos y valores y recuperaciones de inversiones en acciones, créditos y valores;
+
+Publicaciones oficiales;
+
+Impresos y papel especial;
+
+Bienes vacantes;
+
+De servicios de derecho privado que presten los Organismos Descentralizados y Empresas de Participación Estatal;
+
+Cuando los organismos descentralizados estatales, municipales o intermunicipales presten servicios públicos en sus funciones de derecho público tendrán la naturaleza de derechos.
+
+Almacenaje; y
+
+Otros no especificados.
+
+#### Capítulo SEGUNDO · ENAJENACIÓN, ARRENDAMIENTO, USO O EXPLOTACIÓN DE BIENES MUEBLES E INMUEBLES
+
+###### Artículo 116.
+
+La venta de bienes inmuebles propiedad del Gobierno del Estado y de los organismos descentralizados del Poder Ejecutivo se deberá ajustar a las normas y procedimientos establecidos en la Ley General de Bienes del Estado de Morelos.
+
+La venta de bienes muebles propiedad del Gobierno del Estado, y los de organismos descentralizados del Poder Ejecutivo, se sujetará a las prevenciones de la Ley sobre Adquisiciones, Enajenaciones, Arrendamientos y Prestación de Servicios del Poder Ejecutivo del Estado de Morelos y a lo dispuesto por la Ley General de Bienes del Estado de Morelos.
+
+El precio de estos bienes tendrá como base el dictamen que formule la Comisión de Avalúos de Bienes Estatales y, en ningún caso, podrá ser inferior al señalado en el propio dictamen.
+
+###### Artículo 117.
+
+El arrendamiento de bienes inmuebles propiedad del Gobierno del Estado de Morelos se otorgará por contrato, en los términos que establece la Ley General de Bienes del Estado, fijándose como precio la cantidad que determine la Comisión de Avalúos de Bienes Estatales.
+
+###### Artículo 118.
+
+Los ingresos por productos derivados del arrendamiento, uso o explotación de bienes de inmuebles del Gobierno del Estado se calcularán por ejercicios fiscales.
+
+Los beneficiarios efectuarán pagos provisionales mensuales a más tardar el día 10 de cada mes, mediante declaración que presentarán en las oficinas autorizadas. El pago provisional será una doceava parte del monto del producto anual.
+
+#### Capítulo TERCERO · UTILIDAD POR ACCIONES Y PARTICIPACIONES EN SOCIEDADES O EMPRESAS, RENDIMIENTO POR OTRAS INVERSIONES EN CRÉDITOS Y VALORES, Y RECUPERACIONES DE INVERSIONES EN ACCIONES, CRÉDITOS Y VALORES
+
+###### Artículo 119.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Las utilidades por acciones y participaciones en sociedades o empresas, el rendimiento por otras inversiones en sociedades o empresas, el rendimiento por otras inversiones en créditos y valores, y las recuperaciones e inversiones en acciones, créditos y valores, se considerarán productos en su calidad de ingresos financieros del Estado y su captación, manejo y administración se llevará a cabo por la Secretaría, con base en la línea de política económica que dicte el Ejecutivo del Estado.
+
+#### Capítulo CUARTO · PRODUCTOS DE PUBLICACIONES
+
+###### Artículo 120.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Por las publicaciones que lleve a cabo el Gobierno del Estado, se pagará lo (sic) siguiente tarifa:
+
+Tarifa en UMA
+
+BOLETÍN JUDICIAL:
+
+VENTA DE EJEMPLARES:
+
+1\. SUSCRIPCIÓN SEMESTRAL ENERO-JUNIO: 10.00
+
+2\. SUSCRIPCIÓN SEMESTRAL JULIO-DICIEMBRE: 8.50
+
+3\. SUSCRIPCIÓN ANUAL: 16.50
+
+4\. EJEMPLAR DE LA FECHA: 0.15
+
+5\. EJEMPLAR ATRASADO DEL AÑO: 0.25
+
+INSERCIONES, PUBLICACIONES DE EDICTOS, CONVOCATORIAS,
+
+AVISOS Y OTROS QUE SE AUTORICEN DE LAS AUTORIDADES
+
+JUDICIALES, ENTIDADES DEL GOBIERNO DEL ESTADO Y DE
+
+LOS GOBIERNOS MUNICIPALES, POR CADA PALABRA: 0.025
+
+Los ingresos que se generen por estas tarifas se administrarán por el Consejo de la Judicatura Estatal, y servirán para cubrir los gastos del Boletín Judicial, conforme a las disposiciones de la Ley Orgánica del Poder Judicial del Estado de Morelos. Las actualizaciones de las listas de precios deberán ser aprobadas por el propio Consejo de la Judicatura y publicadas en el Boletín Judicial, así como en el Periódico Oficial del estado de Morelos.
+
+Tarifa en UMA
+
+DEL PERIÓDICO OFICIAL "TIERRA Y LIBERTAD":
+
+VENTA DE EJEMPLARES:
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+1\. SUSCRIPCIÓN SEMESTRAL:
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+1.1. EDICIÓN DIGITAL CON FIRMA
+
+ELECTRÓNICA: 5.50
+
+1.2. EDICIÓN ELECTRÓNICA 5.50
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2017*
+
+2\. SUSCRIPCIÓN ANUAL:
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+2.1. EDICIÓN DIGITAL CON FIRMA
+
+ELECTRÓNICA: 10.50
+
+2.2. EDICIÓN ELECTRÓNICA: 10.50
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+3\. EJEMPLAR CON FIRMA ELECTRÓNICA: 0.15
+
+4\. EJEMPLAR ATRASADO DEL AÑO EN CURSO: 0.30
+
+5\. EJEMPLAR DE AÑOS ANTERIORES: 0.40
+
+6\. EJEMPLAR DE EDICIÓN ESPECIAL POR
+
+LA PUBLICACIÓN DE LEYES O
+
+REGLAMENTOS E ÍNDICE ANUAL: 1.00
+
+7\. EDICIÓN ESPECIAL DE CÓDIGOS: 2.50
+
+8\. PERIÓDICO OFICIAL EN DISCO COMPACTO: 1.00
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2024*
+
+9\. COLECCIÓN ANUAL DIGITAL CON FIRMA
+
+ELECTRÓNICA: 15.00
+
+INSERCIONES: PUBLICACIONES ESPECIALES, EDICTOS, LICITACIONES,
+
+CONVOCATORIAS, AVISOS Y OTROS QUE SE AUTORICEN:
+
+1\. DE LAS ENTIDADES DE LA ADMINISTRACIÓN PÚBLICA,
+
+ESTATAL O MUNICIPAL Y AUTORIDADES JUDICIALES:
+
+1.1. POR CADA PALABRA Y NO MÁS
+
+DE \$ 1,030.00 POR PLANA: 0.01
+
+1.2. POR CADA PLANA: 14.50
+
+2\. DE PARTICULARES:
+
+2.1. POR CADA PALABRA Y NO MÁS
+
+DE \$1,030.00 POR PLANA: 0.05
+
+2.2. POR CADA PLANA: 14.50
+
+*REFORMADO, P.O. 29 DE ENERO DE 2020*
+
+Quedarán exentas del pago para la publicación a que se refieren las fracciones I, inciso B), y II, inciso B), numeral 1, de este artículo, cuando se trate de actos administrativos de carácter general, no individual, tales como Leyes, Decretos, Declaratorias, Reglamentos, Estatutos, Bandos, Planes y Programas, Acuerdos, Circulares, Formatos para uso de particulares; Lineamientos, Criterios, Instructivos, Reglas, Manuales y disposiciones que expidan los Poderes Legislativo, Ejecutivo o Judicial, los Ayuntamientos del Estado y otras autoridades federales o locales que tengan por objeto establecer derechos u obligaciones a los particulares y aquellos que por tener naturaleza análoga a los actos previstos anteriormente, autorice la Secretaría. La Secretaría tendrá la facultad de resolver sobre la exención a que alude este artículo.
+
+*ADICIONADO, P.O. 6 DE JULIO DE 2022*
+
+Los edictos, avisos, sentencias y demás documentos que se deban publicar en el periódico oficial "Tierra y Libertad", así como en el “Boletín Judicial” que deriven de procedimientos de Declaración Especial de Ausencia, quedarán en su totalidad exentos de cualquier derecho o impuesto, por lo que es obligación del titular del Poder Ejecutivo a través de la Secretarias de Gobierno y de Hacienda, del presidente del Poder Judicial y de la Junta de Administración, Vigilancia y Disciplina del Poder Judicial del Estado, cuidar y ordenar en el ámbito de su competencia sea publicado el o los documentos sin mayores dilaciones o cargas fiscales.
+
+###### Artículo 121.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+El monto de los productos no especificados se determinará por la Secretaría.
+
+#### Capítulo QUINTO · ALMACENAJE
+
+###### Artículo 122.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Por los servicios de almacenaje de bienes en bodegas o locales pertenecientes al Gobierno del Estado, distintos a los corralones de tránsito, se pagarán productos de almacenaje conforme a lo siguiente:
+
+Tarifa en UMA
+
+Cuando los bienes ocupen hasta tres m2 de superficie y hasta tres metros de altura, por día: 31.50
+
+Por cada metro o fracción que exceda de la superficie o de la altura mencionada en el párrafo anterior, por día: 16.00
+
+###### Artículo 123.
+
+*REFORMADO, P.O. 22 DE DICIEMBRE DE 2016*
+
+Por los bienes embargados y almacenados en las bodegas o locales del Gobierno del Estado, que hubieren sido rematados por autoridad judicial o administrativa, se pagarán por concepto de productos de almacenaje una tarifa por el equivalente a 3.50 UMA, a partir del décimo primer día siguiente a la fecha en que se hubiere fincado el remate.
+
+###### Artículo 124.
+
+No se pagará el producto de almacenaje en los siguientes casos:
+
+Si los bienes son almacenados en cumplimiento de contrato celebrado por el Gobierno del Estado, excepto cuando señale que se pagarán las cuotas de almacenaje; y
+
+Cuando los bienes almacenados pertenezcan a la Federación, al Gobierno del Estado o a los Municipios.
+
+*REFORMADO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Las cuotas de almacenaje que establece este Capítulo deberán pagarse anticipadamente por períodos de treinta días; cuando hayan transcurrido cinco días después de su vencimiento y no se hubieren cubierto totalmente, la Secretaría, previo acuerdo del Ejecutivo del Estado, ordenará se proceda a la cobranza judicial, afectándose de preferencia los mismos bienes almacenados.
+
+### Título SEXTO · DE LOS APROVECHAMIENTOS
+
+###### Artículo 125.
+
+Los ingresos que perciba el Estado por concepto de aprovechamientos serán los siguientes:
+
+Rezagos;
+
+Recargos;
+
+Multas;
+
+Reintegros;
+
+Gastos de Ejecución;
+
+Fianzas que se hagan efectivas;
+
+Conmutación de penas;
+
+Indemnizaciones;
+
+Administración de contribuciones federales y municipales;
+
+*ADICIONADA, P.O. 26 DE DICIEMBRE DE 2012*
+
+Venta de bases para licitaciones públicas.
+
+Aprovechamiento por concepto de viáticos; y
+
+Otros conceptos no especificados.
+
+### Título SÉPTIMO · DE LA COORDINACIÓN FISCAL
+
+###### Artículo 126.
+
+*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2013*
+
+Las participaciones y aportaciones por Ingresos Federales se percibirán de acuerdo con lo dispuesto en la Ley de Coordinación Fiscal Federal, el Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal y el Convenio de Colaboración Administrativa en Materia Fiscal Federal y sus anexos, y se ingresarán íntegramente a la Secretaría.
+
+Respecto de los ingresos previstos en esta Ley que contravengan al Convenio de Adhesión al Sistema Nacional de Coordinación Fiscal y al Convenio de Colaboración Administrativa en Materia Fiscal Federal, celebrados entre el Gobierno Federal y el Gobierno del Estado de Morelos, se suspenderá su cobro mientras continúen vigentes dichos convenios. La suspensión de cobro, no exime de ninguna manera a los particulares del estricto cumplimiento de las demás obligaciones que le imponen los ordenamientos jurídicos y las disposiciones reglamentarias o administrativas dictadas o que se dicten, ni se entenderá como limitante de la facultad del Estado para requerir licencias, registros, permisos o autorizaciones, otorgar concesiones, realizar actos de inspección y vigilancia, y demás requisitos que las normas establezcan.
+
+###### Artículo 127.
+
+El Estado desempeñará las facultades que en materia de ingresos le deleguen los Municipios en los Convenios de Colaboración Administrativa, percibiendo los incentivos económicos que se pacten con motivo de la administración.
+
+### Título OCTAVO · DE LOS INGRESOS EXTRAORDINARIOS
+
+###### Artículo 128.
+
+Son ingresos extraordinarios, todos aquellos que la Hacienda Pública del Estado de Morelos perciba cuando circunstancias especiales coloquen al propio Estado frente a necesidades imprevistas que lo obliguen a efectuar erogaciones extraordinarias.
+
+###### Artículo 129.
+
+Los ingresos a que se refiere el artículo que antecede, serán por los conceptos siguientes:
+
+Empréstitos;
+
+Expropiaciones;
+
+Impuestos y derechos extraordinarios;
+
+Aportaciones para obras de beneficencia social;
+
+Apoyos y subsidios financieros federales; y
+
+Otras participaciones extraordinarias.
+
+## TRANSITORIOS
+
+**Transitorio PRIMERO.**
+
+La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial "Tierra y Libertad", Órgano de Difusión Oficial del Gobierno del Estado de Morelos.
+
+**Transitorio SEGUNDO.**
+
+Remítase la presente Ley al Poder Ejecutivo, para los efectos a que se refieren los artículos 47 y 70 fracción XVII de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+**Transitorio TERCERO.**
+
+Se abroga la Ley General de Hacienda del Estado de Morelos publicada en el Periódico Oficial número 3151, de fecha 4 de enero de 1984; así mismo se derogan todas las disposiciones que se opongan a la presente Ley
+
+**Transitorio CUARTO.**
+
+Se derogan las disposiciones de la Ley General de Hacienda Municipal del Estado de Morelos, así como de las leyes de ingresos municipales correspondientes, en lo relativo al Impuesto a la Explotación de Juegos, Espectáculos, Diversiones, Lotería y la Obtención de Premios en Apuestas Permitidas; las disposiciones por concepto de rifas, sorteos y juegos permitidos con apuesta; y todo aquello que se contrapongan a lo establecido en la presente Ley.
+
+**Transitorio QUINTO.**
+
+De conformidad con el artículo 6 de la presente Ley, las cuotas y tarifas contenidas en la presente Ley en cantidades determinadas, se deberán actualizar en el porcentaje que se incremente el Salario Mínimo General Vigente en el Estado de Morelos, y publicarse en la Ley de Ingresos que corresponda.
+
+**Transitorio SEXTO.**
+
+Las tasas contenidas en la presente Ley, se aplicarán a partir del día primero del mes siguiente a la fecha en que este ordenamiento entre en vigor.
+
+**Transitorio SÉPTIMO.**
+
+Se concede al Titular del Poder Ejecutivo, así como a los Presidentes Municipales un plazo de sesenta días naturales, contados a partir de la vigencia de la presente Ley, para que presenten las iniciativas por las que se deroguen o modifiquen los ordenamientos legales que repercutan en la eficacia de la misma.
+
+**Transitorio OCTAVO.**
+
+Se faculta al Poder Ejecutivo para que realice todos los actos jurídicos necesarios para dar cumplimiento a la nueva integración del Comité Técnico del Fideicomiso Turismo Morelos.
+
+**Transitorio NOVENO.**
+
+En lo referente al artículo 45 de esta Ley, se cobrará la tasa del 1% en los ejercicios fiscales 2006 y 2007; a partir del ejercicio 2008 la tasa aplicable será del 2%.
+
+Recinto legislativo a los veintisiete días del mes de abril de dos mil seis.
+
+ATENTAMENTE
+
+"SUFRAGIO EFECTIVO. NO REELECCIÓN"
+
+LOS CC. DIPUTADOS INTEGRANTES DE LA MESA DIRECTIVA DEL CONGRESO DEL ESTADO.
+
+DIP. LUIS ÁNGEL CISNEROS ORTIZ
+
+PRESIDENTE
+
+DIP. KENIA LUGO DELGADO
+
+SECRETARIA
+
+DIP. BERTHA RODRÍGUEZ BÁEZ
+
+SECRETARIA
+
+RÚBRICAS.
+
+Por tanto mando se imprima, publique circule y se le dé el debido cumplimiento.
+
+Dado en la Residencia del Poder Ejecutivo en la Ciudad de Cuernavaca, Capital del Estado de Morelos, a los tres días del mes de Julio de dos mil seis.
+
+"SUFRAGIO EFECTIVO. NO REELECCIÓN"
+
+GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE MORELOS
+
+SERGIO ALBERTO ESTRADA CAJIGAL RAMÍREZ
+
+SECRETARIO DE GOBIERNO
+
+GERMÁN CASTAÑÓN GALAVIZ
+
+RÚBRICAS.
+
+N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+
+P.O. 27 DE DICIEMBRE DE 2006.
+
+DECRETO NÚMERO 108
+
+**Transitorio PRIMERO.**
+
+El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial "Tierra y Libertad", órgano del Gobierno del Estado Libre y Soberano de Morelos.
+
+**Transitorio SEGUNDO.**
+
+Remítase el presente Decreto al titular del Poder Ejecutivo Estatal para los efectos constitucionales correspondientes.
+
+P.O. 27 DE DICIEMBRE DE 2006.
+
+DECRETO NÚMERO 132
+
+**Transitorio PRIMERO.**
+
+La presente reforma entrará en vigor al día siguiente de su publicación en el periódico oficial "Tierra y Libertad", órgano del Gobierno del Estado Libre y Soberano de Morelos.
+
+**Transitorio SEGUNDO.**
+
+Se derogan todas las disposiciones administrativas que se opongan al presente decreto.
+
+**Transitorio TERCERO.**
+
+Remítase al Titular del Poder Ejecutivo Estatal para los efectos constitucionales correspondientes.
+
+P.O. 27 DE DICIEMBRE DE 2006.
+
+DECRETO NÚMERO 137
+
+(F. DE E., P.O. 14 DE FEBRERO DE 2007)
+
+**Transitorio PRIMERO.**
+
+El presente Decreto entrará en vigor el día 1 de enero del año 2007.
+
+(F. DE E., P.O. 14 DE FEBRERO DE 2007)
+
+**Transitorio SEGUNDO.**
+
+Remítase el presente Decreto al Poder Ejecutivo, para los efectos a que se refieren los artículos 47 y 70 fracción XVII de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+**Transitorio TERCERO.**
+
+Durante el ejercicio fiscal de 2007, la tasa a que se refiere el artículo 58 BIS-4 será del 1.5%.
+
+**Transitorio CUARTO.**
+
+Durante los ejercicios fiscales de 2007 y 2008 tendrá plena vigencia la fracción VI del párrafo tercero del artículo 58 BIS-1 y quedará derogada a partir del 1 de enero del año 2009.
+
+**Transitorio QUINTO.**
+
+El Poder Ejecutivo, integrará a la Cuenta Pública del Gobierno del Estado, un informe del origen y destino de los recursos del Fideicomiso a que se refiere el artículo 58 BIS-10.
+
+**Transitorio SEXTO.**
+
+Se faculta al Poder Ejecutivo para que realice todos los actos jurídicos necesarios para dar cumplimiento a la integración del Comité Técnico del Fideicomiso Ejecutivo a que se refiere el artículo 58 BIS-10.
+
+**Transitorio SÉPTIMO.**
+
+En un plazo no mayor a 30 días, contados a partir del 1 de enero de 2007, deberá integrarse el Comité Ejecutivo, mediante convocatoria pública que realice el Titular del Poder Ejecutivo Estatal al sector empresarial organizado.
+
+**Transitorio OCTAVO.**
+
+En un plazo no mayor a 60 días, contados a partir del 1 de enero de 2007, deberá expedirse el Reglamento del Comité Ejecutivo del Fideicomiso, a que se refiere el artículo 58 BIS-10.
+
+P.O. 21 DE MARZO DE 2007.
+
+**Transitorio PRIMERO.**
+
+Remítase el presente Decreto al Titular del Poder Ejecutivo del Estado, para los efectos de lo dispuesto en los artículos 44 y 70 fracción XVII de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+**Transitorio SEGUNDO.**
+
+El presente Decreto entrará en vigor el día siguiente a su publicación en el Periódico Oficial, órgano de difusión del Gobierno del Estado de Morelos.
+
+**Transitorio TERCERO.**
+
+Se derogan todas las disposiciones reglamentarias y administrativas que se opongan al presente decreto.
+
+P.O. 15 DE AGOSTO DE 2007.
+
+**Transitorio PRIMERO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "Tierra y Libertad" órgano de difusión del Gobierno del Estado Libre y Soberano de Morelos.
+
+**Transitorio SEGUNDO.**
+
+Remítase el presente Decreto al Titular del Poder Ejecutivo Estatal para los efectos correspondientes.
+
+P.O. 23 DE DICIEMBRE DE 2009.
+
+**Transitorio PRIMERO.**
+
+La presente Ley entrará en vigor a partir del 1 de enero del año 2010.
+
+**Transitorio SEGUNDO.**
+
+Se derogan todas las disposiciones que concedan subsidios o exenciones y se hayan publicado con anterioridad al inicio de vigencia de la presente Ley, con excepción de las previstas en la Ley General de Hacienda del Estado de Morelos.
+
+**Transitorio TERCERO.**
+
+Para los efectos de las disposiciones de la Ley General de Hacienda del Estado de Morelos, relativas a la actualización de las cuotas y tarifas de las contribuciones en cantidades determinadas, se autoriza la aplicación de un subsidio para mantener dichas cuotas y tarifas en los mismos montos que establece la mencionada Ley General de Hacienda del Estado de Morelos.
+
+P.O. 16 DE JUNIO DE 2010.
+
+**Transitorio PRIMERO.**
+
+Remítase al Poder Ejecutivo para los efectos legales correspondientes.
+
+**Transitorio SEGUNDO.**
+
+El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial Tierra y Libertad.
+
+**Transitorio TERCERO.**
+
+Se derogan todas las disposiciones que se opongan al presente decreto.
+
+**Transitorio CUARTO.**
+
+Los actuales procedimientos de divorcio administrativo que se estén realizando ante la Dirección del Registro Civil del Estado de Morelos deberán concluirse ante la misma.
+
+P.O. 20 DE OCTUBRE DE 2010.
+
+**Transitorio PRIMERO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "Tierra y Libertad", órgano de difusión del Gobierno del Estado Libre y Soberano de Morelos.
+
+**Transitorio SEGUNDO.**
+
+Túrnese el presente Decreto al Titular del Poder Ejecutivo del Estado de Morelos para los efectos constitucionales respectivos.
+
+P.O. 1 DE SEPTIEMBRE DE 2011.
+
+**Transitorio PRIMERO.**
+
+Aprobado que sea el presente decreto, entrará en vigor a los treinta días naturales siguientes a partir de su publicación en el Periódico Oficial "Tierra y Libertad", órgano de difusión del Gobierno del Estado Libre y Soberano de Morelos.
+
+**Transitorio SEGUNDO.**
+
+Túrnese el presente Decreto al Titular del Poder Ejecutivo del Estado de Morelos, para los efectos constitucionales respectivos.
+
+**Transitorio TERCERO.**
+
+Se derogan las disposiciones de las Leyes de Ingresos Municipales correspondientes, en lo relativo a los costos de materiales utilizados en el proceso de respuesta a las solicitudes de acceso a la información pública u otros conceptos análogos y todo aquello que se contraponga a lo establecido en la presente ley.
+
+P.O. 12 DE OCTUBRE DE 2011.
+
+**Transitorio PRIMERO.**
+
+El presente Decreto será publicado en el Periódico Oficial "Tierra y Libertad", órgano de difusión oficial del Gobierno del Estado de Morelos, y entrará en vigor el primero de enero de 2012.
+
+**Transitorio SEGUNDO.**
+
+Túrnese el presente Decreto al Titular del Poder Ejecutivo del Estado de Morelos, para los efectos que señala el artículo 47 de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+P.O. 21 DE DICIEMBRE DE 2011.
+
+**Transitorio PRIMERO.**
+
+La presente Ley entrará en vigor a partir del 1 de enero del año 2012.
+
+**Transitorio SEGUNDO.**
+
+Se derogan todas las disposiciones que concedan subsidios o exenciones y se hayan publicado con anterioridad al inicio de vigencia de la presente Ley, con excepción de las previstas en la Ley General de Hacienda del Estado de Morelos.
+
+**Transitorio TERCERO.**
+
+Para los efectos de las disposiciones de la Ley General de Hacienda del Estado de Morelos, relativas a la actualización de las cuotas y tarifas de las contribuciones en cantidades determinadas, se autoriza la aplicación de un subsidio para mantener dichas cuotas y tarifas en los mismos montos que establece la mencionada Ley General de Hacienda del Estado de Morelos.
+
+**Transitorio CUARTO.**
+
+Con la finalidad de homologar los sistemas automatizados de recaudación, así como el proceso de depósito de recursos en el sistema bancario nacional, respecto del esquema aplicado en la determinación de los impuestos y derechos cuyo importe sea o comprenda, fracciones en pesos, se autoriza que en el caso de productos y aprovechamientos se aplique un ajuste de los montos a la unidad más próxima; por lo que tratándose de cantidades terminadas hasta cincuenta centavos, el ajuste se hará a la unidad inmediata inferior y tratándose de cantidades terminadas por arriba de los cincuenta centavos, el ajuste se hará a la unidad inmediata superior.
+
+P.O. 2 DE MAYO DE 2012.
+
+**Transitorio PRIMERO.**
+
+El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial "Tierra y Libertad", órgano de difusión oficial del Gobierno del Estado de Morelos.
+
+**Transitorio SEGUNDO.**
+
+Remítase el presente Decreto al Titular del Poder Ejecutivo para los efectos a que se refiere el artículo 44 de la Constitución Política del Estado de Morelos.
+
+**Transitorio TERCERO.**
+
+El Ejecutivo Estatal deberá programar en el Presupuesto de Egresos del Gobierno del Estado de Morelos, correspondiente al ejercicio fiscal del año dos mil trece, los recursos suficientes para el pleno cumplimiento de lo ordenado, derivado de la recaudación de los impuestos afectados a través de la presente resolución durante el ejercicio fiscal 2012.
+
+P.O. 16 DE MAYO DE 2012.
+
+**Transitorio PRIMERO.**
+
+El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial Tierra y Libertad, órgano de difusión del Gobierno del Estado de Morelos.
+
+**Transitorio SEGUNDO.**
+
+Se derogan todas las disposiciones legales análogas o similares previstas en las Leyes de Ingresos de los Municipios del Estado de Morelos vigentes y demás disposiciones administrativas y reglamentarias que se opongan al presente Decreto.
+
+P.O. 26 DE DICIEMBRE DE 2012.
+
+**Transitorio PRIMERO.**
+
+El presente Decreto iniciará su vigencia el día primero de enero del año dos mil trece.
+
+**Transitorio SEGUNDO.**
+
+Cuando las condiciones socioeconómicas lo justifiquen, la Comisión Estatal del Agua, a petición de los núcleos sociales relacionados con el tema del agua, saneamiento e infraestructura hidráulica, analizará conjuntamente con la Secretaría de Hacienda, la aplicación de subsidios fiscales en el pago de los derechos por los servicios que presta dicha Comisión.
+
+**Transitorio TERCERO.**
+
+En materia de servicios de desarrollo sustentable, los convenios suscritos se sujetarán a las condiciones establecidas en los mismos.
+
+**Transitorio CUARTO.**
+
+La Comisión Estatal del Agua, deberá publicar en un plazo de sesenta días hábiles la integración y requisitos del registro de obra hidráulica.
+
+**Transitorio QUINTO.**
+
+Se faculta al Titular del Ejecutivo Estatal, a través de la Secretaría de Hacienda, para aplicar durante el ejercicio 2013 un programa de regularización de adeudos fiscales por concepto de contribuciones locales, que incluya condonaciones en los accesorios y de acuerdo a las Reglas de Operación que al efecto expida la propia Secretaría, en un plazo no mayor de sesenta días.
+
+**Transitorio SEXTO.**
+
+Túrnese la presente resolución al Titular del Poder Ejecutivo del Estado de Morelos, para los efectos constitucionales procedentes.
+
+**Transitorio SÉPTIMO.**
+
+El inicio de vigencia de las disposiciones contenidas en fracciones VI y VII del artículo 84 BIS-1 de la Ley General de Hacienda del Estado de Morelos, se dará a partir de la Declaratoria que expida la Secretaría de Hacienda del Estado, por la cual se concluya el proceso de captura, grabación y colocación de la constancia de inscripción al Registro Público Vehicular en las unidades que se encuentran registradas en el padrón vehicular estatal.
+
+**Transitorio OCTAVO.**
+
+A partir del inicio de vigencia del presente Decreto, la Secretaría de Seguridad Pública del Gobierno del Estado, tendrá un plazo de 30 días naturales para publicar y difundir entre los Municipios de la Entidad, las Reglas de Operación y rendición de cuentas, aplicables al Fondo a que se refiere el artículo 15 Bis de la Ley de Coordinación Hacendaria del Estado de Morelos.
+
+P.O. 31 DE JULIO DE 2013.
+
+**Artículo PRIMERO.**
+
+Remítase el presente Decreto al Titular del Poder Ejecutivo del Estado, para su promulgación y publicación respectiva de conformidad con los artículos 44 y 70 fracción XVII de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+**Artículo SEGUNDO.**
+
+El presente Decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial "Tierra y Libertad', órgano de difusión del Gobierno del Estado de Morelos.
+
+**Artículo TERCERO.**
+
+A partir del primer día del mes siguiente a la fecha de la publicación del presente decreto, deberá realizarse el ajuste a las tarifas establecidas en el artículo 94 de la Ley General de Hacienda del Estado de Morelos, para los servicios de la Policía Industrial Bancaria y Auxiliar, lo cual se verá reflejado en los contratos correspondientes.
+
+P.O. 13 DE NOVIEMBRE DE 2013.
+
+PRIMERA.- Remítase el presente Decreto al Titular del Poder Ejecutivo del Estado, para su promulgación y publicación respectiva de conformidad con los artículos 44 y 70, fracción XVII, de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA.- En virtud de que ya no se causará en favor de los contribuyentes el pago a los Ayuntamientos del Estado de Morelos, por concepto de los derechos mencionados en el presente Decreto, se ordena a los 33 Ayuntamientos, que no sea incluido dicho cobro como un ingreso en sus respectivas Leyes de Ingresos a partir del Ejercicio Fiscal del año de 2014.
+
+TERCERA.- El presente Decreto entrará en vigor el día 1 de Enero de 2014, previa su publicación en el Periódico Oficial "Tierra y Libertad", Órgano de difusión del Gobierno del Estado de Morelos.
+
+Difúndase en todo el Estado y que los treinta y tres Ayuntamientos lo den a conocer en todas sus comunidades, colonias, fraccionamientos y rancherías, a efecto de que ningún adulto mayor, se quede sin la pensión por no tener su acta de nacimiento; asimismo, publíquese en el portal de internet del Congreso del Estado.
+
+CUARTA.- Se derogan todas las disposiciones de igual o menor rango que se opongan al presente decreto.
+
+P.O. 20 DE DICIEMBRE DE 2013.
+
+PRIMERA.- Remítase el presente Decreto al Titular del Poder Ejecutivo del Estado, para los efectos de lo dispuesto por los artículos 44, 49 y 70, fracción XVII, de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA.- El presente Decreto iniciará su vigencia el día primero de enero del año 2014.
+
+TERCERA.- Se derogan todas las disposiciones de igual o menor rango jerárquico normativo que se opongan al presente Decreto.
+
+P.O. 28 DE MAYO DE 2014.
+
+**Artículo PRIMERO.**
+
+Remítase el presente Decreto al Titular del Poder Ejecutivo del Estado, para su promulgación y publicación respectiva, de conformidad con los artículos 44 y 70, fracción XVII, de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+**Artículo SEGUNDO.**
+
+El presente Decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del Estado de Morelos.
+
+P.O. 24 DE DICIEMBRE DE 2014.
+
+PRIMERA. Remítase el presente Decreto al Titular del Poder Ejecutivo del Estado, para los fines que indica el artículo 44 y la fracción XVII, del artículo 70, de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto iniciará su vigencia el día primero de enero del año 2015, previa su publicación en el Periódico Oficial "Tierra y Libertad", Órgano de difusión oficial del estado de Morelos.
+
+TERCERA. Se derogan todas las disposiciones de igual o menor rango jerárquico normativo que se opongan al presente Decreto.
+
+P.O. 8 DE DICIEMBRE DE 2015.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO CIENTO VEINTIUNO POR EL QUE SE, REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS".]*
+
+**Transitorio PRIMERO.**
+
+REMÍTASE EL PRESENTE DECRETO AL TITULAR DEL PODER EJECUTIVO DEL ESTADO, PARA LOS EFECTOS DE LO DISPUESTO POR LOS ARTÍCULOS 44, 47 Y 70, FRACCIÓN XVII, INCISO A), DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE MORELOS
+
+**Transitorio SEGUNDO.**
+
+EL PRESENTE DECRETO ENTRARÁ EN VIGOR EL 01 DE ENERO DE 2016, PREVIA PUBLICACIÓN EN EL PERIÓDICO OFICIAL "TIERRA Y LIBERTAD", ÓRGANO DE DIFUSIÓN OFICIAL DEL GOBIERNO DEL ESTADO DE MORELOS.
+
+**Transitorio TERCERO.**
+
+SE DEROGAN TODAS LAS DISPOSICIONES JURÍDICAS DE IGUAL O MENOR RANGO JERÁRQUICO QUE SE OPONGAN AL PRESENTE DECRETO.
+
+**Transitorio CUARTO.**
+
+CON EXCEPCIÓN DEL TRANSPORTE PÚBLICO DE PASAJEROS Y DE CARGA EN TODAS SUS MODALIDADES, EL INICIO DE LA VIGENCIA DE LAS DISPOSICIONES CONTENIDAS EN LA FRACCIÓN VI DEL ARTÍCULO 84 BIS-1 DE ESTA LEY, SE DARÁ A PARTIR DE LA DECLARATORIA QUE EXPIDA LA SECRETARÍA FACULTADA EN MATERIA DE CONTROL VEHICULAR, POR LA CUAL SE CONCLUYA EL PROCESO DE CAPTURA, GRABACIÓN Y COLOCACIÓN DE LA CONSTANCIA DE INSCRIPCIÓN AL REGISTRO PÚBLICO VEHICULAR EN LAS UNIDADES QUE SE ENCUENTRAN REGISTRADAS EN EL PADRÓN VEHICULAR ESTATAL.
+
+**Transitorio QUINTO.**
+
+SE AUTORIZA UN SUBSIDIO FISCAL DEL 100% EN LOS RECARGOS, MULTAS Y ACTUALIZACIONES GENERADAS CON EL PAGO EXTEMPORÁNEO DE LOS DERECHOS DE CONTROL VEHICULAR DERIVADOS DE LOS VEHÍCULOS QUE SE ENCUENTRAN REGISTRADOS EN EL PADRÓN VEHICULAR ESTATAL COMO SERVICIO PÚBLICO DE TRANSPORTE, CORRESPONDIENTES A LOS EJERCICIOS FISCALES 2013, 2014 Y 2015.
+
+EN EL SUBSIDIO QUE SE ESTABLECE EN LA PRESENTE DISPOSICIÓN NO SE INCLUYEN EXPEDICIÓN DE CONCESIONES DEL SERVICIO PÚBLICO DE TRANSPORTE, SUS RENOVACIONES O CESIONES DE DERECHOS SOBRE LAS MISMAS.
+
+CORRESPONDERÁ A LA SUBSECRETARIA DE INGRESOS DEPENDIENTE DE LA SECRETARÍA DE HACIENDA, LA RECEPCIÓN, ANÁLISIS Y RESOLUCIÓN DE LAS SOLICITUDES PRESENTADAS, VALORANDO CADA UNA DE ELLAS; ASÍ COMO REGISTRAR LOS SUBSIDIOS FISCALES OTORGADOS.
+
+LA PRESENTE DISPOSICIÓN TRANSITORIA, SE APLICARA DE CONFORMIDAD CON LOS REQUISITOS Y REGLAS QUE EXPIDA LA SECRETARÍA DE MOVILIDAD DEL TRANSPORTE.
+
+EL SUBSIDIO A QUE SE REFIERE LA PRESENTE DISPOSICIÓN TRANSITORIA, NO OTORGA A LOS CONTRIBUYENTES EL DERECHO DE LA DEVOLUCIÓN, REDUCCIÓN, DISMINUCIÓN, CONDONACIÓN, DEDUCCIÓN O COMPENSACIÓN ALGUNA, CON RESPECTO A LAS CANTIDADES EFECTIVAMENTE PAGADAS CON ANTERIORIDAD A LA VIGENCIA DE ESTA DISPOSICIÓN.
+
+(F. DE E., P.O. 17 DE FEBRERO DE 2016)
+
+LA PRESENTE DISPOSICIÓN ESTARÁ VIGENTE HASTA EL 30 DE JUNIO DE 2016.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO NOVECIENTOS NOVENTA Y CUATRO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS Y DE LA LEY DEL EQUILIBRIO ECOLÓGICO Y LA PROTECCIÓN AL AMBIENTE DEL ESTADO DE MORELOS, EN MATERIA DE VERIFICACIÓN VEHICULAR Y EMISIONES A LA ATMÓSFERA".]*
+
+P.O. 21 DE JULIO DE 2016.
+
+PRIMERA. Remítase el presente Decreto al Gobernador Constitucional del Estado, para los efectos de lo dispuesto por los artículos 44 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial "Tierra y Libertad", órgano de difusión del Gobierno del estado de Morelos.
+
+TERCERA. En un plazo no mayor a 180 días hábiles contados a partir del día siguiente al que dé inicio la vigencia del presente Decreto, deberán actualizarse o modificarse las disposiciones reglamentarias que derivan de los instrumentos legislativos reformados.
+
+CUARTA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico normativo que se opongan al presente Decreto.
+
+P.O. 9 DE DICIEMBRE DE 2016.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO MIL TRESCIENTOS SETENTA Y CUATRO.- POR EL QUE SE REFORMA EL ARTÍCULO 85 DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS”.]*
+
+PRIMERA.- Remítase el presente Decreto al Gobernador Constitucional del Estado, para los efectos de lo dispuesto por los artículos 44 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA.- El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial "Tierra y Libertad", órgano de difusión oficial del Gobierno del estado de Morelos.
+
+TERCERA.- Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico normativo que se opongan al presente Decreto.
+
+P.O. 22 DE DICIEMBRE DE 2016.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO MIL TRESCIENTOS SETENTA POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL PARA EL ESTADO DE MORELOS, DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS, DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE MORELOS, DE LA LEY DEL NOTARIADO DEL ESTADO DE MORELOS, Y DE LA LEY DE COORDINACIÓN HACENDARIA DEL ESTADO DE MORELOS".]*
+
+PRIMERA. Remítase el presente Decreto al Gobernador Constitucional del Estado, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto iniciará su vigencia el 01 de enero de 2017, previa su publicación en el Periódico Oficial "Tierra y Libertad", órgano de difusión del Gobierno del Estado de Morelos.
+
+TERCERA. Para efectos de la reforma aprobada respecto de los artículos 23, 67, 79 y 78 de la Ley Orgánica de la Administración Pública del Estado de Morelos, las Secretarías de Hacienda, de Administración y de la Contraloría, así como los organismos auxiliares del Poder Ejecutivo Estatal, dentro del plazo no mayor a 90 días naturales contados a partir del día siguiente al que entre en vigor el presente Decreto, deberán realizar las reasignaciones o transferencias presupuestales correspondientes y los trámites administrativos necesarios; lo que deberá reflejarse en las cuentas públicas correspondientes.
+
+Dentro del mismo plazo señalado en el párrafo anterior, deberán realizarse las transferencias de recursos humanos necesarias, respetando los derechos laborales de los trabajadores en términos de la normativa aplicable.
+
+CUARTA. Dentro de un plazo de 180 días hábiles, contados a partir del inicio de vigencia del presente Decreto, la Secretaría de la Contraloría y los organismos auxiliares del Poder Ejecutivo Estatal realizarán las adecuaciones normativas correspondientes a su Reglamento Interior y Estatutos Orgánicos o equivalentes, respectivamente; instrumentos en los que se atenderá, en su caso, lo previsto en el último párrafo del artículo 67 de la Ley Orgánica de la Administración Pública del Estado de Morelos, objeto de reforma.
+
+QUINTA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico normativo que se opongan al presente Decreto. Específicamente, aquellas disposiciones jurídicas de las Leyes o Decretos de creación de los organismos auxiliares que contravengan lo dispuesto por los artículos 23, 67, 69 y 78 de la Ley Orgánica de la Administración Pública del Estado de Morelos, en la inteligencia de que las mismas quedan sin efectos ante la prevalencia de este instrumento; sin perjuicio de lo previsto en el último párrafo del citado artículo 67.
+
+SEXTA. Dentro de un plazo que no exceda de 90 días naturales, contados a partir de la entrada en vigor del presente Decreto, los Notarios Públicos del estado de Morelos, deberán actualizar sus respectivas garantías a fin de dar cabal cumplimiento a lo dispuesto en el artículo 24 de la Ley del Notariado del Estado de Morelos, objeto de reforma.
+
+SÉPTIMA. Se autoriza al Titular del Poder Ejecutivo Estatal para que celebre los actos jurídicos respectivos y necesarios, y determine la constitución, conformación del Fideicomiso del Fondo para la Atención de Infraestructura y Administración Municipal a que se refiere este instrumento.
+
+P.O. 16 DE JULIO DE 2017.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO DOS MIL CIENTO-NOVENTA Y·SEIS.- POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS".]*
+
+PRIMERA. Remítase el presente Decreto al Gobernador Constitucional del Estado, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial "Tierra y Libertad", órgano de difusión del Gobierno del estado de Morelos.
+
+TERCERA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico normativo que se opongan al presente Decreto.
+
+*[N. DE E. DISPOSICIONES TRANSITORIAS DEL “DECRETO NÚMERO DOS MIL TRESCIENTOS CUARENTA Y NUEVE POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS; DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE MORELOS; DE LA LEY DE TRANSPORTE DEL ESTADO DE MORELOS, Y DE LA LEY ESTATAL DE PLANEACIÓN; CON MOTIVO DEL PAQUETE ECONÓMICO 2018”.]*
+
+P.O. 31 DE DICIEMBRE DE 2017.
+
+PRIMERA. Remítase el presente Decreto al Gobernador Constitucional del Estado, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del estado de Morelos.
+
+TERCERA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico normativo en lo que se opongan al presente Decreto.
+
+CUARTA. Dentro de un plazo de 90 días hábiles, contados a partir de la entrada en vigor del presente Decreto, se deberán realizar las reformas reglamentarias respectivas que se derivan del mismo, mientras ello sucede se mantendrán vigentes las actuales, así mismo deberán expedirse los actos administrativos necesarios, entre ellos la reexpedición de nombramientos o registro de firmas ante la Secretaría de Gobierno del Poder Ejecutivo Estatal.
+
+QUINTA. Dentro de un plazo de 180 días hábiles contados a partir del inicio de vigencia del presente Decreto las Secretarías, Dependencias y Entidades de la Administración Pública Estatal deberán publicar en el Periódico Oficial “Tierra y Libertad”, sus Manuales Administrativos correspondientes en términos de la normativa aplicable.
+
+SEXTA. Dentro de un plazo de 120 días hábiles contados a partir del inicio de vigencia del presente Decreto se deberán, en su caso, actualizar o expedir los programas que resulten necesarios, conforme a las nuevas disposiciones de este instrumento inclusive.
+
+SÉPTIMA. Los conflictos que se susciten por la aplicación e interpretación del presente Decreto, serán resueltos por la persona titular del Poder Ejecutivo Estatal, en términos de la normativa aplicable.
+
+OCTAVA. Se adiciona un segundo párrafo al Artículo Tercero del Decreto Número Mil Trescientos Setenta y Cinco por el que se crea a la entidad paraestatal denominada “Casa de Cultura Juan Soriano” o “Museo Morelense de Arte Contemporáneo”; y se autoriza al titular del Poder Ejecutivo Estatal para que mediante el instrumento idóneo determine la naturaleza jurídica y demás particularidades para su operación, para quedar como sigue:
+
+“…ARTÍCULO TERCERO. …
+
+Particularmente, para el caso de esta Entidad, la designación de su titular invariablemente corresponderá al respectivo Órgano de Gobierno, a propuesta de su presidente…”
+
+NOVENA. Derivado de las consecuencias ocasionadas por el sismo ocurrido el 19 de septiembre de 2017, se faculta al Titular del Poder Ejecutivo Estatal la suspensión temporal de acciones o programas gubernamentales que resulten necesarios para atender dicho desastre.
+
+En ese orden, se autoriza al Titular del Poder Ejecutivo Estatal para que, en virtud de las atribuciones conferidas en el “Decreto número mil trescientos setenta y tres.- por el que se crea a la Entidad Paraestatal denominada “Sistema Integrado de Transporte Masivo”; y se autoriza al Titular del Poder Ejecutivo Estatal para que mediante el instrumento idóneo determine la naturaleza jurídica y demás particularidades para su operación”, realice las acciones conducentes para suspender o postergar el inicio de vigencia u operatividad de dicho organismo auxiliar, hasta en tanto se cuente con la disponibilidad presupuestaria para ello. Para lo anterior, deberá tomar las previsiones respectivas por cuanto al “Decreto por el que se determina la naturaleza jurídica como Organismo Público Descentralizado, y demás particularidades para la operación, de la Entidad Paraestatal denominada “Sistema Integrado de Transporte Masivo”.
+
+DÉCIMA. En caso de que en el ejercicio fiscal se determine la cancelación de la asignación establecida en el artículo 58 BIS-9, párrafo primero, de la Ley General de Hacienda del Estado de Morelos para el Fondo de Competitividad y Promoción del Empleo, la diversa asignación que corresponda al Fideicomiso Ejecutivo del Fondo de Competitividad y Promoción del Empleo, en términos del artículo 26, fracción II, de la Ley de Desarrollo Económico Sustentable del Estado Libre y Soberano de Morelos, se reducirá de acuerdo a los montos y porcentajes efectuados para el primero de los fondos citados.
+
+P.O. 13 DE JULIO DE 2018.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO TRES MIL DOSCIENTOS CINCUENTA POR EL QUE SE REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS, DE LA LEY DE COORDINACIÓN HACENDARIA DEL ESTADO DE MORELOS, DE LA LEY DE DESARROLLO ECONÓMICO SUSTENTABLE DEL ESTADO LIBRE Y SOBERANO DE MORELOS Y DEL DECRETO NÚMERO DOS MIL TRESCIENTOS CINCUENTA Y UNO, POR EL QUE SE APRUEBA EL PRESUPUESTO DE EGRESOS DEL GOBIERNO DEL ESTADO DE MORELOS PARA EL EJERCICIO FISCAL DEL 1 DE ENERO AL 31 DE DICIEMBRE DE 2018, ASÍ COMO SE ABROGA LA LEY DEL FONDO PARA EL DESARROLLO Y FORTALECIMIENTO MUNICIPAL DEL ESTADO DE MORELOS, DADA LA AUTONOMÍA CONSTITUCIONAL DE LA FISCALÍA GENERAL DEL ESTADO Y EL FORTALECIMIENTO DE OTROS TRIBUNALES ESTATALES, ASÍ COMO LOGRAR UN BALANCE PRESUPUESTARIO SOSTENIBLE".]*
+
+PRIMERA. Remítase el presente Decreto al Gobernador Constitucional del Estado, para los efectos dispuestos por los artículos 44, 47 y 70, fracción XVII, incisos a) y c), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial "Tierra y Libertad", órgano de difusión del Gobierno del estado de Morelos.
+
+TERCERA. El Poder Ejecutivo Estatal, a través de la Secretaría de Hacienda, realizará las transferencias y ministraciones necesarias para el cumplimiento del presente Decreto.
+
+Asimismo, en la Cuenta Pública del ejercicio fiscal 2018 o en los informes de avance sobre la misma, según corresponda, deberá contemplar los movimientos efectuados en cumplimiento del presente instrumento, en términos de las disposiciones aplicables.
+
+CUARTA. Los Comités Técnicos de los fideicomisos Turismo Morelos, del Fondo de Competitividad y Promoción del Empleo y del Fondo para la Atención de Infraestructura y Administración Municipal continuarán funcionando como lo han venido haciendo en términos de las disposiciones que les dieron origen, para el único efecto de dar seguimiento a los compromisos definitivos que se encontraran en curso a la entrada en vigor del presente Decreto, así como adoptar las previsiones y acciones necesarias para la conclusión de los asuntos que se estimen estrictamente necesarios.
+
+Asimismo, cumplirán sus obligaciones pendientes respecto a la comprobación de los recursos ante las autoridades competentes de conformidad con la normativa aplicable.
+
+En ningún caso, a partir de la entrada en vigor de este instrumento podrán recibir o realizar actos jurídicos o administrativos que impliquen adquirir nuevos compromisos legales o presupuestales con excepción de los imperiosamente necesarios para su operación en términos del párrafo primero de esta disposición.
+
+Para efectos de lo anterior, los Comités Técnicos correspondientes podrán celebrar las sesiones que se estimen idóneas para concluir los asuntos que se encuentren en trámite y respecto de los cuales sea necesario adoptar los acuerdos conducentes.
+
+Adicionalmente, se cancelan las obras, acciones, proyectos o análogos aprobados con cargo a los fideicomisos señalados en este Decreto, siempre que los recursos autorizados no hubieren sido devengados, ejercidos o, en el caso del Fondo para la Atención de Infraestructura y Administración Municipal, transferidos a favor de terceros beneficiarios en términos de las disposiciones aplicables, lo que comunicará a través de los respectivos Comités Técnicos.
+
+Las acciones referidas en los párrafos anteriores de esta disposición, deberán realizarse preferentemente antes del 31 de diciembre de 2018.
+
+QUINTA. Una vez realizadas las acciones enunciadas en la disposición transitoria anterior, el fideicomitente y los Comités Técnicos correspondientes, deberán iniciar los trámites legales y administrativos conducentes para formalizar la extinción y consecuente liquidación de los fideicomisos respectivos.
+
+Para efecto de lo anterior, se faculta al fideicomitente y al liquidador, en su ámbito de atribuciones, a celebrar los acuerdos y actos jurídicos necesarios e idóneos a ese fin, con apego a lo previsto en este instrumento y demás normativa aplicable.
+
+SEXTA. El procedimiento de liquidación y extinción de los fideicomisos referidos en la Disposición Transitoria Quinta de este Decreto, se ajustará a lo siguiente:
+
+La Secretaría de Hacienda del Poder Ejecutivo Estatal podrá emitir los lineamientos a los que se sujetará la extinción a su cargo, de los fideicomisos a que hace referencia la Disposición Transitoria Quinta, adicionales a las previsiones consignadas en este instrumento, sin contravenirlas, así como realizar los actos necesarios para efectuar dicho procedimiento, conforme la normativa aplicable. Lo anterior, con excepción del Fondo para la Atención de Infraestructura y Administración Municipal, y el Fondo para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos;
+
+Asimismo, dicha Secretaría informará al Congreso del Estado sobre la extinción que hubiere efectuado en términos del presente Decreto;
+
+Para efectos de la extinción de los fideicomisos a que se refiere esta disposición transitoria, se deberá enviar la instrucción correspondiente a la institución fiduciaria respectiva con apego a lo previsto por la Ley General de Títulos y Operaciones de Crédito y demás normativa aplicable, y
+
+Los casos no previstos en la presente disposición, se resolverán por la autoridad que funja como liquidadora en términos de los lineamientos que correspondan.
+
+SÉPTIMA. A partir de la entrada en vigor del presente Decreto, se extingue el organismo público dotado de personalidad y patrimonio propio denominado Fondo para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos, a que se refiere el artículo 2 de la Ley del Fondo para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos abrogada en virtud del presente instrumento.
+
+(F. DE E., P.O. 5 DE SEPTIEMBRE DE 2018)
+
+En consecuencia, el Congreso del Estado, a través de la Junta Política y de Gobierno emitirá el acuerdo que establezca las acciones y lineamientos para la liquidación del organismo referido en el párrafo anterior, a más tardar en un plazo de 15 días hábiles contados a partir de la entrada en vigor de este Decreto.
+
+OCTAVA. Excepcionalmente, a partir de la entrada en vigor de este Decreto, se autoriza la cancelación de los montos reportados en cuentas públicas como pendientes por transferir efectivamente a los fideicomisos a que se refiere la Disposición Quinta Transitoria del presente instrumento, con sus efectos contables y presupuestales respectivos, debiendo tales ajustes aplicarse a la obtención de un balance presupuestario sostenible.
+
+NOVENA. Las Secretarías de Hacienda y de la Contraloría, ambas del Poder Ejecutivo Estatal, deberán realizar las acciones respectivas según sus ámbitos de competencia, para vigilar el debido cumplimiento del presente Decreto.
+
+DÉCIMA. Se abroga la Ley del Fondo para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos, publicada en el Periódico Oficial "Tierra y Libertad", número 5350, de 08 de diciembre de 2015.
+
+DÉCIMA PRIMERA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico normativo que se opongan al presente Decreto.
+
+En consecuencia, los anexos relativos a los clasificadores del gasto y otros de carácter referencial que no se modifican en virtud de este instrumento se ajustarán en los términos de las reorientaciones ordenadas por el mismo, a efecto de guardar la debida congruencia, reportándose, en su caso, en la cuenta pública correspondiente.
+
+P.O. 2 DE ENERO DE 2019.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO SESENTA Y UNO.- POR EL QUE SE REFORMA EL ARTÍCULO 25, Y SE ADICIONAN LOS ARTÍCULOS 48, 58 BIS-9 Y 58 BIS-10, TODOS DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS Y SE ADICIONA LA FRACCIÓN II DEL ARTÍCULO 26 DE LA LEY DE DESARROLLO ECONÓMICO SUSTENTABLE DEL ESTADO LIBRE Y SOBERANO DE MORELOS".]*
+
+PRIMERA. Remítase el presente Decreto al Gobernador Constitucional del Estado, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, incisos a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto iniciará su vigencia el día siguiente de su publicación en el Periódico Oficial "Tierra y Libertad", órgano de difusión del Gobierno del estado de Morelos.
+
+TERCERA. El Poder Ejecutivo Estatal, a través de su Secretaría de Hacienda, realizará las transferencias, ministraciones y ajustes presupuestarios necesarios para los efectos de que los fideicomisos reciban los ingresos que les correspondan de conformidad con el presente Decreto.
+
+CUARTA. El Poder Ejecutivo, a través de la Secretaría de Hacienda, deberá verificar los ajustes presupuestarios necesarios para que los fideicomisos Turismo Morelos y del Fondo de Competitividad y Promoción del Empleo, dispongan de los recursos que la normativa dispone.
+
+QUINTA. Se deja sin efectos el procedimiento de liquidación y extinción de los fideicomisos referidos en el Decreto número tres mil doscientos cincuenta que se deja sin efectos.
+
+SEXTA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico normativo que se opongan al presente Decreto."
+
+P.O. 25 DE MARZO DE 2019.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO NOVENTA Y OCHO POR EL CUAL SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL PARA EL ESTADO DE MORELOS Y DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS".]*
+
+**Artículo PRIMERO.**
+
+Remítase el presente Decreto al Titular del Poder Ejecutivo del Estado, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+(F. DE E., P.O. 27 DE MARZO DE 2019)
+
+**Artículo SEGUNDO.**
+
+El presente Decreto entrará en vigor a partir del día siguiente a su publicación en el Periódico Oficial “Tierra y Libertad”, Órgano Oficial del Estado de Morelos.
+
+**Artículo TERCERO.**
+
+Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico que se opongan al presente Decreto.
+
+P.O. 29 DE ENERO DE 2020.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO SEISCIENTOS CINCUENTA Y NUEVE.- POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL PARA EL ESTADO DE MORELOS, DE LA LEY DE COORDINACIÓN HACENDARIA DEL ESTADO DE MORELOS Y DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS”.]*
+
+PRIMERA. Remítase el presente Decreto al Titular del Poder Ejecutivo del Estado, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto entrará en vigor a partir del 01 de enero de 2020, previa publicación en el Periódico Oficial “Tierra y Libertad”, Órgano de difusión oficial del Gobierno del estado de Morelos.
+
+TERCERA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico que se opongan al presente Decreto.
+
+P.O. 31 DE DICIEMBRE DE 2020.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO MIL CIENTO CUATRO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE COORDINACIÓN HACENDARIA DEL ESTADO DE MORELOS Y DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS".]*
+
+PRIMERA. Remítase el presente Decreto al Titular del Poder Ejecutivo del Estado, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto entrará en vigor a partir del 01 de enero de 2021, previa publicación en el Periódico Oficial "Tierra y Libertad", órgano de difusión oficial del Gobierno del Estado de Morelos.
+
+TERCERA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico que se opongan al presente Decreto.
+
+P.O. 6 DE JULIO DE 2022.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO TRESCIENTOS CINCUENTA Y SIETE.- POR EL QUE SE EXPIDE LA LEY PARA LA DECLARACIÓN ESPECIAL DE AUSENCIA DE PERSONAS DESAPARECIDAS EN EL ESTADO DE MORELOS Y SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL PODER JUDICIAL; DE LA LEY DEL SERVICIO CIVIL DEL ESTADO DE MORELOS; DE LA LEY DEL INSTITUTO DE CRÉDITO PARA LOS TRABAJADORES AL SERVICIO DEL GOBIERNO DEL ESTADO DE MORELOS; DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS Y DEL CÓDIGO FAMILIAR PARA EL ESTADO LIBRE Y SOBERANO DE MORELOS”.]*
+
+PRIMERA. Remítase el presente decreto al titular del Poder Ejecutivo, para su sanción, promulgación y publicación respectiva de conformidad con los artículo (sic) 44, 47 y 70, fracción XVII, inciso a) de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente decreto, entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del Estado de Morelos.
+
+TERCERA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico normativo que se opongan a lo dispuesto en la presente Ley de Declaración Especial de Ausencia para Personas Desaparecidas del Estado de Morelos y este decreto, en especial las contenidas en el Código Procesal Familiar para el Estado Libre y Soberano de Morelos.
+
+CUARTA. En el caso de la existencia previa de una declaratoria por presunción de muerte o de una declaratoria por ausencia conforme al Código Familiar para el Estado Libre y Soberano de Morelos, o bien, de aquellas que se encuentren en proceso, a solicitud de quien tenga interés legítimo, éstas podrán ser tramitadas como Declaración Especial de Ausencia, en los términos de la presente ley. La autoridad jurisdiccional, deberá sustanciar estos procedimientos mediante la aplicación de esta ley, incluida la posibilidad de corregir el estatus legal de la persona desaparecida.
+
+QUINTA. Las personas titulares del Tribunal Superior de Justicia del Estado de Morelos, el Poder Ejecutivo del Estado de Morelos, así como de los organismos autónomos a los que se refiere esta ley, contarán con un plazo de 180 días para adecuar las disposiciones reglamentarias que correspondan, a efecto de cumplir y armonizarlas con las disposiciones contenidas en la presente ley.
+
+SEXTA. Todas las autoridades que intervienen en la aplicación de la presente ley deberán capacitarse conforme a este procedimiento de Declaración Especial de Ausencia, para garantizar de manera adecuada una protección eficaz del derecho.
+
+P.O. 17 DE NOVIEMBRE DE 2022.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO QUINIENTOS SETENTA Y OCHO.- POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE COORDINACIÓN HACENDARIA DEL ESTADO DE MORELOS, DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS Y DEL CÓDIGO FISCAL PARA EL ESTADO DE MORELOS”.]*
+
+PRIMERA. Remítase el presente decreto al titular del Poder Ejecutivo del Estado, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente decreto entrará en vigor a partir del 01 de enero de 2023, previa publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión oficial del Gobierno del estado de Morelos.
+
+TERCERA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico que se opongan al presente Decreto.
+
+P.O. 1 DE FEBRERO DE 2023.
+
+[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO SETECIENTOS TREINTA Y SIETE POR EL POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS".
+
+PRIMERA.- Remítase el presente decreto al Titular del Poder Ejecutivo Estatal para los efectos que indican los artículos 44 y 70, fracción XVII de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del Estado de Morelos.
+
+TERCERA.- Se derogan todas aquellas disposiciones de igual o menor rango que contravengan el presente decreto.
+
+P.O. 20 DE DICIEMBRE DE 2023.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO MIL CUATROCIENTOS SETENTA Y OCHO.- POR EL QUE SE REFORMA EL ARTÍCULO 91 DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS”.]*
+
+PRIMERA. Remítase el presente decreto al Titular del Poder Ejecutivo del Estado, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA.- entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión oficial del Gobierno del estado de Morelos.
+
+TERCERA. La Secretaría de Desarrollo Sustentable deberá emitir en un plazo no mayor a 30 días hábiles contados a partir de la entrada en vigor del presente, las disposiciones administrativas o reglamentarias que permitan el cumplimiento de lo establecido en el presente Decreto.
+
+CUARTA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico que se opongan al presente Decreto.
+
+P.O. 29 DE DICIEMBRE DE 2023.
+
+*[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO MIL SEISCIENTOS VEINTE POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES, DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS Y DEL CÓDIGO FISCAL PARA EL ESTADO DE MORELOS".]*
+
+PRIMERA. Remítase el presente Decreto al Titular del Poder Ejecutivo del Estado, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto entrará en vigor a partir del 01 de enero de 2024, previa publicación en el Periódico Oficial "Tierra y Libertad", órgano de difusión oficial del Gobierno del estado de Morelos.
+
+TERCERA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico que se opongan al presente Decreto.
+
+P.O. 31 DE DICIEMBRE DE 2024.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO VEINTICUATRO.- POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS, DE LA LEY DE COORDINACIÓN HACENDARIA DEL ESTADO DE MORELOS, Y DE LA LEY DEL SERVICIO CIVIL DEL ESTADO DE MORELOS”.]*
+
+PRIMERA. Remítase el presente Decreto a la Persona Titular del Poder Ejecutivo Estatal, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto entrará en vigor a partir del 1 de enero de 2025, previa publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión oficial del Gobierno del Estado de Morelos.
+
+TERCERA. Una vez que entre en vigor la Fase Operativa del Sistema de Comercio de Emisiones, las empresas referidas en el segundo párrafo del artículo 58 Quinquies-4 de la presente Ley y sin mayor formalidad, quedarán excluidas del pago del impuesto.
+
+CUARTA. La Secretaría de Hacienda expedirá a más tardar el día 30 de enero de 2025, los Lineamientos, en que se establezcan las condiciones y requisitos que deberán observar los municipios en el ejercicio de los recursos el Fondo de Aportaciones Estatales para el Fomento de los Municipios.
+
+Los municipios deberán informar a la Secretaría de Hacienda del Poder Ejecutivo a más tardar el 15 de enero de 2025, los datos de la Cuenta Bancaria Productiva Específica a que se refiere el artículo 15 que por virtud de este Decreto se reforma en la Ley de Coordinación Hacendaria del Estado de Morelos.
+
+QUINTA. Se derogan todas las disposiciones legales y normativas que contravengan lo señalado en el presente Decreto.
+
+P.O. 22 DE DICIEMBRE DE 2025.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO NOVECIENTOS NOVENTA Y SIETE.- POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL PARA EL ESTADO DE MORELOS, DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS, DE LA LEY DE COORDINACIÓN HACENDARIA DEL ESTADO DE MORELOS, DE LA LEY DE PRESUPUESTO, CONTABILIDAD Y GASTO PÚBLICO DEL ESTADO DE MORELOS, DE LA LEY GENERAL DE BIENES DEL ESTADO DE MORELOS Y DE LA LEY DEL SERVICIO CIVIL DEL ESTADO DE MORELOS”.]*
+
+PRIMERA. Remítase el presente Decreto a la Gobernadora del Estado, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a), de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto entrará en vigor a partir del 01 de enero de 2026, previa publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión oficial del Gobierno del Estado de Morelos.
+
+*ADICIONADO, P.O. 2 DE MARZO DE 2026*
+
+Las reformas a la Ley del Servicio Civil del Estado de Morelos, solo serán aplicables para los trabajadores al servicio del Estado de nuevo ingreso, que inicien sus funciones con posterioridad a la entrada en vigor del presente Decreto y que no hubiesen laborado con anterioridad en otros organismos auxiliares o entes que reciban recursos federales y estatales.
+
+TERCERA. La Secretaría de Administración y Finanzas expedirá a más tardar el día 30 de enero de 2026, los Lineamientos, en que se establezcan las condiciones y requisitos que deberán observar los municipios en el ejercicio de los recursos el Fondo de Aportaciones Estatales para el Fomento de los Municipios.
+
+Los municipios deberán informar a la Secretaría de Administración y Finanzas del Poder Ejecutivo a más tardar el 15 de enero de 2026, los datos de la Cuenta Bancaria Productiva Específica a que se refiere el artículo 15 que por virtud de este Decreto se reforma a la Ley de Coordinación Hacendaria del Estado de Morelos.
+
+CUARTA. Se derogan todas las disposiciones legales y normativas que contravengan lo señalado en el presente Decreto.
+
+P.O. 3 DE FEBRERO DE 2026.
+
+*[N. DE E. TRANSITORIOS DEL “DECRETO NÚMERO MIL CUATRO.- POR EL QUE SE ADICIONAN CUATRO PÁRRAFOS FINALES AL ARTÍCULO 76 DE LA LEY DE VÍCTIMAS DEL ESTADO DE MORELOS, EL ARTÍCULO 218 A LA LEY GENERAL DE HACIENDA MUNICIPAL DEL ESTADO DE MORELOS, ASÍ COMO LOS ARTÍCULOS 84 BIS-4 Y 84 BIS-5 A LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS”.]*
+
+PRIMERA. Remítase el presente decreto a la Titular del Poder Ejecutivo del Estado, para los fines que indica el artículo 44, 47 y la fracción XVII, inciso a) del artículo 70 de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+(F. DE E., P.O. 6 DE FEBRERO DE 2026)
+
+SEGUNDA. El presente decreto iniciará su vigencia al día siguiente de su publicación en el Periódico Oficial “Tierra y Libertad”, Órgano de difusión Oficial del Gobierno del Estado de Morelos.
+
+TERCERA. Los treinta y seis municipios del Estado de Morelos, deberán llevar a cabo la armonización en los reglamentos respectivos, así como la modificación de las concesiones correspondientes, dentro del plazo de noventa días hábiles posteriores a la entrada en vigor del presente decreto.
+
+CUARTA. La Fiscalía General del Estado de Morelos, deberá llevar a cabo la armonización en sus reglamentos respectivos dentro del plazo de noventa días hábiles posteriores a la entrada en vigor del presente decreto.
+
+P.O. 2 DE MARZO DE 2026.
+
+*[N. DE E. DISPOSICIONES TRANSITORIAS DEL “DECRETO NÚMERO MIL CIENTO VEINTICUATRO POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO A LA DISPOSICIÓN TRANSITORIA SEGUNDA DEL DECRETO NOVECIENTOS NOVENTA Y SIETE POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO FISCAL PARA EL ESTADO DE MORELOS, DE LA LEY GENERAL DE HACIENDA DEL ESTADO DE MORELOS, DE LA LEY DE COORDINACIÓN HACENDARIA DEL ESTADO DE MORELOS, DE LA LEY DE PRESUPUESTO, CONTABILIDAD Y GASTO PÚBLICO DEL ESTADO DE MORELOS, DE LA LEY GENERAL DE BIENES DEL ESTADO DE MORELOS Y DE LA LEY DEL SERVICIO CIVIL DEL ESTADO DE MORELOS, PUBLICADO EN EL PERIÓDICO OFICIAL “TIERRA Y LIBERTAD”, NÚMERO 6506 EXTRAORDINARIA, DE FECHA 22 DE DICIEMBRE DE 2025”.]*
+
+PRIMERA. Remítase el presente decreto a la Persona Titular del Poder Ejecutivo Estatal, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a) de la Constitución Política del Estado Libre y Soberano de Morelos.
+
+SEGUNDA. El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión oficial del Gobierno del Estado de Morelos.
+
+En ese sentido, los trabajadores que hayan ingresado a laborar a partir del 01 de enero de 2026 y hasta la publicación del presente Decreto, gozarán de los derechos previstos en la Ley del Servicio Civil del Estado de Morelos, vigentes hasta antes de la entrada en vigor del “Decreto Novecientos Noventa y Siete, por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal para el Estado de Morelos, de la Ley General de Hacienda del Estado de Morelos, de la Ley de Coordinación Hacendaria del Estado de Morelos, de la Ley de Presupuesto, Contabilidad y Gasto Publico del Estado de Morelos, de la Ley General de Bienes del Estado de Morelos y de la Ley del Servicio Civil del Estado de Morelos”, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 22 de diciembre de 2025.
+
+TERCERA. Se derogan todas las disposiciones jurídicas de igual o menor rango jerárquico normativo que se opongan a lo dispuesto en el presente decreto.
