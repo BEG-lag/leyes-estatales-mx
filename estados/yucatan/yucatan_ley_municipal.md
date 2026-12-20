@@ -16,11 +16,15 @@ pending_reforms:
 - published: '2026-12-08'
   gazette: Diario Oficial del Estado de Yucatán
   decree: 261/2026
-  in_force: '2028-01-01'
-  exceptions: true
+  in_force: '2026-12-09'
   articles:
   - '25'
   - 25 Bis
+- published: '2026-12-08'
+  gazette: Diario Oficial del Estado de Yucatán
+  decree: 261/2026
+  in_force: '2028-01-01'
+  articles:
   - '51'
   - '53'
   - 71 Ter
