@@ -10,8 +10,16 @@ articles: 160
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7808&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-20'
+pending_reforms:
+- published: '2026-12-19'
+  gazette: Periódico Oficial del Estado de Tabasco
+  decree: '348'
+  in_force: '2026-12-20'
+  articles:
+  - 109 Bis
+  - 125 Bis
 ---
 
 # Ley de Hacienda Municipal del Estado de Tabasco

@@ -10,8 +10,31 @@ articles: 624
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7985&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-20'
+pending_reforms:
+- published: '2026-12-10'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1553
+  in_force: '2026-12-11'
+  articles:
+  - '407'
+  - '481'
+  - '482'
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1568
+  in_force: '2026-12-19'
+  articles:
+  - '192'
+  - '193'
+  - 193 Bis
+  - '195'
+  - '197'
+  - '301'
+  - 301 Bis
+  - '362'
+  - '363'
 ---
 
 # Código Penal para el Estado de Tamaulipas

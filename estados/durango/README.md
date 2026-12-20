@@ -4,10 +4,10 @@
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Constitución Política del Estado Libre y Soberano de Durango](durango_constitucion.md) | 2026-05-31 | 192 | Coincide |
+| [Constitución Política del Estado Libre y Soberano de Durango](durango_constitucion.md) | 2026-05-31 | 192 | **Atrasado** (2026-11-26) |
 | [Código Civil del Estado de Durango](durango_codigo_civil.md) | 2026-11-15 | 2,967 | Coincide |
 | [Código de Procedimientos Civiles para el Estado de Durango](durango_codigo_de_procedimientos_civiles.md) | 2018-05-31 | 1,022 | Coincide |
-| [Código Fiscal del Estado de Durango](durango_codigo_fiscal.md) | 2025-12-14 | 266 | Coincide |
+| [Código Fiscal del Estado de Durango](durango_codigo_fiscal.md) | 2025-12-14 | 266 | **Atrasado** (2026-12-17) |
 | [Código Fiscal Municipal](durango_codigo_fiscal_municipal.md) | 2022-12-22 | 236 | Coincide |
 | [Código Penal para el Estado Libre y Soberano de Durango](durango_codigo_penal.md) | 2026-06-07 | 493 | Coincide |
 | [Código Procesal Penal del Estado de Durango](durango_codigo_procesal_penal_del_estado_de_durango.md) | 2017-12-31 | 480 | Coincide |
@@ -50,7 +50,7 @@
 | [Ley de Fomento Económico para el Estado de Durango](durango_ley_de_fomento_economico_para_el_estado_de_durango.md) | 2025-10-30 | 133 | Publicada por el congreso |
 | [Ley de Fomento y Cultura de la Paz para el Estado de Durango](durango_ley_de_fomento_y_cultura_de_la_paz_para_el_estado_de_durango.md) | 2025-11-16 | 30 | Coincide |
 | [Ley de Gestión Ambiental Sustentable para el Estado de Durango](durango_ley_de_gestion_ambiental_sustentable_para_el_estado_de_durango.md) | 2026-05-24 | 190 | Coincide |
-| [Ley de Hacienda del Estado de Durango](durango_ley_de_hacienda.md) | 2025-12-26 | 151 | Coincide |
+| [Ley de Hacienda del Estado de Durango](durango_ley_de_hacienda.md) | 2025-12-26 | 151 | **Atrasado** (2026-12-17) |
 | [Ley de Hacienda para los Municipios del Estado de Durango](durango_ley_de_hacienda_municipal.md) | 2026-06-07 | 196 | Coincide |
 | [Ley de Igualdad entre Mujeres y Hombres del Estado de Durango](durango_ley_de_igualdad_entre_mujeres_y_hombres_del_estado_de_durango.md) | 2025-11-16 | 53 | Coincide |
 | [Ley de Imagen Institucional para el Estado de Durango](durango_ley_de_imagen_institucional_para_el_estado_de_durango.md) | 2022-12-22 | 26 | Coincide |
@@ -122,7 +122,7 @@
 | [Ley Orgánica de la Universidad Juárez del Estado de Durango](durango_ley_organica_de_la_universidad_juarez_del_estado_de_durango.md) | 2017-11-16 | 89 | Publicada por el congreso |
 | [Ley Orgánica del Centro de Conciliación Laboral del Estado de Durango](durango_ley_organica_del_centro_de_conciliacion_laboral_del_estado_de_durango.md) | 2020-11-15 | 30 | Coincide |
 | [Ley Orgánica del Congreso del Estado de Durango](durango_ley_organica_del_congreso_del_estado_de_durango.md) | 2024-12-12 | 307 | Coincide |
-| [Ley Orgánica del Municipio Libre del Estado de Durango](durango_ley_organica_municipal.md) | 2026-06-02 | 247 | Coincide |
+| [Ley Orgánica del Municipio Libre del Estado de Durango](durango_ley_organica_municipal.md) | 2026-06-02 | 247 | **Atrasado** (2026-10-29) |
 | [Ley Orgánica del Poder Judicial del Estado de Durango](durango_ley_organica_del_poder_judicial_del_estado_de_durango.md) | 2026-05-10 | 290 | Publicada por el congreso |
 | [Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Durango](durango_ley_organica_del_tribunal_de_justicia_administrativa_del_estado_de_durango.md) | 2023-11-02 | 70 | Coincide |
 | [Ley para el Control de Bebidas con Contenido Alcohólico del Estado de Durango](durango_ley_para_el_control_de_bebidas_con_contenido_alcoholico_del_estado_de_durango.md) | 2026-10-29 | 94 | Publicada por el congreso |

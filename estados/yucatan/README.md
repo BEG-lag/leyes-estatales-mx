@@ -4,7 +4,7 @@
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Constitución Política del Estado Libre y Soberano de Yucatán](yucatan_constitucion.md) | 2026-11-05 | 131 | Más reciente que el congreso |
+| [Constitución Política del Estado Libre y Soberano de Yucatán](yucatan_constitucion.md) | 2026-11-05 | 131 | **Atrasado** (2026-12-08) |
 | [Código Civil del Estado de Yucatán](yucatan_codigo_civil.md) | 2025-12-31 | 2,678 | Más reciente que el congreso |
 | [Código de Familia para el Estado de Yucatán](yucatan_codigo_de_familia.md) | 2025-12-31 | 925 | Más reciente que el congreso |
 | [Código de la Administración Pública de Yucatán](yucatan_codigo_de_la_administracion_publica_de_yucatan.md) | 2025-07-28 | 135 | Coincide |
@@ -46,7 +46,7 @@
 | [Ley de Emprendedores del Estado de Yucatán](yucatan_ley_de_emprendedores_del_estado_de_yucatan.md) | 2024-06-27 | 33 | Coincide |
 | [Ley de Fomento a las Actividades de las Organizaciones de la Sociedad Civil en el Estado de Yucatàn](yucatan_ley_de_fomento_a_las_actividades_de_las_organizaciones_de_la_sociedad_civil_en_e_54247bfd.md) | 2019-07-31 | 34 | Coincide |
 | [Ley de Fomento al Desarrollo Científico, Tecnológico y a la Innovación del Estado de Yucatán](yucatan_ley_de_fomento_al_desarrollo_cientifico_tecnologico_y_a_la_innovacion_del_estado_f4d6bc1b.md) | 2015-10-14 | 77 | Coincide |
-| [Ley de Gobierno de los Municipios del Estado de Yucatán](yucatan_ley_municipal.md) | 2026-07-28 | 316 | Coincide |
+| [Ley de Gobierno de los Municipios del Estado de Yucatán](yucatan_ley_municipal.md) | 2026-07-28 | 316 | **Atrasado** (2026-12-08) |
 | [Ley de Gobierno del Poder Legislativo del Estado de Yucatán](yucatan_ley_de_gobierno_del_poder_legislativo_del_estado_de_yucatan.md) | 2026-07-28 | 117 | Coincide |
 | [Ley de Hacienda del Municipio Chankom, Yucatán](yucatan_ley_de_hacienda_del_municipio_chankom_yucatan.md) | 2025-12-31 | 166 | Coincide |
 | [Ley de Hacienda del Municipio Chichimilá, Yucatán](yucatan_ley_de_hacienda_del_municipio_chichimila_yucatan.md) | 2025-12-31 | 178 | Coincide |
@@ -206,7 +206,7 @@
 | [Ley del Sistema Estatal Anticorrupción de Yucatán](yucatan_ley_del_sistema_estatal_anticorrupcion_de_yucatan.md) | 2025-07-28 | 50 | Coincide |
 | [Ley del Sistema Estatal de Seguridad Pública](yucatan_ley_del_sistema_estatal_de_seguridad_publica.md) | 2024-08-05 | 124 | Coincide |
 | [Ley en Materia de Desaparición Forzada de Personas y Desaparición Cometida por Particulares para el Estado de Yucatán](yucatan_ley_en_materia_de_desaparicion_forzada_de_personas_y_desaparicion_cometida_por_p_7cf09f44.md) | 2026-06-29 | 132 | Coincide |
-| [Ley General de Hacienda del Estado de Yucatán](yucatan_ley_de_hacienda.md) | 2025-12-31 | 243 | Coincide |
+| [Ley General de Hacienda del Estado de Yucatán](yucatan_ley_de_hacienda.md) | 2025-12-31 | 243 | **Atrasado** (2026-12-08) |
 | [Ley Organica de la Agencia de Inteligencia Patrimonial y Economica del Estado de Yucatan](yucatan_ley_organica_de_la_agencia_de_inteligencia_patrimonial_y_economica_del_estado_de_yucatan.md) | 2025-07-28 | 40 | Coincide |
 | [Ley Orgánica de Asistencia Social del Estado de Yucatán](yucatan_ley_organica_de_asistencia_social_del_estado_de_yucatan.md) | 1970-09-23 | 17 | Publicada por el congreso |
 | [Ley Orgánica de la Fiscalía Especializada en Combate a la Corrupción del Estado de Yucatán](yucatan_ley_organica_de_la_fiscalia_especializada_en_combate_a_la_corrupcion_del_estado_de_yucatan.md) | 2025-07-28 | 33 | Coincide |

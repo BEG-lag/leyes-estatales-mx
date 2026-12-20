@@ -4,7 +4,7 @@
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Constitución Política del Estado Libre y Soberano de Nayarit](nayarit_constitucion.md) | 2026-11-06 | 144 | Coincide |
+| [Constitución Política del Estado Libre y Soberano de Nayarit](nayarit_constitucion.md) | 2026-11-06 | 144 | **Atrasado** (2026-11-27) |
 | [Código Civil para el Estado de Nayarit](nayarit_codigo_civil.md) | 2025-12-17 | 2,965 | Coincide |
 | [Código de Procedimientos Civiles para el Estado de Nayarit](nayarit_codigo_de_procedimientos_civiles.md) | 2022-06-13 | 689 | Coincide |
 | [Código Fiscal del Estado de Nayarit](nayarit_codigo_fiscal.md) | 2022-12-19 | 183 | Coincide |

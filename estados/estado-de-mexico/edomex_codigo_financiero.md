@@ -10,8 +10,87 @@ articles: 654
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=13951&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-20'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Gaceta del Gobierno del Estado de México
+  decree: '410'
+  in_force: '2027-01-01'
+  articles:
+  - '3'
+  - '16'
+  - '32'
+  - '47'
+  - 60 B
+  - 60 E
+  - 60 Bis
+  - 60 Ter
+  - '61'
+  - '62'
+  - '64'
+  - 69 U
+  - 69 U Ter
+  - '75'
+  - '76'
+  - '77'
+  - 81 Bis
+  - '83'
+  - '94'
+  - '95'
+  - '99'
+  - '109'
+  - '116'
+  - '121'
+  - '144'
+  - '166'
+  - '174'
+  - 216-D
+  - 216-E
+  - '253'
+  - '254'
+  - 255-A
+  - 255-B
+  - 255-C
+  - 255-D
+  - 255-E
+  - 255-F
+  - 255-G
+  - 255-H
+  - 255-I
+  - 255-J
+  - 255-K
+  - 255-L
+  - 255-M
+  - 255-N
+  - 255-O
+  - 255-P
+  - 255-Q
+  - 255-R
+  - 255-S
+  - '260'
+  - 265 B Bis
+  - '285'
+  - '286'
+  - '287'
+  - '289'
+  - '297'
+  - 315 Bis
+  - 317 Bis
+  - 324 Bis
+  - 327-A
+  - 327-B
+  - 327-C
+  - 339 Bis
+  - '344'
+  - '345'
+  - '347'
+  - '348'
+  - '349'
+  - '353'
+  - '355'
+  - '361'
+  - '379'
 ---
 
 # Código Financiero del Estado de México y Municipios

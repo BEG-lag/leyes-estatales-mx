@@ -10,10 +10,17 @@ articles: 208
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=60679&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: mas_reciente
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-20'
 congress_last_reform: '2026-01-12'
-audit_note: Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.
+pending_reforms:
+- published: '2026-12-09'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '326'
+  in_force: '2026-12-10'
+  articles:
+  - '82'
+  - '88'
 ---
 
 # Ley Orgánica de los Municipios del Estado de Campeche

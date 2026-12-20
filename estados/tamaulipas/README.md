@@ -4,15 +4,15 @@
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Constitución Política del Estado de Tamaulipas](tamaulipas_constitucion.md) | 2026-10-12 | 174 | Coincide |
+| [Constitución Política del Estado de Tamaulipas](tamaulipas_constitucion.md) | 2026-10-12 | 174 | **Atrasado** (2026-12-18) |
 | [Código Civil para el Estado de Tamaulipas](tamaulipas_codigo_civil.md) | 2026-12-07 | 2,891 | Coincide |
 | [Código de Procedimientos Civiles del Estado de Tamaulipas](tamaulipas_codigo_de_procedimientos_civiles.md) | 2017-12-18 | 980 | Coincide |
 | [Código de Procedimientos Penales del Estado de Tamaulipas. (vigente a partir del 1 de julio de 2013)](tamaulipas_codigo_de_procedimientos_penales_del_estado_de_tamaulipas_vigente_a_partir_del_1_79d60095.md) | 2013-07-01 | 446 | Coincide |
 | [Código de Procedimientos Penales para el Estado de Tamaulipas](tamaulipas_codigo_de_procedimientos_penales_para_el_estado_de_tamaulipas.md) | 2016-06-17 | 606 | Coincide |
-| [Código Fiscal del Estado de Tamaulipas](tamaulipas_codigo_fiscal.md) | 2025-12-16 | 212 | Coincide |
+| [Código Fiscal del Estado de Tamaulipas](tamaulipas_codigo_fiscal.md) | 2025-12-16 | 212 | **Atrasado** (2026-12-18) |
 | [Código Municipal para el Estado de Tamaulipas](tamaulipas_codigo_municipal.md) | 2026-12-04 | 482 | Coincide |
 | [Código para el Desarrollo Sustentable del Estado de Tamaulipas](tamaulipas_codigo_para_el_desarrollo_sustentable_del_estado_de_tamaulipas.md) | 2026-12-07 | 332 | Coincide |
-| [Código Penal para el Estado de Tamaulipas](tamaulipas_codigo_penal.md) | 2026-12-04 | 624 | Coincide |
+| [Código Penal para el Estado de Tamaulipas](tamaulipas_codigo_penal.md) | 2026-12-04 | 624 | **Atrasado** (2026-12-18) |
 | [Ley Amnistía del Estado de Tamaulipas](tamaulipas_ley_amnistia_del_estado_de_tamaulipas.md) | 2023-09-25 | 20 | Publicada por el congreso |
 | [Ley Constitutiva de la Universidad Autónoma de Tamaulipas](tamaulipas_ley_constitutiva_de_la_universidad_autonoma_de_tamaulipas.md) | 2023-02-17 | 10 | Coincide |
 | [Ley de Adopciones para el Estado de Tamaulipas](tamaulipas_ley_de_adopciones_para_el_estado_de_tamaulipas.md) | 2023-06-06 | 56 | Coincide |
@@ -50,7 +50,7 @@
 | [Ley de Fraccionamiento de Latifundios](tamaulipas_ley_de_fraccionamiento_de_latifundios.md) | 2004-04-20 | 17 | Coincide |
 | [Ley de Ganadería para el Estado de Tamaulipas](tamaulipas_ley_de_ganaderia_para_el_estado_de_tamaulipas.md) | 2026-10-28 | 251 | Coincide |
 | [Ley de Gasto Público](tamaulipas_ley_de_gasto_publico.md) | 2026-02-12 | 105 | Coincide |
-| [Ley de Hacienda para el Estado de Tamaulipas](tamaulipas_ley_de_hacienda.md) | 2026-08-18 | 185 | Coincide |
+| [Ley de Hacienda para el Estado de Tamaulipas](tamaulipas_ley_de_hacienda.md) | 2026-08-18 | 185 | **Atrasado** (2026-12-18) |
 | [Ley de Información Geográfica y Estadística del Estado de Tamaulipas](tamaulipas_ley_de_informacion_geografica_y_estadistica_del_estado_de_tamaulipas.md) | 2016-12-21 | 51 | Coincide |
 | [Ley de Infraestructura Física Educativa para el Estado de Tamaulipas](tamaulipas_ley_de_infraestructura_fisica_educativa_para_el_estado_de_tamaulipas.md) | 2023-06-06 | 46 | Coincide |
 | [Ley de Instituciones de Asistencia Social para el Estado de Tamaulipas](tamaulipas_ley_de_instituciones_de_asistencia_social_para_el_estado_de_tamaulipas.md) | 2026-06-20 | 81 | Coincide |

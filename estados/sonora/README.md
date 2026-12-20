@@ -8,7 +8,7 @@
 | [Código Civil para el Estado de Sonora](sonora_codigo_civil.md) | 2021-05-14 | 3,535 | Coincide |
 | [Código de Familia para el Estado de Sonora](sonora_codigo_de_familia.md) | 2026-01-26 | 567 | Coincide |
 | [Código de Procedimientos Civiles para el Estado de Sonora](sonora_codigo_de_procedimientos_civiles.md) | 2018-10-01 | 923 | Coincide |
-| [Código Fiscal del Estado de Sonora](sonora_codigo_fiscal.md) | 2025-12-12 | 292 | Coincide |
+| [Código Fiscal del Estado de Sonora](sonora_codigo_fiscal.md) | 2025-12-12 | 292 | **Atrasado** (2026-12-07) |
 | [Código Penal para el Estado de Sonora](sonora_codigo_penal.md) | 2026-08-31 | 478 | Coincide |
 | [Decreto mediante el cual se declara el Inicio del Nuevo Sistema de Justicia Laboral en Sonora](sonora_decreto_mediante_el_cual_se_declara_el_inicio_del_nuevo_sistema_de_justicia_labo_773aee3c.md) | 2022-09-29 | 1 | Coincide |
 | [Decreto mediante el cual se reconoce a las comunidades indígenas Tohono O Otham, Triquis, Mixtecos y Zapotecos, con asentamiento y residencia habitual permanente en los municipios de Hermosillo y Magdalena Sonora](sonora_decreto_mediante_el_cual_se_reconoce_a_las_comunidades_indigenas_tohono_o_otham__c556a7ee.md) | 2022-06-06 | 3 | Coincide |
@@ -80,7 +80,7 @@
 | [Ley de Ganadería para el Estado de Sonora](sonora_ley_de_ganaderia_para_el_estado_de_sonora.md) | 2024-10-15 | 278 | Coincide |
 | [Ley De Gobierno Digital para el Estado de Sonora](sonora_ley_de_gobierno_digital_para_el_estado_de_sonora.md) | 2023-07-07 | 87 | Coincide |
 | [Ley de Gobierno y Administración Municipal del Estado de Sonora](sonora_ley_municipal.md) | 2026-11-26 | 475 | Coincide |
-| [Ley de Hacienda del Estado de Sonora](sonora_ley_de_hacienda.md) | 2025-12-26 | 415 | Coincide |
+| [Ley de Hacienda del Estado de Sonora](sonora_ley_de_hacienda.md) | 2025-12-26 | 415 | **Atrasado** (2026-12-07) |
 | [Ley de Hacienda Municipal, Sonora](sonora_ley_de_hacienda_municipal.md) | 2024-07-01 | 213 | Coincide |
 | [Ley de Inquilinato del Estado de Sonora](sonora_ley_de_inquilinato_del_estado_de_sonora.md) | 2016-08-23 | 12 | Publicada por el congreso |
 | [Ley de Instituciones y Procedimientos Electorales para el Estado de Sonora](sonora_ley_de_instituciones_y_procedimientos_electorales_para_el_estado_de_sonora.md) | 2026-06-04 | 420 | Coincide |

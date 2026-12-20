@@ -10,8 +10,43 @@ articles: 490
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=124261&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-11-30'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-20'
+pending_reforms:
+- published: '2026-12-04'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '548'
+  in_force: '2026-12-05'
+  articles:
+  - '226'
+  - '227'
+  - '228'
+- published: '2026-12-15'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '542'
+  in_force: '2026-12-16'
+  articles:
+  - 474 Bis
+- published: '2026-12-15'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '543'
+  in_force: '2026-12-16'
+  articles:
+  - '74'
+  - '93'
+  - '101'
+  - '126'
+  - '130'
+  - '203'
+  - '251'
+  - '252'
+  - 253 Bis
+- published: '2026-12-15'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '544'
+  in_force: '2026-12-16'
+  articles:
+  - '221'
 ---
 
 # Código Penal de Coahuila de Zaragoza

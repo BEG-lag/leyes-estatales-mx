@@ -4,7 +4,7 @@
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Constitución Política del Estado de Hidalgo](hidalgo_constitucion.md) | 2026-07-08 | 179 | Coincide |
+| [Constitución Política del Estado de Hidalgo](hidalgo_constitucion.md) | 2026-07-08 | 179 | **Atrasado** (2026-12-17) |
 | [Código Civil para el Estado de Hidalgo](hidalgo_codigo_civil.md) | 2025-08-22 | 3,136 | Coincide |
 | [Código de Procedimientos Civiles para el Estado Libre y Soberano de Hidalgo](hidalgo_codigo_de_procedimientos_civiles.md) | 2017-06-26 | 977 | Coincide |
 | [Código de Procedimientos Familiares para el Estado de Hidalgo](hidalgo_codigo_de_procedimientos_familiares_para_el_estado_de_hidalgo.md) | 2017-07-10 | 607 | Coincide |
@@ -102,7 +102,7 @@
 | [Ley de Seguridad Publica para el Estado de Hidalgo](hidalgo_no_230_10_noviembre_2014_alcance_f_de_e_29_diciembre_2014_alcance.md) | 2026-07-08 | 208 | Coincide |
 | [Ley de Transparencia y Acceso a la Información Pública para el Estado de Hidalgo](hidalgo_ley_de_transparencia.md) | 2026-10-06 | 173 | Coincide |
 | [Ley de Transporte para el Estado de Hidalgo](hidalgo_ley_de_transporte_para_el_estado_de_hidalgo.md) | 2016-12-31 | 330 | **Atrasado** (2017-07-31) |
-| [Ley de Tránsito y Seguridad Vial para el Estado de Hidalgo](hidalgo_ley_de_transito.md) | 2026-04-14 | 145 | Coincide |
+| [Ley de Tránsito y Seguridad Vial para el Estado de Hidalgo](hidalgo_ley_de_transito.md) | 2026-04-14 | 145 | **Atrasado** (2026-12-11) |
 | [Ley de Turismo Sustentable del Estado de Hidalgo](hidalgo_ley_de_turismo_sustentable_del_estado_de_hidalgo.md) | 2026-10-22 | 104 | Coincide |
 | [Ley de Vivienda del Estado de Hidalgo](hidalgo_no_1099_17_septiembre_2024_alcance_uno.md) | 2024-09-17 | 87 | Coincide |
 | [Ley de Voluntad Anticipada para el Estado de Hidalgo](hidalgo_ley_de_voluntad_anticipada_para_el_estado_de_hidalgo.md) | 2016-08-15 | 49 | Coincide |

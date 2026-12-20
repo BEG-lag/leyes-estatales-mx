@@ -10,11 +10,18 @@ articles: 246
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6081&tPub=1
 publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-20'
 congress_source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/vig/leyvig022.pdf
 updated_articles:
 - Artículo 114
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Gaceta del Gobierno del Estado de México
+  decree: '405'
+  in_force: '2026-12-18'
+  articles:
+  - '166'
 ---
 
 # Ley Orgánica Municipal del Estado de México

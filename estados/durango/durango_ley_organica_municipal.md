@@ -10,11 +10,38 @@ articles: 247
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=102041&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-20'
 congress_source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DEL%20MUNICIPIO%20LIBRE.docx
 corrected_articles:
 - 36bis
+pending_reforms:
+- published: '2026-10-29'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '457'
+  in_force: '2026-10-30'
+  articles:
+  - '32'
+  - '33'
+  - '36'
+  - 36 Bis
+  - '42'
+  - '85'
+  - '147'
+  - '148'
+- published: '2026-10-29'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '459'
+  in_force: '2026-10-30'
+  articles:
+  - 33 Bis
+- published: '2026-10-29'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '461'
+  in_force: '2026-10-30'
+  articles:
+  - '33'
+  - '208'
 ---
 
 # Ley Orgánica del Municipio Libre del Estado de Durango

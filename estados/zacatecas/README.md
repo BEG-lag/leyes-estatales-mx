@@ -83,7 +83,7 @@
 | [Ley de Salud Mental del Estado de Zacatecas](zacatecas_ley_de_salud_mental_del_estado_de_zacatecas.md) | 2025-10-09 | 72 | Publicada por el congreso |
 | [Ley de Servicios Integrales para el Desarrollo Infantil de Zacatecas](zacatecas_ley_de_servicios_integrales_para_el_desarrollo_infantil_de_zacatecas.md) | 2021-08-11 | 90 | Publicada por el congreso |
 | [Ley de Transparencia y Acceso a la Información Pública del Estado de Zacatecas](zacatecas_ley_de_transparencia.md) | 2026-07-18 | 173 | Coincide |
-| [Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas](zacatecas_ley_de_transporte.md) | 2026-09-30 | 147 | Coincide |
+| [Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas](zacatecas_ley_de_transporte.md) | 2026-09-30 | 147 | **Atrasado** (2026-11-25) |
 | [Ley de Turismo del Estado de Zacatecas](zacatecas_ley_de_turismo_del_estado_de_zacatecas.md) | 2026-08-22 | 86 | Publicada por el congreso |
 | [Ley de Videovigilancia para el Estado de Zacatecas](zacatecas_ley_de_videovigilancia_para_el_estado_de_zacatecas.md) | 2021-02-06 | 39 | Publicada por el congreso |
 | [Ley de Voluntad Anticipada del Estado de Zacatecas](zacatecas_ley_de_voluntad_anticipada_del_estado_de_zacatecas.md) | 2018-07-07 | 43 | Publicada por el congreso |

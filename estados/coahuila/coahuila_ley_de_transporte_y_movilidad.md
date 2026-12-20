@@ -10,8 +10,15 @@ articles: 382
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=127505&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-20'
+pending_reforms:
+- published: '2026-12-04'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '559'
+  in_force: '2026-12-05'
+  articles:
+  - '188'
 ---
 
 # Ley de Transporte y Movilidad Sustentable para el Estado de Coahuila de Zaragoza

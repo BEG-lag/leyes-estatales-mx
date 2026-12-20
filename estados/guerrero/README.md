@@ -4,7 +4,7 @@
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Constitución Política del Estado Libre y Soberano de Guerrero](guerrero_constitucion.md) | 2026-04-21 | 213 | Coincide |
+| [Constitución Política del Estado Libre y Soberano de Guerrero](guerrero_constitucion.md) | 2026-04-21 | 213 | **Atrasado** (2026-11-03) |
 | [Codigo Fiscal Municipal Numero 152](guerrero_codigo_fiscal_municipal_numero_152.md) | 2009-12-29 | 189 | Publicada por el congreso |
 | [Código Civil del Estado Libre y Soberano de Guerrero, Número 358](guerrero_codigo_civil.md) | 2026-04-07 | 2,964 | Coincide |
 | [Código de Procedimientos Contenciosos Administrativos del Estado de Guerrero, Numero 215](guerrero_codigo_de_procedimientos_contenciosos_administrativos_del_estado_de_guerrero_numero_215.md) | 2009-06-16 | 188 | Publicada por el congreso |
@@ -143,7 +143,7 @@
 | [Ley Orgánica de la Administración Pública del Estado de Guerrero Número 242](guerrero_ley_organica_de_la_administracion_publica_del_estado_de_guerrero_numero_242.md) | 2025-12-30 | 58 | Publicada por el congreso |
 | [Ley Orgánica de la Fiscalía General del Estado de Guerrero. Número 500](guerrero_ley_organica_de_la_fiscalia_general_del_estado_de_guerrero_numero_500.md) | 2024-03-12 | 64 | Publicada por el congreso |
 | [Ley Orgánica de la Universidad Autónoma de Guerrero Número 178](guerrero_ley_organica_de_la_universidad_autonoma_de_guerrero_numero_178.md) | 2025-11-14 | 71 | Publicada por el congreso |
-| [Ley Orgánica del Municipio Libre del Estado de Guerrero](guerrero_ley_organica_municipal.md) | 2026-02-13 | 333 | Coincide |
+| [Ley Orgánica del Municipio Libre del Estado de Guerrero](guerrero_ley_organica_municipal.md) | 2026-02-13 | 333 | **Atrasado** (2026-11-06) |
 | [Ley Orgánica del Poder Legislativo del Estado de Guerrero Número 231](guerrero_ley_organica_del_poder_legislativo_del_estado_de_guerrero_numero_231.md) | 2026-05-12 | 380 | Publicada por el congreso |
 | [Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Guerrero Número 467](guerrero_ley_organica_del_tribunal_de_justicia_administrativa_del_estado_de_guerrero_numero_467.md) | 2017-07-18 | 61 | Publicada por el congreso |
 | [Ley Orgánica del Tribunal Electoral del Estado de Guerrero Número 457](guerrero_ley_organica_del_tribunal_electoral_del_estado_de_guerrero_numero_457.md) | 2017-08-29 | 74 | Publicada por el congreso |

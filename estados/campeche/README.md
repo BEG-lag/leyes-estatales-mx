@@ -113,7 +113,7 @@
 | [Ley Orgánica de la Fiscalía General del Estado de Campeche](campeche_ley_organica_de_la_fiscalia_general_del_estado_de_campeche.md) | 2025-11-20 | 81 | Coincide |
 | [Ley Orgánica de la Universidad Autónoma de Campeche](campeche_ley_organica_de_la_universidad_autonoma_de_campeche.md) | 2018-10-17 | 84 | Coincide |
 | [Ley Orgánica de la Universidad Autónoma del Carmen](campeche_ley_organica_de_la_universidad_autonoma_del_carmen.md) | 2012-11-15 | 70 | Coincide |
-| [Ley Orgánica de los Municipios del Estado de Campeche](campeche_ley_organica_municipal.md) | 2026-10-28 | 208 | Más reciente que el congreso |
+| [Ley Orgánica de los Municipios del Estado de Campeche](campeche_ley_organica_municipal.md) | 2026-10-28 | 208 | **Atrasado** (2026-12-09) |
 | [Ley Orgánica del Centro de Conciliación Laboral del Estado de Campeche](campeche_ley_organica_del_centro_de_conciliacion_laboral_del_estado_de_campeche.md) | 2022-10-26 | 52 | Coincide |
 | [Ley Orgánica del Instituto Campechano](campeche_ley_organica_del_instituto_campechano.md) | 2009-12-23 | 124 | Coincide |
 | [Ley Orgánica del Poder Judicial del Estado de Campeche](campeche_ley_organica_del_poder_judicial_del_estado_de_campeche.md) | 2024-10-09 | 358 | Coincide |

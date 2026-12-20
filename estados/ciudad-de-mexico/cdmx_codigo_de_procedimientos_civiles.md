@@ -15,6 +15,7 @@ audit_date: '2026-12-19'
 superseded_by: CNPCF
 congress_last_reform: '2018-07-18'
 audit_note: Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.
+superseded_note: 'En la Ciudad de México, el Código Nacional se aplica a lo que se promueva desde el 01-12-2024 en los juicios especiales hipotecario y de arrendamiento, la jurisdicción voluntaria familiar y las controversias familiares sin divorcio. Lo demás, desde el 01-04-2027. Declaratoria: Gaceta Oficial del 09-08-2024, modificada el 30-05-2025 y el 29-05-2026.'
 ---
 
 # Código de Procedimientos Civiles para el Distrito Federal

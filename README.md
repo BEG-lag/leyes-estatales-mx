@@ -10,36 +10,36 @@
 | [Aguascalientes](estados/aguascalientes/README.md) | 167 | 10 | 166 | 0 | 1 | 1 |
 | [Baja California](estados/baja-california/README.md) | 156 | 8 | 156 | 0 | 0 | 6 |
 | [Baja California Sur](estados/baja-california-sur/README.md) | 151 | 6 | 11 | 140 | 0 | 8 |
-| [Campeche](estados/campeche/README.md) | 168 | 0 | 166 | 2 | 0 | 7 |
+| [Campeche](estados/campeche/README.md) | 168 | 0 | 165 | 2 | 1 | 7 |
 | [Chiapas](estados/chiapas/README.md) | 140 | 1 | 139 | 1 | 0 | 1 |
 | [Chihuahua](estados/chihuahua/README.md) | 179 | 0 | 9 | 170 | 0 | 5 |
-| [Ciudad de México](estados/ciudad-de-mexico/README.md) | 167 | 0 | 162 | 5 | 0 | 9 |
-| [Coahuila](estados/coahuila/README.md) | 201 | 0 | 10 | 190 | 0 | 8 |
-| [Colima](estados/colima/README.md) | 157 | 1 | 149 | 8 | 0 | 10 |
-| [Durango](estados/durango/README.md) | 153 | 0 | 104 | 49 | 0 | 1 |
-| [Estado de México](estados/estado-de-mexico/README.md) | 211 | 2 | 210 | 1 | 0 | 4 |
+| [Ciudad de México](estados/ciudad-de-mexico/README.md) | 167 | 0 | 161 | 5 | 1 | 9 |
+| [Coahuila](estados/coahuila/README.md) | 201 | 0 | 5 | 190 | 5 | 8 |
+| [Colima](estados/colima/README.md) | 157 | 1 | 148 | 8 | 1 | 10 |
+| [Durango](estados/durango/README.md) | 153 | 0 | 100 | 49 | 4 | 1 |
+| [Estado de México](estados/estado-de-mexico/README.md) | 211 | 2 | 208 | 1 | 2 | 4 |
 | [Guanajuato](estados/guanajuato/README.md) | 113 | 1 | 112 | 1 | 0 | 0 |
-| [Guerrero](estados/guerrero/README.md) | 150 | 0 | 12 | 138 | 0 | 5 |
-| [Hidalgo](estados/hidalgo/README.md) | 162 | 1 | 160 | 0 | 2 | 3 |
-| [Jalisco](estados/jalisco/README.md) | 289 | 113 | 153 | 136 | 0 | 27 |
+| [Guerrero](estados/guerrero/README.md) | 150 | 0 | 10 | 138 | 2 | 5 |
+| [Hidalgo](estados/hidalgo/README.md) | 162 | 1 | 158 | 0 | 4 | 3 |
+| [Jalisco](estados/jalisco/README.md) | 289 | 113 | 152 | 136 | 1 | 27 |
 | [Michoacán](estados/michoacan/README.md) | 147 | 0 | 103 | 9 | 35 | 4 |
 | [Morelos](estados/morelos/README.md) | 143 | 0 | 17 | 120 | 4 | 4 |
-| [Nayarit](estados/nayarit/README.md) | 138 | 0 | 11 | 127 | 0 | 1 |
+| [Nayarit](estados/nayarit/README.md) | 138 | 0 | 10 | 127 | 1 | 1 |
 | [Nuevo León](estados/nuevo-leon/README.md) | 180 | 0 | 142 | 38 | 0 | 2 |
 | [Oaxaca](estados/oaxaca/README.md) | 191 | 1 | 187 | 3 | 1 | 5 |
 | [Puebla](estados/puebla/README.md) | 147 | 1 | 143 | 4 | 0 | 1 |
 | [Querétaro](estados/queretaro/README.md) | 117 | 0 | 8 | 108 | 0 | 2 |
 | [Quintana Roo](estados/quintana-roo/README.md) | 163 | 23 | 160 | 2 | 0 | 7 |
-| [San Luis Potosí](estados/san-luis-potosi/README.md) | 133 | 0 | 133 | 0 | 0 | 9 |
+| [San Luis Potosí](estados/san-luis-potosi/README.md) | 133 | 0 | 130 | 0 | 3 | 9 |
 | [Sinaloa](estados/sinaloa/README.md) | 147 | 6 | 143 | 4 | 0 | 17 |
-| [Sonora](estados/sonora/README.md) | 219 | 1 | 162 | 57 | 0 | 20 |
-| [Tabasco](estados/tabasco/README.md) | 126 | 0 | 97 | 29 | 0 | 6 |
-| [Tamaulipas](estados/tamaulipas/README.md) | 288 | 0 | 287 | 1 | 0 | 10 |
+| [Sonora](estados/sonora/README.md) | 219 | 1 | 160 | 57 | 2 | 20 |
+| [Tabasco](estados/tabasco/README.md) | 126 | 0 | 96 | 29 | 1 | 6 |
+| [Tamaulipas](estados/tamaulipas/README.md) | 288 | 0 | 283 | 1 | 4 | 10 |
 | [Tlaxcala](estados/tlaxcala/README.md) | 137 | 57 | 133 | 4 | 0 | 4 |
 | [Veracruz](estados/veracruz/README.md) | 195 | 0 | 171 | 24 | 0 | 8 |
-| [Yucatán](estados/yucatan/README.md) | 263 | 105 | 246 | 17 | 0 | 11 |
-| [Zacatecas](estados/zacatecas/README.md) | 144 | 1 | 11 | 133 | 0 | 1 |
-| **Total** | **5,442** | **338** | **3,873** | **1,521** | **43** | **207** |
+| [Yucatán](estados/yucatan/README.md) | 263 | 105 | 243 | 17 | 3 | 11 |
+| [Zacatecas](estados/zacatecas/README.md) | 144 | 1 | 10 | 133 | 1 | 1 |
+| **Total** | **5,442** | **338** | **3,839** | **1,521** | **77** | **207** |
 
 ## De dónde salen
 
@@ -55,17 +55,19 @@ Todos los textos se revisaron el 19-12-2026. El resultado va en `audit`, en el e
 
 | `audit` | Textos | Qué significa |
 |:--|--:|:--|
-| `coincide` | 3,841 | La fecha de última reforma del texto corresponde con la que publica el congreso |
-| `mas_reciente` | 32 | El texto ya incluye una reforma posterior a la que muestra el congreso |
+| `coincide` | 3,810 | La fecha de última reforma del texto corresponde con la que publica el congreso |
+| `mas_reciente` | 29 | El texto ya incluye una reforma posterior a la que muestra el congreso |
 | `publicado` | 1,521 | Está en la lista del congreso, pero no hay dos fechas que comparar |
 | `anual` | 338 | Ley de ingresos del ejercicio 2026 o 2027 |
-| `atrasado` | 43 | El archivo no incluye una reforma que el propio congreso anuncia |
+| `atrasado` | 77 | Falta una reforma ya publicada. Si sólo la ha publicado el periódico oficial, `pending_reforms` dice cuál es, desde cuándo rige y qué artículos toca |
 | `sin_confirmar` | 4 | No se encontró en la lista del congreso |
 | `abrogado` | 63 | Ya no rige. Se conserva en [`historial/abrogadas`](historial/abrogadas) porque puede aplicar a asuntos anteriores |
 
+**Los 349 textos base se buscaron además en los periódicos oficiales, hasta el 19-12-2026.** A 34 les falta una reforma que su congreso aún no incorpora. El texto se deja como lo publica la fuente, y el encabezado lo advierte. La búsqueda no cubrió por completo todas las entidades: que un texto no lleve este aviso no prueba que esté al día.
+
 Que esté en la lista de un congreso no prueba que siga vigente: 62 leyes listadas ya estaban abrogadas. Se detectaron porque lo dice su título, porque otra ley del mismo estado las abrogó o porque una ley nacional sustituyó a las locales (procedimientos penales, ejecución penal, justicia para adolescentes y extinción de dominio).
 
-**Los códigos de procedimientos civiles están por salir.** El Código Nacional de Procedimientos Civiles y Familiares los sustituye en cada entidad cuando su congreso lo declara y, a más tardar, el 1 de abril de 2027 (DOF 07-06-2023, artículo Segundo transitorio). Antes de citar uno, confirma cuál rige.
+**Los códigos de procedimientos civiles están por salir.** El Código Nacional de Procedimientos Civiles y Familiares los sustituye en cada entidad cuando su congreso lo declara y, a más tardar, el 1 de abril de 2027 (DOF 07-06-2023, artículo Segundo transitorio). En los de Baja California, Ciudad de México y Querétaro, `superseded_note` dice dónde se aplica ya. Antes de citar uno, confirma cuál rige.
 
 **Tres reformas fiscales rigen a partir del 1 de enero de 2027:** las de los códigos fiscales de Quintana Roo y Tabasco, y la de la Ley de Hacienda de Tabasco. De las tres ya está el texto nuevo, y el que rige hasta el 31 de diciembre de 2026 se conserva en [`historial/`](historial).
 

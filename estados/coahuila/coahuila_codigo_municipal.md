@@ -10,8 +10,15 @@ articles: 424
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=16070&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-20'
+pending_reforms:
+- published: '2026-12-15'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '529'
+  in_force: '2026-12-16'
+  articles:
+  - '102'
 ---
 
 # Código Municipal para el Estado de Coahuila de Zaragoza

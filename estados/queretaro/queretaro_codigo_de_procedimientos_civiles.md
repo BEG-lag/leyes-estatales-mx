@@ -13,6 +13,7 @@ captured: '2026-10-15'
 audit: coincide
 audit_date: '2026-12-19'
 superseded_by: CNPCF
+superseded_note: 'En Querétaro, el Código Nacional se aplica en el Distrito Judicial de San Juan del Río desde el 10-09-2026. Los demás distritos no tienen fecha fija. Declaratoria: La Sombra de Arteaga del 22-04-2026, reformada el 29-05-2026.'
 ---
 
 # Código de Procedimientos Civiles del Estado de Querétaro

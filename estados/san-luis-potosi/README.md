@@ -4,13 +4,13 @@
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
-| [Constitución Política del Estado Libre y Soberano de San Luis Potosí](san_luis_potosi_constitucion.md) | 2026-09-28 | 146 | Coincide |
+| [Constitución Política del Estado Libre y Soberano de San Luis Potosí](san_luis_potosi_constitucion.md) | 2026-09-28 | 146 | **Atrasado** (2026-12-17) |
 | [Codigo de Procedimientos Penales para el Estado de San Luis Potosi](san_luis_potosi_codigo_de_procedimientos_penales_para_el_estado_de_san_luis_potosi.md) | 2017-02-07 | 547 | Coincide |
 | [Código Civil para el Estado de San Luis Potosí](san_luis_potosi_codigo_civil.md) | 2026-11-19 | 2,940 | Coincide |
 | [Código de Procedimientos Civiles para el Estado de San Luis Potosí](san_luis_potosi_codigo_de_procedimientos_civiles.md) | 2019-11-12 | 1,224 | Coincide |
-| [Código Familiar para el Estado de San Luis Potosí](san_luis_potosi_codigo_familiar.md) | 2026-12-03 | 569 | Coincide |
+| [Código Familiar para el Estado de San Luis Potosí](san_luis_potosi_codigo_familiar.md) | 2026-12-03 | 569 | **Atrasado** (2026-12-17) |
 | [Código Fiscal del Estado de San Luis Potosí](san_luis_potosi_codigo_fiscal.md) | 2025-12-24 | 193 | Coincide |
-| [Código Penal del Estado de San Luis Potosí](san_luis_potosi_codigo_penal.md) | 2026-12-01 | 441 | Coincide |
+| [Código Penal del Estado de San Luis Potosí](san_luis_potosi_codigo_penal.md) | 2026-12-01 | 441 | **Atrasado** (2026-12-17) |
 | [Ley Agricola para el Estado de San Luis Potosi](san_luis_potosi_ley_agricola_para_el_estado_de_san_luis_potosi.md) | 2026-03-03 | 98 | Coincide |
 | [Ley Ambiental del Estado de San Luis Potosi](san_luis_potosi_ley_ambiental_del_estado_de_san_luis_potosi.md) | 2026-12-03 | 218 | Coincide |
 | [Ley de Adquisiciones del Estado de San Luis Potosi](san_luis_potosi_ley_de_adquisiciones_del_estado_de_san_luis_potosi.md) | 2026-04-83 | 71 | Coincide |

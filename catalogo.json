@@ -6146,9 +6146,10 @@
 "tipo": "ley",
 "ultima_reforma": "2026-10-28",
 "articulos": 208,
-"vigencia": "mas_reciente",
+"vigencia": "atrasado",
 "nota": "Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=60679&tPub=1"
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=60679&tPub=1",
+"reforma_pendiente": "2026-12-09"
 },
 {
 "archivo": "estados/campeche/campeche_ley_para_el_ejercicio_profesional_en_el_estado_de_campeche.md",
@@ -9870,8 +9871,9 @@
 "tipo": "codigo",
 "ultima_reforma": "2026-08-21",
 "articulos": 479,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=25361&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=25361&tPub=1",
+"reforma_pendiente": "2026-12-16"
 },
 {
 "archivo": "estados/ciudad-de-mexico/cdmx_constitucion.md",
@@ -11543,9 +11545,10 @@
 "tipo": "codigo",
 "ultima_reforma": "2026-04-10",
 "articulos": 3744,
-"vigencia": "mas_reciente",
+"vigencia": "atrasado",
 "nota": "Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=15369&tPub=1"
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=15369&tPub=1",
+"reforma_pendiente": "2026-12-15"
 },
 {
 "archivo": "estados/coahuila/coahuila_codigo_de_procedimientos_civiles.md",
@@ -11604,8 +11607,9 @@
 "tipo": "codigo",
 "ultima_reforma": "2026-05-19",
 "articulos": 424,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=16070&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=16070&tPub=1",
+"reforma_pendiente": "2026-12-15"
 },
 {
 "archivo": "estados/coahuila/coahuila_codigo_penal.md",
@@ -11614,8 +11618,9 @@
 "tipo": "codigo",
 "ultima_reforma": "2026-11-06",
 "articulos": 490,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=124261&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=124261&tPub=1",
+"reforma_pendiente": "2026-12-15"
 },
 {
 "archivo": "estados/coahuila/coahuila_constitucion.md",
@@ -12515,8 +12520,9 @@
 "tipo": "ley",
 "ultima_reforma": "2025-05-20",
 "articulos": 382,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=127505&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=127505&tPub=1",
+"reforma_pendiente": "2026-12-04"
 },
 {
 "archivo": "estados/coahuila/coahuila_ley_de_turismo_para_el_estado_de_coahuila_de_zaragoza.md",
@@ -13006,8 +13012,9 @@
 "tipo": "ley",
 "ultima_reforma": "2024-01-30",
 "articulos": 655,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=110810&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=110810&tPub=1",
+"reforma_pendiente": "2026-12-04"
 },
 {
 "archivo": "estados/coahuila/coahuila_ley_para_la_implementacion_de_los_sistemas_de_pensiones_de_los_municipios_del_estado_de_co.md",
@@ -14198,8 +14205,9 @@
 "tipo": "ley",
 "ultima_reforma": "2026-06-30",
 "articulos": 175,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=3991&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=3991&tPub=1",
+"reforma_pendiente": "2026-12-19"
 },
 {
 "archivo": "estados/colima/colima_ley_de_justicia_administrativa_del_estado_de_colima.md",
@@ -15128,8 +15136,9 @@
 "tipo": "codigo",
 "ultima_reforma": "2025-12-14",
 "articulos": 266,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=15557&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=15557&tPub=1",
+"reforma_pendiente": "2026-12-17"
 },
 {
 "archivo": "estados/durango/durango_codigo_fiscal_municipal.md",
@@ -15169,8 +15178,9 @@
 "tipo": "constitucion",
 "ultima_reforma": "2026-05-31",
 "articulos": 192,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=4887&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=4887&tPub=1",
+"reforma_pendiente": "2026-11-26"
 },
 {
 "archivo": "estados/durango/durango_ley_contra_el_lucro_inmoderado.md",
@@ -15570,8 +15580,9 @@
 "tipo": "ley",
 "ultima_reforma": "2025-12-26",
 "articulos": 151,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=182846&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=182846&tPub=1",
+"reforma_pendiente": "2026-12-17"
 },
 {
 "archivo": "estados/durango/durango_ley_de_hacienda_municipal.md",
@@ -16310,8 +16321,9 @@
 "tipo": "ley",
 "ultima_reforma": "2026-06-02",
 "articulos": 247,
-"vigencia": "coincide",
-"fuente": "https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DEL%20MUNICIPIO%20LIBRE.docx"
+"vigencia": "atrasado",
+"fuente": "https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DEL%20MUNICIPIO%20LIBRE.docx",
+"reforma_pendiente": "2026-10-29"
 },
 {
 "archivo": "estados/durango/durango_ley_para_el_control_de_bebidas_con_contenido_alcoholico_del_estado_de_durango.md",
@@ -16660,8 +16672,9 @@
 "tipo": "codigo",
 "ultima_reforma": "2026-10-01",
 "articulos": 654,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=13951&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=13951&tPub=1",
+"reforma_pendiente": "2026-12-17"
 },
 {
 "archivo": "estados/estado-de-mexico/edomex_codigo_penal.md",
@@ -16720,8 +16733,9 @@
 "tipo": "ley",
 "ultima_reforma": "2026-12-11",
 "articulos": 246,
-"vigencia": "coincide",
-"fuente": "https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/vig/leyvig022.pdf"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/vig/leyvig022.pdf",
+"reforma_pendiente": "2026-12-17"
 },
 {
 "archivo": "estados/estado-de-mexico/estado_de_mexico_codigo_administrativo_del_estado_de_mexico.md",
@@ -19981,8 +19995,9 @@
 "tipo": "constitucion",
 "ultima_reforma": "2026-04-21",
 "articulos": 213,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5126&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5126&tPub=1",
+"reforma_pendiente": "2026-11-03"
 },
 {
 "archivo": "estados/guerrero/guerrero_ley_arancelaria_para_el_cobro_de_honorarios_de_los_abogados_depositarios_interpr_ad0ec0b9.md",
@@ -21332,8 +21347,9 @@
 "tipo": "ley",
 "ultima_reforma": "2026-02-13",
 "articulos": 333,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5165&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5165&tPub=1",
+"reforma_pendiente": "2026-11-06"
 },
 {
 "archivo": "estados/guerrero/guerrero_ley_que_crea_el_organismo_publico_descentralizado_del_ayuntamiento_de_acapulco_d_503c447a.md",
@@ -21502,8 +21518,9 @@
 "tipo": "constitucion",
 "ultima_reforma": "2026-07-08",
 "articulos": 179,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5440&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5440&tPub=1",
+"reforma_pendiente": "2026-12-17"
 },
 {
 "archivo": "estados/hidalgo/hidalgo_ley_apicola_para_el_estado_de_hidalgo.md",
@@ -22324,8 +22341,9 @@
 "tipo": "ley",
 "ultima_reforma": "2026-04-14",
 "articulos": 145,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=143691&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=143691&tPub=1",
+"reforma_pendiente": "2026-12-11"
 },
 {
 "archivo": "estados/hidalgo/hidalgo_ley_de_transparencia.md",
@@ -24777,8 +24795,9 @@
 "tipo": "ley",
 "ultima_reforma": "2026-10-29",
 "articulos": 430,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=160670&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=160670&tPub=1",
+"reforma_pendiente": "2026-12-04"
 },
 {
 "archivo": "estados/jalisco/jalisco_ley_de_nutricion_adecuada_y_estilos_de_vida_saludables_del_estado_de_jalisco.md",
@@ -30060,8 +30079,9 @@
 "tipo": "constitucion",
 "ultima_reforma": "2026-11-06",
 "articulos": 144,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6823&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6823&tPub=1",
+"reforma_pendiente": "2026-11-27"
 },
 {
 "archivo": "estados/nayarit/nayarit_ley_arancelaria_de_los_abogados_para_el_estado_de_nayarit.md",
@@ -39665,8 +39685,9 @@
 "tipo": "codigo",
 "ultima_reforma": "2026-12-03",
 "articulos": 569,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=65689&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=65689&tPub=1",
+"reforma_pendiente": "2026-12-17"
 },
 {
 "archivo": "estados/san-luis-potosi/san_luis_potosi_codigo_fiscal.md",
@@ -39685,8 +39706,9 @@
 "tipo": "codigo",
 "ultima_reforma": "2026-12-01",
 "articulos": 441,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=102687&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=102687&tPub=1",
+"reforma_pendiente": "2026-12-17"
 },
 {
 "archivo": "estados/san-luis-potosi/san_luis_potosi_constitucion.md",
@@ -39695,8 +39717,9 @@
 "tipo": "constitucion",
 "ultima_reforma": "2026-09-28",
 "articulos": 146,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7917&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7917&tPub=1",
+"reforma_pendiente": "2026-12-17"
 },
 {
 "archivo": "estados/san-luis-potosi/san_luis_potosi_ley_agricola_para_el_estado_de_san_luis_potosi.md",
@@ -42535,8 +42558,9 @@
 "tipo": "codigo",
 "ultima_reforma": "2025-12-12",
 "articulos": 292,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=16554&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=16554&tPub=1",
+"reforma_pendiente": "2026-12-07"
 },
 {
 "archivo": "estados/sonora/sonora_codigo_penal.md",
@@ -43266,8 +43290,9 @@
 "tipo": "ley",
 "ultima_reforma": "2025-12-26",
 "articulos": 415,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8444&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8444&tPub=1",
+"reforma_pendiente": "2026-12-07"
 },
 {
 "archivo": "estados/sonora/sonora_ley_de_hacienda_municipal.md",
@@ -45111,8 +45136,9 @@
 "tipo": "ley",
 "ultima_reforma": "2020-08-21",
 "articulos": 160,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7808&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7808&tPub=1",
+"reforma_pendiente": "2026-12-19"
 },
 {
 "archivo": "estados/tabasco/tabasco_ley_de_justicia_administrativa_del_estado_de_tabasco.md",
@@ -46033,8 +46059,9 @@
 "tipo": "codigo",
 "ultima_reforma": "2025-12-16",
 "articulos": 212,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8048&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8048&tPub=1",
+"reforma_pendiente": "2026-12-18"
 },
 {
 "archivo": "estados/tamaulipas/tamaulipas_codigo_municipal.md",
@@ -46063,8 +46090,9 @@
 "tipo": "codigo",
 "ultima_reforma": "2026-12-04",
 "articulos": 624,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7985&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7985&tPub=1",
+"reforma_pendiente": "2026-12-18"
 },
 {
 "archivo": "estados/tamaulipas/tamaulipas_constitucion.md",
@@ -46073,8 +46101,9 @@
 "tipo": "constitucion",
 "ultima_reforma": "2026-10-12",
 "articulos": 174,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8069&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8069&tPub=1",
+"reforma_pendiente": "2026-12-18"
 },
 {
 "archivo": "estados/tamaulipas/tamaulipas_ley_amnistia_del_estado_de_tamaulipas.md",
@@ -46463,8 +46492,9 @@
 "tipo": "ley",
 "ultima_reforma": "2026-08-18",
 "articulos": 185,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=59131&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=59131&tPub=1",
+"reforma_pendiente": "2026-12-18"
 },
 {
 "archivo": "estados/tamaulipas/tamaulipas_ley_de_informacion_geografica_y_estadistica_del_estado_de_tamaulipas.md",
@@ -53835,9 +53865,10 @@
 "tipo": "constitucion",
 "ultima_reforma": "2026-11-05",
 "articulos": 131,
-"vigencia": "mas_reciente",
+"vigencia": "atrasado",
 "nota": "Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8141&tPub=1"
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8141&tPub=1",
+"reforma_pendiente": "2026-12-08"
 },
 {
 "archivo": "estados/yucatan/yucatan_decreto_por_el_que_se_crea_el_reconocimiento_elvia_carrillo_puerto_del_honorable_feeb560d.md",
@@ -54187,8 +54218,9 @@
 "tipo": "ley",
 "ultima_reforma": "2025-12-31",
 "articulos": 243,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=47970&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=47970&tPub=1",
+"reforma_pendiente": "2026-12-08"
 },
 {
 "archivo": "estados/yucatan/yucatan_ley_de_hacienda_del_municipio_chankom_yucatan.md",
@@ -55780,8 +55812,9 @@
 "tipo": "ley",
 "ultima_reforma": "2026-07-28",
 "articulos": 316,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=48342&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=48342&tPub=1",
+"reforma_pendiente": "2026-12-08"
 },
 {
 "archivo": "estados/yucatan/yucatan_ley_organica_de_asistencia_social_del_estado_de_yucatan.md",
@@ -57183,8 +57216,9 @@
 "tipo": "ley",
 "ultima_reforma": "2026-09-30",
 "articulos": 147,
-"vigencia": "coincide",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=96734&tPub=1"
+"vigencia": "atrasado",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=96734&tPub=1",
+"reforma_pendiente": "2026-11-25"
 },
 {
 "archivo": "estados/zacatecas/zacatecas_ley_de_turismo_del_estado_de_zacatecas.md",

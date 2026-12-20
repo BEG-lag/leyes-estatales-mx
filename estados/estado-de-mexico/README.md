@@ -10,7 +10,7 @@
 | [Código de Procedimientos Administrativos del Estado de México](estado_de_mexico_codigo_de_procedimientos_administrativos_del_estado_de_mexico.md) | 2026-04-28 | 317 | Coincide |
 | [Código de Procedimientos Civiles del Estado de México](edomex_codigo_de_procedimientos_civiles.md) | 2021-05-14 | 1,066 | Coincide |
 | [Código Electoral del Estado de México](estado_de_mexico_codigo_electoral_del_estado_de_mexico.md) | 2026-06-03 | 635 | Coincide |
-| [Código Financiero del Estado de México y Municipios](edomex_codigo_financiero.md) | 2026-10-01 | 654 | Coincide |
+| [Código Financiero del Estado de México y Municipios](edomex_codigo_financiero.md) | 2026-10-01 | 654 | **Atrasado** (2026-12-17) |
 | [Código para la Biodiversidad del Estado de México](estado_de_mexico_codigo_para_la_biodiversidad_del_estado_de_mexico.md) | 2026-11-24 | 771 | Coincide |
 | [Código Penal del Estado de México](edomex_codigo_penal.md) | 2026-11-24 | 442 | Coincide |
 | [Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de México](estado_de_mexico_ley_de_acceso_de_las_mujeres_a_una_vida_libre_de_violencia_del_estado_de_mexico.md) | 2026-11-09 | 113 | Coincide |
@@ -87,7 +87,7 @@
 | [Ley Orgánica del Poder Judicial del Estado de México](estado_de_mexico_ley_organica_del_poder_judicial_del_estado_de_mexico.md) | 2026-04-10 | 372 | Coincide |
 | [Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de México](estado_de_mexico_ley_organica_del_poder_legislativo_del_estado_libre_y_soberano_de_mexico.md) | 2026-12-03 | 139 | Coincide |
 | [Ley Orgánica del Tribunal de Justicia Administrativa del Estado de México](estado_de_mexico_ley_organica_del_tribunal_de_justicia_administrativa_del_estado_de_mexico.md) | 2023-06-22 | 82 | Coincide |
-| [Ley Orgánica Municipal del Estado de México](edomex_ley_organica_municipal.md) | 2026-12-11 | 246 | Coincide |
+| [Ley Orgánica Municipal del Estado de México](edomex_ley_organica_municipal.md) | 2026-12-11 | 246 | **Atrasado** (2026-12-17) |
 | [Ley para la Administración de Bienes Vinculados al Procedimiento Penal y a la Extinción de Dominio para el Estado de México](estado_de_mexico_ley_para_la_administracion_de_bienes_vinculados_al_procedimiento_penal_y_a_la_extincion_de.md) | 2024-04-05 | 41 | Coincide |
 | [Ley para la Atención y Protección a Personas con la Condición del Espectro Autista en el Estado de México](estado_de_mexico_ley_para_la_atencion_y_proteccion_a_personas_con_la_condicion_del_espectro_autista_en_el_e.md) | 2024-04-05 | 17 | Coincide |
 | [Ley para la Coordinación y Control de Organismos Auxiliares del Estado de México](estado_de_mexico_ley_para_la_coordinacion_y_control_de_organismos_auxiliares_del_estado_de_mexico.md) | 2024-04-05 | 41 | Coincide |

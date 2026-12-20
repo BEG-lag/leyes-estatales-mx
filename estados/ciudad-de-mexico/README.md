@@ -10,7 +10,7 @@
 | [Código de Procedimientos Civiles para el Distrito Federal](cdmx_codigo_de_procedimientos_civiles.md) | 2026-07-06 | 1,184 | Más reciente que el congreso |
 | [Código de Ética de los Servidores Públicos para el Distrito Federal](ciudad_de_mexico_codigo_de_etica_de_los_servidores_publicos_para_el_distrito_federal.md) | 2014-07-09 | 16 | Coincide |
 | [Código Fiscal de la Ciudad de México](cdmx_codigo_fiscal.md) | 2026-10-08 | 624 | Coincide |
-| [Código Penal para el Distrito Federal](cdmx_codigo_penal.md) | 2026-08-21 | 479 | Coincide |
+| [Código Penal para el Distrito Federal](cdmx_codigo_penal.md) | 2026-08-21 | 479 | **Atrasado** (2026-12-16) |
 | [Ley Ambiental de Protección a la Tierra en la Ciudad de México](ciudad_de_mexico_ley_ambiental_de_proteccion_a_la_tierra_en_la_ciudad_de_mexico.md) | 2023-11-28 | 324 | Coincide |
 | [Ley Constitucional de Derechos Humanos y sus Garantías de la Ciudad de México](ciudad_de_mexico_ley_constitucional_de_derechos_humanos_y_sus_garantias_de_la_ciudad_de_mexico.md) | 2019-06-07 | 134 | Coincide |
 | [Ley de Acceso de las Mujeres a una Vida Libre de Violencia de la Ciudad de México](ciudad_de_mexico_ley_de_acceso_de_las_mujeres_a_una_vida_libre_de_violencia_de_la_ciudad_de_mexico.md) | 2024-03-27 | 98 | Coincide |

@@ -45,7 +45,7 @@
 | [Ley de Fomento y Protección a las Actividades Artesanales del Estado de Tabasco (Vigente a partir de 25 de abril de 2024)](tabasco_ley_de_fomento_y_proteccion_a_las_actividades_artesanales_del_estado_de_tabasco__18c0fc35.md) | 2024-04-25 | 45 | Publicada por el congreso |
 | [Ley de Gobierno Digital y Firma Electrónica para el Estado de Tabasco y sus Municipios](tabasco_ley_de_gobierno_digital_y_firma_electronica_para_el_estado_de_tabasco_y_sus_municipios.md) | 2026-01-01 | 77 | Coincide |
 | [Ley de Hacienda del Estado de Tabasco](tabasco_ley_de_hacienda.md) | 2026-12-12 | 188 | Coincide |
-| [Ley de Hacienda Municipal del Estado de Tabasco](tabasco_ley_de_hacienda_municipal.md) | 2020-08-21 | 160 | Coincide |
+| [Ley de Hacienda Municipal del Estado de Tabasco](tabasco_ley_de_hacienda_municipal.md) | 2020-08-21 | 160 | **Atrasado** (2026-12-19) |
 | [Ley de Justicia Administrativa del Estado de Tabasco](tabasco_ley_de_justicia_administrativa_del_estado_de_tabasco.md) | 2026-12-12 | 190 | Coincide |
 | [Ley de la Campaña Contra las Enfermedades y Plagas del Plátano](tabasco_ley_de_la_campana_contra_las_enfermedades_y_plagas_del_platano.md) | 2026-08-08 | 32 | Coincide |
 | [Ley de la Juventud del Estado de Tabasco](tabasco_ley_de_la_juventud_del_estado_de_tabasco.md) | 2013-10-12 | 68 | Coincide |

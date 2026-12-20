@@ -22,7 +22,7 @@
 | [Ley de Desarrollo Rural Sustentable del Estado de Colima](colima_ley_de_desarrollo_rural_sustentable_del_estado_de_colima.md) | 2026-02-14 | 157 | Coincide |
 | [Ley de Educación del Estado de Colima](colima_ley_de_educacion_del_estado_de_colima.md) | 2026-09-05 | 153 | Coincide |
 | [Ley de Fiscalización Superior y Rendición de Cuentas del Estado de Colima](colima_ley_de_fiscalizacion_superior_y_rendicion_de_cuentas_del_estado_de_colima.md) | 2026-12-05 | 132 | Coincide |
-| [Ley de Hacienda del Estado de Colima](colima_ley_de_hacienda.md) | 2026-06-30 | 175 | Coincide |
+| [Ley de Hacienda del Estado de Colima](colima_ley_de_hacienda.md) | 2026-06-30 | 175 | **Atrasado** (2026-12-19) |
 | [Ley de Justicia Administrativa del Estado de Colima](colima_ley_de_justicia_administrativa_del_estado_de_colima.md) | 2025-09-27 | 148 | Coincide |
 | [Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Colima](colima_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_del_estado_de_colima.md) | 2026-02-07 | 214 | Coincide |
 | [Ley de los Trabajadores al Servicio del Gobierno, Ayuntamientos y Organismos Descentralizados del Estado de Colima](colima_ley_de_los_trabajadores_al_servicio_del_gobierno_ayuntamientos_y_organismos_descentralizad.md) | 2026-02-28 | 182 | Coincide |

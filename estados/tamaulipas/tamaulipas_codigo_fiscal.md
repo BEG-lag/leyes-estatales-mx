@@ -10,8 +10,21 @@ articles: 212
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8048&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-20'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1730
+  in_force: '2027-01-01'
+  articles:
+  - '43'
+  - '63'
+  - '120'
+  - '122'
+  - '129'
+  - '133'
+  - '139'
 ---
 
 # Código Fiscal del Estado de Tamaulipas
