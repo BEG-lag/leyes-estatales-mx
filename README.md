@@ -5,6 +5,9 @@
 > [!IMPORTANT]
 > No oficial. No constituye opinión legal. Sólo el periódico oficial de cada entidad es fuente auténtica: antes de citar un artículo, confirma ahí que no haya reformas posteriores.
 
+> [!WARNING]
+> **Corrección del 22-12-2026.** Siete leyes de Guerrero, Morelos y Sonora traían el articulado de la iniciativa y no el de la ley; 47 abrogadas aparecían como vigentes, y otras tenían artículos pegados, tarifas desalineadas o fechas equivocadas. Si usaste una copia anterior, descárgala de nuevo.
+
 | Entidad | Ordenamientos | Leyes de ingresos | Misma fecha que el congreso | Publicadas, sin fecha comprobable | Atrasadas | Faltan |
 |:--|--:|--:|--:|--:|--:|--:|
 | [Aguascalientes](estados/aguascalientes/README.md) | 166 | 10 | 158 | 7 | 1 | 1 |
