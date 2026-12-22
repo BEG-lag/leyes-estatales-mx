@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tepatitlán de Morelos, Jalisco para el ejercicio fiscal 2026
@@ -785,8 +786,6 @@ Vial (calle o avenidas) | 35% | 35% | 30%
 Vial (Puentes o pasos a desnivel) | 15% | 45% | 40%
 
 La cuota a pagar por cada contribuyente (Cz) se determinará multiplicando el valor por metro cuadrado correspondiente a la zona de influencia en la que se encuentre el predio (Vz), por los metros cuadrados de superficie individual de cada predio beneficiado por la obra (X1)
-
-∑
 
 El valor por metro cuadrado (Vz) se determinará dividendo el monto a recuperar de cada zona de influencia (Mz) entre la superficie total de los terrenos influenciados en cada zona (Sz).
 
@@ -1724,7 +1723,31 @@ f) Distrital: | \$33.89
 
 g Agropecuario | \$29.68
 
-2\. Licencia para acotamiento de predios baldíos, bardeados en colindancia y muros por metro lineal:a) Comercio y servicio Vecinal:\$5.93b) Comercio y servicio Barrial:\$7.52c) Comercio y servicio Central:\$15.84d) Comercio y servicio Regional:\$14.03e) Comercio y servicio Industrial:\$16.99f) Comercio y servicio Distrital:\$20.52g) Comercio y servicio campestres:\$23.773. Uso turístico:a) Campestre:\$58.43b) Hotelero densidad alta:\$82.46c) Hotelero densidad media:\$102.22d) Hotelero densidad baja:\$120.34e) Hotelero densidad mínima:\$123.74a) Comercio y servicio Vecinal:\$5.93b) Comercio y servicio Barrial:\$7.52c) Comercio y servicio Central:\$15.84d) Comercio y servicio Regional:\$14.03e) Comercio y servicio Industrial:\$16.99f) Comercio y servicio Distrital:\$20.52g) Comercio y servicio campestres:\$23.773. Uso turístico:a) Campestre:\$58.43b) Hotelero densidad alta:\$82.46c) Hotelero densidad media:\$102.22d) Hotelero densidad baja:\$120.34e) Hotelero densidad mínima:\$123.74
+2\. Licencia para acotamiento de predios baldíos, bardeados en colindancia y muros por metro lineal:
+
+a) Comercio y servicio Vecinal: | \$5.93
+
+b) Comercio y servicio Barrial: | \$7.52
+
+c) Comercio y servicio Central: | \$15.84
+
+d) Comercio y servicio Regional: | \$14.03
+
+e) Comercio y servicio Industrial: | \$16.99
+
+f) Comercio y servicio Distrital: | \$20.52
+
+g) Comercio y servicio campestres: | \$23.77
+
+3\. Uso turístico: a) Campestre: | \$58.43
+
+b) Hotelero densidad alta: | \$82.46
+
+c) Hotelero densidad media: | \$102.22
+
+d) Hotelero densidad baja: | \$120.34
+
+e) Hotelero densidad mínima: | \$123.74
 
 4\. Industria: a) Ligera, riesgo bajo: | \$18.71
 

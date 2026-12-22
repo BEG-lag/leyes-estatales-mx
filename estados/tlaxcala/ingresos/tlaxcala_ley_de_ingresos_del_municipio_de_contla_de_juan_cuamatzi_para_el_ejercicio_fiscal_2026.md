@@ -9,6 +9,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Contla de Juan Cuamatzi, para el ejercicio fiscal 2026
@@ -197,7 +198,59 @@ Aprovechamientos Patrimoniales | 00.00
 
 Accesorios de Aprovechamientos | 00.00
 
-Aprovechamientos No Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago00.00Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos00.00Ingresos por Venta de Bienes y Prestación deServicios de Instituciones Públicas de Seguridad Social00.00Ingresos por Venta de Bienes y Prestación deServicios de Empresas Productivas del Estado00.00Ingresos por Venta de Bienes y Prestación deServicios de Entidades Paraestatales y Fideicomisos No Empresariales y NoFinancieros00.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades ParaestatalesEmpresariales No Financieras con Participación Estatal Mayoritaria00.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias conParticipación Estatal Mayoritaria00.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetariascon Participación Estatal Mayoritaria00.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos FinancierosPúblicos con Participación Estatal Mayoritaria00.00Ingresos por Venta de Bienes y Prestación deServicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos00.00Otros Ingresos00.00Participaciones, Aportaciones, Convenios,Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones142,395,301.00Participaciones65,890,637.00Aportaciones76,504,664.00Convenios00.00Incentivos Derivados de la Colaboración Fiscal00.00Fondos Distintos de Aportaciones00.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones00.00Transferencias y Asignaciones00.00Subsidios y Subvenciones00.00Pensiones y Jubilaciones00.00Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo00.00Ingresos Derivados de Financiamientos00.00Endeudamiento Interno00.00Endeudamiento Externo00.00Financiamiento Interno00.00Aprovechamientos No Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago00.00Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos00.00Ingresos por Venta de Bienes y Prestación deServicios de Instituciones Públicas de Seguridad Social00.00Ingresos por Venta de Bienes y Prestación deServicios de Empresas Productivas del Estado00.00Ingresos por Venta de Bienes y Prestación deServicios de Entidades Paraestatales y Fideicomisos No Empresariales y NoFinancieros00.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades ParaestatalesEmpresariales No Financieras con Participación Estatal Mayoritaria00.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias conParticipación Estatal Mayoritaria00.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetariascon Participación Estatal Mayoritaria00.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos FinancierosPúblicos con Participación Estatal Mayoritaria00.00Ingresos por Venta de Bienes y Prestación deServicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos00.00Otros Ingresos00.00Participaciones, Aportaciones, Convenios,Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones142,395,301.00Participaciones65,890,637.00Aportaciones76,504,664.00Convenios00.00Incentivos Derivados de la Colaboración Fiscal00.00Fondos Distintos de Aportaciones00.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones00.00Transferencias y Asignaciones00.00Subsidios y Subvenciones00.00Pensiones y Jubilaciones00.00Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo00.00Ingresos Derivados de Financiamientos00.00Endeudamiento Interno00.00Endeudamiento Externo00.00Financiamiento Interno00.00el primer párrafo de este artículo y se aplicarán a los programas y acciones que el Cabildo autorice a propuesta del Presidente Municipal.
+el primer párrafo de este artículo y se aplicarán a los programas y acciones que el Cabildo autorice a propuesta del Presidente Municipal.
+
+Aprovechamientos No Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 00.00
+
+Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos | 00.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social | 00.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado | 00.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros | 00.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria | 00.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria | 00.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria | 00.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria | 00.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos | 00.00
+
+Otros Ingresos | 00.00
+
+Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | 142,395,301.00
+
+Participaciones | 65,890,637.00
+
+Aportaciones | 76,504,664.00
+
+Convenios | 00.00
+
+Incentivos Derivados de la Colaboración Fiscal | 00.00
+
+Fondos Distintos de Aportaciones | 00.00
+
+Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones | 00.00
+
+Transferencias y Asignaciones | 00.00
+
+Subsidios y Subvenciones | 00.00
+
+Pensiones y Jubilaciones | 00.00
+
+Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | 00.00
+
+Ingresos Derivados de Financiamientos | 00.00
+
+Endeudamiento Interno | 00.00
+
+Endeudamiento Externo | 00.00
+
+Financiamiento Interno | 00.00
 
 ###### Artículo 3.
 

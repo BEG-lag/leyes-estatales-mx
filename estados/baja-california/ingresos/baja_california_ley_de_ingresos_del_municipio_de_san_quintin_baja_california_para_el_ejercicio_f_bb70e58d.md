@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de San Quintín, Baja California, para el Ejercicio Fiscal del 2026
@@ -846,7 +847,7 @@ Son sujetos de este derecho, los beneficiarios del servicio de alumbrado públic
 
 El derecho por Servicio de Alumbrado Público se causará mensualmente conforme a una cuota fija de acuerdo a la siguiente:
 
-T A R I F A UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA)VIGENTE
+TARIFA UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA)VIGENTE
 
 1.- Derecho por Alumbrado Público.............. 0.26 VECES/MENSUAL
 
@@ -1873,6 +1874,8 @@ a.1).- Profesional........................... 81.00 UMA POR EVENTO
 a.2).- Amateur............................... 40.50 UMA POR EVENTO
 
 a.3).- Cuando la Organización de los eventos estipulados en los incisos a.1) y a.2) sean organizados por la Asociación Municipal de Box Amateur, Selección o Representativo Municipal, se cobrará el
+
+50%.
 
 b).- Lucha libre:
 
@@ -3274,7 +3277,7 @@ A.- Por análisis y emisión de factibilidad de uso de suelo por verificación d
 
 2.- Congruencia por superficie de operación y construcción:
 
-2.1 Hasta 200.00 m...................... 9.43 UMA 2.2 De 200.01 mhasta 1,000.00 m........ 11.31 UMA 2.3 Más de 1,000.00 m²................... 13.57 UMA
+2.1 Hasta 200.00 m²...................... 9.43 UMA 2.2 De 200.01 m² hasta 1,000.00 m²........ 11.31 UMA 2.3 Más de 1,000.00 m²................... 13.57 UMA
 
 3.- Congruencia en zona federal.................. 11.59 UMA
 
@@ -5084,7 +5087,7 @@ g) Por daños a los vehículos utilitarios, serán fijados en cada caso, de acue
 
 1.- SERVICIOS QUE PRESTA LA SUBDIRECCIÓN OPERATIVA DE SEGURIDAD CIUDADANA.
 
-T A R I F A UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA) VIGENTE
+TARIFA UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA) VIGENTE
 
 ###### ARTÍCULO 51.
 
@@ -5112,7 +5115,7 @@ b).- Por grupo de 10 personas......................... 32.00 UMA
 
 Los servicios que preste el Ayuntamiento de San Quintín a través de los agentes policiacos e inspectores de Tránsito que se prestan a domicilios particulares, giros comerciales e instituciones de servicio u otros que lo soliciten, así como los servicios de escolta, se deberán cubrir de acuerdo a lo siguiente:
 
-T A R I F A UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA) VIGENTE
+TARIFA UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA) VIGENTE
 
 I.- Servicio de vigilancia a cargo de inspectores de Seguridad Ciudadana:
 
@@ -5244,7 +5247,7 @@ Esta Subdirección se formaliza en el Artículo 65, fracción III del Reglamento
 
 Los servicios que presta la Subdirección de Protección Civil, a giros comerciales, industriales, de servicios, los sectores públicos y sociales, se causarán conforme a la siguiente:
 
-T A R I F A UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA) VIGENTE
+TARIFA UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA) VIGENTE
 
 I.- POR FACTIBILIDAD DE PROYECTOS O POR REVISIÓN DE PROYECTOS DE CONSTRUCCIÓN:
 
@@ -6382,7 +6385,7 @@ DESDE: HASTA:
 
 Venta de subproductos de la Coordinación de Servicios Públicos (Rastro) que se regirá bajo la siguiente:
 
-T A R I F A
+TARIFA
 
 a).- Sangre................................... \$0.375 por litro
 

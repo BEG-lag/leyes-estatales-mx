@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Lagos de Moreno, Jalisco para el ejercicio fiscal 2026
@@ -4396,8 +4397,6 @@ K. Convenios | \$ - | \$ - | \$ - | \$ -
 
 L. Otros Ingresos de Libre Disposición | \$ - | \$ - | \$ - | \$ -
 
-\| \$ - | \$ - | \$ - | \$ -
-
 2\. Transferencias Federales Etiquetadas | \$ 237,151,997.00 | \$ 249,009,596.85 | \$ 261,460,076.69 | \$ 274,533,080.53
 
 A. Aportaciones | \$ 236,390,420.00 | \$ 248,209,941.00 | \$ 260,620,438.05 | \$ 273,651,459.95
@@ -4410,13 +4409,9 @@ D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilac
 
 E. Otras Transferencias Federales Etiquetadas | \$ - | \$ - | \$ - | \$ -
 
-\| \$ - | \$ - | \$ - | \$ -
-
 3\. Ingresos Derivados de Financiamientos | \$ - | \$ - | \$ - | \$ -
 
 A. Ingresos Derivados de Financiamientos | \$ - | \$ - | \$ - | \$ -
-
-\| \$ - | \$ - | \$ - | \$ -
 
 4\. Total de Ingresos Proyectados | \$ 1,024,569,217.00 | \$ 1,075,797,677.85 | \$ 1,129,587,561.74 | \$ 1,186,066,939.83
 

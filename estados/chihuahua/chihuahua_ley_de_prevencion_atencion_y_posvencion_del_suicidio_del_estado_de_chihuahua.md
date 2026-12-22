@@ -55,9 +55,7 @@ VII. Posvención: Acciones e intervenciones posteriores a un intento suicida o a
 
 VIII. Prevención: Medidas encaminadas a impedir que se produzcan deficiencias físicas, mentales y sensoriales con la intención de un acto suicida.
 
-CAPÍTULO II
-
-APLICACIÓN
+#### CAPÍTULO II · APLICACIÓN
 
 ###### Artículo 5.
 
@@ -79,9 +77,7 @@ V. Crear un registro de instituciones, asociaciones, organizaciones de la socied
 
 VI. Elaborar, en coordinación con la Fiscalía General del Estado, un registro público actualizado y confiable de los índices de suicidio en la Entidad, en apego a lo que establece la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados y la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua.
 
-CAPÍTULO III
-
-PREVENCIÓN
+#### CAPÍTULO III · PREVENCIÓN
 
 ###### Artículo 7.
 
@@ -115,9 +111,7 @@ V. Impulsar la participación de madres y padres de familia o personas tutoras, 
 
 VI. Las demás medidas aplicables en la materia, en beneficio de la comunidad escolar.
 
-CAPÍTULO IV
-
-TRATAMIENTO A PERSONAS CON TENDENCIAS SUICIDAS
+#### CAPÍTULO IV · TRATAMIENTO A PERSONAS CON TENDENCIAS SUICIDAS
 
 ###### Artículo 9.
 
@@ -133,11 +127,9 @@ En el caso de que se trate de un intento de suicidio de una niña, niño o adole
 
 ###### Artículo 12.
 
-El personal involucrado en el tratamiento a pacientes con pensamientos y conductas suicidas, está obligado a la confidencialidad de la información en torno a estos casos, en apego a lo establecido por la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados y la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua.
+El personal involucrado en el tratamiento a pacientes con pensamientos y conductas suicidas, está obligado a la confidencialidad de la información en torno a estos casos, en apego a lo establecido por la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados y la Ley de Transparencia y Acceso a la Información Pública del Estado de Chihuahua.
 
-CAPÍTULO V
-
-CAPACITACIÓN
+#### CAPÍTULO V · CAPACITACIÓN
 
 ###### Artículo 13.
 
@@ -147,9 +139,7 @@ Las acciones de capacitación que, de manera sistemática y permanente emprenda 
 
 La capacitación al personal de salud, incluirá un programa de formación y capacitación continua, con perspectiva de género, incluyendo, además, a los sectores e instituciones involucrados en la atención a personas con pensamientos y conductas suicidas y a sus familias.
 
-CAPÍTULO VI
-
-COBERTURA
+#### CAPÍTULO VI · COBERTURA
 
 ###### Artículo 15.
 
@@ -181,14 +171,14 @@ INDICE | No. ARTICULOS
 
 CAPÍTULO I DISPOSICIONES GENERALES | DEL 1 AL 4
 
-CAPÍTULO II APLICACIÓN | 5 y 6
+CAPÍTULO II APLICACIÓN | 5 y 6
 
-CAPÍTULO III PREVENCIÓN | 7 y 8
+CAPÍTULO III PREVENCIÓN | 7 y 8
 
-CAPÍTULO IV TRATAMIENTO A PERSONAS CON TENDENCIAS SUICIDAS | DEL 9 AL 12
+CAPÍTULO IV TRATAMIENTO A PERSONAS CON TENDENCIAS SUICIDAS | DEL 9 AL 12
 
-CAPÍTULO V CAPACITACIÓN | 13 Y 14
+CAPÍTULO V CAPACITACIÓN | 13 Y 14
 
-CAPÍTULO VI COBERTURA | 15 Y 16
+CAPÍTULO VI COBERTURA | 15 Y 16
 
 TRANSITORIOS | PRIMERO Y SEGUNDO

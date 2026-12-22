@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Kanasín, Yucatán, para el Ejercicio Fiscal 2026
@@ -80,8 +81,6 @@ Los ingresos que el Municipio de Kanasín, Yucatán, percibirá durante el ejerc
 
 1.8.1 | Impuestos sobre Instrumentos Públicos y Operaciones Contractuales | \$ | 10,300.00
 
-\| | \$ |
-
 4 | Derechos | \$ | 27,879,704.47
 
 4.1 | Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes de Dominio Público | \$ | 20,600.00
@@ -128,8 +127,6 @@ Los ingresos que el Municipio de Kanasín, Yucatán, percibirá durante el ejerc
 
 4.5.4 | Gastos de Ejecución de Derechos | \$ | 10,300.00
 
-\| | \$ |
-
 5 | Productos | \$ | 298,700.00
 
 5.1 | Productos | \$ | 298,700.00
@@ -162,15 +159,11 @@ Los ingresos que el Municipio de Kanasín, Yucatán, percibirá durante el ejerc
 
 5.9.1 | Otros Productos | \$ | 0.00
 
-\| | \$ |
-
 6 | Aprovechamientos | \$ | 25,750.00
 
 6.1 | Aprovechamientos | \$ | 25,750.00
 
 6.1.9 | Otros Aprovechamientos | \$ | 25,750.00
-
-\| | \$ |
 
 7 | Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos | \$ | 200,021.60
 
@@ -179,8 +172,6 @@ Los ingresos que el Municipio de Kanasín, Yucatán, percibirá durante el ejerc
 7.9.1 | Intereses Ganados De Títulos, Valores Y Demás Instrumentos Financieros | \$ | 0.00
 
 7.9.2 | Otros Ingresos Y Beneficios Varios | \$ | 200,021.60
-
-\| | \$ |
 
 8 | Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | \$ | 441,294,737.00
 
@@ -191,8 +182,6 @@ Los ingresos que el Municipio de Kanasín, Yucatán, percibirá durante el ejerc
 8.2.1 | Fondo para la Infraestructura Social Municipal | \$ | 44,929,698.00
 
 8.2.2 | Fondo de Aportaciones para el Fortalecimiento de los Municipios | \$ | 151,244,063.00
-
-\| | \$ |
 
 9 | Ingresos derivados de Financiamientos | \$ | 0.00
 
@@ -244,7 +233,7 @@ Para poder percibir aprovechamientos vía infracciones por faltas administrativa
 
 Artículo único.- Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiseis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

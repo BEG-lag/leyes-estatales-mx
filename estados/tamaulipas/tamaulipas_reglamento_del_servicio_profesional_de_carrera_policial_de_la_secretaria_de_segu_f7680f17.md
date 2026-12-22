@@ -186,7 +186,23 @@ Escala Básica | -La o el Policía 1° -La o el Policía 2° -La o el Policía 3
 
 II. Los Cuerpos de Vigilancia, Custodia y Seguridad y de Guías Técnicos, deberán atender a la estructura siguiente:
 
-CategoríaGrado PolicialFunción BásicaPermanenci a mínima en el grado (años)GradoAcadémicoCursoActualizaciónCuerpos devigilancia, custodia yseguridadGuías TécnicosComisarias oComisariosde Seguridad enGuarda yCustodia-Comisaria oComisario-Comisaria oComisarioDirección2EducaciónSuperiorAlta DirecciónInspectoras o Inspectores de Guarda y Custodia-Inspectora General o Inspector General-Inspectora Jefa o Inspector Jefe-Inspectora oInspector-Inspectora General o Inspector General-Inspectora Jefa o Inspector Jefe-Inspectora oInspectorPlaneación y coordinación2EducaciónSuperiorEspecialización para promoción-Subinspectora oSubinspectorSubinspectora oSubinspectorSupervisión, enlace y vinculación2EducaciónSuperiorActualización para promociónOficialesde Guarda yCustodia-La o el Oficial- La o el OficialSupervisión, enlace y vinculación3EducaciónSuperiorActualización para promoción- La o elSuboficial- La o elSuboficialSupervisión,enlace y vinculación3EducaciónSuperiorActualización para promociónEscala Básica de Guarda y Custodia- La o el Custodio1°- La o el Custodio2°- La o el Custodio3°- La o el GuíaTécnico 1°- La o el GuíaTécnico 2°- La o el GuíaTécnico 3°Operación y ejecución3Educación Media SuperiorActualización para promoción- La o el Custodio- La o el GuíaTécnicoOperación y ejecución3Educación Media SuperiorCategoríaGrado PolicialFunción BásicaPermanenci a mínima en el grado (años)GradoAcadémicoCursoActualizaciónCuerpos devigilancia, custodia yseguridadGuías TécnicosComisarias oComisariosde Seguridad enGuarda yCustodia-Comisaria oComisario-Comisaria oComisarioDirección2EducaciónSuperiorAlta DirecciónInspectoras o Inspectores de Guarda y Custodia-Inspectora General o Inspector General-Inspectora Jefa o Inspector Jefe-Inspectora oInspector-Inspectora General o Inspector General-Inspectora Jefa o Inspector Jefe-Inspectora oInspectorPlaneación y coordinación2EducaciónSuperiorEspecialización para promoción-Subinspectora oSubinspectorSubinspectora oSubinspectorSupervisión, enlace y vinculación2EducaciónSuperiorActualización para promociónOficialesde Guarda yCustodia-La o el Oficial- La o el OficialSupervisión, enlace y vinculación3EducaciónSuperiorActualización para promoción- La o elSuboficial- La o elSuboficialSupervisión,enlace y vinculación3EducaciónSuperiorActualización para promociónEscala Básica de Guarda y Custodia- La o el Custodio1°- La o el Custodio2°- La o el Custodio3°- La o el GuíaTécnico 1°- La o el GuíaTécnico 2°- La o el GuíaTécnico 3°Operación y ejecución3Educación Media SuperiorActualización para promoción- La o el Custodio- La o el GuíaTécnicoOperación y ejecución3Educación Media Superior
+Categoría | Grado Policial | Función Básica | Permanenci a mínima en el grado (años) | Grado Académico | Curso Actualización
+
+\| Cuerpos de vigilancia, custodia y seguridad | Guías Técnicos | | | |
+
+Comisarias o Comisarios de Seguridad en Guarda y Custodia | -Comisaria o Comisario | -Comisaria o Comisario | Dirección | 2 | Educación Superior | Alta Dirección
+
+Inspectoras o Inspectores de Guarda y Custodia | -Inspectora General o Inspector General -Inspectora Jefa o Inspector Jefe -Inspectora o Inspector | -Inspectora General o Inspector General -Inspectora Jefa o Inspector Jefe -Inspectora o Inspector | Planeación y coordinación | 2 | Educación Superior | Especialización para promoción
+
+\| -Subinspectora o Subinspector | Subinspectora o Subinspector | Supervisión, enlace y vinculación | 2 | Educación Superior | Actualización para promoción
+
+Oficiales de Guarda y Custodia | -La o el Oficial | - La o el Oficial | Supervisión, enlace y vinculación | 3 | Educación Superior | Actualización para promoción
+
+\| - La o el Suboficial | - La o el Suboficial | Supervisión, enlace y vinculación | 3 | Educación Superior | Actualización para promoción
+
+Escala Básica de Guarda y Custodia | - La o el Custodio 1° - La o el Custodio 2° - La o el Custodio 3° | - La o el Guía Técnico 1° - La o el Guía Técnico 2° - La o el Guía Técnico 3° | Operación y ejecución | 3 | Educación Media Superior | Actualización para promoción
+
+\| - La o el Custodio | - La o el Guía Técnico | Operación y ejecución | 3 | Educación Media Superior |
 
 2\. La Persona Titular de la Secretaría, las personas titulares de las Subsecretarías de Operación Policial y de Ejecución de Sanciones y Reinserción Social, de las Coordinaciones Generales, de las Direcciones Operacionales, de las Delegaciones Regionales, de las Delegaciones, de las Coordinaciones Municipales, de las Subdirecciones, de las Jefaturas de Departamento y demás personal que con cualquier otra denominación desplieguen funciones de dirección o administración quedan excluidos de la aplicación de este precepto y no tendrán la calidad de Integrantes.
 

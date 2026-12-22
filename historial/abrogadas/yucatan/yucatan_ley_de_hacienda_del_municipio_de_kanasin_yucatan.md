@@ -10,7 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
-audit_note: 'La sustituyó una ley posterior del mismo nombre: Ley de Hacienda del Municipio Kanasín, Yucatán (2025-12-31)'
+audit_note: 'La sustituyó una ley posterior del mismo nombre: Ley de Hacienda del Municipio Kanasín, Yucatán (2025-12-31) Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Kanasín, Yucatán

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tuxpan, Jalisco para el ejercicio fiscal 2026
@@ -4440,8 +4441,6 @@ B. Cuotas y Aportaciones de Seguridad Social | - | - | - | - | - | -
 
 C. Contribuciones de Mejoras | | - | - | - | - | -
 
-\| - | | | | |
-
 D. Derechos | 24,072,411.00 | 28,518,404.11 | 29,944,324.32 | 31,441,540.53 | 33,013,617.56 | 34,664,298.44
 
 E. Productos | 1,003,116.00 | 4,802,235.14 | 5,042,346.90 | 5,294,464.24 | 5,559,187.45 | 5,837,146.83
@@ -4507,8 +4506,6 @@ A. Impuestos | 14,848,887.36 | 16,913,285.52
 B. Cuotas y Aportaciones de Seguridad Social | - | -
 
 C. Contribuciones de Mejoras | | -
-
-\| - |
 
 D. Derechos | 21,653,343.89 | 22,726,740.94
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Atlangatepec, para el ejercicio fiscal 2026
@@ -142,7 +143,55 @@ Contribuciones de Mejoras | 0.00
 
 Contribuciones de Mejoras por Obras Públicas | 0.00
 
-Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, causadas en Ejercicios Fiscales Anteriores Pendientes de Liquidación oPago0.00Derechos928,087.00Derechos por el Uso, Goce,Aprovechamiento o Explotación de Bienes de Dominio Público0.00Derechos por Prestación de Servicios831,891.00Otros Derechos88,616.00Accesorios de Derechos7,580.00Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Productos2,729.00Productos2,729.00Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Aprovechamientos1,862.00Aprovechamientos1,862.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley de Ingresos Vigentes, Causados en Ejercicios Fiscales Anteriores Pendientesde Liquidación o Pago0.00Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Instituciones Públicas deSeguridad Social0.00Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas delEstado0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales yFideicomisos No Empresariales y No Financieros0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetariascon Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos FinancierosPúblicos con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, causadas en Ejercicios Fiscales Anteriores Pendientes de Liquidación oPago0.00Derechos928,087.00Derechos por el Uso, Goce,Aprovechamiento o Explotación de Bienes de Dominio Público0.00Derechos por Prestación de Servicios831,891.00Otros Derechos88,616.00Accesorios de Derechos7,580.00Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Productos2,729.00Productos2,729.00Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Aprovechamientos1,862.00Aprovechamientos1,862.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley de Ingresos Vigentes, Causados en Ejercicios Fiscales Anteriores Pendientesde Liquidación o Pago0.00Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Instituciones Públicas deSeguridad Social0.00Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas delEstado0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales yFideicomisos No Empresariales y No Financieros0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetariascon Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos FinancierosPúblicos con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00
+Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, causadas en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Derechos | 928,087.00
+
+Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes de Dominio Público | 0.00
+
+Derechos por Prestación de Servicios | 831,891.00
+
+Otros Derechos | 88,616.00
+
+Accesorios de Derechos | 7,580.00
+
+Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Productos | 2,729.00
+
+Productos | 2,729.00
+
+Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Aprovechamientos | 1,862.00
+
+Aprovechamientos | 1,862.00
+
+Aprovechamientos Patrimoniales | 0.00
+
+Accesorios de Aprovechamientos | 0.00
+
+Aprovechamientos no Comprendidos en la Ley de Ingresos Vigentes, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos | 0.00
+
+Ingresos por Ventas de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado | 0.00
+
+Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos | 0.00
+
+Otros Ingresos | 0.00
 
 Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | 53,617,873.00
 
@@ -1348,7 +1397,11 @@ d) Transporte de servicio público de más de 20 pasajeros, 15.00 UMA.
 
 El Ayuntamiento expedirá licencias y refrendos para la colocación de anuncios publicitarios, mismas que se deberán solicitar cuando las personas físicas o morales que por sí o por interpósita persona coloquen u ordenen la instalación, en bienes del dominio publicitarios susceptibles de ser observados desde la vía pública o lugares de uso común, que anuncien o promuevan la venta de bienes o servicios, la celebración de eventos deportivos, artísticos y comerciales, respetando la normatividad aplicable emitida por el Instituto Nacional de Antropología e Historia, por la Secretaría de Medio Ambiente del Gobierno del Estado de Tlaxcala y/o la Procuraduría de Protección al Ambiente del Estado, de acuerdo con las siguientes tarifas:
 
-I. a) Anuncios adosados fracción, 4.00 UMA;porm²ob) Anuncios pintados fracción, 2.50 UMA;porm²oa) Anuncios adosados fracción, 4.00 UMA;porm²ob) Anuncios pintados fracción, 2.50 UMA;porm²oPor expedición de licencias:
+I. Por expedición de licencias:
+
+a) Anuncios adosados fracción, 4.00 UMA; | por | m² | o
+
+b) Anuncios pintados fracción, 2.50 UMA; | por | m² | o
 
 c)
 

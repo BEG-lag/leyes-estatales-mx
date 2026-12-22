@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2008-11-12'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley que actualiza las tarifas del Servicio Público de Transporte de Carga de Materiales para la Construcción en el Estado de Sonora

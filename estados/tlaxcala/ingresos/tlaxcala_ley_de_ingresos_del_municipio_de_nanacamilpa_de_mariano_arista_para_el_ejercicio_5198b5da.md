@@ -3,7 +3,7 @@ title: Ley de Ingresos del Municipio de Nanacamilpa de Mariano Arista, para el e
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_nanacamilpa_de_mariano_arista_para_el_ejercicio_5198b5da
 kind: ley
 jurisdiction: Tlaxcala
-articles: 89
+articles: 90
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m24.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
@@ -12,6 +12,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 2
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Nanacamilpa de Mariano Arista, para el ejercicio fiscal 2026
@@ -130,9 +131,123 @@ ii) UMA: A la Unidad de Medida y Actualización que se utiliza como unidad de cu
 
 La autoridad fiscal municipal determinará, según las características y superficie de cada espacio, si el predio urbano se clasifica como edificado o si registra como comercial, para el caso de inmuebles de uso mixto, cuyo propietario sea el mismo contribuyente de la actividad fiscal comercial. Se mantendrá la contribución predial la tasa de predio urbano edificado.
 
-Municipio de Nanacamilpa de Mariano AristaIngreso EstimadoLey de Ingresos para el Ejercicio Fiscal 2026Total\$87,322,621.80Impuestos2,931,649.86Impuestos Sobre los Ingresos0.00Impuestos Sobre el Patrimonio2,931,649.86Impuestos Sobre la Producción, el Consumo y las Transacciones0.00Impuestos al Comercio Exterior0.00Impuestos Sobre Nóminas y Asimilables0.00Impuestos Ecológicos0.00Accesorios de Impuestos0.00Otros Impuestos0.00Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Cuotas y Aportaciones de Seguridad Social0.00Aportaciones para Fondos de Vivienda0.00Cuotas para la Seguridad Social0.00Cuotas de Ahorro para el Retiro0.00Otras Cuotas y Aportaciones para la Seguridad Social0.00Accesorios de Cuotas y Aportaciones de Seguridad Social0.00Contribuciones de Mejoras0.00Contribuciones de Mejoras por Obras Públicas0.00Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios FiscalesAnteriores Pendientes de Liquidación o Pago0.00Derechos2,498,409.20Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes0.00Municipio de Nanacamilpa de Mariano AristaIngreso EstimadoLey de Ingresos para el Ejercicio Fiscal 2026Total\$87,322,621.80Impuestos2,931,649.86Impuestos Sobre los Ingresos0.00Impuestos Sobre el Patrimonio2,931,649.86Impuestos Sobre la Producción, el Consumo y las Transacciones0.00Impuestos al Comercio Exterior0.00Impuestos Sobre Nóminas y Asimilables0.00Impuestos Ecológicos0.00Accesorios de Impuestos0.00Otros Impuestos0.00Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Cuotas y Aportaciones de Seguridad Social0.00Aportaciones para Fondos de Vivienda0.00Cuotas para la Seguridad Social0.00Cuotas de Ahorro para el Retiro0.00Otras Cuotas y Aportaciones para la Seguridad Social0.00Accesorios de Cuotas y Aportaciones de Seguridad Social0.00Contribuciones de Mejoras0.00Contribuciones de Mejoras por Obras Públicas0.00Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios FiscalesAnteriores Pendientes de Liquidación o Pago0.00Derechos2,498,409.20Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes0.00Artículo 2. Los ingresos mencionados en el artículo anterior se enumeran y describen en las cantidades estimadas siguiente:
+###### Artículo 2.
 
-de Dominio PúblicoDerechos por Prestación de Servicios2,498,409.20Otros Derechos0.00Accesorios de Derechos0.00Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Productos263,378.00Productos263,378.00Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en EjerciciosFiscales Anteriores Pendientes de Liquidación o Pago0.00Aprovechamientos0.00Aprovechamientos0.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientesde Liquidación o Pago0.00Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas deSeguridad Social0.00Ingresos por Venta de Bienes y Prestaciónde Servicios de Empresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y NoFinancieros0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades ParaestatalesEmpresariales No Financieras con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetariascon Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos FinancierosPúblicos con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestaciónde Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios,Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones81,629,184.74Participaciones48,620,152.00Aportaciones31,987,468.00Convenios0.00Incentivos Derivados de la Colaboración Fiscal1,021,564.74Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones.0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00de Dominio PúblicoDerechos por Prestación de Servicios2,498,409.20Otros Derechos0.00Accesorios de Derechos0.00Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Productos263,378.00Productos263,378.00Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en EjerciciosFiscales Anteriores Pendientes de Liquidación o Pago0.00Aprovechamientos0.00Aprovechamientos0.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientesde Liquidación o Pago0.00Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas deSeguridad Social0.00Ingresos por Venta de Bienes y Prestaciónde Servicios de Empresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y NoFinancieros0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades ParaestatalesEmpresariales No Financieras con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetariascon Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos FinancierosPúblicos con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestaciónde Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios,Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones81,629,184.74Participaciones48,620,152.00Aportaciones31,987,468.00Convenios0.00Incentivos Derivados de la Colaboración Fiscal1,021,564.74Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones.0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00
+Los ingresos mencionados en el artículo anterior se enumeran y describen en las cantidades estimadas siguiente:
+
+Municipio de Nanacamilpa de Mariano Arista | Ingreso Estimado
+
+Ley de Ingresos para el Ejercicio Fiscal 2026 |
+
+Total | \$87,322,621.80
+
+Impuestos | 2,931,649.86
+
+Impuestos Sobre los Ingresos | 0.00
+
+Impuestos Sobre el Patrimonio | 2,931,649.86
+
+Impuestos Sobre la Producción, el Consumo y las Transacciones | 0.00
+
+Impuestos al Comercio Exterior | 0.00
+
+Impuestos Sobre Nóminas y Asimilables | 0.00
+
+Impuestos Ecológicos | 0.00
+
+Accesorios de Impuestos | 0.00
+
+Otros Impuestos | 0.00
+
+Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Cuotas y Aportaciones de Seguridad Social | 0.00
+
+Aportaciones para Fondos de Vivienda | 0.00
+
+Cuotas para la Seguridad Social | 0.00
+
+Cuotas de Ahorro para el Retiro | 0.00
+
+Otras Cuotas y Aportaciones para la Seguridad Social | 0.00
+
+Accesorios de Cuotas y Aportaciones de Seguridad Social | 0.00
+
+Contribuciones de Mejoras | 0.00
+
+Contribuciones de Mejoras por Obras Públicas | 0.00
+
+Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Derechos | 2,498,409.20
+
+Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes | 0.00
+
+de Dominio Público |
+
+Derechos por Prestación de Servicios | 2,498,409.20
+
+Otros Derechos | 0.00
+
+Accesorios de Derechos | 0.00
+
+Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Productos | 263,378.00
+
+Productos | 263,378.00
+
+Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Aprovechamientos | 0.00
+
+Aprovechamientos | 0.00
+
+Aprovechamientos Patrimoniales | 0.00
+
+Accesorios de Aprovechamientos | 0.00
+
+Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos | 0.00
+
+Otros Ingresos | 0.00
+
+Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | 81,629,184.74
+
+Participaciones | 48,620,152.00
+
+Aportaciones | 31,987,468.00
+
+Convenios | 0.00
+
+Incentivos Derivados de la Colaboración Fiscal | 1,021,564.74
+
+Fondos Distintos de Aportaciones | 0.00
+
+Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones. | 0.00
+
+Transferencias y Asignaciones | 0.00
+
+Subsidios y Subvenciones | 0.00
+
+Pensiones y Jubilaciones | 0.00
 
 Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | 0.00
 

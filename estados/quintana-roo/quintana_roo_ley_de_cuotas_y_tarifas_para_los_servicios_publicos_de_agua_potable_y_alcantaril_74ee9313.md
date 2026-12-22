@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Cuotas y Tarifas para los Servicios Públicos de Agua Potable y Alcantarillado, Tratamiento y Disposición de Aguas Residuales del Estado de Quintana Roo
@@ -428,11 +429,11 @@ Las tarifas de conexión al servicio de agua potable y alcantarillado que deber�
 
 I. Para vivienda social con las siguientes características, para los efectos de esta Ley, se considera lo siguiente:
 
-a) Vivienda Económica: Superficie de construcción de hasta 45 m con las siguientes características: 1 baño, cocina y área de usos múltiples. Para el cálculo de los Derechos de Dotación de Litros por Segundo, de la vivienda económica, donde su avalúo comercial no deberá exceder las 175 veces el valor mensual de la UMA, pagarán 7,985.18 pesos por concepto de derechos de conexión, más el equivalente del 40% que corresponde al 35% de drenaje y 5% de saneamiento de este importe, actualizado mensualmente conforme a lo previsto en lo conducente por el artículo 7 de esta Ley.
+a) Vivienda Económica: Superficie de construcción de hasta 45 m² con las siguientes características: 1 baño, cocina y área de usos múltiples. Para el cálculo de los Derechos de Dotación de Litros por Segundo, de la vivienda económica, donde su avalúo comercial no deberá exceder las 175 veces el valor mensual de la UMA, pagarán 7,985.18 pesos por concepto de derechos de conexión, más el equivalente del 40% que corresponde al 35% de drenaje y 5% de saneamiento de este importe, actualizado mensualmente conforme a lo previsto en lo conducente por el artículo 7 de esta Ley.
 
-b) Vivienda Popular: Superficie de construcción de 45.01 hasta 60 m con las siguientes características: 1 baño, cocina, estancia, comedor, de 1 a 2 recámaras y 1 cajón de estacionamiento. Para el cálculo de los Derechos de Dotación de Litros por Segundo, de la vivienda Popular, donde su avalúo comercial deberá estar en el rango de las 175.01 hasta las 288 veces el valor mensual de la UMA, pagarán 9,933.28 pesos por concepto de derechos de conexión, más el equivalente del 40% que corresponde al 35% de drenaje y 5% de saneamiento de este importe, actualizado mensualmente conforme a lo previsto en lo conducente por el artículo 7 de esta Ley.
+b) Vivienda Popular: Superficie de construcción de 45.01 hasta 60 m² con las siguientes características: 1 baño, cocina, estancia, comedor, de 1 a 2 recámaras y 1 cajón de estacionamiento. Para el cálculo de los Derechos de Dotación de Litros por Segundo, de la vivienda Popular, donde su avalúo comercial deberá estar en el rango de las 175.01 hasta las 288 veces el valor mensual de la UMA, pagarán 9,933.28 pesos por concepto de derechos de conexión, más el equivalente del 40% que corresponde al 35% de drenaje y 5% de saneamiento de este importe, actualizado mensualmente conforme a lo previsto en lo conducente por el artículo 7 de esta Ley.
 
-c) Vivienda Tradicional: Superficie construida de 60.01 hasta 75 m cuentan con 1 y 1/2 baños, cocina, estancia-comedor, de 2 a 3 recámaras, 1 cajón de estacionamiento. Para el cálculo de los Derechos de Dotación de Litros por Segundo, de la vivienda tradicional, donde su avalúo comercial deberá estar en el rango de las 288.01 hasta las 350 veces el valor mensual de la UMА, pagarán 11,493.43 pesos por concepto de derechos de conexión, más el equivalente del 40% que corresponde al 35% de drenaje y 5% de saneamiento de este importe, actualizado mensualmente conforme a lo previsto en lo conducente por el artículo 7 de esta Ley.
+c) Vivienda Tradicional: Superficie construida de 60.01 hasta 75 m² cuentan con 1 y 1/2 baños, cocina, estancia-comedor, de 2 a 3 recámaras, 1 cajón de estacionamiento. Para el cálculo de los Derechos de Dotación de Litros por Segundo, de la vivienda tradicional, donde su avalúo comercial deberá estar en el rango de las 288.01 hasta las 350 veces el valor mensual de la UMА, pagarán 11,493.43 pesos por concepto de derechos de conexión, más el equivalente del 40% que corresponde al 35% de drenaje y 5% de saneamiento de este importe, actualizado mensualmente conforme a lo previsto en lo conducente por el artículo 7 de esta Ley.
 
 Independientemente del pago de los derechos de instalación, los tipos de vivienda señalados en los incisos que anteceden quedarán exentos del pago por el concepto de supervisión normativa para las obras que deban desarrollar, consistente en un 3% sobre el importe de las inversiones para infraestructura hidráulica y sanitaria.
 
@@ -536,11 +537,11 @@ B) Para otros desarrollos con giro comercial, hotelero, industrial o de servicio
 
 Las tarifas base para el cobro de los servicios de agua potable para el uso doméstico, sobre la base del consumo determinado mediante la lectura del medidor, serán las siguientes:
 
-Rango de Consumo. M Cuota Adicional
+Rango de Consumo. M³ Cuota Adicional
 
 Cuota Base
 
-Límite Inferior Límite Superior (Pesos) M(Pesos)
+Límite Inferior Límite Superior (Pesos) M³ (Pesos)
 
 0 10 150.90 0.00
 
@@ -554,11 +555,11 @@ Límite Inferior Límite Superior (Pesos) M(Pesos)
 
 A esta tarifa se le aplicará el siguiente subsidio:
 
-Rango de Consumo. M Cuota Adicional Cuota Base
+Rango de Consumo. M³ Cuota Adicional Cuota Base
 
 Límite Límite
 
-M
+M³
 
 Inferior Superior
 
@@ -574,9 +575,9 @@ Inferior Superior
 
 Que aplicándolo a la tarifa base, se traduce en:
 
-Rango de Consumo. M Cuota Mínima Cuota Adicional
+Rango de Consumo. M³ Cuota Mínima Cuota Adicional
 
-(Pesos) M(Pesos)
+(Pesos) M³ (Pesos)
 
 Límite Inferior Límite Superior
 
@@ -612,9 +613,9 @@ La suma de ambas cuotas es lo que deberá pagar cada usuario.
 
 Las tarifas base para el cobro de los servicios de agua potable para el uso comercial, considerando el consumo determinado de la lectura del medidor serán las siguientes:
 
-Rango de consumo. M Cuota Base Cuota Adicional
+Rango de consumo. M³ Cuota Base Cuota Adicional
 
-Límite Inferior Límite Superior (pesos) M(pesos)
+Límite Inferior Límite Superior (pesos) M³ (pesos)
 
 0 10 153.23 0.00
 
@@ -630,7 +631,7 @@ Límite Inferior Límite Superior (pesos) M(pesos)
 
 Tabla de Subsidio
 
-Rango de consumo. M Cuota Base Cuota adicional
+Rango de consumo. M³ Cuota Base Cuota adicional
 
 Límite Inferior Límite Superior Porcentaje Porcentaje
 
@@ -648,7 +649,7 @@ Límite Inferior Límite Superior Porcentaje Porcentaje
 
 Que aplicándolo a la tarifa base, se traduce en:
 
-Rango de Consumo M Cuota Base Cuota Adicional
+Rango de Consumo M³ Cuota Base Cuota Adicional
 
 Límite Inferior Limite Superior (Pesos) (Pesos)
 
@@ -890,7 +891,7 @@ CUARTO.- Se instruye a la Comisión, a los Organismos Operadores y a las empresa
 
 QUINTO.- La Comisión, los Organismos Operadores y las empresas concesionarias existentes, dentro del término de treinta días naturales contados a partir de la entrada en vigor de la presente Ley, deberán instalar el Comité a que hace referencia el Artículo 33 de la presente Ley.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -920,7 +921,7 @@ DECRETO 210 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFIC
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 UNICO.- Publíquese el presente Decreto en el Periódico Oficial del Estado de Quintana Roo.
 

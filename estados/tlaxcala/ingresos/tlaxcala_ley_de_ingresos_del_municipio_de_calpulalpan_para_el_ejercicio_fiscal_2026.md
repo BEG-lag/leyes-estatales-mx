@@ -3,7 +3,7 @@ title: Ley de Ingresos del Municipio de Calpulalpan, para el ejercicio fiscal 20
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_calpulalpan_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
-articles: 90
+articles: 91
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m08.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
@@ -12,6 +12,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Calpulalpan, para el ejercicio fiscal 2026
@@ -148,7 +149,49 @@ tt) Tasa o tarifa: Al porcentaje que se aplica a la base para determinar el mont
 
 uu) UMA: A la Unidad de Medida y Actualización que se utiliza como unidad
 
-Contribuciones de Mejoras0.00Contribuciones de Mejoras por Obras Públicas0.00Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales AnterioresPendientes de Liquidación o Pago.0.00Derechos6,459,614.00Derechos por el Uso, Goce,Aprovechamiento o Explotación de Bienes de Dominio Público0.00Derechos por Prestación deServicios6,459,614.00Otros Derechos0.00Accesorios de Derechos0.00Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendiente deLiquidación o Pago0.00Productos211,696.00Productos211,696.00Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendiente de Liquidación o Pago0.00Aprovechamientos147,084.00Aprovechamientos147,084.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales AnterioresPendientes de Liquidación o Pago0.00Ingresos por Venta de Bienes,Prestación de Servicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas deSeguridad Social0.00Ingresos por Venta de Bienes yPrestación de Servicios de Empresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros0.00Contribuciones de Mejoras0.00Contribuciones de Mejoras por Obras Públicas0.00Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales AnterioresPendientes de Liquidación o Pago.0.00Derechos6,459,614.00Derechos por el Uso, Goce,Aprovechamiento o Explotación de Bienes de Dominio Público0.00Derechos por Prestación deServicios6,459,614.00Otros Derechos0.00Accesorios de Derechos0.00Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendiente deLiquidación o Pago0.00Productos211,696.00Productos211,696.00Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendiente de Liquidación o Pago0.00Aprovechamientos147,084.00Aprovechamientos147,084.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales AnterioresPendientes de Liquidación o Pago0.00Ingresos por Venta de Bienes,Prestación de Servicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas deSeguridad Social0.00Ingresos por Venta de Bienes yPrestación de Servicios de Empresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros0.00de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales, de las entidades federativas y de la Ciudad de México, así como en las disposiciones jurídicas que emanen de dichas leyes, e
+de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales, de las entidades federativas y de la Ciudad de México, así como en las disposiciones jurídicas que emanen de dichas leyes, e
+
+Contribuciones de Mejoras | 0.00
+
+Contribuciones de Mejoras por Obras Públicas | 0.00
+
+Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago. | 0.00
+
+Derechos | 6,459,614.00
+
+Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes de Dominio Público | 0.00
+
+Derechos por Prestación de Servicios | 6,459,614.00
+
+Otros Derechos | 0.00
+
+Accesorios de Derechos | 0.00
+
+Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendiente de Liquidación o Pago | 0.00
+
+Productos | 211,696.00
+
+Productos | 211,696.00
+
+Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendiente de Liquidación o Pago | 0.00
+
+Aprovechamientos | 147,084.00
+
+Aprovechamientos | 147,084.00
+
+Aprovechamientos Patrimoniales | 0.00
+
+Accesorios de Aprovechamientos | 0.00
+
+Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros | 0.00
 
 vv) Vanos: Abertura en un muro, pared u otra construcción, destinada a una ventana o una puerta.
 
@@ -198,7 +241,49 @@ Otras Cuotas y Aportaciones para la Seguridad Social | 0.00
 
 Accesorios Aportaciones Social | de de | Cuotas y Seguridad | 0.00
 
-Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación EstatalMayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades ParaestatalesEmpresariales Financieras Monetarias con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes yPrestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de losPoderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados dela Colaboración Fiscal y Fondos Distintos de Aportaciones171,304,236.00Participaciones89,958,146.00Aportaciones81,346,090.00Convenios0.00Incentivos Derivados de la Colaboración Fiscal0.00Fondos Distintos deAportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo0.00Ingresos Derivados deFinanciamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación EstatalMayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades ParaestatalesEmpresariales Financieras Monetarias con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes yPrestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de losPoderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados dela Colaboración Fiscal y Fondos Distintos de Aportaciones171,304,236.00Participaciones89,958,146.00Aportaciones81,346,090.00Convenios0.00Incentivos Derivados de la Colaboración Fiscal0.00Fondos Distintos deAportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo0.00Ingresos Derivados deFinanciamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00El monto de recursos adicionales que perciba el Municipio en el ejercicio fiscal de 2026, por concepto de: Ajustes a las participaciones estatales, mayores ingresos transferidos por la federación, por mayores ingresos propios o por eficiencia en la recaudación, se incorporarán automáticamente al monto presupuestado.
+El monto de recursos adicionales que perciba el Municipio en el ejercicio fiscal de 2026, por concepto de: Ajustes a las participaciones estatales, mayores ingresos transferidos por la federación, por mayores ingresos propios o por eficiencia en la recaudación, se incorporarán automáticamente al monto presupuestado.
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos | 0.00
+
+Otros Ingresos | 0.00
+
+Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | 171,304,236.00
+
+Participaciones | 89,958,146.00
+
+Aportaciones | 81,346,090.00
+
+Convenios | 0.00
+
+Incentivos Derivados de la Colaboración Fiscal | 0.00
+
+Fondos Distintos de Aportaciones | 0.00
+
+Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones | 0.00
+
+Transferencias y Asignaciones | 0.00
+
+Subsidios y Subvenciones | 0.00
+
+Pensiones y Jubilaciones | 0.00
+
+Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | 0.00
+
+Ingresos Derivados de Financiamientos | 0.00
+
+Endeudamiento Interno | 0.00
+
+Endeudamiento Externo | 0.00
+
+Financiamiento Interno | 0.00
 
 ###### Artículo 4.
 
@@ -1652,7 +1737,9 @@ b) A 4 años, 9 UMA. Por lote individual, e
 
 c) A 7 años, 10 UMA. Por lote individual.
 
-Artículo. 64. La regularización del servicio de conservación y mantenimiento de lotes en el panteón municipal, se pagaráde acuerdo al número de anualidades pendientes. En ningún caso podrá exceder del equivalente a 30 UMA.
+###### Artículo 64.
+
+La regularización del servicio de conservación y mantenimiento de lotes en el panteón municipal, se pagaráde acuerdo al número de anualidades pendientes. En ningún caso podrá exceder del equivalente a 30 UMA.
 
 ###### Artículo 65.
 

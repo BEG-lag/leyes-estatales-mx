@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingreso del Municipio de Mayapán, Yucatán, para el Ejercicio Fiscal 2026
@@ -132,7 +133,7 @@ ZINC, ASBESTO O TEJA | \$ 1,000.00 | \$ 500.00 | \$ 350.00
 
 CARTÓN O PAJA | \$ 400.00 | \$ 300.00 | \$ 200.00
 
-CONSTRUCCIONES CONSTRUCCIONES CONSTRUCCIONES CONSTRUCCIONES | CONCRETO | Muros de mampostería o block; techos de concreto armado; muebles de baños completos de buena calidad; lambrines de pasta, azulejo, pisos de cerámica, mármol o cantera; puertas y ventanas de madera, herrería o aluminio.
+CONSTRUCCIONES | CONCRETO | Muros de mampostería o block; techos de concreto armado; muebles de baños completos de buena calidad; lambrines de pasta, azulejo, pisos de cerámica, mármol o cantera; puertas y ventanas de madera, herrería o aluminio.
 
 \| HIERRO Y ROLLIZOS | Muros de mampostería o block; techos con vigas de madera o hierro; muebles de baños completos de media calidad; lambrines de pasta, azulejo o cerámico; pisos de cerámica; puertas y ventanas de madera o herrería.
 
@@ -788,7 +789,7 @@ El total de ingresos que el Ayuntamiento de Mayapán, Yucatán, calcula recibir 
 
 Artículo único.- Para poder percibir aprovechamientos vía infracciones por faltas Administrativas el Ayuntamiento deberá contar con los Reglamentos Municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiséis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

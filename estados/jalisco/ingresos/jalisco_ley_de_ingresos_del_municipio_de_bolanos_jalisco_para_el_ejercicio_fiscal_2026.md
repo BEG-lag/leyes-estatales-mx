@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Bolaños, Jalisco para el ejercicio fiscal 2026
@@ -3283,8 +3284,6 @@ J. Transferencias y Asignaciones | - | - | - | - | - | -
 K. Convenios | - | - | - | - | - | -
 
 L. Otros Ingresos de Libre Disposición | - | - | - | - | - | -
-
-\| - | - | | | |
 
 2\. Transferencias Federales Etiquetadas | 34,292,262.15 | 36,006,875.26 | - | - | - | -
 

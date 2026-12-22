@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tuxcueca, Jalisco para el ejercicio fiscal 2026
@@ -1332,19 +1333,19 @@ a) Vecinal: | \$10.94
 
 b) Barrial: | \$15.43
 
-c) Distrital | \$27.56
+\| \$27.56
 
 c) Distrital |
 
-d) Central: | \$14.58
+\| \$14.58
 
 d) Central: |
 
-e) Regional: | \$19.44
+\| \$19.44
 
 e) Regional: |
 
-d) Servicios a la industria y comercio: | \$9.72
+\| \$9.72
 
 d) Servicios a la industria y comercio: |
 
@@ -1530,7 +1531,7 @@ I. Por solicitud de autorizaciones:
 
 a) Del proyecto definitivo de urbanización, por metro cuadrado, según la categoría, que se proponga en el mismo:
 
-A.- Inmuebles de uso habitacional: 1.- Densidad alta: \$2.50 2.- Densidad media: \$3.75 3.- Densidad baja: \$5.00 4.- Densidad mínima: \$6.25 5.- Habitacional Jardín: \$ 10.36 B.- Inmuebles de uso no habitacional: 1.- Comercios y servicios: a) Vecinal: \$ 3.31 b) Barrial: \$ 3.75 c) Distrital \$ 7.06 d) Central: \$ 6.25 c) Regional: \$ 7.50 d) Servicios a la industria y comercio: \$ 2.57 2. Uso turístico: a) Campestre: \$10.36 b) Hotelero densidad alta: \$8.82 c) Hotelero densidad media: \$9.92 d) Hotelero densidad baja: \$15.43 e) Hotelero densidad mínima: \$16.54 3. Industria: \$3.75 4. Granjas y huertos: \$8.70 5.- Equipamiento y otros: \$3.75 c) Del Régimen de condominio sobre la superficie total del predio, por metro cuadrado: \$10.00 II. Por la autorización para urbanizar sobre la superficie total del predio a urbanizar, por metro cuadrado, según su categoría: |
+c) Del Régimen de condominio sobre la superficie total del predio, por metro cuadrado: \$10.00 II. Por la autorización para urbanizar sobre la superficie total del predio a urbanizar, por metro cuadrado, según su categoría: |
 
 A.- Inmuebles de uso habitacional: | |
 

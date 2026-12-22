@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tapalpa, Jalisco para el ejercicio fiscal 2026
@@ -102,8 +103,6 @@ INCISO | RUBRO |
 
 1.5 | IMPUESTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO | \$ -
 
-\| | \$ -
-
 2 | CUOTAS Y APORTACIONES DE SEGURIDAD SOCIAL | \$ -
 
 2.1 | Aportaciones para fondos de vivienda | \$ -
@@ -116,8 +115,6 @@ INCISO | RUBRO |
 
 2.5 | Accesorios de cuotas y aportaciones de Seguridad Social | \$ -
 
-\| | \$ -
-
 3 | CONTRIBUCIONES DE MEJORAS | \$ -
 
 3.1 | CONTRIBUCIÓN DE MEJORAS POR OBRAS PÚBLICAS | \$ -
@@ -127,8 +124,6 @@ INCISO | RUBRO |
 3.1.2 | Contribuciones de mejoras por obras públicas | \$ -
 
 3.2 | CONTRIBUCIONES DE MEJORAS NO COMPRENDIDAS EN LA LEY DE INGRESOS VIGENTE, CAUSADAS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO | \$ -
-
-\| | \$ -
 
 4 | DERECHOS | \$ 14,674,003.32
 
@@ -374,8 +369,6 @@ INCISO | RUBRO |
 
 4.5 | DERECHOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO | \$ -
 
-\| | \$ -
-
 5 | PRODUCTOS | \$ 4,218,113.03
 
 5.1 | PRODUCTOS DE TIPO CORRIENTE | \$ 4,218,113.03
@@ -424,8 +417,6 @@ INCISO | RUBRO |
 
 5.2 | PRODUCTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO | \$ -
 
-\| | \$ -
-
 6 | APROVECHAMIENTOS | \$ 1,130,289.20
 
 6.1 | APROVECHAMIENTOS DE TIPO CORRIENTE | \$ 1,130,289.20
@@ -468,15 +459,11 @@ INCISO | RUBRO |
 
 6.3 | APROVECHAMIENTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO. | \$ -
 
-\| | \$ -
-
 7 | INGRESOS POR VENTAS DE BIENES, PRESTACIÓN DE SERVICIOS Y OTROS INGRESOS | \$ -
 
 7.1 | INGRESOS POR VENTAS DE BIENES Y PRESTACIÓN DE SERVICIOS | \$ -
 
 7.2 | OTROS INGRESOS | \$ -
-
-\| | \$ -
 
 8 | PARTICIPACIONES, APORTACIONES, CONVENIOS, INCENTIVOS DERIVADOS DE LA COLABORACIÓN FISCAL Y FONDOS DISTINTOS DE APORTACIONES | \$ 144,761,638.80
 
@@ -514,8 +501,6 @@ INCISO | RUBRO |
 
 8.5 | FONDOS DISTINTOS DE APORTACIONES | \$ 171,488.93
 
-\| | \$ -
-
 9 | TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y SUBVENCIONES, Y PENSIONES Y JUBILACIONES | \$ -
 
 9.1 | TRANSFERENCIAS Y ASIGNACIONES | \$ -
@@ -533,8 +518,6 @@ INCISO | RUBRO |
 9.2.2.1 | Subvenciones | \$ -
 
 9.3 | PENSIONES Y JUBILACIONES | \$ -
-
-\| | \$ -
 
 10 | INGRESOS DERIVADOS DE FINANCIAMIENTOS | \$ -
 
@@ -681,8 +664,6 @@ Derechos por aprovechamiento de la infraestructura básica: Beneficio de estos d
 Derechos de licencia de construcción: Beneficio de los derechos de licencia de construcción para inmuebles de uso no habitacional, destinados a la industria, comercio y prestación de servicios o uso turístico.
 
 Los incentivos señalados en razón del número de empleos generados se aplicarán según la siguiente tabla:
-
-Condicionantes del Incentivo IMPUESTOS DERECHOS Creación de Nuevos Empleos Predial Transmisiones Patrimoniales Negocios Jurídicos Aprovechamientos de la Infraestructura Licencias de Construcción 100 en adelante 50.00% 50.00% 50.00% 50.00% 25.00% 75 a 99 37.50% 37.50% 37.50% 37.50% 18.75% 50 a 74 25.00% 25.00% 25.00% 25.00% 12.50% 15 a 49 15.00% 15.00% 15.00% 15.00% 10.00% 2 a 14 10.00% 10.00% 10.00% 10.00% 10.00%
 
 Condicionantes del Incentivo | IMPUESTOS | DERECHOS
 
@@ -4006,8 +3987,6 @@ K. Convenios | - | - | - | -
 
 L. Otros Ingresos de Libre Disposición | - | - | - | -
 
-\| | - | - | -
-
 2\. Transferencias Federales Etiquetadas | 23,892,052 | 25,086,654 | 26,340,987 | 27,658,036
 
 A. Aportaciones | 23,892,052 | 25,086,654 | 26,340,987 | 27,658,036
@@ -4020,17 +3999,11 @@ D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilac
 
 E. Otras Transferencias Federales Etiquetadas | - | - | |
 
-\| | - | |
-
 3\. Ingresos Derivados de Financiamientos | - | - | |
 
 A. Ingresos Derivados de Financiamientos | - | - | |
 
-\| | - | |
-
 4\. Total de Ingresos Proyectados | 127,525,842 | 133,098,424 | 139,753,345 | 146,741,012
-
-\| | - | |
 
 Datos Informativos | | - | |
 
@@ -4087,8 +4060,6 @@ C. Fondos Distintos de Aportaciones | - | - | - | - |
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones | - | - | - | - |
 
 E. Otras Transferencias Federales Etiquetadas | - | - | - | - |
-
-\| | | - | |
 
 3\. Ingresos Derivados de Financiamientos | - | - | - | - |
 

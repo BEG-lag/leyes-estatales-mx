@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Jilotlán de los Dolores, Jalisco para el ejercicio fiscal 2026
@@ -852,11 +853,15 @@ g) Por obstaculizar el espacio de un estacionamiento cubierto por estacionómetr
 
 ###### Artículo 33.
 
-A quienes adquieran bienes muebles o inmuebles, contraviniendo lo dispuesto en el artículo 301 de la Ley de Hacienda Municipal en vigor, se les sancionará con una multa, de: | 612.89 a 2877.05
+A quienes adquieran bienes muebles o inmuebles, contraviniendo lo dispuesto en el artículo 301 de la Ley de Hacienda Municipal en vigor, se les sancionará con una multa, de:
+
+612.89 a 2877.05
 
 ###### Artículo 34.
 
-Todas aquellas infracciones por violaciones a esta Ley, demás Leyes y Ordenamientos Municipales, que no se encuentren previstas en los artículos anteriores, serán sancionadas, según la gravedad de la infracción, con una multa, de: | 89.8 a 1098.07
+Todas aquellas infracciones por violaciones a esta Ley, demás Leyes y Ordenamientos Municipales, que no se encuentren previstas en los artículos anteriores, serán sancionadas, según la gravedad de la infracción, con una multa, de:
+
+89.8 a 1098.07
 
 ### TÍTULO TERCERO · CONTRIBUCIONES DE MEJORAS
 
@@ -954,7 +959,9 @@ VI. Arrendamiento de inmuebles de dominio público para anuncios permanentes, po
 
 ###### Artículo 41.
 
-El importe de las rentas o de los ingresos por las concesiones de otros bienes muebles o inmuebles, propiedad del Municipio de dominio público, no especificados en el artículo anterior, será fijado en los contratos respectivos, previo acuerdo del Ayuntamiento y en los términos del artículo 180 de la Ley de Hacienda Municipal. | 21.36 a 45.00
+El importe de las rentas o de los ingresos por las concesiones de otros bienes muebles o inmuebles, propiedad del Municipio de dominio público, no especificados en el artículo anterior, será fijado en los contratos respectivos, previo acuerdo del Ayuntamiento y en los términos del artículo 180 de la Ley de Hacienda Municipal.
+
+21.36 a 45.00
 
 ###### Artículo 42.
 
@@ -1906,7 +1913,7 @@ HUAPALA | \$78.03
 
 ###### Artículo 61.
 
-Derecho por conexión al servicio. |
+Derecho por conexión al servicio.
 
 Cuando los usuarios soliciten la conexión de su predio ya urbanizado con los servicios de agua potable y/o alcantarillado, deberán pagar, aparte de la mano de obra y materiales necesarios para su instalación, las siguientes:
 
@@ -2648,11 +2655,15 @@ g) Por obstaculizar el espacio de un estacionamiento cubierto por estacionómetr
 
 ###### Artículo 76.
 
-A quienes adquieran bienes muebles o inmuebles, contraviniendo lo dispuesto en el artículo 301 de la Ley de Hacienda Municipal en vigor, se les sancionará con una multa, de: | 643.57 a 3032.38
+A quienes adquieran bienes muebles o inmuebles, contraviniendo lo dispuesto en el artículo 301 de la Ley de Hacienda Municipal en vigor, se les sancionará con una multa, de:
+
+643.57 a 3032.38
 
 ###### Artículo 77.
 
-Todas aquellas infracciones por violaciones a esta Ley, demás Leyes y Ordenamientos Municipales, que no se encuentren previstas en los artículos anteriores, serán sancionadas, según la gravedad de la infracción, con una multa, de: | 110.06 a 1152.99
+Todas aquellas infracciones por violaciones a esta Ley, demás Leyes y Ordenamientos Municipales, que no se encuentren previstas en los artículos anteriores, serán sancionadas, según la gravedad de la infracción, con una multa, de:
+
+110.06 a 1152.99
 
 ### TÍTULO QUINTO · PRODUCTOS CAPÍTULO PRIMERO DE LOS PRODUCTOS DE TIPO CORRIENTE SECCION PRIMERA DEL USO, GOCE, APROVECHAMIENTO O EXPLOTACIÓN DE BIENES DE DOMINIO PRIVADO
 
@@ -2672,7 +2683,9 @@ V. Arrendamiento de inmuebles para anuncios permanentes, por metro cuadrado, men
 
 ###### Artículo 79.
 
-El importe de las rentas o de los ingresos por las concesiones de otros bienes muebles o inmuebles, propiedad del Municipio, no especificados en el artículo anterior, será fijado en los contratos respectivos, previo acuerdo del Ayuntamiento y en los términos del artículo 180 de la Ley de Hacienda Municipal. | 21.75 a 45.77
+El importe de las rentas o de los ingresos por las concesiones de otros bienes muebles o inmuebles, propiedad del Municipio, no especificados en el artículo anterior, será fijado en los contratos respectivos, previo acuerdo del Ayuntamiento y en los términos del artículo 180 de la Ley de Hacienda Municipal.
+
+21.75 a 45.77
 
 ###### Artículo 80.
 
@@ -3051,8 +3064,6 @@ C. Fondos Distintos de Aportaciones | - | - | - | - | - | -
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones | - | - | - | - | - | -
 
 E. Otras Transferencias Federales Etiquetadas | - | - | - | - | - | -
-
-\| | - | - | - | - | -
 
 3\. Ingresos Derivados de Financiamientos | - | - | - | - | - | -
 

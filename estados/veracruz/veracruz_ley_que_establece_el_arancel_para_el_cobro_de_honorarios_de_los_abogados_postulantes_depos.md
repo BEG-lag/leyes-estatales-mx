@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley que Establece el Arancel para el cobro de Honorarios de los Abogados Postulantes, Depositarios, Peritos Médicos, Peritos Valuadores, Árbitros, Intérpretes y Traductores

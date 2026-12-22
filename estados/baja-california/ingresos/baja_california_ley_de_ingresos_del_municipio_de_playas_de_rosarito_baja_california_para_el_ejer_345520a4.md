@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Playas de Rosarito, Baja California para el Ejercicio Fiscal del 2026
@@ -624,7 +625,7 @@ Son sujetos de este Impuesto, los propietarios o poseedores de vehículos de mot
 
 El pago de este impuesto se realizará anualmente y se enterará ante las instituciones autorizadas, previo convenio que se celebre con el municipio de Playas de Rosarito, Baja California, al momento en que aquellos realicen el trámite de revalidación de la tarjeta de circulación relativa, conforme a la siguiente:
 
-T A R I F A
+TARIFA
 
 a).- Vehículos de servicio particular 6.00 VECES UNIDAD DE MEDIDA Y ACTUALIZACIÓN VIGENTE
 
@@ -1016,9 +1017,9 @@ g).- Para infraestructura especial, distribución de todo tipo de gas, estacione
 
 h).- Para todo tipo de firmes de concreto y/o asfalto en propiedad privada con uso comercial, industrial o multifamiliar densidad media o alta:
 
-h.1).- Hasta 100 M............. 0.25 VECES POR M²
+h.1).- Hasta 100 M²............. 0.25 VECES POR M²
 
-h.2).- Mayores de 100 M ....... 0.15 VECES POR M²
+h.2).- Mayores de 100 M² ....... 0.15 VECES POR M²
 
 i).- Para asentamiento de
 
@@ -1028,7 +1029,7 @@ i.1).- Para uso habitacional.... 0.10 VECES POR M²
 
 i.2).- Para usos distintos al habitacional............ 0.30 VECES POR M²
 
-j).- Para carteleras de tipo comerciales y/o espectaculares, por metro cuadrado de cimentación..................... 10.00 VECES POR M
+j).- Para carteleras de tipo comerciales y/o espectaculares, por metro cuadrado de cimentación..................... 10.00 VECES POR M²
 
 k).- Obra pública, todo tipo de
 
@@ -2186,17 +2187,17 @@ P).- Por análisis y revisión para la autorización de trabajos de nivelación,
 
 a).- Para volúmenes de hasta 200.00
 
-M.............................. 25.00 VECES
+M³.............................. 25.00 VECES
 
-b).- Para volúmenes de 200.01 M hasta
+b).- Para volúmenes de 200.01 M³ hasta
 
-1,000.00 M..................... 35.00 VECES
+1,000.00 M³..................... 35.00 VECES
 
-c).- Para volúmenes de 1,000.01 M
+c).- Para volúmenes de 1,000.01 M³
 
-hasta 10,000.00 M.............. 55.00 VECES
+hasta 10,000.00 M³.............. 55.00 VECES
 
-d).-Por cada M de volumen que exceda a 10,000.01 M adicionar a la cuota del inciso c)............. 0.0052 VECES/M
+d).-Por cada M³ de volumen que exceda a 10,000.01 M³ adicionar a la cuota del inciso c)............. 0.0052 VECES/M³
 
 2.- Por revisión, análisis de proyecto y licencia de nivelación con cortes menores a 0.30 metros, limpieza y despalme en predios, fuera o dentro del centro de población:
 
@@ -2204,13 +2205,13 @@ a).- Para volúmenes dehasta200.00
 
 M³.............................. 15.00 VECES
 
-b).- Para volúmenes de 200.01 M hasta
+b).- Para volúmenes de 200.01 M³ hasta
 
-1,000.00 M..................... 20.00 VECES
+1,000.00 M³..................... 20.00 VECES
 
-c).- Para volúmenes de 1,000.01 M
+c).- Para volúmenes de 1,000.01 M³
 
-hasta 10,000.00 M.............. 25.00 VECES
+hasta 10,000.00 M³.............. 25.00 VECES
 
 d).- Por cada metro cúbico de volumen que exceda a 10,000.01 M³ adicionar a la cuota del inciso
 
@@ -2232,9 +2233,9 @@ b).- Para volúmenes de 200.01 M³ hasta
 
 1,000.00 M³..................... 15.00 VECES
 
-c).- Para volúmenes de 1,000.01 M
+c).- Para volúmenes de 1,000.01 M³
 
-hasta 10,000.00 M.............. 20.00 VECES
+hasta 10,000.00 M³.............. 20.00 VECES
 
 d).- Para volúmenes mayores de
 
@@ -4012,7 +4013,7 @@ más...................... 0.007 VECES
 
 por cada metro cuadrado excedente de 2,500 M².
 
-2.- En las zonas urbanas donde no exista la totalidad de ejes físicos y puntos de control definidos, a las cuotas anteriores se les incrementará un
+2.- En las zonas urbanas donde no exista la totalidad de ejes físicos y puntos de control definidos, a las cuotas anteriores se les incrementará un 25%.
 
 3.- En las zonas urbanas irregulares o carentes de puntos de control y ejes físicos definitivos, se les incrementará un 50% a las cuotas del punto número 1.
 
@@ -6094,15 +6095,15 @@ I. INFORME PREVENTIVO
 
 A) Recepción, evaluación y resolución del informe preventivo municipal y Manifestación de impacto ambiental sobre obras de urbanización, construcción, ampliación, remodelación, demolición y/o desarrollo de actividades mercantiles o de servicios, no produzcan impactos ambientales negativos significativos al ambiente:
 
-a) Nuevo, 1 - 500 m ..................... 50.00 VECES b) Nuevo, 501 – 1,000 m ..................... 114.75 VECES c) Nuevo, 1,001 – 2,000 m ..................... 128.25 VECES d) Nuevo, 2,001 – 3,000 m ..................... 141.75 VECES e) Nuevo, 3,001 – 4,000 m ..................... 155.25 VECES f) Nuevo, Mayor de 4,001 m ..................... 162.00 VECES
+a) Nuevo, 1 - 500 m² ..................... 50.00 VECES b) Nuevo, 501 – 1,000 m² ..................... 114.75 VECES c) Nuevo, 1,001 – 2,000 m² ..................... 128.25 VECES d) Nuevo, 2,001 – 3,000 m² ..................... 141.75 VECES e) Nuevo, 3,001 – 4,000 m² ..................... 155.25 VECES f) Nuevo, Mayor de 4,001 m² ..................... 162.00 VECES
 
 B) Por recepción y evaluación de informe preventivo para restaurantes con venta de alimentos y bebidas (construcción/operación):
 
-a) Nuevo, 1 - 500 m .................... 56.00 VECES b) Nuevo, 501 – 1,000 m...................... 115.75 VECES c) Nuevo, 1,001 – 2,000 m ..................... 129.25 VECES d) Nuevo, 2,001 – 3,000 m ..................... 142.75 VECES e) Nuevo, 3,001 – 4,000 m ..................... 156.25 VECES f) Nuevo, Mayor de 4,001 m ..................... 163.00 VECES
+a) Nuevo, 1 - 500 m² .................... 56.00 VECES b) Nuevo, 501 – 1,000 m²...................... 115.75 VECES c) Nuevo, 1,001 – 2,000 m² ..................... 129.25 VECES d) Nuevo, 2,001 – 3,000 m² ..................... 142.75 VECES e) Nuevo, 3,001 – 4,000 m² ..................... 156.25 VECES f) Nuevo, Mayor de 4,001 m² ..................... 163.00 VECES
 
 C) Por recepción y evaluación de informe preventivo para jardines sociales o salones de eventos (construcción/operación):
 
-a) Nuevo, 1 - 500 m .................... 56.00 VECES b) Nuevo, 501 – 1,000 m ..................... 117.00 VECES c) Nuevo, 1,001 – 2,000 m ..................... 128.50 VECES d) Nuevo, 2,001 – 3,000 m ..................... 142.75 VECES e) Nuevo, 3,001 – 4,000 m ..................... 156.25 VECES f) Nuevo, Mayor de 4,001 m ..................... 163.00 VECES
+a) Nuevo, 1 - 500 m² .................... 56.00 VECES b) Nuevo, 501 – 1,000 m² ..................... 117.00 VECES c) Nuevo, 1,001 – 2,000 m² ..................... 128.50 VECES d) Nuevo, 2,001 – 3,000 m² ..................... 142.75 VECES e) Nuevo, 3,001 – 4,000 m² ..................... 156.25 VECES f) Nuevo, Mayor de 4,001 m² ..................... 163.00 VECES
 
 D) Por recepción y evaluación de informe preventivo para
 
@@ -6110,33 +6111,33 @@ guarderías, escuelas y centros educativos
 
 (construcción/operación):
 
-a) Nuevo, 1 - 500 m ..................... 52.00 VECES b) Nuevo, 501 – 1,000 m ..................... 112.75 VECES c) Nuevo, 1,001 – 2,000 m ..................... 125.25 VECES d) Nuevo, 2,001 – 3,000 m ..................... 138.75 VECES e) Nuevo, 3,001 – 4,000 m ..................... 154.25 VECES f) Nuevo, Mayor de 4,001 m ..................... 160.00 VECES
+a) Nuevo, 1 - 500 m² ..................... 52.00 VECES b) Nuevo, 501 – 1,000 m² ..................... 112.75 VECES c) Nuevo, 1,001 – 2,000 m² ..................... 125.25 VECES d) Nuevo, 2,001 – 3,000 m² ..................... 138.75 VECES e) Nuevo, 3,001 – 4,000 m² ..................... 154.25 VECES f) Nuevo, Mayor de 4,001 m² ..................... 160.00 VECES
 
 E) Por recepción y evaluación de informe preventivo para hoteles y moteles (construcción/operación):
 
-a) Nuevo, 1 - 500 m ..................... 80.00 VECES b) Nuevo, 501 – 1,000 m ..................... 116.75 VECES c) Nuevo, 1,001 – 2,000 m ..................... 130.25 VECES d) Nuevo, 2,001 – 3,000 m ..................... 143.75 VECES e) Nuevo, 3,001 – 4,000 m ..................... 157.25 VECES f) Nuevo, Mayor de 4,001 m ..................... 164.00 VECES
+a) Nuevo, 1 - 500 m² ..................... 80.00 VECES b) Nuevo, 501 – 1,000 m² ..................... 116.75 VECES c) Nuevo, 1,001 – 2,000 m² ..................... 130.25 VECES d) Nuevo, 2,001 – 3,000 m² ..................... 143.75 VECES e) Nuevo, 3,001 – 4,000 m² ..................... 157.25 VECES f) Nuevo, Mayor de 4,001 m² ..................... 164.00 VECES
 
 F) Por recepción y evaluación de informe preventivo para tiendas abarrotes (construcción/operación):
 
-a) Nuevo, 1 - 500 m .................... 54.00 VECES b) Nuevo, 501 – 1,000 m .................... 75.75 VECES c) Nuevo, 1,001 – 2,000 m .................... 100.25 VECES d) Nuevo, 2,001 – 3,000 m .................... 125.75 VECES e) Nuevo, 3,001 – 4,000 m .................... 135.25 VECES f) Nuevo, Mayor de 4,001 m .................... 142.00 VECES
+a) Nuevo, 1 - 500 m² .................... 54.00 VECES b) Nuevo, 501 – 1,000 m² .................... 75.75 VECES c) Nuevo, 1,001 – 2,000 m² .................... 100.25 VECES d) Nuevo, 2,001 – 3,000 m² .................... 125.75 VECES e) Nuevo, 3,001 – 4,000 m² .................... 135.25 VECES f) Nuevo, Mayor de 4,001 m² .................... 142.00 VECES
 
 G) Por recepción y evaluación de informe preventivo para establecimientos con servicio de venta y consumo de bebidas alcohólicas en envase abierto(construcción/operación):
 
-a) Nuevo, 1 - 500 m ...................... 84.00 VECES b) Nuevo, 501 – 1,000 m ..................... 117.75 VECES c) Nuevo, 1,001 – 2,000 m ..................... 131.25 VECES d) Nuevo, 2,001 – 3,000 m ..................... 144.75 VECES e) Nuevo, 3,001 – 4,000 m ..................... 158.25 VECES f) Nuevo, Mayor de 4,001 m ..................... 165.00 VECES
+a) Nuevo, 1 - 500 m² ...................... 84.00 VECES b) Nuevo, 501 – 1,000 m² ..................... 117.75 VECES c) Nuevo, 1,001 – 2,000 m² ..................... 131.25 VECES d) Nuevo, 2,001 – 3,000 m² ..................... 144.75 VECES e) Nuevo, 3,001 – 4,000 m² ..................... 158.25 VECES f) Nuevo, Mayor de 4,001 m² ..................... 165.00 VECES
 
 H) Por recepción y evaluación de informe preventivo para mercados, tiendas de autoservicio, entre otros (construcción/ operación):
 
-a) Nuevo, 1 - 500 m ...................... 85.00 VECES b) Nuevo, 501 – 1,000 m ...................... 117.75 VECES c) Nuevo, 1,001 – 2,000 m ...................... 131.25 VECES d) Nuevo, 2,001 – 3,000 m......................144.75 VECES e) Nuevo, 3,001 – 4,000 m ...................... 158.25 VECES f) Nuevo, Mayor de 4,001 m.......................165.00 VECES
+a) Nuevo, 1 - 500 m² ...................... 85.00 VECES b) Nuevo, 501 – 1,000 m² ...................... 117.75 VECES c) Nuevo, 1,001 – 2,000 m² ...................... 131.25 VECES d) Nuevo, 2,001 – 3,000 m² ......................144.75 VECES e) Nuevo, 3,001 – 4,000 m² ...................... 158.25 VECES f) Nuevo, Mayor de 4,001 m² .......................165.00 VECES
 
 II. MANIFESTACIÓN DE IMPACTO AMBIENTAL DE GENERADOR DE RESIDUOS
 
 A) Por la recepción, evaluación y resolución de la manifestación de impacto ambiental municipal, modalidad específica, sobre actividades de carácter público o privado destinadas al comercio y la prestación de servicios:
 
-a) Nuevo, Hasta 150 m ............................. 56.00 VECES b) Nuevo, Mayor de 150.01 y hasta 500 m ........... 72.00 VECES c) Nuevo, Mayor de 500.01 y hasta 1,000 m ......... 85.00 VECES d) Nuevo, Mayor de 1,000.01 ........................ 130.00 VECES
+a) Nuevo, Hasta 150 m² ............................. 56.00 VECES b) Nuevo, Mayor de 150.01 y hasta 500 m² ........... 72.00 VECES c) Nuevo, Mayor de 500.01 y hasta 1,000 m² ......... 85.00 VECES d) Nuevo, Mayor de 1,000.01 ........................ 130.00 VECES
 
 B) Por la recepción, evaluación y resolución de la Manifestación de Impacto Ambiental Municipal, modalidad general, sobre actividades con impacto significativo de carácter público o privado destinadas al comercio y la prestación de servicios:
 
-a) Nuevo, Hasta 500 m........................... 140.00 VECES b) Nuevo, Mayor de 500.01 y hasta 1,000 m ....... 160.00 VECES c) Nuevo, Mayor de 1,000.01 m ................... 180.00 VECES
+a) Nuevo, Hasta 500 m²........................... 140.00 VECES b) Nuevo, Mayor de 500.01 y hasta 1,000 m² ....... 160.00 VECES c) Nuevo, Mayor de 1,000.01 m² ................... 180.00 VECES
 
 C) Análisis de prórroga para presentar información adicional en Materia de Impacto Ambiental (por única vez) ....... 13.50 VECES
 

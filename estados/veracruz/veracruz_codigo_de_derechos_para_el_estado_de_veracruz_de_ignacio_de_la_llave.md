@@ -666,7 +666,7 @@ en la cartografía catastral urbana, en escala 1:500, por plano:
 
 X. Por la expedición de cartografía digital escala 1:1,000 en formatos
 
-DXF., DWG. y ARC/INFO., por Km:
+DXF., DWG. y ARC/INFO., por Km²:
 
 a) Cobertura de manzanas: 23.3360 UMA
 
@@ -1458,13 +1458,13 @@ I. Por la recepción, evaluación y autorización de expedientes en materia de i
 
 a) Por conceptos de recepción, evaluación y autorización de la memoria técnica ambiental promovida por particulares:
 
-Uso/Rango (metros cuadrados) 1 a 5,000 m Industrial:
+Uso/Rango (metros cuadrados) 1 a 5,000 m² Industrial:
 
 31.8082 UMA Comercial:
 
 31.8082 UMA Servicios:
 
-15.9041 UMA Uso/Rango (metros cuadrados) Más de 5,001 m
+15.9041 UMA Uso/Rango (metros cuadrados) Más de 5,001 m²
 
 Industrial: 42.4109 UMA
 
@@ -1634,7 +1634,7 @@ Rango/Uso (metros cuadrados)
 
 De 1 a 10,000 m2: 159.0409 UMA
 
-Más de 10,000 a 20,000 m: 212.0546 UMA
+Más de 10,000 a 20,000 m²: 212.0546 UMA
 
 Más de 20,000 m2: 265.0682 UMA
 
@@ -1724,7 +1724,7 @@ Rango (metros cuadrados)
 
 De 1 a 10,000 m2: 95.4246 UMA
 
-Más de 10,000 a 50,000 m: 190.8491 UMA
+Más de 10,000 a 50,000 m²: 190.8491 UMA
 
 Más de 50,000 a 100,000 m2: 233.2600 UMA
 
@@ -1736,7 +1736,7 @@ Rango (metros cuadrados)
 
 De 1 a 10,000 m2: 190.8491 UMA
 
-Más de 10,000 a 50,000 m: 233.2600 UMA
+Más de 10,000 a 50,000 m²: 233.2600 UMA
 
 Más de 50,000 a 100,000 m2: 318.0819 UMA
 
@@ -1924,7 +1924,7 @@ Rango
 
 De 1 a 500 m2: 10.6027 UMA
 
-Más de 500 hasta 1,000 m: 15.9041 UMA
+Más de 500 hasta 1,000 m²: 15.9041 UMA
 
 Más de 1000 hasta 3,000 m2: 21.2055 UMA
 
@@ -1934,7 +1934,7 @@ Más de 5000 a 10,000 m2: 53.0136 UMA
 
 Por cada 10,000 m2: 58.3150 UMA
 
-Para fracciones mayores a 10,000 m en las que fehacientemente se compruebe que el uso que se les otorgará será agrícola o ganadero (productivo) el pago de derechos
+Para fracciones mayores a 10,000 m² en las que fehacientemente se compruebe que el uso que se les otorgará será agrícola o ganadero (productivo) el pago de derechos
 
 corresponderá a: 79.6795 UMA
 
@@ -2006,7 +2006,7 @@ De reubicación de asentamientos humanos: 63.6164 UMA
 
 De espectáculos especializados: 74.2190 UMA
 
-En estos casos, la Secretaría de Protección Civil estará facultada para incrementar el monto hasta por 20 UMA adicionales en cada rubro, cuando la superficie del inmueble sea superior a los 500 m.
+En estos casos, la Secretaría de Protección Civil estará facultada para incrementar el monto hasta por 20 UMA adicionales en cada rubro, cuando la superficie del inmueble sea superior a los 500 m².
 
 IV. Por la expedición del registro de las organizaciones civiles
 
@@ -2072,7 +2072,7 @@ independientemente de las funciones que desempeñe: 10.6027 UMA
 
 Este derecho será acreditable al 100% contra el pago el Impuesto sobre Erogaciones por Remuneraciones al Trabajo Personal.
 
-III. Por la expedición de licencias y validación de planos: 0.0318 UMA por m
+III. Por la expedición de licencias y validación de planos: 0.0318 UMA por m²
 
 IV. Por asignación de perito en materia de construcción: 21.2055 UMA
 
@@ -3728,6 +3728,8 @@ II. Trámite de expedición de cédula de inscripción escolarizado
 
 (incluye credencial de estudiante): 19.3896 UMA
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 III. Trámite de expedición de cédula de inscripción semiescolarizado
 
 (incluye credencial de estudiante): 26.8542 UMA
@@ -3735,6 +3737,8 @@ III. Trámite de expedición de cédula de inscripción semiescolarizado
 IV. Trámite de expedición de cédula de reinscripción escolarizado:
 
 19.3896 UMA
+
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 V. Trámite de expedición de cédula de reinscripción
 
@@ -3807,6 +3811,8 @@ XXI. (REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020) Trámite de expedición de const
 XXII. Trámite de expedición o duplicado de certificado de estudios
 
 completo: 14.9696 UMA
+
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 XXIII. Trámite de expedición o duplicado de certificado de estudios
 
@@ -4104,6 +4110,8 @@ XXIV. Trámite de expedición de constancia de cumplimiento de requisitos
 
 para presentar examen profesional: 14.2029 UMA
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 XXV. Trámite de expedición de historial académico: 2.9589 UMA
 
 *REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
@@ -4250,6 +4258,8 @@ V.
 
 Trámite de expedición de cédula inscripción a distancia: 19.3212 UMA
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 Trámite de expedición de cédula de inscripción escolarizado: 16.6901 UMA
 
 VI.
@@ -4257,6 +4267,8 @@ VI.
 Trámite de expedición de cédula reinscripción escolarizado: 12.1415 UMA
 
 VII.
+
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 VIII. Trámite de expedición de cédula de reinscripción (beca mérito académico): 6.9811 UMA
 
@@ -4574,6 +4586,8 @@ VI. Trámite de expedición de cédula de solicitud para la devolución de
 
 documentos: 0.9705 UMA
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 VII. Trámite de expedición de duplicado de credencial: 1.9529 UMA
 
 *REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
@@ -4646,6 +4660,8 @@ XXI. Trámite de expedición de cédula para curso de preparación para el
 
 ingreso al nivel superior: 15.8480 UMA
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 XXII. Trámite de expedición de cédula para curso de lengua adicional al
 
 español (1 módulo): 15.8480 UMA
@@ -4653,6 +4669,8 @@ español (1 módulo): 15.8480 UMA
 XXIII. Trámite de expedición de constancia de cumplimiento de requisitos para
 
 presentar examen de ubicación (lengua adicional al español): 1.9529 UMA
+
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 XXIV. Trámite de expedición de constancia de cumplimiento de requisitos para UMA
 
@@ -5208,6 +5226,8 @@ Trámite de expedición de diploma: 41.4260 UMA
 
 XIII. Trámite de expedición de título y cédula profesional: 54.0315 UMA
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 XIV. Trámite de expedición de cédula de inscripción: 49.9750 UMA
 
 XV. Trámite de legalización de certificado: 11.4509 UMA
@@ -5280,6 +5300,8 @@ II. Trámite de expedición de cédula de baja temporal: 3.5507 UMA
 
 III. Trámite de expedición de carta de buena conducta: 0.7693 UMA
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 IV. Trámite de expedición de constancia de no inconveniencia: 0.7693 UMA
 
 V. Trámite de expedición de carta de pasante: 2.5447 UMA
@@ -5351,6 +5373,8 @@ XX. Trámite de expedición del duplicado de la constancia de inglés: 1.1836 UM
 XXI. Trámite de expedición del duplicado de la constancia de liberación de
 
 residencia profesional: 1.1836 UMA
+
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 XXII. Trámite de expedición del duplicado de la constancia de liberación de
 
@@ -5502,11 +5526,15 @@ LII. Trámite de expedición de constancia de cumplimiento de requisitos para 11
 
 LIII. Se deroga.
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 LIV. Trámite de expedición de cédula de colegiatura mensual para maestría:
 
 18.9371 UMA LV. Trámite de expedición de constancia de cumplimiento de requisitos para
 
 ingresar al curso de capacitación en sistema NOI: 94.6858 UMA
+
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 LVI. Trámite de expedición de constancia de cumplimiento de requisitos para ingresar al curso de capacitación alineación estándar de competencias:
 
@@ -5662,6 +5690,8 @@ XIII. Trámite de expedición de diploma: 28.0137 UMA
 
 XIV. Trámite de legalización de documentos oficiales: 11.5350 UMA
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 XV. Trámite de expedición de cédula para curso de inglés técnico: 23.8940 UMA
 
 XVI. Trámite de expedición de cédula para curso de inglés principiante I y II: 9.0633 UMA
@@ -5669,6 +5699,8 @@ XVI. Trámite de expedición de cédula para curso de inglés principiante I y I
 XVII. Trámite de expedición de cédula para curso de inglés intermedio I y II: 9.0633 UMA
 
 XVIII. Trámite de expedición de cédula para curso de inglés avanzado I y II: 9.0633 UMA
+
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 XIX. Trámite de expedición de constancia de cumplimiento de requisitos para
 
@@ -5742,6 +5774,8 @@ XXXIII. Trámite de expedición de cédula para curso de verano teórico 5 créd
 
 XXXIV. Trámite de expedición de cédula para curso de verano práctico 6 créditos: 11.5350 UMA
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 XXXV. Trámite de expedición de cédula para curso de verano teórico 8 créditos: 14.0068 UMA
 
 *REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
@@ -5804,6 +5838,8 @@ XLVIII. Trámite de expedición de constancia de cumplimiento de requisitos para
 
 presentar examen global de materia: 4.9561 UMA
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 XLIX. Trámite de expedición de carta de pasante y certificado de estudios
 
 posgrado: 9.8820 UMA
@@ -5811,6 +5847,8 @@ posgrado: 9.8820 UMA
 L. Trámite de expedición de cédula de reinscripción posgrado generación
 
 2010: 24.7099 UMA
+
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 LI. Trámite de expedición de cédula para curso de nivelación a nuevo
 
@@ -6046,6 +6084,8 @@ XXVII. Trámite de expedición de constancia de cumplimiento de requisitos
 
 para ficha de examen de admisión (extemporáneo): 43.1848 UMA
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 XXVIII. Trámite de expedición de constancia de cumplimiento de requisitos
 
 para ficha de examen de admisión (normal): 17.7536 UMA
@@ -6188,6 +6228,8 @@ VII. Trámite de expedición de cédula de baja temporal: 4.3200 UMA
 
 VIII. Trámite de expedición de cédula de baja definitiva: 7.8352 UMA
 
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
+
 IX. Trámite de expedición de cédula para ingresar al curso de regularización: 10.3326 UMA
 
 X. Trámite de expedición del certificado de estudios completo: 8.3800 UMA
@@ -6265,6 +6307,8 @@ XXV. Trámite de reinscripción con beca institucional del 80 por ciento: 2.7696
 XXVI. Trámite de reinscripción extemporánea con beca institucional del 25 por
 
 ciento: 12.8536 UMA
+
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 XXVII. Trámite de reinscripción extemporánea con beca institucional del 50 por
 
@@ -6431,6 +6475,8 @@ Trámite de expedición de cédula para cursar cuatrimestre de TSU: 18.9400 UMA
 IV. Trámite de expedición de constancias: 0.7100 UMA
 
 V. Trámite de expedición de duplicado de documentos: 0.8900 UMA
+
+*REFORMADA, G.O. 17 DE SEPTIEMBRE DE 2020*
 
 VI. Trámite de protocolo de Titulación por TSU: 45.6900 UMA
 
@@ -6734,7 +6780,7 @@ XLIV. Reflector Ciclorama Doble de 2x1000 W, 120 V Marca Colortran Cicloligth
 
 2: 6.3616 UMA
 
-XLV. Reflector Ciclorama Sencillo de 1000 W, 120 V, Mca Colortran Cicloligth 4.2411 UMA
+XLV. Reflector Ciclorama Sencillo de 1000 W, 120 V, Mca Colortran Cicloligth 4.2411 UMA 1:
 
 XLVI. Reflector par Ciclorama de 1000 W, 120 V, Mca Strand IADI: 4.2411 UMA
 
@@ -7386,7 +7432,7 @@ MARTHA LILIA CHÁVEZ GONZÁLEZ DIPUTADA SECRETARIA Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001684 de los diputados Presidente y Secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los treinta y un días del mes de julio del año dos mil trece.
 
-A t e n t a m e n t e “Sufragio Efectivo. No Reelección”
+Atentamente “Sufragio Efectivo. No Reelección”
 
 Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 
@@ -7774,7 +7820,9 @@ DECRETO 830 G.O. 29 DE ENERO DE 2021
 
 QUE DEROGA LA FRACCIÓN I, APARTADO B, DEL ARTÍCULO 153 DEL CÓDIGO FINANCIERO Y ADICIONA UN APARTADO E, AL ARTÍCULO 16 Y DEROGA LOS INCISOS A) Y B) DE LA FRACCIÓN IV, DEL ARTÍCULO 19 DEL CÓDIGO DE DERECHOS AMBOS PARA EL ESTADO DE VERACRUZ DE Reforma IGNACIO DE LA LLAVE número ARTÍCULO PRIMERO: … 16 ARTÍCULO SEGUNDO. Se adiciona un apartado E, al artículo 16 correspondiente a la Secretaría de Finanzas y Planeación; y, se derogan los incisos a) y b) de la fracción IV, del artículo 19, correspondiente a la Secretaría de Medio Ambiente, del Código de Derechos para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
 SEGUNDO. Se faculta a la Secretaría de Finanzas y Planeación para emitir las reglas, criterios y lineamientos para la operación, transferencia, administración y entrega de los Hologramas a los Centros de Verificación Vehicular y Verificentros.
 

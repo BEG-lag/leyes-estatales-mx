@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda para el Municipio de Loreto, Baja California Sur

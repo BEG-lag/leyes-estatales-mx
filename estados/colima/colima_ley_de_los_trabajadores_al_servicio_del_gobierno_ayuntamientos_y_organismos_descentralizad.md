@@ -1592,7 +1592,7 @@ DECRETO 254 | | P.O.11, SUPL.2, 11 MARZO 2023. PRIMERO. - El presente Decreto en
 
 DECRETO 50 | ARTÍCULO ÚNICO.- Se reforma el párrafo primero del artículo 67 de la Ley de los Trabajadores al Servicio del Gobierno, Ayuntamientos y Organismos Descentralizados del Estado de Colima. | P.O. 114, 17 DE DICIEMBRE DE 2024 TRANSITORIO ÚNICO. El presente decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial “El Estado de Colima”.
 
-DECRETO 155 | ARTÍCULO ÚNICO: Se reforma el primer párrafo del Artículo 54 BIS de la Ley de los Trabajadores al Servicio del Gobierno, Ayuntamientos y Organismos Descentralizados del Estado de Colima. | P.O. 82, 30 DE AGOSTO DE 2025. T R A N S I T O R I O ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial “El Estado de Colima”.
+DECRETO 155 | ARTÍCULO ÚNICO: Se reforma el primer párrafo del Artículo 54 BIS de la Ley de los Trabajadores al Servicio del Gobierno, Ayuntamientos y Organismos Descentralizados del Estado de Colima. | P.O. 82, 30 DE AGOSTO DE 2025. TRANSITORIO ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial “El Estado de Colima”.
 
 DECRETO No. 175 | ARTÍCULO SEGUNDO: Se reforma la fracción III, del artículo 14 de la Ley de los Trabajadores al Servicio del Gobierno, Ayuntamientos y Organismos Descentralizados del Estado de Colima. | P.O. 29 DE SEPTIEMBRE DE 2025.
 

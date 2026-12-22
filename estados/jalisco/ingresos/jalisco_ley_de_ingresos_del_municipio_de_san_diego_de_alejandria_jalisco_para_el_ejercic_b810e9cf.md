@@ -13,6 +13,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 2
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de San Diego de Alejandría, Jalisco para el ejercicio fiscal 2026

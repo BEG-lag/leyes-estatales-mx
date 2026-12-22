@@ -9,6 +9,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Cuaxomulco, para el ejercicio fiscal 2026
@@ -193,7 +194,69 @@ Productos | 172,986.06
 
 Productos no Comprendidos en La Ley de Ingresos Vigente, | 0.00
 
-Causados en Ejercicios FiscalesAnteriores Pendientes de Liquidación O PagoAprovechamientos14,936.99Aprovechamientos14,936.99Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en La Ley De Ingresos Vigente, Causados En Ejercicios Fiscales AnterioresPendientes De Liquidación O Pago0.00Ingresos por Venta de Bienes, Prestación deServicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Servicios deInstituciones Públicas de Seguridad Social0.00Ingresos por venta de Bienes yPrestación de Servicios de Empresas Productivas del Estado0.00Ingresos por Venta de Bienes yPrestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros0.00Ingresos por Venta de Bienes yPrestación de Servicios de Entidades Paraestatales Empresariales no Financieras conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación EstatalMayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, yde los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios,Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones46,667,636.98Participaciones31,029,109Aportaciones14,272,307Convenios197,685.98Incentivos Derivados de laColaboración Fiscal1,168,535.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para laEstabilización y el Desarrollo0.00Ingresos Derivados de Financiamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00Causados en Ejercicios FiscalesAnteriores Pendientes de Liquidación O PagoAprovechamientos14,936.99Aprovechamientos14,936.99Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en La Ley De Ingresos Vigente, Causados En Ejercicios Fiscales AnterioresPendientes De Liquidación O Pago0.00Ingresos por Venta de Bienes, Prestación deServicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Servicios deInstituciones Públicas de Seguridad Social0.00Ingresos por venta de Bienes yPrestación de Servicios de Empresas Productivas del Estado0.00Ingresos por Venta de Bienes yPrestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros0.00Ingresos por Venta de Bienes yPrestación de Servicios de Entidades Paraestatales Empresariales no Financieras conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación EstatalMayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, yde los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios,Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones46,667,636.98Participaciones31,029,109Aportaciones14,272,307Convenios197,685.98Incentivos Derivados de laColaboración Fiscal1,168,535.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para laEstabilización y el Desarrollo0.00Ingresos Derivados de Financiamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00Los recursos adicionales que perciba el Municipio en el trascurso del ejercicio fiscal vigente, por concepto de: ajustes a las participaciones estatales; a mayores ingresos transferidos por la federación; por mayores ingresos locales por eficiencia en la recaudación; se incorporarán automáticamente a los conceptos y montos estimados a que se refiere el primer párrafo de este artículo.
+Los recursos adicionales que perciba el Municipio en el trascurso del ejercicio fiscal vigente, por concepto de: ajustes a las participaciones estatales; a mayores ingresos transferidos por la federación; por mayores ingresos locales por eficiencia en la recaudación; se incorporarán automáticamente a los conceptos y montos estimados a que se refiere el primer párrafo de este artículo.
+
+Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación O Pago |
+
+Aprovechamientos | 14,936.99
+
+Aprovechamientos | 14,936.99
+
+Aprovechamientos Patrimoniales | 0.00
+
+Accesorios de Aprovechamientos | 0.00
+
+Aprovechamientos no Comprendidos en La Ley De Ingresos Vigente, Causados En Ejercicios Fiscales Anteriores Pendientes De Liquidación O Pago | 0.00
+
+Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social | 0.00
+
+Ingresos por venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales no Financieras con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos | 0.00
+
+Otros Ingresos | 0.00
+
+Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | 46,667,636.98
+
+Participaciones | 31,029,109
+
+Aportaciones | 14,272,307
+
+Convenios | 197,685.98
+
+Incentivos Derivados de la Colaboración Fiscal | 1,168,535.00
+
+Fondos Distintos de Aportaciones | 0.00
+
+Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones | 0.00
+
+Transferencias y Asignaciones | 0.00
+
+Subsidios y Subvenciones | 0.00
+
+Pensiones y Jubilaciones | 0.00
+
+Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | 0.00
+
+Ingresos Derivados de Financiamientos | 0.00
+
+Endeudamiento Interno | 0.00
+
+Endeudamiento Externo | 0.00
+
+Financiamiento Interno | 0.00
 
 ###### Artículo 3.
 

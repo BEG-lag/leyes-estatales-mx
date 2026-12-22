@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Chicxulub Pueblo, Yucatán, para el Ejercicio Fiscal 2026
@@ -215,8 +216,6 @@ SECCION | AREA | MANZANA | \$ POR M2
 \| ZONA RESIDENCIAL | 15, 16, 17, 18, 19, 20, 26, 36, 55, BASPUL, BOSQUES DE CHICXULUB, FRACCIONAMIENTOS PRIVADOS, FRACCIONAMIENTOS RESIDENCIALES, FRACCIONAMIENTOS DE LUJO | \$ | 1,653.00
 
 \| PERIFERIA | RESTO DE SECCION | \$ | 345.00
-
-\| | | \$ |
 
 \| CENTRO | 1, 11 | \$ | 740.00
 
@@ -1098,7 +1097,7 @@ Son ingresos extraordinarios los empréstitos, los subsidios o aquellos que el M
 
 Artículo único.- Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiséis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

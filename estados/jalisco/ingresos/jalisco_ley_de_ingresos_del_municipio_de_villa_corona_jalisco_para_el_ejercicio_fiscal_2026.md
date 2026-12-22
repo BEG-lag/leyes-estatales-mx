@@ -4,7 +4,7 @@ slug: jalisco_ley_de_ingresos_del_municipio_de_villa_corona_jalisco_para_el_ejer
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2025-12-25'
-articles: 116
+articles: 117
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20Villa%20Corona,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-300126.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
@@ -13,6 +13,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Villa Corona, Jalisco para el ejercicio fiscal 2026
@@ -1905,8 +1906,6 @@ La aportación que se convenga para servicios públicos municipales al regulariz
 
 XII. Por el peritaje, dictamen e inspección de la dependencia municipal de obras públicas de carácter extraordinario, con excepción de las urbanizaciones de objetivo social o de interés social, de: \$316.00
 
-\-
-
 XIII. Los propietarios de predios intraurbanos o predios rústicos vecinos a una zona urbanizada, que cuenten con su plan parcial de desarrollo urbano, con superficie no mayor a diez mil metros cuadrados, conforme a lo dispuesto por el capítulo sexto, del título noveno y el artículo 266, del Código Urbano para el Estado de Jalisco, que aprovechen la infraestructura básica existente, pagarán los derechos por cada metro cuadrado, de acuerdo con las siguientes:
 
 TARIFAS
@@ -2279,7 +2278,9 @@ Para el caso de los usuarios de uso distinto al Habitacional, en donde el agua p
 
 Cuando el usuario rebase por 6 meses consecutivos el volumen autorizado, se le cobrará el excedente del que esté haciendo uso, basando el cálculo de la demanda adicional en litros por segundo, por el costo señalado en el párrafo anterior.
 
-Art 71 Bis. Por cuota de infraestructura de agua potable y saneamiento por la incorporación o conexión de predios ya urbanizados, que por primera vez de mande los servicios, pagara por única vez, una contribución especial por cada litro por segunda demandada, requerido por cada unidad de consumo, de acuerdo con
+###### Artículo 71 Bis.
+
+Por cuota de infraestructura de agua potable y saneamiento por la incorporación o conexión de predios ya urbanizados, que por primera vez de mande los servicios, pagara por única vez, una contribución especial por cada litro por segunda demandada, requerido por cada unidad de consumo, de acuerdo con
 
 las siguientes características:
 
@@ -3961,8 +3962,6 @@ K. Convenios | - | - | - | - | - | -
 
 L. Otros Ingresos de Libre Disposición | - | - | - | - | - | -
 
-\| - | - | - | - | - | -
-
 2\. Transferencias Federales Etiquetadas | - | - | - | - | - | -
 
 A. Aportaciones | - | - | - | - | - | -
@@ -3974,8 +3973,6 @@ C. Fondos Distintos de Aportaciones | - | - | - | - | - | -
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones | - | - | - | - | - | -
 
 E. Otras Transferencias Federales Etiquetadas | - | - | - | - | - | -
-
-\| - | - | - | - | - | -
 
 3\. Ingresos Derivados de Financiamientos | - | - | - | - | - | -
 

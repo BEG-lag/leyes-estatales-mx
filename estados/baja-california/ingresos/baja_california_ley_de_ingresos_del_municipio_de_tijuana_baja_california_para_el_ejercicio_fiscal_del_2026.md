@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tijuana, Baja California, para el Ejercicio Fiscal del 2026
@@ -296,7 +297,7 @@ El pago del impuesto predial, tendrá una exención de un 3% (tres por ciento) a
 
 Este Impuesto se calculará aplicando la tarifa que a continuación se establece, sobre la base gravable que se determine de acuerdo a la Ley de Hacienda Municipal del Estado de Baja California:
 
-T A R I F A
+TARIFA
 
 (unidades de medida y actualización UMA)
 
@@ -728,7 +729,7 @@ h).-Servicio ordinario en "Campaña" (registro automatizado o digitalizado). El 
 
 (Dos campañas por año). .............. 1.00 VECES
 
-i).-Copia certificada estatal o interestatal en "Campaña". (Debiéndose adicionar los derechos correspondientes a la Dirección del Registro Civil de Gobierno del Estado de B.C. de acuerdo a su Ley de Ingresos vigente). El costo de copias certificadas en "Campaña" será: 50% (cincuenta por ciento) del costo autorizado por la Ley de Ingresos vigente. En las copias estatales o interestatales el 50% (cincuenta por ciento) de descuento se aplicará únicamente en el importe que le corresponde al Ayuntamiento de Tijuana.
+i).-Copia certificada estatal o interestatal en "Campaña". (Debiéndose adicionar los derechos correspondientes a la Dirección del Registro Civil de Gobierno del Estado de B.C. de acuerdo a su Ley de Ingresos vigente). El costo de copias certificadas 1.00 VECES en "Campaña" será: 50% (cincuenta por ciento) del costo autorizado por la Ley de Ingresos vigente. En las copias estatales o interestatales el 50% (cincuenta por ciento) de descuento se aplicará únicamente en el importe que le corresponde al Ayuntamiento de Tijuana.
 
 C).-Búsqueda de datos para expedición de copia certificada:
 
@@ -1063,6 +1064,8 @@ A).- Autorización respecto a cierre temporal........ 6.50 VECES
 B).- Autorización respecto a aviso de no inconveniente de intención de ceder los
 
 derechos de permiso. . . . . . . . . . 19.50 VECES
+
+13.00 VECES
 
 VII.-Derechos por revalidación anual de permisos:
 
@@ -1504,11 +1507,11 @@ Los titulares de los certificados anteriores deberán pagar en forma anual este 
 
 UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA) VIGENTE
 
-a).-De 0 a 1.80 m (por cada M) .............. 55.19 VECES
+a).-De 0 a 1.80 m² (por cada M²) .............. 55.19 VECES
 
-b).-De 1.81 a 2.2 m (por cada M) ............ 58.19 VECES
+b).-De 1.81 a 2.2 m² (por cada M²) ............ 58.19 VECES
 
-c).-De 2.21 m en adelante (por cada M) ........ 61.00 VECES
+c).-De 2.21 m² en adelante (por cada M²) ........ 61.00 VECES
 
 Además de los requisitos que establezca la Presidencia Municipal, para la expedición de certificados sobre ocupación parcial de espacio de vía pública, los solicitantes deberán cumplir con los siguientes:
 
@@ -2104,7 +2107,7 @@ K).-Banquetas, con superficies mayores de
 
 10.00 M². ...................... 14.30 VECES
 
-L).-Firmes y/o arroyos de concreto, asfalto u otro material para uso comercial, industrial, servicios o conjuntos condominales por M.
+L).-Firmes y/o arroyos de concreto, asfalto u otro material para uso comercial, industrial, servicios o conjuntos condominales por M².
 
 a).- Hasta 100.00 M², por metro
 
@@ -2150,19 +2153,19 @@ c).-Comercial y/o de servicio:
 
 200.00 M² ................ 19.50 VECES
 
-2.-Con superficie de 200.01 M
+2.-Con superficie de 200.01 M²
 
-hasta 500.00 M. ......... 26.00 VECES
+hasta 500.00 M². ......... 26.00 VECES
 
-3.-Mayores a 500.00 M ... 45.50 VECES
+3.-Mayores a 500.00 M² ... 45.50 VECES
 
 d).-Industrial:
 
 1.-Con superficie de hasta
 
-1,000.00 M .............. 45.50 VECES
+1,000.00 M² .............. 45.50 VECES
 
-2.-Mayores a 1,000.00 M . 78.00 VECES
+2.-Mayores a 1,000.00 M² . 78.00 VECES
 
 e).-Usos especiales:
 
@@ -2190,21 +2193,21 @@ b).-Comercial y/o de servicio:
 
 1.-Con superficie de hasta 200
 
-M ................... 19.50 VECES
+M² ................... 19.50 VECES
 
-2.-Con superficie de 200.01 M
+2.-Con superficie de 200.01 M²
 
-hasta 500.00 M ....... 26.00 VECES
+hasta 500.00 M² ....... 26.00 VECES
 
-3.-Mayores a 500.00 M ... 45.50 VECES
+3.-Mayores a 500.00 M² ... 45.50 VECES
 
 c).-Industrial:
 
 1.-Con superficie de hasta
 
-1,000.00 M .......... 45.50 VECES
+1,000.00 M² .......... 45.50 VECES
 
-2.-Mayores a 1,000.00 M .. 78.00 VECES
+2.-Mayores a 1,000.00 M² .. 78.00 VECES
 
 d).-Usos especiales:
 
@@ -2212,7 +2215,7 @@ Distribución de gas butano,
 
 estaciones de servicio y estaciones de carburación se cobrará por unidad (no incluye estudios especializados, ni prueba de resistencia de
 
-C).-Dictamen técnico ocular sobre el estado físico aparente de bardas y muros de contención, por cada 50.00 metros
+78.00 VECES C).-Dictamen técnico ocular sobre el estado físico aparente de bardas y muros de contención, por cada 50.00 metros
 
 lineales o fracción. ................ 6.50 VECES
 
@@ -2620,7 +2623,7 @@ Los derechos señalados en los incisos I) y J), se causarán con independencia d
 
 XV BIS-. Por la revisión de expediente y, en su caso autorización de transferencia de derechos de desarrollo por densificación y/o intensificación, con o sin cambio de uso de suelo, se cobrará previo a la expedición de la licencia de construcción, por metro cuadrado de construcción excedente de superficie habitable y/o rentable, conforme a lo siguiente:
 
-Para el uso habitacional, la superficie de construcción excedente, es el promedio de la superficie de las viviendas por el número de unidades que se incrementan respecto a la densidad indicada en el Reglamento de Zonificación y Usos del Suelo del Centro de Población Tijuana, y en apego a los Planes y Programas de Desarrollo Urbano del municipio de Tijuana; y para el uso comercial, de servicios e industrial, la superficie de construcción excedente, es la diferencia entre la superficie rentable de construcción que se solicita y la superficie que le corresponda de acuerdo con el coeficiente de utilización del suelo, indicado en el Reglamento de Zonificación y Usos del Suelo del Centro de Población Tijuana, y en apego a los Planes y Programas de Desarrollo Urbano del municipio de Tijuana; para todos los usos antes señalados el valor del metro cuadrado m de construcción excedente, será el que corresponda a la zona homogénea donde se encuentra el predio, de acuerdo a la Tabla de Valores Catastrales Unitarios para el Municipio de Tijuana, Baja California. La superficie habitable es la indicada en el Reglamento de la Ley de Edificaciones para el Municipio de Tijuana B.C. y la superficie rentable es la superficie de construcción destinada a las actividades de comercio, servicios e industria, sin considerar circulaciones y estacionamiento cubiertos.
+Para el uso habitacional, la superficie de construcción excedente, es el promedio de la superficie de las viviendas por el número de unidades que se incrementan respecto a la densidad indicada en el Reglamento de Zonificación y Usos del Suelo del Centro de Población Tijuana, y en apego a los Planes y Programas de Desarrollo Urbano del municipio de Tijuana; y para el uso comercial, de servicios e industrial, la superficie de construcción excedente, es la diferencia entre la superficie rentable de construcción que se solicita y la superficie que le corresponda de acuerdo con el coeficiente de utilización del suelo, indicado en el Reglamento de Zonificación y Usos del Suelo del Centro de Población Tijuana, y en apego a los Planes y Programas de Desarrollo Urbano del municipio de Tijuana; para todos los usos antes señalados el valor del metro cuadrado m² de construcción excedente, será el que corresponda a la zona homogénea donde se encuentra el predio, de acuerdo a la Tabla de Valores Catastrales Unitarios para el Municipio de Tijuana, Baja California. La superficie habitable es la indicada en el Reglamento de la Ley de Edificaciones para el Municipio de Tijuana B.C. y la superficie rentable es la superficie de construcción destinada a las actividades de comercio, servicios e industria, sin considerar circulaciones y estacionamiento cubiertos.
 
 A.-Por densidad e intensidad superior a la señalada en el Reglamento de Zonificación y Usos del Suelo del Centro de Población Tijuana, y en apego a los Planes y Programas de Desarrollo Urbano del municipio de Tijuana, y sus reglamentos vigentes, cuando el predio se encuentre dentro de polígonos de densificación, se aplicarán los siguientes porcentajes:
 
@@ -2637,6 +2640,8 @@ A).-Por análisis de anteproyecto de fraccionamientos sociales progresivos, seg�
 a).-Predios ubicados dentro del centro de población:
 
 1).-Con superficie de hasta 5 Has.
+
+........................... 50.95 VECES
 
 2).-Por cada Ha. o fracción
 
@@ -2782,6 +2787,8 @@ excedente. . . . . . . . . 7.15 VECES
 
 b).- Para Fraccionamientos tipo habitacional, industrial, etc. Excepto tipo campestre 1).- Con superficie de hasta 5 Has.
 
+. . . . . . . . 63.00 VECES
+
 2).- Por cada Ha. o fracción
 
 excedente. . . . . . . . . . 9.50 VECES
@@ -2885,6 +2892,8 @@ solicite. . . . . . . . . . . . . . 78.65 VECES
 31.46 VECES
 
 L).-Por análisis de factibilidad para relotificación, subdivisión y/o fusión. .
+
+. . . . . . . . . . . . . 6.29 VECES
 
 M).-Por realización de inspección y elaboración de Dictamen Técnico, se deberá cubrir previo al inicio del trámite:
 
@@ -3096,6 +3105,8 @@ a).-Por Km o fracción de línea de energía
 
 subterránea o aérea 15.73 VECES
 
+0.16 VECES
+
 c).-Por registro. . . . . . . . . . 1.57 VECES
 
 d).-Por Km o fracción de línea de fibra óptica de telefonía subterránea o
@@ -3223,6 +3234,8 @@ a).-Vialidades con longitud de hasta
 . . . 143.00 VECES
 
 d).-Vialidades con longitudes mayores de 10,000.00 metros lineales de longitud.
+
+. . . . . 250.25 VECES
 
 C).-Por análisis y emisión de factibilidad de opinión técnica de estructura vial en predios de desarrollos habitacionales y parques industriales, incluye definición de sección de derecho de vía en base a los volúmenes de tráfico que deberá absorber la vialidad, la definición de los lineamientos viales en los cruces e intersecciones con otras vialidades existentes o propuestas, etc.; se pagará de acuerdo con la superficie del predio, previo al inicio del trámite:
 
@@ -3588,7 +3601,7 @@ de superficie ...................... 5.36 VECES
 
 B).-Despachos de profesionistas y oficinas
 
-administrativas hasta 100 M. ....... 14.30 VECES
+administrativas hasta 100 M². ....... 14.30 VECES
 
 C).- Expendios, abarrotes, talleres de servicio, llanteras, loncherías, panaderías, tortillería, lavanderías, laboratorios, ópticas, ferreterías,
 
@@ -3698,11 +3711,11 @@ de superficie 1.34 VECES
 
 B).-Despachos de profesionistas y oficinas
 
-administrativas. Hasta 100.00 M . 3.58 VECES
+administrativas. Hasta 100.00 M² . 3.58 VECES
 
 C).-Expendios, abarrotes, talleres de servicio, llanteras, loncherías, panaderías, tortillería, lavanderías, laboratorios, ópticas, ferreterías, refaccionarias, tiendas de ropa, misceláneas, farmacias, estéticas, papelería, librería, vidriera, florería, casas de cambio, venta de agua purificada (llenado de garrafón), casetas telefónicas, consultorios médicos, venta de alimentos preparados, cerrajerías, agencias de viajes, café internet, cafetería, curiosidades o artesanías, dulcerías, equipo de comunicación, frutería, fumigadoras, gimnasio, imprenta, joyería, granero, veterinaria, renta de autos, tiendas de segunda, videos, venta de celulares, zapaterías, auto lavado, mueblerías, despachos de profesionistas y oficinas
 
-administrativas, mayores a 100.00 M . 4.47 VECES
+administrativas, mayores a 100.00 M² . 4.47 VECES
 
 D).-Billares, restaurante, mercado, supermercado, bodegas de distribución, salón para eventos temporales, hospital,
 
@@ -3908,9 +3921,9 @@ cara de anuncio. ............. 9.75 VECES
 
 anuncio ...................... 26.00 VECES
 
-3).-Los mayores de 10.00 M, costo por
+3).-Los mayores de 10.00 M², costo por
 
-M o fracción excedente ...... 7.80 VECES
+M² o fracción excedente ...... 7.80 VECES
 
 i).-Anuncio de evento (manta, cartel y pendones) con información laica, cultural, deportivo, económico, educativo, que beneficie a la comunidad en su desarrollo social, que no implique erogación económica alguna para los habitantes del municipio o con información gubernamental de la federación,
 
@@ -5348,7 +5361,7 @@ G).-Certificación de empresas dedicadas a
 
 instalaciones de sistemas de alarma ....... 52.00 VECES
 
-H).-Certificación de empresas de instalación de sistemas contra incendio ...
+52.00 VECES H).-Certificación de empresas de instalación de sistemas contra incendio ...
 
 I).-Certificación de empresas de capacitación a personas morales o físicas en el área de formación de brigadas de primeros auxilios, uso y manejo de extintores, uso y manejo de mangueras, materiales peligrosos, sistemas administrativos de emergencia,
 
@@ -5386,7 +5399,7 @@ instalaciones ............................. 52.00 VECES
 
 IX.-Servicios especiales:
 
-A).- Cálculo de ocupación para cupo máximo.
+32.50 VECES A).- Cálculo de ocupación para cupo máximo.
 
 B).- Simulacros a petición de parte:
 
@@ -5946,6 +5959,8 @@ graves señaladas en actas de inspección. 15.00 VECES
 
 XI).- Extensión de 30 días hábiles al plazo concedido para la atención de acciones correctivas en proceso de ejecución, señaladas en actas de inspección. ..... . . . . . . . . 30.00 VECES
 
+A).- Menor de 150 M² de superficie….................. . . . . . . . 20.00 VECES B).- De 151 a 300 M² de superficie…................. . . . . . . . . 30.00 VECES C).- De 301 a 500 M² de superficie…................... . . . . . . . 50.00 VECES D).- Mayor de 500 M² de superficie….................. . . . . . . . . 70.00 VECES
+
 A).- Comercio en pequeño, de hasta
 
 59.00 M² de superficie…............... 26.00 VECES
@@ -6386,19 +6401,19 @@ antecedentes administrativos . . . . . . . 2.93 VECES
 
 Cualquier solicitud de compra, permuta u otro medio que tenga como consecuencia el procedimiento de desincorporación de un bien inmueble propiedad del H. Ayuntamiento, deberá estar integrado por la solicitud y el pago de los derechos para iniciar dicho procedimiento. El cual tendrá un costo de:
 
-A).-De 1 m a 500 m ......................... 32.50 VECES
+A).-De 1 m² a 500 m² ......................... 32.50 VECES
 
-B).-De 501 m a 1,499 m ..................... 65.00 VECES
+B).-De 501 m² a 1,499 m² ..................... 65.00 VECES
 
-C).-De 1,500 m a 2,999 m ................... 97.50 VECES
+C).-De 1,500 m² a 2,999 m² ................... 97.50 VECES
 
-D).-De 3,000 m a 4,999 m ................... 130.00 VECES
+D).-De 3,000 m² a 4,999 m² ................... 130.00 VECES
 
-E).-De 5,000 m a 9,999 m ................... 195.00 VECES
+E).-De 5,000 m² a 9,999 m² ................... 195.00 VECES
 
-F).-De 10,000 m a 19,999 m ................. 260.00 VECES
+F).-De 10,000 m² a 19,999 m² ................. 260.00 VECES
 
-G).-De 20,000 m a 100,000 m ................ 325.00 VECES
+G).-De 20,000 m² a 100,000 m² ................ 325.00 VECES
 
 ### TÍTULO CUARTO · INGRESOS POR VENTA DE BIENES, PRESTACIÓN DE SERVICIOS Y OTROS INGRESOS
 
@@ -6574,9 +6589,7 @@ día ................................. 4.29 VECES
 
 4).-Puesto para venta semifijo por mes 29.08 VECES
 
-36.00 VECES 7).-Uso de salón de usos múltiples por mes
-
-8).-Uso de salón de usos múltiples por hora 9).-Evento en Pista de Atletismo a centros
+36.00 VECES 7).-Uso de salón de usos múltiples por mes 85.87 VECES 8).-Uso de salón de usos múltiples por hora 2.15 VECES 9).-Evento en Pista de Atletismo a centros
 
 educativos .......................... EXENTO
 
@@ -6626,9 +6639,7 @@ deportivos ......................... 6.90 VECES
 
 .................................... 36.00 VECES
 
-22).-Campo softbol por hora diurno
-
-23).-Campo softbol por hora nocturno 24).-Campo softbol por evento con fines de lucro
+22).-Campo softbol por hora diurno 2.90 VECES 23).-Campo softbol por hora nocturno 3.86 VECES 24).-Campo softbol por evento con fines de lucro
 
 .................................... 46.80 VECES
 
@@ -6706,7 +6717,7 @@ participante ........................ 0.23 VECES
 
 evento ............................. 4.14 VECES
 
-6).-Inscripción de clase por alumno 0.69 VECES 7).-Artes marciales adulto por sesión 0.35 VECES 8).-Artes marciales niño por sesión .
+0.35 VECES 6).-Inscripción de clase por alumno 0.69 VECES 7).-Artes marciales adulto por sesión 0.35 VECES 8).-Artes marciales niño por sesión .
 
 0.40 VECES 10).-Clase de disciplina por sesión 0.28 VECES 11).-Natación curso 4 sesiones infantil 1.73 VECES 12).-Natación curso 6 sesiones infantil 2.42 VECES 13).-Natación curso 8 sesiones infantil 4.14 VECES 14).-Natación cursos 12 sesiones infantil.
 
@@ -6718,9 +6729,15 @@ evento ............................. 4.14 VECES
 
 frecuente ........................... 2.77 VECES
 
-3).-Espacio publicitario interno por M mensual
+3).-Espacio publicitario interno por M² mensual
 
-4).-Espacio publicitario externo por M mensual d).- Resarcimiento:
+.................................... 2.86 VECES
+
+4).-Espacio publicitario externo por M² mensual
+
+.................................... 4.29 VECES
+
+d).- Resarcimiento:
 
 1).- Incidentes que comprometan su salubridad de la alberca. . . . . . . . . . . . . . . . . . . 22.09 VECES
 
@@ -6794,11 +6811,7 @@ de lucro ............................ 36.00 VECES
 
 de lucro ............................ 7.14 VECES
 
-28).-Cancha de tenis por hora diurno 0.70 VECES 29).-Cancha de tenis por hora nocturno
-
-30).-Cancha de frontenis por hora diurno
-
-31).-Cancha de frontenis por hora nocturno 32).-Cancha de voleibol por hora. ..
+28).-Cancha de tenis por hora diurno 0.70 VECES 29).-Cancha de tenis por hora nocturno 0.82 VECES 30).-Cancha de frontenis por hora diurno 0.14 VECES 31).-Cancha de frontenis por hora nocturno 0.21 VECES 32).-Cancha de voleibol por hora. ..
 
 0.69 VECES 33).-Cancha de voleibol con duela por hora 4.14 VECES 34).-Cancha de voleibol playero por hora 0.69 VECES 35).-Alberca nado libre una hora niños 0.21 VECES 36).-Alberca nado libre una hora adultos 0.35 VECES 37).-Carril de alberca exclusivo sesión por hora
 
@@ -6836,9 +6849,9 @@ multifuncional ..................... 2.07 VECES
 
 29.08 VECES 48).-Renta mensual local tipo 3. ...
 
-49).-Renta mensual de cafetería 3 ..
+42.93 VECES 49).-Renta mensual de cafetería 3 ..
 
-50).-Evento por día sin fines de lucro de
+114.95 VECES 50).-Evento por día sin fines de lucro de
 
 gimnasio multifuncional ............ 25.42 VECES
 
@@ -6864,9 +6877,7 @@ evento. ............................ 4.14 VECES
 
 0.69 VECES 5).-Clase de disciplina diversa. ...
 
-0.28 VECES 6).-Natación mensual 4 sesiones infantil 1.73 VECES 7).-Natación mensual 6 sesiones infantil 2.42 VECES 8).-Natación mensual 8 sesiones infantil 3.45 VECES 9).-Natación mensual 12 sesiones infantil
-
-10).-Natación mensual 4 sesiones adulto 11).-Natación mensual 6 sesiones adulto 2.70 VECES 12).-Natación mensual 8 sesiones adulto 4.14 VECES 13).-Natación mensual 12 sesiones adulto 5.46 VECES 14).-Natación mensual 20 sesiones masters 6.90 VECES c).-Bienes o servicios:
+0.28 VECES 6).-Natación mensual 4 sesiones infantil 1.73 VECES 7).-Natación mensual 6 sesiones infantil 2.42 VECES 8).-Natación mensual 8 sesiones infantil 3.45 VECES 9).-Natación mensual 12 sesiones infantil 4.84 VECES 10).-Natación mensual 4 sesiones adulto 2.07 VECES 11).-Natación mensual 6 sesiones adulto 2.70 VECES 12).-Natación mensual 8 sesiones adulto 4.14 VECES 13).-Natación mensual 12 sesiones adulto 5.46 VECES 14).-Natación mensual 20 sesiones masters 6.90 VECES c).-Bienes o servicios:
 
 0.14 VECES 2).-Pase estacionamiento por 30 días usuario
 
@@ -6902,7 +6913,11 @@ mes. . . . . . . . . . . . . . . . . . . . . . 7.14 VECES
 
 . . . . . . . . . . . . . . . . . . . . . . . 29.08 VECES
 
-4).-Uso de espacio de cafetería externa por mes 5).-Uso de salón de usos múltiples por hora 2.15 VECES 6).-Renta de gimnasio de pesas mensuales 14.40 VECES 7).-Uso campo de fútbol soccer por hora turno
+4).-Uso de espacio de cafetería externa por mes
+
+.................................... 36.00 VECES
+
+5).-Uso de salón de usos múltiples por hora 2.15 VECES 6).-Renta de gimnasio de pesas mensuales 14.40 VECES 7).-Uso campo de fútbol soccer por hora turno
 
 matutino empastado ................. 2.86 VECES
 
@@ -6970,15 +6985,13 @@ b).-Clases:
 
 0.41 VECES 2).-Inscripción a clases por alumno .
 
-0.41 VECES 3).-Clase de disciplina diversa por sesión 0.28 VECES 4).-Natación mensual 4 sesiones infantil 1.39 VECES 5).-Natación mensual 6 sesiones infantil 1.73 VECES 6).-Natación mensual 8 sesiones infantil 2.77 VECES 7).-Natación mensual 12 sesiones infantil
+0.41 VECES 3).-Clase de disciplina diversa por sesión 0.28 VECES 4).-Natación mensual 4 sesiones infantil 1.39 VECES 5).-Natación mensual 6 sesiones infantil 1.73 VECES 6).-Natación mensual 8 sesiones infantil 2.77 VECES 7).-Natación mensual 12 sesiones infantil 3.45 VECES 8).-Natación mensual 4 sesiones adulto 2.07 VECES 9).-Natación mensual 6 sesiones adulto 2.70 VECES 10).-Natación mensual 8 sesiones adulto 4.14 VECES 11).-Natación mensual 12 sesiones adulto 4.84 VECES c).-Bienes o servicios:
 
-8).-Natación mensual 4 sesiones adulto 9).-Natación mensual 6 sesiones adulto 2.70 VECES 10).-Natación mensual 8 sesiones adulto 4.14 VECES 11).-Natación mensual 12 sesiones adulto 4.84 VECES c).-Bienes o servicios:
-
-1).-Espacio publicitario interno por M mensual
+1).-Espacio publicitario interno por M² mensual
 
 .................................... 1.39 VECES
 
-2).-Espacio publicitario externo por M mensual
+2).-Espacio publicitario externo por M² mensual
 
 .................................... 2.07 VECES
 
@@ -7008,7 +7021,11 @@ de lucro. .......................... 69.57 VECES
 
 de lucro. .......................... 21.41 VECES
 
-6).-Uso cancha de fútbol rápido por hora diurno 7).-Uso cancha de fútbol rápido por hora nocturno
+6).-Uso cancha de fútbol rápido por hora diurno
+
+.................................... 1.39 VECES
+
+7).-Uso cancha de fútbol rápido por hora nocturno
 
 .................................... 2.07 VECES
 
@@ -7046,9 +7063,7 @@ lucro ............................... 6.90 VECES
 
 2.86 VECES b).-Clases:
 
-0.21 VECES 3).-Inscripción a clases por persona
-
-c).-Bienes o servicios:
+0.21 VECES 3).-Inscripción a clases por persona 0.41 VECES c).-Bienes o servicios:
 
 1).-Espacio publicitario interno por M² mensual
 
@@ -7078,6 +7093,8 @@ por día ............................. 41.48 VECES
 
 1).-Evento general por día de lunes a jueves 144.03 VECES 2).-Evento general por día de viernes a domingo.
 
+.................................... 214.66 VECES
+
 3).-Lucha libre:
 
 214.66 VECES 4).-Evento de box y espectáculo masivo por día
@@ -7098,9 +7115,7 @@ varias sin fines de lucro durante un día 69.57 VECES
 
 35.35 VECES c).-Clases:
 
-10).-Clase de disciplina diversa por sesión
-
-d).-Bienes o servicios:
+0.69 VECES 10).-Clase de disciplina diversa por sesión 0.28 VECES d).-Bienes o servicios:
 
 1).-Venta de cerveza en eventos públicos. .
 
@@ -7108,9 +7123,9 @@ d).-Bienes o servicios:
 
 públicos. . . . . . . . . . . . . . . . . . . 0.22 VECES
 
-3).-Espacio publicitario interno por M. .
+3).-Espacio publicitario interno por M². .
 
-2.86 VECES 4).-Espacio publicitario externo por M . . .
+2.86 VECES 4).-Espacio publicitario externo por M² . . .
 
 5.72 VECES F.-Unidad deportiva JORGE FITCH:
 
@@ -7152,9 +7167,9 @@ b).-Clases:
 
 c).-Bienes o servicios:
 
-0.14 VECES 2).-Publicidad interior por M mensual. . .
+0.14 VECES 2).-Publicidad interior por M² mensual. . .
 
-1.15 VECES 3).-Publicidad exterior por M mensual. . .
+1.15 VECES 3).-Publicidad exterior por M² mensual. . .
 
 1.39 VECES G).-Unidad deportiva GRAN TENOCHTITLAN:
 
@@ -7194,15 +7209,15 @@ por día. . . . . . . . . . . . . . . . . . . 16.06 VECES
 
 10).-Uso de gimnasio con Ring por hora. . . .
 
-11).-Uso de gimnasio con Ring por evento por día.
+2.07 VECES 11).-Uso de gimnasio con Ring por evento por día.
 
 . . . . . . . . . . . . . . . . . . . . 22.16 VECES
 
 b).-Bienes o servicios:
 
-0.14 VECES 2).-Publicidad interior por M mensual. . .
+0.14 VECES 2).-Publicidad interior por M² mensual. . .
 
-1.11 VECES 3).-Publicidad exterior por M mensual. . .
+1.11 VECES 3).-Publicidad exterior por M² mensual. . .
 
 1.39 VECES 4).- Puesto de venta semifijo por mes. . . .
 
@@ -7231,6 +7246,8 @@ por hora. . . . . . . . . . . . . . . . 4.14 VECES
 empastado. . . . . . . . . . . . . . 3.45 VECES
 
 5).-Uso de salón para eventos con fines de lucro.
+
+. . . . . . . . . . . . . . . . . . . 69.57 VECES
 
 6).-Uso de salón para eventos con fines de lucro
 
@@ -7270,7 +7287,7 @@ nocturno. . . . . . . . . . . . . . . . . . . 2.07 VECES
 
 2.86 VECES b).-Clases:
 
-6).-Clase de disciplina diversa por sesión. . .
+0.41 VECES 6).-Clase de disciplina diversa por sesión. . .
 
 . . . . . . . . . . . . . . . . . . . . 0.28 VECES
 
@@ -7314,7 +7331,11 @@ nocturno. . . . . . . . . . . . . . . . . 1.39 VECES
 
 . . . . . . . . . . . . . . . . . . . . 4.14 VECES
 
-4.14 VECES 10).-Puesto de venta semifijo por evento por día 11).-Puesto de venta semifijo por mes. . . .
+4.14 VECES 10).-Puesto de venta semifijo por evento por día
+
+. . . . . . . . . . . . . . . . . . . . 2.77 VECES
+
+11).-Puesto de venta semifijo por mes. . . .
 
 6.90 VECES 12).-Uso de diferentes instalaciones por hora. .
 
@@ -7338,7 +7359,7 @@ c).-Bienes o servicios:
 
 . . . . . . . . . . . . . . . . . . . . 1.11 VECES
 
-3).-Publicidad exterior por M mensual. . .
+3).-Publicidad exterior por M² mensual. . .
 
 1.39 VECES J.-Unidad deportiva MARIANO MATAMOROS:
 
@@ -7380,9 +7401,9 @@ b).-Clases:
 
 0.28 VECES c).-Bienes o servicios:
 
-3).-Publicidad exterior por M mensual. . .
+1.11 VECES 3).-Publicidad exterior por M² mensual. . .
 
-K.-Unidad deportiva EL RUBI:
+1.39 VECES K.-Unidad deportiva EL RUBI:
 
 a).-Uso y aprovechamiento de espacios:
 
@@ -7440,9 +7461,9 @@ de lucro. . . . . . . . . . . . . . . . 13.91 VECES
 
 0.29 VECES c).-Bienes o servicios:
 
-0.14 VECES 2).-Publicidad interior por M mensual. . . .
+0.14 VECES 2).-Publicidad interior por M² mensual. . . .
 
-1.15 VECES 3).-Publicidad exterior por M mensual. . .
+1.15 VECES 3).-Publicidad exterior por M² mensual. . .
 
 1.44 VECES L.-Unidad deportiva SALVATIERRA:
 
@@ -7500,9 +7521,9 @@ b).-Clases:
 
 0.14 VECES c).-Bienes o servicios:
 
-2).-Publicidad interior por M mensual. . .
+0.14 VECES 2).-Publicidad interior por M² mensual. . .
 
-1.15 VECES 3).-Publicidad exterior por M mensual. . .
+1.15 VECES 3).-Publicidad exterior por M² mensual. . .
 
 1.39 VECES M.-Unidad deportiva LAS CALIFORNIAS:
 
@@ -7536,7 +7557,7 @@ nocturno. . . . . . . . . . . . . . . . . . 1.39 VECES
 
 1.04 VECES 8).-Uso de cancha de básquetbol grande. . . .
 
-12).-Uso de instalación para evento con fines de lucro. . . . . . . . . . . . . . . . . . . . . 69.57 VECES
+2.07 VECES 12).-Uso de instalación para evento con fines de lucro. . . . . . . . . . . . . . . . . . . . . 69.57 VECES
 
 b).-Bienes o servicios:
 
@@ -7560,7 +7581,7 @@ a).-Uso y aprovechamiento de espacios:
 
 6).-Puesto de venta semifijo por evento . . . .
 
-10).-Uso de salón de usos múltiples por hora. .
+2.15 VECES 10).-Uso de salón de usos múltiples por hora. .
 
 . . . . . . . . . . . . . . . . . . . . . . . . 0.69 VECES
 
@@ -7574,7 +7595,7 @@ a).-Uso y aprovechamiento de espacios:
 
 0.21 VECES c).-Bienes o servicios:
 
-0.14 VECES 2).-Publicidad interior por M mensual. . . . . 1.11 VECES
+0.14 VECES 2).-Publicidad interior por M² mensual. . . . . 1.11 VECES
 
 1.39 VECES O.-Unidad deportiva EL DORADO:
 
@@ -7626,7 +7647,7 @@ a).-Uso y aprovechamiento de espacios:
 
 1).-Estacionamiento por 3 horas. . . . . . . . 0.14 VECES
 
-2).-Publicidad interior por M mensual. . . . . 1.15 VECES
+2).-Publicidad interior por M² mensual. . . . . 1.15 VECES
 
 1.44 VECES Q.-Unidad deportiva PARQUE AZTECA:
 
@@ -7664,9 +7685,9 @@ b).-Clases:
 
 c).-Bienes o servicios:
 
-0.14 VECES 2).-Publicidad interior por M mensual. . . .
+0.14 VECES 2).-Publicidad interior por M² mensual. . . .
 
-1.15 VECES 3).-Publicidad exterior por M mensual. . . .
+1.15 VECES 3).-Publicidad exterior por M² mensual. . . .
 
 1.44 VECES R.-Unidad deportiva LAS CASCADAS:
 
@@ -7732,11 +7753,13 @@ a).-Uso y aprovechamiento de espacios:
 
 0.41 VECES 3).-Clase de disciplina diversa por sesión. . .
 
+. . . . . . . . . . . . . . . . . . . . . . . . 0.21 VECES
+
 c).-Bienes o servicios:
 
-0.14 VECES 2).-Publicidad interior por M mensual . . .
+0.14 VECES 2).-Publicidad interior por M² mensual . . .
 
-1.15 VECES 3).-Publicidad exterior por M mensual. . . .
+1.15 VECES 3).-Publicidad exterior por M² mensual. . . .
 
 1.44 VECES T.-Unidad deportiva PLANETARIO:
 
@@ -7760,11 +7783,11 @@ b).-Clases:
 
 0.41 VECES 3).-Clase de disciplina diversa por sesión.
 
-c).-Bienes o servicios:
+0.21 VECES c).-Bienes o servicios:
 
-2).-Publicidad interior por M mensual. . . .
+0.14 VECES 2).-Publicidad interior por M² mensual. . . .
 
-1.15 VECES 3).-Publicidad exterior por M mensual. . .
+1.15 VECES 3).-Publicidad exterior por M² mensual. . .
 
 1.44 VECES U.-Unidad deportiva TORRES DEL MARIANO:
 
@@ -7800,11 +7823,11 @@ hora. . . . . . . . . . . . . . . . . . 3.45 VECES
 
 b).-Clases:
 
-3).-Clase de disciplina diversa por sesión.
+0.41 VECES 3).-Clase de disciplina diversa por sesión.
 
 0.21 VECES c).-Bienes o servicios:
 
-0.14 VECES 2).-Publicidad interior por M mensual. . . .
+0.14 VECES 2).-Publicidad interior por M² mensual. . . .
 
 1.44 VECES
 
@@ -7842,7 +7865,7 @@ de lucro. . . . . . . . . . . . . . . . . . 72.02 VECES
 
 0.21 VECES 11).-Alberca nado libre adultos por hora. .
 
-12).-Carril exclusivo alberca por hora sesión
+0.35 VECES 12).-Carril exclusivo alberca por hora sesión
 
 por entrenamiento . . . . . . . . . . . . . . 5.52 VECES
 
@@ -7888,7 +7911,7 @@ b).-Clases:
 
 0.13 VECES 7).-Clase de disciplina diversa por sesión.
 
-9).-Natación mensual 4 sesiones infantil. .
+0.28 VECES 9).-Natación mensual 4 sesiones infantil. .
 
 1.73 VECES 10).-Natación mensual 6 sesiones infantil. .
 
@@ -7906,7 +7929,7 @@ b).-Clases:
 
 6.90 VECES c).-Bienes o servicios:
 
-0.14 VECES 2).-Publicidad interior por M mensual 1.15 VECES 3).-Publicidad exterior por M mensual 1.44 VECES d).- Resarcimiento:
+0.14 VECES 2).-Publicidad interior por M² mensual 1.15 VECES 3).-Publicidad exterior por M² mensual 1.44 VECES d).- Resarcimiento:
 
 22.09 VECES W.-Unidad deportiva LA MORITA:
 
@@ -7952,9 +7975,11 @@ nocturno. . . . . . . . . . . . . . . . . . 1.73 VECES
 
 0.21 VECES c).-Bienes o servicios:
 
-0.14 VECES 2).-Publicidad interior por M mensual. . . .
+0.14 VECES 2).-Publicidad interior por M² mensual. . . .
 
-1.15 VECES 3).-Publicidad exterior por M mensual. . . .
+1.15 VECES 3).-Publicidad exterior por M² mensual. . . .
+
+1.44 VECES
 
 X.-Unidad deportiva y centro recreativo CERRO DE LAS ABEJAS (Norma Enriqueta Basilio Sotelo "Queta Basilio")
 
@@ -8003,8 +8028,6 @@ fines de lucro. . . . . . . . . . . . 41.48 VECES
 18).-Campo béisbol por evento por día sin fines de lucro. . . . . . . . . . . . . . . . . . 13.91 VECES
 
 19).-Explanada sin fines de lucro por evento de 1 a 100 personas . . . . . . . . . .. . . 6.90 VECES
-
-. . . .
 
 21).-Explanada con fines de lucro por evento .
 
@@ -8058,9 +8081,9 @@ fines de lucro. . . . . . . . . . . . . . . . 24.00 VECES
 
 2.20 VECES b).- Bienes o servicios:
 
-1).- Publicidad interior por m mensual. . . . 1.15 VECES
+1).- Publicidad interior por m² mensual. . . . 1.15 VECES
 
-2).- Publicidad exterior por m mensual. . . . 1.44 VECES
+2).- Publicidad exterior por m² mensual. . . . 1.44 VECES
 
 3).- Uso de diferentes instalaciones por hora 2.07 VECES
 
@@ -8078,7 +8101,7 @@ AA.-Inscripción de carreras:
 
 1).-Inscripción a seriales delegacionales.
 
-Notas:
+2.30 VECES Notas:
 
 Para los efectos de la aplicación de las tarifas diurna y nocturna, se establecen dos horarios de acuerdo con la temporada de verano e invierno, que regirán conforme al Decreto de Horario Estacionario, que para tal efecto emita el Honorable Congreso de la Unión. Por temporada de verano, el horario diurno se entenderá de 6:00 a.m. a 7:00 p.m. y el horario nocturno de 7:01 a 10:00 p.m. por temporada de invierno, el horario diurno se entenderá de 6:00 a.m. a 5:00 p.m. y nocturno de 5:01 p.m. a 10:00 p.m.
 
@@ -8452,8 +8475,6 @@ a).-Cambio o reasignación de uso de suelo al asignado en los Programas de Desar
 
 Tijuana. . . . . . . . . . . . . . . . 144.60 VECES
 
-. . . .
-
 b).-Densificación e intensificación mayores a las establecidas en el Reglamento de Zonificación y Usos del Suelo del Centro de Población de Tijuana, en apego a los Programas de Desarrollo Urbano del municipio de
 
 Tijuana . . . . . . . . . . . . . . . 404.10 VECES
@@ -8466,7 +8487,7 @@ AQ).-Por impartición de cursos, capacitaciones, diplomados y/o actualizaciones 
 
 AR).- Por la revisión y evaluación de declaratorias, moratorias, estudios de integración urbana, plan maestro de integración urbana y otras revisiones, se pagará previo al inicio del trámite:
 
-c).-Más de 100.01 a 500 hectáreas. . . .
+1,842.13 VECES c).-Más de 100.01 a 500 hectáreas. . . .
 
 2,763.19 VECES AS).-Por la revisión y evaluación de planes y/o programas de desarrollo urbano y otras revisiones, se pagará previo al inicio del trámite:
 
@@ -9869,6 +9890,8 @@ composta ......................... 0.29 VECES
 F).-Clases y talleres.
 
 a).-Taller de Hidroponía(5 sesiones)
+
+................................. 23.16 VECES
 
 b).-Campamento de verano. Tarifa por
 

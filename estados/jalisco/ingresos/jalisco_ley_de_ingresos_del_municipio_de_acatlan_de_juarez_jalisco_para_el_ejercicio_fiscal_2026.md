@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Acatlán de Juárez, Jalisco para el ejercicio fiscal 2026
@@ -4780,8 +4781,6 @@ K. Convenios | - | - | - | - | - | -
 
 L. Otros Ingresos de Libre Disposición | - | - | - | - | - | -
 
-\| | - | - | - | - | -
-
 2\. Transferencias Federales Etiquetadas | 31,701,663.40 | 33,128,238.25 | 34,619,008.97 | 36,176,864.38 | 37,804,823.28 | 39,506,040.32
 
 A. Aportaciones | 26,884,189.37 | 28,093,977.89 | 29,358,206.90 | 30,679,326.21 | 32,059,895.89 | 33,502,591.20
@@ -4794,13 +4793,9 @@ D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilac
 
 E. Otras Transferencias Federales Etiquetadas | - | - | - | - | - | -
 
-\| | - | - | - | - | -
-
 3\. Ingresos Derivados de Financiamientos | - | - | - | - | - | -
 
 A. Ingresos Derivados de Financiamientos | - | - | - | - | - | -
-
-\| | - | - | - | - | -
 
 4\. Total de Ingresos Proyectados | 126,972,350.89 | 132,686,106.68 | 138,656,981.48 | 144,896,545.65 | 151,416,890.20 | 158,230,650.26
 

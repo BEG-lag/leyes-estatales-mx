@@ -13,6 +13,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 10
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Código Hacendario Municipal para el Municipio de Papantla, Estado de Veracruz de Ignacio de la Lave

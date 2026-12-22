@@ -4,12 +4,13 @@ slug: jalisco_ley_de_ingresos_del_municipio_de_tonala_jalisco_para_el_ejercicio_
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2026-11-10'
-articles: 74
+articles: 106
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20Tonal%C3%A1,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-081226.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tonalá, Jalisco para el ejercicio fiscal 2026
@@ -2456,8 +2457,6 @@ Artículo \_\_.- En las localidades las tarifas para el suministro de agua potab
 
 LOCALIDADES Nombre | | TARIFA
 
-\| \$ \$ \$ \$ \$ \$ \$ \$ |
-
 A las tomas que den servicio para un uso diferente al Habitacional, se les incrementará un 20% de las tarifas referidas en la tabla anterior.
 
 5\. Precios de servicio medido para localidades
@@ -2626,7 +2625,9 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| DEL RASTRO |
 
-\| Artículo 73. Las personas físicas o jurídicas que realicen la matanza de cualquier clase de animales para consumo humano, ya sea dentro del rastro municipal o fuera de él deberán obtener la autorización correspondiente y pagar los derechos anticipadamente conforme a la siguiente: |
+###### Artículo 73.
+
+Las personas físicas o jurídicas que realicen la matanza de cualquier clase de animales para consumo humano, ya sea dentro del rastro municipal o fuera de él deberán obtener la autorización correspondiente y pagar los derechos anticipadamente conforme a la siguiente:
 
 \| I. Por los servicios prestados en el rastro municipal, se entenderán los que se relacionan con la autorización para la matanza fuera del rastro municipal, matanza en el rastro municipal, y sellado de inspección sanitaria. |
 
@@ -2824,7 +2825,9 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| DEL REGISTRO CIVIL |
 
-\| Artículo 74. Las personas físicas que requieran del Registro Civil, pagarán los derechos correspondientes conforme a la siguiente: |
+###### Artículo 74.
+
+Las personas físicas que requieran del Registro Civil, pagarán los derechos correspondientes conforme a la siguiente:
 
 \| I. En días y horas hábiles: |
 
@@ -2876,7 +2879,9 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| DE LAS CERTIFICACIONES |
 
-\| Artículo 75. Las personas físicas o jurídicas que requieran certificaciones, pagarán los derechos correspondientes conforme a la siguiente: |
+###### Artículo 75.
+
+Las personas físicas o jurídicas que requieran certificaciones, pagarán los derechos correspondientes conforme a la siguiente:
 
 \| I. Certificación de firmas, por cada una: | \$100.00
 
@@ -3114,7 +3119,9 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| DE LOS SERVICIOS DE CATASTRO |
 
-\| Artículo 76. Las personas físicas o jurídicas que requieran de los servicios de la Dirección de Catastro que en esta sección se enumeran, pagarán los derechos correspondientes conforme a la siguiente: |
+###### Artículo 76.
+
+Las personas físicas o jurídicas que requieran de los servicios de la Dirección de Catastro que en esta sección se enumeran, pagarán los derechos correspondientes conforme a la siguiente:
 
 \| I. En el registro de inmuebles: |
 
@@ -3244,7 +3251,9 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| DE LOS DERECHOS NO ESPECIFICADOS |
 
-\| Artículo 77. Las personas físicas o jurídicas, que requieran de la Dirección General de Servicios Públicos Municipales, a través de Parques y Jardines, previo dictamen de la Dirección de Ecología y Cambio Climático, pagarán los derechos señalados a continuación, en un 100% en propiedad privada y un 50% en vía pública, quedando exentos de pagos los parques y jardines municipales |
+###### Artículo 77.
+
+Las personas físicas o jurídicas, que requieran de la Dirección General de Servicios Públicos Municipales, a través de Parques y Jardines, previo dictamen de la Dirección de Ecología y Cambio Climático, pagarán los derechos señalados a continuación, en un 100% en propiedad privada y un 50% en vía pública, quedando exentos de pagos los parques y jardines municipales
 
 \| I. Por podas: |
 
@@ -3270,7 +3279,9 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| Cuando el derribo sea a solicitud de un particular, o entidad pública deberán restituir, en relación 1:1 (uno a uno), con un árbol de la especie adecuada y un mínimo de 2.5 metros de altura. Para aquellos casos en que la o el solicitante requiera del servicio o permiso de derribo, trasplante y/o poda y se encuentren en situación económica vulnerable, deberán presentar un oficio dirigido al Director de Ecología y Cambio Climático, por medio del cual soliciten la prestación de la dictaminación y servicio sin costo, acompañado por el estudio socioeconómico realizado por el Organismo Público Descentralizado para el Desarrollo Integral de la Familia del Municipio (DIF Tonalá); tratándose de personas de la tercera edad, deberán presentar, además del oficio, original y copia de la Credencial para Votar vigente o acta de nacimiento. En los casos de las personas con discapacidad, deberán acompañar su oficio con original y copia de la Credencial Nacional para Personas con Discapacidad, emitida por el Sistema Nacional para el Desarrollo Integral de la Familia (DIF) o constancia o certificado médico expedido por alguna institución pública de salud o de seguridad social. |
 
-\| Artículo 78. Aquellos otros derechos que provengan de cualquier servicio de la autoridad municipal y que no contravengan las disposiciones del convenio de coordinación fiscal en materia de derechos y que no estén previstos en este título, se cobrará según el costo del servicio que se preste, y causarán los derechos conforme a la siguiente: |
+###### Artículo 78.
+
+Aquellos otros derechos que provengan de cualquier servicio de la autoridad municipal y que no contravengan las disposiciones del convenio de coordinación fiscal en materia de derechos y que no estén previstos en este título, se cobrará según el costo del servicio que se preste, y causarán los derechos conforme a la siguiente:
 
 \| I. Servicios que se presten en horas hábiles, por cada uno, de: |
 
@@ -3344,7 +3355,9 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| t) elemento de tropa 8 a 12 horas | \$2,125.00
 
-\| Artículo 79. Las personas que requieran de los servicios médicos municipales que en este artículo se enumeran, pagarán previamente los derechos correspondientes de conformidad con la siguiente: |
+###### Artículo 79.
+
+Las personas que requieran de los servicios médicos municipales que en este artículo se enumeran, pagarán previamente los derechos correspondientes de conformidad con la siguiente:
 
 \| I. Traslado de pacientes dentro de la zona metropolitana de Guadalajara: | \$565.00
 
@@ -4152,7 +4165,9 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| Previo dictamen socioeconómico que al efecto formule la Dirección de Servicios Médicos Municipales, las cuotas y tarifas señaladas en el presente artículo se reducirán o dejarán sin efecto cuando se trate de personas cuya situación económica no les permita realizar el pago de las mismas. |
 
-\| Artículo 79 BIS.- Las personas que requieran de los servicios médicos municipales de hospitalización en la unidad médica Centro “PBRO. Rafael González González”, pagarán las siguientes tarifas: |
+###### Artículo 79 BIS.
+
+Las personas que requieran de los servicios médicos municipales de hospitalización en la unidad médica Centro “PBRO. Rafael González González”, pagarán las siguientes tarifas:
 
 \| ABDOMINOPLASTIA | \$19,260.00
 
@@ -5270,7 +5285,9 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| SESION DE HEMODIALISIS | \$1,900.00
 
-\| Artículo 80. Las personas físicas o jurídicas que requieran de los servicios la Jefatura de Salud y Control Animal proporciona, pagarán previamente los derechos correspondientes, de conformidad con la siguiente: |
+###### Artículo 80.
+
+Las personas físicas o jurídicas que requieran de los servicios la Jefatura de Salud y Control Animal proporciona, pagarán previamente los derechos correspondientes, de conformidad con la siguiente:
 
 \| I. Por liberación de mascota callejera: | \$360.00
 
@@ -5368,7 +5385,9 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| XX. Certificado de Salud | \$347.00
 
-\| Artículo 81. Las personas físicas o jurídicas que generen, controlen, administren, distribuyan, almacenen o dispongan de residuos de lenta degradación tales como llantas o neumáticos, pagarán por la disposición final de los mismos los siguientes derechos, por cada una: |
+###### Artículo 81.
+
+Las personas físicas o jurídicas que generen, controlen, administren, distribuyan, almacenen o dispongan de residuos de lenta degradación tales como llantas o neumáticos, pagarán por la disposición final de los mismos los siguientes derechos, por cada una:
 
 \| a) Llantas o neumáticos de hasta 17 pulgadas de rin: | \$22.00
 
@@ -5410,13 +5429,21 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| V. Otros no especificados. |
 
-\| Artículo 83. La tasa de recargos por falta de pago oportuno de las obligaciones fiscales señalados en el presente título, será del 1.50 % mensual. |
+###### Artículo 83.
 
-\| Artículo 84. Las multas derivadas del incumplimiento en el pago de los derecho en la forma, fecha y términos que se establezcan en esta ley y en las disposiciones fiscales respectivas, se aplicará sobre el monto total de la obligación fiscal omitida, del: 20% al 50% |
+La tasa de recargos por falta de pago oportuno de las obligaciones fiscales señalados en el presente título, será del 1.50 % mensual.
 
-\| Artículo 85. Cuando se concedan pIazo para cubrir créditos fiscales derivados de Ia falta de pago de Ios derechos señaIados en eI presente título, Ia tasa de interés será eI costo porcentual promedio (C.P.P.), deI mes inmediato anterior, que determine eI Banco de México. |
+###### Artículo 84.
 
-\| Artículo 86. Los gastos derivados por la práctica de notificación de créditos fiscales, requerimientos para el cumplimiento de obligaciones fiscales no satisfechas dentro de los plazos legales y/o los gastos de ejecución por práctica de diligencias relativas al procedimiento administrativo de ejecución, se harán efectivos por la Hacienda Municipal, conjuntamente con el crédito fiscal, conforme a lo siguiente: |
+Las multas derivadas del incumplimiento en el pago de los derecho en la forma, fecha y términos que se establezcan en esta ley y en las disposiciones fiscales respectivas, se aplicará sobre el monto total de la obligación fiscal omitida, del: 20% al 50%
+
+###### Artículo 85.
+
+Cuando se concedan pIazo para cubrir créditos fiscales derivados de Ia falta de pago de Ios derechos señaIados en eI presente título, Ia tasa de interés será eI costo porcentual promedio (C.P.P.), deI mes inmediato anterior, que determine eI Banco de México.
+
+###### Artículo 86.
+
+Los gastos derivados por la práctica de notificación de créditos fiscales, requerimientos para el cumplimiento de obligaciones fiscales no satisfechas dentro de los plazos legales y/o los gastos de ejecución por práctica de diligencias relativas al procedimiento administrativo de ejecución, se harán efectivos por la Hacienda Municipal, conjuntamente con el crédito fiscal, conforme a lo siguiente:
 
 \| I. Por la notificación de créditos fiscales para el cumplimiento de obligaciones fiscales no satisfechas dentro de los plazos legales, se cobrará a quien incurra en el incumplimiento, un importe equivalente a cuatro veces el valor diario de la Unidad de Medida y Actualización por cada notificación; |
 
@@ -5444,9 +5471,13 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| DEL USO, GOCE, APROVECHAMIENTO O EXPLOTACIÓN DE BIENES DE DOMINIO PRIVADO |
 
-\| Artículo 87. El municipio obtendrá ingresos por la enajenación de bienes muebles e inmuebles de propiedad municipal, siempre que se realice con sujeción a las disposiciones contenidas en los preceptos aplicables al caso, de la Ley de Hacienda Municipal del Estado de Jalisco. |
+###### Artículo 87.
 
-\| Artículo 88. Las personas físicas o jurídicas que tomen en arrendamiento, o concesión toda clase de bienes propiedad del municipio de dominio privado, pagarán a éste las rentas respectivas, de conformidad con las siguientes: |
+El municipio obtendrá ingresos por la enajenación de bienes muebles e inmuebles de propiedad municipal, siempre que se realice con sujeción a las disposiciones contenidas en los preceptos aplicables al caso, de la Ley de Hacienda Municipal del Estado de Jalisco.
+
+###### Artículo 88.
+
+Las personas físicas o jurídicas que tomen en arrendamiento, o concesión toda clase de bienes propiedad del municipio de dominio privado, pagarán a éste las rentas respectivas, de conformidad con las siguientes:
 
 \| I. Arrendamiento de locales en mercados Municipales dentro de los primeros cinco días de cada mes, por metro cuadrado: |
 
@@ -5472,13 +5503,17 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| X. Renta de ambulancias en eventos o espectáculos públicos, a solicitud de parte, por cada una, cubriendo solo seis horas: | \$3,672.00
 
-\| Artículo 89. El importe de las rentas de otros bienes o inmuebles, propiedad del Municipio de dominio privado, no especificados en el artículo anterior, será fijado en los contratos respectivos, previa aprobación por el Ayuntamiento en los términos de los reglamentos Municipales respectivos |
+###### Artículo 89.
+
+El importe de las rentas de otros bienes o inmuebles, propiedad del Municipio de dominio privado, no especificados en el artículo anterior, será fijado en los contratos respectivos, previa aprobación por el Ayuntamiento en los términos de los reglamentos Municipales respectivos
 
 \| SECCIÓN SEGUNDA |
 
 \| DE LOS CEMENTERIOS DE DOMINIO PRIVADO |
 
-\| Artículo 90. Las personas físicas que soliciten en uso a perpetuidad o uso temporal lotes de los cementerios Municipales de dominio privado para la construcción de fosas, pagarán los productos correspondientes de acuerdo a las siguientes: |
+###### Artículo 90.
+
+Las personas físicas que soliciten en uso a perpetuidad o uso temporal lotes de los cementerios Municipales de dominio privado para la construcción de fosas, pagarán los productos correspondientes de acuerdo a las siguientes:
 
 \| I. Fosas en uso a perpetuidad, por metro cuadrado: | \$1,194.00
 
@@ -5504,7 +5539,9 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| DE LOS PRODUCTOS DIVERSOS |
 
-\| Artículo 91. Los productos por concepto de formas impresas y calcomanías, credenciales y otros medios de identificación, se causarán y pagarán conforme a las siguientes tarifas en que la misma se fije a la falta de ésta, la que se asigne en la Hacienda Municipal: |
+###### Artículo 91.
+
+Los productos por concepto de formas impresas y calcomanías, credenciales y otros medios de identificación, se causarán y pagarán conforme a las siguientes tarifas en que la misma se fije a la falta de ésta, la que se asigne en la Hacienda Municipal:
 
 \| I. Formas impresas: |
 
@@ -5594,7 +5631,9 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| d) Por información en CD: | \$439.00
 
-\| Artículo 92. Además de los ingresos a que se refiere el artículo anterior el Municipio percibirá los productos de tipo corriente provenientes de los siguientes conceptos: |
+###### Artículo 92.
+
+Además de los ingresos a que se refiere el artículo anterior el Municipio percibirá los productos de tipo corriente provenientes de los siguientes conceptos:
 
 \| I. Depósito de vehículos, por día: |
 
@@ -5834,9 +5873,1407 @@ V. Expedición de constancia de no adeudo: \$\_\_\_\_\_
 
 \| XXIII. Otros productos de tipo corriente no especificados en este título, de: | \$124.00
 
-\| Artículo 93. La explotación de los basureros será objeto de concesión bajo contrato que suscriba el municipio, cumpliendo con los requisitos previos en las disposiciones legales y reglamentarias aplicables. |
+###### Artículo 93.
 
-\| TÍTULO SEXTO APROVECHAMIENTOS CAPÍTULO PRIMERO DE LOS APROVECHAMIENTOS DE TIPO CORRIENTE Artículo 94. Las sanciones administrativas y fiscales por infracciones a los ordenamientos municipales, serán aplicadas conforme a la siguiente: I. Por infracciones a la ley, en materia de registro civil, se impondrán las multas de conformidad con las disposiciones de la Ley del Registro Civil del Estado de Jalisco. II. Son infracciones a las leyes fiscales municipales las que a continuación se indica, señalándose las sanciones correspondientes: a) Por falta de empadronamiento, licencia o permiso municipal, se sancionará con una multa de seis a dieciocho veces el valor diario de la Unidad de Medida y Actualización. b) Por no conservar a la vista o en el local la licencia municipal, se sancionará con una multa de tres a ocho veces el valor diario de la Unidad de Medida y Actualización. c) Por falta de refrendo de licencia y/o permiso Municipal, se sancionará con una multa de cuatro a diecisiete veces el valor diario de la Unidad de Medida y Actualización. d) Por ocultación de giros gravados por la Ley que motive omisión del pago de impuestos o derechos, se sancionarán con el importe de uno a tres tantos del monto de las obligaciones eludidas. e) Por pagar créditos fiscales con documentos incobrables se aplicará además de la sanción que marca la Ley General de Títulos y Operaciones de Crédito en sus artículos relativos. f) Por impedir que el personal autorizado realice labores de inspección, así como insultar a los mismos, se sancionará con una multa de nueve a diecisiete veces el valor diario de la Unidad de Medida y Actualización. g) Por no presentar las manifestaciones, declaraciones y avisos que exijan las disposiciones fiscales, se sancionará con una multa de cinco a catorce veces el valor diario de la Unidad de Medida y Actualización. h) Por manifestar datos falsos del giro autorizado o uso indebido de licencia (Domicilio diferente, actividades no manifestadas o sin autorización), se sancionará con una multa de catorce a veintiséis veces el valor diario de la Unidad de Medida y Actualización. i) Resistirse por cualquier medio, a las visitas de inspección y auditoría o no suministrar los datos, informes, documentos y demás registros que legalmente puedan exigir los inspectores, auditores y supervisores, , se sancionará con una multa de diez a treinta y ocho veces el valor diario de la Unidad de Medida y Actualización. j) Por no mostrar la documentación de los pagos de las obligaciones fiscales al personal autorizado, se sancionará con una multa de cinco a once veces el valor diario de la Unidad de Medida y Actualización. k) Por violar sellos cuando un giro este clausurado total o parcialmente, se sancionará con una multa de veintiséis a cien veces el valor diario de la Unidad de Medida y Actualización. l) Por infringir disposiciones fiscales en forma no prevista, en los incisos anteriores, se sancionará con una multa de nueve a treinta y cinco veces el valor diario de la Unidad de Medida y Actualización. m) Los contribuyentes jubilados, pensionados, personas con discapacidad, de la tercera edad o personas con discapacidad, que se beneficien con las facilidades que otorga esta Ley, al proporcionar información y documentación falsa, serán sancionados con dos tantos del impuesto que se haya determinado a su cargo; n) Por traspasar o ceder los derechos del giro sin la autorización Municipal correspondiente, se sancionará con una multa de trece a ochenta veces el valor diario de la Unidad de Medida y Actualización. ñ) Por no reunir los requisitos de comodidad, higiene y seguridad que señalan las leyes y reglamentos para el correcto funcionamiento de los giros comerciales industriales, de prestación de servicios, presentación de eventos, espectáculos y diversiones públicas, o no contar con los dispositivos de seguridad necesarios para evitar siniestros, como botiquín de primeros auxilios o extinguidores vigentes, no tener señaladas las salidas de emergencias , así como medidas de seguridad y protección civil en los casos necesarios, se sancionará con una multa de diez a cien veces el valor diario de la Unidad de Medida y Actualización. o) Por no contar con el permiso correspondiente para operar juegos de azar en cualquier giro comercial, que funcionen de forma mecánica, electromecánica, y/o electrónica, accionados por fichas, monedas, o similares, se sancionará con una multa de doscientas cincuenta a cuatrocientas veces el valor diario de la Unidad de Medida y Actualización. p) Cuando las infracciones señaladas en los incisos anteriores se cometan en los establecimientos definidos en la Ley para Regular la Venta y el Consumo de Bebidas Alcohólicas del Estado de Jalisco, se impondrá multa, de uno a tres tantos de los derechos omitidos; III. Violaciones al Reglamento de Comercio para el Municipio de Tonalá, Jalisco y al Reglamento de Espectáculos: a) Por contravenir las disposiciones generales para el funcionamiento del giro, , se sancionará con una multa de siete a ciento cuarenta veces el valor diario de la Unidad de Medida y Actualización. b) Por trabajar el giro después del horario autorizado, por cada hora se sancionará con una multa de trece a cuarenta veces el valor diario de la Unidad de Medida y Actualización. c) Por operar giro en día prohibido se sancionará con una multa de treinta a ochenta veces el valor diario de la Unidad de Medida y Actualización. d) Por permitir el acceso a menores de edad, a lugares como billares, cines con funciones para adultos por persona se sancionará con una multa de diez a cincuenta veces el valor diario de la Unidad de Medida y Actualización. e) Por cruzar apuestas en giros como billares, bolera más, juegos de mesa y similares, se sancionará con una multa de cuatro a diez veces el valor diario de la Unidad de Medida y Actualización. f) Por establecer puestos semifijos en los lugares considerados como prohibidos, se sancionará con una multa de ocho a treinta veces el valor diario de la Unidad de Medida y Actualización. g) Por alterar los precios autorizados por el H. Ayuntamiento, en los espectáculos públicos, multa de uno a tres tantos del excedente sobre precio cobrado de acuerdo al aforo establecido por la autoridad; h) Por falta de autorización para la venta de boletos en los diferentes espectáculos públicos, se sancionará con una multa de diez a cincuenta veces el valor diario de la Unidad de Medida y Actualización. i) Por sobrecupo o sobreventa en lugares donde se presenten espectáculos o diversiones públicas, se pagará de uno a tres tantos el valor de los boletos vendidos. j) Por mantener cerradas las puertas de acceso o de emergencia, en lugares abiertos donde se presentan espectáculos públicos, se sancionará con una multa de ocho a ochenta veces el valor diario de la Unidad de Medida y Actualización. k) Por variación de horario de cualquier tipo de espectáculo, se sancionará con una multa de quince a cincuenta veces el valor diario de la Unidad de Medida y Actualización. l) Por variación de horarios de presentación imputables al artista, se sancionará con una multa de un ciento treinta a quinientas veces el valor diario de la Unidad de Medida y Actualización. m) Por falta de permiso para variedad, música en vivo, o variación de la misma, se sancionará con una multa de veinte a setenta veces el valor diario de la Unidad de Medida y Actualización. n) Por vender bebidas alcohólicas sin alimentos contraviniendo lo señalado en la licencia respectiva, se sancionará con una multa de quince a cincuenta veces el valor diario de la Unidad de Medida y Actualización. ñ) Por permitir el consumo inmediato de bebidas alcohólicas en el interior del giro cuando este determinado como venta de bebidas alcohólicas en envase cerrado, se sancionará con una multa de quince a cincuenta veces el valor diario de la Unidad de Medida y Actualización. o) Por vender o permitir consumo de bebidas alcohólicas en vías, parques, y plazas públicas independientemente de la revocación de la licencia, se sancionará con una multa de veinte a ochenta veces el valor diario de la Unidad de Medida y Actualización. p) Por infringir otras disposiciones de este reglamento en forma no prevista en los incisos anteriores, se sancionará con una multa de diez a cuarenta veces el valor diario de la Unidad de Medida y Actualización. q) A quien venda o permita el consumo de bebidas alcohólicas en contravención a los programas de prevención de accidentes aplicables en el local, cuando así lo establezcan los reglamentos Municipales (Conductor designado, taxi seguro, control de salida con alcoholímetro), se sancionará con una multa de cuarenta y cinco a trescientas setenta veces el valor diario de la Unidad de Medida y Actualización. r) A quien venda, suministre o permita el consumo de bebidas alcohólicas fuera del local del establecimiento, se sancionará con una multa de cuarenta a trescientas setenta veces el valor diario de la Unidad de Medida y Actualización. s) A quien venda o permita el consumo de bebidas alcohólicas fuera de los horarios establecidos en los reglamentos, o en la presente ley, según corresponda se sancionará con una multa de noventa a trescientas treinta veces el valor diario de la Unidad de Medida y Actualización. t) A quien permita la entrada a menores de edad a los establecimientos específicos de consumo o les venda o suministre bebidas alcohólicas se sancionará con una multa de un ciento sesenta a trescientas veces el valor diario de la Unidad de Medida y Actualización. u) Por no destruir o inutilizar envases de bebidas de alta graduación se sancionará con una multa de diez a veinte veces el valor diario de la Unidad de Medida y Actualización. v) Por aumentar las dimensiones a los puestos fijos o semifijos y/o tener más metros de los autorizados en el permiso se sancionará con una multa de tres a diez veces el valor diario de la Unidad de Medida y Actualización IV)Violaciones Reglamento de Justicia Cívica y Cultura de la Legalidad del Municipio de Tonalá, Jalisco 1. De las infracciones contra el Orden Público a) Causar o provocar escándalos en lugares públicos; se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización. b) Pronunciar en lugares públicos, expresiones injuriosas, despectivas, o que ataquen a la moral de los ciudadanos o contra las instituciones públicas, sus funcionarios o representantes; se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; c) Molestar en Estado de ebriedad o bajo el influjo de tóxicos, estupefacientes y sustancias psicotrópicas a las personas. Siendo estas sustancias las estipuladas por la Ley General de Salud, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; d) Provocar y/o participar en riñas en la vía pública, lugares públicos, espectáculos o reuniones públicas, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; e) Realizar cualquier acto público que contravenga las disposiciones a que se refieren los artículos 6 y 9 de la Constitución Política de los Estados Unidos Mexicanos y artículo 9 de la Constitución Política del Estado, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; f) Efectuar bailes o eventos en domicilios particulares para el público en general con fines lucrativos, sin permiso de la autoridad competente, se sancionará con una multa de veinte a cuarenta y cuatro veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; g) Ingerir bebidas embriagantes en la vía o lugares públicos no autorizados, se sancionará con una multa de cinco a quince veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; h) Consumir estupefacientes o psicotrópicos e inhalar sustancias tóxicas, sin perjuicio de lo previsto en otros ordenamientos, de cinco a veinte veces e el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; i) Realizar en las plazas, jardines y demás sitios públicos, toda clase de juegos que constituyan un peligro para la comunidad; o colocar tiendas, cobertizos, techos o vehículos que obstruyan el libre tránsito de peatones o de vehículos, así como la buena imagen del lugar, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; j) Impedir, dificultar o entorpecer la prestación de los servicios públicos Municipales, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; k) Permitir, tolerar o promover cualquier tipo de juego de azar en los cuales se crucen apuestas, sin el permiso de la autoridad correspondiente, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; l) Provocar falsas alarmas en reuniones privadas, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; m) Ofrecer o propiciar la venta de boletos de espectáculos públicos, con precios superiores a los autorizados y fuera de los lugares previamente autorizados, se sancionará con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; n) Maltratar animales en lugares públicos o privados, se sancionará con una multa de cien a ciento veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; o) Azuzar cualquier animal, con la intención de causar daños o molestias a las personas o sus bienes, se sancionará con una multa de cien a ciento veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; p) Arrojar a los sitios públicos o privados objetos o sustancias que causen daños o molestias a los vecinos o transeúntes, se sancionará con una multa de diecisiete a treinta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; q) Causar ruidos o sonidos que afecten la tranquilidad de la ciudadanía, se sancionará con una multa de veinte a cuarenta y cuatro veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; r) Entorpecer el estacionamiento de vehículos y el tránsito de los mismos, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; s) Impedir el aprovechamiento de bienes de dominio público de uso común, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; t) Usar o cambiar de cualquier forma el uso o destino de áreas o vías públicas, sin la autorización correspondiente, se sancionará con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; u) Tratar de manera violenta a niños, niñas, adolescentes, adultos mayores, personas con discapacidad, indígenas y a las mujeres, cualquiera de los tipos de violencia previstos en la ley de acceso de las mujeres a una vida libre de violencia para el Estado de Jalisco, se sancionará con una multa de cien a ciento cincuenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; v). El acoso sexual callejero, que consiste en molestar a otra persona a través de acciones, expresiones o conductas de naturaleza o connotación sexual que generen una situación intimidatoria, de incomodidad, degradación, humillación, o un ambiente ofensivo, en los lugares públicos, sitios de acceso público, inmuebles públicos, vehículos destinados al servicio de transporte público, vehículos de empresas de redes de transporte (ERT), o aquellas análogos contenidas en la ley de acceso de las mujeres a una vida libre de violencia para el Estado de Jalisco, se sancionará con una multa de veinte a cincuenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas Además de la sanción a que se refiere esta fracción, las personas infractoras podrán cursar el taller de atención del programa de reeducación del Centro para la Erradicación de las Conductas Violentas hacía las Mujeres (CECOVIM), programa de la Dirección de Prevención de las Violencias de la Secretaría de Igualdad Sustantiva entre Mujeres y Hombres del Estado de Jalisco. El infractor deberá acreditar ante la autoridad competente, que tomó el curso respectivo y concluyó satisfactoriamente. En los casos de la imposición de multa, el infractor pagará la misma y una vez que cumpla con las sesiones que integran el curso ante el Centro para la Erradicación de las Conductas Violentas hacía las Mujeres (CECOVIM), presentará a la Hacienda Municipal, mediante oficio, el recibo original del Juzgado Cívico, el recibo de pago de la multa y la constancia de cumplimiento del curso, para que de acuerdo a la Ley de Ingresos vigente le sea regresado el importe de la multa impuesta. Para poder acceder a este beneficio, se aplicará al infractor la herramienta psicosocial y si del resultado se determina que es de perfil medio o bajo, podrá utilizarlo. No gozarán de este beneficio, los infractores reincidentes y los que, además de cometer acoso sexual callejero, ejerzan violencia severa contra la mujer. Se considera que hay violencia severa contra la mujer y cualquier persona, cuando se comete en su perjuicio, feminicidio, tentativa de feminicidio, homicidio, lesiones que pongan en peligro su vida, violación. Tampoco podrán ser objeto de este programa los que padezcan trastorno psicopatológico diagnosticado y comprobado y no estén en tratamiento o éste haya sido suspendido, los tengan una adicción a alguna droga, estupefaciente o psicotrópico, salvo que demuestren que se encuentran en tratamiento por una institución de salud pública o privada certificada. 2. De las infracciones contra la Seguridad de la Población: a) Expresarse con palabras obscenas, hacer gestos, señas indecorosas en vía pública o lugares públicos, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; b) Dirigirse o asediar a las personas mediante frases o ademanes soeces u ofensivas, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; c) Inducir o incitar a menores a cometer faltas en contra de la moral y las buenas costumbres o contra las leyes y reglamentos municipales, se sancionará con una multa de diez a cincuenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; d) Desempeñar actividades en las que exista trato directo con el público, en estado de embriaguez o bajo los efectos de alguna droga, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; e) Permitir la estancia o permanencia de menores de edad en lugares donde se consuman bebidas alcohólicas, excepto restaurantes u otros lugares de acceso a las familias, se sancionará con una multa de nueve a treinta y cinco veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; f) Realizar actos inmorales dentro de vehículos en la vía pública y lugares públicos, se sancionará con una multa de diez a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; g) Sostener relaciones sexuales o actos de exhibicionismo obsceno en la vía o lugares públicos, áreas verdes, terrenos baldíos, centros de espectáculos y sitios análogos, se sancionará con una multa de diez a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; h) Ejercer la prostitución en la vía pública y lugares públicos, se sancionará con una multa de doce a veinticinco veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; i) Colocar o exhibir cartulinas o posters que ofendan al pudor o a la moral pública, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; j) Permitir los directores, encargados, gerentes o administradores de escuelas, unidades deportivas o de cualquier área de recreación, que se consuman o expendan cualquier tipo de bebidas embriagantes sin el permiso correspondiente, o sustancias tóxicas dentro de las instituciones a su cargo, se sancionará con una multa de diez a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; k) Exhibir públicamente material pornográfico o intervenir en actos de su comercialización o difusión en la vía pública, los negocios autorizados para manejar este tipo de mercancía, deberán contar con un área reservada a la que no tengan acceso los menores de edad, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; l) Enviar a menores de edad a comprar bebidas alcohólicas de cualquier tipo, cigarros y sustancias toxicas, en los establecimientos comerciales, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; 4. De las infracciones contra el derecho de propiedad: a) Dañar, pintar o manchar los monumentos, edificios, casas habitación, estatuas, postes, arbotantes, bardas o cualquier otra propiedad, ya sea particular o pública, previa reparación del daño (grafiti), se sancionará con una multa de noventa y siete a trescientos cuarenta y cinco veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; b) Causar daños en las calles, parques, jardines, plazas y lugares públicos, previa reparación del daño, se sancionará con una multa de siete a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; c) Destruir, apedrear o afectar las lámparas o luminarias del alumbrado público, previa reparación del daño, se sancionará con una multa de seis a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; d) Dañar, destruir y/o apoderarse o cambiar de lugar las señales públicas, ya sean de tránsito o de cualquier señalamiento oficial, se sancionará con una multa de seis a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; e) Causar daño a las casetas telefónicas públicas, dañar los buzones o cualquier aparato de uso común colocado en la vía pública, se sancionará con una multa de seis a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; f) Borrar, destruir o pegar cualquier leyenda sobre los nombres y letras con las que estén marcadas las calles del Municipio, rótulos con que se signan las calles, callejones, plazas y casas destinadas al uso público, así como las indicaciones relativas al tránsito de la población, se sancionará con una multa de diez a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; g) Introducirse a lugares públicos de acceso reservado sin el permiso de la autoridad, o bien a propiedad privada sin autorización del propietario, se sancionará con una multa de veinte a sesenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; 5. De las infracciones contra el ejercicio del comercio y del trabajo: a) Trabajar como prestador de servicios o de cualquier actividad comercial, cuando para desempeñarla se requiera del permiso o licencia de la Autoridad Municipal y no cuente con ella, o bien; sin sujetarse a las condiciones requeridas para la prestación de dichos servicios, se sancionará con una multa de tres a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; b)Colocar sillas o módulos para aseo de calzado, fuera de los lugares autorizados, se sancionará con una multa de tres a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; c) Ejercer actos de comercio dentro del área de cementerios, templos, iglesias, monumentos, edificios públicos y en aquellos lugares que por su tradición y costumbre, merezcan respeto, a menos que cuenten con la autorización y el permiso correspondiente para tal efecto, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; 6. De las infracciones contra la higiene y la salud pública: a) Arrojar a la vía pública, terrenos baldíos o cualquier lugar público animales, escombros, basuras, sustancias fétidas, tóxicas o cualquier otro tipo de desechos, se sancionará con una multa de treinta y cuatro a sesenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; b) Orinar o defecar en los parques, plazas, lotes baldíos o en cualquier tipo de lugar y vía pública, se sancionará con una multa de seis a quince veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; c) Escupir en los parques, plazas, lotes baldíos en cualquier tipo de lugar de vía pública; se sancionará con una multa de seis a quince veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; d) Tirar basura, tóxicos, materiales o animales que obstruyan las corrientes de agua de los manantiales, tanques almacenadores, fuentes públicas, acueductos, tuberías, alcantarillas y drenajes pluviales, se sancionará con una multa de veinte a cincuenta y cinco veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; e) No contar los propietarios, encargados u organizadores, con personal médico, ambulancias, paramédico y de primeros auxilios en espectáculos públicos masivos, de carreras de vehículos, toros, rodeos, fútbol y otros que por su naturaleza así lo requieran, en donde puedan producirse accidentes, se sancionará con una multa de veinte a sesenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; f) Arrojar basura, desperdicios, desechos o sustancias similares fuera de los depósitos colectores, así como en calles y esquinas; se sancionará con una multa de nueve a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; g) Fumar en edificios y lugares prohibidos; se sancionará con una multa de veintiuno a cien veces el valor diario de la Unidad de Medida y Actualización o arresto de 12 horas; h) Vender o proporcionar bebidas alcohólicas o tóxicos a personas menores de dieciocho años de edad en cualquiera de sus modalidades; con una multa de ciento cuarenta a doscientos ochenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; i) Por no recoger las heces fecales de sus mascotas en sitios públicos, con una multa de quince a veintitrés veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; 7. De las infracciones contra el Medio ambiente y equilibrio ecológico a) La destrucción y maltrato de los árboles, plantas, flores y cualquier ornamento botánico que se encuentre en las plazas, parques y cualquier otro tipo de lugares públicos y de propiedad privada, con una multa de cinco a sesenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; b) Permitir, los dueños de los animales, que éstos beban de las fuentes públicas, así como, que pasten, defequen o hagan daños en los jardines y áreas verdes o cualquier otro lugar público; con una multa de ocho a veinticuatro veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; c) Disponer de flores, frutas, plantas, árboles o cualquier otro tipo de objetos que pertenezca a la Autoridad Municipal o de propiedad particular, sin el permiso de quien tenga el derecho de otorgarlo; con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; d) Incinerar desperdicios de hule, llantas, plásticos y similares cuyo humo cause molestias o trastorno al ambiente; con una multa de cinco a sesenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; e) Incinerar basura sin autorización de autoridad competente; con una multa de cinco a treinta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; f) Atrapar, cazar o comerciar fauna; desmontar, cortar o podar arboles; retirar tierra de bosques o zonas de reserva ecológica, sin permiso de la autoridad competente; con una multa de cinco a sesenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; g). Desperdiciar de forma reiterada y desmedida el agua potable, ya sea lavando vehículos, banquetas, calles, ventanas, etc., con mangueras o dejando las llaves del agua abiertas de tal manera que permitan su escurrimiento; o bien de cualquier forma que de manera inminente se denote un desperdicio del vital líquido; con una multa de seis a doce veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; y h) Realizar prácticas musicales o de escándalo que causen contaminación auditiva, con una multa de veinte a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; y 8 De las infracciones contra la administración pública a) Colocar anuncios de diversiones públicas, propaganda comercial, religiosa o política o de cualquier índole en edificios y otras instalaciones públicas, sin el permiso correspondiente, con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; b). Desobedecer o tratar de burlar a la autoridad que le llame la atención, en relación con cualquier aspecto relacionado con el orden y la tranquilidad de la población en general; Incumplir los acuerdos derivados de los procedimientos de mediación o conciliación concretados ante el Centro de Cívico de Mecanismos alternativos, con una multa de cinco a treinta veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; c). Alterar o mutilar las boletas de infracciones o cualquier tipo de notificación que sea realizada por la Autoridad Municipal; con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; d) No permitir las inspecciones de rutina en centros de Trabajo, con una multa de cinco a sesenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; y e). Incumplir los acuerdos derivados de los procedimientos de mediación o conciliación concretados ante el Centro de Cívico de Mecanismos alternativos, con una multa de cinco a treinta veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; 9. De las infracciones contra el libre tránsito a). Conducir, permitir o provocar el tránsito de animales sin precaución o control en lugares públicos o privados, con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; b). Estacionar, conducir o permitir que se tripulen vehículos en las banquetas y demás lugares exclusivos para el peatón, con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; c). Obstruir o impedir el acceso o salida de personas o cosas, a domicilios, instalaciones o edificios públicos o privados, argumentando el ejercicio de un derecho; con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; d). Entorpecer o bloquear el estacionamiento de vehículos en los lugares autorizados por la autoridad correspondiente y su libre tránsito, con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; e). Estacionar, conducir o permitir que se tripulen vehículos en las plazas, jardines y unidades públicas, con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; f). Entorpecer u obstaculizar el libre tránsito en calles, banquetas y avenidas, con cualquier tipo de objetos o mercancías, con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; y g). Impedir el libre tránsito de los transeúntes por banquetas, andenes, plazas y puentes peatonales, con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas; V. Por violaciones a la Ley de Movilidad Seguridad Vial y Transporte del Estado de Jalisco y su Reglamento: a) En el caso de que el servicio de tránsito lo preste directamente el Ayuntamiento, se estará a lo que se establezca en el convenio respectivo que suscriba la autoridad Municipal con el Gobierno del Estado. b) Las que regule el Reglamento De Movilidad, Seguridad Vial Y Transporte Del Municipio De Tonalá, Jalisco. Las infracciones en materia de Tránsito serán sancionadas administrativamente con multas, en base a lo señalado por la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco. VI. Violaciones al Reglamento de Anuncios: a) Por repartir volantes comerciales en la vía pública se sancionará con una multa de dieciséis a setenta veces el valor diario de la Unidad de Medida y Actualización. b) Por poner en peligro con la ubicación del anuncio, dimensiones o materiales empleados en su construcción o instalación, la vida o la integridad física de las personas o la seguridad de los bienes, así como por la falta de la memoria de cálculo estructural de uno a tres tantos del valor de la licencia; c) Por no mantener en buen estado físico y operativo los anuncios y sus estructuras de uno a tres tantos del valor de la licencia; d) Los anuncios cuyos propietarios y/o obligados solidarios que no cumplan con los requisitos del reglamento de anuncios y sean instalados en forma irregular, además de cubrir los derechos correspondientes por el tiempo que lo hubieren ejercido, serán retirados por el Municipio a costa del propietario del anuncio y/o el obligado solidario, así como deberán cubrir la multa correspondiente a lo siguiente, de uno a tres tantos del valor de la licencia o permiso; e) Por no acreditar la adquisición del seguro de responsabilidad civil, por los daños que pudieran causar por cualquier eventualidad los anuncios estructurales, semi estructurales o especiales de uno a tres tantos del valor de la licencia; f) Por falta de placa metálica de identificación de la persona o compañía que renta los anuncios estructurales o especiales se sancionará con una multa de doce a veintiún veces el valor diario de la Unidad de Medida y Actualización. g) Por utilizar en los anuncios idioma diferente al español se sancionará con una multa de diecisiete a treinta cuatro veces el valor diario de la Unidad de Medida y Actualización. h) Por fijar propaganda comercial de eventos y espectáculos o de cualquier otro tipo en postes, bancas, árboles y en lugares no autorizados independientemente del retiro con cargo al infractor, sea a la persona anunciante o anunciado se sancionará con una multa de diez a veintisiete veces el valor diario de la Unidad de Medida y Actualización. i) Por excedencia de superficie independientemente de la regularización en el pago de derechos o el retiro del excedente en un término de 30 días, de uno a tres tantos del valor de la licencia; j) Por instalación de anuncios en zonas prohibidas y en vía pública de uno a tres tantos del costo del permiso o licencia y retiro en un plazo no mayor a 8 días; k) Por falta de permiso, licencia municipal o refrendo de anuncio, de uno a tres tantos del valor de la licencia o permiso; l) Por instalar, fijar o colocar anuncios que resulten ofensivos, difamadores, denigrar mediante imágenes, textos directos o indirectos que atenten contra la dignidad del individuo o de la comunidad en general hagan referencia con textos o figuras que inciten a la violencia, sean pornográficos, contrarios a la moral o las buenas costumbres, promuevan discriminación de raza o condición social se sancionará con una multa de cincuenta a un ciento noventa veces el valor diario de la Unidad de Medida y Actualización. m) Por no mostrar permiso de anuncio se sancionará con una multa de seis a quince veces el valor diario de la Unidad de Medida y Actualización. n) Por no tramitar licencia o permiso para anuncios móviles montados en estructuras, carteleras, pantallas electrónicas, lonas y demás formas, adaptados a vehículos particulares, remolques, motocicletas, bicicleta, triciclos, y otros similares se sancionará con una multa de treinta y cinco a setenta veces el valor diario de la Unidad de Medida y Actualización. o) Por infringir otras disposiciones de éste reglamento en forma no prevista en los incisos anteriores, se sancionará con una multa de doce a sesenta y tres veces el valor diario de la Unidad de Medida y Actualización. VII. Por violaciones a los Reglamentos de Edificaciones de Tonalá Jalisco y al Reglamento de Zonificación para el Estado de Jalisco, así como al Código Urbano para el Estado de Jalisco: 1. Por tener desaseados, lotes baldíos, por metro cuadrado: 1 a 250 m2: \$28.00 251 a 500 m2: \$24.00 501 a 1000 m2: \$20.00 1001 m2 en adelante: \$14.00 2. Por conservar bardas, puertas, techos y banquetas en condiciones de peligro para el libre tránsito de personas y vehículos se sancionará con una multa de tres a seis veces el valor diario de la Unidad de Medida y Actualización. Si se corrige la anomalía, la sanción se reducirá en un 50%; 3. Por construcciones defectuosas que no reúnan las condiciones de seguridad o causen daños a fincas vecinas, se sancionará tanto al propietario como al director responsable de obra, quienes para estos efectos responden solidariamente, se sancionará con una multa de ocho a diecinueve veces el valor diario de la Unidad de Medida y Actualización. 4. Por dejar acumular escombro, materiales construcción, utensilios de trabajo o cualquier otro objeto o materiales en la banqueta y calle por metro cuadrado: \$80.00 5. Por realizar construcciones en condiciones diferentes a los planos autorizados, se sancionará tanto al propietario como al director responsable de obra, quienes para estos efectos responden solidariamente, se sancionará con una multa de ocho a cincuenta veces el valor diario de la Unidad de Medida y Actualización. 6. Por falta de alineamiento lo equivalente al costo del permiso; 7. Por falta de presentación de licencia de alineamiento, se sancionará con una multa de cuatro a siete veces el valor diario de la Unidad de Medida y Actualización. 8. Por falta de presentación del permiso de construcción se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización. 9. Por falta de dictamen de trazos, usos y destinos específicos, un tanto del valor del dictamen. 10. Por falta de presentación del plano autorizado se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización. 11. Por falta de bitácora se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización. 12. Por falta de presentación de la bitácora se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización. 13. Por falta de firmas en la bitácora por semana se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización. 14. Por firmar la bitácora sin señalar los avances de la obra se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización. 15. Por falta de número oficial, un tanto de los derechos; 16. Por falta de permiso de acotación y bardado, por metro lineal: \$58.00 17. Por invasión de colindancia, además de la demolición se sancionará con una multa de doce veces el valor diario de la Unidad de Medida y Actualización. 18. Por invasión en propiedad municipal por m2, además de la demolición de la invasión se sancionará con una multa de seis a veinticuatro veces el valor diario de la Unidad de Medida y Actualización. 19. Por demoler total o parcialmente, modificar y remodelar fincas que estén sujetas a disposiciones sobre protección, conservación de monumentos arqueológicos o históricos, sin el permiso correspondiente, del valor de la reconstrucción: \$2.00 Así mismo, se suspenderá al director responsable por un periodo de seis meses. 20. Por demoler fincas de orden común sin el permiso correspondiente, lo equivalente al costo de la licencia. 21. Por falta de pancarta, del Director Responsable de Obra se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización. 22. Por falta del Director Responsable de Obra se sancionará con una multa de ocho veces el valor diario de la Unidad de Medida y Actualización. 23. Por falta de banqueta se sancionará con una multa de diez veces el valor diario de la Unidad de Medida y Actualización. 24. Por falta de dictamen se sancionará con una multa de siete a dieciséis veces el valor diario de la Unidad de Medida y Actualización. 25. Por haber incurrido en falsedades en los datos consignados en las solicitudes de los permisos se sancionará con una multa de diez a setenta veces el valor diario de la Unidad de Medida y Actualización. Por no enviarse oportunamente a la Dirección General de Planeación y Desarrollo Urbano Sustentable; los informes y los datos que señala el reglamento de construcciones se sancionará con una multa de siete a veinticinco veces el valor diario de la Unidad de Medida y Actualización. 26. Por impedir y obstaculizar al personal de la Dirección General de Planeación y Desarrollo Urbano Sustentable, el cumplimiento de sus funciones se sancionará con una multa de seis a dieciséis veces el valor diario de la Unidad de Medida y Actualización. 27. Por omisión de jardines en zonas de restricción, por m2, además de su restitución se sancionará con una multa de cuatro a seis veces el valor diario de la Unidad de Medida y Actualización. 28. Infracción por concepto de omisión de estacionamiento, se sancionará tanto al propietario como al Director Responsable de Obra, quienes para estos efectos responden solidariamente, por cajón: A) Inmuebles de uso habitacional: a) Densidad alta se sancionará con una multa de cuatrocientas veces el valor diario de la Unidad de Medida y Actualización. b) Densidad mediase sancionará con una multa de seiscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización. c) Densidad baja se sancionará con una multa de novecientas veces el valor diario de la Unidad de Medida y Actualización. d) Densidad mínima se sancionará con una multa de mil veces el valor diario de la Unidad de Medida y Actualización. B) Inmuebles de uso no habitacional: a) Industrial se sancionará con una multa de quinientas veinte veces el valor diario de la Unidad de Medida y Actualización. b) Equipamientos y otros se sancionará con una multa de quinientas veinte veces el valor diario de la Unidad de Medida y Actualización. c) Comercial, turístico y de servicios se sancionará con una multa de novecientas setenta veces el valor diario de la Unidad de Medida y Actualización. 30. Por muros altos en servidumbres por metro cuadrado al frente por metro lineal se sancionará con una multa de diez a diecisiete veces el valor diario de la Unidad de Medida y Actualización. 31. La invasión del área de restricción se consignará con multa, de acuerdo al terreno invadido, y en su caso la demolición de las construcciones, con la siguiente tarifa por metro cuadrado se sancionará con una multa de cuatro a dieciséis veces el valor diario de la Unidad de Medida y Actualización. La marquesina, aleros, cubiertas, cornisas, balcones o cualquier otro tipo de salientes que excedan lo permitido por el reglamento de construcción, se equipara a lo señalado en el párrafo anterior. Así mismo las elevaciones por muros laterales, frontales y perimetrales a una altura superior a la permitida por el reglamento de construcciones y desarrollo urbano sustentable, se equipará a la invasión prevista en los párrafos que anteceden, teniéndose como terreno invadido el monto, en metros cuadrados, construidos en excesos a la altura permitida. La demolición señalada en los párrafos anteriores será a cargo del propietario; 32. Por iniciar construcciones o reconstrucciones, sin que hubiese tramitado previamente la licencia respectiva, de uno a tres tantos del importe de la licencia; 33. Por falta de publicación ordenada en el Código Urbano para el Estado de Jalisco, se impondrá una multa hasta de 1% del importe de las obras que se hayan realizado en ese momento de comprobarse la omisión. Por el reglamento de construcción se equipará a lo señalado en el párrafo anterior; 34. Por el incumplimiento de la obligación establecida en el artículo 298 del Código Urbano para el Estado de Jalisco se sancionará con una multa de una a un ciento ochenta veces el valor diario de la Unidad de Medida y Actualización 35. Por incumplimiento de los términos derivados de las normas del Código Urbano para el Estado de Jalisco, las autorizaciones de urbanizaciones y edificaciones, se suspenderán o revocarán; 36. La invasión de construcciones en la vía pública y de limitaciones de domicilio, se castigará con multa por el doble del valor del terreno invadido y la demolición de las propias construcciones; 37. Por dejar patio menor a lo autorizado se sancionará con una multa de diez a diecisiete veces el valor diario de la Unidad de Medida y Actualización. 38. Por dejar ventana sin ventilación adecuada o falta de espacios abiertos, se sancionará tanto al propietario como al Director Responsable de Obra, quienes para estos efectos responden solidariamente se sancionará con una multa de siete a quince veces el valor diario de la Unidad de Medida y Actualización. 39. Por tener fachada en mal estado en casa habitación, comercio u oficinas se sancionará con una multa de ocho a dieciocho veces el valor diario de la Unidad de Medida y Actualización. 40. Por no tramitar oportunamente los permisos para urbanizaciones, lotificaciones, construcciones o cualquiera de los mencionados en los artículos del 64 al 68 de esta Ley o no entregar con la debida oportunidad las porciones, porcentajes o aportaciones que de acuerdo con el Código Urbano para el Estado de Jalisco correspondiente al Municipio, de uno a tres tantos de las obligaciones eludidas; 41. Por infringir otras disposiciones del Código Urbano para el Estado de Jalisco y del Reglamento Estatal de Zonificación o del reglamento de construcción para el Municipio de Tonalá, Jalisco, en forma no prevista en los incisos anteriores se sancionará con una multa de diez a quinientas veinticinco veces el valor diario de la Unidad de Medida y Actualización. 42. Por falta de permiso para depositar material de construcción en lote vecino, por metro cúbico, de: \$26.00 A \$40.00 43. Por colocar junto a la guarnición cualquier elemento que resulte perjudicial o peligroso independientemente del retiro del mismo y por pieza se sancionará con una multa de una a dos veces el valor diario de la Unidad de Medida y Actualización. 44. Por afectar banquetas con rampas, gradas, cajetes o desniveles en el área peatonal, por metro cuadrado se sancionará con una multa de seis a diez veces el valor diario de la Unidad de Medida y Actualización. 45. Por violar sellos cuando una obra de edificación o urbanización terminada o en proceso se haya clausurado total o parcialmente, por cada sello se sancionará con una multa de veinticuatro a treinta y dos veces el valor diario de la Unidad de Medida y Actualización. 46. Por instalar mezcleros en la vía pública, además de su retiro y limpieza total del piso, por metro cuadrado se sancionará con una multa de tres a seis veces el valor diario de la Unidad de Medida y Actualización. 47. Por dañar de cualquier forma pavimentos, además del costo de su reposición por la autoridad Municipal, de acuerdo con los costos vigentes en el mercado, por metro cuadrado se sancionará con una multa de cinco a trece veces el valor diario de la Unidad de Medida y Actualización. 48. Por tener excavaciones inconclusas que pongan en peligro la integridad física de los transeúntes o la estabilidad de fincas vecinas, por metro cuadrado se sancionará con una multa de una a tres veces el valor diario de la Unidad de Medida y Actualización. 49. Por no colocar tápiales en las obras donde éstos sean necesarios independientemente de la colocación de los mismos, por metro lineal se sancionará con una multa de una a tres veces el valor diario de la Unidad de Medida y Actualización. 50. Por no colocar señalamientos objetivos que indiqué peligro en cualquier tipo de obras y por carecer de elementos de protección a los ciudadanos, independientemente de la colocación de los mismos se sancionará con una multa de veinticuatro a treinta y dos veces el valor diario de la Unidad de Medida y Actualización. 51. Por tener obras inconclusas, abandonadas o suspendidas, sin tápiales o cualquier vano que permita el ingreso a personal ajeno a la construcción, independientemente de corregir se sancionará con una multa de veinticuatro a treinta y dos veces el valor diario de la Unidad de Medida y Actualización. 52. Por falta de Certificado de Habitabilidad cuando la finca se encuentre habitada en caso de vivienda, o se encuentre en funcionamiento en los demás usos: a) Por vivienda se sancionará con una multa de treinta y seis veces el valor diario de la Unidad de Medida y Actualización. b) En usos no habitacionales se sancionará con una multa de setenta y dos veces el valor diario de la Unidad de Medida y Actualización. 53. Por modificar el proyecto de edificación ya autorizado, sin anuencia de la Dirección General de Planeación y Desarrollo Urbano Sustentable, se sancionará tanto al propietario como al Director Responsable de Obra quienes para estos efectos responden solidariamente se sancionará con una multa de ocho a cincuenta y dos veces el valor diario de la Unidad de Medida y Actualización. Los valores de las sanciones indicadas en los numerales 5, 19 y 54, se aplicarán independientemente de las acciones que se requieran para restablecer a su estado original, o bien de llevar a cabo la regularización de la construcción y del pago de los derechos que se generen; 54. Por no refrendar la vigencia de la licencia de construcción se sancionara tanto al propietario como al Director Responsable de Obra quienes para estos efectos responden solidariamente se sancionará con una multa de ocho a cincuenta y dos veces el valor diario de la Unidad de Medida y Actualización. 55. Por incumplimiento de los términos derivados respecto de las acciones urbanísticas autorizadas en base al Reglamento Estatal de Zonificación, en su artículo 61 fracción II, por utilizar muros medianeros, independientemente del régimen de propiedad que se trate, las autorizaciones de edificación se suspenderán o revocarán y se sancionará tanto al propietario como al Director Responsable de Obra, quienes para estos efectos responden solidariamente se sancionará con una multa de veinticinco a un ciento veinte veces el valor diario de la Unidad de Medida y Actualización. 56. Por realizar obras de urbanización sin que hubiese tramitado previamente la licencia correspondiente, pagará por concepto de multa de un tanto del importe de la licencia de respectiva. Independientemente del pago de la misma; 57. Por no refrendar la vigencia de la licencia de urbanización se sancionará con una multa de cincuenta y cuatro veces el valor diario de la Unidad de Medida y Actualización. 58. Por realizar venta de lotes sin la autorización correspondiente se sancionará con una multa de quinientas setenta veces el valor diario de la Unidad de Medida y Actualización. 59. Por modificar el proyecto definitivo de urbanización sin autorización de la Dirección General de Planeación y Desarrollo Urbano Sustentable se sancionará con una multa de quinientas cuarenta veces el valor diario de la Unidad de Medida y Actualización. 60. Por la colocación de estructuras para antenas de comunicación cuyos propietarios y/o obligados solidarios hayan iniciado trabajos o instalado en forma irregular, sin haber hecho ningún trámite para el permiso, además de cubrir los derechos correspondientes por el tiempo que lo hubieren ejercido, y en caso de salir improcedente de acuerdo al dictamen de uso de suelo, esta deberá ser retirada por el propietario en un plazo no mayor a 15 días, de lo contrario serán retirados por el municipio a costa del propietario así como deberán cubrir la multa correspondiente a tres tantos del costo permiso; 61. Por extravío de bitácora se sancionará con una multa de veinticuatro veces el valor diario de la Unidad de Medida y Actualización. 62. Por dejar o mantener en estado de abandono, la falta de conservación, mantenimiento, malas condiciones de seguridad o limpieza que presenten las áreas y predios sin edificar, los edificios, casas, bardas, cercas, torres, postes, ductos, líneas telefónicas, de gas, fibra óptica, línea de cable, para video, voz o datos, y cualquier otra construcción urbana, que por su incumplimiento requieran la ejecución de medidas de seguridad para la conservación de inmuebles o protección de personas o cosas, la cantidad de: 1,430 a 4,030 unidades de medida y actualización; 63. Por no retirar o desmontar la infraestructura de telecomunicaciones una vez que cumpla su vida útil o deje de ser utilizada para brindar el servicio de telecomunicaciones, de: 5 a 11 unidades de medida y actualización por metro lineal. 64. Por el uso de postes de alumbrado público que sean propiedad del municipio para soportar líneas de televisión por cable telefonía o fibra óptica, previa reparación del daño y retiro de cableado, se sancionara con una multa de 6 a 20 por cada poste VIII. Por violaciones al uso y aprovechamiento del agua: Las sanciones administrativas y fiscales por infringir las leyes, reglamentos, disposiciones, acuerdos y convenios, serán aplicadas con sujeción a lo dispuesto en el artículo 197 de la Ley de Hacienda Municipal del Estado de Jalisco y conforme a lo siguiente: Cuando el SIAPA, o el ayuntamiento, a través de sus inspecciones o verificaciones detecten violaciones a las disposiciones que se contemplan en la sección del agua potable, drenaje, alcantarillado y saneamiento, aplicará las siguientes sanciones: a) Aquellos usuarios, por cada vez que se opongan a la instalación del aparato medidor, se harán acreedores, a una multa de 50 veces de la Unidad de Medida y Actualización; b) Cuando los urbanizadores no den aviso al SIAPA, de la transmisión de dominio de los nuevos poseedores de lotes, se harán acreedores de una sanción económica equivalente a 250 veces de la Unidad de Medida y Actualización, por cada lote y por cada treinta días; c) Cuando se detecte en un predio que se encuentre bajo el régimen de servicio medido, una o más tomas en servicio sin medidor, se procederá a la brevedad posible a la instalación de medidores, o en su caso, a la cancelación correspondiente, y en tales condiciones por no haber dado aviso al SIAPA se impondrá al usuario una sanción económica equivalente a 200 veces de la Unidad de Medida y Actualización para usuarios domésticos y de 500 veces de la Unidad de Medida y Actualización para usuarios de otros usos, independientemente del pago que deberá realizar por concepto de consumos estimados; d) El urbanizador o constructor deberá apegarse a los proyectos ejecutivos autorizados por las autoridades correspondientes mismos que obran en los expedientes de factibilidad respectivos; en caso contrario se cobrará la diferencia que establece la ley, independientemente a lo anterior se aplicará una sanción económica equivalente a tres tantos más del monto que dejó de pagar por su negligencia u omisión; e) Cuando se sorprenda a los usuarios lavando cocheras, banquetas, calles, paredes, vehículos de cualquier tipo u objetos de cualquier naturaleza a chorro de manguera, se le impondrá una sanción económica equivalente a veinte días veces de la Unidad de Medida y Actualización; f) En los inmuebles de uso doméstico que tengan adeudo de cuatro meses o más y en los predios de otros usos que tengan adeudos de dos meses o más, el SIAPA o el ayuntamiento podrá realizar la suspensión total del servicio, o la cancelación de las descargas o albañales, previa notificación por escrito. El usuario deberá pagar sus adeudos, así como los gastos que originen las cancelaciones o suspensiones y posterior regularización. En caso de suspensión total del servicio de agua potable a usuarios de uso doméstico, acorde a lo dispuesto por la Ley del Agua para el Estado de Jalisco y sus Municipios, el SIAPA deberá garantizar a los mismos, a través del servicio de pipa, el acceso al agua potable para satisfacer sus necesidades vitales y sanitarias; el costo de dicho servicio para ello, será el establecido en el capítulo del agua, por evento y deberá cubrirse previo a la realización del servicio; g) Daños e inspección técnica: 1. Todos los daños que afecten a los medidores y sin perjuicio de que el SIAPA, promueva como corresponda el ejercicio de la acción penal que considere procedente, deberán ser cubiertos por los usuarios bajo cuya custodia se encuentren; cuando los usuarios o beneficiarios de inmuebles incurran en la violación de sellos de dichos aparatos, los destruyan total o parcialmente o impidan tomar lectura a los medidores, se impondrá una sanción económica equivalente a 25 veces de la Unidad de Medida y Actualización, independientemente del pago que por consumo, suministro, reparación y reposición señala esta ley. Las personas físicas o morales que con sus acciones u omisiones causen cualquier daño en la infraestructura o pongan en peligro la disponibilidad de agua potable para el abastecimiento del área metropolitana debido a daños a la infraestructura hidrosanitaria o a la mala utilización de los recursos o bien dañen el agua del subsuelo, o sus desechos perjudiquen el alcantarillado o el drenaje, deberán pagar por tal concepto, una sanción económica de 50 a 500 veces de la Unidad de Medida y Actualización; de conformidad con los trabajos técnicos realizados y la gravedad de los daños causados, además de lo anterior, la institución clausurará las tomas o descargas hasta en tanto el usuario realice las obras materiales por su cuenta y riesgo que eliminen el problema según las especificaciones que determine el SIAPA, o que en su defecto efectúe el pago correspondiente cuando los trabajos los realice el SIAPA, de manera directa. Cuando sea el SIAPA quien realice los trabajos a que se refiere el arábigo anterior, el usuario, persona física o jurídica responsable de los daños causados, pagara al SIAPA independientemente de la sanción establecida, el costo del servicio por reparación o saneamiento incluyendo la utilización de insumos, de conformidad con la siguiente tabla: Inspección 1-2 horas Inspección 3-5 horas Inspección 6-12 horas m. cromatografía por muestra m. agua residuales por muestra s. green por litro o. door kill porlitro h. absorbentes por hoja Musgo por Kg. Jabón por bolsa v. cámara por hora Vactor por hora Ácido por kilogramo Bicarbonato por kilogramo Trajes a Trajes b Trajes c Canister por pieza Comunicaciones 1-12 horas Cuadrilla alcantarillado 1 hora Técnico supervisor una hora Unidad móvil de monitoreo 1-3 horas Unidad móvil de monitoreo 4-6 horas Pipa por viaje Tratándose de instalaciones, infraestructura o equipos no especificados anteriormente, el responsable de los daños cubrirá los gastos que se generen por la reparación de los mismos conforme a la cuantificación que se realice de ellos, aunado al cálculo del volumen de agua conforme al costo de producción por m3 de SIAPA; h) Cuando los usuarios conecten a los predios tomas de agua potable o descargas de drenaje clandestinamente o sin autorización del SIAPA, Se procederá en su caso a las cancelaciones correspondientes y consecuentemente se impondrá una sanción económica equivalente de 50 y 200 veces de la Unidad de Medida y Actualización para uso doméstico y otros usos respectivamente, independientemente del cobro que mediante el cálculo realice el Organismo y de la denuncia penal que el Organismo presente en contra de quién o quienes resulten responsables. i) En el supuesto que el usuario proporcione datos falsos al solicitar su conexión, se impondrá una sanción económica equivalente a 50 veces de la Unidad de Medida y Actualización. j) Cuando se detecte en un predio, una toma de agua potable puenteada o con derivación para evitar total o parcialmente que el medidor registre el consumo real de agua potable del inmueble, consecuentemente a estos ilícitos de inmediato se eliminarán las anomalías y se cobrarán los consumos de agua potable que dejo de pagar, tomando como base los nuevos promedios de consumo que generen y que registre el medidor, independientemente de lo anterior se impondrá al usuario una sanción equivalente de 50 a 500 veces de la Unidad de Medida y Actualización, independientemente de la denuncia penal que el Organismo presente en contra de quién o quienes resulten responsables. k) Cuando al usuario se le sorprenda vertiendo al drenaje descargas continuas o intermitentes con características agresivas al sistema de alcantarillado, como son: valores de PH menores de 5.5 o mayores de 10 unidades, temperaturas por encima de los 40° C y sólidos sediméntales por encima de la Normatividad vigente, deberá pagar una multa de 50 a 500 veces de la Unidad de Medida y Actualización conforme a las siguientes tablas: TABLA DE COSTOS POR INCUMPLIMIENTO PARA PH RANGO DE INCUMPLIMIENTO De 0 hasta 0.5 De 0.5 hasta 1 De 1 hasta 1.5 De 1.5 hasta 2 De 2 hasta 2.5 De 2.5 hasta 3 De 3 hasta 3.50 De 3.5 hasta 4 De 4 hasta 4.50 De 4.5 hasta 5 De 5 hasta 5.5 Rango de incumplimiento se calcula considerando el valor detectado de PH menos el límite permisible ácido o alcalino. 5.50 PH Acido = Rango de incumplimiento ácido. PH Alcalino 10.00 = Rango de incumplimiento alcalino. RANGO DE INCUMPLIMIENTO MAYOR DE 40º HASTA 45º MAYOR DE 45º HASTA 50º MAYOR DE 50º HASTA 55º MAYOR DE 55º HASTA 60º MAYOR DE 60º HASTA 65º MAYOR DE 65º HASTA 70° MAYOR DE 70º HASTA 75º MAYOR DE 75º HASTA 80º MAYOR DE 80º HASTA 85º MAYOR DE 85º HASTA 90º MAYOR DE 90º Y en caso de demostrarse que existe daño a las línea por alguno de estos parámetros o la combinación de dos o más se hará responsable de la reparación del tramo dañado, así como de los costos originados por el operativo montado para la corrección de la contingencia; l) Cuando se oponga u obstaculice la verificación y medición que el SIAPA, requiere efectuar para la determinación y liquidación de créditos fiscales derivados de los servicios de agua potable, alcantarillado, drenaje o saneamiento, se aplicará una multa de 50 a 500 veces de la Unidad de Medida y Actualización; m) Las sanciones por incumplimiento a convenios de pago de servicios o Tarifas celebrados con el SIAPA, serán aplicadas de conformidad a lo que en ellos se estipule y en su defecto, con multa de hasta el importe de 10 veces de la Unidad de Medida y Actualización, siempre y cuando no exceda el 5% del saldo del convenio existente al momento de su cancelación; IX. Violaciones con relación a la matanza de ganado y rastro: a) Por la matanza clandestina de ganado se sancionara con una multa por cabeza: 1.- Bovino cuarenta y ocho veces el valor diario de la Unidad de Medida y Actualización. 2.- Porcino catorce veces el valor diario de la Unidad de Medida y Actualización. 3.- Equino, mular y asnal diez veces el valor diario de la Unidad de Medida y Actualización. 4.- Ovicaprino catorce veces el valor diario de la Unidad de Medida y Actualización. 5.- Ternera siete veces el valor diario de la Unidad de Medida y Actualización. 6.- Aves y otros seis veces el valor diario de la Unidad de Medida y Actualización. b) Por introducir carnes del extranjero o de otros lugares metropolitana así como de la República, por kilo: fuera de la zona 1.- Bovino: \$2.00 2.- Porcino: \$2.00 3.- Ovicaprino: \$2.00 4.- Conejos y otras especies: \$2.00 c) Por evadir la inspección sanitaria del resguardo del rastro, independienKtemente de su decomiso y del pago originado por los exámenes de sanidad que se efectúen, por kilo: 1.- Bovino: \$2.00 2.- Porcino: \$2.00 3.- Ovicaprino: \$2.00 4.- Conejos y otras especies: \$2.00 d) Por vender carne no apta para el consumo humano, independientemente de su decomiso y del pago originado por los exámenes de sanidad que se efectúen se sancionará con una multa de ciento noventa y tres veces el valor diario de la Unidad de Medida y Actualización. e) Por tener acceso a casa habitación en los expendios de carne se sancionará con una multa de seis veces el valor diario de la Unidad de Medida y Actualización. f) Por matar más ganado del que se autorice en los permisos correspondientes, por cabeza se sancionará con una multa de 0.5 veces el valor diario de la Unidad de Medida y Actualización. g) Por transportar carne en condiciones insalubres, independientemente del decomiso de los productos y de los exámenes de sanidad a que dé lugar se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización. h) Por carecer de documentación que acredite la procedencia del ganado que se sacrifique, independientemente de la confiscación de la carne se sancionará con una multa de trece veces el valor diario de la Unidad de Medida y Actualización. i) Por condiciones insalubres de mataderos, cámaras de refrigeración, Congeladores, refrigeradores vitrinas, mostradores y expendio donde se venda o transforme carne para el consumo humano se sancionará con una multa de cuarenta y cuatro veces el valor diario de la Unidad de Medida y Actualización. j) Por falsificación de sellos o firmas del rastro o resguardo, independientemente del decomiso del producto, documentos y sellos y de las demás acciones a que haya lugar se sancionará con una multa de un ciento cuarenta veces el valor diario de la Unidad de Medida y Actualización. k) Por acarreo de carnes del rastro en vehículos que no tengan autorización del H. Ayuntamiento por cada día que se haga el acarreo se sancionará con una multa de diecisiete veces el valor diario de la Unidad de Medida y Actualización. I) Por infringir otras disposiciones en materia de matanza de ganado y rastro de aves se sancionará con una multa de veinte veces el valor diario de la Unidad de Medida y Actualización. m) Por expender carnes rojas en Ios tianguis y en vías púbIicas, independientemente de su decomiso se sancionará con una multa de dieciocho veces el valor diario de la Unidad de Medida y Actualización. n) A quien exponga Ia saIud de Ia pobIación aI vender carne de cerdo por carne de res, independientemente deI decomiso deI producto y Ios exámenes de sanidad y de tipificación de especie a que dé Iugar se sancionará con una multa de un ciento diez veces el valor diario de la Unidad de Medida y Actualización. X. VioIación aI RegIamento de MoviIidad y Transporte deI Municipio de TonaIá, JaIisco, en materia de Estacionamientos y Estacionómetros: A. Estacionamiento en vía PúbIica: 1) Por omitir eI pago de Ia tarifa de estacionamientos o estacionómetros se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización. 2) Por estacionar vehícuIos invadiendo parte de dos Iugares cubiertos por estacionómetros se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización. 3) Por estacionar vehícuIos invadiendo parte de un Iugar cubierto por estacionómetros o de Ia entrada a cochera, de taI manera que impida o dificuIte eI acceso a otro vehícuIo se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización. 4) Por estacionarse sin derecho en espacio autorizado como excIusivo, por Ia autoridad correspondiente se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización. 5) Por introducir objetos diferentes a Ia moneda correspondiente aI aparato de estacionómetros además deI pago de Ios daños que sufran eI propio aparato se sancionará con una multa de siete veces el valor diario de la Unidad de Medida y Actualización. 6) Por señaIar espacios sin autorización, como estacionamientos excIusivos en Ia vía púbIica se sancionará con una multa de siete veces el valor diario de la Unidad de Medida y Actualización. a. En cordón, por metro IineaI se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización. b. En batería, por metro IineaI se sancionará con una multa de tres veces el valor diario de la Unidad de Medida y Actualización. 7) Por obstruir eI espacio de un estacionamiento cubierto por estacionómetro, con materiaI de obra de construcción, puesto de vendimias, fijos o ambuIantes tipo tianguis, por día se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización. 8) Por aIterar Ias tarifas autorizadas por aI Ayuntamiento en Ios estacionómetros púbIicos se sancionará con una multa de cuarenta a sesenta y dos veces el valor diario de la Unidad de Medida y Actualización. 9) Por no tener vigentes Ios permisos correspondientes, para Ia utiIización de espacios como estacionamientos excIusivos en Ia vía púbIica, de uno a tres tantos deI vaIor deI permiso; 10) Por tener señaIados más metros de Ios autorizados, para utiIizar espacio como estacionamiento excIusivo en Ia vía púbIica por metro excedente se sancionará con una multa de tres veces el valor diario de la Unidad de Medida y Actualización. 11) Por retirar sin autorización aparatos de estacionómetros del lugar en que se encuentran enclavados, independientemente del pago correspondiente a la reparación del daño y demás acciones que haya lugar se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización. 12) Por estacionar vehículos en las banquetas y en áreas no autorizadas o zonas prohibidas por la autoridad competente se sancionará con una multa de ocho a treinta y cinco veces el valor diario de la Unidad de Medida y Actualización. 13) Por obstruir con objetos y materiales el espacio para impedir que los vehículos se estacionen en la vía pública, por metro lineal se sancionará con una multa de seis a veintiséis veces el valor diario de la Unidad de Medida y Actualización. 14) Por infringir otras disposiciones de los reglamentos de estacionamientos y estacionómetros en forma no prevista en los incisos anteriores se sancionará con una multa de diecisiete veces el valor diario de la Unidad de Medida y Actualización. 15) Por obstaculizar o impedir de cualquier manera las acciones y verificación que lleve a cabo el personal de inspección y vigilancia o quien funja como tal, así como limitar el ingreso de monedas al aparato de estacionómetros o agredir, insultar o amedrentar a los agentes de movilidad se sancionará con una multa de veintitrés veces el valor diario de la Unidad de Medida y Actualización. 16) Por duplicar, falsificar, alterar o sustituir indebidamente el permiso o tarjetón para estacionómetros, o cambiarlo a otro vehículo independientemente de la cancelación de dicho permiso se sancionará con una multa de treinta y cuatro veces el valor diario de la Unidad de Medida y Actualización. 17) Por alterar, falsificar o duplicar los recibos de pago expedidos por los estacionómetros multiespacios, folios de infracción, candados de estacionamiento exclusivo o cualquier documento oficial, independientemente de las acciones legales a que haya lugar se sancionará con una multa de treinta y cuatro veces el valor diario de la Unidad de Medida y Actualización. 18) Por agredir física o verbalmente al personal de inspección y verificación, autorizado o de quien funja como tal se sancionará con una multa de treinta y seis veces el valor diario de la Unidad de Medida y Actualización. 19) Por cambiar el folio de un automóvil a otro de diferente placa se sancionará con una multa de cuatro a ocho veces el valor diario de la Unidad de Medida y Actualización. 20) Por estacionarse en zonas autorizadas de carga y descarga por más de 15 minutos sin movimiento se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización. 21) Por efectuar maniobras de carga y descarga en espacios cubiertos por estacionómetros sin el permiso de la autoridad Municipal correspondiente se sancionará con una multa de ocho a catorce veces el valor diario de la Unidad de Medida y Actualización. 22) Por estacionarse en espacio autorizado como exclusivo u obstruir rampas, para personas con discapacidad en zona regulada por estacionómetros, estacionamientos, en vía pública, centros, plazas comerciales y lugares de autoservicio se sancionará con una multa de cuarenta y tres veces el valor diario de la Unidad de Medida y Actualización. 23) Por obstruir cualquier sitio destinado para bicicletas como ciclovías y ciclopuertos se sancionará con una multa de diecisiete veces el valor diario de la Unidad de Medida y Actualización. 24) Por utilizar el estacionamiento exclusivo con fines distintos a lo establecido en el Reglamento de Movilidad y Transporte del Municipio de Tonalá, Jalisco se sancionará con una multa de sesenta y tres a un ciento treinta y dos veces el valor diario de la Unidad de Medida y Actualización. 25) Por estacionar motocicletas o cualquier otro vehículo en espacios exclusivos para bicicletas se sancionará con una multa de dieciséis a sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización. B. Estacionamientos Públicos: a) Por incumplir las obligaciones de los propietarios y/o administradores de estacionamientos: 1) Por no contar con rampas y equipamiento para la accesibilidad universal se sancionará con una multa de un ciento quince veces el valor diario de la Unidad de Medida y Actualización. 2) Por no reservar un cajón por cada 10 diez, para vehículos de personas con discapacidad se sancionará con una multa de un ciento quince a un ciento setenta y tres veces el valor diario de la Unidad de Medida y Actualización. 3) Por no contar con 4 espacios para uso servicio de motocicletas por cada 20 espacios para vehículos se sancionará con una multa de dieciséis a sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización. 4) Por no mantener libres de obstáculos los carriles de entrada y salida y no mantener libres los de circulación a excepción de que sean instrumentos de control de tránsito y circulación se sancionará con una multa de dieciséis a sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización. 5) Por no contar o mantener en condiciones higiénicas los sanitarios para el servicio de los usuarios del estacionamiento público se sancionará con una multa de quince veces el valor diario de la Unidad de Medida y Actualización. 6) Por no tener caseta de cobro o máquina automatizada de cobro o no tener a la vista la tarifa autorizada se sancionará con una multa de dieciséis a sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización. 7) Por no tener a la vista los horarios de servicio se sancionará con una multa de treinta y uno a sesenta y dos veces el valor diario de la Unidad de Medida y Actualización. 8) Por no cumplir el horario autorizado por el ayuntamiento, el que deberá ser visible al público se sancionará con una multa de tres a seis veces el valor diario de la Unidad de Medida y Actualización. 9) Por no contar con permiso o licencia para operar el giro de estacionamiento de uno a tres tantos del costo. 10) Por no tener a la vista las tarifas autorizadas por el ayuntamiento se sancionará con una multa de dieciséis a sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización. 11) Por dejar de prestar el servicio de estacionamiento público en días u horas contenidas en el convenio de concesión otorgado por el ayuntamiento se sancionará con una multa de treinta y uno a sesenta y dos veces el valor diario de la Unidad de Medida y Actualización. 12) Por no expedir boletos o comprobantes autorizados y/o no utilizar la serie registrada en la Dirección de Movilidad se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización. 13) Por trámite o formato por el extravío del boleto, pero esto no lo exime del pago de la tarifa de estacionamiento ya utilizada se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización. 14) Por no llenar los boletos (talonario y comprobante usuario), con los datos que exige el Reglamento de Movilidad y Transporte del Municipio de Tonalá, Jalisco se sancionará con una multa de veintitres veces el valor diario de la Unidad de Medida y Actualización. 15) Por no colocar anuncio, informando si se encuentren ocupados todos los lugares autorizados o si existen lugares vacantes de estacionamiento, a la entrada del establecimiento se sancionará con una multa de seis a catorce veces el valor diario de la Unidad de Medida y Actualización. 16) Por no tener formatos de inventario se sancionará con una multa de seis a catorce veces el valor diario de la Unidad de Medida y Actualización. 17) Por no contar con herramientas y aditamentos de protección tales como extinguidores, botes areneros, palas, hidrantes, topes de contención, señalamiento de cajones, de entrada y salida, así como de velocidad máxima permitida se sancionará con una multa de seis a catorce veces el valor diario de la Unidad de Medida y Actualización. 18) Por no portar el concesionario y sus empleados, una identificación visible al público, se sancionará con una multa de seis a catorce veces el valor diario de la Unidad de Medida y Actualización. 19) Por tener sobrecupo de vehículos en relación con la capacidad de cajones del estacionamiento, registrada y autorizada por el ayuntamiento se sancionará con una multa de seis a catorce veces el valor diario de la Unidad de Medida y Actualización. 20) por no exhibir al ingreso del estacionamiento y de manera visible, un rotulo de 1.50 por 2.00 metros, que como mínimo deberá contener lo establecido en el Articulo 114, Fracción XXIV del Reglamento de Movilidad y Transporte del Municipio de Tonalá, Jalisco se sancionará con una multa de seis a catorce veces el valor diario de la Unidad de Medida y Actualización. 21) Por no tener un lugar visible para el público, o no mantener en óptimas condiciones, la declaración expresa de responsabilidades de los daños que sufran los vehículos bajo custodia en un estacionamiento de servicios públicos se sancionará con una multa de seis a nueve veces el valor diario de la Unidad de Medida y Actualización. 22) Por no tener en el estacionamiento el libro de registro de vehículos pensionados y/o no estar autorizado por la oficina de estacionamiento se sancionará con una multa de seis a quince veces el valor diario de la Unidad de Medida y Actualización. Si el pago de las infracciones a que se refieren en el apartado A. incisos 1), 2), 3), 4), 12), 22) y 23) de esta fracción se efectúa dentro de los cinco días hábiles siguientes a la fecha del folio de la infracción correspondiente, tendrá una reducción del 50% en el pago de dicho folio; en caso del apartado A. inciso 12), para tener acceso a dicha deducción, el propietario del vehículo infraccionado, deberá acreditar su asistencia al “Curso de Educación y Sensibilización Vial” que imparte la Dirección de Movilidad, dentro del plazo establecido, lo anterior siempre y cuando el infractor no haya cometido la misma falta previamente tres años antes, de lo contrario no podrá gozar de dicho beneficio. en caso del apartado A. inciso 22), si el propietario del vehículo es un adulto mayor, padece una discapacidad motriz o es mujer en estado de gravidez, de presentarse dentro de los 5 cinco días hábiles siguientes a la fecha del folio de la infracción, podrán gozar del descuento referido siempre y cuando tramiten el candado de estacionamiento correspondiente en el momento, presentando documento que compruebe la posesión del vehículo, identificación oficial vigente y estudio o documento expedido por autoridad competente que avale discapacidad motriz, el estado de gravidez o ser adulto mayor. La multa por estacionarse obstruyendo en zonas autorizadas de carga y descarga mencionada en el apartado A. inciso 20) podrá tener una reducción del 20%, en caso de pagar dentro de los 5 cinco días hábiles siguientes a la fecha del folio de la infracción correspondiente. XI. Violaciones al Reglamento de Parques y Jardines: a) Las infracciones a este reglamento, se sancionarán con multa de tres a veintisiete veces el valor diario de la Unidad de Medida y Actualización. XII. Por contravención a las disposiciones de la Ley de Protección Civil Del Estado de Jalisco, el Municipio percibirá los ingresos por concepto de multas, derivado de las sanciones que se impongan, en los términos de la propia ley; a) Los administradores, gerentes, poseedores, arrendatarios o propietarios de edificios que por su uso y destino, reciban una afluencia masiva de personas, están obligados a elaborar y hacer cumplir un programa específico de protección civil, como lo señala el Capítulo Único De las Disposiciones Generales en el artículo 5 y 6 se sancionará con una multa de diez a cien veces el valor diario de la Unidad de Medida y Actualización. b) En caso de no cumplir con los requisitos mencionados en el artículo 75, fracción XXIII inciso g) de la presente ley, se harán acreedores a la sanción mencionada en el artículo 72 del Reglamento Municipal de Protección Civil de Tonalá Jalisco se sancionará con una multa de noventa y siete a trescientos cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización. c) Se sancionara a toda aquella persona física o moral que sea objeto de un siniestro por causa de negligencia y/o desacato a las recomendaciones de la Unidad Municipal de Protección Civil, sin perjuicio de la responsabilidad penal en que incurran, se sancionará con una multa de trescientos treinta a novecientas diez veces el valor diario de la Unidad de Medida y Actualización. d) En caso de incumplimiento a cualquier otra obligación que determine el Reglamento Municipal de Protección Civil, distinta a la establecida en los artículos 5, 6, 7 y 8, y los del apartado de las sanciones, se sancionará con una multa de diez a cien veces el valor diario de la Unidad de Medida y Actualización. XIII. Las violaciones de carácter ecológico, además de reparar el daño ambiental, se aplicarán las sanciones establecidas en el Código Para La Protección Ambiental, Cambio Climático Y Sustentabilidad Del Municipio De Tonalá, Jalisco; por contravenir los ordenamientos municipales vigentes referentes al control y protección al medio ambiente: 1. . Por carecer del dictamen favorable en materia de evaluación del impacto ambiental emitido por La Dirección de Ecología y Cambio Climático; según la importancia y daño ecológico ocasionado al medio ambiente: a. En aquellos giros normados por la Dirección de Padrón y Licencias, según la gravedad del daño al medio ambiente y entorno ecológico se sancionará con una multa de nueve a setenta y seis veces el valor diario de la Unidad de Medida y Actualización. b) Quien realice la explotación de un banco de material sin contar con la licencia respectiva, se le sancionará con multa de cien a quinientas Unidades de Medida y Actualización (UMA) y clausura de la explotación del banco de material. 2. Constituyen infracciones en materia de impacto ambiental las siguientes conductas y serán sancionadas con multa de diez a ciento cincuenta veces el valor diario de la Unidad de Medida y Actualización (UMA). a) Por iniciar o realizar obras o actividades sujetas a evaluación en materia de impacto ambiental sin contar con la autorización requerida; b) Por incumplir las medidas de mitigación propuestas en el estudio de impacto ambiental; c) Por incumplir las condicionantes que en su caso establezca el resolutivo en materia de impacto ambiental que se hubiera obtenido por parte de la autoridad competente; d) Por no contar con dictamen de impacto ambiental para la construcción o urbanización estando obligado a ello y; e) Por no cumplir con lo establecido en la manifestación de impacto ambiental (MIA) de construcción. 3. Son infracciones en materia de conservación y aprovechamiento del agua las siguientes y serán sancionadas con multa de sesenta a mil doscientos veinte veces el valor diario de la Unidad de Medida y Actualización (UMA). a) Por realizar la descarga fortuita o intencional, permanente o temporal de aguas residuales a las redes de drenaje o infraestructura hidráulica municipales sin contar con la autorización correspondiente y/o exceder los límites máximos permisibles de contaminantes establecidos en la normatividad vigente o en las Condiciones Particulares de Descarga que para el caso establezca la autoridad municipal; b) Por el depósito de basura, residuos y sustancias prohibidas a los sistemas de alcantarillado municipal, en las corrientes de agua y embalses, en el suelo o subsuelo, que afecten con ello las características físicas, químicas u orgánicas del agua y comprometiendo los procesos biológicos que se desarrollan en los mismos, su aprovechamiento, uso o explotación posterior o que pueda generar riesgos o problemas de salud y; c) Por desperdiciar agua mediante su uso no controlado o no realizar las acciones que le correspondan para evitar su desperdicio; 4. Son infracciones en materia de conservación y aprovechamiento del suelo las siguientes y serán sancionadas con multa de cien a mil doscientas veinte veces el valor diario de la Unidad de Medida y Actualización (UMA). a) Por realizar con o sin derecho la remoción de la capa fértil del suelo y no aprovechar el material de despalme y; b) Por generar daño en el suelo en los términos del artículo 26 Código para la Protección Ambiental, Cambio Climático y Sustentabilidad del Municipio de Tonalá, Jalisco 5. Son infracciones en materia de emisiones a la atmósfera las siguientes y serán sancionadas con multa de cincuenta a doscientas veces el valor diario de la Unidad de Medida y Actualización (UMA). a) Por realizar emisiones a la atmósfera sin que la licencia de giro contemple el concepto en los términos del Código para la Protección Ambiental, Cambio Climático y Sustentabilidad del Municipio de Tonalá, Jalisco: b) Por asentar datos falsos o erróneos en la manifestación de emisiones a la atmósfera al momento de solicitar la licencia de giro o su refrendo; c) Por no realizar las modificaciones o adecuaciones que le sean requeridos por la autoridad competente en los plazos determinados; d) Por no contar con equipos de control, reducción y conducción de las emisiones a la atmósfera o no operarlos debidamente; e) Por no realizar el mantenimiento periódico de los equipos de combustión o no llevar el registro de dichas intervenciones y; f) Por no efectuar los estudios requeridos en el plazo que le sea indicado o no presentarlos para su validación. g). Quien opere unidades productoras de cerámicos y ladrillos sin contar con la licencia respectiva, será sancionado con multa de trescientas a quinientas Unidades de Medida y Actualización (UMA). 6. Son infracciones en materia de emisiones de ruido, vibraciones, energía térmica, energía lumínica u olores perjudiciales las siguientes y serán sancionadas con multa de sesenta a quinientas veces el valor diario de la Unidad de Medida y Actualización (UMA). a) Por realizar emisiones de ruido, vibraciones, energía térmica, energía lumínica u olores perjudiciales sin que la licencia de giro contemple el concepto en los términos del Código para la Protección Ambiental, Cambio Climático y Sustentabilidad del municipio de Tonalá, Jalisco vigente; b) Por asentar datos falsos o erróneos en la manifestación de emisiones de ruido, vibraciones, energía térmica, energía lumínica u olores perjudiciales al momento de solicitar la licencia de giro o su refrendo; c) Por no realizar las modificaciones o adecuaciones que le sean requeridos por la autoridad competente en los plazos determinados; d) Por no contar con equipos, sistemas y aditamentos necesarios para reducir los efectos negativos al ambiente de las emisiones de ruido, vibraciones, energía térmica, energía lumínica u olores perjudiciales o no operarlos debidamente; e) Por emitir emisiones de ruido, vibraciones, energía térmica, energía lumínica u olores perjudiciales que trasciendan el límite establecido en la Normas oficiales y estatales correspondientes; f) Por no efectuar los estudios requeridos por la autoridad competente en el plazo que le sea indicado o no presentarlos para su validación y; g) Quien realice quemas sin cumplimentar lo establecido en el Código para la Protección Ambiental, Cambio Climático y Sustentabilidad del municipio de Tonalá, Jalisco, se le sancionará con multa de cien a trescientas Unidades de Medida y Actualización (UMA). h) A las casas habitación, giros y comercios que generen ruido excesivo que supere los decibeles en los horarios establecidos en la NOM-081SEMARNAT-1994, se le sancionará con una multa de 20 veinte a 150 ciento cincuenta unidades de Medida de Actualización (UMA), sanción que se duplicará o triplicará en caso de reincidencia. i) Cuando en un año de calendario un giro o comercio sea sancionado en más de una ocasión por rebasar los límites máximos permisibles establecidos en la NOM-081-SEMARNAT-1994, se podrá proceder a la clausura definitiva, asimismo revocar su licencia. j) A los comerciantes que lleven a cabo sus actividades comerciales en cualesquiera de sus modalidades y proporcionen a los consumidores bolsas de plástico para acarreo y popotes de un solo uso, siendo excepción aquellos productos que cumplan las disposiciones establecidas en la Norma Ambiental Estatal NAE-SEMADET-010/2019, se les sancionará con una multa de 20 a 60 unidades de Medida de Actualización (UMA), sanción que se duplicará en caso de reincidencia. k) A los giros y comercios, así como, empresas, fabricas, parques industriales que emitan ruidos, vibraciones, energía térmica o lumínica, así como, generaciones de olores que generen molestias que menoscaben la calidad de vida de quienes los padecen, se le sancionará con una multa de 20 veinte a 250 doscientos cincuenta unidades de medida de actualización (UMA), sanción que se podrá duplicar en caso de reincidencia. 7. Será motivo de infracción para los establecimientos que realicen actividades propias de establos o similares, curtidoras, explotaciones avícolas, pecuarias y demás que generen olores perjudiciales, cualquiera de los supuestos establecidos en el artículo 146 del Código para la Protección Ambiental, Cambio Climático y Sustentabilidad del municipio de Tonalá, Jalisco, así como no cumplir con lo establecido en el capítulo denominado de las granjas dentro dela mancha urbana y serán sancionadas con multa de cincuenta a doscientas Unidades de Medida y Actualización (UMA). 8. Son infracciones en materia de residuos las establecidas en la Ley de Gestión Integral de los Residuos del Estado de Jalisco, así como las siguientes, serán sancionadas con multa de treinta y cuatro a sesenta veces el valor diario de la Unidad de Medida y Actualización (UMA). a. Por desechar o tirar residuos en la vía pública; b. Por desechar o tirar residuos en cualquier otro lugar u horario no autorizado a ese fin; c. Por realizar el manejo de residuos sólidos urbanos sin contar con la autorización municipal correspondiente y; d. Por incumplir con las obligaciones previstas en la reglamentación municipal y la legislación del Estado en materia de residuos. 9. Será motivo de infracción por lo que ve al presente capítulo de neumáticos, cualquier violación a lo establecido en el artículo 146 del Código para la Protección Ambiental, Cambio Climático y Sustentabilidad del municipio de Tonalá, Jalisco vigente y serán sancionadas con multa de cuarenta y cinco a ochocientas veces el valor diario de la Unidad de Medida y Actualización (UMA). 10. Constituyen infracciones en materia de incendios forestales las siguientes y serán sancionadas con multa de veinte a doscientas veces el valor diario de la Unidad de Medida y Actualización (UMA). a) Por no haber restaurado los terrenos de uso forestal en el plazo de dos años de ocurrido el siniestro; b) Por no dar aviso de uso del fuego a la autoridad municipal en los términos de este reglamento y las Normas Oficiales correspondientes y; c) Por iniciar un incendio en área forestal 11. Son infracciones en materia de arbolado urbano las siguientes: a) Quien por cualquier medio derribe un árbol sin cumplir con lo estipulado en el presente Código de Protección Ambiental, Cambio Climático y Sustentabilidad del Municipio, se le sancionará con una multa de cincuenta a quinientas Unidades de Medida y Actualización (UMA), lo anterior independientemente de la compensación o sustitución del arbolado que para el caso determine la Dirección de Ecología y Cambio Climático. b. Quien realice la poda en un árbol de tal manera que imposibilite la regeneración de este, será sancionado con una multa de veinte a trescientas Unidades de Medida y Actualización (UMA), sanción que se duplicará o triplicará en caso de que la poda haya sido practicada a más de un árbol, lo anterior independientemente de la compensación o sustitución del arbolado que para el caso determine la Dirección de Ecología y Cambio Climático. c. Quien induzca o cause la muerte de un árbol mediante otros medios o métodos diversos a la poda o derribo, se le sancionará con una multa de veinte a trescientas Unidades de Medida y Actualización (UMA), sanción que se duplicará o triplicará en caso de que la poda haya sido practicada a más de un árbol, lo anterior independientemente de la compensación o sustitución del arbolado que para el caso determine la Dirección de Ecología y Cambio Climático. d) Quien cause cualquier tipo de daño a las áreas verdes o arbolado conforme lo señalado en el presente ordenamiento será sancionado con multa de veinte a cien Unidades de Medida y Actualización (UMA), lo anterior independientemente de la compensación o sustitución de vegetación o arbolado que para el caso determine La Dirección de Ecología y Cambio Climático e. A cualquier persona que se le sorprenda clavando letreros, amarrando lazos o cualquier otro tipo de objeto que dañe al o los árboles ubicados en vía pública, se le sancionará con una multa de 20 a 350 unidades de medida de actualización, duplicándose o triplicándose en caso de reincidencia. f. En casos de reincidencia se aplicará el doble de la sanción que se haya impuesto con anterioridad y, si se persiste en las mismas faltas, se sancionará además con la cancelación de la licencia y clausura. g. En los demás casos no previstos se sancionará al infractor con multa de cincuenta a quinientas Unidades de Medida y Actualización (UMA). 12. Quien opere Unidades productoras de cerámica, sin contar con la licencia respectiva, permiso y que no se encuentre registrada en el padrón de la Dirección Ecología y Cambio Climático, será sancionada con multa de trescientos a quinientas veces el valor diario de la Unidad de Medida y Actualización (UMA). 13. Quien realice quemas sin cumplimentar lo establecido en el Código de Protección Ambiental, Cambio Climático y Sustentabilidad, se le sancionara con multa de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización (UMA). 14. En casos de reincidencia, se aplicará el doble de la sanción que se haya impuesto con anterioridad, y si se persiste en las mismas faltas, se sancionará además con la cancelación de la licencia y clausura. 15. En los demás casos no previstos, se sancionará al infractor con multa de cincuenta a quinientas veces el valor diario de la Unidad de Medida y Actualización (UMA). 16. A cualquier transportista que se le sorprenda tirando escombro (residuos de la construcción), así como, llantas (neumáticos de cualquier tamaño) en lugares públicos se le sancionará con una multa de 100 cien 650 seiscientas cincuenta unidades de Medida de Actualización (UMA), así como, dar a vista a la Autoridad Estatal competente para que proceda conforme a derecho corresponda. 17. A los vehículos que transportes residuos sólidos urbanos o cualquier tipo de material y que no porten lona en el trayecto que comprende la jurisdicción del municipio de Tonalá, se procederá a emitir la sanción correspondiente al conductor y/o propietario del vehículo o persona física o jurídica que contrate los servicios correspondientes con una multa de 40 cuarenta a 300 trescientas unidades de medida de actualización (UMA), sanción que se podrá duplicar o triplicar en caso de reincidencia. 18. A las personas que se les sorprenda tirando o arrojando cualquier tipo de residuo o basura a la vía pública, se les sancionará con multa de 10 diez a 100 cien unidades de medida de actualización (UMA), sanción que se podrá duplicar en caso de reincidencia. XIV. Por no pagar el uso de instalaciones subterráneas de uno a tres tantos de los derechos no cubiertos; XV. A quienes adquieran bienes muebles contraviniendo lo dispuesto en el artículo 301 de la Ley de Hacienda Municipal del Estado de Jalisco en vigor se sancionará con una multa de sesenta y seis a doscientas veces el valor diario de la Unidad de Medida y Actualización. XVI. Los giros comerciales, industriales o de prestación de servicios que emitan ruidos o vibraciones a la atmósfera que rebasen los niveles máximos permisibles de la normatividad vigente, o que causen molestias a la ciudadanía, de: 30 a 400 UMAS. XVII. Por infracciones al reglamento De Protección, Cuidado Y Sanidad Para Los Animales en el Municipio De Tonalá, Jalisco se impondrán infracciones conforme a lo siguiente: a) Sanciones por contravenir las disposiciones vigentes que reglamentan la prohibición para personas que tengan relación con los animales: 1. Descuidar el hogar en cuanto a las condiciones climatológicas, de ventilación, movilidad, higiene y albergue de un animal, así como no brindar los cuidados necesarios de acuerdo a la especie, a tal grado que pueda causarle sufrimiento o atentar gravemente contra su salud, se sancionara de 45 a 65 UMAS. 2. Por tener perros, gatos, aves, roedores u otros animales encerrados en habitaciones, baños, jaulas o cualquier otro espacio que no les permita su movilidad natural o peces en vasos o recipientes cuyas dimensiones sean reducidas y no aseguren su supervivencia, exceptuando a la familia de laberíntidos o anabántidos (comúnmente conocidos como Bettas), de: 45 a 65 UMAS. 3. Por utilizar perros para el cuidado de lotes baldíos, casas deshabitadas, giros comerciales o cualquier otro espacio sin que se les proporcionen los cuidados necesarios, de: 45 a 65 UMAS. 4. Por tener perros afuera de las fincas sin los cuidados necesarios para su protección y de las personas que transiten por la vía pública, o mantenerlos atados en condiciones que afecten su necesidad de movilidad, de forma permanente que les cause sufrimiento y daño en su fisionomía, así como tenerlos en hacinamiento en fincas y terrenos que puedan provocar molestia o afectar la salud de los vecinos de: 45 a 65 UMAS. 5. Por efectuar prácticas dolorosas o realizar cualquier intervención quirúrgica que no se realice bajo el cuidado de un médico veterinario zootecnista titulado con cédula profesional, de: 22 a 40 UMAS. 6. Por arrojar animales vivos en recipientes para su cocción o freimiento, o extraerles las uñas o mutilarles los dientes, sean utilizarlos para experimentos cuando la disección no tenga una finalidad científica, medico zootecnista o dentro de los centros de enseñanza medico veterinarios, de igual forma Por colgar al animal vivo o quemarlo, de: 22 a 28 UMAS. 7. Por extraer o cortar pluma, pelo o cerda en animales vivos, excepto cuando se haga para la conservación de la salud e higiene y con fines estéticos y con ello no se les provoque sufrimiento, de: 10 a 12 UMAS. 8. Por cambiar su color natural por razones puramente estéticas o para facilitar su venta, de: 9 a 12 UMAS. 9. Por realizar actos de crueldad, cortar sus cuerdas vocales para evitar que ladre o maúlle, que sean objeto de mutilaciones, suministrarles objetos no ingeribles, aplicarles o darles substancias tóxicas que les causen daño y utilizar cualquier aditamento que ponga en riesgo su integridad y fisionomía, de: 22 a 34 UMAS. 10. Por transitar por la vía pública con su mascota y no levantar las heces que defeque, de: 6 a 10 UMAS. 11. Por trasladar a los animales en el interior de los vehículos sin las medidas de seguridad que sean suficientemente amplias como para que estén cómodos, Por dejar a los animales encerrados en el interior de los vehículos o en las cajuelas sin ventilación, de: 6 a 10 UMAS. 12. Por modificar su comportamiento mediante el entrenamiento, sin estar debidamente capacitado como entrenador y con la supervisión de las autoridades correspondientes, de: 11 a 14 UMAS. 13. Sancionara a la persona que impida el acceso a los lugares públicos a la persona con discapacidad que pretenda ingresar con el animal apoyo que la asiste, de: 6 a 8 UMAS. 14. Por utilizar animales vivos para el entrenamiento de otros animales de guardia, caza, carreras, de ataque o para verificar su agresividad; como para actos de magia, ilusionismo u otros espectáculos que les causen sufrimiento y dolor, así como para acciones curativas, ceremonias religiosas o rituales que puedan afectar al animal, de: 25 a 30 UMAS. 15. Por utilizar a los animales para prácticas sexuales, de: 41 a 50 UMAS. 16. Por permitir que los menores de edad o incapaces les provoquen sufrimiento a los animales, de: 6 a 8 UMAS. 17. Por organizar, permitir o presenciar las peleas de perros, de: 78 a 85 UMAS. 18. Por utilizar animales en manifestaciones, mítines, plantones y en general eventos masivos en los que se ponga en peligro la salud del animal y la seguridad de las personas, de: 11 a 20 UMAS. 19. Por atar a los animales a cualquier vehículo en movimiento incluyendo bicicletas y patinetas, obligándolos a correr a la velocidad de éste, de: 17 a 23 UMAS. 20. Por producir la muerte del animal por un medio que le cause dolor, sufrimiento o que le prolongue su agonía, por causar la muerte sin causa justificada de un animal que no sea su propiedad, de: 34 a 43 UMAS. 21. Por ejercer la práctica de la medicina veterinaria sin cumplir con las disposiciones reglamentarias vigentes o en los lugares habilitados únicamente para la venta de medicamentos, alimentos, accesorios o para la prestación de servicios relacionados con animales, de: 45 a 50 UMAS. b) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas con la atención médica en hospitales, consultorios, farmacias veterinarias y lugares de venta de alimentos especializados. 1. Por no estar a cargo de un médico veterinario zootecnista titulado con cédula profesional vigente quien será el responsable del manejo médico, de: 45 a 50 UMAS. 2. Por no registrar el giro y al médico veterinario zootecnista que sea el responsable, en la Dirección de Salud y Control Animal, de: 33 a 40 UMAS. 3. Por no cumplir las farmacias veterinarias, con los requisitos para funcionar como tal, de: 24 a 30 UMAS. c) Sanciones por contravenir las disposiciones reglamentarias generales vigentes relacionadas con la cría y venta de animales. 1. Por no tener como responsable a un médico veterinario zootecnista titulado con cédula profesional vigente, de: 33 a 40 UMAS. 2. Por no registrar el giro y al médico responsable, en la Dirección de Salud y Control Animal, de: 32 a 35 UMAS. 3. Por no tener las condiciones higiénicas sanitarias necesarias, de: 16 a 20 UMAS. 4. Por no proporcionar el cuidado diario, durante las 24 horas, de: 25 a 30 UMAS. 5. Por vender animales sin desparasitar, vacunar, con alguna enfermedad o sin certificado médico expedido en el momento de la venta, por el médico veterinario zootecnista titulado con cédula profesional vigente que sea el responsable del criadero, de: 32 a 40 UMAS. 6. Por no procurar entregar en adopción a los animales, en el caso de que no se logre su venta o por abandonarlos en la vía pública o sacrificarlos, por el hecho de que ya no son útiles para la reproducción, de: 45 a 50 UMAS. 7. Por la sobreexplotación de las hembras con fines puramente comerciales, de: 90 a 180 UMAS. 8. Por someter al animal a prácticas de cruzas selectivas, ingesta de determinadas sustancias u otras estrategias que tengan como objetivo modificar la estatura, el tamaño de la cabeza o cualquier otra modificación de la naturaleza propia de las especies o comercializar animales resultantes de estas prácticas, de: 32 a 56 UMAS. d) Sanciones por contravenir las disposiciones reglamentarias generales vigentes relacionadas con la comercialización de animales. 1. Por obsequiar o distribuir animales con fines de promoción comercial, política, obras benéficas, como regalo de compensación por otras adquisiciones o como premios en sorteos, juegos, concursos, loterías o cualquier otra actividad análoga, de: 16 a 45 UMAS. 2. Por llevar a cabo actividades de criadero simulando que se trata de obsequios o rifa de animales, de: 45 a 56 UMAS. 3. En el caso de los locales autorizados para la venta de animales: 3.1. Por no estar a cargo de un médico veterinario zootecnista titulado con cédula profesional vigente, de: 32 a 40 UMAS. 3.2. Por no registrar el giro y al médico veterinario zootecnista que sea el responsable, ante Jefatura de Salud y Control Animal, de: 32 a 40 UMAS. 3.3. Por vender animales sin desparasitar, vacunar, con alguna enfermedad o sin certificado médico expedido en el momento de la venta, por el médico veterinario zootecnista titulado con cédula profesional vigente que sea el responsable del local, de: 32 a 40 UMAS. e) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas con los servicios de estética para animales. 1. Por no contar con el aviso de funcionamiento en los términos dispuestos por la Ley Estatal de Salud, como requisito para obtener la licencia, de: 16 a 25 UMAS. 2. Por no registrar el giro ante la Dirección de Salud y Control Animal, de: 32 a 40 UMAS. 3. Por no contar con las instalaciones adecuadas, medidas de seguridad, instrumentos necesarios y el personal especializado para el servicio, de: 25 a 30 UMAS. 4. Por aplicar tranquilizantes o anestésicos sin que sean supervisados por un médico veterinario zootecnista titulado con cedula profesional, de: 32 a 40 UMAS. f) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas con el servicio de pensión para los animales. 1. Por no tener como responsable a un médico veterinario zootecnista titulado con cédula profesional, de: 32 a 40 UMAS. 2. Por no registrar el giro y al médico veterinario zootecnista que sea el responsable, en la Dirección de Salud y Control Animal, de: 32 a 40 UMAS. 3. Por no tener el cuidado diario durante las 24 horas, con personal de guardia, de: 25 a 30 UMAS. g) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas a la utilización de animales con fines de esparcimiento, promoción y venta. A. En el caso de manejo de animales con fines de esparcimiento, filmación de películas, programas televisivos, anuncios publicitarios, material visual y auditivo o similares: 1. Por no contar con la supervisión de un médico veterinario zootecnista titulado con cédula profesional vigente, de: 32 a 40 UMAS. 2. Por no registrar la actividad y al médico veterinario zootecnista responsable, en la Jefatura de Salud y Control Animal, de 32 a 40 UMAS. 3. Por utilizar en estas actividades animales enfermos, desnutridos, heridos, cojos, de edad avanzada, en etapa de gestación o sin suficiente maduración biológica, de: 16 a 22 UMAS. 4. Por no tener las medidas de seguridad necesarias para proteger a las personas que participen en el evento, así como las requeridas para evitar la huida de animales potencialmente peligrosos, de: 32 a 40 UMAS. B. Por los casos de manejo de animales en actividades educativas o para promoción y venta. 1. Por no cumplir con las disposiciones referentes a la comercialización, de: 25 a 30 UMAS. 2. Por utilizar en estas actividades animales enfermos, desnutridos, heridos, cojos, de edad avanzada, en etapa de gestación o sin suficiente maduración biológica, de: 16 a 22 UMAS. 3. Por manejar animales para amenizar fiestas privadas o públicas para adultos o infantiles, aun cuando sean simuladas como eventos educativos o para el esparcimiento de los asistentes a restaurantes, centros nocturnos o giros similares, de: 25 a 30 UMAS. h) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas con las ferias, exposiciones con venta, concursos, exhibiciones de modas y similares. 1. Por no tener en los espacios cerrados o abiertos una licencia específica para el evento con animales, independientemente de la expedición de la licencia o permiso general, de: 32 a 50 UMAS. 2. Por no contar con un médico veterinario zootecnista titulado con cédula profesional y registrado en la Dirección de Salud y Control Animal, que apoye en la atención médica a los animales durante la realización del evento, de: 32 a 40 UMAS. 3. Por permitir en las exposiciones con venta, la entrada de animales que no cuenten con un certificado expedido el día del evento por un médico veterinario zootecnista titulado con cédula profesional y registrado en la Dirección de Salud y Control Animal en el que se acredite que tiene buena salud y maduración biológica suficiente para su venta, de: 45 a 60 UMAS. 4. Por no cumplir con las disposiciones relativas a la comercialización, en los casos de venta, de: 32 a 55 UMAS. 5. Por realizar estos eventos en plazas tanto públicas como comerciales, de: 45 a 60 UMAS. 6. Por vender, exponer o llevar a cabo espectáculos en estos eventos, con ejemplares de la fauna silvestre, aun cuando se acredite su legal procedencia, de: 55 a 75 UMAS. 7. Por permitir cualquier forma de maltrato en eventos en los que se presenten espectáculos con animales, de: 32 a 65 UMAS. i) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas con la organización de eventos para promover la adopción de animales. 1. Por no contar con registro ante la Jefatura de Salud y Control Animal, de: 32 a 40 UMAS. 2. Por no entregar a los animales en adopción vacunados, desparasitados y esterilizados, esto último si su edad y condiciones lo permiten, de: 25 a 40 UMAS. 3. Por no hacer el seguimiento de las adopciones para que en el caso de que se detecte alguna forma de maltrato sean recuperados de inmediato, de: 16 a 26 UMAS. 4. Por no entregar a los adoptantes o responsables del animal, el manual de cuidados, de: 5 a 10 UMAS. j) Sanciones por contravenir las disposiciones reglamentarias vigentes referentes al registro y posesión de animales potencialmente peligrosos. 1. Por permitir que los menores de edad o incapaces sean propietarios, poseedores o encargados de los animales potencialmente peligrosos, de: 32 a 45 UMAS. 2. Por no cumplir con la obligación de registrar a los ejemplares de la fauna silvestre o a los perros que por su naturaleza o por el entrenamiento que han recibido, tienen la capacidad de causar lesiones o la muerte a las personas, a otros animales o provocar daño a las cosas, de: 45 a 65 UMAS. 3. Por no notificar al registro municipal de animales y al centro de control animal, la venta, donación, robo, muerte o pérdida de los animales registrados por ser potencialmente peligrosos, de: 32 a 55 UMAS. A. De la propiedad o posesión de perros potencialmente peligrosos. 1. Por no manifestar cuando solicite licencia o permiso para poseer un perro potencialmente peligroso que ha sido condenado por delito doloso que amerite pena corporal, de: 32 a 55 UMAS. 2. Por no manifestar a la autoridad municipal, en el momento de su registro, que el animal recibió algún tipo de entrenamiento, de: 32 a 55 UMAS. 3. Por no portar su dueño, custodio o entrenador, si el perro transita por la vía pública, el documento que acredite su identificación y registro y si recibió algún tipo de entrenamiento, de: 12 a 20 UMAS. 4. Por no portar en forma permanente la placa actualizada que indique la fecha en que se aplicó la vacuna antirrábica, de: 12 a 20 UMAS. 5. Por transitar por la vía pública con perros considerados como agresivos o entrenados para el ataque, sin que sus dueños, poseedores o entrenadores, los lleven sujetos de acuerdo a lo establecido en la reglamentación municipal vigente en la materia, de: 32 a 65 UMAS. k) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas al sacrificio de animales. 1. Por realizar el sacrificio de animales para consumo humano en lugares que no estén autorizados y sin cumplir con la reglamentación municipal vigente, las Normas Oficiales Mexicanas y demás ordenamientos aplicables en la materia, de: 22 a 100 UMAS. 2. Por sacrificar a las especies domésticas fuera de los hospitales, clínicas, consultorios, albergues o del centro de control animal municipal, mediante los procedimientos establecidos en las Normas Oficiales Mexicanas, la legislación aplicable en la materia y en las que emitan las autoridades municipales, de: 32 a 55 UMAS. 3. Por realizar el sacrificio de animales, sin ser un médico veterinario zootecnista titulado con cédula profesional vigente y con el equipo necesario para evitar cualquier tipo de sufrimiento, de: 50 a 75 UMAS. 4. Por permitir que los menores de edad presencien el sacrificio de animales o permitir que animales presencien el sacrificio de sus semejantes, de: 66 a 80 UMAS. 5. Por provocar la muerte de animales mediante la estrangulación, asfixia, aplicación de cloruro de potasio, a golpes, utilizando electricidad, ácidos, fuego, instrumentos punzocortantes o cualquier otro dispositivo o procedimiento que les pueda provocar dolor innecesario, sufrimiento o prolonguen su agonía, de: 66 a 80 UMAS. 6. Por privar de la vida a un animal en la vía pública, salvo que sea por motivos de fuerza mayor o peligro inminente, de: 66 a 80 UMAS. l) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas con el adiestramiento de animales. 1. Por no registrarse en la Dirección de Salud y Control Animal Municipal, de: 32 a 45 UMAS. 2. Por no tener constancia el entrenador que lo acredite para dar entrenamiento especializado, certificado y no haberse registrado en Dirección de Salud y Control Animal Municipal, si adiestra animales que potencialmente puedan ser peligrosos, de: 45 a 65 UMAS. 3. Por no contar con la responsiva de un médico veterinario zootecnista titulado con cédula profesional, de: 32 a 45 UMAS. 4. Por provocar con los actos de entrenamiento daño, dolor o cualquier tipo de sufrimiento, así como por la utilización de animales vivos para entrenar animales de guardia o ataque o para verificar su agresividad, de: 45 a 65 UMAS. 5. Por adiestrar a los perros para desarrollar peleas entre ellos, de: 42 a 65 UMAS. 6. Por no evitar que se lesionen por peleas que se susciten entre ellos, de: 50 a 75 UMAS. 7. Por no cumplir con lo dispuesto en las Normas Oficiales Mexicanas, en la legislación vigente en la materia o en las que las autoridades municipales dispongan para la protección de los animales, de: 55 a 75 UMAS. 8. Por apacentar animales a orillas de las carreteras, calles, caminos vecinales y demás vías públicas, de: 50 a 75 UMAS. XVIII. El contribuyente que en el término de 6 meses sea reincidente, se le aplicará la sanción máxima sin derecho a beneficio alguno como descuento, convenio o prórroga, además de la suspensión de la actividad de 15 a 30 días naturales. Artículo 95. Por violaciones a la Ley de Gestión Integral de los Residuos del Estado de Jalisco, se aplicarán las siguientes sanciones: a) Por no realizar la separación de residuos en los rellenos sanitarios se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización. b) Por carecer de las autorizaciones correspondientes establecidas en la ley se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización. c) Por omitir la presentación de informes semestrales o anuales establecidos en la ley se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización. d) Por carecer del registro establecido en la ley se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización. e) Por carecer de bitácoras de registro en los términos de la ley se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización. f) Arrojar a la vía pública animales muertos o parte de ellos se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización. g) Por almacenar los residuos correspondientes sin sujeción a las normas oficiales mexicanas o los ordenamientos jurídicos del Estado de Jalisco se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización. h) Por mezclar residuos sólidos urbanos y de manejo especial con residuos peligrosos contraviniendo lo dispuesto en la Ley General, en la del Estado y en los demás ordenamientos legales o normativos aplicables se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización. i) Por depositar en los recipientes de almacenamiento de uso público o privado residuos que contengan sustancias tóxicas o peligrosas para la salud pública o aquellos que despidan olores desagradables se sancionará con una multa de cinco mil cincuenta y cuatro a diez mil ciento seis veces el valor diario de la Unidad de Medida y Actualización. j) Por realizar la recolección de residuos de manejo especial sin cumplir con la normatividad vigente se sancionará con una multa de cinco mil cincuenta y cuatro a diez mil ciento seis veces el valor diario de la Unidad de Medida y Actualización. k) Por crear basureros o tiraderos clandestinos se sancionará con una multa de diez mil ciento siete a quince mil un ciento sesenta veces el valor diario de la Unidad de Medida y Actualización. l) Por el depósito o confinamiento de residuos fuera de los sitios destinados para dicho fin en parques, áreas verdes, áreas de valor ambiental, áreas naturales protegidas, zonas rurales o áreas de conservación ecológica y otros lugares no autorizados se sancionará con una multa de diez mil ciento siete a quince mil un ciento sesenta veces el valor diario de la Unidad de Medida y Actualización. m) Por establecer sitios de disposición final de residuos sólidos urbanos o de manejo especial en lugares no autorizados se sancionará con una multa de diez mil ciento siete a quince mil un ciento sesenta veces el valor diario de la Unidad de Medida y Actualización. n) Por el confinamiento o depósito final de residuos en estado líquido o con contenidos líquidos o de materia orgánica que excedan los máximos permitidos por las normas oficiales mexicanas se sancionará con una multa de diez mil ciento siete a quince mil un ciento sesenta veces el valor diario de la Unidad de Medida y Actualización. o) Realizar procesos de tratamiento de residuos sólidos urbanos sin cumplir con las disposiciones que establecen las normas oficiales mexicanas y las normas ambientales estatales en esta materia se sancionará con una multa de diez mil ciento siete a quince mil un ciento sesenta veces el valor diario de la Unidad de Medida y Actualización. p) Por la incineración de residuos en condiciones contrarias a las establecidas en las disposiciones legales correspondientes, y sin el permiso de las autoridades competente se sancionará con una multa de quince mil un ciento sesenta a veinte mil doscientos trece veces el valor diario de la Unidad de Medida y Actualización. q) Por la dilución o mezcla de residuos sólidos urbanos o de manejo especial con líquidos para su vertimiento al sistema de alcantarillado, a cualquier cuerpo de agua o sobre suelos con o sin cubierta vegetal se sancionará con una multa de quince mil un ciento sesenta a veinte mil doscientos trece veces el valor diario de la Unidad de Medida y Actualización. CAPÍTULO SEGUNDO ACCESORIOS DE LOS APROVECHAMIENTOS Artículo 96. Los ingresos por concepto de aprovechamientos de tipo corriente, son los que el municipio percibe por: I. Recargos: Los recargos se causarán conforme a lo establecido por el artículo 52 de la Ley de Hacienda Municipal del Estado de Jalisco, en vigor; II. Multas; III. Gastos de ejecución; y IV. Otros aprovechamientos de tipo corriente no especificados. Artículo 97. La tasa de recargos por falta de pago oportuno de las obligaciones fiscales señalados en el presente título, será del 1.50 % mensual. Artículo 98. Los gastos derivados por la práctica de notificación de créditos fiscales, requerimientos para el cumplimiento de obligaciones fiscales no satisfechas dentro de los plazos legales y/o los gastos de ejecución por práctica de diligencias relativas al procedimiento administrativo de ejecución, se harán efectivos por la Hacienda Municipal, conjuntamente con el crédito fiscal, conforme a lo siguiente: I.Por la notificación de créditos fiscales para el cumplimiento de obligaciones fiscales no satisfechas dentro de los plazos legales, se cobrará a quien incurra en el incumplimiento, un importe equivalente a cuatro veces el valor diario de la Unidad de Medida y Actualización por cada notificación; II. Cuando sea necesario emplear el procedimiento administrativo de ejecución para hacer efectivo un crédito fiscal, las personas físicas y jurídicas estarán obligadas a pagar el 3% del crédito fiscal por concepto de los gastos de ejecución, por cada una de las diligencias que a continuación se indican: a) Por requerimiento de pago; b) Por la diligencia de embargo; y c) Por diligencia de remoción o cambio de la persona deudora como depositario, que implique la extracción de bienes. d) Por diligencia de remate de bienes embargados, por su enajenación en venta fuera de remate o su adjudicación a favor del fisco municipal. En los casos de los incisos anteriores, cuando el monto del 3% del crédito fiscal sea inferior a cuatro veces el valor diario de la Unidad de Medida y Actualización, se cobrará esta cantidad en lugar del 3% del crédito. En ningún caso, los gastos de ejecución por cada una de las diligencias a que se refiere esta fracción, excluyendo las erogaciones extraordinarias, podrán exceder la cantidad equivalente a 1.5 veces el valor diario de la Unidad de Medida y Actualización elevada al año; y III. Se pagarán, por concepto de gastos de ejecución, las erogaciones extraordinarias que llegue a cubrir la hacienda municipal, como consecuencia del procedimiento administrativo de ejecución, las que únicamente comprenderán los gastos de traslado y almacenaje de los bienes embargados, del avalúo, de impresión y publicación de convocatorias y edictos, de inscripción o cancelación de gravámenes en el Registro Público que corresponda, los erogados por la obtención del certificado de liberación de gravámenes, los honorarios de los depositarios, peritos o interventores, así como los de las personas que estos últimos contraten. Los gastos de ejecución se determinarán por la autoridad ejecutora, debiendo pagarse junto con los demás créditos fiscales, salvo que se interpongan el recurso administrativo de reconsideración o el juicio de nulidad, en cuyo caso se pagarán cuando la autoridad competente expida la resolución del recurso o juicio. Todos los gastos de ejecución son a cargo del contribuyente y en ningún caso, podrán ser condonados total o parcialmente. Cuando las diligencias practicadas resultaran improcedentes porque ya estuviera cumplida la obligación o ésta hubiese quedado insubsistente por resolución de autoridad competente, no procederá el cobro de gastos de ejecución. TÍTULO SÉPTIMO INGRESOS POR VENTAS DE BIENES Y SERVICIOS CAPÍTULO ÚNICO INGRESOS POR VENTAS DE BIENES, PRESTACIÓN DE SERVICIOS Y OTROS INGRESOS Artículo 99. El municipio percibirá los ingresos por venta de bienes y servicios, de los recursos propios que obtienen las diversas entidades que conforman el sector paramunicipal y gobierno central por sus actividades de producción y/o comercialización, provenientes de los siguientes conceptos: I. Ingresos por ventas de bienes y servicios producidos por organismos descentralizados; II. Ingresos de operación de entidades paramunicipales empresariales; y III. Ingresos por ventas de bienes y servicios producidos en establecimientos del Gobierno Municipal. TÍTULO OCTAVO PARTICIPACIONES Y APORTACIONES CAPÍTULO PRIMERO DE LAS PARTICIPACIONES Artículo 100. Las participaciones federales que correspondan al municipio por concepto de impuestos, derechos recargos o multas, exclusivos o de jurisdicción concurrentes, se percibirán en los términos que se fijen en los convenios respectivos y en la legislación fiscal de la federación. Artículo 101. Las participaciones estatales que correspondan al municipio por concepto de impuestos, derechos, recargos o multas, exclusivos de jurisdicción concurrentes se percibirán en los términos que se fijen en los convenios respectivos y en la legislación fiscal del estado. CAPÍTULO SEGUNDO DE LAS APORTACIONES FEDERALES DEL RAMO 33 Artículo 102. Las aportaciones federales que a través de los diferentes fondos, le correspondan al municipio, se percibirán en los términos que establezcan, el Presupuesto de Egresos de la Federación, la Ley de Coordinación Fiscal y los convenios respectivos. TÍTULO NOVENO DE LAS TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y SUBVENCIONES, Y PENSIONES Y JUBILACIONES (OTRAS AYUDAS) Artículo 103. Los ingresos por concepto de transferencias, asignaciones, subsidios y subvenciones y pensiones y jubilaciones (otras ayudas), son los que el municipio percibe por: I. Transferencias y asignaciones; II. Subsidios y subvenciones; y III. Pensiones y jubilaciones. TÍTULO DÉCIMO INGRESOS DERIVADOS DE FINANCIAMIENTOS Artículo 104. Son los ingresos obtenidos por el municipio por la contratación de empréstitos, en los términos de la Ley de Deuda Pública y Disciplina Financiera del Estado de Jalisco y sus municipios. a) Endeudamiento interno; y b) Endeudamiento externo. TRANSITORIOS PRIMERO. - La presente Ley comenzará a surtir sus efectos a partir del día primero de enero del año 2026, previa publicación en el Periódico Oficial “El Estado de Jalisco”. SEGUNDO. – Se derogan todas las disposiciones que se opongan a la presente ley. TERCERO. – Se exime a los contribuyentes la obligación de anexar a los avisos traslativos de dominio de terrenos que sean materia de regularizaciones de CORETT ahora Instituto Nacional del Suelo Sustentable (INSUS), del Fondo de Apoyo a Núcleos Agrarios sin regularizar (FANAR) o la Comisión de regularización al amparo del decreto 20920, se les exime de anexar el avalúo a que se refiere el Artículo 119, fracción I de la Ley de Hacienda Municipal del Estado de Jalisco y el Artículo 81 fracción I de la Ley de Catastro Municipal del Estado de Jalisco, asimismo, a dichos avisos no les serán aplicables los recargos que pudiera corresponder por presentación extemporánea, en su caso. CUARTO.- Cuando en otras leyes se haga referencia al Tesorero, Tesorería, se deberá entender que se refieren al Encargado de la Hacienda Municipal, de igual manera cuando se haga referencia al Ayuntamiento se refiere al Órgano de Gobierno del municipio y por último cuando se haga referencia al Secretario, se deberá entender al servidor público encargado de la Secretaría General QUINTO.- De conformidad con los Artículos 60 y 61 de la Ley de Catastro Municipal del Estado de Jalisco, la determinación de las contribuciones inmobiliarias a favor de este municipio se realizará de conformidad a los valores unitarios aprobados por el H. Congreso del Estado de Jalisco para el ejercicio fiscal de 2026. A falta de éstos, se prorrogará la aplicación de los valores vigentes. SEXTO. - En virtud de la entrada en vigor del Código Urbano Para el Estado de Jalisco, todas las disposiciones de la presente Ley que se refieran a las situaciones, instrumentos o casos previstos en la abrogada Ley de Desarrollo Urbano Sustentable del Estado de Jalisco, se entenderán que se refieren a las situaciones, instrumentos o casos previstos por analogía en el Código Urbano para el Estado de Jalisco. SÉPTIMO.- Las autoridades municipales deberán acatar en todo momento las disposiciones contenidas en el Artículo 197 de la Ley de Hacienda Municipal del Estado de Jalisco respecto a la aplicación de las sanciones y los límites mínimos y máximos establecidos para el pago de las multas, con la finalidad de eliminar la discrecionalidad en su aplicación. OCTAVO. – Respecto al impuesto Predial para el ejercicio Fiscal 2026, no tendrá incremento Mayor al 100%, respecto de lo pagado por los contribuyentes en el ejercicio DÉCIMO.- Se otorga descuento del 100% en el pago de los derechos de las licencias de giros o permisos comerciales, para los inmuebles ubicados en las vialidades en las cuales se realice obra pública por parte del Municipio, y que restrinja el acceso a los negocios, ya sea peatonal o vehicular; dicho descuento se aplicará en forma proporcional, de acuerdo al plazo en el que se efectúen los trabajos, tomando en consideración a partir del mes en que se inicia la obra y hasta su fecha de conclusión. En los casos en que el pago del derecho se haya efectuado con anterioridad al inicio de la obra, se reembolsará a la o al contribuyente el importe pagado en la parte proporcional del número de meses del ejercicio fiscal en los cuales se encuentre en proceso la obra pública por parte del Municipio. DÉCIMO PRIMERO.- Tratándose de las tarifas y sanciones establecidas, cuyos montos están determinados a valor diario de la UMA, para efecto del cobro de las mismas se realizará aplicando la conversión a pesos al momento del pago. Cuando el monto cuyo importe comprenda fracciones de la unidad monetaria, se efectuarán ajustando el monto del pago al múltiplo de cincuenta centavos más próximo a su importe. DÉCIMO SEGUNDO.- El municipio deberá proponer al Congreso del Estado de Jalisco una nueva base de medición, diversa a los metros cuadrados, para establecer la tarifa relativa al servicio de suministro de agua en lotes baldíos, establecida en el CAPÍTULO VII denominado LOTES BALDÍOS contenido en el resolutivo tarifario del Sistema Intermunicipal de Agua Potable y Alcantarillado, lo anterior conforme a lo señalado en la acción de inconstitucionalidad 18/2023 y su acumulada 25/2023. DÉCIMO TERCERO.- Se condona en el pago de derechos por la expedición de actas de nacimiento y certificados de residencia a las mujeres víctimas de violencia de género, así como para sus hijas e hijos menores de edad, previa solicitud emitida mediante el Instituto Municipal de la Mujer para la Igualdad Sustantiva de Tonalá, Jalisco dirigida a la Secretaría General y acompañada de la orden o medida de protección emitida por autoridad competente a nombre de quien busque ser beneficiaria para dicho descuento, quien además deberá ser residente del municipio de Tonalá, Jalisco. Este beneficio no es acumulable con otros beneficios fiscales y se otorgará en una sola ocasión por persona. DÉCIMO CUARTO.- A los contribuyentes que presenten adeudo de impuesto predial de ejercicios anteriores al 2026, y deseen efectuar el pago en una sola exhibición de dicho adeudo y la anualidad presente, durante los meses de enero y febrero 2026, se les condonará el 100% de lo correspondiente a multas y recargos generados a la fecha de pago. DÉCIMO QUINTO.- Las tarifas aplicables a los servicios del Sistema Intermunicipal de los Servicios de Agua Potable y Alcantarillado (SIAPA) serán las correspondientes al ejercicio fiscal 2025, establecidas en el Decreto 29848/LXIV/2025. DÉCIMO SEXTO.- Se exenta formalmente del cumplimiento de obligaciones fiscales de carácter municipal que de manera directa o indirecta, se generen con motivo de la ejecución de la obra de Transporte Ferroviario de Pasajeros en el tramo denominado de "Irapuato - Guadalajara" ANEXOS |
+La explotación de los basureros será objeto de concesión bajo contrato que suscriba el municipio, cumpliendo con los requisitos previos en las disposiciones legales y reglamentarias aplicables.
+
+### TÍTULO SEXTO · APROVECHAMIENTOS
+
+#### CAPÍTULO PRIMERO · DE LOS APROVECHAMIENTOS DE TIPO CORRIENTE
+
+###### Artículo 94.
+
+Las sanciones administrativas y fiscales por infracciones a los ordenamientos municipales, serán aplicadas conforme a la siguiente:
+
+I. Por infracciones a la ley, en materia de registro civil, se impondrán las multas de conformidad con las disposiciones de la Ley del Registro Civil del Estado de Jalisco.
+
+II. Son infracciones a las leyes fiscales municipales las que a continuación se indica, señalándose las sanciones correspondientes:
+
+a) Por falta de empadronamiento, licencia o permiso municipal, se sancionará con una multa de seis a dieciocho veces el valor diario de la Unidad de Medida y Actualización.
+
+b) Por no conservar a la vista o en el local la licencia municipal, se sancionará con una multa de tres a ocho veces el valor diario de la Unidad de Medida y Actualización.
+
+c) Por falta de refrendo de licencia y/o permiso Municipal, se sancionará con una multa de cuatro a diecisiete veces el valor diario de la Unidad de Medida y Actualización.
+
+d) Por ocultación de giros gravados por la Ley que motive omisión del pago de impuestos o derechos, se sancionarán con el importe de uno a tres tantos del monto de las obligaciones eludidas.
+
+e) Por pagar créditos fiscales con documentos incobrables se aplicará además de la sanción que marca la Ley General de Títulos y Operaciones de Crédito en sus artículos relativos.
+
+f) Por impedir que el personal autorizado realice labores de inspección, así como insultar a los mismos, se sancionará con una multa de nueve a diecisiete veces el valor diario de la Unidad de Medida y Actualización.
+
+g) Por no presentar las manifestaciones, declaraciones y avisos que exijan las disposiciones fiscales, se sancionará con una multa de cinco a catorce veces el valor diario de la Unidad de Medida y Actualización.
+
+h) Por manifestar datos falsos del giro autorizado o uso indebido de licencia (Domicilio diferente, actividades no manifestadas o sin autorización), se sancionará con una multa de catorce a veintiséis veces el valor diario de la Unidad de Medida y Actualización.
+
+i) Resistirse por cualquier medio, a las visitas de inspección y auditoría o no suministrar los datos, informes, documentos y demás registros que legalmente puedan exigir los inspectores, auditores y supervisores, , se sancionará con una multa de diez a treinta y ocho veces el valor diario de la Unidad de Medida y Actualización.
+
+j) Por no mostrar la documentación de los pagos de las obligaciones fiscales al personal autorizado, se sancionará con una multa de cinco a once veces el valor diario de la Unidad de Medida y Actualización.
+
+k) Por violar sellos cuando un giro este clausurado total o parcialmente, se sancionará con una multa de veintiséis a cien veces el valor diario de la Unidad de Medida y Actualización.
+
+l) Por infringir disposiciones fiscales en forma no prevista, en los incisos anteriores, se sancionará con una multa de nueve a treinta y cinco veces el valor diario de la Unidad de Medida y Actualización.
+
+m) Los contribuyentes jubilados, pensionados, personas con discapacidad, de la tercera edad o personas con discapacidad, que se beneficien con las facilidades que otorga esta Ley, al proporcionar información y documentación falsa, serán sancionados con dos tantos del impuesto que se haya determinado a su cargo;
+
+n) Por traspasar o ceder los derechos del giro sin la autorización Municipal correspondiente, se sancionará con una multa de trece a ochenta veces el valor diario de la Unidad de Medida y Actualización.
+
+ñ) Por no reunir los requisitos de comodidad, higiene y seguridad que señalan las leyes y reglamentos para el correcto funcionamiento de los giros comerciales industriales, de prestación de servicios, presentación de eventos, espectáculos y diversiones públicas, o no contar con los dispositivos de seguridad necesarios para evitar siniestros, como botiquín de primeros auxilios o extinguidores vigentes, no tener señaladas las salidas de emergencias , así como medidas de seguridad y protección civil en los casos necesarios, se sancionará con una multa de diez a cien veces el valor diario de la Unidad de Medida y Actualización.
+
+o) Por no contar con el permiso correspondiente para operar juegos de azar en cualquier giro comercial, que funcionen de forma mecánica, electromecánica, y/o electrónica, accionados por fichas, monedas, o similares, se sancionará con una multa de doscientas cincuenta a cuatrocientas veces el valor diario de la Unidad de Medida y Actualización.
+
+p) Cuando las infracciones señaladas en los incisos anteriores se cometan en los establecimientos definidos en la Ley para Regular la Venta y el Consumo de Bebidas Alcohólicas del Estado de Jalisco, se impondrá multa, de uno a tres tantos de los derechos omitidos;
+
+III. Violaciones al Reglamento de Comercio para el Municipio de Tonalá, Jalisco y al Reglamento de Espectáculos:
+
+a) Por contravenir las disposiciones generales para el funcionamiento del giro, , se sancionará con una multa de siete a ciento cuarenta veces el valor diario de la Unidad de Medida y Actualización.
+
+b) Por trabajar el giro después del horario autorizado, por cada hora se sancionará con una multa de trece a cuarenta veces el valor diario de la Unidad de Medida y Actualización.
+
+c) Por operar giro en día prohibido se sancionará con una multa de treinta a ochenta veces el valor diario de la Unidad de Medida y Actualización.
+
+d) Por permitir el acceso a menores de edad, a lugares como billares, cines con funciones para adultos por persona se sancionará con una multa de diez a cincuenta veces el valor diario de la Unidad de Medida y Actualización.
+
+e) Por cruzar apuestas en giros como billares, bolera más, juegos de mesa y similares, se sancionará con una multa de cuatro a diez veces el valor diario de la Unidad de Medida y Actualización.
+
+f) Por establecer puestos semifijos en los lugares considerados como prohibidos, se sancionará con una multa de ocho a treinta veces el valor diario de la Unidad de Medida y Actualización.
+
+g) Por alterar los precios autorizados por el H. Ayuntamiento, en los espectáculos públicos, multa de uno a tres tantos del excedente sobre precio cobrado de acuerdo al aforo establecido por la autoridad;
+
+h) Por falta de autorización para la venta de boletos en los diferentes espectáculos públicos, se sancionará con una multa de diez a cincuenta veces el valor diario de la Unidad de Medida y Actualización.
+
+i) Por sobrecupo o sobreventa en lugares donde se presenten espectáculos o diversiones públicas, se pagará de uno a tres tantos el valor de los boletos vendidos.
+
+j) Por mantener cerradas las puertas de acceso o de emergencia, en lugares abiertos donde se presentan espectáculos públicos, se sancionará con una multa de ocho a ochenta veces el valor diario de la Unidad de Medida y Actualización.
+
+k) Por variación de horario de cualquier tipo de espectáculo, se sancionará con una multa de quince a cincuenta veces el valor diario de la Unidad de Medida y Actualización.
+
+l) Por variación de horarios de presentación imputables al artista, se sancionará con una multa de un ciento treinta a quinientas veces el valor diario de la Unidad de Medida y Actualización.
+
+m) Por falta de permiso para variedad, música en vivo, o variación de la misma, se sancionará con una multa de veinte a setenta veces el valor diario de la Unidad de Medida y Actualización.
+
+n) Por vender bebidas alcohólicas sin alimentos contraviniendo lo señalado en la licencia respectiva, se sancionará con una multa de quince a cincuenta veces el valor diario de la Unidad de Medida y Actualización.
+
+ñ) Por permitir el consumo inmediato de bebidas alcohólicas en el interior del giro cuando este determinado como venta de bebidas alcohólicas en envase cerrado, se sancionará con una multa de quince a cincuenta veces el valor diario de la Unidad de Medida y Actualización.
+
+o) Por vender o permitir consumo de bebidas alcohólicas en vías, parques, y plazas públicas independientemente de la revocación de la licencia, se sancionará con una multa de veinte a ochenta veces el valor diario de la Unidad de Medida y Actualización.
+
+p) Por infringir otras disposiciones de este reglamento en forma no prevista en los incisos anteriores, se sancionará con una multa de diez a cuarenta veces el valor diario de la Unidad de Medida y Actualización.
+
+q) A quien venda o permita el consumo de bebidas alcohólicas en contravención a los programas de prevención de accidentes aplicables en el local, cuando así lo establezcan los reglamentos Municipales (Conductor designado, taxi seguro, control de salida con alcoholímetro), se sancionará con una multa de cuarenta y cinco a trescientas setenta veces el valor diario de la Unidad de Medida y Actualización.
+
+r) A quien venda, suministre o permita el consumo de bebidas alcohólicas fuera del local del establecimiento, se sancionará con una multa de cuarenta a trescientas setenta veces el valor diario de la Unidad de Medida y Actualización.
+
+s) A quien venda o permita el consumo de bebidas alcohólicas fuera de los horarios establecidos en los reglamentos, o en la presente ley, según corresponda se sancionará con una multa de noventa a trescientas treinta veces el valor diario de la Unidad de Medida y Actualización.
+
+t) A quien permita la entrada a menores de edad a los establecimientos específicos de consumo o les venda o suministre bebidas alcohólicas se sancionará con una multa de un ciento sesenta a trescientas veces el valor diario de la Unidad de Medida y Actualización.
+
+u) Por no destruir o inutilizar envases de bebidas de alta graduación se sancionará con una multa de diez a veinte veces el valor diario de la Unidad de Medida y Actualización.
+
+v) Por aumentar las dimensiones a los puestos fijos o semifijos y/o tener más metros de los autorizados en el permiso se sancionará con una multa de tres a diez veces el valor diario de la Unidad de Medida y Actualización
+
+IV)Violaciones Reglamento de Justicia Cívica y Cultura de la Legalidad del Municipio de Tonalá, Jalisco
+
+1\. De las infracciones contra el Orden Público
+
+a) Causar o provocar escándalos en lugares públicos; se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización.
+
+b) Pronunciar en lugares públicos, expresiones injuriosas, despectivas, o que ataquen a la moral de los ciudadanos o contra las instituciones públicas, sus funcionarios o representantes; se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y
+
+Actualización o arresto de 24 horas;
+
+c) Molestar en Estado de ebriedad o bajo el influjo de tóxicos, estupefacientes y sustancias psicotrópicas a las personas. Siendo estas sustancias las estipuladas por la Ley General de Salud, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y
+
+Actualización o arresto de 24 horas;
+
+d) Provocar y/o participar en riñas en la vía pública, lugares públicos, espectáculos o reuniones públicas, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+e) Realizar cualquier acto público que contravenga las disposiciones a que se refieren los artículos 6 y 9 de la Constitución Política de los Estados Unidos Mexicanos y artículo 9 de la Constitución Política del Estado, se sancionará con una multa de cinco a veinte veces el valor diario de la
+
+Unidad de Medida y Actualización o arresto de 36 horas;
+
+f) Efectuar bailes o eventos en domicilios particulares para el público en general con fines lucrativos, sin permiso de la autoridad competente, se sancionará con una multa de veinte a cuarenta y cuatro veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+g) Ingerir bebidas embriagantes en la vía o lugares públicos no autorizados, se sancionará con una multa de cinco a quince veces el valor diario de la
+
+Unidad de Medida y Actualización o arresto de 24 horas;
+
+h) Consumir estupefacientes o psicotrópicos e inhalar sustancias tóxicas, sin perjuicio de lo previsto en otros ordenamientos, de cinco a veinte veces e el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+i) Realizar en las plazas, jardines y demás sitios públicos, toda clase de juegos que constituyan un peligro para la comunidad; o colocar tiendas, cobertizos, techos o vehículos que obstruyan el libre tránsito de peatones o de vehículos, así como la buena imagen del lugar, se sancionará con una multa de cinco a veinte veces el valor diario de la
+
+Unidad de Medida y Actualización o arresto de 24 horas;
+
+j) Impedir, dificultar o entorpecer la prestación de los servicios públicos Municipales, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+k) Permitir, tolerar o promover cualquier tipo de juego de azar en los cuales se crucen apuestas, sin el permiso de la autoridad correspondiente, se sancionará con una multa de cinco a veinte veces el valor diario de la
+
+Unidad de Medida y Actualización o arresto de 24 horas;
+
+l) Provocar falsas alarmas en reuniones privadas, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y
+
+Actualización o arresto de 24 horas;
+
+m) Ofrecer o propiciar la venta de boletos de espectáculos públicos, con precios superiores a los autorizados y fuera de los lugares previamente autorizados, se sancionará con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+n) Maltratar animales en lugares públicos o privados, se sancionará con una multa de cien a ciento veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+o) Azuzar cualquier animal, con la intención de causar daños o molestias a las personas o sus bienes, se sancionará con una multa de cien a ciento veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+p) Arrojar a los sitios públicos o privados objetos o sustancias que causen daños o molestias a los vecinos o transeúntes, se sancionará con una multa de diecisiete a treinta veces el valor diario de la Unidad de Medida y
+
+Actualización o arresto de 36 horas;
+
+q) Causar ruidos o sonidos que afecten la tranquilidad de la ciudadanía, se sancionará con una multa de veinte a cuarenta y cuatro veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+r) Entorpecer el estacionamiento de vehículos y el tránsito de los mismos, se sancionará con una multa de cinco a veinte veces el valor diario de la
+
+Unidad de Medida y Actualización o arresto de 24 horas;
+
+s) Impedir el aprovechamiento de bienes de dominio público de uso común, se sancionará con una multa de cinco a veinte veces el valor diario de la
+
+Unidad de Medida y Actualización o arresto de 36 horas;
+
+t) Usar o cambiar de cualquier forma el uso o destino de áreas o vías públicas, sin la autorización correspondiente, se sancionará con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+u) Tratar de manera violenta a niños, niñas, adolescentes, adultos mayores, personas con discapacidad, indígenas y a las mujeres, cualquiera de los tipos de violencia previstos en la ley de acceso de las mujeres a una vida libre de violencia para el Estado de Jalisco, se sancionará con una multa de cien a ciento cincuenta veces el valor diario de la Unidad de
+
+Medida y Actualización o arresto de 36 horas;
+
+v). El acoso sexual callejero, que consiste en molestar a otra persona a través de acciones, expresiones o conductas de naturaleza o connotación sexual que generen una situación intimidatoria, de incomodidad, degradación, humillación, o un ambiente ofensivo, en los lugares públicos, sitios de acceso público, inmuebles públicos, vehículos destinados al servicio de transporte público, vehículos de empresas de redes de transporte (ERT), o aquellas análogos contenidas en la ley de acceso de las mujeres a una vida libre de violencia para el Estado de Jalisco, se sancionará con una multa de veinte a cincuenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas
+
+Además de la sanción a que se refiere esta fracción, las personas infractoras podrán cursar el taller de atención del programa de reeducación del Centro para la Erradicación de las Conductas Violentas hacía las Mujeres (CECOVIM), programa de la Dirección de Prevención de las Violencias de la Secretaría de Igualdad Sustantiva entre Mujeres y Hombres del Estado de Jalisco.
+
+El infractor deberá acreditar ante la autoridad competente, que tomó el curso respectivo y concluyó satisfactoriamente.
+
+En los casos de la imposición de multa, el infractor pagará la misma y una vez que cumpla con las sesiones que integran el curso ante el Centro para la Erradicación de las Conductas Violentas hacía las Mujeres (CECOVIM), presentará a la Hacienda Municipal, mediante oficio, el recibo original del Juzgado Cívico, el recibo de pago de la multa y la constancia de cumplimiento del curso, para que de acuerdo a la Ley de Ingresos vigente le sea regresado el importe de la multa impuesta.
+
+Para poder acceder a este beneficio, se aplicará al infractor la herramienta psicosocial y si del resultado se determina que es de perfil medio o bajo, podrá utilizarlo.
+
+No gozarán de este beneficio, los infractores reincidentes y los que, además de cometer acoso sexual callejero, ejerzan violencia severa contra la mujer.
+
+Se considera que hay violencia severa contra la mujer y cualquier persona, cuando se comete en su perjuicio, feminicidio, tentativa de feminicidio, homicidio, lesiones que pongan en peligro su vida, violación. Tampoco podrán ser objeto de este programa los que padezcan trastorno psicopatológico diagnosticado y comprobado y no estén en tratamiento o éste haya sido suspendido, los tengan una adicción a alguna droga, estupefaciente o psicotrópico, salvo que demuestren que se encuentran en tratamiento por una institución de salud pública o privada certificada.
+
+2\. De las infracciones contra la Seguridad de la Población:
+
+a) Expresarse con palabras obscenas, hacer gestos, señas indecorosas en vía pública o lugares públicos, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+b) Dirigirse o asediar a las personas mediante frases o ademanes soeces u ofensivas, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+c) Inducir o incitar a menores a cometer faltas en contra de la moral y las buenas costumbres o contra las leyes y reglamentos municipales, se sancionará con una multa de diez a cincuenta veces el valor diario de la
+
+Unidad de Medida y Actualización o arresto de 36 horas;
+
+d) Desempeñar actividades en las que exista trato directo con el público, en estado de embriaguez o bajo los efectos de alguna droga, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de
+
+Medida y Actualización o arresto de 24 horas;
+
+e) Permitir la estancia o permanencia de menores de edad en lugares donde se consuman bebidas alcohólicas, excepto restaurantes u otros lugares de acceso a las familias, se sancionará con una multa de nueve a treinta y cinco veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+f) Realizar actos inmorales dentro de vehículos en la vía pública y lugares públicos, se sancionará con una multa de diez a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+g) Sostener relaciones sexuales o actos de exhibicionismo obsceno en la vía o lugares públicos, áreas verdes, terrenos baldíos, centros de espectáculos y sitios análogos, se sancionará con una multa de diez a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+h) Ejercer la prostitución en la vía pública y lugares públicos, se sancionará con una multa de doce a veinticinco veces el valor diario de la Unidad de
+
+Medida y Actualización o arresto de 24 horas;
+
+i) Colocar o exhibir cartulinas o posters que ofendan al pudor o a la moral pública, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+j) Permitir los directores, encargados, gerentes o administradores de escuelas, unidades deportivas o de cualquier área de recreación, que se consuman o expendan cualquier tipo de bebidas embriagantes sin el permiso correspondiente, o sustancias tóxicas dentro de las instituciones a su cargo, se sancionará con una multa de diez a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+k) Exhibir públicamente material pornográfico o intervenir en actos de su comercialización o difusión en la vía pública, los negocios autorizados para manejar este tipo de mercancía, deberán contar con un área reservada a la que no tengan acceso los menores de edad, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y
+
+Actualización o arresto de 36 horas;
+
+l) Enviar a menores de edad a comprar bebidas alcohólicas de cualquier tipo, cigarros y sustancias toxicas, en los establecimientos comerciales, se sancionará con una multa de cinco a veinte veces el valor diario de la
+
+Unidad de Medida y Actualización o arresto de 36 horas;
+
+4\. De las infracciones contra el derecho de propiedad:
+
+a) Dañar, pintar o manchar los monumentos, edificios, casas habitación, estatuas, postes, arbotantes, bardas o cualquier otra propiedad, ya sea particular o pública, previa reparación del daño (grafiti), se sancionará con una multa de noventa y siete a trescientos cuarenta y cinco veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+b) Causar daños en las calles, parques, jardines, plazas y lugares públicos, previa reparación del daño, se sancionará con una multa de siete a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de
+
+36 horas;
+
+c) Destruir, apedrear o afectar las lámparas o luminarias del alumbrado público, previa reparación del daño, se sancionará con una multa de seis a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+d) Dañar, destruir y/o apoderarse o cambiar de lugar las señales públicas, ya sean de tránsito o de cualquier señalamiento oficial, se sancionará con una multa de seis a veinte veces el valor diario de la Unidad de Medida y
+
+Actualización o arresto de 36 horas;
+
+e) Causar daño a las casetas telefónicas públicas, dañar los buzones o cualquier aparato de uso común colocado en la vía pública, se sancionará con una multa de seis a veinte veces el valor diario de la Unidad de
+
+Medida y Actualización o arresto de 36 horas;
+
+f) Borrar, destruir o pegar cualquier leyenda sobre los nombres y letras con las que estén marcadas las calles del Municipio, rótulos con que se signan las calles, callejones, plazas y casas destinadas al uso público, así como las indicaciones relativas al tránsito de la población, se sancionará con una multa de diez a veinte veces el valor diario de la Unidad de Medida y
+
+Actualización o arresto de 36 horas;
+
+g) Introducirse a lugares públicos de acceso reservado sin el permiso de la autoridad, o bien a propiedad privada sin autorización del propietario, se sancionará con una multa de veinte a sesenta veces el valor diario de la
+
+Unidad de Medida y Actualización o arresto de 36 horas;
+
+5\. De las infracciones contra el ejercicio del comercio y del trabajo:
+
+a) Trabajar como prestador de servicios o de cualquier actividad comercial, cuando para desempeñarla se requiera del permiso o licencia de la Autoridad Municipal y no cuente con ella, o bien; sin sujetarse a las condiciones requeridas para la prestación de dichos servicios, se sancionará con una multa de tres a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+b)Colocar sillas o módulos para aseo de calzado, fuera de los lugares autorizados, se sancionará con una multa de tres a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+c) Ejercer actos de comercio dentro del área de cementerios, templos, iglesias, monumentos, edificios públicos y en aquellos lugares que por su tradición y costumbre, merezcan respeto, a menos que cuenten con la autorización y el permiso correspondiente para tal efecto, se sancionará con una multa de cinco a veinte veces el valor diario de la Unidad de
+
+Medida y Actualización o arresto de 36 horas;
+
+6\. De las infracciones contra la higiene y la salud pública:
+
+a) Arrojar a la vía pública, terrenos baldíos o cualquier lugar público animales, escombros, basuras, sustancias fétidas, tóxicas o cualquier otro tipo de desechos, se sancionará con una multa de treinta y cuatro a sesenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+b) Orinar o defecar en los parques, plazas, lotes baldíos o en cualquier tipo de lugar y vía pública, se sancionará con una multa de seis a quince veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+c) Escupir en los parques, plazas, lotes baldíos en cualquier tipo de lugar de vía pública; se sancionará con una multa de seis a quince veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+d) Tirar basura, tóxicos, materiales o animales que obstruyan las corrientes de agua de los manantiales, tanques almacenadores, fuentes públicas, acueductos, tuberías, alcantarillas y drenajes pluviales, se sancionará con una multa de veinte a cincuenta y cinco veces el valor diario de la Unidad de
+
+Medida y Actualización o arresto de 36 horas;
+
+e) No contar los propietarios, encargados u organizadores, con personal médico, ambulancias, paramédico y de primeros auxilios en espectáculos públicos masivos, de carreras de vehículos, toros, rodeos, fútbol y otros que por su naturaleza así lo requieran, en donde puedan producirse accidentes, se sancionará con una multa de veinte a sesenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+f) Arrojar basura, desperdicios, desechos o sustancias similares fuera de los depósitos colectores, así como en calles y esquinas; se sancionará con una multa de nueve a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+g) Fumar en edificios y lugares prohibidos; se sancionará con una multa de veintiuno a cien veces el valor diario de la Unidad de Medida y Actualización o arresto de 12 horas;
+
+h) Vender o proporcionar bebidas alcohólicas o tóxicos a personas menores de dieciocho años de edad en cualquiera de sus modalidades; con una multa de ciento cuarenta a doscientos ochenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+i) Por no recoger las heces fecales de sus mascotas en sitios públicos, con una multa de quince a veintitrés veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+7\. De las infracciones contra el Medio ambiente y equilibrio ecológico
+
+a) La destrucción y maltrato de los árboles, plantas, flores y cualquier ornamento botánico que se encuentre en las plazas, parques y cualquier otro tipo de lugares públicos y de propiedad privada, con una multa de cinco a sesenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+b) Permitir, los dueños de los animales, que éstos beban de las fuentes públicas, así como, que pasten, defequen o hagan daños en los jardines y áreas verdes o cualquier otro lugar público; con una multa de ocho a veinticuatro veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+c) Disponer de flores, frutas, plantas, árboles o cualquier otro tipo de objetos que pertenezca a la Autoridad Municipal o de propiedad particular, sin el permiso de quien tenga el derecho de otorgarlo; con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+d) Incinerar desperdicios de hule, llantas, plásticos y similares cuyo humo cause molestias o trastorno al ambiente; con una multa de cinco a sesenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+e) Incinerar basura sin autorización de autoridad competente; con una multa de cinco a treinta veces el valor diario de la Unidad de Medida y
+
+Actualización o arresto de 36 horas;
+
+f) Atrapar, cazar o comerciar fauna; desmontar, cortar o podar arboles; retirar tierra de bosques o zonas de reserva ecológica, sin permiso de la autoridad competente; con una multa de cinco a sesenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+g). Desperdiciar de forma reiterada y desmedida el agua potable, ya sea lavando vehículos, banquetas, calles, ventanas, etc., con mangueras o dejando las llaves del agua abiertas de tal manera que permitan su escurrimiento; o bien de cualquier forma que de manera inminente se denote un desperdicio del vital líquido; con una multa de seis a doce veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas; y
+
+h) Realizar prácticas musicales o de escándalo que causen contaminación auditiva, con una multa de veinte a cuarenta veces el valor diario de la
+
+Unidad de Medida y Actualización o arresto de 36 horas; y
+
+8 De las infracciones contra la administración pública
+
+a) Colocar anuncios de diversiones públicas, propaganda comercial, religiosa o política o de cualquier índole en edificios y otras instalaciones públicas, sin el permiso correspondiente, con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+b). Desobedecer o tratar de burlar a la autoridad que le llame la atención, en relación con cualquier aspecto relacionado con el orden y la tranquilidad de la población en general; Incumplir los acuerdos derivados de los procedimientos de mediación o conciliación concretados ante el Centro de Cívico de Mecanismos alternativos, con una multa de cinco a treinta veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+c). Alterar o mutilar las boletas de infracciones o cualquier tipo de notificación que sea realizada por la Autoridad Municipal; con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+d) No permitir las inspecciones de rutina en centros de Trabajo, con una multa de cinco a sesenta veces el valor diario de la Unidad de Medida y
+
+Actualización o arresto de 36 horas; y
+
+e). Incumplir los acuerdos derivados de los procedimientos de mediación o conciliación concretados ante el Centro de Cívico de Mecanismos alternativos, con una multa de cinco a treinta veces el valor diario de la
+
+Unidad de Medida y Actualización o arresto de 24 horas;
+
+9\. De las infracciones contra el libre tránsito
+
+a). Conducir, permitir o provocar el tránsito de animales sin precaución o control en lugares públicos o privados, con una multa de cinco a veinte veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+b). Estacionar, conducir o permitir que se tripulen vehículos en las banquetas y demás lugares exclusivos para el peatón, con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y
+
+Actualización o arresto de 24 horas;
+
+c). Obstruir o impedir el acceso o salida de personas o cosas, a domicilios, instalaciones o edificios públicos o privados, argumentando el ejercicio de un derecho; con una multa de cinco a cuarenta veces el valor diario de la
+
+Unidad de Medida y Actualización o arresto de 36 horas;
+
+d). Entorpecer o bloquear el estacionamiento de vehículos en los lugares autorizados por la autoridad correspondiente y su libre tránsito, con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y
+
+Actualización o arresto de 36 horas;
+
+e). Estacionar, conducir o permitir que se tripulen vehículos en las plazas, jardines y unidades públicas, con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 36 horas;
+
+f). Entorpecer u obstaculizar el libre tránsito en calles, banquetas y avenidas, con cualquier tipo de objetos o mercancías, con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y
+
+Actualización o arresto de 36 horas; y
+
+g). Impedir el libre tránsito de los transeúntes por banquetas, andenes, plazas y puentes peatonales, con una multa de cinco a cuarenta veces el valor diario de la Unidad de Medida y Actualización o arresto de 24 horas;
+
+V. Por violaciones a la Ley de Movilidad Seguridad Vial y Transporte del Estado de Jalisco y su Reglamento:
+
+a) En el caso de que el servicio de tránsito lo preste directamente el Ayuntamiento, se estará a lo que se establezca en el convenio respectivo que suscriba la autoridad Municipal con el Gobierno del Estado. b) Las que regule el Reglamento De Movilidad, Seguridad Vial Y Transporte Del Municipio De Tonalá, Jalisco.
+
+Las infracciones en materia de Tránsito serán sancionadas administrativamente con multas, en base a lo señalado por la Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco.
+
+VI. Violaciones al Reglamento de Anuncios:
+
+a) Por repartir volantes comerciales en la vía pública se sancionará con una multa de dieciséis a setenta veces el valor diario de la Unidad de Medida y Actualización.
+
+b) Por poner en peligro con la ubicación del anuncio, dimensiones o materiales empleados en su construcción o instalación, la vida o la integridad física de las personas o la seguridad de los bienes, así como por la falta de la memoria de cálculo estructural de uno a tres tantos del valor de la licencia;
+
+c) Por no mantener en buen estado físico y operativo los anuncios y sus estructuras de uno a tres tantos del valor de la licencia;
+
+d) Los anuncios cuyos propietarios y/o obligados solidarios que no cumplan con los requisitos del reglamento de anuncios y sean instalados en forma irregular, además de cubrir los derechos correspondientes por el tiempo que lo hubieren ejercido, serán retirados por el Municipio a costa del propietario del anuncio y/o el obligado solidario, así como deberán cubrir la multa correspondiente a lo siguiente, de uno a tres tantos del valor de la licencia o permiso;
+
+e) Por no acreditar la adquisición del seguro de responsabilidad civil, por los daños que pudieran causar por cualquier eventualidad los anuncios estructurales, semi estructurales o especiales de uno a tres tantos del valor de la licencia;
+
+f) Por falta de placa metálica de identificación de la persona o compañía que renta los anuncios estructurales o especiales se sancionará con una multa de doce a veintiún veces el valor diario de la Unidad de Medida y Actualización.
+
+g) Por utilizar en los anuncios idioma diferente al español se sancionará con una multa de diecisiete a treinta cuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+h) Por fijar propaganda comercial de eventos y espectáculos o de cualquier otro tipo en postes, bancas, árboles y en lugares no autorizados independientemente del retiro con cargo al infractor, sea a la persona anunciante o anunciado se sancionará con una multa de diez a veintisiete veces el valor diario de la Unidad de Medida y Actualización.
+
+i) Por excedencia de superficie independientemente de la regularización en el pago de derechos o el retiro del excedente en un término de 30 días, de uno a tres tantos del valor de la licencia;
+
+j) Por instalación de anuncios en zonas prohibidas y en vía pública de uno a tres tantos del costo del permiso o licencia y retiro en un plazo no mayor a 8 días;
+
+k) Por falta de permiso, licencia municipal o refrendo de anuncio, de uno a tres tantos del valor de la licencia o permiso;
+
+l) Por instalar, fijar o colocar anuncios que resulten ofensivos, difamadores, denigrar mediante imágenes, textos directos o indirectos que atenten contra la dignidad del individuo o de la comunidad en general hagan referencia con textos o figuras que inciten a la violencia, sean pornográficos, contrarios a la moral o las buenas costumbres, promuevan discriminación de raza o condición social se sancionará con una multa de cincuenta a un ciento noventa veces el valor diario de la Unidad de Medida y Actualización.
+
+m) Por no mostrar permiso de anuncio se sancionará con una multa de seis a quince veces el valor diario de la Unidad de Medida y Actualización.
+
+n) Por no tramitar licencia o permiso para anuncios móviles montados en estructuras, carteleras, pantallas electrónicas, lonas y demás formas, adaptados a vehículos particulares, remolques, motocicletas, bicicleta, triciclos, y otros similares se sancionará con una multa de treinta y cinco a setenta veces el valor diario de la Unidad de Medida y Actualización.
+
+o) Por infringir otras disposiciones de éste reglamento en forma no prevista en los incisos anteriores, se sancionará con una multa de doce a sesenta y tres veces el valor diario de la Unidad de Medida y Actualización.
+
+VII. Por violaciones a los Reglamentos de Edificaciones de Tonalá Jalisco y al Reglamento de Zonificación para el Estado de Jalisco, así como al Código Urbano para el Estado de Jalisco:
+
+1\. Por tener desaseados, lotes baldíos, por metro cuadrado:
+
+1 a 250 m2: \$28.00
+
+251 a 500 m2: \$24.00
+
+501 a 1000 m2: \$20.00
+
+1001 m2 en adelante: \$14.00
+
+2\. Por conservar bardas, puertas, techos y banquetas en condiciones de peligro para el libre tránsito de personas y vehículos se sancionará con una multa de tres a seis veces el valor diario de la Unidad de Medida y Actualización.
+
+Si se corrige la anomalía, la sanción se reducirá en un 50%;
+
+3\. Por construcciones defectuosas que no reúnan las condiciones de seguridad o causen daños a fincas vecinas, se sancionará tanto al propietario como al director responsable de obra, quienes para estos efectos responden solidariamente, se sancionará con una multa de ocho a diecinueve veces el valor diario de la Unidad de Medida y Actualización.
+
+4\. Por dejar acumular escombro, materiales construcción, utensilios de trabajo o cualquier otro objeto o materiales en la banqueta y calle por metro cuadrado: \$80.00
+
+5\. Por realizar construcciones en condiciones diferentes a los planos autorizados, se sancionará tanto al propietario como al director responsable de obra, quienes para estos efectos responden solidariamente, se sancionará con una multa de ocho a cincuenta veces el valor diario de la Unidad de Medida y Actualización.
+
+6\. Por falta de alineamiento lo equivalente al costo del permiso;
+
+7\. Por falta de presentación de licencia de alineamiento, se sancionará con una multa de cuatro a siete veces el valor diario de la Unidad de Medida y Actualización.
+
+8\. Por falta de presentación del permiso de construcción se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+9\. Por falta de dictamen de trazos, usos y destinos específicos, un tanto del valor del dictamen.
+
+10\. Por falta de presentación del plano autorizado se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización.
+
+11\. Por falta de bitácora se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización.
+
+12\. Por falta de presentación de la bitácora se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización.
+
+13\. Por falta de firmas en la bitácora por semana se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización.
+
+14\. Por firmar la bitácora sin señalar los avances de la obra se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización.
+
+15\. Por falta de número oficial, un tanto de los derechos;
+
+16\. Por falta de permiso de acotación y bardado, por metro lineal:
+
+\$58.00
+
+17\. Por invasión de colindancia, además de la demolición se sancionará con una multa de doce veces el valor diario de la Unidad de Medida y Actualización.
+
+18\. Por invasión en propiedad municipal por m2, además de la demolición de la invasión se sancionará con una multa de seis a veinticuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+19\. Por demoler total o parcialmente, modificar y remodelar fincas que estén sujetas a disposiciones sobre protección, conservación de monumentos arqueológicos o históricos, sin el permiso correspondiente, del valor de la reconstrucción: \$2.00
+
+Así mismo, se suspenderá al director responsable por un periodo de seis meses.
+
+20\. Por demoler fincas de orden común sin el permiso correspondiente, lo equivalente al costo de la licencia.
+
+21\. Por falta de pancarta, del Director Responsable de Obra se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización.
+
+22\. Por falta del Director Responsable de Obra se sancionará con una multa de ocho veces el valor diario de la Unidad de Medida y Actualización.
+
+23\. Por falta de banqueta se sancionará con una multa de diez veces el valor diario de la Unidad de Medida y Actualización.
+
+24\. Por falta de dictamen se sancionará con una multa de siete a dieciséis veces el valor diario de la Unidad de Medida y Actualización.
+
+25\. Por haber incurrido en falsedades en los datos consignados en las solicitudes de los permisos se sancionará con una multa de diez a setenta veces el valor diario de la Unidad de Medida y Actualización.
+
+Por no enviarse oportunamente a la Dirección General de Planeación y Desarrollo Urbano Sustentable; los informes y los datos que señala el reglamento de construcciones se sancionará con una multa de siete a veinticinco veces el valor diario de la Unidad de Medida y Actualización.
+
+26\. Por impedir y obstaculizar al personal de la Dirección General de Planeación y Desarrollo Urbano Sustentable, el cumplimiento de sus funciones se sancionará con una multa de seis a dieciséis veces el valor diario de la Unidad de Medida y Actualización.
+
+27\. Por omisión de jardines en zonas de restricción, por m2, además de su restitución se sancionará con una multa de cuatro a seis veces el valor diario de la Unidad de Medida y Actualización.
+
+28\. Infracción por concepto de omisión de estacionamiento, se sancionará tanto al propietario como al Director Responsable de Obra, quienes para estos efectos responden solidariamente, por cajón:
+
+A) Inmuebles de uso habitacional:
+
+a) Densidad alta se sancionará con una multa de cuatrocientas veces el valor diario de la Unidad de Medida y Actualización.
+
+b) Densidad mediase sancionará con una multa de seiscientas cincuenta veces el valor diario de la Unidad de Medida y Actualización.
+
+c) Densidad baja se sancionará con una multa de novecientas veces el valor diario de la Unidad de Medida y Actualización.
+
+d) Densidad mínima se sancionará con una multa de mil veces el valor diario de la Unidad de Medida y Actualización.
+
+B) Inmuebles de uso no habitacional:
+
+a) Industrial se sancionará con una multa de quinientas veinte veces el valor diario de la Unidad de Medida y Actualización.
+
+b) Equipamientos y otros se sancionará con una multa de quinientas veinte veces el valor diario de la Unidad de Medida y Actualización.
+
+c) Comercial, turístico y de servicios se sancionará con una multa de novecientas setenta veces el valor diario de la Unidad de Medida y Actualización.
+
+30\. Por muros altos en servidumbres por metro cuadrado al frente por metro lineal se sancionará con una multa de diez a diecisiete veces el valor diario de la Unidad de Medida y Actualización.
+
+31\. La invasión del área de restricción se consignará con multa, de acuerdo al terreno invadido, y en su caso la demolición de las construcciones, con la siguiente tarifa por metro cuadrado se sancionará con una multa de cuatro a dieciséis veces el valor diario de la Unidad de Medida y Actualización.
+
+La marquesina, aleros, cubiertas, cornisas, balcones o cualquier otro tipo de salientes que excedan lo permitido por el reglamento de construcción, se equipara a lo señalado en el párrafo anterior.
+
+Así mismo las elevaciones por muros laterales, frontales y perimetrales a una altura superior a la permitida por el reglamento de construcciones y desarrollo urbano sustentable, se equipará a la invasión prevista en los párrafos que anteceden, teniéndose como terreno invadido el monto, en metros cuadrados, construidos en excesos a la altura permitida.
+
+La demolición señalada en los párrafos anteriores será a cargo del propietario;
+
+32\. Por iniciar construcciones o reconstrucciones, sin que hubiese tramitado previamente la licencia respectiva, de uno a tres tantos del importe de la licencia;
+
+33\. Por falta de publicación ordenada en el Código Urbano para el Estado de Jalisco, se impondrá una multa hasta de 1% del importe de las obras que se hayan realizado en ese momento de comprobarse la omisión.
+
+Por el reglamento de construcción se equipará a lo señalado en el párrafo anterior;
+
+34\. Por el incumplimiento de la obligación establecida en el artículo 298 del Código Urbano para el Estado de Jalisco se sancionará con una multa de una a un ciento ochenta veces el valor diario de la Unidad de Medida y
+
+Actualización
+
+35\. Por incumplimiento de los términos derivados de las normas del Código Urbano para el Estado de Jalisco, las autorizaciones de urbanizaciones y edificaciones, se suspenderán o revocarán;
+
+36\. La invasión de construcciones en la vía pública y de limitaciones de domicilio, se castigará con multa por el doble del valor del terreno invadido y la demolición de las propias construcciones;
+
+37\. Por dejar patio menor a lo autorizado se sancionará con una multa de diez a diecisiete veces el valor diario de la Unidad de Medida y Actualización.
+
+38\. Por dejar ventana sin ventilación adecuada o falta de espacios abiertos, se sancionará tanto al propietario como al Director Responsable de Obra, quienes para estos efectos responden solidariamente se sancionará con una multa de siete a quince veces el valor diario de la Unidad de Medida y Actualización.
+
+39\. Por tener fachada en mal estado en casa habitación, comercio u oficinas se sancionará con una multa de ocho a dieciocho veces el valor diario de la Unidad de Medida y Actualización.
+
+40\. Por no tramitar oportunamente los permisos para urbanizaciones, lotificaciones, construcciones o cualquiera de los mencionados en los artículos del 64 al 68 de esta Ley o no entregar con la debida oportunidad las porciones, porcentajes o aportaciones que de acuerdo con el Código Urbano para el Estado de Jalisco correspondiente al Municipio, de uno a tres tantos de las obligaciones eludidas;
+
+41\. Por infringir otras disposiciones del Código Urbano para el Estado de Jalisco y del Reglamento Estatal de Zonificación o del reglamento de construcción para el Municipio de Tonalá, Jalisco, en forma no prevista en los incisos anteriores se sancionará con una multa de diez a quinientas veinticinco veces el valor diario de la Unidad de Medida y Actualización.
+
+42\. Por falta de permiso para depositar material de construcción en lote
+
+vecino, por metro cúbico, de: \$26.00 A \$40.00
+
+43\. Por colocar junto a la guarnición cualquier elemento que resulte perjudicial o peligroso independientemente del retiro del mismo y por pieza se sancionará con una multa de una a dos veces el valor diario de la Unidad de Medida y Actualización.
+
+44\. Por afectar banquetas con rampas, gradas, cajetes o desniveles en el área peatonal, por metro cuadrado se sancionará con una multa de seis a diez veces el valor diario de la Unidad de Medida y Actualización.
+
+45\. Por violar sellos cuando una obra de edificación o urbanización terminada o en proceso se haya clausurado total o parcialmente, por cada sello se sancionará con una multa de veinticuatro a treinta y dos veces el valor diario de la Unidad de Medida y Actualización.
+
+46\. Por instalar mezcleros en la vía pública, además de su retiro y limpieza total del piso, por metro cuadrado se sancionará con una multa de tres a seis veces el valor diario de la Unidad de Medida y Actualización.
+
+47\. Por dañar de cualquier forma pavimentos, además del costo de su reposición por la autoridad Municipal, de acuerdo con los costos vigentes en el mercado, por metro cuadrado se sancionará con una multa de cinco a trece veces el valor diario de la Unidad de Medida y Actualización.
+
+48\. Por tener excavaciones inconclusas que pongan en peligro la integridad física de los transeúntes o la estabilidad de fincas vecinas, por metro cuadrado se sancionará con una multa de una a tres veces el valor diario de la Unidad de Medida y Actualización.
+
+49\. Por no colocar tápiales en las obras donde éstos sean necesarios independientemente de la colocación de los mismos, por metro lineal se sancionará con una multa de una a tres veces el valor diario de la Unidad de Medida y Actualización.
+
+50\. Por no colocar señalamientos objetivos que indiqué peligro en cualquier tipo de obras y por carecer de elementos de protección a los ciudadanos, independientemente de la colocación de los mismos se sancionará con una multa de veinticuatro a treinta y dos veces el valor diario de la Unidad de Medida y Actualización.
+
+51\. Por tener obras inconclusas, abandonadas o suspendidas, sin tápiales o cualquier vano que permita el ingreso a personal ajeno a la construcción, independientemente de corregir se sancionará con una multa de veinticuatro a treinta y dos veces el valor diario de la Unidad de Medida y Actualización.
+
+52\. Por falta de Certificado de Habitabilidad cuando la finca se encuentre habitada en caso de vivienda, o se encuentre en funcionamiento en los demás usos:
+
+a) Por vivienda se sancionará con una multa de treinta y seis veces el valor diario de la Unidad de Medida y Actualización.
+
+b) En usos no habitacionales se sancionará con una multa de setenta y dos veces el valor diario de la Unidad de Medida y Actualización.
+
+53\. Por modificar el proyecto de edificación ya autorizado, sin anuencia de la Dirección General de Planeación y Desarrollo Urbano Sustentable, se sancionará tanto al propietario como al Director Responsable de Obra quienes para estos efectos responden solidariamente se sancionará con una multa de ocho a cincuenta y dos veces el valor diario de la Unidad de Medida y Actualización.
+
+Los valores de las sanciones indicadas en los numerales 5, 19 y 54, se aplicarán independientemente de las acciones que se requieran para restablecer a su estado original, o bien de llevar a cabo la regularización de la construcción y del pago de los derechos que se generen;
+
+54\. Por no refrendar la vigencia de la licencia de construcción se sancionara tanto al propietario como al Director Responsable de Obra quienes para estos efectos responden solidariamente se sancionará con una multa de ocho a cincuenta y dos veces el valor diario de la Unidad de Medida y Actualización.
+
+55\. Por incumplimiento de los términos derivados respecto de las acciones urbanísticas autorizadas en base al Reglamento Estatal de Zonificación, en su artículo 61 fracción II, por utilizar muros medianeros, independientemente del régimen de propiedad que se trate, las autorizaciones de edificación se suspenderán o revocarán y se sancionará tanto al propietario como al Director Responsable de Obra, quienes para estos efectos responden solidariamente se sancionará con una multa de veinticinco a un ciento veinte veces el valor diario de la Unidad de Medida y Actualización.
+
+56\. Por realizar obras de urbanización sin que hubiese tramitado previamente la licencia correspondiente, pagará por concepto de multa de un tanto del importe de la licencia de respectiva. Independientemente del pago de la misma;
+
+57\. Por no refrendar la vigencia de la licencia de urbanización se sancionará con una multa de cincuenta y cuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+58\. Por realizar venta de lotes sin la autorización correspondiente se sancionará con una multa de quinientas setenta veces el valor diario de la Unidad de Medida y Actualización.
+
+59\. Por modificar el proyecto definitivo de urbanización sin autorización de la Dirección General de Planeación y Desarrollo Urbano Sustentable se sancionará con una multa de quinientas cuarenta veces el valor diario de la Unidad de Medida y Actualización.
+
+60\. Por la colocación de estructuras para antenas de comunicación cuyos propietarios y/o obligados solidarios hayan iniciado trabajos o instalado en forma irregular, sin haber hecho ningún trámite para el permiso, además de cubrir los derechos correspondientes por el tiempo que lo hubieren ejercido, y en caso de salir improcedente de acuerdo al dictamen de uso de suelo, esta deberá ser retirada por el propietario en un plazo no mayor a 15 días, de lo contrario serán retirados por el municipio a costa del propietario así como deberán cubrir la multa correspondiente a tres tantos del costo permiso;
+
+61\. Por extravío de bitácora se sancionará con una multa de veinticuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+62\. Por dejar o mantener en estado de abandono, la falta de conservación, mantenimiento, malas condiciones de seguridad o limpieza que presenten las áreas y predios sin edificar, los edificios, casas, bardas, cercas, torres, postes, ductos, líneas telefónicas, de gas, fibra óptica, línea de cable, para video, voz o datos, y cualquier otra construcción urbana, que por su incumplimiento requieran la ejecución de medidas de seguridad para la conservación de inmuebles o protección de personas o cosas, la cantidad de: 1,430 a 4,030 unidades de medida y actualización;
+
+63\. Por no retirar o desmontar la infraestructura de telecomunicaciones una vez que cumpla su vida útil o deje de ser utilizada para brindar el servicio de telecomunicaciones, de: 5 a 11 unidades de medida y actualización por metro lineal.
+
+64\. Por el uso de postes de alumbrado público que sean propiedad del municipio para soportar líneas de televisión por cable telefonía o fibra óptica, previa reparación del daño y retiro de cableado, se sancionara con una multa de 6 a 20 por cada poste
+
+VIII. Por violaciones al uso y aprovechamiento del agua:
+
+Las sanciones administrativas y fiscales por infringir las leyes, reglamentos, disposiciones, acuerdos y convenios, serán aplicadas con sujeción a lo dispuesto en el artículo 197 de la Ley de Hacienda Municipal del Estado de Jalisco y conforme a lo siguiente:
+
+Cuando el SIAPA, o el ayuntamiento, a través de sus inspecciones o verificaciones detecten violaciones a las disposiciones que se contemplan en la sección del agua potable, drenaje, alcantarillado y saneamiento, aplicará las siguientes sanciones:
+
+a) Aquellos usuarios, por cada vez que se opongan a la instalación del aparato medidor, se harán acreedores, a una multa de 50 veces de la Unidad de Medida y Actualización;
+
+b) Cuando los urbanizadores no den aviso al SIAPA, de la transmisión de dominio de los nuevos poseedores de lotes, se harán acreedores de una sanción económica equivalente a 250 veces de la Unidad de Medida y
+
+Actualización, por cada lote y por cada treinta días;
+
+c) Cuando se detecte en un predio que se encuentre bajo el régimen de servicio medido, una o más tomas en servicio sin medidor, se procederá a la brevedad posible a la instalación de medidores, o en su caso, a la cancelación correspondiente, y en tales condiciones por no haber dado aviso al SIAPA se impondrá al usuario una sanción económica equivalente a 200 veces de la Unidad de Medida y Actualización para usuarios domésticos y de 500 veces de la Unidad de Medida y Actualización para usuarios de otros usos, independientemente del pago que deberá realizar por concepto de consumos estimados;
+
+d) El urbanizador o constructor deberá apegarse a los proyectos ejecutivos autorizados por las autoridades correspondientes mismos que obran en los expedientes de factibilidad respectivos; en caso contrario se cobrará la diferencia que establece la ley, independientemente a lo anterior se aplicará una sanción económica equivalente a tres tantos más del monto que dejó de pagar por su negligencia u omisión;
+
+e) Cuando se sorprenda a los usuarios lavando cocheras, banquetas, calles, paredes, vehículos de cualquier tipo u objetos de cualquier naturaleza a chorro de manguera, se le impondrá una sanción económica equivalente a veinte días veces de la Unidad de Medida y Actualización;
+
+f) En los inmuebles de uso doméstico que tengan adeudo de cuatro meses o más y en los predios de otros usos que tengan adeudos de dos meses o más, el SIAPA o el ayuntamiento podrá realizar la suspensión total del servicio, o la cancelación de las descargas o albañales, previa notificación por escrito. El usuario deberá pagar sus adeudos, así como los gastos que originen las cancelaciones o suspensiones y posterior regularización.
+
+En caso de suspensión total del servicio de agua potable a usuarios de uso doméstico, acorde a lo dispuesto por la Ley del Agua para el Estado de Jalisco y sus Municipios, el SIAPA deberá garantizar a los mismos, a través del servicio de pipa, el acceso al agua potable para satisfacer sus necesidades vitales y sanitarias; el costo de dicho servicio para ello, será el establecido en el capítulo del agua, por evento y deberá cubrirse previo a la realización del servicio;
+
+g) Daños e inspección técnica:
+
+1\. Todos los daños que afecten a los medidores y sin perjuicio de que el SIAPA, promueva como corresponda el ejercicio de la acción penal que considere procedente, deberán ser cubiertos por los usuarios bajo cuya custodia se encuentren; cuando los usuarios o beneficiarios de inmuebles incurran en la violación de sellos de dichos aparatos, los destruyan total o parcialmente o impidan tomar lectura a los medidores, se impondrá una sanción económica equivalente a 25 veces de la Unidad de Medida y Actualización, independientemente del pago que por consumo, suministro, reparación y reposición señala esta ley.
+
+Las personas físicas o morales que con sus acciones u omisiones causen cualquier daño en la infraestructura o pongan en peligro la disponibilidad de agua potable para el abastecimiento del área metropolitana debido a daños a la infraestructura hidrosanitaria o a la mala utilización de los recursos o bien dañen el agua del subsuelo, o sus desechos perjudiquen el alcantarillado o el drenaje, deberán pagar por tal concepto, una sanción económica de 50 a 500 veces de la Unidad de Medida y Actualización; de conformidad con los trabajos técnicos realizados y la gravedad de los daños causados, además de lo anterior, la institución clausurará las tomas o descargas hasta en tanto el usuario realice las obras materiales por su cuenta y riesgo que eliminen el problema según las especificaciones que determine el SIAPA, o que en su defecto efectúe el pago correspondiente cuando los trabajos los realice el SIAPA, de manera directa.
+
+Cuando sea el SIAPA quien realice los trabajos a que se refiere el arábigo anterior, el usuario, persona física o jurídica responsable de los daños causados, pagara al SIAPA independientemente de la sanción establecida, el costo del servicio por reparación o saneamiento incluyendo la utilización de insumos, de conformidad con la siguiente tabla:
+
+Inspección 1-2 horas
+
+Inspección 3-5 horas Inspección 6-12 horas
+
+m. cromatografía por muestra
+
+m. agua residuales por muestra
+
+s. green por litro
+
+o. door kill porlitro
+
+h. absorbentes por hoja Musgo por Kg. Jabón por bolsa
+
+v. cámara por hora Vactor por hora
+
+Ácido por kilogramo
+
+Bicarbonato por kilogramo
+
+Trajes a
+
+Trajes b
+
+Trajes c
+
+Canister por pieza
+
+Comunicaciones 1-12 horas
+
+Cuadrilla alcantarillado 1 hora
+
+Técnico supervisor una hora
+
+Unidad móvil de monitoreo 1-3 horas
+
+Unidad móvil de monitoreo 4-6 horas
+
+Pipa por viaje
+
+Tratándose de instalaciones, infraestructura o equipos no especificados anteriormente, el responsable de los daños cubrirá los gastos que se generen por la reparación de los mismos conforme a la cuantificación que se realice de ellos, aunado al cálculo del volumen de agua conforme al costo de producción por m3 de SIAPA;
+
+h) Cuando los usuarios conecten a los predios tomas de agua potable o descargas de drenaje clandestinamente o sin autorización del SIAPA, Se procederá en su caso a las cancelaciones correspondientes y consecuentemente se impondrá una sanción económica equivalente de 50 y 200 veces de la Unidad de Medida y Actualización para uso doméstico y otros usos respectivamente, independientemente del cobro que mediante el cálculo realice el Organismo y de la denuncia penal que el Organismo presente en contra de quién o quienes resulten responsables.
+
+i) En el supuesto que el usuario proporcione datos falsos al solicitar su conexión, se impondrá una sanción económica equivalente a 50 veces de la Unidad de Medida y Actualización.
+
+j) Cuando se detecte en un predio, una toma de agua potable puenteada o con derivación para evitar total o parcialmente que el medidor registre el consumo real de agua potable del inmueble, consecuentemente a estos ilícitos de inmediato se eliminarán las anomalías y se cobrarán los consumos de agua potable que dejo de pagar, tomando como base los nuevos promedios de consumo que generen y que registre el medidor, independientemente de lo anterior se impondrá al usuario una sanción equivalente de 50 a 500 veces de la Unidad de Medida y Actualización, independientemente de la denuncia penal que el Organismo presente en contra de quién o quienes resulten responsables.
+
+k) Cuando al usuario se le sorprenda vertiendo al drenaje descargas continuas o intermitentes con características agresivas al sistema de alcantarillado, como son: valores de PH menores de 5.5 o mayores de 10 unidades, temperaturas por encima de los 40° C y sólidos sediméntales por encima de la Normatividad vigente, deberá pagar una multa de 50 a 500 veces de la Unidad de Medida y Actualización conforme a las siguientes tablas:
+
+TABLA DE COSTOS POR INCUMPLIMIENTO PARA PH
+
+RANGO DE INCUMPLIMIENTO
+
+De 0 hasta 0.5
+
+De 0.5 hasta 1
+
+De 1 hasta 1.5
+
+De 1.5 hasta 2
+
+De 2 hasta 2.5
+
+De 2.5 hasta 3
+
+De 3 hasta 3.50
+
+De 3.5 hasta 4
+
+De 4 hasta 4.50
+
+De 4.5 hasta 5
+
+De 5 hasta 5.5
+
+Rango de incumplimiento se calcula considerando el valor detectado de PH menos el límite permisible ácido o alcalino.
+
+5.50 PH Acido = Rango de incumplimiento ácido.
+
+PH Alcalino 10.00 = Rango de incumplimiento alcalino.
+
+RANGO DE INCUMPLIMIENTO
+
+MAYOR DE 40º HASTA 45º
+
+MAYOR DE 45º HASTA 50º
+
+MAYOR DE 50º HASTA 55º
+
+MAYOR DE 55º HASTA 60º
+
+MAYOR DE 60º HASTA 65º
+
+MAYOR DE 65º HASTA 70°
+
+MAYOR DE 70º HASTA 75º
+
+MAYOR DE 75º HASTA 80º
+
+MAYOR DE 80º HASTA 85º
+
+MAYOR DE 85º HASTA 90º
+
+MAYOR DE 90º
+
+Y en caso de demostrarse que existe daño a las línea por alguno de estos parámetros o la combinación de dos o más se hará responsable de la reparación del tramo dañado, así como de los costos originados por el operativo montado para la corrección de la contingencia;
+
+l) Cuando se oponga u obstaculice la verificación y medición que el SIAPA, requiere efectuar para la determinación y liquidación de créditos fiscales derivados de los servicios de agua potable, alcantarillado, drenaje o saneamiento, se aplicará una multa de 50 a 500 veces de la Unidad de Medida y Actualización;
+
+m) Las sanciones por incumplimiento a convenios de pago de servicios o Tarifas celebrados con el SIAPA, serán aplicadas de conformidad a lo que en ellos se estipule y en su defecto, con multa de hasta el importe de 10 veces de la Unidad de Medida y Actualización, siempre y cuando no exceda el 5% del saldo del convenio existente al momento de su cancelación;
+
+IX. Violaciones con relación a la matanza de ganado y rastro:
+
+a) Por la matanza clandestina de ganado se sancionara con una multa por cabeza:
+
+1.- Bovino cuarenta y ocho veces el valor diario de la Unidad de Medida y Actualización.
+
+2.- Porcino catorce veces el valor diario de la Unidad de Medida y Actualización.
+
+3.- Equino, mular y asnal diez veces el valor diario de la Unidad de Medida y Actualización.
+
+4.- Ovicaprino catorce veces el valor diario de la Unidad de Medida y Actualización.
+
+5.- Ternera siete veces el valor diario de la Unidad de Medida y Actualización.
+
+6.- Aves y otros seis veces el valor diario de la Unidad de Medida y Actualización.
+
+b) Por introducir carnes del extranjero o de otros lugares metropolitana así como de la República, por kilo: fuera de la zona
+
+1.- Bovino: \$2.00
+
+2.- Porcino: \$2.00
+
+3.- Ovicaprino: \$2.00
+
+4.- Conejos y otras especies: \$2.00
+
+c) Por evadir la inspección sanitaria del resguardo del rastro, independienKtemente de su decomiso y del pago originado por los exámenes de sanidad que se efectúen, por kilo:
+
+1.- Bovino: \$2.00
+
+2.- Porcino: \$2.00
+
+3.- Ovicaprino: \$2.00
+
+4.- Conejos y otras especies: \$2.00
+
+d) Por vender carne no apta para el consumo humano, independientemente de su decomiso y del pago originado por los exámenes de sanidad que se efectúen se sancionará con una multa de ciento noventa y tres veces el valor diario de la Unidad de Medida y Actualización.
+
+e) Por tener acceso a casa habitación en los expendios de carne se sancionará con una multa de seis veces el valor diario de la Unidad de Medida y Actualización.
+
+f) Por matar más ganado del que se autorice en los permisos correspondientes, por cabeza se sancionará con una multa de 0.5 veces el valor diario de la Unidad de Medida y Actualización.
+
+g) Por transportar carne en condiciones insalubres, independientemente del decomiso de los productos y de los exámenes de sanidad a que dé lugar se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+h) Por carecer de documentación que acredite la procedencia del ganado que se sacrifique, independientemente de la confiscación de la carne se sancionará con una multa de trece veces el valor diario de la Unidad de Medida y Actualización.
+
+i) Por condiciones insalubres de mataderos, cámaras de refrigeración, Congeladores, refrigeradores vitrinas, mostradores y expendio donde se venda o transforme carne para el consumo humano se sancionará con una multa de cuarenta y cuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+j) Por falsificación de sellos o firmas del rastro o resguardo, independientemente del decomiso del producto, documentos y sellos y de las demás acciones a que haya lugar se sancionará con una multa de un ciento cuarenta veces el valor diario de la Unidad de Medida y
+
+Actualización.
+
+k) Por acarreo de carnes del rastro en vehículos que no tengan autorización del H. Ayuntamiento por cada día que se haga el acarreo se sancionará con una multa de diecisiete veces el valor diario de la Unidad de Medida y Actualización.
+
+I) Por infringir otras disposiciones en materia de matanza de ganado y rastro de aves se sancionará con una multa de veinte veces el valor diario de la Unidad de Medida y Actualización.
+
+m) Por expender carnes rojas en Ios tianguis y en vías púbIicas, independientemente de su decomiso se sancionará con una multa de dieciocho veces el valor diario de la Unidad de Medida y Actualización.
+
+n) A quien exponga Ia saIud de Ia pobIación aI vender carne de cerdo por carne de res, independientemente deI decomiso deI producto y Ios exámenes de sanidad y de tipificación de especie a que dé Iugar se sancionará con una multa de un ciento diez veces el valor diario de la Unidad de Medida y Actualización.
+
+X. VioIación aI RegIamento de MoviIidad y Transporte deI Municipio de TonaIá, JaIisco, en materia de Estacionamientos y Estacionómetros:
+
+A. Estacionamiento en vía PúbIica:
+
+1\) Por omitir eI pago de Ia tarifa de estacionamientos o estacionómetros se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización.
+
+2\) Por estacionar vehícuIos invadiendo parte de dos Iugares cubiertos por estacionómetros se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización.
+
+3\) Por estacionar vehícuIos invadiendo parte de un Iugar cubierto por estacionómetros o de Ia entrada a cochera, de taI manera que impida o dificuIte eI acceso a otro vehícuIo se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización.
+
+4\) Por estacionarse sin derecho en espacio autorizado como excIusivo, por Ia autoridad correspondiente se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+5\) Por introducir objetos diferentes a Ia moneda correspondiente aI aparato de estacionómetros además deI pago de Ios daños que sufran eI propio aparato se sancionará con una multa de siete veces el valor diario de la Unidad de Medida y Actualización.
+
+6\) Por señaIar espacios sin autorización, como estacionamientos excIusivos en Ia vía púbIica se sancionará con una multa de siete veces el valor diario de la Unidad de Medida y Actualización.
+
+a. En cordón, por metro IineaI se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización.
+
+b. En batería, por metro IineaI se sancionará con una multa de tres veces el valor diario de la Unidad de Medida y Actualización.
+
+7\) Por obstruir eI espacio de un estacionamiento cubierto por estacionómetro, con materiaI de obra de construcción, puesto de vendimias, fijos o ambuIantes tipo tianguis, por día se sancionará con una multa de dos veces el valor diario de la Unidad de Medida y Actualización.
+
+8\) Por aIterar Ias tarifas autorizadas por aI Ayuntamiento en Ios estacionómetros púbIicos se sancionará con una multa de cuarenta a sesenta y dos veces el valor diario de la Unidad de Medida y Actualización.
+
+9\) Por no tener vigentes Ios permisos correspondientes, para Ia utiIización de espacios como estacionamientos excIusivos en Ia vía púbIica, de uno a tres tantos deI vaIor deI permiso;
+
+10\) Por tener señaIados más metros de Ios autorizados, para utiIizar espacio como estacionamiento excIusivo en Ia vía púbIica por metro excedente se sancionará con una multa de tres veces el valor diario de la Unidad de Medida y Actualización.
+
+11\) Por retirar sin autorización aparatos de estacionómetros del lugar en
+
+que se encuentran enclavados, independientemente del pago correspondiente a la reparación del daño y demás acciones que haya lugar se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+12\) Por estacionar vehículos en las banquetas y en áreas no autorizadas o zonas prohibidas por la autoridad competente se sancionará con una multa de ocho a treinta y cinco veces el valor diario de la Unidad de Medida y Actualización.
+
+13\) Por obstruir con objetos y materiales el espacio para impedir que los vehículos se estacionen en la vía pública, por metro lineal se sancionará con una multa de seis a veintiséis veces el valor diario de la Unidad de Medida y Actualización.
+
+14\) Por infringir otras disposiciones de los reglamentos de estacionamientos y estacionómetros en forma no prevista en los incisos anteriores se sancionará con una multa de diecisiete veces el valor diario de la Unidad de Medida y Actualización.
+
+15\) Por obstaculizar o impedir de cualquier manera las acciones y verificación que lleve a cabo el personal de inspección y vigilancia o quien funja como tal, así como limitar el ingreso de monedas al aparato de estacionómetros o agredir, insultar o amedrentar a los agentes de movilidad se sancionará con una multa de veintitrés veces el valor diario de la Unidad de Medida y Actualización.
+
+16\) Por duplicar, falsificar, alterar o sustituir indebidamente el permiso o tarjetón para estacionómetros, o cambiarlo a otro vehículo independientemente de la cancelación de dicho permiso se sancionará con una multa de treinta y cuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+17\) Por alterar, falsificar o duplicar los recibos de pago expedidos por los estacionómetros multiespacios, folios de infracción, candados de estacionamiento exclusivo o cualquier documento oficial, independientemente de las acciones legales a que haya lugar se sancionará con una multa de treinta y cuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+18\) Por agredir física o verbalmente al personal de inspección y verificación, autorizado o de quien funja como tal se sancionará con una multa de treinta y seis veces el valor diario de la Unidad de Medida y Actualización.
+
+19\) Por cambiar el folio de un automóvil a otro de diferente placa se sancionará con una multa de cuatro a ocho veces el valor diario de la Unidad de Medida y Actualización.
+
+20\) Por estacionarse en zonas autorizadas de carga y descarga por más de 15 minutos sin movimiento se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+21\) Por efectuar maniobras de carga y descarga en espacios cubiertos por estacionómetros sin el permiso de la autoridad Municipal correspondiente se sancionará con una multa de ocho a catorce veces el valor diario de la Unidad de Medida y Actualización.
+
+22\) Por estacionarse en espacio autorizado como exclusivo u obstruir rampas, para personas con discapacidad en zona regulada por estacionómetros, estacionamientos, en vía pública, centros, plazas comerciales y lugares de autoservicio se sancionará con una multa de cuarenta y tres veces el valor diario de la Unidad de Medida y
+
+Actualización.
+
+23\) Por obstruir cualquier sitio destinado para bicicletas como ciclovías y ciclopuertos se sancionará con una multa de diecisiete veces el valor diario de la Unidad de Medida y Actualización.
+
+24\) Por utilizar el estacionamiento exclusivo con fines distintos a lo establecido en el Reglamento de Movilidad y Transporte del Municipio de Tonalá, Jalisco se sancionará con una multa de sesenta y tres a un ciento treinta y dos veces el valor diario de la Unidad de Medida y Actualización.
+
+25\) Por estacionar motocicletas o cualquier otro vehículo en espacios exclusivos para bicicletas se sancionará con una multa de dieciséis a sesenta y cinco veces el valor diario de la Unidad de Medida y
+
+Actualización.
+
+B. Estacionamientos Públicos:
+
+a) Por incumplir las obligaciones de los propietarios y/o administradores de estacionamientos:
+
+1\) Por no contar con rampas y equipamiento para la accesibilidad universal se sancionará con una multa de un ciento quince veces el valor diario de la Unidad de Medida y Actualización.
+
+2\) Por no reservar un cajón por cada 10 diez, para vehículos de personas con discapacidad se sancionará con una multa de un ciento quince a un ciento setenta y tres veces el valor diario de la Unidad de Medida y Actualización.
+
+3\) Por no contar con 4 espacios para uso servicio de motocicletas por cada 20 espacios para vehículos se sancionará con una multa de dieciséis a sesenta y cinco veces el valor diario de la Unidad de Medida y
+
+Actualización.
+
+4\) Por no mantener libres de obstáculos los carriles de entrada y salida y no mantener libres los de circulación a excepción de que sean instrumentos de control de tránsito y circulación se sancionará con una multa de dieciséis a sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización.
+
+5\) Por no contar o mantener en condiciones higiénicas los sanitarios para el servicio de los usuarios del estacionamiento público se sancionará con una multa de quince veces el valor diario de la Unidad de Medida y Actualización.
+
+6\) Por no tener caseta de cobro o máquina automatizada de cobro o no tener a la vista la tarifa autorizada se sancionará con una multa de dieciséis a sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización.
+
+7\) Por no tener a la vista los horarios de servicio se sancionará con una multa de treinta y uno a sesenta y dos veces el valor diario de la Unidad de Medida y Actualización.
+
+8\) Por no cumplir el horario autorizado por el ayuntamiento, el que deberá ser visible al público se sancionará con una multa de tres a seis veces el valor diario de la Unidad de Medida y Actualización.
+
+9\) Por no contar con permiso o licencia para operar el giro de estacionamiento de uno a tres tantos del costo.
+
+10\) Por no tener a la vista las tarifas autorizadas por el ayuntamiento se sancionará con una multa de dieciséis a sesenta y cinco veces el valor diario de la Unidad de Medida y Actualización.
+
+11\) Por dejar de prestar el servicio de estacionamiento público en días u horas contenidas en el convenio de concesión otorgado por el ayuntamiento se sancionará con una multa de treinta y uno a sesenta y dos veces el valor diario de la Unidad de Medida y Actualización.
+
+12\) Por no expedir boletos o comprobantes autorizados y/o no utilizar la serie registrada en la Dirección de Movilidad se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+13\) Por trámite o formato por el extravío del boleto, pero esto no lo exime del pago de la tarifa de estacionamiento ya utilizada se sancionará con una multa de cuatro veces el valor diario de la Unidad de Medida y Actualización.
+
+14\) Por no llenar los boletos (talonario y comprobante usuario), con los datos que exige el Reglamento de Movilidad y Transporte del Municipio de Tonalá, Jalisco se sancionará con una multa de veintitres veces el valor diario de la Unidad de Medida y Actualización.
+
+15\) Por no colocar anuncio, informando si se encuentren ocupados todos los lugares autorizados o si existen lugares vacantes de estacionamiento, a la entrada del establecimiento se sancionará con una multa de seis a catorce veces el valor diario de la Unidad de Medida y Actualización.
+
+16\) Por no tener formatos de inventario se sancionará con una multa de seis a catorce veces el valor diario de la Unidad de Medida y Actualización.
+
+17\) Por no contar con herramientas y aditamentos de protección tales como extinguidores, botes areneros, palas, hidrantes, topes de contención, señalamiento de cajones, de entrada y salida, así como de velocidad máxima permitida se sancionará con una multa de seis a catorce veces el valor diario de la Unidad de Medida y Actualización.
+
+18\) Por no portar el concesionario y sus empleados, una identificación visible al público, se sancionará con una multa de seis a catorce veces el valor diario de la Unidad de Medida y Actualización.
+
+19\) Por tener sobrecupo de vehículos en relación con la capacidad de cajones del estacionamiento, registrada y autorizada por el ayuntamiento se sancionará con una multa de seis a catorce veces el valor diario de la Unidad de Medida y Actualización.
+
+20\) por no exhibir al ingreso del estacionamiento y de manera visible, un rotulo de 1.50 por 2.00 metros, que como mínimo deberá contener lo establecido en el Articulo 114, Fracción XXIV del Reglamento de Movilidad y Transporte del Municipio de Tonalá, Jalisco se sancionará con una multa de seis a catorce veces el valor diario de la Unidad de Medida y Actualización.
+
+21\) Por no tener un lugar visible para el público, o no mantener en óptimas condiciones, la declaración expresa de responsabilidades de los daños que sufran los vehículos bajo custodia en un estacionamiento de servicios públicos se sancionará con una multa de seis a nueve veces el valor diario de la Unidad de Medida y Actualización.
+
+22\) Por no tener en el estacionamiento el libro de registro de vehículos pensionados y/o no estar autorizado por la oficina de estacionamiento se sancionará con una multa de seis a quince veces el valor diario de la Unidad de Medida y Actualización.
+
+Si el pago de las infracciones a que se refieren en el apartado A. incisos 1), 2), 3), 4), 12), 22) y
+
+23\) de esta fracción se efectúa dentro de los cinco días hábiles siguientes a la fecha del folio de la infracción correspondiente, tendrá una reducción del 50% en el pago de dicho folio; en caso del apartado A. inciso 12), para tener acceso a dicha deducción, el propietario del vehículo infraccionado, deberá acreditar su asistencia al “Curso de Educación y Sensibilización Vial” que imparte la Dirección de Movilidad, dentro del plazo establecido, lo anterior siempre y cuando el infractor no haya cometido la misma falta previamente tres años antes, de lo contrario no podrá gozar de dicho beneficio. en caso del apartado A. inciso 22), si el propietario del vehículo es un adulto mayor, padece una discapacidad motriz o es mujer en estado de gravidez, de presentarse dentro de los 5 cinco días hábiles siguientes a la fecha del folio de la infracción, podrán gozar del descuento referido siempre y cuando tramiten el candado de estacionamiento correspondiente en el momento, presentando documento que compruebe la posesión del vehículo, identificación oficial vigente y estudio o documento expedido por autoridad competente que avale discapacidad motriz, el estado de gravidez o ser adulto mayor. La multa por estacionarse obstruyendo en zonas autorizadas de carga y descarga mencionada en el apartado A. inciso 20) podrá tener una reducción del 20%, en caso de pagar dentro de los 5 cinco días hábiles siguientes a la fecha del folio de la infracción correspondiente.
+
+XI. Violaciones al Reglamento de Parques y Jardines:
+
+a) Las infracciones a este reglamento, se sancionarán con multa de tres a veintisiete veces el valor diario de la Unidad de Medida y Actualización.
+
+XII. Por contravención a las disposiciones de la Ley de Protección Civil Del Estado de Jalisco, el Municipio percibirá los ingresos por concepto de multas, derivado de las sanciones que se impongan, en los términos de la propia ley;
+
+a) Los administradores, gerentes, poseedores, arrendatarios o propietarios de edificios que por su uso y destino, reciban una afluencia masiva de personas, están obligados a elaborar y hacer cumplir un programa específico de protección civil, como lo señala el Capítulo Único De las Disposiciones Generales en el artículo 5 y 6 se sancionará con una multa de diez a cien veces el valor diario de la Unidad de Medida y Actualización.
+
+b) En caso de no cumplir con los requisitos mencionados en el artículo 75, fracción XXIII inciso g) de la presente ley, se harán acreedores a la sanción mencionada en el artículo 72 del Reglamento Municipal de Protección Civil de Tonalá Jalisco se sancionará con una multa de noventa y siete a trescientos cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización.
+
+c) Se sancionara a toda aquella persona física o moral que sea objeto de un siniestro por causa de negligencia y/o desacato a las recomendaciones de la Unidad Municipal de Protección Civil, sin perjuicio de la responsabilidad penal en que incurran, se sancionará con una multa de trescientos treinta a novecientas diez veces el valor diario de la Unidad de Medida y Actualización.
+
+d) En caso de incumplimiento a cualquier otra obligación que determine el Reglamento Municipal de Protección Civil, distinta a la establecida en los artículos 5, 6, 7 y 8, y los del apartado de las sanciones, se sancionará con una multa de diez a cien veces el valor diario de la Unidad de Medida y Actualización.
+
+XIII. Las violaciones de carácter ecológico, además de reparar el daño ambiental, se aplicarán las sanciones establecidas en el Código Para La Protección Ambiental, Cambio Climático Y Sustentabilidad Del Municipio De Tonalá, Jalisco; por contravenir los ordenamientos municipales vigentes referentes al control y protección al medio ambiente:
+
+1\. . Por carecer del dictamen favorable en materia de evaluación del impacto ambiental emitido por La Dirección de Ecología y Cambio Climático; según la importancia y daño ecológico ocasionado al medio ambiente:
+
+a. En aquellos giros normados por la Dirección de Padrón y Licencias, según la gravedad del daño al medio ambiente y entorno ecológico se sancionará con una multa de nueve a setenta y seis veces el valor diario de la Unidad de Medida y Actualización.
+
+b) Quien realice la explotación de un banco de material sin contar con la licencia respectiva, se le sancionará con multa de cien a quinientas Unidades de Medida y Actualización (UMA) y clausura de la explotación del banco de material.
+
+2\. Constituyen infracciones en materia de impacto ambiental las siguientes conductas y serán sancionadas con multa de diez a ciento cincuenta veces el valor diario de la Unidad de Medida y Actualización (UMA).
+
+a) Por iniciar o realizar obras o actividades sujetas a evaluación en materia de impacto ambiental sin contar con la autorización requerida;
+
+b) Por incumplir las medidas de mitigación propuestas en el estudio de impacto ambiental;
+
+c) Por incumplir las condicionantes que en su caso establezca el resolutivo en materia de impacto ambiental que se hubiera obtenido por parte de la autoridad competente;
+
+d) Por no contar con dictamen de impacto ambiental para la construcción o urbanización estando obligado a ello y;
+
+e) Por no cumplir con lo establecido en la manifestación de impacto ambiental (MIA) de construcción.
+
+3\. Son infracciones en materia de conservación y aprovechamiento del agua las siguientes y serán sancionadas con multa de sesenta a mil doscientos veinte veces el valor diario de la Unidad de Medida y Actualización (UMA).
+
+a) Por realizar la descarga fortuita o intencional, permanente o temporal de aguas residuales a las redes de drenaje o infraestructura hidráulica municipales sin contar con la autorización correspondiente y/o exceder los límites máximos permisibles de contaminantes establecidos en la normatividad vigente o en las Condiciones Particulares de Descarga que para el caso establezca la autoridad municipal;
+
+b) Por el depósito de basura, residuos y sustancias prohibidas a los sistemas de alcantarillado municipal, en las corrientes de agua y embalses, en el suelo o subsuelo, que afecten con ello las características físicas, químicas u orgánicas del agua y comprometiendo los procesos biológicos que se desarrollan en los mismos, su aprovechamiento, uso o explotación posterior o que pueda generar riesgos o problemas de salud y;
+
+c) Por desperdiciar agua mediante su uso no controlado o no realizar las acciones que le correspondan para evitar su desperdicio;
+
+4\. Son infracciones en materia de conservación y aprovechamiento del suelo las siguientes y serán sancionadas con multa de cien a mil doscientas veinte veces el valor diario de la Unidad de Medida y Actualización (UMA).
+
+a) Por realizar con o sin derecho la remoción de la capa fértil del suelo y no aprovechar el material de despalme y;
+
+b) Por generar daño en el suelo en los términos del artículo 26 Código para la Protección Ambiental, Cambio Climático y Sustentabilidad del Municipio de Tonalá, Jalisco
+
+5\. Son infracciones en materia de emisiones a la atmósfera las siguientes y serán sancionadas con multa de cincuenta a doscientas veces el valor diario de la Unidad de Medida y Actualización (UMA).
+
+a) Por realizar emisiones a la atmósfera sin que la licencia de giro contemple el concepto en los términos del Código para la Protección Ambiental, Cambio Climático y Sustentabilidad del Municipio de Tonalá, Jalisco:
+
+b) Por asentar datos falsos o erróneos en la manifestación de emisiones a la atmósfera al momento de solicitar la licencia de giro o su refrendo;
+
+c) Por no realizar las modificaciones o adecuaciones que le sean requeridos por la autoridad competente en los plazos determinados;
+
+d) Por no contar con equipos de control, reducción y conducción de las emisiones a la atmósfera o no operarlos debidamente;
+
+e) Por no realizar el mantenimiento periódico de los equipos de combustión o no llevar el registro de dichas intervenciones y;
+
+f) Por no efectuar los estudios requeridos en el plazo que le sea indicado o no presentarlos para su validación.
+
+g). Quien opere unidades productoras de cerámicos y ladrillos sin contar con la licencia respectiva, será sancionado con multa de trescientas a quinientas Unidades de Medida y Actualización (UMA).
+
+6\. Son infracciones en materia de emisiones de ruido, vibraciones, energía térmica, energía lumínica u olores perjudiciales las siguientes y serán sancionadas con multa de sesenta a quinientas veces el valor diario de la Unidad de Medida y Actualización (UMA).
+
+a) Por realizar emisiones de ruido, vibraciones, energía térmica, energía lumínica u olores perjudiciales sin que la licencia de giro contemple el concepto en los términos del Código para la Protección Ambiental, Cambio
+
+Climático y Sustentabilidad del municipio de Tonalá, Jalisco vigente;
+
+b) Por asentar datos falsos o erróneos en la manifestación de emisiones de ruido, vibraciones, energía térmica, energía lumínica u olores perjudiciales al momento de solicitar la licencia de giro o su refrendo;
+
+c) Por no realizar las modificaciones o adecuaciones que le sean requeridos por la autoridad competente en los plazos determinados;
+
+d) Por no contar con equipos, sistemas y aditamentos necesarios para reducir los efectos negativos al ambiente de las emisiones de ruido, vibraciones, energía térmica, energía lumínica u olores perjudiciales o no operarlos debidamente;
+
+e) Por emitir emisiones de ruido, vibraciones, energía térmica, energía lumínica u olores perjudiciales que trasciendan el límite establecido en la
+
+Normas oficiales y estatales correspondientes;
+
+f) Por no efectuar los estudios requeridos por la autoridad competente en el plazo que le sea indicado o no presentarlos para su validación y;
+
+g) Quien realice quemas sin cumplimentar lo establecido en el Código para la Protección Ambiental, Cambio Climático y Sustentabilidad del municipio de Tonalá, Jalisco, se le sancionará con multa de cien a trescientas Unidades de Medida y Actualización (UMA).
+
+h) A las casas habitación, giros y comercios que generen ruido excesivo que supere los decibeles en los horarios establecidos en la NOM-081SEMARNAT-1994, se le sancionará con una multa de 20 veinte a 150 ciento cincuenta unidades de Medida de Actualización (UMA), sanción que se duplicará o triplicará en caso de reincidencia.
+
+i) Cuando en un año de calendario un giro o comercio sea sancionado en más de una ocasión por rebasar los límites máximos permisibles establecidos en la NOM-081-SEMARNAT-1994, se podrá proceder a la clausura definitiva, asimismo revocar su licencia.
+
+j) A los comerciantes que lleven a cabo sus actividades comerciales en cualesquiera de sus modalidades y proporcionen a los consumidores bolsas de plástico para acarreo y popotes de un solo uso, siendo excepción aquellos productos que cumplan las disposiciones establecidas en la Norma Ambiental Estatal NAE-SEMADET-010/2019, se les sancionará con una multa de 20 a 60 unidades de Medida de Actualización (UMA), sanción que se duplicará en caso de reincidencia.
+
+k) A los giros y comercios, así como, empresas, fabricas, parques industriales que emitan ruidos, vibraciones, energía térmica o lumínica, así como, generaciones de olores que generen molestias que menoscaben la calidad de vida de quienes los padecen, se le sancionará con una multa de 20 veinte a 250 doscientos cincuenta unidades de medida de actualización (UMA), sanción que se podrá duplicar en caso de reincidencia.
+
+7\. Será motivo de infracción para los establecimientos que realicen actividades propias de establos o similares, curtidoras, explotaciones avícolas, pecuarias y demás que generen olores perjudiciales, cualquiera de los supuestos establecidos en el artículo 146 del Código para la Protección Ambiental, Cambio Climático y Sustentabilidad del municipio de Tonalá, Jalisco, así como no cumplir con lo establecido en el capítulo denominado de las granjas dentro dela mancha urbana y serán sancionadas con multa de cincuenta a doscientas Unidades de Medida y Actualización (UMA).
+
+8\. Son infracciones en materia de residuos las establecidas en la Ley de Gestión Integral de los Residuos del Estado de Jalisco, así como las siguientes, serán sancionadas con multa de treinta y cuatro a sesenta veces el valor diario de la Unidad de Medida y Actualización (UMA).
+
+a. Por desechar o tirar residuos en la vía pública;
+
+b. Por desechar o tirar residuos en cualquier otro lugar u horario no autorizado a ese fin;
+
+c. Por realizar el manejo de residuos sólidos urbanos sin contar con la autorización municipal correspondiente y;
+
+d. Por incumplir con las obligaciones previstas en la reglamentación municipal y la legislación del Estado en materia de residuos.
+
+9\. Será motivo de infracción por lo que ve al presente capítulo de neumáticos, cualquier violación a lo establecido en el artículo 146 del Código para la Protección Ambiental, Cambio Climático y Sustentabilidad del municipio de Tonalá, Jalisco vigente y serán sancionadas con multa de cuarenta y cinco a ochocientas veces el valor diario de la Unidad de Medida y Actualización (UMA).
+
+10\. Constituyen infracciones en materia de incendios forestales las siguientes y serán sancionadas con multa de veinte a doscientas veces el valor diario de la Unidad de Medida y Actualización (UMA).
+
+a) Por no haber restaurado los terrenos de uso forestal en el plazo de dos años de ocurrido el siniestro;
+
+b) Por no dar aviso de uso del fuego a la autoridad municipal en los términos de este reglamento y las Normas Oficiales correspondientes y; c) Por iniciar un incendio en área forestal
+
+11\. Son infracciones en materia de arbolado urbano las siguientes:
+
+a) Quien por cualquier medio derribe un árbol sin cumplir con lo estipulado en el presente Código de Protección Ambiental, Cambio Climático y Sustentabilidad del Municipio, se le sancionará con una multa de cincuenta a quinientas Unidades de Medida y Actualización (UMA), lo anterior independientemente de la compensación o sustitución del arbolado que para el caso determine la Dirección de Ecología y Cambio Climático.
+
+b. Quien realice la poda en un árbol de tal manera que imposibilite la regeneración de este, será sancionado con una multa de veinte a trescientas Unidades de Medida y Actualización (UMA), sanción que se duplicará o triplicará en caso de que la poda haya sido practicada a más de un árbol, lo anterior independientemente de la compensación o sustitución del arbolado que para el caso determine la Dirección de Ecología y Cambio Climático.
+
+c. Quien induzca o cause la muerte de un árbol mediante otros medios o métodos diversos a la poda o derribo, se le sancionará con una multa de veinte a trescientas Unidades de Medida y Actualización (UMA), sanción que se duplicará o triplicará en caso de que la poda haya sido practicada a más de un árbol, lo anterior independientemente de la compensación o sustitución del arbolado que para el caso determine la Dirección de Ecología y Cambio Climático.
+
+d) Quien cause cualquier tipo de daño a las áreas verdes o arbolado conforme lo señalado en el presente ordenamiento será sancionado con multa de veinte a cien Unidades de Medida y Actualización (UMA), lo anterior independientemente de la compensación o sustitución de vegetación o arbolado que para el caso determine La Dirección de Ecología y Cambio Climático
+
+e. A cualquier persona que se le sorprenda clavando letreros, amarrando lazos o cualquier otro tipo de objeto que dañe al o los árboles ubicados en vía pública, se le sancionará con una multa de 20 a 350 unidades de medida de actualización, duplicándose o triplicándose en caso de reincidencia.
+
+f. En casos de reincidencia se aplicará el doble de la sanción que se haya impuesto con anterioridad y, si se persiste en las mismas faltas, se sancionará además con la cancelación de la licencia y clausura.
+
+g. En los demás casos no previstos se sancionará al infractor con multa de cincuenta a quinientas Unidades de Medida y Actualización (UMA).
+
+12\. Quien opere Unidades productoras de cerámica, sin contar con la licencia respectiva, permiso y que no se encuentre registrada en el padrón de la Dirección Ecología y Cambio Climático, será sancionada con multa de trescientos a quinientas veces el valor diario de la Unidad de Medida y Actualización (UMA).
+
+13\. Quien realice quemas sin cumplimentar lo establecido en el Código de Protección Ambiental, Cambio Climático y Sustentabilidad, se le sancionara con multa de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización (UMA).
+
+14\. En casos de reincidencia, se aplicará el doble de la sanción que se haya impuesto con anterioridad, y si se persiste en las mismas faltas, se sancionará además con la cancelación de la licencia y clausura.
+
+15\. En los demás casos no previstos, se sancionará al infractor con multa de cincuenta a quinientas veces el valor diario de la Unidad de Medida y Actualización (UMA).
+
+16\. A cualquier transportista que se le sorprenda tirando escombro (residuos de la construcción), así como, llantas (neumáticos de cualquier tamaño) en lugares públicos se le sancionará con una multa de 100 cien 650 seiscientas cincuenta unidades de Medida de Actualización (UMA), así como, dar a vista a la Autoridad Estatal competente para que proceda conforme a derecho corresponda.
+
+17\. A los vehículos que transportes residuos sólidos urbanos o cualquier tipo de material y que no porten lona en el trayecto que comprende la jurisdicción del municipio de Tonalá, se procederá a emitir la sanción correspondiente al conductor y/o propietario del vehículo o persona física o jurídica que contrate los servicios correspondientes con una multa de 40 cuarenta a 300 trescientas unidades de medida de actualización (UMA), sanción que se podrá duplicar o triplicar en caso de reincidencia.
+
+18\. A las personas que se les sorprenda tirando o arrojando cualquier tipo de residuo o basura a la vía pública, se les sancionará con multa de 10 diez a 100 cien unidades de medida de actualización (UMA), sanción que se podrá duplicar en caso de reincidencia.
+
+XIV. Por no pagar el uso de instalaciones subterráneas de uno a tres tantos de los derechos no cubiertos;
+
+XV. A quienes adquieran bienes muebles contraviniendo lo dispuesto en el artículo 301 de la Ley de Hacienda Municipal del Estado de Jalisco en vigor se sancionará con una multa de sesenta y seis a doscientas veces el valor diario de la Unidad de Medida y Actualización.
+
+XVI. Los giros comerciales, industriales o de prestación de servicios que emitan ruidos o vibraciones a la atmósfera que rebasen los niveles máximos permisibles de la normatividad vigente, o que causen molestias a la ciudadanía, de: 30 a 400 UMAS.
+
+XVII. Por infracciones al reglamento De Protección, Cuidado Y Sanidad Para Los Animales en el Municipio De Tonalá, Jalisco se impondrán infracciones conforme a lo siguiente:
+
+a) Sanciones por contravenir las disposiciones vigentes que reglamentan la prohibición para personas que tengan relación con los animales:
+
+1\. Descuidar el hogar en cuanto a las condiciones climatológicas, de ventilación, movilidad, higiene y albergue de un animal, así como no brindar los cuidados necesarios de acuerdo a la especie, a tal grado que pueda causarle sufrimiento o atentar gravemente contra su salud, se sancionara de 45 a 65 UMAS.
+
+2\. Por tener perros, gatos, aves, roedores u otros animales encerrados en habitaciones, baños, jaulas o cualquier otro espacio que no les permita su movilidad natural o peces en vasos o recipientes cuyas dimensiones sean reducidas y no aseguren su supervivencia, exceptuando a la familia de laberíntidos o anabántidos (comúnmente conocidos como Bettas), de: 45 a 65 UMAS.
+
+3\. Por utilizar perros para el cuidado de lotes baldíos, casas deshabitadas, giros comerciales o cualquier otro espacio sin que se les proporcionen los cuidados necesarios, de: 45 a 65 UMAS.
+
+4\. Por tener perros afuera de las fincas sin los cuidados necesarios para su protección y de las personas que transiten por la vía pública, o mantenerlos atados en condiciones que afecten su necesidad de movilidad, de forma permanente que les cause sufrimiento y daño en su fisionomía, así como tenerlos en hacinamiento en fincas y terrenos que puedan provocar molestia o afectar la salud de los vecinos de: 45 a 65 UMAS.
+
+5\. Por efectuar prácticas dolorosas o realizar cualquier intervención quirúrgica que no se realice bajo el cuidado de un médico veterinario zootecnista titulado con cédula profesional, de: 22 a 40 UMAS.
+
+6\. Por arrojar animales vivos en recipientes para su cocción o freimiento, o extraerles las uñas o mutilarles los dientes, sean utilizarlos para experimentos cuando la disección no tenga una finalidad científica, medico zootecnista o dentro de los centros de enseñanza medico veterinarios, de igual forma Por colgar al animal vivo o quemarlo, de: 22 a 28 UMAS.
+
+7\. Por extraer o cortar pluma, pelo o cerda en animales vivos, excepto cuando se haga para la conservación de la salud e higiene y con fines estéticos y con ello no se les provoque sufrimiento, de: 10 a 12 UMAS.
+
+8\. Por cambiar su color natural por razones puramente estéticas o para facilitar su venta, de: 9 a 12 UMAS.
+
+9\. Por realizar actos de crueldad, cortar sus cuerdas vocales para evitar que ladre o maúlle, que sean objeto de mutilaciones, suministrarles objetos no ingeribles, aplicarles o darles substancias tóxicas que les causen daño y utilizar cualquier aditamento que ponga en riesgo su integridad y fisionomía, de: 22 a 34 UMAS.
+
+10\. Por transitar por la vía pública con su mascota y no levantar las heces que defeque, de: 6 a 10 UMAS.
+
+11\. Por trasladar a los animales en el interior de los vehículos sin las medidas de seguridad que sean suficientemente amplias como para que estén cómodos, Por dejar a los animales encerrados en el interior de los vehículos o en las cajuelas sin ventilación, de: 6 a 10 UMAS.
+
+12\. Por modificar su comportamiento mediante el entrenamiento, sin estar debidamente capacitado como entrenador y con la supervisión de las autoridades correspondientes, de: 11 a 14 UMAS.
+
+13\. Sancionara a la persona que impida el acceso a los lugares públicos a la persona con discapacidad que pretenda ingresar con el animal apoyo que la asiste, de: 6 a 8 UMAS.
+
+14\. Por utilizar animales vivos para el entrenamiento de otros animales de guardia, caza, carreras, de ataque o para verificar su agresividad; como para actos de magia, ilusionismo u otros espectáculos que les causen sufrimiento y dolor, así como para acciones curativas, ceremonias religiosas o rituales que puedan afectar al animal, de: 25 a 30 UMAS.
+
+15\. Por utilizar a los animales para prácticas sexuales, de: 41 a 50 UMAS.
+
+16\. Por permitir que los menores de edad o incapaces les provoquen sufrimiento a los animales, de: 6 a 8 UMAS.
+
+17\. Por organizar, permitir o presenciar las peleas de perros, de: 78 a 85 UMAS.
+
+18\. Por utilizar animales en manifestaciones, mítines, plantones y en general eventos masivos en los que se ponga en peligro la salud del animal y la seguridad de las personas, de: 11 a 20 UMAS.
+
+19\. Por atar a los animales a cualquier vehículo en movimiento incluyendo bicicletas y patinetas, obligándolos a correr a la velocidad de éste, de: 17 a 23 UMAS.
+
+20\. Por producir la muerte del animal por un medio que le cause dolor, sufrimiento o que le prolongue su agonía, por causar la muerte sin causa justificada de un animal que no sea su propiedad, de: 34 a 43 UMAS.
+
+21\. Por ejercer la práctica de la medicina veterinaria sin cumplir con las disposiciones reglamentarias vigentes o en los lugares habilitados únicamente para la venta de medicamentos, alimentos, accesorios o para la prestación de servicios relacionados con animales, de: 45 a 50 UMAS.
+
+b) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas con la atención médica en hospitales, consultorios, farmacias veterinarias y lugares de venta de alimentos especializados.
+
+1\. Por no estar a cargo de un médico veterinario zootecnista titulado con cédula profesional vigente quien será el responsable del manejo médico, de: 45 a 50 UMAS.
+
+2\. Por no registrar el giro y al médico veterinario zootecnista que sea el responsable, en la Dirección de Salud y Control Animal, de: 33 a 40 UMAS.
+
+3\. Por no cumplir las farmacias veterinarias, con los requisitos para funcionar como tal, de: 24 a 30 UMAS.
+
+c) Sanciones por contravenir las disposiciones reglamentarias generales vigentes relacionadas con la cría y venta de animales.
+
+1\. Por no tener como responsable a un médico veterinario zootecnista titulado con cédula profesional vigente, de: 33 a 40 UMAS.
+
+2\. Por no registrar el giro y al médico responsable, en la Dirección de Salud y Control Animal, de: 32 a 35 UMAS.
+
+3\. Por no tener las condiciones higiénicas sanitarias necesarias, de: 16 a 20 UMAS.
+
+4\. Por no proporcionar el cuidado diario, durante las 24 horas, de: 25 a 30 UMAS.
+
+5\. Por vender animales sin desparasitar, vacunar, con alguna enfermedad o sin certificado médico expedido en el momento de la venta, por el médico veterinario zootecnista titulado con cédula profesional vigente que sea el responsable del criadero, de: 32 a 40 UMAS.
+
+6\. Por no procurar entregar en adopción a los animales, en el caso de que no se logre su venta o por abandonarlos en la vía pública o sacrificarlos, por el hecho de que ya no son útiles para la reproducción, de: 45 a 50 UMAS.
+
+7\. Por la sobreexplotación de las hembras con fines puramente comerciales, de: 90 a 180 UMAS.
+
+8\. Por someter al animal a prácticas de cruzas selectivas, ingesta de determinadas sustancias u otras estrategias que tengan como objetivo modificar la estatura, el tamaño de la cabeza o cualquier otra modificación de la naturaleza propia de las especies o comercializar animales resultantes de estas prácticas, de: 32 a 56 UMAS.
+
+d) Sanciones por contravenir las disposiciones reglamentarias generales vigentes relacionadas con la comercialización de animales.
+
+1\. Por obsequiar o distribuir animales con fines de promoción comercial, política, obras benéficas, como regalo de compensación por otras adquisiciones o como premios en sorteos, juegos, concursos, loterías o cualquier otra actividad análoga, de: 16 a 45 UMAS.
+
+2\. Por llevar a cabo actividades de criadero simulando que se trata de obsequios o rifa de animales, de: 45 a 56 UMAS.
+
+3\. En el caso de los locales autorizados para la venta de animales:
+
+3.1. Por no estar a cargo de un médico veterinario zootecnista titulado con cédula profesional vigente, de: 32 a 40 UMAS.
+
+3.2. Por no registrar el giro y al médico veterinario zootecnista que sea el responsable, ante Jefatura de Salud y Control Animal, de: 32 a 40 UMAS.
+
+3.3. Por vender animales sin desparasitar, vacunar, con alguna enfermedad o sin certificado médico expedido en el momento de la venta, por el médico veterinario zootecnista titulado con cédula profesional vigente que sea el responsable del local, de: 32 a 40 UMAS.
+
+e) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas con los servicios de estética para animales.
+
+1\. Por no contar con el aviso de funcionamiento en los términos dispuestos por la Ley Estatal de Salud, como requisito para obtener la licencia, de: 16 a 25 UMAS.
+
+2\. Por no registrar el giro ante la Dirección de Salud y Control Animal, de: 32 a 40 UMAS.
+
+3\. Por no contar con las instalaciones adecuadas, medidas de seguridad, instrumentos necesarios y el personal especializado para el servicio, de: 25 a 30 UMAS.
+
+4\. Por aplicar tranquilizantes o anestésicos sin que sean supervisados por un médico veterinario zootecnista titulado con cedula profesional, de: 32 a 40 UMAS.
+
+f) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas con el servicio de pensión para los animales.
+
+1\. Por no tener como responsable a un médico veterinario zootecnista titulado con cédula profesional, de: 32 a 40 UMAS.
+
+2\. Por no registrar el giro y al médico veterinario zootecnista que sea el responsable, en la Dirección de Salud y Control Animal, de: 32 a 40 UMAS.
+
+3\. Por no tener el cuidado diario durante las 24 horas, con personal de guardia, de: 25 a 30 UMAS.
+
+g) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas a la utilización de animales con fines de esparcimiento, promoción y venta.
+
+A. En el caso de manejo de animales con fines de esparcimiento, filmación de películas, programas televisivos, anuncios publicitarios, material visual y auditivo o similares:
+
+1\. Por no contar con la supervisión de un médico veterinario zootecnista titulado con cédula profesional vigente, de: 32 a 40 UMAS.
+
+2\. Por no registrar la actividad y al médico veterinario zootecnista responsable, en la Jefatura de Salud y Control Animal, de 32 a 40 UMAS.
+
+3\. Por utilizar en estas actividades animales enfermos, desnutridos, heridos, cojos, de edad avanzada, en etapa de gestación o sin suficiente maduración biológica, de: 16 a 22 UMAS.
+
+4\. Por no tener las medidas de seguridad necesarias para proteger a las personas que participen en el evento, así como las requeridas para evitar la huida de animales potencialmente peligrosos, de: 32 a 40 UMAS.
+
+B. Por los casos de manejo de animales en actividades educativas o para promoción y venta.
+
+1\. Por no cumplir con las disposiciones referentes a la comercialización, de: 25 a 30 UMAS.
+
+2\. Por utilizar en estas actividades animales enfermos, desnutridos, heridos, cojos, de edad avanzada, en etapa de gestación o sin suficiente maduración biológica, de: 16 a 22 UMAS.
+
+3\. Por manejar animales para amenizar fiestas privadas o públicas para adultos o infantiles, aun cuando sean simuladas como eventos educativos o para el esparcimiento de los asistentes a restaurantes, centros nocturnos o giros similares, de: 25 a 30 UMAS.
+
+h) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas con las ferias, exposiciones con venta, concursos, exhibiciones de modas y similares.
+
+1\. Por no tener en los espacios cerrados o abiertos una licencia específica para el evento con animales, independientemente de la expedición de la licencia o permiso general, de: 32 a 50 UMAS.
+
+2\. Por no contar con un médico veterinario zootecnista titulado con cédula profesional y registrado en la Dirección de Salud y Control Animal, que apoye en la atención médica a los animales durante la realización del evento, de: 32 a 40 UMAS.
+
+3\. Por permitir en las exposiciones con venta, la entrada de animales que no cuenten con un certificado expedido el día del evento por un médico veterinario zootecnista titulado con cédula profesional y registrado en la Dirección de Salud y Control Animal en el que se acredite que tiene buena salud y maduración biológica suficiente para su venta, de: 45 a 60 UMAS.
+
+4\. Por no cumplir con las disposiciones relativas a la comercialización, en los casos de venta, de: 32 a 55 UMAS.
+
+5\. Por realizar estos eventos en plazas tanto públicas como comerciales, de: 45 a 60 UMAS.
+
+6\. Por vender, exponer o llevar a cabo espectáculos en estos eventos, con ejemplares de la fauna silvestre, aun cuando se acredite su legal procedencia, de: 55 a 75 UMAS.
+
+7\. Por permitir cualquier forma de maltrato en eventos en los que se presenten espectáculos con animales, de: 32 a 65 UMAS.
+
+i) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas con la organización de eventos para promover la adopción de animales.
+
+1\. Por no contar con registro ante la Jefatura de Salud y Control Animal, de: 32 a 40 UMAS.
+
+2\. Por no entregar a los animales en adopción vacunados, desparasitados y esterilizados, esto último si su edad y condiciones lo permiten, de: 25 a 40 UMAS.
+
+3\. Por no hacer el seguimiento de las adopciones para que en el caso de que se detecte alguna forma de maltrato sean recuperados de inmediato, de: 16 a 26 UMAS.
+
+4\. Por no entregar a los adoptantes o responsables del animal, el manual de cuidados, de: 5 a 10 UMAS.
+
+j) Sanciones por contravenir las disposiciones reglamentarias vigentes referentes al registro y posesión de animales potencialmente peligrosos.
+
+1\. Por permitir que los menores de edad o incapaces sean propietarios, poseedores o encargados de los animales potencialmente peligrosos, de: 32 a 45 UMAS.
+
+2\. Por no cumplir con la obligación de registrar a los ejemplares de la fauna silvestre o a los perros que por su naturaleza o por el entrenamiento que han recibido, tienen la capacidad de causar lesiones o la muerte a las personas, a otros animales o provocar daño a las cosas, de: 45 a 65 UMAS.
+
+3\. Por no notificar al registro municipal de animales y al centro de control animal, la venta, donación, robo, muerte o pérdida de los animales registrados por ser potencialmente peligrosos, de: 32 a 55 UMAS.
+
+A. De la propiedad o posesión de perros potencialmente peligrosos.
+
+1\. Por no manifestar cuando solicite licencia o permiso para poseer un perro potencialmente peligroso que ha sido condenado por delito doloso que amerite pena corporal, de: 32 a 55 UMAS.
+
+2\. Por no manifestar a la autoridad municipal, en el momento de su registro, que el animal recibió algún tipo de entrenamiento, de: 32 a 55 UMAS.
+
+3\. Por no portar su dueño, custodio o entrenador, si el perro transita por la vía pública, el documento que acredite su identificación y registro y si recibió algún tipo de entrenamiento, de: 12 a 20 UMAS.
+
+4\. Por no portar en forma permanente la placa actualizada que indique la fecha en que se aplicó la vacuna antirrábica, de: 12 a 20 UMAS.
+
+5\. Por transitar por la vía pública con perros considerados como agresivos o entrenados para el ataque, sin que sus dueños, poseedores o entrenadores, los lleven sujetos de acuerdo a lo establecido en la reglamentación municipal vigente en la materia, de: 32 a 65 UMAS.
+
+k) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas al sacrificio de animales.
+
+1\. Por realizar el sacrificio de animales para consumo humano en lugares que no estén autorizados y sin cumplir con la reglamentación municipal vigente, las Normas Oficiales Mexicanas y demás ordenamientos aplicables en la materia, de: 22 a 100 UMAS.
+
+2\. Por sacrificar a las especies domésticas fuera de los hospitales, clínicas, consultorios, albergues o del centro de control animal municipal, mediante los procedimientos establecidos en las Normas Oficiales Mexicanas, la legislación aplicable en la materia y en las que emitan las autoridades municipales, de: 32 a 55 UMAS.
+
+3\. Por realizar el sacrificio de animales, sin ser un médico veterinario zootecnista titulado con cédula profesional vigente y con el equipo necesario para evitar cualquier tipo de sufrimiento, de: 50 a 75 UMAS.
+
+4\. Por permitir que los menores de edad presencien el sacrificio de animales o permitir que animales presencien el sacrificio de sus semejantes, de: 66 a 80 UMAS.
+
+5\. Por provocar la muerte de animales mediante la estrangulación, asfixia, aplicación de cloruro de potasio, a golpes, utilizando electricidad, ácidos, fuego, instrumentos punzocortantes o cualquier otro dispositivo o procedimiento que les pueda provocar dolor innecesario, sufrimiento o prolonguen su agonía, de: 66 a 80 UMAS.
+
+6\. Por privar de la vida a un animal en la vía pública, salvo que sea por motivos de fuerza mayor o peligro inminente, de: 66 a 80 UMAS.
+
+l) Sanciones por contravenir las disposiciones reglamentarias vigentes relacionadas con el adiestramiento de animales.
+
+1\. Por no registrarse en la Dirección de Salud y Control Animal Municipal, de: 32 a 45 UMAS.
+
+2\. Por no tener constancia el entrenador que lo acredite para dar entrenamiento especializado, certificado y no haberse registrado en Dirección de Salud y Control Animal Municipal, si adiestra animales que potencialmente puedan ser peligrosos, de: 45 a 65 UMAS.
+
+3\. Por no contar con la responsiva de un médico veterinario zootecnista titulado con cédula profesional, de: 32 a 45 UMAS.
+
+4\. Por provocar con los actos de entrenamiento daño, dolor o cualquier tipo de sufrimiento, así como por la utilización de animales vivos para entrenar animales de guardia o ataque o para verificar su agresividad, de: 45 a 65 UMAS.
+
+5\. Por adiestrar a los perros para desarrollar peleas entre ellos, de: 42 a 65 UMAS.
+
+6\. Por no evitar que se lesionen por peleas que se susciten entre ellos, de: 50 a 75 UMAS.
+
+7\. Por no cumplir con lo dispuesto en las Normas Oficiales Mexicanas, en la legislación vigente en la materia o en las que las autoridades municipales dispongan para la protección de los animales, de: 55 a 75 UMAS.
+
+8\. Por apacentar animales a orillas de las carreteras, calles, caminos vecinales y demás vías públicas, de: 50 a 75 UMAS.
+
+XVIII. El contribuyente que en el término de 6 meses sea reincidente, se le aplicará la sanción máxima sin derecho a beneficio alguno como descuento, convenio o prórroga, además de la suspensión de la actividad de 15 a 30 días naturales.
+
+###### Artículo 95.
+
+Por violaciones a la Ley de Gestión Integral de los Residuos del Estado de Jalisco, se aplicarán las siguientes sanciones:
+
+a) Por no realizar la separación de residuos en los rellenos sanitarios se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización.
+
+b) Por carecer de las autorizaciones correspondientes establecidas en la ley se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización.
+
+c) Por omitir la presentación de informes semestrales o anuales establecidos en la ley se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización.
+
+d) Por carecer del registro establecido en la ley se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización.
+
+e) Por carecer de bitácoras de registro en los términos de la ley se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización.
+
+f) Arrojar a la vía pública animales muertos o parte de ellos se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización.
+
+g) Por almacenar los residuos correspondientes sin sujeción a las normas oficiales mexicanas o los ordenamientos jurídicos del Estado de Jalisco se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización.
+
+h) Por mezclar residuos sólidos urbanos y de manejo especial con residuos peligrosos contraviniendo lo dispuesto en la Ley General, en la del Estado y en los demás ordenamientos legales o normativos aplicables se sancionará con una multa de veinte a cinco mil cincuenta y tres veces el valor diario de la Unidad de Medida y Actualización.
+
+i) Por depositar en los recipientes de almacenamiento de uso público o privado residuos que contengan sustancias tóxicas o peligrosas para la salud pública o aquellos que despidan olores desagradables se sancionará con una multa de cinco mil cincuenta y cuatro a diez mil ciento seis veces el valor diario de la Unidad de Medida y Actualización.
+
+j) Por realizar la recolección de residuos de manejo especial sin cumplir con la normatividad vigente se sancionará con una multa de cinco mil cincuenta y cuatro a diez mil ciento seis veces el valor diario de la Unidad de Medida y Actualización.
+
+k) Por crear basureros o tiraderos clandestinos se sancionará con una multa de diez mil ciento siete a quince mil un ciento sesenta veces el valor diario de la Unidad de Medida y Actualización.
+
+l) Por el depósito o confinamiento de residuos fuera de los sitios destinados para dicho fin en parques, áreas verdes, áreas de valor ambiental, áreas naturales protegidas, zonas rurales o áreas de conservación ecológica y otros lugares no autorizados se sancionará con una multa de diez mil ciento siete a quince mil un ciento sesenta veces el valor diario de la Unidad de Medida y Actualización.
+
+m) Por establecer sitios de disposición final de residuos sólidos urbanos o de manejo especial en lugares no autorizados se sancionará con una multa de diez mil ciento siete a quince mil un ciento sesenta veces el valor diario de la Unidad de Medida y Actualización.
+
+n) Por el confinamiento o depósito final de residuos en estado líquido o con contenidos líquidos o de materia orgánica que excedan los máximos permitidos por las normas oficiales mexicanas se sancionará con una multa de diez mil ciento siete a quince mil un ciento sesenta veces el valor diario de la Unidad de Medida y Actualización.
+
+o) Realizar procesos de tratamiento de residuos sólidos urbanos sin cumplir con las disposiciones que establecen las normas oficiales mexicanas y las normas ambientales estatales en esta materia se sancionará con una multa de diez mil ciento siete a quince mil un ciento sesenta veces el valor diario de la Unidad de Medida y Actualización.
+
+p) Por la incineración de residuos en condiciones contrarias a las establecidas en las disposiciones legales correspondientes, y sin el permiso de las autoridades competente se sancionará con una multa de quince mil un ciento sesenta a veinte mil doscientos trece veces el valor diario de la Unidad de Medida y Actualización.
+
+q) Por la dilución o mezcla de residuos sólidos urbanos o de manejo especial con líquidos para su vertimiento al sistema de alcantarillado, a cualquier cuerpo de agua o sobre suelos con o sin cubierta vegetal se sancionará con una multa de quince mil un ciento sesenta a veinte mil doscientos trece veces el valor diario de la Unidad de Medida y Actualización.
+
+#### CAPÍTULO SEGUNDO · ACCESORIOS DE LOS APROVECHAMIENTOS
+
+###### Artículo 96.
+
+Los ingresos por concepto de aprovechamientos de tipo corriente, son los que el municipio percibe por:
+
+I. Recargos:
+
+Los recargos se causarán conforme a lo establecido por el artículo 52 de la Ley de Hacienda Municipal del Estado de Jalisco, en vigor;
+
+II. Multas;
+
+III. Gastos de ejecución; y
+
+IV. Otros aprovechamientos de tipo corriente no especificados.
+
+###### Artículo 97.
+
+La tasa de recargos por falta de pago oportuno de las obligaciones fiscales señalados en el presente título, será del 1.50 % mensual.
+
+###### Artículo 98.
+
+Los gastos derivados por la práctica de notificación de créditos fiscales, requerimientos para el cumplimiento de obligaciones fiscales no satisfechas dentro de los plazos legales y/o los gastos de ejecución por práctica de diligencias relativas al procedimiento administrativo de ejecución, se harán efectivos por la Hacienda Municipal, conjuntamente con el crédito fiscal, conforme a lo siguiente:
+
+I.Por la notificación de créditos fiscales para el cumplimiento de obligaciones fiscales no satisfechas dentro de los plazos legales, se cobrará a quien incurra en el incumplimiento, un importe equivalente a cuatro veces el valor diario de la Unidad de Medida y Actualización por cada notificación;
+
+II. Cuando sea necesario emplear el procedimiento administrativo de ejecución para hacer efectivo un crédito fiscal, las personas físicas y jurídicas estarán obligadas a pagar el 3% del crédito fiscal por concepto de los gastos de ejecución, por cada una de las diligencias que a continuación se indican:
+
+a) Por requerimiento de pago;
+
+b) Por la diligencia de embargo; y
+
+c) Por diligencia de remoción o cambio de la persona deudora como depositario, que implique la extracción de bienes.
+
+d) Por diligencia de remate de bienes embargados, por su enajenación en venta fuera de remate o su adjudicación a favor del fisco municipal.
+
+En los casos de los incisos anteriores, cuando el monto del 3% del crédito fiscal sea inferior a cuatro veces el valor diario de la Unidad de Medida y Actualización, se cobrará esta cantidad en lugar del 3% del crédito.
+
+En ningún caso, los gastos de ejecución por cada una de las diligencias a que se refiere esta fracción, excluyendo las erogaciones extraordinarias, podrán exceder la cantidad equivalente a 1.5 veces el valor diario de la
+
+Unidad de Medida y Actualización elevada al año; y
+
+III. Se pagarán, por concepto de gastos de ejecución, las erogaciones extraordinarias que llegue a cubrir la hacienda municipal, como consecuencia del procedimiento administrativo de ejecución, las que únicamente comprenderán los gastos de traslado y almacenaje de los bienes embargados, del avalúo, de impresión y publicación de convocatorias y edictos, de inscripción o cancelación de gravámenes en el Registro Público que corresponda, los erogados por la obtención del certificado de liberación de gravámenes, los honorarios de los depositarios, peritos o interventores, así como los de las personas que estos últimos contraten. Los gastos de ejecución se determinarán por la autoridad ejecutora, debiendo pagarse junto con los demás créditos fiscales, salvo que se interpongan el recurso administrativo de reconsideración o el juicio de nulidad, en cuyo caso se pagarán cuando la autoridad competente expida la resolución del recurso o juicio.
+
+Todos los gastos de ejecución son a cargo del contribuyente y en ningún caso, podrán ser condonados total o parcialmente.
+
+Cuando las diligencias practicadas resultaran improcedentes porque ya estuviera cumplida la obligación o ésta hubiese quedado insubsistente por resolución de autoridad competente, no procederá el cobro de gastos de ejecución.
+
+### TÍTULO SÉPTIMO · INGRESOS POR VENTAS DE BIENES Y SERVICIOS
+
+#### CAPÍTULO ÚNICO · INGRESOS POR VENTAS DE BIENES, PRESTACIÓN DE SERVICIOS Y OTROS INGRESOS
+
+###### Artículo 99.
+
+El municipio percibirá los ingresos por venta de bienes y servicios, de los recursos propios que obtienen las diversas entidades que conforman el sector paramunicipal y gobierno central por sus actividades de producción y/o comercialización, provenientes de los siguientes conceptos:
+
+I. Ingresos por ventas de bienes y servicios producidos por organismos descentralizados;
+
+II. Ingresos de operación de entidades paramunicipales empresariales; y
+
+III. Ingresos por ventas de bienes y servicios producidos en establecimientos del Gobierno Municipal.
+
+### TÍTULO OCTAVO · PARTICIPACIONES Y APORTACIONES
+
+#### CAPÍTULO PRIMERO · DE LAS PARTICIPACIONES
+
+###### Artículo 100.
+
+Las participaciones federales que correspondan al municipio por concepto de impuestos, derechos recargos o multas, exclusivos o de jurisdicción concurrentes, se percibirán en los términos que se fijen en los convenios respectivos y en la legislación fiscal de la federación.
+
+###### Artículo 101.
+
+Las participaciones estatales que correspondan al municipio por concepto de impuestos, derechos, recargos o multas, exclusivos de jurisdicción concurrentes se percibirán en los términos que se fijen en los convenios respectivos y en la legislación fiscal del estado.
+
+#### CAPÍTULO SEGUNDO · DE LAS APORTACIONES FEDERALES DEL RAMO 33
+
+###### Artículo 102.
+
+Las aportaciones federales que a través de los diferentes fondos, le correspondan al municipio, se percibirán en los términos que establezcan, el Presupuesto de Egresos de la Federación, la Ley de Coordinación Fiscal y los convenios respectivos.
+
+### TÍTULO NOVENO · DE LAS TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y
+
+SUBVENCIONES, Y PENSIONES Y JUBILACIONES (OTRAS AYUDAS)
+
+###### Artículo 103.
+
+Los ingresos por concepto de transferencias, asignaciones, subsidios y subvenciones y pensiones y jubilaciones (otras ayudas), son los que el municipio percibe por:
+
+I. Transferencias y asignaciones;
+
+II. Subsidios y subvenciones; y
+
+III. Pensiones y jubilaciones.
+
+### TÍTULO DÉCIMO · INGRESOS DERIVADOS DE FINANCIAMIENTOS
+
+###### Artículo 104.
+
+Son los ingresos obtenidos por el municipio por la contratación de empréstitos, en los términos de la Ley de Deuda Pública y Disciplina Financiera del Estado de Jalisco y sus municipios.
+
+a) Endeudamiento interno; y
+
+b) Endeudamiento externo.
+
+## TRANSITORIOS
+
+PRIMERO. - La presente Ley comenzará a surtir sus efectos a partir del día primero de enero del año 2026, previa publicación en el Periódico Oficial “El Estado de Jalisco”.
+
+SEGUNDO. – Se derogan todas las disposiciones que se opongan a la presente ley.
+
+TERCERO. – Se exime a los contribuyentes la obligación de anexar a los avisos traslativos de dominio de terrenos que sean materia de regularizaciones de CORETT ahora Instituto Nacional del Suelo Sustentable (INSUS), del Fondo de Apoyo a Núcleos Agrarios sin regularizar (FANAR) o la Comisión de regularización al amparo del decreto 20920, se les exime de anexar el avalúo a que se refiere el Artículo 119, fracción I de la Ley de Hacienda Municipal del Estado de Jalisco y el Artículo 81 fracción I de la Ley de Catastro Municipal del Estado de Jalisco, asimismo, a dichos avisos no les serán aplicables los recargos que pudiera corresponder por presentación extemporánea, en su caso.
+
+CUARTO.- Cuando en otras leyes se haga referencia al Tesorero, Tesorería, se deberá entender que se refieren al Encargado de la Hacienda Municipal, de igual manera cuando se haga referencia al Ayuntamiento se refiere al Órgano de Gobierno del municipio y por último cuando se haga referencia al Secretario, se deberá entender al servidor público encargado de la Secretaría General
+
+QUINTO.- De conformidad con los Artículos 60 y 61 de la Ley de Catastro Municipal del Estado de Jalisco, la determinación de las contribuciones inmobiliarias a favor de este municipio se realizará de conformidad a los valores unitarios aprobados por el H. Congreso del Estado de Jalisco para el ejercicio fiscal de 2026. A falta de éstos, se prorrogará la aplicación de los valores vigentes.
+
+SEXTO. - En virtud de la entrada en vigor del Código Urbano Para el Estado de Jalisco, todas las disposiciones de la presente Ley que se refieran a las situaciones, instrumentos o casos previstos en la abrogada Ley de Desarrollo Urbano Sustentable del Estado de Jalisco, se entenderán que se refieren a las situaciones, instrumentos o casos previstos por analogía en el Código Urbano para el Estado de Jalisco.
+
+SÉPTIMO.- Las autoridades municipales deberán acatar en todo momento las disposiciones contenidas en el Artículo 197 de la Ley de Hacienda Municipal del Estado de Jalisco respecto a la aplicación de las sanciones y los límites mínimos y máximos establecidos para el pago de las multas, con la finalidad de eliminar la discrecionalidad en su aplicación.
+
+OCTAVO. – Respecto al impuesto Predial para el ejercicio Fiscal 2026, no tendrá incremento Mayor al 100%, respecto de lo pagado por los contribuyentes en el ejercicio
+
+DÉCIMO.- Se otorga descuento del 100% en el pago de los derechos de las licencias de giros o permisos comerciales, para los inmuebles ubicados en las vialidades en las cuales se realice obra pública por parte del Municipio, y que restrinja el acceso a los negocios, ya sea peatonal o vehicular; dicho descuento se aplicará en forma proporcional, de acuerdo al plazo en el que se efectúen los trabajos, tomando en consideración a partir del mes en que se inicia la obra y hasta su fecha de conclusión. En los casos en que el pago del derecho se haya efectuado con anterioridad al inicio de la obra, se reembolsará a la o al contribuyente el importe pagado en la parte proporcional del número de meses del ejercicio fiscal en los cuales se encuentre en proceso la obra pública por parte del Municipio.
+
+DÉCIMO PRIMERO.- Tratándose de las tarifas y sanciones establecidas, cuyos montos están determinados a valor diario de la UMA, para efecto del cobro de las mismas se realizará aplicando la conversión a pesos al momento del pago. Cuando el monto cuyo importe comprenda fracciones de la unidad monetaria, se efectuarán ajustando el monto del pago al múltiplo de cincuenta centavos más próximo a su importe.
+
+DÉCIMO SEGUNDO.- El municipio deberá proponer al Congreso del Estado de Jalisco una nueva base de medición, diversa a los metros cuadrados, para establecer la tarifa relativa al servicio de suministro de agua en lotes baldíos, establecida en el CAPÍTULO VII denominado LOTES BALDÍOS contenido en el resolutivo tarifario del Sistema Intermunicipal de Agua Potable y Alcantarillado, lo anterior conforme a lo señalado en la acción de inconstitucionalidad 18/2023 y su acumulada 25/2023.
+
+DÉCIMO TERCERO.- Se condona en el pago de derechos por la expedición de actas de nacimiento y certificados de residencia a las mujeres víctimas de violencia de género, así como para sus hijas e hijos menores de edad, previa solicitud emitida mediante el Instituto Municipal de la Mujer para la Igualdad Sustantiva de Tonalá, Jalisco dirigida a la Secretaría General y acompañada de la orden o medida de protección emitida por autoridad competente a nombre de quien busque ser beneficiaria para dicho descuento, quien además deberá ser residente del municipio de Tonalá, Jalisco. Este beneficio no es acumulable con otros beneficios fiscales y se otorgará en una sola ocasión por persona.
+
+DÉCIMO CUARTO.- A los contribuyentes que presenten adeudo de impuesto predial de ejercicios anteriores al 2026, y deseen efectuar el pago en una sola exhibición de dicho adeudo y la anualidad presente, durante los meses de enero y febrero 2026, se les condonará el 100% de lo correspondiente a multas y recargos generados a la fecha de pago.
+
+DÉCIMO QUINTO.- Las tarifas aplicables a los servicios del Sistema Intermunicipal de los Servicios de Agua Potable y Alcantarillado (SIAPA) serán las correspondientes al ejercicio fiscal 2025, establecidas en el Decreto 29848/LXIV/2025.
+
+DÉCIMO SEXTO.- Se exenta formalmente del cumplimiento de obligaciones fiscales de carácter municipal que de manera directa o indirecta, se generen con motivo de la ejecución de la obra de Transporte Ferroviario de Pasajeros en el tramo denominado de "Irapuato - Guadalajara"
+
+ANEXOS
 
 FORMATO 7 a) Proyecciones de Ingresos - LDF | | | | |
 
@@ -5876,8 +7313,6 @@ K. Convenios | \$ - | \$ - | \$ - | \$ - |
 
 L. Otros Ingresos de Libre Disposición | \$ - | \$ - | \$ - | \$ - |
 
-\| \$ - | \$ - | \$ - | \$ - |
-
 2\. Transferencias Federales Etiquetadas | \$ 835,515,280 | \$ 877,291,044 | \$ 921,155,596 | \$ 967,213,376 |
 
 A. Aportaciones | \$ 682,252,560 | \$ 716,365,188 | \$ 752,183,447 | \$ 789,792,620 |
@@ -5890,17 +7325,11 @@ D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilac
 
 E. Otras Transferencias Federales Etiquetadas | \$ - | \$ - | \$ - | \$ - |
 
-\| \$ - | \$ - | \$ - | \$ - |
-
 3\. Ingresos Derivados de Financiamientos | \$ - | \$ - | \$ - | \$ - |
 
 A. Ingresos Derivados de Financiamientos | \$ - | \$ - | \$ - | \$ - |
 
-\| \$ - | \$ - | \$ - | \$ - |
-
 4\. Total de Ingresos Proyectados | \$ 2,331,689,904 | \$ 2,448,274,399 | \$ 2,570,688,119 | \$ 2,699,222,525 |
-
-\| \$ - | \$ - | \$ - | \$ - |
 
 Datos Informativos | \$ - | \$ - | \$ - | \$ - |
 
@@ -5909,8 +7338,6 @@ Datos Informativos | \$ - | \$ - | \$ - | \$ - |
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas | \$ - | \$ - | \$ - | \$ - |
 
 3\. Ingresos Derivados de Financiamiento | \$ - | \$ - | \$ - | \$ - |
-
-\| - | \$ - | \$ - | \$ - |
 
 Formato 7 c) Resultados de Ingresos - LDF | | |
 
@@ -5948,8 +7375,6 @@ K. Convenios | \$ - | \$ - | \$ -
 
 L. Otros Ingresos de Libre Disposición | \$ - | \$ - | \$ -
 
-\| \$ - | \$ - | \$ -
-
 2\. Transferencias Federales Etiquetadas | \$ 716,349,913.19 | \$ 754,052,540.20 | \$ 793,739,516.00
 
 A. Aportaciones | \$ 584,946,288.63 | \$ 615,732,935.40 | \$ 648,139,932.00
@@ -5962,17 +7387,11 @@ D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilac
 
 E. Otras Transferencias Federales Etiquetadas | \$ - | \$ - | \$ -
 
-\| \$ - | \$ - | \$ -
-
 3\. Ingresos Derivados de Financiamientos | \$ - | \$ - | \$ -
 
 A. Ingresos Derivados de Financiamientos | \$ - | \$ - | \$ -
 
-\| \$ - | \$ - | \$ -
-
 4\. Total de Resultados de Ingresos | \$ 1,999,132,631.23 | \$2,104,350,138.13 | \$ 2,215,105,408.56
-
-\| \$ - | \$ - | \$ -
 
 Datos Informativos | \$ - | \$ - | \$ -
 
@@ -5981,8 +7400,6 @@ Datos Informativos | \$ - | \$ - | \$ -
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas | \$ - | \$ - | \$ -
 
 3\. Ingresos Derivados de Financiamiento | \$ - | \$ - | \$ -
-
-\| \$ - | \$ - | \$ -
 
 1\. Los importes corresponden al momento contable de los ingresos devengados.
 

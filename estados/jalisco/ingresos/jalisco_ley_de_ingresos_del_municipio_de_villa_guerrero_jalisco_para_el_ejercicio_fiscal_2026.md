@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Villa Guerrero, Jalisco para el ejercicio fiscal 2026
@@ -1524,8 +1525,6 @@ Por cuota de infraestructura de agua potable y saneamiento para la incorporació
 
 \$7,012.00, con un volumen máximo de consumo mensual autorizado de 17 m3, los predios que
 
-:
-
 I. No cuenten con infraestructura hidráulica dentro de la vivienda, establecimiento u oficina, o la superficie de la construcción no rebase los 60m2.
 
 Para el caso de las viviendas, establecimientos u oficinas, en condominio vertical, la superficie a considerar será la habitable.
@@ -1804,7 +1803,21 @@ b) En horas inhábiles, por cada uno: \$236.00
 
 XI. Certificaciones de habitabilidad de inmuebles, según el tipo de construcción, por cada uno:
 
-a) Densidad alta:\$19.70b) Densidad media:\$29.40c) Densidad baja:\$37.20d) Densidad mínima:\$58.80XII. Expedición de planos por la dependencia municipal de obras públicas, por cada uno: \$13.30 a \$49.90XIII. Certificación de planos, por cada uno:\$116.60XIV. Dictámenes de usos y destinos:\$2,016.00XV. Dictamen de trazo, usos y destinos:\$3,927.00a) Densidad alta:\$19.70b) Densidad media:\$29.40c) Densidad baja:\$37.20d) Densidad mínima:\$58.80XII. Expedición de planos por la dependencia municipal de obras públicas, por cada uno: \$13.30 a \$49.90XIII. Certificación de planos, por cada uno:\$116.60XIV. Dictámenes de usos y destinos:\$2,016.00XV. Dictamen de trazo, usos y destinos:\$3,927.00
+a) Densidad alta: | \$19.70
+
+b) Densidad media: | \$29.40
+
+c) Densidad baja: | \$37.20
+
+d) Densidad mínima: | \$58.80
+
+XII. Expedición de planos por la dependencia municipal de obras públicas, por cada uno: \$13.30 a \$49.90
+
+XIII. Certificación de planos, por cada uno: | \$116.60
+
+XIV. Dictámenes de usos y destinos: | \$2,016.00
+
+XV. Dictamen de trazo, usos y destinos: | \$3,927.00
 
 XVI. Certificado de operatividad a los establecimientos destinados a presentar espectáculos públicos, de acuerdo a lo previsto en el artículo 6, fracción VI, de esta ley, según su capacidad:
 

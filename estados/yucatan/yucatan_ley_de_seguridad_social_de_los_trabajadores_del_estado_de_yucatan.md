@@ -1814,7 +1814,7 @@ Artículo primero. Se reforman las fracciones XIV y XXI del artículo 3; se refo
 
 Artículo segundo. Se deroga el artículo transitorio séptimo; se reforman el párrafo primero y la tabla del artículo transitorio octavo y el párrafo primero del artículo transitorio noveno; y se derogan los artículos transitorios décimo, décimo primero, décimo segundo, décimo tercero y décimo cuarto, todos del Decreto 532/2022 por el que se emite la Ley de Seguridad Social de los Trabajadores del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Entrada en vigor
 
@@ -1870,17 +1870,39 @@ Artículo 3, fracción XXI: [Salario regulador: equivale al ochenta y cinco por 
 
 Artículo 110. Pensión por jubilación La persona servidora pública que cuente con [treinta y cinco años de cotización] y sesenta y cinco años de edad tendrá derecho a una pensión por jubilación. El monto de esta pensión será equivalente al cien por ciento del salario regulador. | Nota: Proción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
 
-Artículo 111. Pensión por retiro anticipado La persona servidora pública que haya cumplido sesenta años de edad y [treinta y cinco años de cotización] tendrá derecho a la pensión por retiro anticipado. | Nota: Proción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
+Artículo 111. Pensión por retiro anticipado
+
+La persona servidora pública que haya cumplido sesenta años de edad y [treinta y cinco años de cotización] tendrá derecho a la pensión por retiro anticipado.
+
+*Nota: Proción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.*
 
 Artículo 112. Pensión por vejez La persona servidora pública que haya cumplido [veinte años de cotización] y sesenta y cinco años de edad tendrá derecho a la pensión por vejez. | Nota: Proción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
 
-Artículo 113. Pensión por retiro anticipado en edad avanzada La persona servidora pública que haya cumplido [veinte años de cotización] y sesenta años de edad tendrá derecho a la pensión por retiro anticipado en edad avanzada. | Nota: Proción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
+Artículo 113. Pensión por retiro anticipado en edad avanzada
 
-Artículo 116. Pensión por riesgo de trabajo por incapacidad permanente total Al declararse a la persona servidora pública una incapacidad permanente total, se le concederá una pensión por incapacidad por riesgo de trabajo equivalente al cien por ciento [del salario regulador] calculado al momento de presentarse el riesgo, cualquiera que sea el tiempo que hubiere estado en funciones. | Nota: Porción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
+La persona servidora pública que haya cumplido [veinte años de cotización] y sesenta años de edad tendrá derecho a la pensión por retiro anticipado en edad avanzada.
 
-Artículo 119. Pensión por invalidez por causas ajenas al trabajo … El monto de esta pensión será igual a la multiplicación [del salario regulador] por el factor C en función de los años de cotización al momento de la solicitud de acuerdo con la siguiente tabla: | Nota: Porción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
+*Nota: Proción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.*
 
-Artículo 125. Fallecimiento de las personas pensionadas Las personas beneficiarias, en el orden establecido en el artículo 128, a la muerte de una persona pensionada, tendrán derecho a una pensión cuyo monto será igual a un porcentaje de la pensión que recibía el titular, [actualizada conforme a lo dispuesto en esta ley, de acuerdo con la siguiente tabla: Años disfrutados de pensión de los beneficiarios Porcentaje de la pensión que recibía el titular (actualizada) 1 100% 2 90% 3 80% 4 70% 5 60% 6 en adelante 50% ] | Nota: Proción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
+Artículo 116. Pensión por riesgo de trabajo por incapacidad permanente total
+
+Al declararse a la persona servidora pública una incapacidad permanente total, se le concederá una pensión por incapacidad por riesgo de trabajo equivalente al cien por ciento [del salario regulador] calculado al momento de presentarse el riesgo, cualquiera que sea el tiempo que hubiere estado en funciones.
+
+*Nota: Porción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.*
+
+Artículo 119. Pensión por invalidez por causas ajenas al trabajo
+
+…
+
+El monto de esta pensión será igual a la multiplicación [del salario regulador] por el factor C en función de los años de cotización al momento de la solicitud de acuerdo con la siguiente tabla:
+
+*Nota: Porción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.*
+
+Artículo 125. Fallecimiento de las personas pensionadas
+
+Las personas beneficiarias, en el orden establecido en el artículo 128, a la muerte de una persona pensionada, tendrán derecho a una pensión cuyo monto será igual a un porcentaje de la pensión que recibía el titular, [actualizada conforme a lo dispuesto en esta ley, de acuerdo con la siguiente tabla:
+
+*Nota: Proción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.*
 
 Años disfrutados de pensión de los beneficiarios | Porcentaje de la pensión que recibía el titular (actualizada)
 
@@ -1896,15 +1918,31 @@ Años disfrutados de pensión de los beneficiarios | Porcentaje de la pensión q
 
 6 en adelante | 50%
 
-\| ]
+Artículo 126. Fallecimiento por riesgo de trabajo
 
-Artículo 126. Fallecimiento por riesgo de trabajo En caso de fallecimiento por riesgo del trabajo de una persona servidora pública, sus personas beneficiarias, en el orden establecido en el artículo 128 de este ordenamiento, tendrán derecho a que el instituto les pague una pensión por fallecimiento por riesgos de trabajo equivalente al cien por ciento [del salario regulador.] | Nota: Porción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
+En caso de fallecimiento por riesgo del trabajo de una persona servidora pública, sus personas beneficiarias, en el orden establecido en el artículo 128 de este ordenamiento, tendrán derecho a que el instituto les pague una pensión por fallecimiento por riesgos de trabajo equivalente al cien por ciento [del salario regulador.]
 
-Artículo 127. Fallecimiento por causas ajenas al riesgo de trabajo Cuando una persona servidora pública fallezca, por una causa que no se considere como riesgo de trabajo, sus personas beneficiarias, en el orden establecido en el artículo 128 de esta ley, tendrán derecho a una pensión por fallecimiento por causas ajenas al trabajo, siempre y cuando la persona servidora pública hubiera cotizado al menos cinco años al instituto. [El monto de dicha pensión será un porcentaje de su salario regulador de acuerdo con el factor C referido en el artículo 119 de esta ley. La pensión se ajustará de acuerdo con lo establecido en el artículo 125 de esta ley.] | Nota: Proción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
+*Nota: Porción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.*
 
-Artículo 128. Reglas para las personas beneficiarias […] VII. Los derechos a percibir pensión se pierden por las siguientes causas: [a) Cuando la persona cónyuge beneficiaria contraiga nupcias o comience a vivir en concubinato.] | Nota: Inciso invalidado en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
+Artículo 127. Fallecimiento por causas ajenas al riesgo de trabajo
 
-[Transitorio Séptimo. Salario regulador de las personas servidoras públicas en transición Tratándose de las personas servidoras públicas en transición, el salario regulador a que se refiere la fracción XXI del artículo 3 de esta ley, será un porcentaje del promedio ponderado de los últimos salarios de cotización que hubiera percibido la persona servidora pública, previa actualización con base en el Índice Nacional de Precios al Consumidor, dependiendo de los años que a la fecha de entrada en vigor de este decreto le falten para cumplir treinta años de cotización conforme a la siguiente tabla: Años que faltan para cumplir 30 años de cotización al momento de la entrada en vigor de esta ley Número de meses a promediar Porcentaje 0 24 100.00% 1 y 2 24 95.00% 3 y 4 36 93.00% 5 y 6 48 91.00% 7 o más 60 90.00% ] | Nota: Artículo transitorio en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
+Cuando una persona servidora pública fallezca, por una causa que no se considere como riesgo de trabajo, sus personas beneficiarias, en el orden establecido en el artículo 128 de esta ley, tendrán derecho a una pensión por fallecimiento por causas ajenas al trabajo, siempre y cuando la persona servidora pública hubiera cotizado al menos cinco años al instituto. [El monto de dicha pensión será un porcentaje de su salario regulador de acuerdo con el factor C referido en el artículo 119 de esta ley.
+
+La pensión se ajustará de acuerdo con lo establecido en el artículo 125 de esta ley.]
+
+*Nota: Proción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.*
+
+Artículo 128. Reglas para las personas beneficiarias
+
+[…]
+
+VII. Los derechos a percibir pensión se pierden por las siguientes causas:
+
+[a) Cuando la persona cónyuge beneficiaria contraiga nupcias o comience a vivir en concubinato.]
+
+*Nota: Inciso invalidado en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.*
+
+[Transitorio Séptimo. Salario regulador de las personas servidoras públicas en transición Tratándose de las personas servidoras públicas en transición, el salario regulador a que se refiere la fracción XXI del artículo 3 de esta ley, será un porcentaje del promedio ponderado de los últimos salarios de cotización que hubiera percibido la persona servidora pública, previa actualización con base en el Índice Nacional de Precios al Consumidor, dependiendo de los años que a la fecha de entrada en vigor de este decreto le falten para cumplir treinta años de cotización conforme a la siguiente tabla: | Nota: Artículo transitorio en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
 
 Años que faltan para cumplir 30 años de cotización al momento de la entrada en vigor de esta ley | Número de meses a promediar | Porcentaje
 
@@ -1917,8 +1955,6 @@ Años que faltan para cumplir 30 años de cotización al momento de la entrada e
 5 y 6 | 48 | 91.00%
 
 7 o más | 60 | 90.00%
-
-]
 
 Transitorio Décimo. Pensión por jubilación de las personas servidoras públicas en transición […] El monto de la pensión será del cien por ciento [del salario regulador.] | Nota: Proción normativa invalidada en Sesión de Pleno de fecha 4 de junio de 2024, de la Suprema Corte de la Justicia de la Nación, mediante la acción de inconstitucionalidad 118/2024 y su acumulada 121/2022.
 

@@ -4,7 +4,7 @@ slug: veracruz_codigo_hacendario_para_el_municipio_de_boca_del_rio_estado_de_ver
 kind: codigo
 jurisdiction: Veracruz
 last_reform: '2022-12-29'
-articles: 501
+articles: 506
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CBOCADELRÍO29122022.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
@@ -13,6 +13,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 3
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Código Hacendario para el Municipio de Boca del Río, Estado de Veracruz de Ignacio de la Llave
@@ -489,7 +490,11 @@ El aviso de cambio de domicilio fiscal se presentará a la Tesorería dentro de 
 
 En caso de cambio de nomenclatura o numeración oficial, la autoridad fiscal actualizará los datos correspondientes, sin que el contribuyente deba presentar el aviso de cambio de domicilio fiscal.
 
-#### CAPÍTULO II · DEL NACIMIENTO Y EXTINCIÓN DE LAS OBLIGACIONES Y DE LOS CRÉDITOS FISCALES Artículo 34.- La obligación fiscal nace cuando se realizan las situaciones jurídicas o de hecho, previstas en las leyes fiscales vigentes durante el lapso en que ocurran.
+#### CAPÍTULO II · DEL NACIMIENTO Y EXTINCIÓN DE LAS OBLIGACIONES Y DE LOS CRÉDITOS FISCALES
+
+###### Artículo 34.
+
+La obligación fiscal nace cuando se realizan las situaciones jurídicas o de hecho, previstas en las leyes fiscales vigentes durante el lapso en que ocurran.
 
 Las contribuciones se determinarán y liquidarán conforme a las disposiciones vigentes en el momento de su causación, pero le serán aplicables las normas sobre procedimiento que se expidan con posterioridad.
 
@@ -2991,7 +2996,7 @@ conducción, de radio, televisión, internet, satelital y telefonía celular de 
 
 3 Estación terrena 1,400.00
 
-4 Instalación subterránea o aérea en vía pública y/o privada de fibra óptica, telefonía, transmisión de datos, transmisión de señales de televisión por cable y similares, por metro lineal
+4 Instalación subterránea o aérea en vía pública y/o privada de fibra óptica, 0.80 telefonía, transmisión de datos, transmisión de señales de televisión por cable y similares, por metro lineal
 
 5 Por la licencia de reubicación de la 1,000.00
 
@@ -3511,7 +3516,11 @@ XIX. Constancias y formatos diversos, la cantidad de 4.5 UMA´S;
 
 Las personas físicas y/o morales que incumplan no establecido en el Reglamento para Construcciones Públicas y Privadas del Municipio Libre de Boca Del Río, Veracruz, y/o el Reglamento de Desarrollo Urbano, Fraccionamiento y Vivienda para el Municipio de Boca del Río, Veracruz, relativo a los permisos, anuencias, pagos de derechos, dictaminaciones, infracciones y cualquier otra determinación que efectué la Dirección de Planeación y Obras Publicas Municipal, se hará acreedor a las sanciones administrativas que disponen los reglamentos en cita.
 
-CAPÍTULO VI DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS Artículo 224.- Son objeto de estos derechos los servicios que se presten en el Rastro Municipal o en los lugares autorizados, relativos al sacrificio de animales para el consumo humano, así como por el uso de los espacios e instalaciones del Rastro Municipal.
+#### CAPÍTULO VI · DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS
+
+###### Artículo 224.
+
+Son objeto de estos derechos los servicios que se presten en el Rastro Municipal o en los lugares autorizados, relativos al sacrificio de animales para el consumo humano, así como por el uso de los espacios e instalaciones del Rastro Municipal.
 
 ###### Artículo 225.
 
@@ -3701,9 +3710,9 @@ A. Por servicios catastrales
 
 I. Por la expedición de una cédula catastral 7
 
-II. Por la expedición de un certificado de valor catastral o catastral provisional, para efectos del pago de impuesto de traslación de dominio u otros.
+II. Por la expedición de un certificado de valor catastral o catastral provisional, para efectos del pago de impuesto de traslación de 10 dominio u otros.
 
-III. Por la expedición de una constancia de datos catastrales
+III. Por la expedición de una constancia de datos catastrales 4
 
 IV. Por la certificación de cada plano catastral expedido por el Municipio
 
@@ -3807,7 +3816,11 @@ Por búsqueda de los documentos anteriores, se pagarán 2 UMA´S, por cada diez 
 
 En los casos de trámites urgentes, se aumentará su costo en un cien por ciento más de la cuota autorizada.
 
-CAPÍTULO XIII DE LOS DERECHOS POR OCUPACIÓN DE INMUEBLES DEL DOMINIO PÚBLICO Artículo 246.- Es objeto de estos derechos la ocupación de inmuebles del dominio público del Municipio y sujetos de aquéllos las personas físicas o morales que reciban los servicios correspondientes.
+#### CAPÍTULO XIII · DE LOS DERECHOS POR OCUPACIÓN DE INMUEBLES DEL DOMINIO PÚBLICO
+
+###### Artículo 246.
+
+Es objeto de estos derechos la ocupación de inmuebles del dominio público del Municipio y sujetos de aquéllos las personas físicas o morales que reciban los servicios correspondientes.
 
 Las personas que utilicen espacios en mercados, así como en tianguis, deberán acreditar ante el Ayuntamiento, el permiso correspondiente al área que ocupen, a efecto de conformarse un padrón por cada mercado, debiendo el Ayuntamiento expedir una Cédula de Registro, previo el pago de derechos correspondientes.
 
@@ -4287,7 +4300,7 @@ Más de 250 \$ 4.92 \$ 6.16 \$ 6.16 \$ 6.16 \$ 6.16 \$ 6.37 \$ 6.37 \$ 6.37 \$ 6
 
 \- Se aplicará la tasa vigente de I.V.A. en los servicios de drenaje y saneamiento a todos los usuarios.
 
-APLICACIÓN DE TARIFAS DEL SERVICIO DE AGUA POTABLE Se aplica a viviendas con una superficie de hasta 50 mde construcción, POPULAR
+APLICACIÓN DE TARIFAS DEL SERVICIO DE AGUA POTABLE Se aplica a viviendas con una superficie de hasta 50 m² de construcción, POPULAR
 
 terrenos baldíos y predios deshabitados.
 
@@ -4295,11 +4308,11 @@ Se aplica a viviendas ubicadas en unidades habitacionales adquiridas por DOMÉST
 
 INTERÉS MEDIO medio de crédito infonavit y que cuenten con una superficie no mayor a los
 
-75 mde construcción.
+75 m² de construcción.
 
-INTERÉS SOCIAL Se aplica a viviendas con una superficie de construcción no mayor a los 125 mde construcción.
+INTERÉS SOCIAL Se aplica a viviendas con una superficie de construcción no mayor a los 125 m² de construcción.
 
-URBANO MEDIO Se aplica a viviendas con una superficie de construcción de 125 ma 200m2.
+URBANO MEDIO Se aplica a viviendas con una superficie de construcción de 125 m² a 200m2.
 
 Se aplica a viviendas con una superficie de construcción superior a los 200 RESIDENCIAL m2.
 
@@ -4375,7 +4388,7 @@ SUSTITUCIÓN DE MATERIALES DE TERRACERÍA ASFALTO CONCRETO DESCARGAS SANITARIAS
 
 COSTOS DE SERVICIOS
 
-CONCEPTO PRECIO POR M
+CONCEPTO PRECIO POR M³
 
 Suministro de agua potable para carga pipa en particulares \$ 909.01/20,000 L.
 
@@ -4383,7 +4396,7 @@ Desazolve de aguas negras con equipo especializado vactor \$ 2,758.65
 
 (precio por hora)
 
-CONCEPTO PRECIO POR M
+CONCEPTO PRECIO POR M³
 
 Factibilidades por derechos de agua potable \$376,999.74 por cada LPS de
 
@@ -4393,19 +4406,19 @@ TARIFA AGUA POTABLE DRENAJE
 
 POTABLE Popular (TD-PO): Se aplica a viviendas con una
 
-superficie de hasta 50 mde construcción, \$ 1,155.30
+superficie de hasta 50 m² de construcción, \$ 1,155.30
 
-\$997.86 terrenos baldíos y predios deshabitados Interés medio (TD-IM): Se aplica a viviendas ubicadas en unidades habitacionales adquiridas \$ 1,571.20 \$1,357.09 por medio de crédito infonavit y que cuenta con una superficie no mayor a los 75 m de construcción.
+\$997.86 terrenos baldíos y predios deshabitados Interés medio (TD-IM): Se aplica a viviendas ubicadas en unidades habitacionales adquiridas \$ 1,571.20 \$1,357.09 por medio de crédito infonavit y que cuenta con una superficie no mayor a los 75 m² de construcción.
 
 Interés social (TD-IS): Se aplica a viviendas con
 
-una superficie de construcción de 50 m a 125 m. \$ 1,822.61
+una superficie de construcción de 50 m² a 125 m². \$ 1,822.61
 
-\$1,574.23 DOMÉSTICA Urbano Medio (TD-UM): Se aplica a viviendas con una superficie de 125 m a 200 m.
+\$1,574.23 DOMÉSTICA Urbano Medio (TD-UM): Se aplica a viviendas con una superficie de 125 m² a 200 m².
 
 \$ 2,351.15 \$2,030.75 Residencial (TD-RE): Se aplica a viviendas con
 
-una superficie de construcción de más de 200 m. \$ 3,621.40
+una superficie de construcción de más de 200 m². \$ 3,621.40
 
 \$3,127.90 Mínimo Consumo (TC-MC): Se aplica misceláneas, bufetes jurídicos, notarias, internet, oficinas con \$ 5,173.52 \$ 5,173.52 actividades administrativas, oficinas contables.
 
@@ -4463,13 +4476,13 @@ Reposición de la tapa de la caja de medidor de piso, instalada en banqueta.
 
 COSTOS PARA LA REHABILITACIÓN DE SERVICIOS REPOSICIÓN DE CONCRETO
 
-Reposición de banqueta de hasta 10 cm. De espesor, de concreto simple en instalaciones de cuadros de medidor y tomas domiciliarias, a base de concreto \$ 376.95 hidráulico f’c= 150 kg/cm agregado max. ¾” (20 mm) resistencia normal, incluye:
+Reposición de banqueta de hasta 10 cm. De espesor, de concreto simple en instalaciones de cuadros de medidor y tomas domiciliarias, a base de concreto \$ 376.95 hidráulico f’c= 150 kg/cm² agregado max. ¾” (20 mm) resistencia normal, incluye:
 
 suministro de material.
 
-Reposición de pavimento de concreto hidráulico f’c= 250 kg/cm hecho en obra de 20 cm de espesor, incluye: elaboración, vibrado y vaciado de concreto, curado de la \$ 810.75 superficie con membrana, acabado inicial pulido con llana o avión.
+Reposición de pavimento de concreto hidráulico f’c= 250 kg/cm² hecho en obra de 20 cm de espesor, incluye: elaboración, vibrado y vaciado de concreto, curado de la \$ 810.75 superficie con membrana, acabado inicial pulido con llana o avión.
 
-Reposición de pavimento asfáltico por bacheo con carpeta de 7.5 cm. de espesor a base de mezcla asfáltica en caliente con material triturado t.m.a= ¾” a finos, incluye: \$ 426.60 compactación por medios manuales y cemento ac-20 en proporción de 130 kg/m.
+Reposición de pavimento asfáltico por bacheo con carpeta de 7.5 cm. de espesor a base de mezcla asfáltica en caliente con material triturado t.m.a= ¾” a finos, incluye: \$ 426.60 compactación por medios manuales y cemento ac-20 en proporción de 130 kg/m³.
 
 *NOTAS:*
 
@@ -6001,7 +6014,11 @@ VI. Que el Ayuntamiento esté al corriente en el cumplimiento de sus obligacione
 
 Todo esto sin perjuicio de los requisitos que para tal efecto señale el Código Financiero para el Estado.
 
-CAPÍTULO VI DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO Artículo 423.- Es responsabilidad de la Tesorería la vigilancia del cumplimiento de las obligaciones asumidas por el Municipio al contratar operaciones de financiamiento, y de las entidades a que se refieren las fracciones II a IV del artículo 398 de este Código, en el caso de que el Municipio actúe como su garante.
+#### CAPÍTULO VI · DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO
+
+###### Artículo 423.
+
+Es responsabilidad de la Tesorería la vigilancia del cumplimiento de las obligaciones asumidas por el Municipio al contratar operaciones de financiamiento, y de las entidades a que se refieren las fracciones II a IV del artículo 398 de este Código, en el caso de que el Municipio actúe como su garante.
 
 Para tal efecto, las dependencias del Ayuntamiento y, en su caso, las entidades referidas, deberán proporcionar información a la Tesorería en la forma y términos que le sean requeridos.
 
@@ -6083,7 +6100,11 @@ Las operaciones de crédito autorizadas, sólo podrán modificarse con los mismo
 
 *REFORMADA SU DENOMINACIÓN; G.O. 28 DE JULIO DE 2008*
 
-CAPÍTULO VII DE LA AFECTACIÓN DE INGRESOS DERIVADOS DE LA COORDINACIÓN FISCAL Artículo 434.- Las participaciones que corresponden al Municipio son inembargables, no pueden afectarse para fines específicos, ni estar sujetas a retención, salvo para el pago de obligaciones derivadas o contraídas, con apego a las disposiciones legales, por el Municipio o sus entidades, que hayan requerido de afectación en garantía de dichas participaciones.
+#### CAPÍTULO VII · DE LA AFECTACIÓN DE INGRESOS DERIVADOS DE LA COORDINACIÓN FISCAL
+
+###### Artículo 434.
+
+Las participaciones que corresponden al Municipio son inembargables, no pueden afectarse para fines específicos, ni estar sujetas a retención, salvo para el pago de obligaciones derivadas o contraídas, con apego a las disposiciones legales, por el Municipio o sus entidades, que hayan requerido de afectación en garantía de dichas participaciones.
 
 Las operaciones deberán estar debidamente inscritas en el registro de la Secretaría de Hacienda y Crédito Público, en el Registro Público de Deuda Municipal y en el Registro de Deuda Pública Estatal correspondiente, tratándose en este último de adeudos avalados por el Estado.
 
@@ -6565,7 +6586,7 @@ NATALIO ALEJANDRO ARRIETA CASTILLO DIPUTADO SECRETARIO.
 
 Por tanto, en atención a lo dispuesto por los artículos 35, párrafo segundo, y 49, fracción II, de la constitución Política del Estado, y en cumplimiento del oficio número 00251, de los diputados Presidente y Secretario de la Quincuagésima Novena Legislatura del honorable Congreso del Estado mando se publique, y se le de cumplimiento. Residencia del Poder Ejecutivo Estatal, a los trece días del mes de enero del año dos mil tres.
 
-A t e n t a m e n t e “Sufragio Efectivo. No Reelección.“
+Atentamente “Sufragio Efectivo. No Reelección.“
 
 Licenciado Miguel Alemán Velazco Gobernador del Estado.- Rúbrica.
 

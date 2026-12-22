@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Tulum del Estado de Quintana Roo
@@ -1240,11 +1241,11 @@ I. Cuando se trate de casa habitación:
 
 a) Quedarán exentas las de interés social cuando sea autoconstrucción, previa verificación de la autoridad correspondiente, y la superficie total de construcción no exceda de 55 m2 de construcción.
 
-b) De interés medio, con más de 55 m hasta 90 m 0.35 U.M.A.
+b) De interés medio, con más de 55 m² hasta 90 m² 0.35 U.M.A.
 
-de construcción, se pagará por m de construcción:
+de construcción, se pagará por m² de construcción:
 
-c) Residencial, se pagará por m de construcción:
+c) Residencial, se pagará por m² de construcción:
 
 1\. Zona Urbana. 0.70 U.M.A.
 
@@ -1252,15 +1253,15 @@ c) Residencial, se pagará por m de construcción:
 
 d) Por revisión, validación y aprobación de planos:
 
-1\. En la primera planta, m 0.35 U.M.A.
+1\. En la primera planta, m² 0.35 U.M.A.
 
-2\. En la segunda planta m 0.35 U.M.A.
+2\. En la segunda planta m² 0.35 U.M.A.
 
 e) Por revisión de planos de instalaciones 3 U.M.A.
 
 especiales, por cada plano.
 
-II. Cuando se trate de construcciones destinadas a fines comerciales y/o de servicios, industriales o de cualquier otra índole distinta a la establecida en la fracción anterior, se pagará por m de construcción:
+II. Cuando se trate de construcciones destinadas a fines comerciales y/o de servicios, industriales o de cualquier otra índole distinta a la establecida en la fracción anterior, se pagará por m² de construcción:
 
 a) Comercial y/o de servicios Zona Urbana: 0.50 U.M.A.
 
@@ -1304,13 +1305,13 @@ VII. Licencia de construcción para fosa séptica, tanques sépticos, pozo de ab
 
 4\. Más de 10,001 litros en adelante. 30 U.M.A.
 
-VIII. Licencia de urbanización por m. 1.5 U.M.A.
+VIII. Licencia de urbanización por m². 1.5 U.M.A.
 
 IX. Autorización para factibilidad de servicios 115 U.M.A.
 
 municipales.
 
-X. Licencia para planta de tratamiento, por m. 1.5 U.M.A.
+X. Licencia para planta de tratamiento, por m³. 1.5 U.M.A.
 
 XI. Registro Anual de Directores Responsables de 15 U.M.A.
 
@@ -1318,7 +1319,7 @@ Obra.
 
 XII. Licencia de construcción para obras especiales, 1.00 U.M.A.
 
-por m:
+por m²:
 
 XIII. Licencias de reparaciones generales. 0.50 U.M.A.
 
@@ -1326,9 +1327,9 @@ XIV. Validación del Dictamen de Impacto Urbano,
 
 expedido por autoridad competente, incluyendo el 0.20 U.M.A.
 
-área total de construcción y urbanización, por m.
+área total de construcción y urbanización, por m².
 
-Obra menor: Para efectos de la fracción I, inciso a), del presente artículo, se considera como obra menor, la edificación de vivienda unifamiliar o locales comerciales construidos en una sola planta, con una superficie total cubierta de hasta 55 m, por predio, volados máximos 60 cms. espacios con claros no mayores de 4 mts y con los servicios sanitarios indispensables.
+Obra menor: Para efectos de la fracción I, inciso a), del presente artículo, se considera como obra menor, la edificación de vivienda unifamiliar o locales comerciales construidos en una sola planta, con una superficie total cubierta de hasta 55 m², por predio, volados máximos 60 cms. espacios con claros no mayores de 4 mts y con los servicios sanitarios indispensables.
 
 Las licencias y refrendos de obras comprendidas en la fracción I, se expedirán por un período de 360 días y las comprendidas en la fracción II, por los plazos que fijen el Ayuntamiento, los que no serán menores que el anterior.
 
@@ -1382,7 +1383,7 @@ cable:
 
 La colocación de estructuras, mástiles, antenas o similares independientemente de la licencia inicial de colocación o construcción quedarán sujetos a las revalidaciones anuales en materia de protección civil, seguridad estructural y ecología respectivamente así como de refrendo de uso de suelo que esta Ley y la reglamentación determinen.
 
-Para los efectos de lo dispuesto por esta Ley serán responsables del cumplimiento, así como del pago de los créditos fiscales que se originen con motivo de la ejecución de obras o de la colocación de las radiobases, estructuras, mástiles, antenas así́ como de los refrendos y dictámenes anuales de forma indistinta:
+Para los efectos de lo dispuesto por esta Ley serán responsables del cumplimiento, así como del pago de los créditos fiscales que se originen con motivo de la ejecución de obras o de la colocación de las radiobases, estructuras, mástiles, antenas así como de los refrendos y dictámenes anuales de forma indistinta:
 
 a) El titular de la concesión de la señal de radiofrecuencia ante el Instituto Federal de Telecomunicaciones que para todos los casos será el directo responsable de tramitar el permiso de colocación de elemento físico denominado “antena” o su similar especifico ante el Municipio, así como de verificar ante las autoridades Municipales que la estructura donde se pretende colocar cuenta con los permisos correspondientes, para el caso de que no sea de su propiedad.
 
@@ -1408,11 +1409,11 @@ TARIFA
 
 I. Cuando se trata de casa habitación cualquiera 0.27 U.M.A
 
-que sea su tipo por m.
+que sea su tipo por m².
 
 II. Tratándose de construcciones destinadas a 0.54 U.M.A
 
-fines distintos a lo señalado en el inciso anterior, se cobrará por m.
+fines distintos a lo señalado en el inciso anterior, se cobrará por m².
 
 ###### Artículo 82.
 
@@ -1654,7 +1655,7 @@ d) Comercial, industrial y de servicios De 18 a 898 U.M.A.
 
 e) Con fines turísticos: De 36 a 8,983 U.M.A.
 
-IV. Por la factibilidad y otorgamiento para uso y destino de uso de suelo, por m:
+IV. Por la factibilidad y otorgamiento para uso y destino de uso de suelo, por m²:
 
 1\. Habitacional 0.20 U.M.A.
 
@@ -1734,9 +1735,9 @@ a) Por la subdivisión y fusión de predios:
 
 *Inciso reformado POE 09-12-2024*
 
-1\. Cuando resulten dos lotes, por m 0.12 U.M.A.
+1\. Cuando resulten dos lotes, por m² 0.12 U.M.A.
 
-2\. Cuando resulten más de dos lotes por mpor lote 0.20 U.M.A.
+2\. Cuando resulten más de dos lotes por m² por lote 0.20 U.M.A.
 
 excedente
 
@@ -2906,19 +2907,19 @@ XXXI. Gallardete o pendón (por unidad). 3 U.M.A.
 
 XXXII. Sky dancer (por unidad). 12 U.M.A.
 
-XXXIII. Lona hasta 5.00 m por unidad. 5 U.M.A.
+XXXIII. Lona hasta 5.00 m² por unidad. 5 U.M.A.
 
-XXXIV. Lona de 5.01 men adelante. 3 U.M.A.
+XXXIV. Lona de 5.01 m² en adelante. 3 U.M.A.
 
 XXXV. Botarga, por unidad. 10 U.M.A.
 
 XXXVI. Otros anuncios no contemplados en las 3 U.M.A.
 
-fracciones anteriores, por m o unidad.
+fracciones anteriores, por m² o unidad.
 
 Las licencias, permisos o autorizaciones anuales referidas serán refrendadas durante los dos primeros meses de cada año y pagarán el 50% del monto estipulado en la tabla anterior.
 
-Asimismo, las autoridades fiscales municipales quedan facultadas para verificar y en su caso requerir el pago del derecho de anuncios publicitarios a todos aquellos contribuyentes que realicen cualquiera de los supuestos previstos en el presente artículo. Para efectos de la fracción I, del presente artículo, se consideran anuncio denominativo, aquellos que contiene el nombre denominación comercial o logotipo con el que identifica una persona física o moral o una edificación, lo cual debe ser menor a un 1 m.
+Asimismo, las autoridades fiscales municipales quedan facultadas para verificar y en su caso requerir el pago del derecho de anuncios publicitarios a todos aquellos contribuyentes que realicen cualquiera de los supuestos previstos en el presente artículo. Para efectos de la fracción I, del presente artículo, se consideran anuncio denominativo, aquellos que contiene el nombre denominación comercial o logotipo con el que identifica una persona física o moral o una edificación, lo cual debe ser menor a un 1 m².
 
 ###### Artículo 116.
 
@@ -3982,7 +3983,11 @@ empleado en su construcción o 3.5 50
 
 instalación, la vida o integridad física de las personas o la seguridad física de los bienes, de terrenos; así como por la falta de memoria estructural.
 
-e) Por repartir volantes o propaganda en la vía pública determinando la responsabilidad al anunciante por el contenido en los mismos.
+e) Por repartir volantes o propaganda en la vía pública determinando la
+
+2 60
+
+responsabilidad al anunciante por el contenido en los mismos.
 
 f) Por instalar cualquier tipo de anuncios
 
@@ -4334,7 +4339,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 PROFRA. MILDRED CONCEPCIÓN AVILA VERA. ING. ALICIA TAPIA MONTEJO.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 136 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE DICIEMBRE DE 2023.
 
@@ -4394,7 +4399,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. C. Ricardo Velazco Rodríguez.
 
-DECRETO 161 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 10 DE DICIEMBRE DE
+DECRETO 161 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 10 DE DICIEMBRE DE 2025.
 
 **TRANSITORIOS**
 

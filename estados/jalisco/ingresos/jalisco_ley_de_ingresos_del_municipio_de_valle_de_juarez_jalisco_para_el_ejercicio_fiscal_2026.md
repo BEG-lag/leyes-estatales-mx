@@ -13,6 +13,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Valle de Juárez, Jalisco para el ejercicio fiscal 2026
@@ -3351,8 +3352,6 @@ K. Convenios | - | - | - | - | - | - | -
 
 L. Otros Ingresos de Libre Disposición | - | - | - | - | - | - | -
 
-\| | | | | | | -
-
 2\. Transferencias Federales Etiquetadas | 23,306,191 | 24,238,439 | 25,207,976 | 26,216,295 | 27,264,947 | 28,355,545 | 29,489,767
 
 A. Aportaciones | 7,762,238 | 8,072,728 | 8,395,637 | 8,731,462 | 9,080,721 | 9,443,949 | 9,821,707
@@ -3365,13 +3364,9 @@ D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilac
 
 E. Otras Transferencias Federales Etiquetadas | - | - | - | - | - | - | -
 
-\| | | | | | | -
-
 3\. Ingresos Derivados de Financiamientos | - | - | - | - | - | - | -
 
 A. Ingresos Derivados de Financiamientos | - | - | - | - | - | - | -
-
-\| | | | | | | -
 
 4\. Total de Ingresos Proyectados | 48,307,132 | 50,239,417 | 52,248,994 | 54,338,954 | 56,512,512 | 58,773,012 | 61,123,933
 
@@ -3419,8 +3414,6 @@ K. Convenios | - | - | - | - | - | -
 
 L. Otros Ingresos de Libre Disposición | - | - | - | - | - | -
 
-\| | - | - | - | - | -
-
 2\. Transferencias Federales Etiquetadas | 22,601,145 | 23,505,191 | 24,445,398 | 25,423,214 | 26,440,143 | 27,497,749
 
 A. Aportaciones | 7,463,690 | 7,762,238 | 8,072,727 | 8,395,636 | 8,731,462 | 9,080,720
@@ -3433,13 +3426,9 @@ D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilac
 
 E. Otras Transferencias Federales Etiquetadas | - | - | - | - | - | -
 
-\| | - | - | - | - | -
-
 3\. Ingresos Derivados de Financiamientos | - | - | - | - | - | -
 
 A. Ingresos Derivados de Financiamientos | - | - | - | - | - | -
-
-\| | - | - | - | - | -
 
 4\. Total de Resultados de Ingresos | 47,409,742 | 49,306,132 | 51,278,377 | 53,329,512 | 55,462,693 | 57,681,200
 

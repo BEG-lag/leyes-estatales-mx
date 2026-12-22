@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Calvillo para el Ejercicio Fiscal 2026
@@ -1430,7 +1431,9 @@ A. CEMA | \$33,075.00
 
 ###### ARTÍCULO 20º.
 
-Por lote a perpetuidad de terreno de 0.90 por 2.5 m. se pagará: | \$6,336.82
+Por lote a perpetuidad de terreno de 0.90 por 2.5 m. se pagará:
+
+\$6,336.82
 
 Se podrá convenir el pago de lote a un plazo de 6 meses como máximo sin recargos, con un pago inicial del 30% de la cantidad total a pagar.
 
@@ -1476,11 +1479,15 @@ El presidente Municipal y/o Secretario de Finanzas tendrán la facultad de condo
 
 ###### ARTÍCULO 23º.
 
-Por autorizar trasladar un cadáver fuera del municipio será de | \$716.59
+Por autorizar trasladar un cadáver fuera del municipio será de
+
+\$716.59
 
 ###### ARTÍCULO 24º.
 
-Por cambio de nombre en títulos de propiedad, incluyendo copia del plano de ubicación | \$745.19
+Por cambio de nombre en títulos de propiedad, incluyendo copia del plano de ubicación
+
+\$745.19
 
 ###### ARTÍCULO 25º.
 
@@ -1524,15 +1531,21 @@ Por la concesión de los bienes de dominio público del complejo turístico de l
 
 ###### ARTÍCULO 27º.
 
-Por material y servicio de sepultura | \$972.30
+Por material y servicio de sepultura
+
+\$972.30
 
 ###### ARTÍCULO 28º.
 
-Expedición de duplicado del título de propiedad, incluyendo copia del plano de ubicación | \$598.44
+Expedición de duplicado del título de propiedad, incluyendo copia del plano de ubicación
+
+\$598.44
 
 ###### ARTÍCULO 29º.
 
-Por Mantenimiento a Panteones | \$126.74
+Por Mantenimiento a Panteones
+
+\$126.74
 
 #### CAPÍTULO IX · Por Servicios Prestados en Rastros y Bienestar Animal
 
@@ -1606,7 +1619,9 @@ E. Por la aplicación de la vacuna antirrábica y el registro de mascotas en el 
 
 ###### ARTÍCULO 31º.
 
-Por licencia para el funcionamiento de vehículos particulares para transportar productos de rastro por año con fines comerciales | \$848.10
+Por licencia para el funcionamiento de vehículos particulares para transportar productos de rastro por año con fines comerciales
+
+\$848.10
 
 #### CAPÍTULO X · Servicios de Certificaciones, Registros,
 
@@ -2558,7 +2573,9 @@ Se otorgará un 50% de descuento en el pago de derechos relacionados con la crea
 
 ###### ARTÍCULO 37º.
 
-Por cambio de titular de licencia o de domicilio del establecimiento con giro no restringido, en los casos en que procede legalmente. | \$848.10
+Por cambio de titular de licencia o de domicilio del establecimiento con giro no restringido, en los casos en que procede legalmente.
+
+\$848.10
 
 Los cambios de titular de licencia de giros restringidos, deberán pagar el equivalente al costo de renovación, previo dictamen de las instancias correspondientes.
 

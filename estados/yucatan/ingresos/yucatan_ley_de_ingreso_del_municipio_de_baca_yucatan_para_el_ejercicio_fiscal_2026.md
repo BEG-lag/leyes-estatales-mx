@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingreso del Municipio de Baca, Yucatán, para el Ejercicio Fiscal 2026
@@ -532,30 +533,6 @@ LICENCIA ANUAL DE USO DE SUELO COMERCIAL O INDUSTRIAL EXCEPTO VIVIENDA | 1 A 20 
 
 LICENCIA DE USO DE SUELO PARA EL TRAMITE DE LICENCIA DE CONSTRUCCIÓN | 1 A 20 M2 21 A 40 M2 41 A 60 M2 61 A 100 M2 101 A 200 M2 201 A 300 M2 301 A 500 M2 501 A 1000 M2 1,001 A 2000 M2 2,001 A 5000 M2 5,001 A 10000 M2 10,001 A 20000 M2 20,000 M2 A 100,000 M2 100,001 M2 EN ADELANTE | \$ | 300.00 500.00 700.00 900.00 1,100.00 1,300.00 1,500.00 2,000.00 3,000.00 4,000.00 5,000.00 10,000.00 15,000.00 20,000.00
 
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ \$ |
-
 MODIFICACIÓN DE LICENCIA DE USO DE SUELO | LICENCIA | 10% DEL IMPORTE DE LA LICENCIA
 
 FACTIBILIDAD DE USO DE SUELO PARA DESARROLLOS INMOBILIARIOS | HABITACIONAL 1 A 1000M2 | \$ | 5000.00
@@ -563,8 +540,6 @@ FACTIBILIDAD DE USO DE SUELO PARA DESARROLLOS INMOBILIARIOS | HABITACIONAL 1 A 1
 \| 1000M2 EN ADELANTE | \$ | 10,000.00
 
 \| INDUSTRIAL 1 A 1,000M2 1,000 M2 EN ADELANTE | \$ | 7,500.00 15,000.00
-
-\| | \$ |
 
 FACTIBILIDAD (CONSTANCIA) DE USO DEL SUELO PARA VENTA DE BEBIDAS ALCOHÓLICAS EN ENVASE CERRADO | CARTA | \$ | 15,000.00
 
@@ -588,31 +563,7 @@ FACTIBILIDAD PARA EL ESTABLECIMIENTO DE BANCOS DE EXPLOTACIÓN DE MATERIALES NO 
 
 FACTIBILIDAD DE USO DE SUELO COMERCIAL | 1 A 100 M2 101 A 300 M2 301 A 600 601 A 1000 M2 1001 A 1500 M2 1501 A 2000 M2 2001 EN ADELANTE | \$ | 1,500.00 3,000.00 4,500.00 6,000.00 7,500.00 ,9000.00 10,500.00
 
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
 FACTIBILIDAD DE USO DE SUELO INDUSTRIAL | 1 A 500 M2 501 A 1000 M2 1000 A 2000 M2 2000 A 5000 M2 5001 A 10,000 M2 10,001 A 20,000 M2 20,001 EN ADELANTE | \$ | 5,000.00 6,500.00 8,000.00 10,500.00 13,000.00 15,500.00 21,000.00
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
 
 CONSTANCIA DE FACTIBILIDAD DE PROYECTO DE DIVISION | POR PROYECTO | \$ | 500.00
 
@@ -634,12 +585,6 @@ LICENCIA DE CONSTRUCCIÓN HABITACIONAL | A-M2 | \$ | 11.00
 
 LICENCIA DE CONSTRUCCIÓN INDUSTRIAL O COMERCIAL | 1 A 500 M2 501 A 1000 M2 1001 A 1,500 M2 1,501 EN ADELANTE | \$ | 12.00 11.00 10.00 9.00
 
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
-
 CONSTANCIA DE TERMINACIÓN DE OBRA HABITACIONAL | A-M2-1 | \$ | 8.00
 
 \| A-M2-2 | \$ | 7.00
@@ -657,12 +602,6 @@ CONSTANCIA DE TERMINACIÓN DE OBRA HABITACIONAL | A-M2-1 | \$ | 8.00
 \| B-M2-4 | \$ | 3.00
 
 CONSTANCIA DE TERMINACION DE OBRA INDUSTRIAL O COMERCIAL | 1 A 500 M2 501 A 1000 M2 1001 A 1,500 M2 1,501 EN ADELANTE | \$ | 10.00 9.00 8.00 7.00
-
-\| | \$ |
-
-\| | \$ |
-
-\| | \$ |
 
 LICENCIA PARA LA REALIZACIÓN DE UNA DEMOLICIÓN Y/O DESMANTELAMIENTO DE BARDAS Y DE REMODELACIÓN | ML | \$ | 30.00
 
@@ -1442,7 +1381,7 @@ EL TOTAL DE INGRESOS QUE EL AYUNTAMIENTO DE BACA, CALCULA PERCIBIR EN EL EJERCIC
 
 Artículo único. - Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiséis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

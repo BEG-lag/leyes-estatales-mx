@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tecate, Baja California, para el Ejercicio Fiscal de 2026
@@ -208,7 +209,7 @@ Público. \$62,100
 
 4.- Bienes Mostrencos. \$106
 
-5.- Organismos Descentralizados y/o Paramunicipales
+5.- Organismos Descentralizados y/o Paramunicipales \$0
 
 6.- Del Piso. \$4,971
 
@@ -448,8 +449,6 @@ El Impuesto Predial se causará de acuerdo a lo que se establece en la Ley de Ha
 
 \------------------------------------------------------------------ Z O N A 1 ------------------------------------------------------------------ VALOR FISCAL POR m² ( PESOS ) ------------------------------------------------------------------ SECTOR "A"
 
-\------------------------------------------------------------------
-
 Colonia Alfonso Garzón 500.00
 
 Colonia Cortez 500.00
@@ -487,8 +486,6 @@ Rancho El Capiri Área Lotificada 500.00
 Rancho Los Arcos Área Lotificada 500.00
 
 \------------------------------------------------------------------ SECTOR “B”
-
-\------------------------------------------------------------------
 
 Fraccionamiento Colosio 800.00
 
@@ -547,8 +544,6 @@ Corredor Tecate Tijuana
 De Rancho La Puerta a Km. 138 800.00
 
 \------------------------------------------------------------------ SECTOR "C"
-
-\------------------------------------------------------------------
 
 Colonia Guajardo 1,300.00
 
@@ -667,8 +662,6 @@ De Bulevar Encinos a Rancho La Puerta 1,300.00
 De Km. 138 a Acceso Autopista Tecate-Tijuana 1,300.00
 
 \------------------------------------------------------------------ SECTOR “D”
-
-\------------------------------------------------------------------
 
 Calzada Universidad 1,800.00
 
@@ -793,8 +786,6 @@ XA-030-004 (31,542.72 m²) 1,800.00
 Rancho Tecate Fraccionamiento 1,800.00
 
 \------------------------------------------------------------------ SECTOR “E”
-
-\------------------------------------------------------------------
 
 Colonia Pro-Hogar 2,300.00
 
@@ -1299,8 +1290,6 @@ Agua Fría, hasta 10,000.00 m² 200.00
 XL-050-159 (60,428.43 m²) 500.00
 
 XL-070-001 (24,679.59 m²) 500.00
-
-\------------------------------------------------------------------
 
 En caso de que el contribuyente no esté de acuerdo con el valor determinado en la Tabla de Valores a que se refiere la primera parte de este Artículo, podrá pedir un peritaje especial sobre el predio o predios dubitados. Este nuevo avalúo se realizará por dos peritos debidamente autorizados, uno será designado por la autoridad municipal y el contribuyente designará al propio. En caso de discrepancia se designará un tercer perito en discordia seleccionado de entre los peritos valuadores debidamente registrados en plaza. El peritaje final vigente, para los efectos de este Artículo será el coincidente y en caso de discrepancia se tomará el promedio que resulte de los dos avalúos más bajos. El costo de los avalúos será con cargo al contribuyente.
 
@@ -1848,7 +1837,7 @@ VI. Los ingresos que perciban por el derecho establecido en este artículo, se d
 
 Los derechos por servicios que preste el Registro Civil, serán pagados por los usuarios, sujetándose a la siguiente:
 
-T A R I F A UNIDAD DE MEDIDA Y ACTUALIZACION (UMA) VIGENTE A.- NACIMIENTOS:
+TARIFA UNIDAD DE MEDIDA Y ACTUALIZACION (UMA) VIGENTE A.- NACIMIENTOS:
 
 a).- Registro dentro de la oficina en
 
@@ -2466,7 +2455,7 @@ Los Derechos por estos permisos o licencias, deberán ser cubiertos por los soli
 
 1.- POR REVISIÓN, ANÁLISIS Y VERIFICACIÓN DE PROYECTO DE OTORGAMIENTO, PARA LICENCIA DE CONSTRUCCIÓN DE OBRA NUEVA Y AMPLIACIÓN DE EDIFICIOS HABITACIONALES, COMERCIALES, INDUSTRIALES Y OTROS; SE PAGARÁN, PREVIO AL INICIO DE LOS TRÁMITES, HASTA POR 2 REVISIONES DEL MISMO PROYECTO DE ACUERDO A LA SIGUIENTE:
 
-T A R I F A UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA) VIGENTE
+TARIFA UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA) VIGENTE
 
 A.- Casa habitación y vivienda de interés social unifamiliares tratándose de cualquier tipo de inmuebles:
 
@@ -6650,7 +6639,7 @@ A.- Electrificación................ De 1.08 a 81.40 VECES por metro lineal B.- 
 
 a).- Por Emisión de Títulos de Propiedad..................... 0.55 VECES por m²
 
-b).- Por trámite de titulación..... 0.12 VECES por m
+b).- Por trámite de titulación..... 0.12 VECES por m²
 
 C.- Venta de Terreno.
 
@@ -7226,7 +7215,7 @@ B. Integración de Proyectos Urbanos al Sistema de
 
 Información Geográfica........ 0.0019 VECES
 
-POR m C. Curso-Taller de Capacitación
+POR m² C. Curso-Taller de Capacitación
 
 Presencial o Virtual.......... 0.47 VECES POR
 
@@ -7284,7 +7273,7 @@ Generales de Desarrollo Urbano HASTA 17,748.20 VECES
 
 J. Elaboración de Plan Maestro, Anteproyecto o Proyecto
 
-Arquitectónico Ejecutivo...... 0.89 VECES POR m
+Arquitectónico Ejecutivo...... 0.89 VECES POR m²
 
 K.- Registro, revalidación y actualización en el padrón de
 
@@ -9068,9 +9057,7 @@ c).- Otras.
 
 5.- O T R O S.
 
-C A P Í T U L O Ú N I C O
-
-DISPOSICIONES GENERALES:
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES:
 
 ###### ARTÍCULO 84.
 

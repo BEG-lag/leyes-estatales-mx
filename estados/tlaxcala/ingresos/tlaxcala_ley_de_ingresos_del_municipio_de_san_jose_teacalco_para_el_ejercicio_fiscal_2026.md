@@ -12,6 +12,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de San José Teacalco, para el ejercicio fiscal 2026
@@ -96,7 +97,55 @@ s) Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colabora
 
 t) Productos: Son los ingresos por contraprestaciones por los servicios que
 
-Instituciones Públicas de Seguridad SocialIngresos por Venta de Bienes y Prestación de Servicios deEmpresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y NoFinancieros0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetariascon Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras NoMonetarias con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación EstatalMayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de losPoderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados de laColaboración Fiscal y Fondos Distintos de Aportaciones47,010,250.00Participaciones29,468,055.00Aportaciones17,542,195.00Convenios0.00Incentivos Derivados de la Colaboración Fiscal0.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones yJubilaciones.0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para laEstabilización y el Desarrollo0.00Ingresos Derivados de Financiamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00Instituciones Públicas de Seguridad SocialIngresos por Venta de Bienes y Prestación de Servicios deEmpresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y NoFinancieros0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetariascon Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras NoMonetarias con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación EstatalMayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de losPoderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados de laColaboración Fiscal y Fondos Distintos de Aportaciones47,010,250.00Participaciones29,468,055.00Aportaciones17,542,195.00Convenios0.00Incentivos Derivados de la Colaboración Fiscal0.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones yJubilaciones.0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para laEstabilización y el Desarrollo0.00Ingresos Derivados de Financiamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00preste el Estado en sus funciones de derecho privado;
+preste el Estado en sus funciones de derecho privado;
+
+Instituciones Públicas de Seguridad Social |
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos | 0.00
+
+Otros Ingresos | 0.00
+
+Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | 47,010,250.00
+
+Participaciones | 29,468,055.00
+
+Aportaciones | 17,542,195.00
+
+Convenios | 0.00
+
+Incentivos Derivados de la Colaboración Fiscal | 0.00
+
+Fondos Distintos de Aportaciones | 0.00
+
+Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones. | 0.00
+
+Transferencias y Asignaciones | 0.00
+
+Subsidios y Subvenciones | 0.00
+
+Pensiones y Jubilaciones | 0.00
+
+Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | 0.00
+
+Ingresos Derivados de Financiamientos | 0.00
+
+Endeudamiento Interno | 0.00
+
+Endeudamiento Externo | 0.00
+
+Financiamiento Interno | 0.00
 
 u) Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones: Son los recursos que se reciben en forma directa o indirecta los entes públicos, como parte de su política económica y social, de acuerdo a las estrategias y prioridades de desarrollo para el sostenimiento y desempeño de sus actividades, e
 
@@ -564,7 +613,21 @@ DIVERSAS
 
 Por inscripción o refrendo al padrón municipal de establecimientos mercantiles, comerciales, industriales y de servicios, sin venta de bebidas alcohólicas, conocidos como giros blancos se aplicará la siguiente tarifa:
 
-I. Tipo de NegocioInscripciónRefrendoa) Tortillería manual y otros negocios análogos.1.5 UMA.1.3UMA.b) Tendejones, reparadora de calzado,peluquerías, taller de bicicletas y otros negocios análogos.3 UMA.1.3UMA.c) Estéticas, productos de limpieza, tiendas, lonchería, pollería en crudo, bazar de ropa, recauderías, y otros negociosanálogos.5 UMA.4.6UMA.d) Papelería, copiadoras, café-internet, cerrajerías, tintorerías, lavanderías, paleterías, nevería, bonetería, venta de accesorios y reparación de celulares, novedades, zapaterías, expendios de pan yotros negocios análogos.6.5 UMA.6 UMA.e) Misceláneas, farmacias, consultorio dental, consultorio médico, veterinaria, purificadora de agua, cafeterías, cocinas económicas, panificadora, pastelerías,tortillería de máquina, y otros negocios análogos.8.5 UMA.4 UMA.f) Súper, tiendas de auto servicio,ferreterías, materiales para construcción, y otros negocios no comprendidos en los numerales anteriores o análogos a los yamencionados.15 UMA.6 UMA.Tipo de NegocioInscripciónRefrendoa) Tortillería manual y otros negocios análogos.1.5 UMA.1.3UMA.b) Tendejones, reparadora de calzado,peluquerías, taller de bicicletas y otros negocios análogos.3 UMA.1.3UMA.c) Estéticas, productos de limpieza, tiendas, lonchería, pollería en crudo, bazar de ropa, recauderías, y otros negociosanálogos.5 UMA.4.6UMA.d) Papelería, copiadoras, café-internet, cerrajerías, tintorerías, lavanderías, paleterías, nevería, bonetería, venta de accesorios y reparación de celulares, novedades, zapaterías, expendios de pan yotros negocios análogos.6.5 UMA.6 UMA.e) Misceláneas, farmacias, consultorio dental, consultorio médico, veterinaria, purificadora de agua, cafeterías, cocinas económicas, panificadora, pastelerías,tortillería de máquina, y otros negocios análogos.8.5 UMA.4 UMA.f) Súper, tiendas de auto servicio,ferreterías, materiales para construcción, y otros negocios no comprendidos en los numerales anteriores o análogos a los yamencionados.15 UMA.6 UMA.Régimen de Incorporación Fiscal o Régimen Simplificado de Confianza:
+I. Régimen de Incorporación Fiscal o Régimen Simplificado de Confianza:
+
+Tipo de Negocio | Inscripción | Refrendo
+
+a) Tortillería manual y otros negocios análogos. | 1.5 UMA. | 1.3 UMA.
+
+b) Tendejones, reparadora de calzado, peluquerías, taller de bicicletas y otros negocios análogos. | 3 UMA. | 1.3 UMA.
+
+c) Estéticas, productos de limpieza, tiendas, lonchería, pollería en crudo, bazar de ropa, recauderías, y otros negocios análogos. | 5 UMA. | 4.6 UMA.
+
+d) Papelería, copiadoras, café-internet, cerrajerías, tintorerías, lavanderías, paleterías, nevería, bonetería, venta de accesorios y reparación de celulares, novedades, zapaterías, expendios de pan y otros negocios análogos. | 6.5 UMA. | 6 UMA.
+
+e) Misceláneas, farmacias, consultorio dental, consultorio médico, veterinaria, purificadora de agua, cafeterías, cocinas económicas, panificadora, pastelerías, tortillería de máquina, y otros negocios análogos. | 8.5 UMA. | 4 UMA.
+
+f) Súper, tiendas de auto servicio, ferreterías, materiales para construcción, y otros negocios no comprendidos en los numerales anteriores o análogos a los ya mencionados. | 15 UMA. | 6 UMA.
 
 g) Talleres mecánicos, talacherías, bloqueras, casas de empeño, funerarias, auto lavados, rastro animal, alquiladoras, y otros negocios análogos. | 25 UMA. | 20 UMA.
 

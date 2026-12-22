@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Mazamitla, Jalisco para el ejercicio fiscal 2026
@@ -18,7 +19,9 @@ audit_date: '2026-12-19'
 
 ###### Artículo 1.
 
-En el ejercicio fiscal 2026, comprendido del 1 de enero al 31 de diciembre del mismo año, la Hacienda Pública de este municipio, percibirá los ingresos por concepto de impuestos, contribuciones de mejora, derechos, productos, aprovechamientos, ingresos por ventas de bienes y servicios, participaciones y aportaciones federales, transferencias, asignaciones, subsidios y otras ayudas, así como ingresos derivados de financiamientos, conforme a las tasas, cuotas, y tarifas que en esta ley y otras leyes se establecen. El municipio adopta e implementa el Clasificador por Rubros de Ingresos (CRI) aprobado por el Consejo Nacional de Armonización Contable (CONAC), conforme a la siguiente:
+En el ejercicio fiscal 2026, comprendido del 1 de enero al 31 de diciembre del mismo año, la Hacienda Pública de este municipio, percibirá los ingresos por concepto de impuestos, contribuciones de mejora, derechos, productos, aprovechamientos, ingresos por ventas de bienes y servicios, participaciones y aportaciones federales, transferencias, asignaciones, subsidios y otras ayudas, así como ingresos derivados de financiamientos, conforme a las tasas, cuotas, y tarifas que en esta ley y otras leyes se establecen.
+
+El municipio adopta e implementa el Clasificador por Rubros de Ingresos (CRI) aprobado por el Consejo Nacional de Armonización Contable (CONAC), conforme a la siguiente:
 
 CRI | DESCRIPCIÓN | LEY DE INGRESOS 2026
 
@@ -232,15 +235,23 @@ Total | \$94,985,759.43
 
 ###### Artículo 2.
 
-Los impuestos por concepto de actividades comerciales, industriales y de prestación de servicios, diversiones públicas y sobre posesión y explotación de carros fúnebres, que son objeto del convenio de Adhesión al Sistema Nacional de Coordinación Fiscal, suscrito por la Federación y el Estado de Jalisco, quedaran en suspenso, en tanto subsista la vigencia de dicho convenio. Quedarán igualmente en suspenso, en tanto subsista la vigencia de la declaratoria de coordinación y el decreto 15432 que emite el poder Legislativo del Congreso del Estado los derechos citados en el artículo 132 de la Ley de Hacienda Municipal del Estado de Jalisco en sus fracciones I ,II, III, y IX, de igual forma aquellos que como aportaciones, donativos u otro cualquiera que sea su denominación condicionen el ejercicio de actividades comerciales , industriales y prestación de servicios; con las excepciones y salvedades que se precisan en el artículo 10 –A, de la ley de Coordinación Fiscal. El Ayuntamiento, continuara con sus facultades para requerir, expedir, vigilar, y en su caso, cancelar las licencias, registros, permisos o autorizaciones, previo el procedimiento respectivo, así como otorgar concesiones y realizar actos de inspección y vigilancia; por lo que en ningún caso lo dispuesto en los párrafos anteriores, limitara el ejercicio de dichas facultades de conformidad con los reglamentos municipales.
+Los impuestos por concepto de actividades comerciales, industriales y de prestación de servicios, diversiones públicas y sobre posesión y explotación de carros fúnebres, que son objeto del convenio de Adhesión al Sistema Nacional de Coordinación Fiscal, suscrito por la Federación y el Estado de Jalisco, quedaran en suspenso, en tanto subsista la vigencia de dicho convenio.
+
+Quedarán igualmente en suspenso, en tanto subsista la vigencia de la declaratoria de coordinación y el decreto 15432 que emite el poder Legislativo del Congreso del Estado los derechos citados en el artículo 132 de la Ley de Hacienda Municipal del Estado de Jalisco en sus fracciones I ,II, III, y IX, de igual forma aquellos que como aportaciones, donativos u otro cualquiera que sea su denominación condicionen el ejercicio de actividades comerciales , industriales y prestación de servicios; con las excepciones y salvedades que se precisan en el artículo 10 –A, de la ley de Coordinación Fiscal.
+
+El Ayuntamiento, continuara con sus facultades para requerir, expedir, vigilar, y en su caso, cancelar las licencias, registros, permisos o autorizaciones, previo el procedimiento respectivo, así como otorgar concesiones y realizar actos de inspección y vigilancia; por lo que en ningún caso lo dispuesto en los párrafos anteriores, limitara el ejercicio de dichas facultades de conformidad con los reglamentos municipales.
 
 ###### Artículo 3.
 
-El funcionario encargado de la Hacienda municipal, cualquiera que sea su denominación en los reglamentos municipales respectivos, es la autoridad competente para fijar, entre los mínimos y los máximos, las cuotas que, conforme a la presente ley, se deben cubrir al erario municipal, debiendo efectuar los contribuyentes sus pagos en efectivo, mediante la expedición del recibo oficial correspondiente. Los funcionarios que determine el ayuntamiento en los términos del artículo 10 Bis de la Ley de Hacienda Municipal del Estado de Jalisco, deben caucionar el manejo de fondos, en cualquiera de las formas previstas por el Artículo 47 de la misma Ley de Hacienda Municipal del Estado de Jalisco. La caución a cubrir a favor del municipio será el importe resultante de multiplicar el promedio mensual del presupuesto de egresos aprobado por el ayuntamiento para el ejercicio fiscal en que estará vigente la presente ley por el 0.15% y a lo que resulte se adicionará la cantidad de \$85,000.00
+El funcionario encargado de la Hacienda municipal, cualquiera que sea su denominación en los reglamentos municipales respectivos, es la autoridad competente para fijar, entre los mínimos y los máximos, las cuotas que, conforme a la presente ley, se deben cubrir al erario municipal, debiendo efectuar los contribuyentes sus pagos en efectivo, mediante la expedición del recibo oficial correspondiente.
+
+Los funcionarios que determine el ayuntamiento en los términos del artículo 10 Bis de la Ley de Hacienda Municipal del Estado de Jalisco, deben caucionar el manejo de fondos, en cualquiera de las formas previstas por el Artículo 47 de la misma Ley de Hacienda Municipal del Estado de Jalisco. La caución a cubrir a favor del municipio será el importe resultante de multiplicar el promedio mensual del presupuesto de egresos aprobado por el ayuntamiento para el ejercicio fiscal en que estará vigente la presente ley por el 0.15% y a lo que resulte se adicionará la cantidad de \$85,000.00
 
 ###### ARTICULO 3 BIS.
 
-Las personas físicas o jurídicas que realicen actos, operaciones o actividades grabados por esta ley, además de cumplir con las obligaciones señaladas en la misma, deberán cumplir con las disposiciones, según el caso, contenidas en los reglamentos municipales en vigor. Es facultad de los contribuyentes exigir a las autoridades competentes, la entrega de los recibos oficiales por todos los pagos que realicen.
+Las personas físicas o jurídicas que realicen actos, operaciones o actividades grabados por esta ley, además de cumplir con las obligaciones señaladas en la misma, deberán cumplir con las disposiciones, según el caso, contenidas en los reglamentos municipales en vigor.
+
+Es facultad de los contribuyentes exigir a las autoridades competentes, la entrega de los recibos oficiales por todos los pagos que realicen.
 
 ###### Artículo 4.
 
@@ -278,11 +289,15 @@ Este requisito además deberá ser cubierto por las personas físicas o jurídic
 
 ###### Artículo 7.
 
-Los depósitos en garantía de obligaciones fiscales, que no sean reclamados dentro del plazo que señala la Ley de Hacienda Municipal del Estado de Jalisco. Para la prescripción de créditos fiscales quedarán a favor del Ayuntamiento.
+Los depósitos en garantía de obligaciones fiscales, que no sean reclamados dentro del plazo que señala la Ley de Hacienda Municipal del Estado de Jalisco.
+
+Para la prescripción de créditos fiscales quedarán a favor del Ayuntamiento.
 
 ###### Artículo 7 BIS.
 
-El Encargado de la Hacienda Municipal y los funcionarios públicos en quienes delegue dicha facultad son la autoridad competente para determinar, liquidar y requerir el pago de las contribuciones que, conforme a las disposiciones, cuotas, tasas y tarifas establecidas a la presente Ley, se deben cubrir al erario municipal, debiendo los contribuyentes efectuar sus pagos en efectivo, cheque y/o transferencia electronica mediante la expedición del recibo oficial correspondiente. En los términos del artículo 31 de la Ley de Fiscalización Superior y rendición de cuentas del estado de Jalisco y sus Municipios, el Gobierno Municipal deberá adquirir las formas valoradas y recibos para el cobro de sus ingresos para que sean entregados a los contribuyentes que acudan a realizar sus pagos a las oficinas de recaudación del municipio. Asimismo, el Gobierno Municipal podrá emitir recibos y licencias en formato digital o electrónico para contribuyentes que realicen sus pagos a través de medios electrónicos vía internet o para pagos referenciados en las instituciones de crédito autorizadas para tal efecto. Lo anterior, con fundamento en lo establecido por el artículo 39 bis de la Ley del Gobierno y la Administración Pública Municipal del Estado de Jalisco.
+El Encargado de la Hacienda Municipal y los funcionarios públicos en quienes delegue dicha facultad son la autoridad competente para determinar, liquidar y requerir el pago de las contribuciones que, conforme a las disposiciones, cuotas, tasas y tarifas establecidas a la presente Ley, se deben cubrir al erario municipal, debiendo los contribuyentes efectuar sus pagos en efectivo, cheque y/o transferencia electronica mediante la expedición del recibo oficial correspondiente.
+
+En los términos del artículo 31 de la Ley de Fiscalización Superior y rendición de cuentas del estado de Jalisco y sus Municipios, el Gobierno Municipal deberá adquirir las formas valoradas y recibos para el cobro de sus ingresos para que sean entregados a los contribuyentes que acudan a realizar sus pagos a las oficinas de recaudación del municipio. Asimismo, el Gobierno Municipal podrá emitir recibos y licencias en formato digital o electrónico para contribuyentes que realicen sus pagos a través de medios electrónicos vía internet o para pagos referenciados en las instituciones de crédito autorizadas para tal efecto. Lo anterior, con fundamento en lo establecido por el artículo 39 bis de la Ley del Gobierno y la Administración Pública Municipal del Estado de Jalisco.
 
 ###### Artículo 8.
 
@@ -418,7 +433,9 @@ En los casos en que se compruebe que las personas físicas o jurídicas que haya
 
 ###### Artículo 15.
 
-Las liquidaciones en efectivo de obligaciones y créditos fiscales, cuyo importe comprenda fracciones de la unidad monetaria, que no sean múltiplos de cincuenta centavos, se harán ajustando el monto del pago al múltiplo de cincuenta centavos más próximo a su importe. Los pagos cuya realización no implique entrega de efectivo, se efectuarán por el monto exacto de la obligación fiscal.
+Las liquidaciones en efectivo de obligaciones y créditos fiscales, cuyo importe comprenda fracciones de la unidad monetaria, que no sean múltiplos de cincuenta centavos, se harán ajustando el monto del pago al múltiplo de cincuenta centavos más próximo a su importe.
+
+Los pagos cuya realización no implique entrega de efectivo, se efectuarán por el monto exacto de la obligación fiscal.
 
 ###### Artículo 15 BIS.
 
@@ -508,7 +525,7 @@ III. A los contribuyentes que acrediten ser propietarios de uno o varios bienes 
 
 ###### Artículo 20.
 
-A los contribuyentes de este impuesto, que efectúen el pago correspondiente al año 2026, en una sola exhibición se les concederán los siguientes beneficios: |
+A los contribuyentes de este impuesto, que efectúen el pago correspondiente al año 2026, en una sola exhibición se les concederán los siguientes beneficios:
 
 A). Si efectúan el pago durante el mes de enero del año 2026, se les concederá una reducción del: | 15%;
 
@@ -520,7 +537,9 @@ A los contribuyentes que efectúen su pago en los términos del inciso anterior 
 
 ###### Artículo 21.
 
-A los contribuyentes que acrediten tener la calidad de personas pensionadas, jubiladas, con discapacidad, que tengan 60 años o más, viudas y madres jefas de familia serán beneficiados con una reducción del 50% del impuesto a pagar sobre los primeros \$456,435.00 del valor fiscal, respecto de la casa que habitan y de la que comprueben ser propietarios. Podrán efectuar el pago bimestralmente o en una sola exhibición, lo correspondiente al año 2026. En todos los casos se otorgará la reducción antes citada, tratándose exclusivamente de una sola casa habitación para lo cual, los beneficiarios deberán entregar, según sea su caso la siguiente documentación: |
+A los contribuyentes que acrediten tener la calidad de personas pensionadas, jubiladas, con discapacidad, que tengan 60 años o más, viudas y madres jefas de familia serán beneficiados con una reducción del 50% del impuesto a pagar sobre los primeros \$456,435.00 del valor fiscal, respecto de la casa que habitan y de la que comprueben ser propietarios. Podrán efectuar el pago bimestralmente o en una sola exhibición, lo correspondiente al año 2026.
+
+En todos los casos se otorgará la reducción antes citada, tratándose exclusivamente de una sola casa habitación para lo cual, los beneficiarios deberán entregar, según sea su caso la siguiente documentación:
 
 A).Copia del talón de ingresos o en su caso credencial que lo acredite como persona pensionada, jubilada o con discapacidad expedido por institución oficial del país y de la credencial de elector. |
 
@@ -536,13 +555,13 @@ A los contribuyentes que sean personas con discapacidad, se les otorgará el ben
 
 ###### Artículo 22.
 
-Tratándose de actos de transmisión de propiedad realizados en el presente ejercicio fiscal y que hubiesen pagado la anualidad completa en los términos del artículo 20 de esta ley, la liberación en el incremento del pago del impuesto predial surtirá efectos hasta el siguiente ejercicio fiscal. |
+Tratándose de actos de transmisión de propiedad realizados en el presente ejercicio fiscal y que hubiesen pagado la anualidad completa en los términos del artículo 20 de esta ley, la liberación en el incremento del pago del impuesto predial surtirá efectos hasta el siguiente ejercicio fiscal.
 
 ##### SECCIÓN SEGUNDA · DEL IMPUESTO SOBRE TRANSMISIONES PATRIMONIALES |
 
 ###### Artículo 23.
 
-Este impuesto se causará y pagará de conformidad con lo previsto en el capítulo correspondiente de la Ley de Hacienda Municipal del Estado de Jalisco, aplicando la siguiente: |
+Este impuesto se causará y pagará de conformidad con lo previsto en el capítulo correspondiente de la Ley de Hacienda Municipal del Estado de Jalisco, aplicando la siguiente:
 
 LÍMITE INFERIOR | LÍMITE SUPERIOR | CUOTA FIJA | TASA MARGINAL SOBRE EXCEDENTE LÍMITE INFERIOR
 
@@ -588,7 +607,9 @@ METROS CUADRADOS | CUOTA FIJA
 
 ###### Artículo 24.
 
-Este impuesto se causará y pagará respecto de los actos o contratos, cuando su objeto sea la construcción, reconstrucción o ampliación de inmuebles, y de conformidad con lo previsto en el capítulo correspondiente de la Ley de Hacienda Municipal del Estado de Jalisco, aplicando la tasa del | 1.%.
+Este impuesto se causará y pagará respecto de los actos o contratos, cuando su objeto sea la construcción, reconstrucción o ampliación de inmuebles, y de conformidad con lo previsto en el capítulo correspondiente de la Ley de Hacienda Municipal del Estado de Jalisco, aplicando la tasa del
+
+1.%.
 
 Quedan exentos de este impuesto, los actos o contratos a que se refiere la fracción VI, de artículo 131 bis, de la Ley de Hacienda Municipal del Estado de Jalisco. |
 
@@ -596,47 +617,73 @@ Quedan exentos de este impuesto, los actos o contratos a que se refiere la fracc
 
 ###### Artículo 25.
 
-Los ingresos por concepto de accesorios derivados por la falta de pago de los impuestos señalados en este Título de Impuestos, son los que se perciben por: |
+Los ingresos por concepto de accesorios derivados por la falta de pago de los impuestos señalados en este Título de Impuestos, son los que se perciben por:
 
 I. Recargos; Los recargos se causarán conforme a lo establecido en la Ley de Hacienda Municipal del Estado de Jalisco, en vigor. II. Multas; II. Intereses; II. Gastos de ejecución; II. Indemnizaciones; Otros no especificados. |
 
 ###### Artículo 26.
 
-Dichos conceptos son accesorios de los impuestos y participan de la naturaleza de éstos. |
+Dichos conceptos son accesorios de los impuestos y participan de la naturaleza de éstos.
 
 ###### Artículo 27.
 
-Multas derivadas del incumplimiento en la forma, fecha y términos, que establezcan las disposiciones fiscales, del pago de los impuestos, siempre que no esté considerada otra sanción en las demás disposiciones establecidas en la presente ley, sobre el crédito omitido, del: 10% a 30% |
+Multas derivadas del incumplimiento en la forma, fecha y términos, que establezcan las disposiciones fiscales, del pago de los impuestos, siempre que no esté considerada otra sanción en las demás disposiciones establecidas en la presente ley, sobre el crédito omitido, del: 10% a 30%
 
 ###### Artículo 28.
 
-La tasa de recargos por falta de pago oportuno de los créditos fiscales será del 1% mensual. |
+La tasa de recargos por falta de pago oportuno de los créditos fiscales será del 1% mensual.
 
 ###### Artículo 29.
 
-Cuando se concedan plazos para cubrir créditos fiscales derivados por la falta de pago de los impuestos señalados en el presente título, la tasa de interés será el costo porcentual promedio (C.P.P.), del mes inmediato anterior, que determine el Banco de México. |
+Cuando se concedan plazos para cubrir créditos fiscales derivados por la falta de pago de los impuestos señalados en el presente título, la tasa de interés será el costo porcentual promedio (C.P.P.), del mes inmediato anterior, que determine el Banco de México.
 
 ###### Artículo 30.
 
-Los gastos de ejecución y de embargo se cubrirán a la Hacienda Municipal, conjuntamente con el crédito fiscal, conforme a las siguientes bases: I. Por gastos de ejecución: Por la notificación de requerimiento de pago de créditos fiscales, no cubiertos en los plazos establecidos: A. Cuando se realicen en la cabecera municipal, el 5% sin que su importe sea menor al valor diario de una Unidad de Medida de Actualización. B. Cuando se realice fuera de la cabecera municipal el 8%, sin que su importe sea menor al valor diario de una Unidad de Medida de Actualización. II. Por gastos de embargo: A. Cuando se realicen en la cabecera municipal, el 5%; y B. Cuando se realicen fuera de la cabecera municipal, el 8%. III. Los demás gastos que sean erogados en el procedimiento, serán rembolsados al Ayuntamiento por los contribuyentes. El cobro de honorarios conforme a las tarifas señaladas, en ningún caso, excederá de los siguientes límites: A. Del importe de 30 veces el valor diario de la Unidad de Medida y Actualización, por requerimientos no satisfechos dentro de los plazos legales, de cuyo posterior cumplimiento se derive el pago extemporáneo de prestaciones fiscales. B. Del importe de 45 veces el valor diario de la Unidad de Medida y Actualización, por diligencia de embargo y por las de remoción del deudor como depositario, que impliquen extracción de bienes. Todos los gastos de ejecución serán a cargo del contribuyente, en ningún caso, podrán ser condonados total o parcialmente. En los procedimientos administrativos de ejecución que realicen las autoridades estatales, en uso de las facultades que les hayan sido conferidas en virtud del convenio celebrado con el ayuntamiento para la administración y cobro de diversas contribuciones municipales, se aplicará la tarifa que al efecto establece el Código Fiscal del Estado de Jalisco. |
+Los gastos de ejecución y de embargo se cubrirán a la Hacienda Municipal, conjuntamente con el crédito fiscal, conforme a las siguientes bases:
+
+I. Por gastos de ejecución:
+
+Por la notificación de requerimiento de pago de créditos fiscales, no cubiertos en los plazos establecidos:
+
+A. Cuando se realicen en la cabecera municipal, el 5% sin que su importe sea menor al valor diario de una Unidad de Medida de Actualización.
+
+B. Cuando se realice fuera de la cabecera municipal el 8%, sin que su importe sea menor al valor diario de una Unidad de Medida de Actualización.
+
+II. Por gastos de embargo:
+
+A. Cuando se realicen en la cabecera municipal, el 5%; y
+
+B. Cuando se realicen fuera de la cabecera municipal, el 8%.
+
+III. Los demás gastos que sean erogados en el procedimiento, serán rembolsados al Ayuntamiento por los contribuyentes.
+
+El cobro de honorarios conforme a las tarifas señaladas, en ningún caso, excederá de los siguientes límites:
+
+A. Del importe de 30 veces el valor diario de la Unidad de Medida y Actualización, por requerimientos no satisfechos dentro de los plazos legales, de cuyo posterior cumplimiento se derive el pago extemporáneo de prestaciones fiscales.
+
+B. Del importe de 45 veces el valor diario de la Unidad de Medida y Actualización, por diligencia de embargo y por las de remoción del deudor como depositario, que impliquen extracción de bienes.
+
+Todos los gastos de ejecución serán a cargo del contribuyente, en ningún caso, podrán ser condonados total o parcialmente.
+
+En los procedimientos administrativos de ejecución que realicen las autoridades estatales, en uso de las facultades que les hayan sido conferidas en virtud del convenio celebrado con el ayuntamiento para la administración y cobro de diversas contribuciones municipales, se aplicará la tarifa que al efecto establece el Código Fiscal del Estado de Jalisco.
 
 #### CAPÍTULO CUARTO · OTROS IMPUESTOS SECCIÓN ÚNICA DE LOS IMPUESTOS EXTRAORDINARIOS |
 
 ###### Artículo 31.
 
-El municipio percibirá las contribuciones especiales establecidas o que se establezcan sobre el incremento del valor y de mejoría específica de la propiedad raíz, por la realización de obras o servicios públicos, en los términos de las leyes urbanísticas aplicables, según decreto que al respecto expida el Congreso del Estado. |
+El municipio percibirá las contribuciones especiales establecidas o que se establezcan sobre el incremento del valor y de mejoría específica de la propiedad raíz, por la realización de obras o servicios públicos, en los términos de las leyes urbanísticas aplicables, según decreto que al respecto expida el Congreso del Estado.
 
 ### TÍTULO TERCERO · CONTRIBUCIONES DE MEJORAS CAPÍTULO ÚNICO CONTRIBUCIONES DE MEJORAS POR OBRAS PÚBLICAS |
 
 ###### Artículo 32.
 
-El municipio percibirá las contribuciones de mejoras establecidas o que se establezcan sobre el incremento del valor y de mejoría específica de la propiedad raíz, por la realización de obras o servicios públicos, en los términos de las leyes urbanísticas aplicables, según decreto que al respecto expida el Congreso del Estado. |
+El municipio percibirá las contribuciones de mejoras establecidas o que se establezcan sobre el incremento del valor y de mejoría específica de la propiedad raíz, por la realización de obras o servicios públicos, en los términos de las leyes urbanísticas aplicables, según decreto que al respecto expida el Congreso del Estado.
 
 ### TÍTULO CUARTO · DERECHOS CAPÍTULO PRIMERO DERECHOS POR EL USO, GOCE, APROVECHAMIENTO O EXPLOTACION DE BIENES DEL DOMINIO PÚBLICO SECCIÓN PRIMERA DEL USO DEL PISO |
 
 ###### Artículo 33.
 
-Quienes hagan uso del piso en la vía pública en forma permanente, pagarán mensualmente, los productos correspondientes, conforme a la siguiente |
+Quienes hagan uso del piso en la vía pública en forma permanente, pagarán mensualmente, los productos correspondientes, conforme a la siguiente
 
 I. Estacionamientos exclusivos, mensualmente por metro lineal: |
 
@@ -656,7 +703,7 @@ V. Para otros fines o actividades no previstos en este artículo, por metro cuad
 
 ###### Artículo 34.
 
-Quienes hagan uso del piso en la vía pública eventualmente, pagarán diariamente los productos correspondientes conforme a la siguiente: |
+Quienes hagan uso del piso en la vía pública eventualmente, pagarán diariamente los productos correspondientes conforme a la siguiente:
 
 I. Actividades comerciales o industriales, por metro cuadrado: |
 
@@ -678,13 +725,13 @@ V. Otros puestos eventuales no previstos, por metro cuadrado: | \$19.86
 
 ###### Artículo 35.
 
-Las personas físicas o jurídicas, concesionarias del servicio público de estacionamientos o usuarios de tiempo medido en la vía pública, pagarán los productos conforme a lo estipulado en el contrato–concesión y a la tarifa que acuerde el ayuntamiento y apruebe el Congreso del Estado. |
+Las personas físicas o jurídicas, concesionarias del servicio público de estacionamientos o usuarios de tiempo medido en la vía pública, pagarán los productos conforme a lo estipulado en el contrato–concesión y a la tarifa que acuerde el ayuntamiento y apruebe el Congreso del Estado.
 
 ##### SECCIÓN TERCERA · DEL USO, GOCE, APROVECHAMIENTO O EXPLOTACIÓN DE OTROS BIENES DE DOMINIO PÚBLICO |
 
 ###### Artículo 36.
 
-Las personas físicas o jurídicas que tomen en arrendamiento o concesión toda clase de bienes propiedad del municipio pagarán a éste las rentas respectivas, de conformidad con las siguientes: |
+Las personas físicas o jurídicas que tomen en arrendamiento o concesión toda clase de bienes propiedad del municipio pagarán a éste las rentas respectivas, de conformidad con las siguientes:
 
 I. Arrendamiento de locales en el interior de mercados, por metro cuadrado, mensualmente, de: | \$97.19
 
@@ -700,19 +747,19 @@ VI. Arrendamiento de inmuebles para anuncios permanentes, por metro cuadrado, me
 
 ###### Artículo 37.
 
-El importe de las rentas o de los ingresos por las concesiones de otros bienes muebles o inmuebles, propiedad del municipio, no especificados en el artículo anterior, será fijado en los contratos respectivos, previo acuerdo del ayuntamiento y en los términos del artículo 180 de la Ley de Hacienda Municipal del Estado de Jalisco. |
+El importe de las rentas o de los ingresos por las concesiones de otros bienes muebles o inmuebles, propiedad del municipio, no especificados en el artículo anterior, será fijado en los contratos respectivos, previo acuerdo del ayuntamiento y en los términos del artículo 180 de la Ley de Hacienda Municipal del Estado de Jalisco.
 
 ###### Artículo 38.
 
-En los casos de traspaso de giros instalados en locales de propiedad municipal de dominio público, el ayuntamiento se reserva la facultad de autorizar éstos, mediante acuerdo del ayuntamiento, y fijar los derechos correspondientes de conformidad con lo dispuesto por el artículo 36 de ésta ley, o rescindir los convenios que, en lo particular celebren los interesados. |
+En los casos de traspaso de giros instalados en locales de propiedad municipal de dominio público, el ayuntamiento se reserva la facultad de autorizar éstos, mediante acuerdo del ayuntamiento, y fijar los derechos correspondientes de conformidad con lo dispuesto por el artículo 36 de ésta ley, o rescindir los convenios que, en lo particular celebren los interesados.
 
 ###### Artículo 39.
 
-El gasto de luz y fuerza motriz de los locales arrendados, será calculado de acuerdo con el consumo visible de cada uno, y se acumulará al importe del arrendamiento. |
+El gasto de luz y fuerza motriz de los locales arrendados, será calculado de acuerdo con el consumo visible de cada uno, y se acumulará al importe del arrendamiento.
 
 ###### Artículo 40.
 
-Las personas que hagan uso de bienes inmuebles propiedad del municipio, pagarán los productos correspondientes conforme a la siguiente: |
+Las personas que hagan uso de bienes inmuebles propiedad del municipio, pagarán los productos correspondientes conforme a la siguiente:
 
 I. Excusados y baños públicos, cada vez que se usen, excepto por niños menores de 12 años, los cuales quedan exentos: | \$9.50
 
@@ -722,13 +769,13 @@ III. Los ingresos que se obtengan de los parques y unidades deportivas municipal
 
 ###### Artículo 41.
 
-El importe de los productos de otros bienes muebles e inmuebles del municipio no especificado en el artículo anterior, será fijado en los contratos respectivos, previa aprobación por el ayuntamiento en los términos de los reglamentos municipales respectivos. |
+El importe de los productos de otros bienes muebles e inmuebles del municipio no especificado en el artículo anterior, será fijado en los contratos respectivos, previa aprobación por el ayuntamiento en los términos de los reglamentos municipales respectivos.
 
 ##### SECCIÓN CUARTA · DE LOS CEMENTERIOS |
 
 ###### Artículo 42.
 
-Las personas físicas o jurídicas que soliciten en uso a perpetuidad o uso temporal lotes en los cementerios municipales para la construcción de fosas, pagarán los productos correspondientes de acuerdo con las siguientes: |
+Las personas físicas o jurídicas que soliciten en uso a perpetuidad o uso temporal lotes en los cementerios municipales para la construcción de fosas, pagarán los productos correspondientes de acuerdo con las siguientes:
 
 I. Lotes en uso a perpetuidad, por metro cuadrado: Las personas físicas o jurídicas, que tengan el uso a perpetuidad de fosas en los cementerios municipales, que decidan traspasar el mismo, pagarán las cuotas equivalentes que, por uso temporal, correspondan como se señala en la fracción II, de este artículo. | \$1,594.67
 
@@ -740,7 +787,7 @@ II. Para el mantenimiento de cada fosa en uso a perpetuidad o uso temporal se pa
 
 ###### Artículo 43.
 
-Quienes pretendan obtener o refrendar licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales, cuyos giros sean la venta de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general, pagarán previamente los derechos, conforme a la siguiente: |
+Quienes pretendan obtener o refrendar licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales, cuyos giros sean la venta de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general, pagarán previamente los derechos, conforme a la siguiente:
 
 I. Establecimientos específicos para la venta y consumo de bebidas alcohólicas: a) Bares y/o Cantinas: |
 
@@ -858,7 +905,7 @@ b. Hoteles |
 
 ###### Artículo 44.
 
-Quienes pretendan obtener o refrendar licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales, cuyos giros sean la prestación de servicios turísticos con vehículos o renta de vehículos, la explotación de parques eco turísticos y deportes extremos, así como, por cada estación de grúas de arrastres y salvamentos, entre otros, siempre que se efectúen total o parcialmente con el público en general, pagarán previamente los derechos, conforme a la siguiente: |
+Quienes pretendan obtener o refrendar licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales, cuyos giros sean la prestación de servicios turísticos con vehículos o renta de vehículos, la explotación de parques eco turísticos y deportes extremos, así como, por cada estación de grúas de arrastres y salvamentos, entre otros, siempre que se efectúen total o parcialmente con el público en general, pagarán previamente los derechos, conforme a la siguiente:
 
 I. Permiso para la prestación de servicios turísticos por: |
 
@@ -876,7 +923,7 @@ III. Permisos por cada estación de grúas de arrastres y salvamentos o similare
 
 ###### Artículo 45.
 
-Las personas físicas o jurídicas a quienes se anuncie o cuyos productos o actividades sean anunciados en forma permanente o eventual, deberán obtener previamente licencia o permiso respectivo y pagar los derechos por la autorización o refrendo correspondiente, conforme a la siguiente: |
+Las personas físicas o jurídicas a quienes se anuncie o cuyos productos o actividades sean anunciados en forma permanente o eventual, deberán obtener previamente licencia o permiso respectivo y pagar los derechos por la autorización o refrendo correspondiente, conforme a la siguiente:
 
 I. En forma permanente: |
 
@@ -904,7 +951,7 @@ E). Promociones mediante cartulinas, volantes, mantas, carteles y otros similare
 
 ###### Articulo 46.
 
-Las personas físicas o jurídicas que pretendan llevar a cabo la construcción, reconstrucción, reparación o demolición de obras, deberán obtener, previamente, la(s) licencia(s) correspondiente (s) y pagar los derechos conforme a lo siguiente: |
+Las personas físicas o jurídicas que pretendan llevar a cabo la construcción, reconstrucción, reparación o demolición de obras, deberán obtener, previamente, la(s) licencia(s) correspondiente (s) y pagar los derechos conforme a lo siguiente:
 
 I. Licencia de construcción, menos de 30 mts2, incluyendo inspección tendrá un valor único, siempre y cuando su giro sea habitacional. | \$530.00
 
@@ -1098,13 +1145,15 @@ XIX. Las licencias similares no previstas en este artículo, será fijado por me
 
 ###### Artículo 47.
 
-En apoyo del artículo 115, fracción V, de la Constitución General de la República, las regularizaciones de predios se llevarán a cabo mediante la aplicación de las disposiciones contenidas en la Código Urbano para el Estado de Jalisco; hecho lo anterior, se autorizarán las licencias de construcciones que al efecto se soliciten. La indebida autorización de licencias para inmuebles no urbanizados, de ninguna manera implicará la regularización de los mismos. |
+En apoyo del artículo 115, fracción V, de la Constitución General de la República, las regularizaciones de predios se llevarán a cabo mediante la aplicación de las disposiciones contenidas en la Código Urbano para el Estado de Jalisco; hecho lo anterior, se autorizarán las licencias de construcciones que al efecto se soliciten.
+
+La indebida autorización de licencias para inmuebles no urbanizados, de ninguna manera implicará la regularización de los mismos.
 
 ##### SECCIÓN QUINTA · ALINEAMIENTO, DESIGNACIÓN DE NÚMERO OFICIAL E INSPECCIÓN |
 
 ###### Artículo 48.
 
-Los contribuyentes a que se refiere el artículo 27 de esta ley, pagarán, además, derechos por concepto de alineamiento, designación de número oficial e inspección. En el caso de alineamiento de propiedades en esquina o con varios frentes en vías públicas establecidas o por establecerse cubrirán derechos por toda su longitud y se pagará la siguiente: |
+Los contribuyentes a que se refiere el artículo 27 de esta ley, pagarán, además, derechos por concepto de alineamiento, designación de número oficial e inspección. En el caso de alineamiento de propiedades en esquina o con varios frentes en vías públicas establecidas o por establecerse cubrirán derechos por toda su longitud y se pagará la siguiente:
 
 I. Dictamen de alineamiento por lote, fracción o unidad privativa que dé a una vía pública o privada, se pagará una tarifa única, | \$ 593.50 a \$1045
 
@@ -1118,13 +1167,21 @@ V. Servicios similares no previstos en este artículo, por metro cuadrado: | \$1
 
 ###### Artículo 49.
 
-Por las obras destinadas a casa habitación para uso del propietario que no excedan de 25 veces el valor diario de la Unidad de Medida y Actualización, se pagará el 2% sobre los derechos de licencias y permisos correspondientes, incluyendo alineamiento y número oficial. Para tener derecho al beneficio señalado en el párrafo anterior, será necesario la presentación del certificado catastral en donde conste que el interesado es propietario de un solo inmueble en este Municipio. Para tales efectos se requerirá peritaje de la dependencia de obras públicas y desarrollo urbano, el cual será gratuito siempre y cuando no se rebase la cantidad señalada. Quedan comprendidos en este beneficio los supuestos a que se refiere el artículo 147 de la Ley de Hacienda Municipal del Estado de Jalisco. Los términos de vigencia de las licencias y permisos a que se refiere el artículo 28, serán hasta por 24 meses; transcurrido este término, el solicitante pagará el 10 % del costo de su licencia o permiso por cada bimestre de prorroga; no será necesario el pago de éste cuando se haya dado aviso de suspensión de la obra. |
+Por las obras destinadas a casa habitación para uso del propietario que no excedan de 25 veces el valor diario de la Unidad de Medida y Actualización, se pagará el 2% sobre los derechos de licencias y permisos correspondientes, incluyendo alineamiento y número oficial.
+
+Para tener derecho al beneficio señalado en el párrafo anterior, será necesario la presentación del certificado catastral en donde conste que el interesado es propietario de un solo inmueble en este Municipio.
+
+Para tales efectos se requerirá peritaje de la dependencia de obras públicas y desarrollo urbano, el cual será gratuito siempre y cuando no se rebase la cantidad señalada.
+
+Quedan comprendidos en este beneficio los supuestos a que se refiere el artículo 147 de la Ley de Hacienda Municipal del Estado de Jalisco.
+
+Los términos de vigencia de las licencias y permisos a que se refiere el artículo 28, serán hasta por 24 meses; transcurrido este término, el solicitante pagará el 10 % del costo de su licencia o permiso por cada bimestre de prorroga; no será necesario el pago de éste cuando se haya dado aviso de suspensión de la obra.
 
 ##### SECCIÓN SEXTA · LICENCIAS DE URBANIZACION Y CAMBIO DE REGIMEN DE PROPIEDAD |
 
 ###### Artículo 50.
 
-Las personas físicas o jurídicas que pretendan cambiar el régimen de propiedad individual a condominio, o dividir o transformar terrenos en lotes mediante la realización de obras de urbanización deberán obtener la licencia correspondiente y pagar los derechos conforme a la siguiente: |
+Las personas físicas o jurídicas que pretendan cambiar el régimen de propiedad individual a condominio, o dividir o transformar terrenos en lotes mediante la realización de obras de urbanización deberán obtener la licencia correspondiente y pagar los derechos conforme a la siguiente:
 
 I. Por solicitud de autorizaciones: |
 
@@ -1480,7 +1537,7 @@ c. Pesada, riesgo alto: | \$1,263.39
 
 ###### Artículo 51.
 
-Las personas físicas o jurídicas que requieran de los servicios que a continuación se mencionan para la realización de obras, cubrirán previamente los derechos correspondientes conforme a la siguiente: |
+Las personas físicas o jurídicas que requieran de los servicios que a continuación se mencionan para la realización de obras, cubrirán previamente los derechos correspondientes conforme a la siguiente:
 
 I. Por medición de terrenos por la dependencia municipal de obras públicas, por metro cuadrado: | \$2.09
 
@@ -1540,7 +1597,7 @@ b. Conducción eléctrica: | \$19.86
 
 ###### Artículo 52.
 
-Las personas físicas o jurídicas que requieran de servicios de sanidad en los casos que se mencionan en este capítulo pagarán los derechos correspondientes, conforme a la siguiente: |
+Las personas físicas o jurídicas que requieran de servicios de sanidad en los casos que se mencionan en este capítulo pagarán los derechos correspondientes, conforme a la siguiente:
 
 I. Inhumaciones y re inhumaciones, por cada una: |
 
@@ -1562,7 +1619,7 @@ IV. Traslado de cadáveres fuera del municipio, por cada uno | \$106.59
 
 ###### Artículo 53.
 
-Las personas físicas o jurídicas, a quienes se presten los servicios que en esta sección se enumeran de conformidad con la ley y reglamento en la materia, pagarán los derechos correspondientes conforme a la siguiente: |
+Las personas físicas o jurídicas, a quienes se presten los servicios que en esta sección se enumeran de conformidad con la ley y reglamento en la materia, pagarán los derechos correspondientes conforme a la siguiente:
 
 TARIFA: |
 
@@ -1604,19 +1661,35 @@ VIII. Por otros servicios similares no especificados en este capítulo, de: | \$
 
 ###### Artículo 54.
 
-Los Precios y Tarifas por los Servicios de Agua Potable, Drenaje, Alcantarillado, Tratamiento y Disposición Final de las Aguas Residuales del Municipio de Mazamitla, Jalisco para el ejercicio fiscal 2026, correspondientes a esta sección, serán determinados conforme a lo establecido por el artículo 101-bis de la Ley del Agua para el Estado de Jalisco y sus Municipios. |
+Los Precios y Tarifas por los Servicios de Agua Potable, Drenaje, Alcantarillado, Tratamiento y Disposición Final de las Aguas Residuales del Municipio de Mazamitla, Jalisco para el ejercicio fiscal 2026, correspondientes a esta sección, serán determinados conforme a lo establecido por el artículo 101-bis de la Ley del Agua para el Estado de Jalisco y sus Municipios.
 
 ###### Artículo 54 BIS.
 
-Quienes se beneficien directa o indirectamente con los servicios de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales que el Sistema proporciona, bien por que reciban todos o alguno de ellos o porque por el frente de los inmuebles que usen o posean bajo cualquier título, estén instaladas redes de agua potable o alcantarillado, cubrirán los derechos correspondientes, conforme a la tarifa mensuales establecida en esta ley. |
+Quienes se beneficien directa o indirectamente con los servicios de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales que el Sistema proporciona, bien por que reciban todos o alguno de ellos o porque por el frente de los inmuebles que usen o posean bajo cualquier título, estén instaladas redes de agua potable o alcantarillado, cubrirán los derechos correspondientes, conforme a la tarifa mensuales establecida en esta ley.
 
 ###### Artículo 55.
 
-Los servicios que el Sistema proporciona, deberán de sujetarse al régimen de servicio medido, y en tanto no se instale el medidor, al régimen de cuota fija, mismos que se consignan en el Reglamento para la prestación de los servicios de agua potable, alcantarillado, y saneamiento del municipio. |
+Los servicios que el Sistema proporciona, deberán de sujetarse al régimen de servicio medido, y en tanto no se instale el medidor, al régimen de cuota fija, mismos que se consignan en el Reglamento para la prestación de los servicios de agua potable, alcantarillado, y saneamiento del municipio.
 
 ###### Artículo 56.
 
-Son usos correspondientes a la prestación de los servicios de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales a que se refiere esta ley, los siguientes: I. Habitacional; II. Mixto comercial; III. Mixto rural; IV. Industrial; V. Comercial; VI. Servicios de hotelería; y VII. En Instituciones Públicas o que presten servicios públicos. En el Reglamento para la prestación de los servicios de agua potable, alcantarillado, y saneamiento del municipio, se detallan sus características y la connotación de sus conceptos. |
+Son usos correspondientes a la prestación de los servicios de agua potable, drenaje, alcantarillado, tratamiento y disposición de aguas residuales a que se refiere esta ley, los siguientes:
+
+I. Habitacional;
+
+II. Mixto comercial;
+
+III. Mixto rural;
+
+IV. Industrial;
+
+V. Comercial;
+
+VI. Servicios de hotelería; y
+
+VII. En Instituciones Públicas o que presten servicios públicos.
+
+En el Reglamento para la prestación de los servicios de agua potable, alcantarillado, y saneamiento del municipio, se detallan sus características y la connotación de sus conceptos.
 
 ###### Artículo 57.
 
@@ -1624,7 +1697,23 @@ Los usuarios deberán realizar el pago por el uso de los servicios, dentro de lo
 
 ###### Artículo 58.
 
-Las tarifas por el suministro de agua potable bajo el régimen de cuota fija en la cabecera municipal se basan en la clasificación establecida en el Reglamento para la prestación de los servicios de agua potable, alcantarillado, y saneamiento del municipio de Mazamitla, y serán: I. Habitacional: A. Mínima. B. Genérica. C. Alta. II. No Habitacional: A. Secos. B. Alta. C. Intensiva.
+Las tarifas por el suministro de agua potable bajo el régimen de cuota fija en la cabecera municipal se basan en la clasificación establecida en el Reglamento para la prestación de los servicios de agua potable, alcantarillado, y saneamiento del municipio de Mazamitla, y serán:
+
+I. Habitacional:
+
+A. Mínima.
+
+B. Genérica.
+
+C. Alta.
+
+II. No Habitacional:
+
+A. Secos.
+
+B. Alta.
+
+C. Intensiva.
 
 ###### Artículo 59.
 
@@ -1642,7 +1731,7 @@ V. En Instituciones Públicas o que presten servicios públicos Cuando el consum
 
 VI. Servicios de hotelería: Cuando el consumo mensual no rebase los 12 m3,se aplicará la tarifa básica, y por cada metro cúbico adicional se sumará la tarifa correspondiente de acuerdo a los siguientes rangos: De 13 a 20 m3 De 21 a 30 m3 De 31 a 50 m3 De 51 a 70 m3 De 71 a 100 m3 De 101 a 150 m3 De 151 m3 en adelante |
 
-VII. Industrial: Cuando el consumo mensual no rebase los 12 m3, se aplicará la tarifa básica, y por cada metro cúbico adicional se sumará la tarifa correspondiente de acuerdo a los siguientes rangos: De 13 a 20 m3 De 21 a 30 m3 De 31 a 50 m3 De 51 a 70 m3 De 71 a 100 m3 De 101 a 150 m3 De 151 m3 en adelante LOCALIDADES Corral Falso El Mezcal Epenche Chico Paso de los Arrieros |
+VII. Industrial: Cuando el consumo mensual no rebase los 12 m3, se aplicará la tarifa básica, y por cada metro cúbico adicional se sumará la tarifa correspondiente de acuerdo a los siguientes rangos: De 13 a 20 m3 De 21 a 30 m3 De 31 a 50 m3 De 51 a 70 m3 De 71 a 100 m3 De 101 a 150 m3 De 151 m3 en adelante |
 
 LOCALIDADES
 
@@ -1656,45 +1745,59 @@ Paso de los Arrieros
 
 ###### Artículo 60.
 
-En las localidades las tarifas para el suministro de agua potable para usos Habitacional, administrados bajo el régimen de cuota fija, serán las que apruebe la Comisión Tarifaria correspondiente: A la toma que dé servicio para un uso diferente al habitacional, se les incrementará un 20% de las tarifas referidas en la tabla anterior. |
+En las localidades las tarifas para el suministro de agua potable para usos Habitacional, administrados bajo el régimen de cuota fija, serán las que apruebe la Comisión Tarifaria correspondiente:
+
+A la toma que dé servicio para un uso diferente al habitacional, se les incrementará un 20% de las tarifas referidas en la tabla anterior.
 
 ###### Artículo 61.
 
-Cuando los edificios sujetos al régimen de propiedad en condominio, tengan una sola toma de agua y una sola descarga de aguas residuales, cada usuario pagará una cuota fija, o proporcional si se tiene medidor, de acuerdo a las dimensiones del departamento, piso, oficina o local que posean, incluyendo el servicio administrativo y áreas de uso común, de acuerdo a las condiciones que contractualmente se establezcan. |
+Cuando los edificios sujetos al régimen de propiedad en condominio, tengan una sola toma de agua y una sola descarga de aguas residuales, cada usuario pagará una cuota fija, o proporcional si se tiene medidor, de acuerdo a las dimensiones del departamento, piso, oficina o local que posean, incluyendo el servicio administrativo y áreas de uso común, de acuerdo a las condiciones que contractualmente se establezcan.
 
 ###### Artículo 62.
 
-En la cabecera municipal y en las localidades, los predios baldíos pagarán mensualmente la tarifa base de servicio medido para usuarios de tipo habitacional. |
+En la cabecera municipal y en las localidades, los predios baldíos pagarán mensualmente la tarifa base de servicio medido para usuarios de tipo habitacional.
 
 ###### Artículo 63.
 
-Quienes se beneficien directa o indirectamente de los servicios de agua potable y/o alcantarillado pagarán, adicionalmente un 20% sobre los derechos que correspondan, cuyo producto será destinado a la construcción, operación y mantenimiento de infraestructura para el saneamiento de aguas residuales. Para el control y registro diferenciado de este derecho, el ayuntamiento o el Organismo Operador, en su caso, debe abrir una cuenta productiva de cheques, en el banco de su elección. La cuenta bancaria será exclusiva para el manejo de estos ingresos y los rendimientos financieros que se produzcan. |
+Quienes se beneficien directa o indirectamente de los servicios de agua potable y/o alcantarillado pagarán, adicionalmente un 20% sobre los derechos que correspondan, cuyo producto será destinado a la construcción, operación y mantenimiento de infraestructura para el saneamiento de aguas residuales.
+
+Para el control y registro diferenciado de este derecho, el ayuntamiento o el Organismo Operador, en su caso, debe abrir una cuenta productiva de cheques, en el banco de su elección. La cuenta bancaria será exclusiva para el manejo de estos ingresos y los rendimientos financieros que se produzcan.
 
 ###### Artículo 64.
 
-Quienes se beneficien con los servicios de agua potable y/o alcantarillado, pagarán adicionalmente el 3% sobre la cantidad que resulte de sumar los derechos de agua más la cantidad que resulto del 20% por concepto del saneamiento referido al artículo anterior, cuyo producto será destinado a la infraestructura, así como al mantenimiento de las redes de agua potable existentes. Para el control y registro diferenciado de este derecho, el ayuntamiento o el Organismo Operador, en su caso, debe abrir una cuenta productiva de cheques, en el banco de su elección. La cuenta bancaria será exclusiva para el manejo de estos ingresos y los rendimientos financieros que se produzcan. |
+Quienes se beneficien con los servicios de agua potable y/o alcantarillado, pagarán adicionalmente el 3% sobre la cantidad que resulte de sumar los derechos de agua más la cantidad que resulto del 20% por concepto del saneamiento referido al artículo anterior, cuyo producto será destinado a la infraestructura, así como al mantenimiento de las redes de agua potable existentes.
+
+Para el control y registro diferenciado de este derecho, el ayuntamiento o el Organismo Operador, en su caso, debe abrir una cuenta productiva de cheques, en el banco de su elección. La cuenta bancaria será exclusiva para el manejo de estos ingresos y los rendimientos financieros que se produzcan.
 
 ###### Artículo 65.
 
-En la cabecera municipal, cuando existan propietarios o poseedores de predios o inmuebles destinados a uso habitacional, que se abastezcan del servicio de agua de fuente distinta a la proporcionada por el Ayuntamiento o por el Organismo Operador, pero que hagan uso del servicio de alcantarillado, cubrirán el 30% del régimen de cuota fija que resulte aplicable de acuerdo a la clasificación establecida en este instrumento. En las delegaciones cubrirán el 30% de la tarifa mínima aplicable para uso Habitacional, ya sea de cuota fija o servicio medido. |
+En la cabecera municipal, cuando existan propietarios o poseedores de predios o inmuebles destinados a uso habitacional, que se abastezcan del servicio de agua de fuente distinta a la proporcionada por el Ayuntamiento o por el Organismo Operador, pero que hagan uso del servicio de alcantarillado, cubrirán el 30% del régimen de cuota fija que resulte aplicable de acuerdo a la clasificación establecida en este instrumento.
+
+En las delegaciones cubrirán el 30% de la tarifa mínima aplicable para uso Habitacional, ya sea de cuota fija o servicio medido.
 
 ###### Artículo 66.
 
-Cuando existan propietarios o poseedores de predios o inmuebles para uso diferente al habitacional, que se abastezcan del servicio de agua de fuente distinta a la proporcionada por el ayuntamiento o por el Organismo Operador, pero que hagan uso del servicio de alcantarillado, cubrirán el 25% de lo que resulte de multiplicar el volumen extraído reportado a la Comisión Nacional del Agua, por la tarifa correspondiente a servicio medido, de acuerdo a la clasificación establecida en este instrumento. |
+Cuando existan propietarios o poseedores de predios o inmuebles para uso diferente al habitacional, que se abastezcan del servicio de agua de fuente distinta a la proporcionada por el ayuntamiento o por el Organismo Operador, pero que hagan uso del servicio de alcantarillado, cubrirán el 25% de lo que resulte de multiplicar el volumen extraído reportado a la Comisión Nacional del Agua, por la tarifa correspondiente a servicio medido, de acuerdo a la clasificación establecida en este instrumento.
 
 ###### Artículo 67.
 
-Los usuarios de los servicios que efectúen el pago correspondiente al año 2026 en una sola exhibición, se les concederán los siguientes descuentos: |
+Los usuarios de los servicios que efectúen el pago correspondiente al año 2026 en una sola exhibición, se les concederán los siguientes descuentos:
 
 a. Si efectúan el pago antes del día 1° de marzo del año 2026, el 15%. El descuento se aplicará a los meses que efectivamente se paguen por anticipado. |
 
 ###### Artículo 68.
 
-A los usuarios de los servicios de uso Habitacional que acrediten con base en lo dispuesto en el Reglamento para la Prestación de los Servicios de Agua Potable, Alcantarillado, y Saneamiento del Municipio, que sean personas pensionadas, jubiladas, con discapacidad, viudas, que tengan 60 años o más, serán beneficiados con un subsidio del 50% de las tarifas por uso de los servicios que en esta sección se señalan, siempre y cuando; estén al corriente en sus pagos respecto de la cada que habitan y sean poseedores o dueños del inmueble de que se trate y residan en él. Tratándose de usuarios a los que el suministro de agua potable se administra bajo el régimen de servicio medido, gozarán de este beneficio siempre y cuando no excedan de 10 m3 su consumo mensual, además de acreditar los requisitos establecidos en el párrafo anterior. En todos los casos, el beneficio antes citado se aplicará a un solo inmueble. En los casos en que los usuarios acrediten el derecho a más de un beneficio, sólo se otorgará el de mayor cuantía. |
+A los usuarios de los servicios de uso Habitacional que acrediten con base en lo dispuesto en el Reglamento para la Prestación de los Servicios de Agua Potable, Alcantarillado, y Saneamiento del Municipio, que sean personas pensionadas, jubiladas, con discapacidad, viudas, que tengan 60 años o más, serán beneficiados con un subsidio del 50% de las tarifas por uso de los servicios que en esta sección se señalan, siempre y cuando; estén al corriente en sus pagos respecto de la cada que habitan y sean poseedores o dueños del inmueble de que se trate y residan en él.
+
+Tratándose de usuarios a los que el suministro de agua potable se administra bajo el régimen de servicio medido, gozarán de este beneficio siempre y cuando no excedan de 10 m3 su consumo mensual, además de acreditar los requisitos establecidos en el párrafo anterior.
+
+En todos los casos, el beneficio antes citado se aplicará a un solo inmueble.
+
+En los casos en que los usuarios acrediten el derecho a más de un beneficio, sólo se otorgará el de mayor cuantía.
 
 ###### Artículo 69.
 
-Por derechos de infraestructura de agua potable y saneamiento para la incorporación de nuevas urbanizaciones, conjuntos habitacionales, desarrollos industriales y comerciales, o por la conexión de predios ya urbanizados, que por primera vez demanden los servicios, pagarán por única vez, una contribución especial por cada litro por segundo demandado requerido por cada unidad de consumo, de acuerdo a las siguientes características: |
+Por derechos de infraestructura de agua potable y saneamiento para la incorporación de nuevas urbanizaciones, conjuntos habitacionales, desarrollos industriales y comerciales, o por la conexión de predios ya urbanizados, que por primera vez demanden los servicios, pagarán por única vez, una contribución especial por cada litro por segundo demandado requerido por cada unidad de consumo, de acuerdo a las siguientes características:
 
 1.Con un volumen máximo de consumo mensual autorizado de 17 m3, los predios que: |
 
@@ -1718,11 +1821,11 @@ Para el caso de los usuarios de uso distinto al Habitacional, en donde el agua p
 
 ###### Artículo 70.
 
-Cuando un usuario demande agua potable en mayor cantidad de la autorizada, deberá pagar el volumen de agua excedente a razón de la cuota que se determine por cada litro por segundo, además de sufragar el costo de las obras e instalaciones complementarias a que hubiere lugar. |
+Cuando un usuario demande agua potable en mayor cantidad de la autorizada, deberá pagar el volumen de agua excedente a razón de la cuota que se determine por cada litro por segundo, además de sufragar el costo de las obras e instalaciones complementarias a que hubiere lugar.
 
 ###### Artículo 71.
 
-Por la conexión o reposición de toma de agua potable y/o descarga de drenaje, los usuarios deberán pagar, además de la mano de obra y materiales necesarios para su instalación, las siguientes cuotas: |
+Por la conexión o reposición de toma de agua potable y/o descarga de drenaje, los usuarios deberán pagar, además de la mano de obra y materiales necesarios para su instalación, las siguientes cuotas:
 
 Toma de agua: 1.Toma de ½”: (Longitud 6 metros): 2.Toma de ¾” (Longitud 6 metros): 3.Medidor de ½”: 4.Medidor de ¾”. |
 
@@ -1732,7 +1835,7 @@ Las cuotas por conexión o reposición de tomas, descargas y medidores que rebas
 
 ###### Artículo 72.
 
-Las cuotas por los siguientes servicios serán: |
+Las cuotas por los siguientes servicios serán:
 
 I. Suspensión o reconexión de cualesquiera de los servicios: |
 
@@ -1752,7 +1855,7 @@ VII. Expedición de constancia de no adeudo: |
 
 ###### Artículo 73.
 
-Las personas físicas o jurídicas que pretendan realizar la matanza de cualquier clase de animales para consumo humano, ya sea dentro del rastro municipal o fuera de él, deberán obtener la autorización correspondiente y pagar anticipadamente los derechos, conforme a las siguientes: |
+Las personas físicas o jurídicas que pretendan realizar la matanza de cualquier clase de animales para consumo humano, ya sea dentro del rastro municipal o fuera de él, deberán obtener la autorización correspondiente y pagar anticipadamente los derechos, conforme a las siguientes:
 
 I. Por la autorización de matanza de ganado: |
 
@@ -1892,7 +1995,7 @@ Para los efectos de la aplicación de este capítulo, los horarios de labores al
 
 ###### Artículo 74.
 
-Las personas físicas que requieran los servicios del registro civil, en los términos de este capítulo, pagarán previamente los derechos correspondientes, conforme a la siguiente: |
+Las personas físicas que requieran los servicios del registro civil, en los términos de este capítulo, pagarán previamente los derechos correspondientes, conforme a la siguiente:
 
 I. En las oficinas, fuera del horario normal: |
 
@@ -1942,7 +2045,7 @@ Los registros normales o extemporáneos de nacimiento, serán gratuitos, así co
 
 ###### Artículo 75.
 
-Los derechos por este concepto se causarán y pagarán, previamente, conforme a la siguiente: |
+Los derechos por este concepto se causarán y pagarán, previamente, conforme a la siguiente:
 
 I. Certificación de firmas, por cada una: | \$53.30
 
@@ -2006,7 +2109,7 @@ DECIMO CUARTA DE LOS SERVICIOS DE CATASTRO |
 
 ###### Artículo 76.
 
-Las personas físicas o jurídicas que requieran de los servicios de la dirección o área de catastro que en este capítulo se enumeran, pagarán los derechos correspondientes conforme a las siguientes: |
+Las personas físicas o jurídicas que requieran de los servicios de la dirección o área de catastro que en este capítulo se enumeran, pagarán los derechos correspondientes conforme a las siguientes:
 
 I. Copia de planos: |
 
@@ -2024,7 +2127,7 @@ II. Certificaciones catastrales: |
 
 a. Certificado de inscripción de propiedad, por cada predio: | \$125.40
 
-b. Si además se solicita historial, se cobrará por los antecedentes adicionales: \$0.00 | \$59.57
+\| \$59.57
 
 b. Si además se solicita historial, se cobrará por los antecedentes adicionales: | \$0.00
 
@@ -2092,7 +2195,7 @@ e. Cuando los servicios se deriven de actos, contratos de operaciones celebradas
 
 ###### Artículo 77.
 
-Los otros servicios que provengan de la autoridad municipal, que no contravengan las disposiciones del Convenio de Coordinación Fiscal en materia de derechos, y que no estén previstos en este título, se cobrarán según la importancia del servicio que se preste, conforme a la siguiente: I. DEROGADO II. DEROGADO |
+Los otros servicios que provengan de la autoridad municipal, que no contravengan las disposiciones del Convenio de Coordinación Fiscal en materia de derechos, y que no estén previstos en este título, se cobrarán según la importancia del servicio que se preste, conforme a la siguiente:
 
 I. DEROGADO |
 
@@ -2166,11 +2269,11 @@ II. Uso de corrales para guardar animales que transiten en la vía pública sin 
 
 ###### Artículo 83.
 
-El importe de los productos de otros bienes muebles e inmuebles del municipio no especificado en el artículo anterior, será fijado en los contratos respectivos, previa aprobación por el ayuntamiento en los términos de los reglamentos municipales respectivos. |
+El importe de los productos de otros bienes muebles e inmuebles del municipio no especificado en el artículo anterior, será fijado en los contratos respectivos, previa aprobación por el ayuntamiento en los términos de los reglamentos municipales respectivos.
 
 ###### Artículo 84.
 
-La explotación de los basureros será objeto de concesión bajo contrato que suscriba el municipio, cumpliendo con los requisitos previstos en las disposiciones legales y reglamentarias aplicables. |
+La explotación de los basureros será objeto de concesión bajo contrato que suscriba el municipio, cumpliendo con los requisitos previstos en las disposiciones legales y reglamentarias aplicables.
 
 ##### SECCIÓN SEGUNDA · DE LOS CEMENTERIOS DE DOMINIO PRIVADO |
 
@@ -2196,7 +2299,7 @@ b. Las fosas para infantes, tendrán un mínimo de 1.20 metros de largo por 1met
 
 ###### Artículo 86.
 
-Los productos por concepto de formas impresas, calcomanías, credenciales y otros medios de identificación, se causarán y pagarán conforme a las tarifas señaladas a continuación: |
+Los productos por concepto de formas impresas, calcomanías, credenciales y otros medios de identificación, se causarán y pagarán conforme a las tarifas señaladas a continuación:
 
 I. Formas impresas: |
 
@@ -2258,7 +2361,7 @@ III. Las ediciones impresas por el municipio, se pagarán según el precio que e
 
 ###### Artículo 87.
 
-Además de los productos señalados en el artículo anterior, el municipio percibirá los ingresos provenientes de los siguientes conceptos: |
+Además de los productos señalados en el artículo anterior, el municipio percibirá los ingresos provenientes de los siguientes conceptos:
 
 I. Depósitos de vehículos, por día: |
 
@@ -2296,7 +2399,7 @@ XIII. Otros productos no especificados en este título. |
 
 ###### Artículo 88.
 
-El municipio percibirá, además, los productos provenientes de los siguientes conceptos: |
+El municipio percibirá, además, los productos provenientes de los siguientes conceptos:
 
 I. Rendimientos financieros; |
 
@@ -2314,7 +2417,7 @@ VI. Otros rendimientos financieros. |
 
 ###### Artículo 89.
 
-Los ingresos por concepto de aprovechamientos son los que el municipio percibe por: |
+Los ingresos por concepto de aprovechamientos son los que el municipio percibe por:
 
 I. Recargos; |
 
@@ -2332,15 +2435,15 @@ VI.Otros aprovechamientos no especificados. |
 
 ###### Artículo 90.
 
-La tasa de recargos por falta de pago oportuno de los créditos fiscales será del 1% mensual. |
+La tasa de recargos por falta de pago oportuno de los créditos fiscales será del 1% mensual.
 
 ###### Artículo 91.
 
-Cuando se concedan plazos para cubrir créditos fiscales derivados por la falta de pago de los derechos señalados en el presente título, la tasa de interés será el costo porcentual promedio (C.P.P.), del mes inmediato anterior, que determine el Banco de México. |
+Cuando se concedan plazos para cubrir créditos fiscales derivados por la falta de pago de los derechos señalados en el presente título, la tasa de interés será el costo porcentual promedio (C.P.P.), del mes inmediato anterior, que determine el Banco de México.
 
 ###### Artículo 92.
 
-Los gastos de ejecución y de embargo se cubrirán a la Hacienda Municipal, conjuntamente con el crédito fiscal, conforme a las siguientes bases: |
+Los gastos de ejecución y de embargo se cubrirán a la Hacienda Municipal, conjuntamente con el crédito fiscal, conforme a las siguientes bases:
 
 I. Por gastos de ejecución: |
 
@@ -2370,7 +2473,7 @@ Todos los gastos de ejecución serán a cargo del contribuyente, en ningún caso
 
 ###### Artículo 93.
 
-Las sanciones de orden administrativo, que, en uso de sus facultades, imponga la autoridad municipal, serán aplicadas con sujeción a lo dispuesto en el artículo 197 de la Ley de Hacienda Municipal del Estado de Jalisco, conforme a la siguiente: |
+Las sanciones de orden administrativo, que, en uso de sus facultades, imponga la autoridad municipal, serán aplicadas con sujeción a lo dispuesto en el artículo 197 de la Ley de Hacienda Municipal del Estado de Jalisco, conforme a la siguiente:
 
 I. Por violación a la ley en materia de registro civil, se cobrará conforme a las disposiciones de la Ley del Registro Civil del Estado de Jalisco. |
 
@@ -2730,11 +2833,13 @@ XI. Infracciones y sanciones por las violaciones al Reglamento de Protección y 
 
 ###### Artículo 94.
 
-A quienes adquieran bienes muebles o inmuebles, contraviniendo lo dispuesto en el artículo 301 de la Ley de Hacienda Municipal del Estado de Jalisco en vigor, se les sancionará con una multa, de: | DE 20 A 50 UMAS
+A quienes adquieran bienes muebles o inmuebles, contraviniendo lo dispuesto en el artículo 301 de la Ley de Hacienda Municipal del Estado de Jalisco en vigor, se les sancionará con una multa, de:
+
+DE 20 A 50 UMAS
 
 ###### Artículo 95.
 
-Por violaciones a la Ley de Gestión Integral de los Residuos del Estado de Jalisco, se aplicarán las siguientes sanciones: |
+Por violaciones a la Ley de Gestión Integral de los Residuos del Estado de Jalisco, se aplicarán las siguientes sanciones:
 
 a. Por realizar la clasificación manual de residuos en los rellenos sanitarios; | De 20 a 500 veces el valor diario de la Unidad de Medida y Actualización.
 
@@ -2812,7 +2917,9 @@ jj.Por sacar los residuos a la vía pública después del horario de recolecció
 
 ###### Artículo 96.
 
-Todas aquellas infracciones por violaciones a esta ley, demás leyes y ordenamientos municipales, que no se encuentren previstas en los artículos anteriores, serán sancionadas, según la gravedad de la infracción, con una multa, de: | De 5 a 10 veces el valor diario de la Unidad de Medida y Actualización
+Todas aquellas infracciones por violaciones a esta ley, demás leyes y ordenamientos municipales, que no se encuentren previstas en los artículos anteriores, serán sancionadas, según la gravedad de la infracción, con una multa, de:
+
+De 5 a 10 veces el valor diario de la Unidad de Medida y Actualización
 
 Con excepción de lo anterior, a las personas físicas y jurídicas que realicen la poda, tala o derribo de árboles, sin el permiso expedido por la autoridad municipal correspondiente y que no exhiba el recibo oficial de ingresos, por concepto de pago de los derechos señalados en el artículo 47 de esta ley, además de cubrir los derechos respectivos, por árbol: | \$9,291.05
 

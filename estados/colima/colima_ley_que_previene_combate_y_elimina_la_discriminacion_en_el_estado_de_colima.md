@@ -1254,7 +1254,25 @@ DECRETO No. 257 | Se reforma el artículo 3°; el párrafo primero del artículo
 
 DECRETO No. 272 | Se aprueba adicionar un segundo párrafo al artículo 15 de la Ley que Previene, Combate y Elimina la Discriminación en el Estado de Colima, | TRANSITORIO: ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima.
 
-DECRETO No. 504 | SE REFORMA LA FRACCIÓN XII DEL ARTÍCULO 17, DE LA LEY QUE PREVIENE, COMBATE Y ELIMINA LA DISCRIMINACIÓN EN EL ESTADO DE COLIMA, PARA QUEDAR EN LOS TÉRMINOS SIGUIENTES: Artículo 17.- Son conductas que discriminan a las personas en razón de su preferencia sexual, las siguientes: I - XI... XII. Obligar a un tratamiento médico o psiquiátrico, así como promover, impartir, aplicar o financiar cualquier tipo de tratamiento, terapia, servicio o práctica, con el objetivo de obstaculizar, restringir, impedir, menoscabar, anular o modificar la orientación sexual o identidad de género de una persona. XIII - XV... | PUBLICADO EN EL PERIÓDICO OFICIAL “EL ESTADO DE COLIMA”, EL 09 DE OCTUBRE DE 2021. TRANSITORIOS: PRIMERO.- El Presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial “El Estado de Colima”. SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
+DECRETO No. 504
+
+SE REFORMA LA FRACCIÓN XII DEL ARTÍCULO 17, DE LA LEY QUE PREVIENE, COMBATE Y ELIMINA LA DISCRIMINACIÓN EN EL ESTADO DE COLIMA, PARA QUEDAR EN LOS TÉRMINOS SIGUIENTES:
+
+Artículo 17.- Son conductas que discriminan a las personas en razón de su preferencia sexual, las siguientes:
+
+I - XI...
+
+XII. Obligar a un tratamiento médico o psiquiátrico, así como promover, impartir, aplicar o financiar cualquier tipo de tratamiento, terapia, servicio o práctica, con el objetivo de obstaculizar, restringir, impedir, menoscabar, anular o modificar la orientación sexual o identidad de género de una persona.
+
+XIII - XV...
+
+PUBLICADO EN EL PERIÓDICO OFICIAL “EL ESTADO DE COLIMA”, EL 09 DE OCTUBRE DE 2021.
+
+**TRANSITORIOS:**
+
+PRIMERO.- El Presente Decreto entrará en vigor al día siguiente a su publicación en el Periódico Oficial “El Estado de Colima”.
+
+SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 DECRETO No. 341 | ÚNICO. – Se reforma la fracción III y IV del artículo 35; así como se deroga la fracción V del mismo artículo de la Ley que Previene, Combate y Elimina la Discriminación en el Estado de Colima. | PUBLICADO EN EL PERIÓDICO OFICIAL “EL ESTADO DE COLIMA” NÚM. 53, 02 SEPTIEMBRE 2023
 

@@ -9,6 +9,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Xaloztoc, para el ejercicio fiscal 2026
@@ -91,7 +92,67 @@ t) Productos: Son las contraprestaciones por los servicios que preste el Municip
 
 u) Tesorería: La Tesorería del Municipio de Xaloztoc;
 
-v) Pendientes de Liquidación o PagoCuotas y Aportaciones de Seguridad Social0.00Aportaciones para Fondos de Vivienda0.00Cuotas para la Seguridad Social0.00Cuotas de Ahorro para el Retiro0.00Otras Cuotas y Aportaciones para la Seguridad Social0.00Accesorios de Cuotas y Aportaciones deSeguridad Social0.00Contribuciones de Mejoras0.00Contribuciones de Mejoras por Obras Públicas0.00Contribuciones de Mejoras No Comprendidas en la Ley deIngresos Vigente, Causadas en Ejercicios FiscalesAnteriores Pendientes de Liquidación o Pago0.00Derechos1,295,859.48Derechos por el Uso, Goce Aprovechamiento oExplotación de Bienes de Dominio Público0.00Derechos por Prestación de Servicios1,292,769.48Otros Derechos3,090.00Accesorios de Derechos0.00Derechos No Comprendidos en la Ley de IngresosVigente, Causados en Ejercicios Fiscales AnterioresPendientes de Liquidación o Pago0.00Productos75,125.11Productos75,125.11Productos No Comprendidos en la Ley de IngresosVigente, Causados en Ejercicios Fiscales AnterioresPendientes de Liquidación o Pago0.00Aprovechamientos7,915.55Aprovechamientos7,915.55Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley deIngresos Vigente, Causados en Ejercicios FiscalesAnteriores Pendientes de Liquidación o Pago0.00Ingresos por Venta de Bienes, Prestaciónde Servicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Serviciosde Instituciones Públicas de Seguridad Social0.00Ingresos por Venta de Bienes y Prestaciónde Serviciosde Empresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación de Serviciosde Entidades Paraestatales y Fideicomisos NoEmpresariales y No Financieros0.00Ingresos por Venta de Bienes y Prestación de Serviciosde Entidades Paraestatales Empresariales No Financierascon Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestaciónde Servicios0.00Pendientes de Liquidación o PagoCuotas y Aportaciones de Seguridad Social0.00Aportaciones para Fondos de Vivienda0.00Cuotas para la Seguridad Social0.00Cuotas de Ahorro para el Retiro0.00Otras Cuotas y Aportaciones para la Seguridad Social0.00Accesorios de Cuotas y Aportaciones deSeguridad Social0.00Contribuciones de Mejoras0.00Contribuciones de Mejoras por Obras Públicas0.00Contribuciones de Mejoras No Comprendidas en la Ley deIngresos Vigente, Causadas en Ejercicios FiscalesAnteriores Pendientes de Liquidación o Pago0.00Derechos1,295,859.48Derechos por el Uso, Goce Aprovechamiento oExplotación de Bienes de Dominio Público0.00Derechos por Prestación de Servicios1,292,769.48Otros Derechos3,090.00Accesorios de Derechos0.00Derechos No Comprendidos en la Ley de IngresosVigente, Causados en Ejercicios Fiscales AnterioresPendientes de Liquidación o Pago0.00Productos75,125.11Productos75,125.11Productos No Comprendidos en la Ley de IngresosVigente, Causados en Ejercicios Fiscales AnterioresPendientes de Liquidación o Pago0.00Aprovechamientos7,915.55Aprovechamientos7,915.55Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley deIngresos Vigente, Causados en Ejercicios FiscalesAnteriores Pendientes de Liquidación o Pago0.00Ingresos por Venta de Bienes, Prestaciónde Servicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Serviciosde Instituciones Públicas de Seguridad Social0.00Ingresos por Venta de Bienes y Prestaciónde Serviciosde Empresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación de Serviciosde Entidades Paraestatales y Fideicomisos NoEmpresariales y No Financieros0.00Ingresos por Venta de Bienes y Prestación de Serviciosde Entidades Paraestatales Empresariales No Financierascon Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestaciónde Servicios0.00Transferencias, Asignaciones, Subsidios y otras Ayudas: Recursos destinados en forma directa a los sectores públicos, privado y externo, organismos y empresas paraestatales y apoyos como parte de su política, económica y social, de acuerdo a las estrategias y prioridades de desarrollo para el sostenimiento y desempeño de sus actividades, e
+v) Transferencias, Asignaciones, Subsidios y otras Ayudas: Recursos destinados en forma directa a los sectores públicos, privado y externo, organismos y empresas paraestatales y apoyos como parte de su política, económica y social, de acuerdo a las estrategias y prioridades de desarrollo para el sostenimiento y desempeño de sus actividades, e
+
+Pendientes de Liquidación o Pago |
+
+Cuotas y Aportaciones de Seguridad Social | 0.00
+
+Aportaciones para Fondos de Vivienda | 0.00
+
+Cuotas para la Seguridad Social | 0.00
+
+Cuotas de Ahorro para el Retiro | 0.00
+
+Otras Cuotas y Aportaciones para la Seguridad Social | 0.00
+
+Accesorios de Cuotas y Aportaciones de Seguridad Social | 0.00
+
+Contribuciones de Mejoras | 0.00
+
+Contribuciones de Mejoras por Obras Públicas | 0.00
+
+Contribuciones de Mejoras No Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Derechos | 1,295,859.48
+
+Derechos por el Uso, Goce Aprovechamiento o Explotación de Bienes de Dominio Público | 0.00
+
+Derechos por Prestación de Servicios | 1,292,769.48
+
+Otros Derechos | 3,090.00
+
+Accesorios de Derechos | 0.00
+
+Derechos No Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Productos | 75,125.11
+
+Productos | 75,125.11
+
+Productos No Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Aprovechamientos | 7,915.55
+
+Aprovechamientos | 7,915.55
+
+Aprovechamientos Patrimoniales | 0.00
+
+Accesorios de Aprovechamientos | 0.00
+
+Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios | 0.00
 
 w) UMA: Deberá entenderse como “Unidad de Medida y Actualización”, que se utiliza como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes federales, de las entidades federativas y de la Ciudad de México, así como en las disposiciones jurídicas que emanen de dichas leyes.
 
@@ -127,7 +188,47 @@ Otros Impuestos | 0.00
 
 Impuestos no Comprendidos en la Ley de Ingresos Vigente Causados en Ejercicios Fiscales Anteriores | 0.00
 
-de Entidades Paraestatales Empresariales FinancierasMonetarias con Participación Estatal MayoritariaIngresos por Venta de Bienes y Prestación de Serviciosde Entidades Paraestatales Empresariales Financieras NoMonetarias con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Serviciosde Fideicomisos Financieros Públicos con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Serviciosde los Poderes Legislativo y Judicial, y de los ÓrganosAutónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios,Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones104,687,674.08Participaciones52,912,108.00Aportaciones48,949,106.00Convenios0.00Incentivos Derivados de Colaboración Fiscal2,826,460.08Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para laEstabilización y el Desarrollo0.00Ingresos Derivados de Financiamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00de Entidades Paraestatales Empresariales FinancierasMonetarias con Participación Estatal MayoritariaIngresos por Venta de Bienes y Prestación de Serviciosde Entidades Paraestatales Empresariales Financieras NoMonetarias con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Serviciosde Fideicomisos Financieros Públicos con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Serviciosde los Poderes Legislativo y Judicial, y de los ÓrganosAutónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios,Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones104,687,674.08Participaciones52,912,108.00Aportaciones48,949,106.00Convenios0.00Incentivos Derivados de Colaboración Fiscal2,826,460.08Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para laEstabilización y el Desarrollo0.00Ingresos Derivados de Financiamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00fiscales anteriores, pasivos circulantes y otras obligaciones, y
+fiscales anteriores, pasivos circulantes y otras obligaciones, y
+
+de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria |
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos | 0.00
+
+Otros Ingresos | 0.00
+
+Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | 104,687,674.08
+
+Participaciones | 52,912,108.00
+
+Aportaciones | 48,949,106.00
+
+Convenios | 0.00
+
+Incentivos Derivados de Colaboración Fiscal | 2,826,460.08
+
+Fondos Distintos de Aportaciones | 0.00
+
+Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones | 0.00
+
+Transferencias y Asignaciones | 0.00
+
+Subsidios y Subvenciones | 0.00
+
+Pensiones y Jubilaciones | 0.00
+
+Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | 0.00
+
+Ingresos Derivados de Financiamientos | 0.00
+
+Endeudamiento Interno | 0.00
+
+Endeudamiento Externo | 0.00
+
+Financiamiento Interno | 0.00
 
 II. En su caso, el remanente para programas o acciones de inversión pública productiva o para compensar la caída de ingresos de libre disposición de ejercicios subsecuentes.
 
@@ -1573,7 +1674,9 @@ TABLA 2024 | 39 | 001 | XALOZTOC | \$ 192.44 | \$ 144.33 | \$96.22 | \$48.11
 
 \| | 008 | COLONIA JOSÉ LÓPEZ PORTILLO | \$ 48.11 | \*\*\* | \*\*\* | \*\*\*
 
-COMERCIOS ESPECIALES (GASOLINERAS, GASERAS) ETCCOMERCIOS ESPECIALES (GASOLINERAS, GASERAS) ETCPREDIO CON CONSTRUCCIÓN
+PREDIO CON CONSTRUCCIÓN
+
+COMERCIOS ESPECIALES (GASOLINERAS, GASERAS) ETC
 
 CLAVE | MUNICIPIO | ESPECIA | L | | INDU | STRIAL |
 

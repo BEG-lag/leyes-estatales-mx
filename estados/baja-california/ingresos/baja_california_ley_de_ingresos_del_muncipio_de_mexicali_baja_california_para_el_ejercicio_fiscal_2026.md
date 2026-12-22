@@ -13,6 +13,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Muncipio de Mexicali, Baja California, para el Ejercicio Fiscal 2026
@@ -4747,19 +4748,19 @@ d).- Administrativo/Oficinas por m² de construcción............. 0.13 veces 0.
 
 e).- Giro mercantil tales como:
 
-bancos, casas de empeño y/o giros similares, por mde construcción................. 0.16 veces 0.18 veces
+bancos, casas de empeño y/o giros similares, por m² de construcción................. 0.16 veces 0.18 veces
 
-f).- Clínicas, hospitales, laboratorios y/o giros similares, por mde construcción................ 0.11 veces 0.12 veces
+f).- Clínicas, hospitales, laboratorios y/o giros similares, por m² de construcción................ 0.11 veces 0.12 veces
 
 g).- Estaciones de servicio, estaciones de carburación, estaciones de autoconsumo y/o giros similares, por giro.... 264.60 veces 396.90 veces
 
-h).- Estacionamientos por m de terreno................... 0.088 veces 0.10 veces
+h).- Estacionamientos por m² de terreno................... 0.088 veces 0.10 veces
 
 i).- Instalaciones: Estaciones y Sub-Estaciones eléctricas, torres y antenas de telefonía, carteleras y espectaculares, antenas de radio y/o giros similares, por giro.......... 198.45 veces 211.68 veces
 
 j).- Barda, fachada y
 
-remodelaciones por m de construcción:
+remodelaciones por m² de construcción:
 
 Casa-Habitación.............. 0.025 veces 0.037 veces Comercial.................... 0.063 veces 0.075 veces Mercantil.................... 0.11 veces 0.13 veces Industrial................... 0.13 veces 0.16 veces
 
@@ -4781,17 +4782,17 @@ II.- Giro de servicio como: estéticas, estacionamientos, autolavado, lavanderí
 
 oficinas administrativas, salas de
 
-entretenimiento, como salas cinematográficas, salas de teatro y demás giros similares por m:
+entretenimiento, como salas cinematográficas, salas de teatro y demás giros similares por m²:
 
-a).- Hasta 80 m.............................. 5.29 veces
+a).- Hasta 80 m² .............................. 5.29 veces
 
-b).- De 81 hasta 150 m........................ 10.58 veces
+b).- De 81 hasta 150 m² ........................ 10.58 veces
 
-c).- De 151 a 300 m........................... 19.84 veces d).- De 301 a 500 m........................... 31.74 veces
+c).- De 151 a 300 m² ........................... 19.84 veces d).- De 301 a 500 m² ........................... 31.74 veces
 
-e).- De 501 a 1,000 m......................... 52.92 veces
+e).- De 501 a 1,000 m² ......................... 52.92 veces
 
-f).- De 1,001 men adelante.................... 105.84 veces
+f).- De 1,001 m² en adelante.................... 105.84 veces
 
 III.- Giros de reunión pública como templos, salones religiosos y giros similares........... 10.58 veces
 
@@ -5089,7 +5090,7 @@ d).- Para vivienda nueva y ampliación mayor a
 
 total, por metro cuadrado................... 0.40 veces
 
-e).- Las viviendas particulares mayores a 60 m
+e).- Las viviendas particulares mayores a 60 m²
 
 que se inicien sin licencia de construcción, pagarán 50% por regularización adicional al
 
@@ -6121,7 +6122,7 @@ Por cada unidad............................... 4.70 veces
 
 Estarán exentos de revalidar los rótulos y adosados sobre pared no luminosos, en propiedad privada con superficie de hasta 3 m².
 
-Se condona el 100% del cobro del derecho establecido en está fracción a todos aquellos contribuyentes que adeuden el pago de derechos por la revalidación anual del permiso para anuncios de pared o adosados pintados no luminosos, que cuenten con un solo anuncio de hasta 3 m, construidos en propiedad privada, comprendidos desde el ejercicio fiscal de 2021 a 2025, siempre y cuando cubran los derechos correspondientes al ejercicio fiscal de 2026.
+Se condona el 100% del cobro del derecho establecido en está fracción a todos aquellos contribuyentes que adeuden el pago de derechos por la revalidación anual del permiso para anuncios de pared o adosados pintados no luminosos, que cuenten con un solo anuncio de hasta 3 m², construidos en propiedad privada, comprendidos desde el ejercicio fiscal de 2021 a 2025, siempre y cuando cubran los derechos correspondientes al ejercicio fiscal de 2026.
 
 Las instituciones educativas públicas, culturales, asociaciones civiles y religiosas dedicadas a la beneficencia pública, estarán exentas del pago de este derecho.
 
@@ -7263,7 +7264,7 @@ sólidos urbanos:
 
 d).- Para la construcción de comercios y/o servicios con una superficie de:
 
-1).- Hasta 150 m²........................... 20.76 veces 2).- Mayor a 151 m² y hasta 500 m².......... 36.63 veces 3).- Mayor a 501 m² y hasta 1,000 m²........ 52.80 veces 4).- Mayor a 1,001 m² y hasta 2,000 m² ..... 66.00 veces 5).- Mayor a 2,001 m...................... 95.70 veces
+1).- Hasta 150 m²........................... 20.76 veces 2).- Mayor a 151 m² y hasta 500 m².......... 36.63 veces 3).- Mayor a 501 m² y hasta 1,000 m²........ 52.80 veces 4).- Mayor a 1,001 m² y hasta 2,000 m² ..... 66.00 veces 5).- Mayor a 2,001 m² ...................... 95.70 veces
 
 e).- Para actividades comerciales y/o de servicios:
 
@@ -11553,11 +11554,11 @@ IV.- A solicitud de la Dirección de Administración Urbana o a petición del in
 
 a).- Dentro del límite de expansión del área urbana:
 
-1.- Hasta 400 m.......................... 200.00 veces
+1.- Hasta 400 m².......................... 200.00 veces
 
-2.- De 401 m2 hasta 15,000 m............. 400.00 veces
+2.- De 401 m2 hasta 15,000 m²............. 400.00 veces
 
-3.- Adicional, cada 1000 m............... 10.00 veces
+3.- Adicional, cada 1000 m²............... 10.00 veces
 
 b).- Fuera del límite de expansión del área urbana:
 
@@ -11571,11 +11572,11 @@ plantas, estaciones y subestaciones de energía hidrocarburos, manejo de residuo
 
 peligrosos y otros usos especiales:
 
-1.- Hasta 400 m.......................... 350.00 veces
+1.- Hasta 400 m².......................... 350.00 veces
 
-2.- De 401 m hasta 15,000 m............. 400.00 veces
+2.- De 401 m² hasta 15,000 m²............. 400.00 veces
 
-3.- Adicional, cada 1000 m............... 10.00 veces
+3.- Adicional, cada 1000 m²............... 10.00 veces
 
 d).- Fuera del límite de expansión urbana para
 
@@ -11589,7 +11590,7 @@ peligrosos y otros usos especiales.
 
 Por revisión adicional se cobrará el 50% del valor del trámite de acuerdo al inciso aplicable.
 
-V.- Por análisis de desarrollos urbanos habitacionales, comerciales, industriales, mixtos y equipamiento urbano, de 20,000 m o más, con validez de hasta dos revisiones:
+V.- Por análisis de desarrollos urbanos habitacionales, comerciales, industriales, mixtos y equipamiento urbano, de 20,000 m² o más, con validez de hasta dos revisiones:
 
 UNIDAD DE MEDIDA Y ACTUALIZACIÓN VIGENTE
 
@@ -11617,9 +11618,9 @@ emisión de dictamen; con validez de hasta dos revisiones:
 
 a).- Dentro del límite del área urbana:
 
-1.- Hasta 10,000 m........................ 150.00 veces
+1.- Hasta 10,000 m²........................ 150.00 veces
 
-2.- Adicional, cada 1,000 m............... 10.00 veces
+2.- Adicional, cada 1,000 m²............... 10.00 veces
 
 b).- Fuera del área urbana y dentro del limite del centro de población:
 

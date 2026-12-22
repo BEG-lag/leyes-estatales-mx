@@ -13,6 +13,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Aranceles de los Licenciados en Derecho, Arbitros, Depositarios, Intérpretes, Traductores y Peritos en Asuntos Jurídicos de cualquier Naturaleza para el Estado de Durango

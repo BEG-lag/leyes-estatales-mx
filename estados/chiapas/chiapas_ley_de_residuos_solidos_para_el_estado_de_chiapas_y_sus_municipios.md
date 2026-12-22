@@ -956,11 +956,11 @@ II. Prestadores de servicios de traslado o acarreo de Residuos: Personas física
 
 III. Comercializadores: Personas físicas o morales que se dedican a la compra directa al público, a los pepenadores, a las empresas generadoras, a los prestadores de servicios o a otros comercializadores: los materiales o productos descartados, susceptibles de reciclaje y que, en su caso, los someten a algún tipo de manejo y que los almacenan temporalmente para reunir la carga suficiente para su traslado a las empresas recicladoras, entre los cuales se distinguen los siguientes:
 
-a) Establecimientos de una superficie inferior o cercana a los 600 m, que manejan de 1 a 99 toneladas al mes de materiales reciclables y cuentan con un número de empleados igual o inferior a 20.
+a) Establecimientos de una superficie inferior o cercana a los 600 m², que manejan de 1 a 99 toneladas al mes de materiales reciclables y cuentan con un número de empleados igual o inferior a 20.
 
-b) Establecimientos con una superficie mayor a 600 m y hasta 2000 m, que manejan cantidades iguales o superiores a 100 y hasta 300 toneladas por mes de materiales reciclables y cuentan con más 20 empleados.
+b) Establecimientos con una superficie mayor a 600 m² y hasta 2000 m², que manejan cantidades iguales o superiores a 100 y hasta 300 toneladas por mes de materiales reciclables y cuentan con más 20 empleados.
 
-c) Establecimientos ubicados en parques industriales, con una superficie superior a 2000 m y que cuentan con 30 o más empleados.
+c) Establecimientos ubicados en parques industriales, con una superficie superior a 2000 m² y que cuentan con 30 o más empleados.
 
 IV. Empresas recicladoras: Personas físicas o morales que someten a algún tipo de trasformación a los materiales valorizables contenidos en productos descartados, así como, en los Residuos, para obtener materiales secundarios o reciclados que puedan ser utilizados como tales o destinados a un aprovechamiento como insumos en la generación de nuevos productos de consumo.
 

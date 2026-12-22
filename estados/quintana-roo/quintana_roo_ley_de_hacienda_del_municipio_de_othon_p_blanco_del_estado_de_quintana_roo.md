@@ -4,7 +4,7 @@ slug: quintana_roo_ley_de_hacienda_del_municipio_de_othon_p_blanco_del_estado_de
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2025-12-11'
-articles: 167
+articles: 169
 source: https://documentos.congresoqroo.gob.mx/leyes/L196-XVIII-20260110-L1820251211176-Ley-de-Hacienda-del-Mpio-de-OPB.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
@@ -13,6 +13,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Othón P. Blanco del Estado de Quintana Roo
@@ -1133,7 +1134,7 @@ a) De interés social:
 
 cuadrado:
 
-2\. Quedarán exentas cuando sea autoconstrucción o ampliación, previa verificación de la autoridad correspondiente; siempre y cuando la superficie total de construcción no exceda de 55 m de construcción;
+2\. Quedarán exentas cuando sea autoconstrucción o ampliación, previa verificación de la autoridad correspondiente; siempre y cuando la superficie total de construcción no exceda de 55 m² de construcción;
 
 b) De interés medio:
 
@@ -1177,7 +1178,7 @@ d) DEROGADO
 
 *Fracción derogada POE 11-12-2025*
 
-II. Cuando se trate de edificaciones destinadas a fines comerciales y/o de servicios, industriales o de cualquier otra índole distinta a la establecida en la fracción anterior, se pagará por m de construcción:
+II. Cuando se trate de edificaciones destinadas a fines comerciales y/o de servicios, industriales o de cualquier otra índole distinta a la establecida en la fracción anterior, se pagará por m² de construcción:
 
 a) Comercial y/o de servicios Zona Urbana: 0.38 UMA
 
@@ -1283,11 +1284,13 @@ Las licencias de demolición y para la realización de obras de infraestructura 
 
 I. Cuando se trate de demolición de casa habitación, cualquiera 0.27 UMA
 
-que sea su tipo por m: Fracción reformada POE 11-
+que sea su tipo por m²: Fracción reformada POE 11-
+
+12-2025
 
 II. Tratándose de demoliciones en construcciones determinadas 0.49 UMA
 
-a fines distintos a lo señalado en la fracción anterior, se cobrará Fracción reformada POE 11- 12-2025 por m:
+a fines distintos a lo señalado en la fracción anterior, se cobrará Fracción reformada POE 11- 12-2025 por m²:
 
 III. Para realizar obras, modificaciones o reparaciones en la vía 0.06 UMA
 
@@ -2085,7 +2088,11 @@ LXXIX. Otros giros: 0.4 UMA a 5.5 UMA
 
 Quedan exceptuados del pago del derecho que señala este artículo, así como de los trámites correspondientes a la expedición y entrega de la licencia de funcionamiento y del refrendo anual declarativo, las mesas de hospitalidad de las agencias de viajes que se encuentran dentro de los centros de hospedaje, que brindan servicios de acompañamiento y orientación al turista durante su estancia.
 
-*Párrafo adicionado POE 05-06-2024 Artículo 99. Los contribuyentes que no se hayan inscrito en el padrón municipal o que no hubieran solicitado la licencia correspondiente, en los plazos establecidos en los artículos 95, 96 y 97 de esta Ley, serán requeridos por la autoridad fiscal municipal, según lo dispuesto en el Código Fiscal Municipal.*
+*Párrafo adicionado POE 05-06-2024*
+
+###### Artículo 99.
+
+Los contribuyentes que no se hayan inscrito en el padrón municipal o que no hubieran solicitado la licencia correspondiente, en los plazos establecidos en los artículos 95, 96 y 97 de esta Ley, serán requeridos por la autoridad fiscal municipal, según lo dispuesto en el Código Fiscal Municipal.
 
 Simultáneamente al requerimiento, la autoridad impondrá la sanción que corresponda en los términos del Código Fiscal Municipal.
 
@@ -4135,7 +4142,7 @@ En la expedición de copias simples de datos personales (Acceso, Rectificación,
 
 *Párrafo adicionado POE 24-12-2021*
 
-En la expedición de copias certificadas, además del precio de la copia a que se refieren las fracciones I, II y III de este artículo, se realizará el pago a que se refiere la fracción III del Artículo 85 Capítulo V de la Ley de Hacienda del Municipio de Othón P. Blanco
+En la expedición de copias certificadas, además del precio de la copia a que se refieren las fracciones I, II y III de este artículo, se realizará el pago a que se refiere la fracción III del Artículo 85 Capítulo V de la Ley de Hacienda del Municipio de Othón P. Blanco del Estado de Quintana Roo.
 
 *Párrafo adicionado POE 24-12-2021*
 
@@ -4335,7 +4342,9 @@ Quedan exentos del pago de este derecho, respecto de la fracción II del artícu
 
 *Capítulo adicionado POE 17-12-2022*
 
-Artículo 142 SÉPTIES. Por los servicios que presta el Instituto Municipal de la Cultura Física y el Deporte, se pagarán los derechos de conformidad con la siguiente:
+###### Artículo 142 SÉPTIES.
+
+Por los servicios que presta el Instituto Municipal de la Cultura Física y el Deporte, se pagarán los derechos de conformidad con la siguiente:
 
 TARIFA
 
@@ -4605,9 +4614,9 @@ Diputado Presidente: Diputado Secretario:
 
 Lic. Emiliano Vladimir Ramos Hernández. Lic. Jesús Alberto Zetina Tejero. ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
-DECRETO 203 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 24 DE DICIEMBRE DE
+DECRETO 203 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 24 DE DICIEMBRE DE 2021.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 PRIMERO. El presente decreto, entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -4623,7 +4632,7 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Luis Fernando Chávez Zepeda. Lic. Kira Iris San.
 
-DECRETO 015 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 17 DE DICIEMBRE DE
+DECRETO 015 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 17 DE DICIEMBRE DE 2022.
 
 **TRANSITORIOS**
 

@@ -4,7 +4,7 @@ slug: veracruz_codigo_hacendario_para_el_municipio_de_coatzacoalcos_del_estado_d
 kind: codigo
 jurisdiction: Veracruz
 last_reform: '2022-12-29'
-articles: 490
+articles: 496
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CHCOATZACOALCOS29122022.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
@@ -13,6 +13,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 6
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Código Hacendario para el Municipio de Coatzacoalcos del Estado de Veracruz de Ignacio de la Llave
@@ -477,7 +478,11 @@ El aviso de cambio de domicilio fiscal se presentará a la Tesorería dentro de 
 
 En caso de cambio de nomenclatura o numeración oficial, la autoridad fiscal actualizará los datos correspondientes, sin que el contribuyente deba presentar el aviso de cambio de domicilio fiscal.
 
-#### CAPÍTULO II · DEL NACIMIENTO Y EXTINCIÓN DE LAS OBLIGACIONES Y DE LOS CRÉDITOS FISCALES Artículo 34.- La obligación fiscal nace cuando se realizan las situaciones jurídicas o de hecho, previstas en las leyes fiscales vigentes durante el lapso en que ocurran.
+#### CAPÍTULO II · DEL NACIMIENTO Y EXTINCIÓN DE LAS OBLIGACIONES Y DE LOS CRÉDITOS FISCALES
+
+###### Artículo 34.
+
+La obligación fiscal nace cuando se realizan las situaciones jurídicas o de hecho, previstas en las leyes fiscales vigentes durante el lapso en que ocurran.
 
 Las contribuciones se determinarán y liquidarán conforme a las disposiciones vigentes en el momento de su causación, pero le serán aplicables las normas sobre procedimiento que se expidan con posterioridad.
 
@@ -3137,7 +3142,7 @@ b) Refrendo 3
 
 CONCEPTO MONTO EN UMA
 
-a) Registro 0.26 por m
+a) Registro 0.26 por m²
 
 b) Refrendo 5
 
@@ -3145,7 +3150,7 @@ b) Refrendo 5
 
 CONCEPTO MONTO EN UMA
 
-a) Registro 0.26 por m
+a) Registro 0.26 por m²
 
 b) Refrendo 8
 
@@ -3153,9 +3158,9 @@ b) Refrendo 8
 
 CONCEPTO MONTO EN UMA
 
-a) Registro 0.30 por m
+a) Registro 0.30 por m²
 
-b) Refrendo 0.20 por m
+b) Refrendo 0.20 por m²
 
 Las unidades económicas que excedan los metros permitidos pagarán por metro adicional el proporcional de dividir el costo de registro o refrendo entre el número de metros tope que corresponda.
 
@@ -3199,9 +3204,9 @@ SUPERFICIE UMA POR METRO TARIFA ADICIONAL
 
 CUADRADO DIARIA UMA
 
-a) De 1 a 4 m 1 0.3
+a) De 1 a 4 m² 1 0.3
 
-b) De 4.01 m en adelante 1.5 1
+b) De 4.01 m² en adelante 1.5 1
 
 El monto que resulte será independiente al pago por el refrendo al Padrón Fiscal Municipal de Unidades Económicas de la cédula de funcionamiento y cual amparará únicamente el periodo autorizado.
 
@@ -3383,7 +3388,7 @@ XXXVI. Restaurante-bar. 1,438 287.60
 
 XXXVII. Restaurante de cadena regional, nacional o 600
 
-internacional
+1,000 internacional
 
 XXXVIII. Restaurante-bar con música en vivo que opere una 960
 
@@ -3485,11 +3490,11 @@ XV. Anexos para la venta de artículos por temporada de establecimientos comerci
 
 TARIFA ADICIONAL
 
-SUPERFICIE UMA POR M
+SUPERFICIE UMA POR M²
 
 DIARIA UMA
 
-a) 1. De 1 a 4 m 1.00 0.2
+a) 1. De 1 a 4 m² 1.00 0.2
 
 b) 2. De 4.01 m2 en adelante 1.50 0.5
 
@@ -3757,13 +3762,13 @@ b) De construcción para obra nueva, modificación, reconstrucción, ampliación
 
 1\. De uso residencial.
 
-2\. De uso medio.
+0.503 2. De uso medio.
 
-3\. De uso interés social.
+0.435 3. De uso interés social.
 
-4\. De uso popular.
+0.216 4. De uso popular.
 
-5\. De uso comercial.
+0.108 5. De uso comercial.
 
 0.764 6. De uso industrial.
 
@@ -3999,11 +4004,7 @@ k) Para realizar obras, modificaciones, reparaciones, introducir servicios provi
 
 l) Por el uso de suelo de un predio o inmueble permisibles por el Programa de Desarrollo Urbano y/o Ordenamiento Territorial vigente se causarán y pagarán, por metro cuadrado, conforme a los conceptos y tarifas siguientes:
 
-1\. Vivienda
-
-2\. Comercial
-
-3\. Industrial 0.720 4. De Servicio 0.540 m) Por cambio de Uso de Suelo Puntual, de densidad o intensidad de su aprovechamiento o por el cambio de altura máxima permitida causará los derechos normales más un 50% de los mismos.
+1\. Vivienda 0.180 2. Comercial 0.900 3. Industrial 0.720 4. De Servicio 0.540 m) Por cambio de Uso de Suelo Puntual, de densidad o intensidad de su aprovechamiento o por el cambio de altura máxima permitida causará los derechos normales más un 50% de los mismos.
 
 IV. Por deslinde de predios con fundamento en los títulos de propiedad, por metro cuadrado o fracción:
 
@@ -4117,9 +4118,11 @@ En el caso de que el servicio se preste en rebeldía del usuario, se notificará
 
 Los servicios de deslinde de predios tendrán como base la superficie del predio y se realizarán por peritos designados por el Ayuntamiento. Si practicado el deslinde resulta una diferencia en la superficie del predio, superior o inferior, sobre la que se utilizó como base para el pago de los derechos, se hará el ajuste correspondiente, procediendo al cobro o devolución, según el caso.
 
-#### CAPÍTULO IV
+#### CAPÍTULO IV · DE LOS DERECHOS POR LOS SERVICIOS DE AGUA POTABLE Y DRENAJE DEL MUNICIPIO
 
-DE LOS DERECHOS POR LOS SERVICIOS DE AGUA POTABLE Y DRENAJE DEL MUNICIPIO Artículo 212.- Es objeto de los derechos a que se refiere este Capítulo la prestación de los servicios de distribución de agua potable, así como de conexión a los sistemas de drenaje y de distribución, realizada directamente por el Ayuntamiento.
+###### Artículo 212.
+
+Es objeto de los derechos a que se refiere este Capítulo la prestación de los servicios de distribución de agua potable, así como de conexión a los sistemas de drenaje y de distribución, realizada directamente por el Ayuntamiento.
 
 ###### Artículo 213.
 
@@ -4273,7 +4276,11 @@ XVII. Constancias de no registro de reclutamiento, la cantidad de 3.78 UMA
 
 En los casos de trámites urgentes, se aumentará su costo en un cien por ciento más de la cuota autorizada.
 
-CAPÍTULO VI DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS Artículo 224.- Son objeto de estos derechos los servicios que se presten en el Rastro Municipal o en los lugares autorizados, relativos al sacrificio de animales para el consumo humano, así como por el uso de los espacios e instalaciones del Rastro Municipal.
+#### CAPÍTULO VI · DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS
+
+###### Artículo 224.
+
+Son objeto de estos derechos los servicios que se presten en el Rastro Municipal o en los lugares autorizados, relativos al sacrificio de animales para el consumo humano, así como por el uso de los espacios e instalaciones del Rastro Municipal.
 
 ###### Artículo 225.
 
@@ -4629,7 +4636,7 @@ XI. Celebración de matrimonios en oficina, sábado 22.93
 
 *ADICIONADA, G.O. 29 DE DICIEMBRE DE 2022*
 
-XII. Rectificación de actas
+XII. Rectificación de actas 1.50
 
 *ADICIONADA, G.O. 29 DE DICIEMBRE DE 2022*
 
@@ -5901,7 +5908,11 @@ VIII. Las demás que le indique el Presidente y las que se deriven de otros orde
 
 El registro de las operaciones y la preparación de informes financieros de las dependencias y entidades, deberá llevarse a cabo de acuerdo con los principios de contabilidad gubernamental, así como de las normas políticas y lineamientos que dicte el Congreso.
 
-SECCIÓN II DE LOS CATÁLOGOS DE CUENTAS Y DEL REGISTRO DE LAS OPERACIONES Artículo 359.- El Congreso, para efectos de la revisión de las cuentas públicas, emitirá los catálogos de cuentas a que se sujetarán las dependencias y entidades para el registro de sus operaciones financieras y presupuestales. Dichos catálogos estarán integrados por los siguientes grupos de cuentas:
+##### SECCIÓN II · DE LOS CATÁLOGOS DE CUENTAS Y DEL REGISTRO DE LAS OPERACIONES
+
+###### Artículo 359.
+
+El Congreso, para efectos de la revisión de las cuentas públicas, emitirá los catálogos de cuentas a que se sujetarán las dependencias y entidades para el registro de sus operaciones financieras y presupuestales. Dichos catálogos estarán integrados por los siguientes grupos de cuentas:
 
 I. Activo;
 
@@ -6463,7 +6474,11 @@ VI. Que el Ayuntamiento esté al corriente en el cumplimiento de sus obligacione
 
 Todo esto sin perjuicio de los requisitos que para tal efecto señale el Código Financiero para el Estado.
 
-CAPÍTULO VI DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO Artículo 423.- Es responsabilidad de la Tesorería la vigilancia del cumplimiento de las obligaciones asumidas por el Municipio al contratar operaciones de financiamiento, y de las entidades a que se refieren las fracciones II a IV del artículo 398 de este Código, en el caso de que el Municipio actúe como su garante.
+#### CAPÍTULO VI · DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO
+
+###### Artículo 423.
+
+Es responsabilidad de la Tesorería la vigilancia del cumplimiento de las obligaciones asumidas por el Municipio al contratar operaciones de financiamiento, y de las entidades a que se refieren las fracciones II a IV del artículo 398 de este Código, en el caso de que el Municipio actúe como su garante.
 
 Para tal efecto, las dependencias del Ayuntamiento y, en su caso, las entidades referidas, deberán proporcionar información a la Tesorería en la forma y términos que le sean requeridos.
 
@@ -6547,7 +6562,11 @@ Las operaciones de crédito autorizadas, sólo podrán modificarse con los mismo
 
 *REFORMADO, G.O, 25 DE JULIO DE 2008*
 
-DE LA AFECTACIÓN DE INGRESOS DERIVADOS DE LA COORDINACIÓN FISCAL Artículo 434.- Las participaciones que corresponden al Municipio son inembargables, no pueden afectarse para fines específicos, ni estar sujetas a retención, salvo para el pago de obligaciones derivadas o contraídas, con apego a las disposiciones legales, por el Municipio o sus entidades, que hayan requerido de afectación en garantía de dichas participaciones.
+DE LA AFECTACIÓN DE INGRESOS DERIVADOS DE LA COORDINACIÓN FISCAL
+
+###### Artículo 434.
+
+Las participaciones que corresponden al Municipio son inembargables, no pueden afectarse para fines específicos, ni estar sujetas a retención, salvo para el pago de obligaciones derivadas o contraídas, con apego a las disposiciones legales, por el Municipio o sus entidades, que hayan requerido de afectación en garantía de dichas participaciones.
 
 Las operaciones deberán estar debidamente inscritas en el registro de la Secretaría de Hacienda y Crédito Público, en el Registro Público de Deuda Municipal y en el Registro de Deuda Pública Estatal correspondiente, tratándose en este último de adeudos avalados por el Estado.
 
@@ -6973,7 +6992,7 @@ Dado en el Salón de Usos Múltiples (SUM), declarado recinto oficial en la ciud
 
 Por tanto en atención a lo dispuesto por los artículos 35, párrafo segundo y 49, fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/00956, de los diputados presidente y secretario de la Quincuagésima Novena Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los treinta y un días del mes de julio del año dos mil tres.
 
-A T E N T A M E N T E SUFRAGIO EFECTIVO. NO REELECCIÓN.
+ATENTAMENTE SUFRAGIO EFECTIVO. NO REELECCIÓN.
 
 LICENCIADO MIGUEL ALEMÁN VELAZCO GOBERNADOR DEL ESTADO RÚBRICA.
 

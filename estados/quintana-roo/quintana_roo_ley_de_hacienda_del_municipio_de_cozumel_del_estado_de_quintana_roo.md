@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Cozumel, del Estado de Quintana Roo
@@ -46,7 +47,7 @@ a) Derogado.
 
 *Inciso derogado POE 27-12-2019*
 
-b) M o m se entenderá como Metros Cuadrados de Superficie.
+b) M² o m² se entenderá como Metros Cuadrados de Superficie.
 
 c) % se entenderá como por ciento.
 
@@ -412,6 +413,8 @@ Cuando no se expidan boletos o comprobantes, la Tesorería fijará cuotas diaria
 
 *Párrafo reformado POE 27-12-2019*
 
+*Fracción reformada POE 30-11-2015*
+
 V. Jaripeos, Box, Lucha, Juegos 5%
 
 Deportivos, Kermeses o Verbenas:
@@ -473,6 +476,8 @@ lucrativos excepto cines:
 XII. Juegos electromecánicos que de 2.0 a 3.0 U.M.A.
 
 funcionen con Tarjetas, fichas y/o monedas, la cuota mensual por máquina:
+
+*Fracción reformada POE 27-12-2019*
 
 XIII. Videojuegos, la cuota mensual por de 2.0 a 3.0 U.M.A.
 
@@ -1894,6 +1899,8 @@ IV. Agencias de lotería: de 0.5 U.M.A. a 3.0 U.M.A.
 
 V. Agencias de viaje: de 3.0 U.M.A. a 12.0 U.M.A.
 
+*Fracción reformada POE 27-12-2019*
+
 VI. Agencias distribuidoras de refrescos: de 3.0 U.M.A. a 8.0 U.M.A.
 
 *Fracción reformada POE 27-12-2019*
@@ -1953,6 +1960,8 @@ XVI. Bodegas: de 1.1 U.M.A. a 5.5 U.M.A.
 XVII. Boneterías y lencerías: de 1.1 U.M.A. a 3.0 U.M.A.
 
 XVIII. Cabarets, cantinas, salones de de 12.0 U.M.A. a 28.0 U.M.A.
+
+*Fracción reformada POE 27-12-2019*
 
 baile y establecimientos similares:
 
@@ -2016,7 +2025,11 @@ b) Al menudeo: de 5.5 U.M.A. a 10.0 U.M.A.
 
 XXIX. Expendio de gasolina y aceite de 5.5 U.M.A. a 10.0 U.M.A.
 
+*Fracción reformada POE 27-12-2019*
+
 XXX. Fábricas de agua purificada o de 3.0 U.M.A. a 5.5 U.M.A.
+
+*Fracción reformada POE 27-12-2019*
 
 destilada no gaseosas:
 
@@ -2077,6 +2090,8 @@ XLI. Líneas transportistas foráneas: de 8.0 U.M.A. a 12.0 U.M.A.
 XLII. Loncherías y fondas: de 1.1 U.M.A. a 3.0 U.M.A.
 
 XLIII. Molinos y granos: de 1.1 U.M.A. a 3.0 U.M.A.
+
+*Fracción reformada POE 27-12-2019*
 
 XLIV. Muebles y equipos de oficina: de 5.5 U.M.A. a 10.0 U.M.A.
 
@@ -2306,7 +2321,11 @@ Por cabeza
 
 I. Ganado vacuno: 0.6 U.M.A.
 
+*Fracción reformada POE 27-12-2019*
+
 II. Ganado porcino: 0.4 U.M.A.
+
+*Fracción reformada POE 27-12-2019*
 
 III. Ganado lanar o cabrío: 0.2 U.M.A
 
@@ -2407,6 +2426,8 @@ TARIFA
 I. De vecindad: 3.0 U.M.A.
 
 II. De residencia: 3.0 U.M.A.
+
+*Fracción reformada POE 27-12-2019*
 
 III. De morada conyugal: 3.0 U.M.A
 
@@ -2559,6 +2580,8 @@ unidad, diariamente:
 IV. Modificación temporal a la concesión 1.0 U.M.A.
 
 del permiso de ruta, diariamente por unidad:
+
+*Fracción reformada POE 27-12-2019*
 
 ###### Artículo 118.
 
@@ -3208,7 +3231,7 @@ LÍNEA DE 73.8 59.4
 
 TRANSPORTE AÉREO U.M.A. U.M.A.
 
-LÍNEA DE
+LÍNEA DE 196.8
 
 103 TRANSPORTE
 
@@ -3910,6 +3933,8 @@ III. Por el registro a Prestadores de Servicios vinculados 15.0 U.M.A.
 
 con el Manejo, Producción y Venta de Animales
 
+*Fracción reformada POE 27-12-2019*
+
 Los derechos previstos en el presente artículo deberán ser pagados previamente a la expedición de la constancia de registro que corresponda.
 
 Los mismos derechos se causarán, por la expedición de la constancia de actualización de datos de los particulares registrados, cuando los datos del registro se modifiquen.
@@ -3964,7 +3989,11 @@ h) Plantas de Combustible: 300 U.M.A.
 
 II. Por la expedición del Visto Bueno de Protección Civil para Giro con Riesgo Ordinario: 5.0 U.M.A.
 
+*Fracción reformada POE 27-12-2019, 09-12-2026*
+
 III. Autorización del Programa Interno de Protección civil: 10.00 U.M.A.
+
+*Fracción reformada POE 27-12-2019*
 
 IV. Autorización del Programa de Prevención de Accidentes. 10.00 U.M.A.
 
@@ -4057,6 +4086,8 @@ II. Manejo Integral de residuos sólidos urbanos;
 III. Alumbrado público con tecnologías de bajo impacto ambiental y eficiencia energética;
 
 IV. Erradicación, control y remediación de tiraderos a cielo abierto;
+
+*Fracción reformada POE 09-12-2026*
 
 V. Saneamiento de los cuerpos de agua en su estado natural, así como por su manejo (potabilización, drenaje, alcantarillado, su tratamiento y disposición de aguas residuales);
 
@@ -4360,6 +4391,8 @@ puestos semifijos en la vía pública, pagarán diario:
 
 g) Otros no especificados, diario: de 0.8 a 5.0 U.M.A.
 
+*Fracción reformada POE 27-12-2019*
+
 #### CAPÍTULO IV · ARRENDAMIENTO, EXPLOTACIÓN O ENAJENACIÓN DE EMPRESAS MUNICIPALES
 
 ###### Artículo 143.
@@ -4504,9 +4537,9 @@ Diputado Presidente Diputado Secretario
 
 C. Mario Machuca Sánchez. Q.F.B. Filiberto Martínez Méndez.
 
-ARTÍCULO TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULO TRANSITORIOS DE DECRETOS DE REFORMA**
 
-DECRETO 358 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE NOVIEMBRE DE
+DECRETO 358 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE NOVIEMBRE DE 2015.
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -4520,7 +4553,7 @@ Lic. Susana Hurtado Vallejo. Lic. Suemy Graciela Fuentes Manrique.
 
 DECRETO 287 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 31 DE DICIEMBRE DE 2018.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -4540,7 +4573,7 @@ Lic. Emiliano Vladimir Ramos Hernández. Lic. Jesús Alberto Zetina Tejero.
 
 DECRETO 305 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 15 DE MARZO DE 2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -4550,7 +4583,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputada Presidenta: Diputada Secretaria:
 
-C. Eugenia Guadalupe Solís Salazar. Mtra. Adriana del Rosario Chan Canul. DECRETO 022 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 27 DE DICIEMBRE DE
+C. Eugenia Guadalupe Solís Salazar. Mtra. Adriana del Rosario Chan Canul. DECRETO 022 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 27 DE DICIEMBRE DE 2019.
 
 **TRANSITORIOS**
 
@@ -4606,7 +4639,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. C. Ricardo Velazco Rodríguez.
 
-DECRETO 283 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DIEMBRE DE
+DECRETO 283 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DIEMBRE DE 2026.
 
 **ARTÍCULOS TRANSITORIOS:**
 

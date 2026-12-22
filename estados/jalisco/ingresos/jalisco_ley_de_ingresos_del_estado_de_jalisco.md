@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Estado de Jalisco
@@ -18,7 +19,7 @@ audit_date: '2026-12-19'
 
 ###### Artículo 1°.
 
-Los ingresos que la Hacienda Pública del Estado percibirá durante el ejercicio fiscal 2026 por un monto total estimado de \$182,692'026,515.00 (Ciento ochenta y dos mil seiscientos noventa y dos millones, veintiséis mil quinientos quince pesos 00/100 M.N.), deberán ser los que se obtengan por los conceptos y en las cantidades estimadas que a continuación se enumeran por Clasificador por Rubros de Ingresos: TOTAL 182,692,026,515 IMPUESTOS 14,660,549,213 Impuesto Sobre los Ingresos 862,585,112 Impuesto sobre Loterías, Rifas, Sorteos, Juegos con Apuesta y Concursos de Toda Clase. 276,110,506 Impuesto sobre Enajenación y Distrib. de Boletos de Rifas y Sorteos. 77,305,120 Impuesto sobre Remuneraciones al Trabajo Personal no Subordinado. 406,191,323 Impuesto a los Ingresos de Redes y Plataformas del Servicio de Transporte Privado de Punto a Punto 102,978,163 Impuesto Sobre el Patrimonio 0 Impuestos Sobre la Producción, el Consumo y las Transacciones 1,372,809,135 Impuesto sobre Transmisiones Patrimoniales de Bienes Muebles. 21,566,878 Impuesto sobre la Adquisición de Vehículos Automotores Usados. 426,100,550 Impuesto sobre Hospedaje. 689,035,060 Impuesto a las Erogaciones en Juegos con Apuestas 236,106,647 Impuestos al Comercio Exterior 0 Impuesto Sobre Nóminas y Asimilables 12,314,751,164 Impuesto sobre Nóminas. 12,314,751,164 Impuestos Ecológicos 0 Impuesto a la Extracción de Materiales 0 Accesorios de Impuestos 110,391,879 Accesorios. 110,391,879 Otros Impuestos 0 Impuestos no comprendidos en las fracciones de la Ley de Ingresos causados en ejercicios fiscales anteriores pendientes de liquidación o pago 11,923 Impuesto sobre Negocios Jurídicos e Instrumentos Notariales (ejercicios anteriores) 11,923 CUOTAS Y APORTACIONES DE SEGURIDAD SOCIAL 0 Aportaciones para Fondos de Vivienda 0 Cuotas para la Seguridad Social 0 Cuotas de Ahorro para el Retiro 0 Otras Cuotas y Aportaciones para la Seguridad Social 0 Accesorios de Cuotas y Aportaciones de Seguridad Social 0 CONTRIBUCIONES DE MEJORAS 0 Contribución de Mejoras por Obras Públicas 0 Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago 0 DERECHOS 8,575,543,681 Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes de Dominio Público 0 Bienes de Dominio Público. 0 Derechos a los Hidrocarburos (Derogado) 0 Derechos por Prestación de Servicios 7,566,740,135 Registro Público de la Propiedad y de Comercio. 1,492,685,505 Archivo de Instrumentos Públicos y Archivo Histórico de Jalisco. 62,152,592 Autorizaciones para el Ejercicio Profesional y Notarial. 12,482,913 Servicios en los ramos de Movilidad, Tránsito, Transporte y su Registro. 5,898,790,784 Aportación Cruz Roja Mexicana 100,212,876 Hogar Cabañas 84,317,458 Certificaciones, Expediciones de Constancias y otros Servicios. 100,628,341 Otros Derechos 848,633,038 Servicios diversos. 48,633,038 Programa de Verificación vehicular 800,000,000 Accesorios de Derechos 160,170,508 Accesorios. 160,170,508 Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago 0 PRODUCTOS 999,905,487 Productos 999,905,487 Uso, Goce, Aprovech. o Explotación de Bienes de Dominio Privado 73,884,093 Rendimientos e Intereses de Capital e Inversiones del Estado. 915,668,405 Productos diversos 10,352,989 Productos de Capital (Derogado) 0 Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago 0 APROVECHAMIENTOS 1,900,464,718 Aprovechamientos 1,900,464,718 Diversos 914,272,501 Multas de Movialidad y Transporte 903,797,905 Aprovechamientos Patrimoniales 0 Accesorios de Aprovechamientos 82,394,312 Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago 0 INGRESOS POR VENTA DE BIENES, PRESTACION DE SERVICIOS Y OTROS INGRESOS 0 Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social 0 Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado 0 Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros 0 Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria 0 Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria 0 Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria 0 Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria 0 Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos 0 Otros Ingresos 0 PARTICIPACIONES, APORTACIONES, CONVENIOS, INCENTIVOS DERIVADOS DE LA COLABORACION FISCAL Y FONDOS DISTINTOS DE APORTACIONES 149,173,779,144 Participaciones 87,354,975,205 Fondo General de Participaciones. 69,687,995,205 Fondo de Fomento Municipal. 3,206,250,000 I.E.P.S. (Tabacos y Licores). 1,589,130,000 Fondo de Fiscalización y Recaudación (FOFIR) 3,188,200,000 100% de la Recaudación de ISR que se entera a la Federación 7,613,400,000 IEPS Gasolinas y Diesel 2,070,000,000 Fondo de Estabilización de los Ingresos de las Entidades Federativas (FEIEF) 0 Aportaciones 51,010,926,920 Fondo de Aportaciones para la Nómina Educativa (FONE). 27,056,570,323 Fondo de Aportaciones para los Servicios de Salud (FASSA). 6,628,509,954 Fondo de Infraestructura Social Estatal (FISE). 330,159,750 Fondo de Infraestructura Social Municipal (FISM). 2,393,604,344 Fondo de Aportaciones para el Fortalecimiento de los Municipios (FORTAMUN). 9,051,360,325 Fondo de Aportaciones Múltiples Asistencia Social ( DIF ). 937,916,618 Fondo de Aportaciones para la Educación Tecnológica (CONALEP). 401,661,363 Fondo de Aportaciones para la Educación de Adultos (INEA). 173,450,690 Fondo de Aportaciones para la Seguridad Pública de los Estados (FASP). 0 Fondo de Aportaciones para el Fortalecimiento de las Entidades Federativas (FAFEF). 4,037,693,553 Convenios 4,796,295,177 Colegio de Bachilleres del Estado de Jalisco (COBAEJ) 352,393,317 Colegio de Estudios Científicos y Tecnológicos del Estado de Jalisco (CECYTEJ) 322,814,109 Instituto de Formación para el Trabajo del Estado de Jalisco (IDEFT) 97,879,861 Apoyos Extraordinarios de Salud 3,615,190,237 Programas y Proyectos de Protección Contra Riesgos Sanitarios (COFEPRIS) 8,805,365 Universidad Tecnológica de Jalisco (UTJ) 57,960,344 Universidad Tecnológica de la Zona Metropolitana (UTZMG) 23,887,090 Universidad Polítecnica de la Zona Metropolitana (UPZMG) 16,946,899 Instituto Tecnológico José Mario Molina Pasquel y Herríquez (TecMM) 276,849,500 subsidios para organismos descentralizados estatales (telebachillerato comunitario TBC) 23,568,455 Incentivos Derivados de la Colaboración Fiscal 6,011,581,842 Tenencia o Uso de Vehículos (de años anteriores) 0 I.S.A.N. 1,832,986,975 Fondo de Compensación ISAN 287,541,774 Fondo de Compensación Repecos e Intermedios 80,254,046 Otros Incentivos Económicos 3,810,799,047 Fondos Distintos de Aportaciones 0 TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y SUBVENCIONES, Y PENSIONES Y JUBILACIONES 7,381,784,272 Transferencias y Asignaciones 7,381,784,272 Fondos Metropolitanos 0 Fideicomiso para la Infraestructura en los Estados (FIES) 0 Fondo para el Desarrollo Regional Sustentable de Estados y Municipios Mineros (Estatal) 0 Universidad de Guadalajara. 7,381,784,272 Apoyos Extraordinarios. 0 Transferencias al Resto del Sector Público (Derogado) 0 Subsidios y Subvenciones 0 Ayudas Sociales (Derogado) 0 Pensiones y Jubilaciones 0 Transferencias a Fideicomisos, Mandatos y Análogos (Derogado) 0 Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo 0 INGRESOS DERIVADO DE FINANCIAMIENTO - Endeudamiento Interno 0 Endeudamiento Externo 0 Financiamiento Interno 0 |
+Los ingresos que la Hacienda Pública del Estado percibirá durante el ejercicio fiscal 2026 por un monto total estimado de \$182,692'026,515.00 (Ciento ochenta y dos mil seiscientos noventa y dos millones, veintiséis mil quinientos quince pesos 00/100 M.N.), deberán ser los que se obtengan por los conceptos y en las cantidades estimadas que a continuación se enumeran por Clasificador por Rubros de Ingresos:
 
 TOTAL | 182,692,026,515
 
@@ -280,27 +281,27 @@ Financiamiento Interno | 0
 
 ###### Artículo 2°.
 
-Se faculta al Secretario de la Hacienda Pública para declarar la no causación de recargos. |
+Se faculta al Secretario de la Hacienda Pública para declarar la no causación de recargos.
 
 Para el caso de morosidad, los recargos se determinarán de acuerdo al Código Fiscal del Estado y a la presente Ley. |
 
 ###### Artículo 3°.
 
-Los pagos en efectivo de créditos fiscales cuyo importe comprenda fracciones de la unidad monetaria se ajustarán conforme lo señala el artículo 3 de la Ley Monetaria de los Estados Unidos Mexicanos. |
+Los pagos en efectivo de créditos fiscales cuyo importe comprenda fracciones de la unidad monetaria se ajustarán conforme lo señala el artículo 3 de la Ley Monetaria de los Estados Unidos Mexicanos.
 
 Los pagos cuya realización no impliquen entrega de efectivo se efectuarán por el monto exacto de la obligación fiscal. |
 
 ###### Artículo 4°.
 
-Las oficinas de recaudación fiscal podrán recibir de los contribuyentes el pago anticipado de las prestaciones fiscales correspondientes al ejercicio fiscal, sin perjuicio del cobro de las diferencias que correspondan, derivadas de cambios de bases y tasas. |
+Las oficinas de recaudación fiscal podrán recibir de los contribuyentes el pago anticipado de las prestaciones fiscales correspondientes al ejercicio fiscal, sin perjuicio del cobro de las diferencias que correspondan, derivadas de cambios de bases y tasas.
 
 ###### Artículo 5°.
 
-Para todo lo no previsto en la presente Ley, para su interpretación, se estará a lo dispuesto por la Ley de Hacienda del Estado y el Código Fiscal del Estado. |
+Para todo lo no previsto en la presente Ley, para su interpretación, se estará a lo dispuesto por la Ley de Hacienda del Estado y el Código Fiscal del Estado.
 
 ###### Artículo 6°.
 
-El Gobierno del Estado también percibirá ingresos por los impuestos, contribuciones de mejora, derechos, productos y aprovechamientos no comprendidos en las fracciones de la Ley de Ingresos causados en ejercicios fiscales anteriores pendientes de liquidación de pago. |
+El Gobierno del Estado también percibirá ingresos por los impuestos, contribuciones de mejora, derechos, productos y aprovechamientos no comprendidos en las fracciones de la Ley de Ingresos causados en ejercicios fiscales anteriores pendientes de liquidación de pago.
 
 ### TÍTULO SEGUNDO · Impuestos |
 
@@ -310,19 +311,19 @@ El Gobierno del Estado también percibirá ingresos por los impuestos, contribuc
 
 ###### Artículo 7°.
 
-Este impuesto se determinará aplicando la tasa del 6.0% a la base que se refiere la Ley de Hacienda del Estado de Jalisco. |
+Este impuesto se determinará aplicando la tasa del 6.0% a la base que se refiere la Ley de Hacienda del Estado de Jalisco.
 
 ##### SECCIÓN SEGUNDA · Del Impuesto Sobre Enajenación y Distribución de Boletos de Rifas y Sorteos. |
 
 ###### Artículo 8°.
 
-Este impuesto se determinará aplicando la tasa del 12% a la base que se refiere la Ley de Hacienda del Estado de Jalisco. |
+Este impuesto se determinará aplicando la tasa del 12% a la base que se refiere la Ley de Hacienda del Estado de Jalisco.
 
 ##### SECCIÓN TERCERA · Del Impuesto Sobre Remuneraciones al Trabajo Personal no Subordinado. |
 
 ###### Artículo 9°.
 
-Este impuesto se determinará aplicando la tasa del 5% a la base que se refiere la ley de Hacienda del Estado de Jalisco. |
+Este impuesto se determinará aplicando la tasa del 5% a la base que se refiere la ley de Hacienda del Estado de Jalisco.
 
 La misma tasa se aplicará a los ingresos que obtengan los administradores únicos, los miembros de consejo de administración, de vigilancia cualquier otro de naturaleza análoga, ya sea en forma habitual o eventual. |
 
@@ -330,7 +331,7 @@ La misma tasa se aplicará a los ingresos que obtengan los administradores únic
 
 ###### Artículo 9 Bis.
 
-Este Impuesto se determinará aplicando la tasa del 1.5% a la base, que se refiere la Ley de Hacienda del Estado de Jalisco. |
+Este Impuesto se determinará aplicando la tasa del 1.5% a la base, que se refiere la Ley de Hacienda del Estado de Jalisco.
 
 #### CAPÍTULO II · De los Impuestos Sobre la Producción, el Consumo y las Transacciones. |
 
@@ -338,7 +339,7 @@ Este Impuesto se determinará aplicando la tasa del 1.5% a la base, que se refie
 
 ###### Artículo 10.
 
-Este impuesto se causará y pagará de acuerdo con las siguientes tasas y tarifas, sobre el valor de cada operación: |
+Este impuesto se causará y pagará de acuerdo con las siguientes tasas y tarifas, sobre el valor de cada operación:
 
 I. La adjudicación: | 2.00% |
 
@@ -364,9 +365,7 @@ Si al aplicar las tasas anteriores resulta un impuesto inferior a \$121.00, se c
 
 ###### Artículo 11.
 
-Este impuesto se determinará sobre la base que establece la Ley de Hacienda del Estado, conforme a la siguiente tarifa: |
-
-Límite inferior Límite superior Cuota fija Tasa para aplicarse sobre el excedente del límite inferior \$ 0.01 \$35,000.00 \$0.00 2.00% \$35,000.01 \$56,906.21 \$700.00 4.50% \$56,906.22 \$97,210.17 \$1,685.78 6.90% \$97,210.18 \$160,918.28 \$4,466.75 7.00% \$160,918.29 En adelante \$8,926.32 7.10% |
+Este impuesto se determinará sobre la base que establece la Ley de Hacienda del Estado, conforme a la siguiente tarifa:
 
 Límite inferior | Límite superior | Cuota fija | Tasa para aplicarse sobre el excedente del límite inferior
 
@@ -384,7 +383,7 @@ Límite inferior | Límite superior | Cuota fija | Tasa para aplicarse sobre el 
 
 ###### Artículo 12.
 
-Este impuesto se determinará aplicando la tasa del 5.0% a la base que se refiere la Ley de Hacienda del Estado de Jalisco. |
+Este impuesto se determinará aplicando la tasa del 5.0% a la base que se refiere la Ley de Hacienda del Estado de Jalisco.
 
 En relación a este impuesto, los municipios podrán constituir fideicomisos o suscribir convenios de colaboración con la Secretaría de la Hacienda Pública o el Servicio Estatal Tributario de Jalisco, a fin de recibir ingresos derivados de este impuesto conforme a los términos, lineamientos y condiciones que se establezcan en el mismo. |
 
@@ -394,7 +393,7 @@ En relación a este impuesto, los municipios podrán constituir fideicomisos o s
 
 ###### Artículo 13.
 
-La tarifa aplicable a este impuesto será la que resulte de multiplicar la tasa del 3.0% a la base que se refiere la Ley de Hacienda del Estado de Jalisco. |
+La tarifa aplicable a este impuesto será la que resulte de multiplicar la tasa del 3.0% a la base que se refiere la Ley de Hacienda del Estado de Jalisco.
 
 #### CAPÍTULO IV · Del Impuesto sobre Erogaciones de Juegos con Apuestas |
 
@@ -402,7 +401,7 @@ La tarifa aplicable a este impuesto será la que resulte de multiplicar la tasa 
 
 ###### Artículo 13 Bis.
 
-La tarifa aplicable a este impuesto será la que resulte de multiplicar la tasa del 10% a la base que se refiere la Ley de Hacienda del Estado de Jalisco. |
+La tarifa aplicable a este impuesto será la que resulte de multiplicar la tasa del 10% a la base que se refiere la Ley de Hacienda del Estado de Jalisco.
 
 #### CAPÍTULO V · De Otros Impuestos |
 
@@ -410,13 +409,13 @@ La tarifa aplicable a este impuesto será la que resulte de multiplicar la tasa 
 
 ###### Artículo 14.
 
-La hacienda pública estatal percibirá los impuestos extraordinarios o de emergencia establecidos o que se establezcan por las leyes fiscales durante el ejercicio fiscal 2026, en la cuantía y sobre las fuentes impositivas que se determinen, y conforme al procedimiento que se señale para su recaudación, previa aprobación del Congreso del Estado. |
+La hacienda pública estatal percibirá los impuestos extraordinarios o de emergencia establecidos o que se establezcan por las leyes fiscales durante el ejercicio fiscal 2026, en la cuantía y sobre las fuentes impositivas que se determinen, y conforme al procedimiento que se señale para su recaudación, previa aprobación del Congreso del Estado.
 
 #### CAPÍTULO VI · De los Accesorios Generados por Adeudos de Impuestos. |
 
 ###### Artículo 15.
 
-Los adeudos a las contribuciones señaladas en este Título, que conforme a las disposiciones fiscales generan el cobro de actualizaciones, recargos, multas, gastos de ejecución e indemnizaciones por cheques devueltos, serán clasificados contablemente como accesorios de los ingresos a que correspondan. |
+Los adeudos a las contribuciones señaladas en este Título, que conforme a las disposiciones fiscales generan el cobro de actualizaciones, recargos, multas, gastos de ejecución e indemnizaciones por cheques devueltos, serán clasificados contablemente como accesorios de los ingresos a que correspondan.
 
 ### TÍTULO TERCERO · Derechos |
 
@@ -426,7 +425,7 @@ Los adeudos a las contribuciones señaladas en este Título, que conforme a las 
 
 ###### Artículo 16.
 
-Por los servicios que presten las oficinas del Registro Público de la Propiedad y de Comercio, se causarán los derechos que se establecen en este capítulo, aplicando las tarifas correspondientes: |
+Por los servicios que presten las oficinas del Registro Público de la Propiedad y de Comercio, se causarán los derechos que se establecen en este capítulo, aplicando las tarifas correspondientes:
 
 I. Por el registro de actos, contratos, inmatriculación de construcciones, títulos o resoluciones judiciales, así como aquellos en los que se transmita la propiedad de inmuebles, excedencias determinadas en diligencias de apeo y deslinde, incluidos fideicomisos o hipotecas, por cada uno, no obstante, se encuentren en un solo documento, escritura, acta o póliza mercantil: |
 
@@ -610,7 +609,7 @@ El pago por la expedición de certificados con entrega a domicilio, se hará agr
 
 ###### Artículo 17.
 
-En los casos de permuta de inmuebles o de derechos reales, los derechos de registro se causarán conforme al inciso a) de la fracción I del artículo 16 de esta Ley, sobre el valor de cada uno de los inmuebles o derechos reales permutados. |
+En los casos de permuta de inmuebles o de derechos reales, los derechos de registro se causarán conforme al inciso a) de la fracción I del artículo 16 de esta Ley, sobre el valor de cada uno de los inmuebles o derechos reales permutados.
 
 Por la inscripción o reinscripción de providencias precautorias, embargos y aseguramientos, sobre el monto total de lo reclamado o, en su defecto, sobre el valor catastral del inmueble sujeto a embargo, se cobrará el 0.50% sin que exceda de \$250,000.00. |
 
@@ -618,21 +617,21 @@ Si al aplicar las tasas anteriores, resulta un derecho inferior a \$595.00, se c
 
 ###### Artículo 18.
 
-En la constitución del Régimen de Condominio sobre Inmuebles, conforme al Código Civil del Estado de Jalisco, la base para calcular el derecho a que se refiere el inciso a) de la fracción I del artículo 16 de esta Ley, para pago de los derechos de registro sobre cada bien, área o unidad privativa, pisos, departamentos, viviendas o locales, será el valor total del Condominio. |
+En la constitución del Régimen de Condominio sobre Inmuebles, conforme al Código Civil del Estado de Jalisco, la base para calcular el derecho a que se refiere el inciso a) de la fracción I del artículo 16 de esta Ley, para pago de los derechos de registro sobre cada bien, área o unidad privativa, pisos, departamentos, viviendas o locales, será el valor total del Condominio.
 
 ###### Artículo 19.
 
-Cuando en una misma escritura o documento privado se consignen varios actos o contratos, además del principal, tales como reconocimiento de adeudo, sustitución de deudor, garantía prendaria o cualquier otro que, en alguna forma limite la propiedad, por su inscripción, se pagarán los derechos que causen cada uno de ellos. |
+Cuando en una misma escritura o documento privado se consignen varios actos o contratos, además del principal, tales como reconocimiento de adeudo, sustitución de deudor, garantía prendaria o cualquier otro que, en alguna forma limite la propiedad, por su inscripción, se pagarán los derechos que causen cada uno de ellos.
 
 ###### Artículo 20.
 
-Cuando un contrato o acto jurídico deba inscribirse en dos o más oficinas del Registro Público de la Propiedad y de Comercio, se podrá pagar indistintamente en cualquiera de las oficinas de recaudación fiscal la totalidad de los derechos. |
+Cuando un contrato o acto jurídico deba inscribirse en dos o más oficinas del Registro Público de la Propiedad y de Comercio, se podrá pagar indistintamente en cualquiera de las oficinas de recaudación fiscal la totalidad de los derechos.
 
 ##### SECCIÓN SEGUNDA · Del Archivo de Instrumentos Públicos y del Archivo Histórico de Jalisco. |
 
 ###### Artículo 21.
 
-Los servicios de anotación, expedición de testimonios, certificaciones, búsqueda de documentos y cualquier otro que de acuerdo a las leyes respectivas deba realizar el Archivo de Instrumentos Públicos, o los servicios que preste el Archivo Histórico de Jalisco, se causarán derechos conforme a la siguiente tarifa: |
+Los servicios de anotación, expedición de testimonios, certificaciones, búsqueda de documentos y cualquier otro que de acuerdo a las leyes respectivas deba realizar el Archivo de Instrumentos Públicos, o los servicios que preste el Archivo Histórico de Jalisco, se causarán derechos conforme a la siguiente tarifa:
 
 I. Archivo de Instrumentos Públicos: |
 
@@ -676,7 +675,7 @@ Tratándose del derecho comprendido en el inciso c) de la fracción I, la esposa
 
 ###### Artículo 22.
 
-Por los servicios prestados por la Secretaría General de Gobierno que a continuación se indican, se causarán los derechos de acuerdo a la siguiente tarifa: |
+Por los servicios prestados por la Secretaría General de Gobierno que a continuación se indican, se causarán los derechos de acuerdo a la siguiente tarifa:
 
 I. Expedición de patente de aspirante para el ejercicio del notariado | \$336.00 |
 
@@ -724,7 +723,7 @@ XI. Registro de nueva carrera en institución de educación: | \$2,442.00 |
 
 ###### Artículo 23.
 
-Por los servicios que preste la Secretaría de Transporte, la Secretaria de Seguridad, la Secretaría de la Hacienda Pública y, en su caso, el Servicio Estatal Tributario de Jalisco, se causarán derechos de acuerdo con la tarifa correspondiente: |
+Por los servicios que preste la Secretaría de Transporte, la Secretaria de Seguridad, la Secretaría de la Hacienda Pública y, en su caso, el Servicio Estatal Tributario de Jalisco, se causarán derechos de acuerdo con la tarifa correspondiente:
 
 I. Por la dotación y canje de placas, incluyendo tarjeta de circulación y calcomanía, se pagarán las siguientes tarifas: |
 
@@ -1098,8 +1097,6 @@ b). Prueba antidoping a los operadores de autobuses en las instalaciones de la a
 
 XXXVI. Los servicios de grúa en sus modos de arrastre, arrastre y salvamento, serán conforme a las tarifas siguientes: |
 
-TIPO DE VEHÍCULO (SEGÚN SCT) DESCRIPCIÓN DEL VEHÍCULO TARIFA POR SERVICIO DE TRASLADO LOCAL (POR CADA SERVICIO) DENTRO DE LA Z.M.G. SIN CARGA ADICIONAL VUELTA DE GRÚA O SERVICIO SENCILLO (MÁS EL TEIMPO DE ESPERA O SERVICIOS ADICIONALES) DOLLY O PATÍN (SOLO PARA VEHÍCULO TIPO "A") TIEMPO DE ESPERA EN EL LUGAR Y/O CUSTODIA A SOLICITUD DE LA AUTORIDAD (POR HORA O FRACCIÓN) EN EL LUGAR DE LOS HECHOS MANIOBRAS POR HORA SOBRE /CAMINO (POR HORA O FRACCIÓN Y POR CADA GRÚA UTILIZADA) MANIOBRAS POR HORA FUERA DEL /CAMINO (POR HORA O FRACCIÓN Y POR CADA GRÚA UTILIZADA) COSTO POR KM. FUERA DE LA Z.M. A Automovil, pick-up, moto de más de 126 c.c. \$1,083.00 \$541.00 \$726.00 \$541.00 \$2,202.00 \$3,304.00 \$42.00 B Camionetas hasta de 4,000 kilogramos con doble rodado o rodado sencillo, incluye vehículos blindados hasta tipo "B" \$2,011.00 \$1,006.00 No aplica \$1,006.00 \$2,318.00 \$3,477.00 \$46.00 C Camión de 4,001 kg hasta 8,000 kg de capacidad o Midibús, camión rabón 1 eje trasero \$2,458.00 \$1,230.00 No aplica \$1,230.00 \$2,550.00 \$3,824.00 \$64.00 D Camiones de más de 8,000 kg de capacidad Autobuses urbanos y foraneos, tractocamión y tortón con 2 ejes trasero o más, incluye cajas de trailer y remolques (por cada uno) \$3,296.00 \$1,648.00 No aplica \$1,648.00 \$3,245.00 \$4,868.00 \$75.00 Precios considerados para el traslado desde el lugar de origen del accidente, descompostura y/o detención hasta el destino y/o el depósito, fuera de zona autorizada en lo futuro se deberá agregar a la tarifa por traslado 25% adicional por Servicio Nocturno y Día Festivo. Vehículos con carga se cobra doble servicio. |
-
 TIPO DE VEHÍCULO (SEGÚN SCT) | DESCRIPCIÓN DEL VEHÍCULO | TARIFA POR SERVICIO DE TRASLADO LOCAL (POR CADA SERVICIO) DENTRO DE LA Z.M.G. SIN CARGA ADICIONAL | VUELTA DE GRÚA O SERVICIO SENCILLO (MÁS EL TEIMPO DE ESPERA O SERVICIOS ADICIONALES) | DOLLY O PATÍN (SOLO PARA VEHÍCULO TIPO "A") | TIEMPO DE ESPERA EN EL LUGAR Y/O CUSTODIA A SOLICITUD DE LA AUTORIDAD (POR HORA O FRACCIÓN) EN EL LUGAR DE LOS HECHOS | MANIOBRAS POR HORA SOBRE /CAMINO (POR HORA O FRACCIÓN Y POR CADA GRÚA UTILIZADA) | MANIOBRAS POR HORA FUERA DEL /CAMINO (POR HORA O FRACCIÓN Y POR CADA GRÚA UTILIZADA) | COSTO POR KM. FUERA DE LA Z.M.
 
 A | Automovil, pick-up, moto de más de 126 c.c. | \$1,083.00 | \$541.00 | \$726.00 | \$541.00 | \$2,202.00 | \$3,304.00 | \$42.00
@@ -1126,11 +1123,11 @@ XXXVIII. Por los servicios que preste la Secretaría de Transporte respecto a la
 
 ###### Artículo 24.
 
-Se cancelará la tarjeta de circulación con que se haya dotado al vehículo automotor y eléctrico, cuando exista cambio de propietario, domicilio, número de motor, color, o por cualquier otra circunstancia que implique reposición de dicha tarjeta. |
+Se cancelará la tarjeta de circulación con que se haya dotado al vehículo automotor y eléctrico, cuando exista cambio de propietario, domicilio, número de motor, color, o por cualquier otra circunstancia que implique reposición de dicha tarjeta.
 
 ###### Artículo 25.
 
-Por los servicios de guarda y custodia de vehículos, mercancía u objetos varios, en los depósitos administrados por la Secretaría de Administración, como una función de derecho público, se estarán a lo siguiente: |
+Por los servicios de guarda y custodia de vehículos, mercancía u objetos varios, en los depósitos administrados por la Secretaría de Administración, como una función de derecho público, se estarán a lo siguiente:
 
 I. Por día que transcurra se causarán las siguientes tarifas: |
 
@@ -1190,7 +1187,7 @@ De las Certificaciones, Expediciones de Constancias y Servicios. |
 
 ###### Artículo 26.
 
-Las certificaciones en sus diversas formas, la expedición de constancias y otros servicios que realicen las autoridades judiciales o administrativas, causarán el pago de derechos que se consigna en la siguiente tarifa: |
+Las certificaciones en sus diversas formas, la expedición de constancias y otros servicios que realicen las autoridades judiciales o administrativas, causarán el pago de derechos que se consigna en la siguiente tarifa:
 
 I. Certificaciones en escrituras y documentos privados: | \$50.00 |
 
@@ -1468,19 +1465,19 @@ A petición del interesado los documentos de apostilla y legalización se entreg
 
 XII. Por los servicios prestados por la Secretaría de Cultura en materia de Patrimonio Cultural del Estado de Jalisco: |
 
-c) Dictamen técnico de autorización emitido por la Secretaría de Cultura, donde se califique la propuesta o proyecto: | \$8,000.00 |
+a) Dictamen técnico de autorización emitido por la Secretaría de Cultura, donde se califique la propuesta o proyecto: | \$8,000.00 |
 
 XIII. Por los servicios que preste la Secretaría de Medio Ambiente y Desarrollo Territorial, relativo a constancias: |
 
-b) Constancia de no sanción administrativa ante la Procuraduría Estatal de Protección al Ambiente de Jalisco. | \$92.00 |
+a) Constancia de no sanción administrativa ante la Procuraduría Estatal de Protección al Ambiente de Jalisco. | \$92.00 |
 
 ###### Artículo 27.
 
-En los casos en que las autoridades fiscales del Estado, requieran que se efectúe la inscripción de embargos, expedición de certificados de libertad de gravamen o cualquier otro servicio necesario para la correcta instauración del procedimiento administrativo de ejecución o de cualquier acto de fiscalización, los servicios se prestarán al momento de la solicitud, y los derechos correspondientes serán pagados cuando concluyan los procedimientos iniciados por la autoridad fiscal y la propia autoridad ordene al contribuyente deudor el pago de los gastos que se hubieren originado o, en su caso, cuando la autoridad tenga el pago en cantidad líquida, por cualquiera de las formas permitidas por las leyes. |
+En los casos en que las autoridades fiscales del Estado, requieran que se efectúe la inscripción de embargos, expedición de certificados de libertad de gravamen o cualquier otro servicio necesario para la correcta instauración del procedimiento administrativo de ejecución o de cualquier acto de fiscalización, los servicios se prestarán al momento de la solicitud, y los derechos correspondientes serán pagados cuando concluyan los procedimientos iniciados por la autoridad fiscal y la propia autoridad ordene al contribuyente deudor el pago de los gastos que se hubieren originado o, en su caso, cuando la autoridad tenga el pago en cantidad líquida, por cualquiera de las formas permitidas por las leyes.
 
 ###### Artículo 28.
 
-Se encuentran exentos del pago de derechos: |
+Se encuentran exentos del pago de derechos:
 
 I. Las certificaciones o copias certificadas, cuando se expidan: |
 
@@ -1516,7 +1513,7 @@ IV. Los servicios a que se refiere la fracción I inciso h) del artículo 21, cu
 
 ###### Artículo 29.
 
-Por otros servicios diversos, se causarán derechos de conformidad con los siguientes supuestos y tarifas: |
+Por otros servicios diversos, se causarán derechos de conformidad con los siguientes supuestos y tarifas:
 
 I. Servicio telefónico rural: |
 
@@ -1616,15 +1613,15 @@ d) Evaluación de opinión favorable para los jefes de operación y seguridad: |
 
 5\. Servicios de profesionalización en Seguridad Pública: |
 
-f) Curso de Formación Inicial para aspirante a policía de proximidad: | \$46,200.00 |
+a) Curso de Formación Inicial para aspirante a policía de proximidad: | \$46,200.00 |
 
-g) Curso de Formación Equivalente para policía de proximidad: | \$27,000.00 |
+b) Curso de Formación Equivalente para policía de proximidad: | \$27,000.00 |
 
-h) Aplicación de evaluaciones de las competencias básicas de la Función Policial (Seguridad Pública): | \$1,100.00 |
+c) Aplicación de evaluaciones de las competencias básicas de la Función Policial (Seguridad Pública): | \$1,100.00 |
 
-i) Curso de Formación Inicial para aspirante a Policía Custodio Penitenciario: | \$35,200.00 |
+d) Curso de Formación Inicial para aspirante a Policía Custodio Penitenciario: | \$35,200.00 |
 
-j) Aplicación de evaluaciones de las competencias básicas de la Función Policial (Sistema Penitenciario): | \$1,100.00 |
+e) Aplicación de evaluaciones de las competencias básicas de la Función Policial (Sistema Penitenciario): | \$1,100.00 |
 
 XIII. Por otros servicios en materia de Riesgos Sanitarios, otorgados por conducto de la Comisión para la Protección contra Riesgos Sanitarios de Jalisco: |
 
@@ -1666,7 +1663,7 @@ Se exceptúa de pago a las solicitudes de opinión técnica promovidas por las a
 
 ###### Artículo 30.
 
-Por el servicio de la evaluación de impacto ambiental a que se refiere la Ley Estatal del Equilibrio Ecológico y Protección al Ambiente y su Reglamento en materia de Impacto Ambiental, Explotación de Bancos en Material Geológico, Yacimientos Pétreos y de Prevención y Control de la Contaminación a la Atmósfera generada por fuentes Fijas en el Estado, se pagarán los derechos de evaluación del estudio de impacto ambiental conforme a las siguientes cuotas: |
+Por el servicio de la evaluación de impacto ambiental a que se refiere la Ley Estatal del Equilibrio Ecológico y Protección al Ambiente y su Reglamento en materia de Impacto Ambiental, Explotación de Bancos en Material Geológico, Yacimientos Pétreos y de Prevención y Control de la Contaminación a la Atmósfera generada por fuentes Fijas en el Estado, se pagarán los derechos de evaluación del estudio de impacto ambiental conforme a las siguientes cuotas:
 
 I. Informe preventivo de impacto ambiental: | \$12,682.00 |
 
@@ -1700,7 +1697,7 @@ Los promoventes que acrediten contar con certificación vigente dentro del Progr
 
 ###### Artículo 30 Bis.
 
-Por la evaluación o renovación de las siguientes acreditaciones emitidas por la Secretaría de Medio Ambiente y Desarrollo Territorial, conforme a los Reglamentos y Acuerdos vigentes publicados en el periódico oficial "El Estado de Jalisco": |
+Por la evaluación o renovación de las siguientes acreditaciones emitidas por la Secretaría de Medio Ambiente y Desarrollo Territorial, conforme a los Reglamentos y Acuerdos vigentes publicados en el periódico oficial "El Estado de Jalisco":
 
 I. Auditor del Programa de Cumplimiento Ambiental Voluntario |
 
@@ -1718,11 +1715,9 @@ b) Re-certificación: | \$500.00 |
 
 ###### Artículo 31.
 
-Por el servicio de recepción y evaluación del informe anual a que se refiere el artículo 47 del Reglamento de la Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente en materia de Impacto Ambiental, Explotación de Bancos en Material Geológico, Yacimientos Pétreos y de Prevención y Control de la Contaminación a la Atmósfera generada por Fuentes Fijas en el Estado de Jalisco y/o como el determinado en el artículo 42 fracción VI de la Ley de Gestión Integral del Estado de Jalisco, así como en el artículo 12 del Reglamento de la Ley General de Cambio Climático, se pagará el derecho de prevención y control de la contaminación, conforme a las siguientes cuotas: |
+Por el servicio de recepción y evaluación del informe anual a que se refiere el artículo 47 del Reglamento de la Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente en materia de Impacto Ambiental, Explotación de Bancos en Material Geológico, Yacimientos Pétreos y de Prevención y Control de la Contaminación a la Atmósfera generada por Fuentes Fijas en el Estado de Jalisco y/o como el determinado en el artículo 42 fracción VI de la Ley de Gestión Integral del Estado de Jalisco, así como en el artículo 12 del Reglamento de la Ley General de Cambio Climático, se pagará el derecho de prevención y control de la contaminación, conforme a las siguientes cuotas:
 
 I. Por el servicio de recepción y evaluación de la solicitud de Registro como Gran Generador de Residuos de Manejo Especial, de acuerdo a lo determinado en la Ley General para la Prevención y Gestión Integral de los Residuos, Capítulo I, Artículo 5, Fracción XII, así como en el artículo 42 fracción I de la Ley de Gestión Integral del Estado de Jalisco |
-
-COSTO DIGITAL COSTO FISICO \$500 \$2,000 |
 
 COSTO DIGITAL | COSTO FISICO
 
@@ -1730,15 +1725,11 @@ COSTO DIGITAL | COSTO FISICO
 
 II. Por el servicio de recepción y evaluación de la solicitud de Licencia Ambiental Única en Materia Atmosférica, de acuerdo a lo determinado en los artículos 44 y 45 del Reglamento de la Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente en materia de Impacto Ambiental, Explotación de Bancos de Material Geológico, Yacimientos Pétreos y de Prevención y Control de la Contaminación a la Atmósfera generada por Fuentes Fijas en el Estado de Jalisco, así como en el artículo 12 del reglamento de la Ley General de Cambio Climático. |
 
-COSTO DIGITAL COSTO FISICO \$500 \$2,000 |
-
 COSTO DIGITAL | COSTO FISICO
 
 \$500 | \$2,000
 
 III. Por el servicio de recepción y evaluación del informe anual a que se refiere el artículo 47 del Reglamento de la Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente en materia de Impacto Ambiental, Explotación de Bancos de Material Geológico, Yacimientos Pétreos y de Prevención y Control de la Contaminación a la Atmósfera generada por Fuentes Fijas en el Estado de Jalisco y/o como el determinado en el artículo 42 fracción VI de la Ley de Gestión Integral del Estado de Jalisco, así como en el artículo 12 del reglamento de la Ley General de Cambio Climático, se pagará el derecho de prevención y control de la contaminación, conforme a las siguientes cuotas: |
-
-PERIODO COSTO Enero-Junio \$500.00 Julio-Septiembre \$4,000.00 |
 
 PERIODO | COSTO
 
@@ -1752,13 +1743,13 @@ En caso de presentar el informe fuera del periodo comprendido del 01 de enero al
 
 ###### Artículo 31 Bis.
 
-Por la emisión de constancias de Registros de Generadores referidos en el artículo 42 Fracción I de la Ley de Gestión Integral de los Residuos del Estado de Jalisco, así como de Licencia Ambiental Única referidas en el artículo 73 de la Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente: | \$321.00 |
+Por la emisión de constancias de Registros de Generadores referidos en el artículo 42 Fracción I de la Ley de Gestión Integral de los Residuos del Estado de Jalisco, así como de Licencia Ambiental Única referidas en el artículo 73 de la Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente:
+
+\$321.00
 
 ###### Artículo 32.
 
-Por el servicio de la evaluación de la viabilidad de las solicitudes de autorización de las siguientes actividades en materia de manejo integral de residuos de manejo especial previstas en la Ley de Gestión Integral de los Residuos del Estado de Jalisco, se pagarán las siguientes cuotas: |
-
-Etapa de Manejo de Residuos de Manejo Especial Vigencia de la Autorización: 1 año Vigencia de la Autorización: 3 año Vigencia de la Autorización: 5 año Importe de pago por nueva autorización o renovación de autorización Concepto Importe de pago por modificación de autorización concepto Importe de pago por nueva autorización o renovación de autorización Concepto Importe de pago por modificación de autorización concepto Importe de pago por nueva autorización o renovación de autorización Concepto Importe de pago por modificación de autorización concepto I. Acopio y/o Almacenamiento: \$380.00 \$190.00 \$1,142.00 \$571.00 \$1,904.00 16181 \$952.00 16206 II Co-procesamiento: \$380.00 \$190.00 \$1,142.00 \$571.00 \$1,904.00 16183 \$952.00 16208 III. Reciclaje: \$380.00 \$190.00 \$1,142.00 \$571.00 \$1,904.00 16184 \$952.00 16209 IV. Reutilización: \$380.00 \$190.00 \$1,142.00 \$571.00 \$1,904.00 16185 \$952.00 16210 V. Transferencia: \$380.00 \$190.00 \$1,142.00 \$571.00 \$1,904.00 \$952.00 VI. Tratamiento: \$380.00 \$190.00 \$1,142.00 \$571.00 \$1,904.00 16106 \$952.00 |
+Por el servicio de la evaluación de la viabilidad de las solicitudes de autorización de las siguientes actividades en materia de manejo integral de residuos de manejo especial previstas en la Ley de Gestión Integral de los Residuos del Estado de Jalisco, se pagarán las siguientes cuotas:
 
 Etapa de Manejo de Residuos de Manejo Especial | Vigencia de la Autorización: 1 año | Vigencia de la Autorización: 3 año | Vigencia de la Autorización: 5 año
 
@@ -1778,8 +1769,6 @@ VI. Tratamiento: | \$380.00 | | \$190.00 | | \$1,142.00 | | \$571.00 | | \$1,904
 
 Para las solicitudes de autorización en materia de la etapa de manejo de residuos de manejo especial denominada disposición final se estará a las siguientes cuotas de conformidad con la temporalidad de la vigencia de la autorización solicitada: |
 
-Vigencia de la autorización Etapa de Manejo de Residuos de Manejo Especial Cantidad de residuos recibidos (Toneladas por día) 1 año 3 año 5 años Monto de pago para nueva autorización o renovación de autorización Concepto Pago por modificación de autorización Concepto Monto de pago para nueva autorización o renovación de autorización Concepto Pago por modificación de autorización Concepto Monto de pago para nueva autorización o renovación de autorización Concepto Pago por modificación de autorización Concepto VII. Disposición final 100 o más toneladas \$64,015 16063 \$32,007 \$192,046 16169 \$96,023 \$320,074 16107 \$160,037 VII. Disposición final De 50 a menos de 100 toneladas \$35,892 16163 \$17,946 \$107,677 16170 \$53,839 \$179,463 16176 \$89,731 VII. Disposición final 10 a menos de 50 toneladas \$21,832 16164 \$10,916 \$64,089 16171 \$32,045 \$109,157 16177 \$54,579 VII. Disposición final Menos de 10 toneladas \$8,156 16064 \$4,078 \$24,467 \$12,234 \$40,777 \$20,388 |
-
 Vigencia de la autorización
 
 Etapa de Manejo de Residuos de Manejo Especial | Cantidad de residuos recibidos (Toneladas por día) | 1 año | 3 año | 5 años
@@ -1796,8 +1785,6 @@ VII. Disposición final | Menos de 10 toneladas | \$8,156 | 16064 | \$4,078 | | 
 
 Por el servicio de la evaluación de la viabilidad de las solicitudes de autorización de las siguientes actividades en materia de Recolección y Transporte de residuos de manejo especial previstas en la Ley de Gestión Integral de los Residuos del Estado de Jalisco, se pagará el servicio de la evaluación de la viabilidad de las solicitudes de autorización, conforme a las siguientes cuotas: |
 
-Pago de evaluación de la viabilidad para etapa de manejo recolección y transporte de residuos de manejo especial Etapa de Manejo Vigencia de la Autorización: 1 año Vigencia de la Autorización: 3 año Vigencia de la Autorización: 5 año Importe de pago por nueva autorización o renovación de autorización Concepto Importe de pago por modificación de autorización concepto Importe de pago por nueva autorización o renovación de autorización Concepto Importe de pago por modificación de autorización concepto Importe de pago por nueva autorización o renovación de autorización Concepto Importe de pago por modificación de autorización concepto VIII. Recolección y transporte \$652.00 \$326.00 \$1,956.00 \$978.00 \$3,260.00 16179 \$1,630.00 16204 |
-
 Pago de evaluación de la viabilidad para etapa de manejo recolección y transporte de residuos de manejo especial |
 
 Etapa de Manejo | Vigencia de la Autorización: 1 año | Vigencia de la Autorización: 3 año | Vigencia de la Autorización: 5 año |
@@ -1808,13 +1795,9 @@ VIII. Recolección y transporte | \$652.00 | | \$326.00 | | \$1,956.00 | | \$978
 
 El concepto de pago Recolección y transporte concepto (16179) para la etapa de manejo de Recolección y transporte amparará el servicio de la evaluación de la viabilidad de las solicitudes de autorización en materia de recolección y transporte de residuos de manejo especial e incluye una unidad vehicular. Por cada unidad vehicular adicional cuya autorización se solicite, independientemente de sí se trata de solicitud inicial de autorización, renovaciones de autorización o mediante solicitud de adición de unidad al parque vehicular amparado por una autorización vigente preexistente se deberá cubrir únicamente el importe establecido en la Fracción IX, (no será aplicable el importe relativo al pago por modificación de autorización siempre que las promociones de los solicitantes versen únicamente sobre la solicitud de adición de unidades vehiculares a solicitudes de autorización o a autorizaciones vigentes en materia de recolección y transporte de residuos). En el supuesto de solicitar alguna modificación de las condiciones de operación deberá cubrirse el pago por modificación de autorización en los términos del presente artículo. |
 
-Etapa de Manejo de Residuos de Manejo Especial Monto de pago por cada unidad vehicular adicional Concepto IX. Recolección y transporte: Por cada unidad vehicular adicional para nuevas autorizaciones, renovaciones de autorización o solicitud de adición de unidad a parque vehicular de autorizaciones vigentes preexistentes \$569.00 16267 |
-
 Etapa de Manejo de Residuos de Manejo Especial | Monto de pago por cada unidad vehicular adicional | Concepto |
 
 IX. Recolección y transporte: Por cada unidad vehicular adicional para nuevas autorizaciones, renovaciones de autorización o solicitud de adición de unidad a parque vehicular de autorizaciones vigentes preexistentes | \$569.00 | 16267
-
-Pago de evaluación de la viabilidad por el periodo de un año para traslado o transportación de residuos de manejo especial incorporados a plan de manejo de residuos de manejo especial en términos del artículo 60 de la Ley de Gestión Integral de los Residuos del Estado de Jalisco. Etapa de Manejo de Residuos de Manejo Especial Monto de pago para nueva autorización o renovación de autorización de unidad vehicular Concepto X. Traslado y/o transportación: Por cada unidad vehicular, incorporados a un plan de manejo de residuos de manejo especial registrado. \$569.00 16180 |
 
 Pago de evaluación de la viabilidad por el periodo de un año para traslado o transportación de residuos de manejo especial incorporados a plan de manejo de residuos de manejo especial en términos del artículo 60 de la Ley de Gestión Integral de los Residuos del Estado de Jalisco.
 
@@ -1848,7 +1831,7 @@ Así mismo se establece que en los casos de las autorizaciones en materia de rec
 
 ###### Artículo 33.
 
-Por la prestación de los servicios de verificación vehicular obligatoria se pagarán los siguientes derechos: |
+Por la prestación de los servicios de verificación vehicular obligatoria se pagarán los siguientes derechos:
 
 I. Por la expedición del certificado que haga constar el cumplimiento de la verificación de emisiones contaminantes a la atmósfera de cada vehículo, conforme a la periodicidad y el calendario que se publique en el Programa de Verificación Vehicular del Estado de Jalisco o por la expedición de la constancia técnica de rechazo por no obtener resultados de verificación aprobatorios: | \$500.00 |
 
@@ -1864,11 +1847,11 @@ IV. En caso de haber pagado el derecho a que se refiere la fracción I del prese
 
 ###### Artículo 34.
 
-Los ingresos que se reciban por el pago de los derechos previstos en el artículo anterior, se destinarán al Fondo Estatal de Protección al Ambiente, en los términos que establece el Decreto número 27260/LXII/19, del Congreso del Estado publicado en el Periódico Oficial “El Estado de Jalisco” el día 09 nueve de abril de 2019 dos mil diecinueve, por el cual se establecen las bases del Programa de Verificación Vehicular del Estado de Jalisco; así como las sanciones a su incumplimiento previstas en la normatividad en la materia. |
+Los ingresos que se reciban por el pago de los derechos previstos en el artículo anterior, se destinarán al Fondo Estatal de Protección al Ambiente, en los términos que establece el Decreto número 27260/LXII/19, del Congreso del Estado publicado en el Periódico Oficial “El Estado de Jalisco” el día 09 nueve de abril de 2019 dos mil diecinueve, por el cual se establecen las bases del Programa de Verificación Vehicular del Estado de Jalisco; así como las sanciones a su incumplimiento previstas en la normatividad en la materia.
 
 ###### Artículo 35.
 
-Derechos que, no estando señalados en esta Ley, se establezcan de manera especial, previa aprobación del Congreso del Estado, a través de la iniciativa correspondiente. |
+Derechos que, no estando señalados en esta Ley, se establezcan de manera especial, previa aprobación del Congreso del Estado, a través de la iniciativa correspondiente.
 
 #### CAPÍTULO III · De los Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes de Dominio Público. |
 
@@ -1876,17 +1859,33 @@ Derechos que, no estando señalados en esta Ley, se establezcan de manera especi
 
 ###### Artículo 36.
 
-Las personas físicas o jurídicas que usen, gocen, aprovechen o exploten toda clase de bienes propiedad del Gobierno del Estado de dominio público pagarán a éste los derechos que se fijen los contratos respectivos, previo acuerdo del ejecutivo y en los términos de las disposiciones legales respectivas que les sean aplicables. |
+Las personas físicas o jurídicas que usen, gocen,
+
+aprovechen o exploten toda clase de bienes propiedad del Gobierno
+
+del Estado de dominio público pagarán a éste los derechos que se
+
+fijen los contratos respectivos, previo acuerdo del ejecutivo y en los
+
+términos de las disposiciones legales respectivas que les sean
+
+aplicables.
 
 ###### Artículo 37.
 
-Los ingresos que se perciban por concepto de concesión o arrendamiento de espacios culturales y por la prestación de servicios anexos, serán de conformidad con la Ley de Fomento a la Cultura y su reglamento. |
+Los ingresos que se perciban por concepto de concesión
+
+o arrendamiento de espacios culturales y por la prestación de servicios
+
+anexos, serán de conformidad con la Ley de Fomento a la Cultura y su
+
+reglamento.
 
 #### CAPÍTULO IV · De los Accesorios |
 
 ###### Artículo 38.
 
-Los adeudos a las contribuciones señaladas en este Título, que conforme a las disposiciones fiscales generan el cobro de actualizaciones, recargos, multas, gastos de ejecución e indemnizaciones por cheques devueltos, serán clasificados contablemente como accesorios de los ingresos a que correspondan. |
+Los adeudos a las contribuciones señaladas en este Título, que conforme a las disposiciones fiscales generan el cobro de actualizaciones, recargos, multas, gastos de ejecución e indemnizaciones por cheques devueltos, serán clasificados contablemente como accesorios de los ingresos a que correspondan.
 
 ### TITULO CUARTO · Productos |
 
@@ -1896,13 +1895,13 @@ Los adeudos a las contribuciones señaladas en este Título, que conforme a las 
 
 ###### Artículo 39.
 
-Las personas físicas o jurídicas que usen, gocen, aprovechen o exploten toda clase de bienes propiedad del gobierno del estado de dominio privado pagarán a éste los productos que se fijen los contratos respectivos, previo acuerdo del Ejecutivo y en los términos de las disposiciones legales respectivas que les sean aplicables. |
+Las personas físicas o jurídicas que usen, gocen, aprovechen o exploten toda clase de bienes propiedad del gobierno del estado de dominio privado pagarán a éste los productos que se fijen los contratos respectivos, previo acuerdo del Ejecutivo y en los términos de las disposiciones legales respectivas que les sean aplicables.
 
 ##### SECCIÓN SEGUNDA · De los Productos Diversos. |
 
 ###### Artículo 40.
 
-La hacienda estatal, de acuerdo con lo establecido en la Ley de Hacienda del Estado de Jalisco, puede percibir los productos derivados de: |
+La hacienda estatal, de acuerdo con lo establecido en la Ley de Hacienda del Estado de Jalisco, puede percibir los productos derivados de:
 
 I. La venta de códigos, leyes o reglamentos, en folletos por cada uno: |
 
@@ -1940,7 +1939,7 @@ Toda constancia tendrá una vigencia de tres meses para su descarga después de 
 
 2.5 Más de 551 páginas: | \$550.00 |
 
-d) Publicaciones: |
+b) Publicaciones: |
 
 1\. Balances, estados financieros y demás publicaciones especiales, por cada página: | \$1,400.00 |
 
@@ -2080,8 +2079,6 @@ Autoriza el uso de bicicletas mecánicas sin costo adicional durante el primer p
 
 Autoriza el uso de bicicletas eléctricas y patines eléctricos sujeto a un cargo adicional por tiempo de utilización. |
 
-Modalidad Suscripción Anual Tiempo de Transporte Primer periodo de Tiempo Segundo Periodo de Tiempo Duración Costo Duración Costo Bicicleta mecánica 0 a 30 minutos Sin costo Por cada minuto subsecuente a partir de minuto 30:01 \$1.00 Bicicleta eléctrica 0 a 15 minutos Sin costo Por cada minuto subsecuente a partir de minuto 15:01 \$2.00 Patines eléctricos 0 a 10 minutos \$10.00 Por cada minuto subsecuente a partir de minuto 10:01 \$2.00 |
-
 Modalidad Suscripción Anual
 
 Tiempo de Transporte | Primer periodo de Tiempo | Segundo Periodo de Tiempo
@@ -2114,8 +2111,6 @@ Autoriza el uso de bicicletas mecánicas sin costo adicional durante el primer p
 
 Autoriza el uso de bicicletas eléctricas y patines eléctricos sujeto a un cargo adicional por tiempo de utilización. |
 
-Modalidad Suscripción Temporal Tiempo de Transporte Primer periodo de Tiempo Segundo Periodo de Tiempo Duración Costo Duración Costo Bicicleta mecánica 0 a 30 minutos Sin costo Por cada minuto subsecuente a partir de minuto 30:01 \$1.00 Bicicleta eléctrica 0 a 15 minutos Sin costo Por cada minuto subsecuente a partir de minuto 15:01 \$2.00 Patines eléctricos 0 a 10 minutos \$10.00 Por cada minuto subsecuente a partir de minuto 10:01 \$2.00 |
-
 Modalidad Suscripción Temporal
 
 Tiempo de Transporte | Primer periodo de Tiempo | Segundo Periodo de Tiempo
@@ -2131,8 +2126,6 @@ Patines eléctricos | 0 a 10 minutos | \$10.00 | Por cada minuto subsecuente a p
 Para hacer uso de la modalidad de suscripción temporal se debe realizar una retención a tarjeta de débito o crédito como garantía de pago con un costo de: | \$2,500.00 |
 
 c) Univiaje: Autoriza el uso por un viaje de bicicletas mecánicas, bicicletas eléctricas o patines eléctricos. En esta modalidad, el primer periodo de tiempo será de 1 minuto, con un costo adicional a partir del segundo periodo de tiempo, de acuerdo a lo establecido en la siguiente tabla: |
-
-Modalidad Univiaje Tipo de Transporte Primer periodo de tiempo Segundo Periodo de Tiempo Duración Costo Duración Costo Bicicleta mecánica 0 a 1 min \$10.00 Por cada minuto subsecuente a partir de minuto 1:01 \$1.00 Bicicleta eléctrica 0 a 1 min \$10.00 Por cada minuto subsecuente a partir del minuto 1:01 \$2.00 Patín eléctrico 0 a 1 min \$10.00 Por cada minuto subsecuente partir del minuto 1:01 \$2.00 |
 
 Modalidad Univiaje
 
@@ -2228,7 +2221,7 @@ XIII. Otros productos de tipo corriente de los señalados en las fracciones ante
 
 ###### Artículo 41.
 
-La hacienda estatal percibirá los productos provenientes de los siguientes conceptos: |
+La hacienda estatal percibirá los productos provenientes de los siguientes conceptos:
 
 I. Los rendimientos de intereses de capitales e inversiones del Estado; |
 
@@ -2244,7 +2237,7 @@ IV. Otros productos de capital no especificados. |
 
 ###### Artículo 42.
 
-Los aprovechamientos se percibirán por: |
+Los aprovechamientos se percibirán por:
 
 I. Recargos, indemnizaciones por cheques no pagados por instituciones de crédito; |
 
@@ -2262,13 +2255,13 @@ VII. Otros aprovechamientos no especificados. |
 
 ###### Artículo 43.
 
-Las multas que se impongan con motivo de intervenciones al patrimonio cultural no autorizadas por la Secretaría de Cultura de conformidad con la Ley de Patrimonio Cultural del Estado de Jalisco y sus Municipios, y su Reglamento, así como por el incumplimiento de dichos ordenamientos, se calcularán entre un rango de \$500.00 a \$40,000.00 por metro cuadrado afectado, sin perjuicio de que, adicionalmente, la Secretaría de Cultura determine la restitución o las medidas de restauración que correspondan. |
+Las multas que se impongan con motivo de intervenciones al patrimonio cultural no autorizadas por la Secretaría de Cultura de conformidad con la Ley de Patrimonio Cultural del Estado de Jalisco y sus Municipios, y su Reglamento, así como por el incumplimiento de dichos ordenamientos, se calcularán entre un rango de \$500.00 a \$40,000.00 por metro cuadrado afectado, sin perjuicio de que, adicionalmente, la Secretaría de Cultura determine la restitución o las medidas de restauración que correspondan.
 
 #### CAPÍTULO II · De los Aprovechamientos Patrimoniales. |
 
 ###### Artículo 44.
 
-Los ingresos por concepto de aprovechamientos de capital son los que la hacienda estatal percibe por: |
+Los ingresos por concepto de aprovechamientos de capital son los que la hacienda estatal percibe por:
 
 I. Intereses; |
 
@@ -2284,7 +2277,7 @@ VI. Otros aprovechamientos no especificados. |
 
 ###### Artículo 45.
 
-En caso de prórroga para el pago de créditos fiscales, se causará sobre saldos insolutos, un interés fijo mensual equivalente a una tasa del: 0.98% |
+En caso de prórroga para el pago de créditos fiscales, se causará sobre saldos insolutos, un interés fijo mensual equivalente a una tasa del: 0.98%
 
 Para el caso de morosidad se determinará de acuerdo al Código Fiscal del Estado. |
 
@@ -2294,7 +2287,7 @@ Para el caso de morosidad se determinará de acuerdo al Código Fiscal del Estad
 
 ###### Artículo 46.
 
-Las participaciones federales se regirán por las leyes, ordenamientos y convenios que al efecto se han celebrado o lleguen a celebrarse. |
+Las participaciones federales se regirán por las leyes, ordenamientos y convenios que al efecto se han celebrado o lleguen a celebrarse.
 
 Quedan comprendidos en este Título, ingresos que la Federación participe al Estado por otras fuentes o actos. |
 
@@ -2302,7 +2295,7 @@ Quedan comprendidos en este Título, ingresos que la Federación participe al Es
 
 ###### Artículo 47.
 
-Las aportaciones federales se regirán conforme al Capítulo V de la Ley de Coordinación Fiscal. |
+Las aportaciones federales se regirán conforme al Capítulo V de la Ley de Coordinación Fiscal.
 
 Quedan comprendidas en las aportaciones federales, aquellas que la Federación aporte al Estado y los Municipios. |
 
@@ -2312,7 +2305,7 @@ Quedan comprendidas en las aportaciones federales, aquellas que la Federación a
 
 ###### Artículo 48.
 
-Los ingresos por concepto de transferencias, subsidios y otras ayudas que perciba la hacienda estatal, son las que se perciben por: |
+Los ingresos por concepto de transferencias, subsidios y otras ayudas que perciba la hacienda estatal, son las que se perciben por:
 
 I. Herencias, legados y donaciones; |
 
@@ -2320,7 +2313,7 @@ II. Aportaciones extraordinarias de entidades públicas o de los sectores social
 
 III. Otras transferencias, asignaciones, subsidios y otras ayudas no especificadas. |
 
-TRANSITORIOS |
+## TRANSITORIOS
 
 PRIMERO. El presente decreto entrará en vigor el 1° de enero del año 2026, previa su publicación en el periódico oficial “El Estado de Jalisco”. |
 
